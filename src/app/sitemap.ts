@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SUTTAS } from "@/content";
 import { sourceSlugs } from "@plain-dharma/content/source";
+import { getMoreSuttas } from "@plain-dharma/content/more";
 import { suttaMtime } from "@/lib/sutta-dates";
 import { QUOTES } from "@/content/quotes";
 import { GLOSSARY, glossarySlug } from "@plain-dharma/content/glossary";
@@ -38,6 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/assets`,   lastModified: now, changeFrequency: "monthly", priority: 0.5 },
     // EN-only pull quotes, each with a share graphic (see quotePages below)
     { url: `${SITE_URL}/quotes`,   lastModified: now, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${SITE_URL}/more-suttas`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE_URL}/remix`,    lastModified: now, changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/print`,    lastModified: now, changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/contribute`, lastModified: now, changeFrequency: "yearly", priority: 0.5 },
@@ -77,6 +79,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
+  const moreSuttaPages: MetadataRoute.Sitemap = getMoreSuttas().map((s) => ({
+    url: `${SITE_URL}/more-suttas/${s.slug}`,
+    lastModified: new Date(s.updated),
+    changeFrequency: "yearly" as const,
+    priority: 0.7,
+  }));
+
   const quotePages: MetadataRoute.Sitemap = QUOTES.map((q) => ({
     url: `${SITE_URL}/quotes/${q.id}`,
     lastModified: suttaMtime(q.sutta, "en"),
@@ -102,6 +111,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...enSuttaPages,
     ...zhSuttaPages,
     ...sourcePages,
+    ...moreSuttaPages,
     ...quotePages,
     ...glossaryPages,
   ];

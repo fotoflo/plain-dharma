@@ -1,6 +1,6 @@
 # Narrators: readers record the talks
 
-*Decided 25 Dec 2026. Planned, nothing built. Applies to `apps/mobile`.*
+*Decided 25 Dec 2026. Slices 1 to 4 are built and waiting for deploy and a real iPhone; how they work is in [narration.md](../architecture/narration.md). The rest is planned.*
 
 Anyone can read a talk aloud in the app and send it in. Alex listens and approves. Until he does, everyone hears Theo Silk. The long-term goal is a human-read edition on Audible. The first narrator is Julius, Alex's stepfather.
 
@@ -16,7 +16,8 @@ Anyone can read a talk aloud in the app and send it in. Alex listens and approve
 8. **Contact.** "We need to collect their contact information so that we can communicate with them."
 9. **Notice.** "Slack ... or you can email me. Just notify me someone's narrated something new."
 10. **Languages.** "You can record English and Chinese."
-11. **Storage.** Supabase. Cloudflare R2 "can wait". See [storage-alert.md](./storage-alert.md).
+11. **Julius.** "Julius is on the iPhone. We can get him to test flight with him this week."
+12. **Storage.** Supabase. Cloudflare R2 "can wait". See [storage-alert.md](./storage-alert.md).
 
 ### How 7 and 8 fit together
 
@@ -33,7 +34,7 @@ Recording and listening back need nothing. Name and email are asked for once, on
 1. Open a talk, tap Listen, tap **Narrate this talk**.
 2. **Sound check.** Five seconds of silence, then one spoken line. Warn when the room is loud, the voice is too quiet or clipping, or a Bluetooth mic is in use.
 3. **Record.** 3-2-1, then the text with the current paragraph highlighted. The reader taps anywhere to move on, and recording does not stop.
-4. **Stumble.** Tap **Again** to restart the current paragraph, still rolling.
+4. **Stumble.** Tap **Read it again** to restart the current paragraph, still rolling.
 5. **Review.** Every paragraph is a row: play, retake, pick a take. **Play through** plays the chosen takes in order.
 6. **Send.** Name, email, how to be credited, optional phone or WhatsApp, the release (section 6), then upload.
 7. They get a receipt by email. Later they hear that it is approved, or which paragraphs to redo.
@@ -65,7 +66,7 @@ Read in the `deckcp` repo: `docs/architecture/deck-narration.md`, and `useTakeRe
 2. The First Talk body has 29 blocks and about 720 words, four of the blocks being headings. Title, preface and drop are added to that. The longest block is 64 words, so no single retake is long.
 3. Preface and drop come from `packages/content/drops.ts`, not from the `.mdx`.
 4. Each paragraph stores a hash of its text. If the text changes later, that paragraph is marked "text changed" and is not silently used.
-5. **Existing bug to fix first.** `slugifyHeading` in `apps/mobile/src/content/markdown.ts` returns an empty string for Chinese headings, while the zh manifests use ids such as `四个真相`. Confirmed by running the function's logic. Chinese recordings need matching ids. It probably also breaks scroll-to-section in Chinese today; that was not tested.
+5. **Chinese section ids (fixed).** The app gave every Chinese heading an empty id, so nothing matched the audio manifests. `sectionIdFromHeading` in `packages/content/narration.ts` now matches all twelve manifests, checked by `pnpm check-narration`. Notes saved under the old ids still show.
 
 ### Format
 
@@ -80,7 +81,7 @@ An older Expo report describes `react-native-track-player` stuck in the phone ea
 ## 5. Sending, storing, telling Alex
 
 1. A private Supabase bucket, `narrations`. Never the public `assets` bucket.
-2. Tables: `narrators` (contact, credit name), `narrations` (talk, locale, status, release version, app version) and `narration_takes` (file, paragraph, marks, text hash, chosen). Row-level security on, with no public policies.
+2. One table, `narrations`: contact and credit, talk, status, release version, and the files and chosen takes as JSON. Row-level security on, with no policies. (Three tables were planned; one is enough until there is something to query across them.)
 3. Edge Function `narration-submit` checks the details, writes the rows and returns signed upload URLs, valid for two hours. Source: https://supabase.com/docs/guides/storage/uploads/faq. No sign-in is needed, and `AuthContext.tsx` stays untouched.
 4. Edge Function `narration-complete` confirms every file arrived, then marks the talk **sent** and notifies.
 5. **Notice: email first.** Resend already works in this repo (`src/app/api/contact/route.ts`), and no Slack webhook was found in it. The email has the name, talk, language, length and private listening links. If `SLACK_WEBHOOK_URL` is set, the same notice also goes to Slack.
@@ -119,8 +120,9 @@ An older Expo report describes `react-native-track-player` stuck in the phone ea
 
 1. Contains: sound check, recording, retakes, review and Send, for the First Talk in English.
 2. The microphone is new native code, so this needs a new build and a new version number. It cannot go out as an over-the-air update (`docs/architecture/mobile.md`, "Gotchas").
-3. iPhone: TestFlight. Outside testers need Apple's beta review. Android: the Play internal track, or a direct install.
-4. The public release follows once Julius has finished a talk without help.
+3. **Add Julius as an internal tester.** That means making him a user in App Store Connect with a limited role. Internal testers get a build straight away (`docs/architecture/mobile.md`). Outside testers wait for Apple to review the first build, and Apple has warned of slower reviews in Christmas week in past years. Sources: https://developer.apple.com/help/app-store-connect/test-a-beta-version/testflight-overview/ and https://www.macrumors.com/2024/12/02/app-store-review-times-holidays/
+4. Before Julius gets it, Alex runs the phone test in [narration.md](../architecture/narration.md) on his own iPhone.
+5. The public release follows once Julius has finished a talk without help.
 
 ## 9. Audible
 
@@ -149,13 +151,12 @@ An older Expo report describes `react-native-track-player` stuck in the phone ea
 
 ## 12. Open
 
-1. Julius's phone: iPhone or Android.
-2. CC0 for recordings (section 6): assumed, not confirmed.
-3. Approved reading becomes the default voice (section 7): assumed, not confirmed.
-4. Which Supabase plan the project is on.
+1. CC0 for recordings (section 6): assumed, not confirmed.
+2. Approved reading becomes the default voice (section 7): assumed, not confirmed.
+3. Which Supabase plan the project is on.
 
 ## 13. Not verified
 
-1. Nothing was run on a phone, built or type-checked.
+1. Nothing has run on a phone. The app type-checks, bundles for iOS and Android, and the recording flow was walked through in a browser with stand-ins for the player and file system. The Edge Functions ran against an in-memory stand-in, not Supabase.
 2. File sizes are estimates.
 3. The Audible and Spotify listing states are from Alex and were not checked.

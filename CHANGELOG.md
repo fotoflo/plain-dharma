@@ -7,6 +7,8 @@ Weft writes this file as cards ship; a version bump moves Unreleased under the n
 
 ### Added
 
+- **Narrate a talk yourself, in the app.** Listen → Narrate this talk opens the First Talk for recording, in English or Chinese. You read straight through, tap to move on, and can redo any paragraph and pick between takes. Nothing leaves the phone until you send it, and nobody else hears it until Alex approves it. Needs app version 1.1.0 (new microphone code, so a new store build). `apps/mobile/src/narration/`, `packages/content/narration.ts`, `supabase/functions/narration-submit/`
+- **An email when Supabase storage reaches 900 MB.** Not running until it is deployed. `supabase/functions/storage-watch/`
 - **What It Means to See Clearly (Kaccānagotta Sutta, SN 12.15) joins More Suttas.** `packages/content/more/en/seeing-clearly.mdx`, `packages/content/more.ts`
 - **A More Suttas section, starting with Kassapa the Naked Ascetic (SN 12.17).** plaindharma.com/more-suttas lists plain-English translations beyond the core six, each with the original Pāli. They are website-only and stay out of the book, audiobook, app and Chinese edition. Linked from the home page and footer. Main files: `packages/content/more.ts`, `packages/content/more/`, `src/content/more.ts`, `src/app/more-suttas/`.
 - **A /buy page for the paperback, Kindle and Audible editions.** plaindharma.com/buy is a short link for emails, posts and print: the cover, buttons to the paperback and Kindle on Amazon and the audiobook on Audible, a link to leave a review, and pointers to the free formats. It is a real page, not a redirect, so tagged Amazon links never sit in an email. Main files: `src/app/buy/page.tsx`, `src/views/BuyView.tsx`, `src/lib/book-links.ts`.
@@ -22,6 +24,8 @@ Weft writes this file as cards ship; a version bump moves Unreleased under the n
 
 ### Fixed
 
+- **/buy links to the audiobook on Spotify instead of the Audible listing, which is down.** `src/views/BuyView.tsx`, `src/lib/book-links.ts`
+- **Chinese sections in the app have proper ids.** Every Chinese heading had an empty one, so the page couldn't follow the audio. `packages/content/narration.ts`, `apps/mobile/src/content/markdown.ts`
 - **Kalama Sutra narration no longer switches voices mid-track.** The "Opening" of How to Decide What to Believe drifted into a different-sounding voice for about 20 seconds (the Buddha's reply). That section is re-voiced on the site (both speeds), in the M4B audiobook, the audio zip and the doubt Short. Every other English track checked clean. `public/audio/en/how-to-decide/manifest.json`, `scripts/master-english-audio.ts`.
 - **The 中 language switch no longer leads to missing pages.** On English-only pages (Download, Quotes, Remix, Buy, a sutta's Source and Compare views) the switch now goes to the Chinese home page instead of a /zh/… page that doesn't exist. Old /zh/ links Google already found redirect to the English page. Files: `src/lib/locale-href.ts`, `next.config.ts`.
 - **The site's favicon is now the Plain Dharma sun disc, not the Vercel triangle.** Google Search Console and browser tabs were still showing the starter Vercel icon from the original Next.js template. `favicon.ico` is rebuilt from the brand mark, there's a new iPhone home-screen icon, and the unused starter images are gone (`src/app/favicon.ico`, `src/app/apple-icon.png`).

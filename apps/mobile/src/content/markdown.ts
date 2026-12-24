@@ -1,4 +1,5 @@
 import type { Locale, SuttaSlug } from "@plain-dharma/content";
+import { sectionIdFromHeading } from "@plain-dharma/content/narration";
 
 // Raw Markdown bodies, inlined as strings at build time by
 // babel-plugin-inline-import (see babel.config.js). The shared `.mdx` files are
@@ -61,12 +62,16 @@ export function getSuttaMarkdown(locale: Locale, slug: SuttaSlug): string {
   return stripPauseMarkers(stripFrontmatter(RAW[locale][slug]));
 }
 
-// Slugify a heading to match the audio manifest's section ids (rehype-slug
-// style: lowercase, drop punctuation, spaces → hyphens).
-export function slugifyHeading(text: string): string {
-  return text
+/**
+ * The section id this app used before December 2026, which dropped every Han
+ * character ("四个真相" → "", "1. 看身体" → "1-"). Chinese notes saved by those
+ * versions still carry it, so the reader accepts it when looking for a note.
+ */
+export function legacySectionId(sectionMarkdown: string): string | null {
+  const h2 = /^##\s+(.+?)\s*$/m.exec(sectionMarkdown);
+  if (!h2 || !/[\u3400-\u9fff]/.test(h2[1])) return null;
+  return h2[1]
     .toLowerCase()
-    .trim()
     .replace(/[^\w\s-]/g, "")
     .replace(/\s+/g, "-")
     .replace(/-+/g, "-");
@@ -77,7 +82,7 @@ export type ContentSection = { id: string; markdown: string };
 /**
  * Split a sutta body into ordered sections aligned with the audio manifest:
  * everything before the first `## ` heading is `opening`; each `## Heading`
- * starts a new section whose id is the slugified heading. Lets the reader scroll
+ * starts a new section whose id comes from the heading. Lets the reader scroll
  * to the section the audio is on.
  */
 export function splitSections(markdown: string): ContentSection[] {
@@ -87,7 +92,7 @@ export function splitSections(markdown: string): ContentSection[] {
     const h2 = /^##\s+(.+?)\s*$/.exec(line);
     if (h2) {
       if (current.markdown.trim()) out.push(current);
-      current = { id: slugifyHeading(h2[1]), markdown: `${line}\n` };
+      current = { id: sectionIdFromHeading(h2[1]), markdown: `${line}\n` };
     } else {
       current.markdown += `${line}\n`;
     }

@@ -1,0 +1,11 @@
+Order,Slice,Metric,Impact,Confidence,Ease,ICE,Why this order,Complexity,Driver model,Sub-agent model,Tokens (M),Agent cost USD,Outside cash low USD,Outside cash high USD,Machine hours,Estimate status
+1,Storage alert at 900 MB,storage headroom,4,9,9,=D2*E2*F2,"Small, and recordings will use the space",S,Sonnet,Haiku,1,3,0,0,0.5,guess
+2,Phone test: record beside the player,talks sent,9,6,8,=D3*E3*F3,"Can sink the design, so it goes before any screens",S,Opus,Haiku,2,10,0,0,1,guess
+3,"Recorder with takes and retakes, First Talk",talks sent,10,7,4,=D4*E4*F4,The core of the feature,L,Opus,Haiku,12,60,0,0,6,guess
+4,"Send: contact details, release, upload, email",talks sent,10,8,6,=D5*E5*F5,Without it nothing reaches Alex,M,Opus,Haiku,6,30,0,0,3,guess
+5,Build for Julius,talks sent,8,8,7,=D6*E6*F6,First real narrator; Apple beta review adds waiting time,S,Sonnet,Haiku,1,3,0,0,2,guess
+6,Publish script and narrator voice in the player,listens to a human voice,8,7,5,=D7*E7*F7,Needs Julius's real files to tune,M,Opus,Haiku,7,35,0,0,3,guess
+7,In-app review with redo requests,talks approved,5,7,5,=D8*E8*F8,Email links and a script do until volume grows,M,Sonnet,Haiku,6,15,0,0,3,guess
+8,All six talks and Chinese,talks sent,6,7,6,=D9*E9*F9,"Same recorder, more text; fix Chinese section ids",M,Sonnet,Haiku,4,10,0,0,2,guess
+9,Public store release,talks sent,9,6,6,=D10*E10*F10,After Julius finishes a talk unaided,S,Sonnet,Haiku,2,6,0,0,2,guess
+10,"Audible edition, human read",audiobook sales,6,5,3,=D11*E11*F11,Needs one narrator to finish the whole book,L,Opus,Haiku,5,25,0,0,3,guess

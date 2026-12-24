@@ -9,7 +9,18 @@ Portal: <https://www.acx.com/> → **Audiobook** → *Add a New Title* → *Uplo
 
 ---
 
-## Status as of 18 Sep 2026
+## Status as of 25 Dec 2026
+
+1. **Alex reports that the Audible listing is down.** The reason has not been confirmed.
+2. **Do not submit an AI-narrated edition on the strength of this file.** ACX's
+   [submission requirements](https://help.acx.com/s/article/acx-audio-submission-requirements)
+   say a title must be narrated by a human unless otherwise authorized, and that
+   unauthorized text-to-speech is prohibited (stored, undated copy read 25 Dec 2026).
+   That contradicts the uncited claim below that disclosed AI narration has been
+   accepted since 18 Sep 2026.
+3. The way back to Audible is a human-read edition: `docs/plans/narrators.md`.
+
+## Status as of 18 Sep 2026 (superseded)
 
 The previous ACX title (`A1WCYS5HNLRGZG`, contract `A60Q4CVL0OQV6`) was
 **terminated at our request** on 18 Sep 2026 ("As requested by you, the

@@ -3,7 +3,7 @@
     "name": "Plain Dharma",
     "slug": "plain-dharma",
     "owner": "fotoflo",
-    "version": "1.0.1",
+    "version": "1.1.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "mobile",
@@ -68,7 +68,15 @@
           }
         }
       ],
-      "expo-sharing"
+      "expo-sharing",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Plain Dharma uses the microphone when you choose to record yourself reading a talk aloud.",
+          "enableBackgroundRecording": false,
+          "enableBackgroundPlayback": false
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true,

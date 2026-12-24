@@ -176,6 +176,14 @@ export function HomeView({ locale }: { locale: Locale }) {
             </li>
           ))}
         </ul>
+        {/* EN-only: these translations have no ZH text. */}
+        {locale === "en" && (
+          <p className="mt-6 font-sans text-sm">
+            <Link href="/more-suttas" className="text-link hover:text-accent">
+              More suttas →
+            </Link>
+          </p>
+        )}
       </section>
     </div>
   );

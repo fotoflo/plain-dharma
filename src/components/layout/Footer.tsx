@@ -35,7 +35,7 @@ export function Footer() {
               plaindharma-20 tag (see src/lib/book-links.ts). */}
           <p className="mt-1 text-xs text-ink/50">{s.footer.affiliateLine}</p>
         </div>
-        <div className="flex items-center gap-5 text-xs">
+        <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs">
           <Link href={localizedHref(locale, "about")}>
             {s.footer.aboutLink}
           </Link>
@@ -44,6 +44,8 @@ export function Footer() {
           </Link>
           {/* Remix is EN-only (like /download), so it always points at /remix. */}
           <Link href="/remix">{s.footer.remixLink}</Link>
+          {/* EN-only, like Remix. */}
+          <Link href="/more-suttas" className="whitespace-nowrap">{s.footer.moreSuttasLink}</Link>
           {/* Quotes are EN-only too: the graphics are English. */}
           <Link href="/quotes">{s.footer.quotesLink}</Link>
           {/* /print DOES have a ZH twin — the copy-shop spec is the one thing a

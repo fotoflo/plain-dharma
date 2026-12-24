@@ -104,7 +104,7 @@ export const GLOSSARY: Record<Locale, GlossaryEntry[]> = {
       term: "Tathāgata",
       pali: "Pali / Sanskrit.",
       definition:
-        'Literally "one who has thus gone" or "thus come." The Buddha’s term for himself.',
+        'Literally "one who has gone that way" or "come that way," often explained as the same way as the Buddhas before him. It’s the Buddha’s term for himself, and for any Buddha: someone who finds the path on their own and teaches it. People who wake up by following that path are called arahants.',
     },
     {
       term: "Theravāda",

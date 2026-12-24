@@ -2,16 +2,20 @@
 import type { MDXContent } from "mdx/types";
 import type { MoreSuttaSlug } from "@plain-dharma/content/more";
 import nakedKassapaPali from "@plain-dharma/content/more/pali/naked-kassapa.json";
+import seeingClearlyPali from "@plain-dharma/content/more/pali/seeing-clearly.json";
 
 export * from "@plain-dharma/content/more";
 
 const LOADERS: Record<MoreSuttaSlug, () => Promise<{ default: MDXContent }>> = {
   "naked-kassapa": () =>
     import("@plain-dharma/content/more/en/naked-kassapa.mdx"),
+  "seeing-clearly": () =>
+    import("@plain-dharma/content/more/en/seeing-clearly.mdx"),
 };
 
 const PALI: Record<MoreSuttaSlug, Record<string, string>> = {
   "naked-kassapa": nakedKassapaPali,
+  "seeing-clearly": seeingClearlyPali,
 };
 
 export async function loadMoreSutta(slug: MoreSuttaSlug): Promise<MDXContent> {

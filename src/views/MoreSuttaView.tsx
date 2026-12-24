@@ -38,16 +38,7 @@ export async function MoreSuttaView({ slug }: { slug: MoreSuttaSlug }) {
           <Content />
         </article>
 
-        <section className="mt-16 border-t border-divider pt-8">
-          <h2 className="font-serif text-2xl text-ink">Translation notes</h2>
-          <ol className="mt-4 list-decimal space-y-3 pl-5 font-serif text-base leading-relaxed text-ink/80">
-            {meta.notes.map((note) => (
-              <li key={note}>{note}</li>
-            ))}
-          </ol>
-        </section>
-
-        <details className="mt-10 border-t border-divider pt-8">
+        <details className="mt-16 border-t border-divider pt-8">
           <summary className="cursor-pointer font-serif text-2xl text-ink hover:text-accent">
             The original Pāli
           </summary>

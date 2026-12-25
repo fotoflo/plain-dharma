@@ -6,7 +6,7 @@
 // (more/en/<slug>.mdx) and the Pāli root (more/pali/<slug>.json, SuttaCentral's
 // bilara format), plus a loader line in src/content/more.ts.
 
-export const MORE_SUTTAS = ["naked-kassapa", "seeing-clearly"] as const;
+export const MORE_SUTTAS = ["naked-kassapa", "seeing-clearly", "two-kinds-of-thought", "prince-abhaya"] as const;
 export type MoreSuttaSlug = (typeof MORE_SUTTAS)[number];
 
 export type MoreSuttaMeta = {
@@ -62,6 +62,46 @@ const META: Record<MoreSuttaSlug, MoreSuttaMeta> = {
       {
         label: "Thanissaro Bhikkhu (dhammatalks.org)",
         url: "https://www.dhammatalks.org/suttas/SN/SN12_15.html",
+      },
+    ],
+  },
+  "two-kinds-of-thought": {
+    slug: "two-kinds-of-thought",
+    title: "Two Kinds of Thought",
+    subtitle:
+      "Before he woke up, the Buddha sorted his thoughts into two piles.",
+    teaser: "Whatever you keep thinking about, that's the way your mind leans.",
+    paliName: "Dvedhāvitakka Sutta",
+    reference: "MN 19",
+    seoTitle: "Dvedhāvitakka Sutta (MN 19) in Plain English",
+    seoDescription:
+      "The Dvedhāvitakka Sutta (MN 19) in plain modern English, with the original Pāli: how the Buddha sorted his thoughts into two kinds before he woke up. Free to read and share.",
+    updated: "2026-12-25",
+    links: [
+      { label: "SuttaCentral", url: "https://suttacentral.net/mn19" },
+      {
+        label: "Thanissaro Bhikkhu (dhammatalks.org)",
+        url: "https://www.dhammatalks.org/suttas/MN/MN19.html",
+      },
+    ],
+  },
+  "prince-abhaya": {
+    slug: "prince-abhaya",
+    title: "With Prince Abhaya",
+    subtitle:
+      "A prince is sent to trap the Buddha with a question about hard truths.",
+    teaser: "When should you say something people don't want to hear?",
+    paliName: "Abhayarājakumāra Sutta",
+    reference: "MN 58",
+    seoTitle: "Abhayarājakumāra Sutta (MN 58) in Plain English",
+    seoDescription:
+      "The Abhayarājakumāra Sutta (MN 58) in plain modern English, with the original Pāli: when to say something true that people don't want to hear. Free to read and share.",
+    updated: "2026-12-25",
+    links: [
+      { label: "SuttaCentral", url: "https://suttacentral.net/mn58" },
+      {
+        label: "Thanissaro Bhikkhu (dhammatalks.org)",
+        url: "https://www.dhammatalks.org/suttas/MN/MN58.html",
       },
     ],
   },

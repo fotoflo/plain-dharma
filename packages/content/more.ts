@@ -6,7 +6,7 @@
 // (more/en/<slug>.mdx) and the Pāli root (more/pali/<slug>.json, SuttaCentral's
 // bilara format), plus a loader line in src/content/more.ts.
 
-export const MORE_SUTTAS = ["naked-kassapa", "seeing-clearly", "two-kinds-of-thought", "prince-abhaya", "advice-to-rahula"] as const;
+export const MORE_SUTTAS = ["naked-kassapa", "seeing-clearly", "two-kinds-of-thought", "prince-abhaya", "advice-to-rahula", "trades"] as const;
 export type MoreSuttaSlug = (typeof MORE_SUTTAS)[number];
 
 export type MoreSuttaMeta = {
@@ -122,6 +122,25 @@ const META: Record<MoreSuttaSlug, MoreSuttaMeta> = {
       {
         label: "Thanissaro Bhikkhu (dhammatalks.org)",
         url: "https://www.dhammatalks.org/suttas/MN/MN61.html",
+      },
+    ],
+  },
+  trades: {
+    slug: "trades",
+    title: "Trades",
+    subtitle: "Five kinds of business to stay out of.",
+    teaser: "The shortest talk here: how not to earn a living.",
+    paliName: "Vaṇijjā Sutta",
+    reference: "AN 5.177",
+    seoTitle: "Vaṇijjā Sutta (AN 5.177) in Plain English",
+    seoDescription:
+      "The Vaṇijjā Sutta (AN 5.177) in plain modern English, with the original Pāli: the five kinds of business the Buddha told his followers to stay out of. Free to read and share.",
+    updated: "2026-12-26",
+    links: [
+      { label: "SuttaCentral", url: "https://suttacentral.net/an5.177" },
+      {
+        label: "Thanissaro Bhikkhu (dhammatalks.org)",
+        url: "https://www.dhammatalks.org/suttas/AN/AN5_177.html",
       },
     ],
   },

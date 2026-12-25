@@ -5,6 +5,7 @@ import nakedKassapaPali from "@plain-dharma/content/more/pali/naked-kassapa.json
 import seeingClearlyPali from "@plain-dharma/content/more/pali/seeing-clearly.json";
 import twoKindsPali from "@plain-dharma/content/more/pali/two-kinds-of-thought.json";
 import princeAbhayaPali from "@plain-dharma/content/more/pali/prince-abhaya.json";
+import adviceToRahulaPali from "@plain-dharma/content/more/pali/advice-to-rahula.json";
 
 export * from "@plain-dharma/content/more";
 
@@ -17,6 +18,8 @@ const LOADERS: Record<MoreSuttaSlug, () => Promise<{ default: MDXContent }>> = {
     import("@plain-dharma/content/more/en/two-kinds-of-thought.mdx"),
   "prince-abhaya": () =>
     import("@plain-dharma/content/more/en/prince-abhaya.mdx"),
+  "advice-to-rahula": () =>
+    import("@plain-dharma/content/more/en/advice-to-rahula.mdx"),
 };
 
 const PALI: Record<MoreSuttaSlug, Record<string, string>> = {
@@ -24,6 +27,7 @@ const PALI: Record<MoreSuttaSlug, Record<string, string>> = {
   "seeing-clearly": seeingClearlyPali,
   "two-kinds-of-thought": twoKindsPali,
   "prince-abhaya": princeAbhayaPali,
+  "advice-to-rahula": adviceToRahulaPali,
 };
 
 export async function loadMoreSutta(slug: MoreSuttaSlug): Promise<MDXContent> {

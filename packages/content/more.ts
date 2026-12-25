@@ -6,7 +6,7 @@
 // (more/en/<slug>.mdx) and the Pāli root (more/pali/<slug>.json, SuttaCentral's
 // bilara format), plus a loader line in src/content/more.ts.
 
-export const MORE_SUTTAS = ["naked-kassapa", "seeing-clearly", "two-kinds-of-thought", "prince-abhaya"] as const;
+export const MORE_SUTTAS = ["naked-kassapa", "seeing-clearly", "two-kinds-of-thought", "prince-abhaya", "advice-to-rahula"] as const;
 export type MoreSuttaSlug = (typeof MORE_SUTTAS)[number];
 
 export type MoreSuttaMeta = {
@@ -102,6 +102,26 @@ const META: Record<MoreSuttaSlug, MoreSuttaMeta> = {
       {
         label: "Thanissaro Bhikkhu (dhammatalks.org)",
         url: "https://www.dhammatalks.org/suttas/MN/MN58.html",
+      },
+    ],
+  },
+  "advice-to-rahula": {
+    slug: "advice-to-rahula",
+    title: "Advice to Rāhula",
+    subtitle:
+      "The Buddha teaches his seven-year-old son about lying, with a pot of water, an elephant, and a mirror.",
+    teaser: "Before, while, and after: look at what you do.",
+    paliName: "Ambalaṭṭhikarāhulovāda Sutta",
+    reference: "MN 61",
+    seoTitle: "Ambalaṭṭhikarāhulovāda Sutta (MN 61) in Plain English",
+    seoDescription:
+      "The Buddha's advice to his son Rāhula (MN 61) in plain modern English, with the original Pāli: on lying, and looking at what you do. Free to read and share.",
+    updated: "2026-12-26",
+    links: [
+      { label: "SuttaCentral", url: "https://suttacentral.net/mn61" },
+      {
+        label: "Thanissaro Bhikkhu (dhammatalks.org)",
+        url: "https://www.dhammatalks.org/suttas/MN/MN61.html",
       },
     ],
   },

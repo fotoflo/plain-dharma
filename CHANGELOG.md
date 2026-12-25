@@ -7,6 +7,7 @@ Weft writes this file as cards ship; a version bump moves Unreleased under the n
 
 ### Added
 
+- **Advice to Rāhula (MN 61) joins More Suttas,** the talk for acting decently on the Eightfold Path. `packages/content/more/en/advice-to-rahula.mdx`
 - **Two more suttas on the Eightfold Path: Two Kinds of Thought (MN 19) and With Prince Abhaya (MN 58).** Both are in More Suttas with the original Pāli. Kassapa's closing line now matches the "Birth is ended" wording of the core talks. `packages/content/more/`, `src/content/more.ts`
 - **What It Means to See Clearly (Kaccānagotta Sutta, SN 12.15) joins More Suttas.** `packages/content/more/en/seeing-clearly.mdx`, `packages/content/more.ts`
 - **A More Suttas section, starting with Kassapa the Naked Ascetic (SN 12.17).** plaindharma.com/more-suttas lists plain-English translations beyond the core six, each with the original Pāli. They are website-only and stay out of the book, audiobook, app and Chinese edition. Linked from the home page and footer. Main files: `packages/content/more.ts`, `packages/content/more/`, `src/content/more.ts`, `src/app/more-suttas/`.

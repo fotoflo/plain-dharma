@@ -14,7 +14,7 @@ The new talks go up one at a time in More Suttas on plaindharma.com. Work on the
 
 ## The talks
 
-Ten of the 15 are published, and five are still to translate. The order and the choice of talk for each step are proposals.
+Eleven of the 15 are published, and four are still to translate. The order and the choice of talk for each step are proposals.
 
 | Order | Talk | Part | Step on the path | Status |
 |---|---|---|---|---|
@@ -26,7 +26,7 @@ Ten of the 15 are published, and five are still to translate. The order and the 
 | 6 | What It Means to See Clearly (SN 12.15) | The path | Seeing clearly | On the site |
 | 7 | Two Kinds of Thought (MN 19) | The path | Living with intention | On the site |
 | 8 | With Prince Abhaya (MN 58) | The path | Speaking honestly | On the site |
-| 9 | Advice to Rāhula (MN 61) | The path | Acting decently | Not started |
+| 9 | Advice to Rāhula (MN 61) | The path | Acting decently | On the site |
 | 10 | Trades (AN 5.177) | The path | Earning a living that does no harm | Not started |
 | 11 | With Soṇa (AN 6.55) | The path | Making steady effort | Not started |
 | 12 | The Foundations of Mindfulness (MN 10) | The path | Staying mindful | In the first edition |
@@ -60,7 +60,7 @@ One talk at a time, in path order. Alex reads every line before anything goes li
 
 Each phase starts only when the one before it is done. There are no dates yet.
 
-1. **Translate on the web.** Finish the five remaining talks. Done when all 15 are on the site.
+1. **Translate on the web.** Finish the four remaining talks. Done when all 15 are on the site.
 2. **Read it as a book.** Alex reads all 15 in order, in one or two sittings. Fix repeats, clashing words and slow stretches. A few outside readers do the same. Done when the text is locked.
 3. **Make the media.** Illustrations, English narration and the Chinese translation, all from the locked text. Done when every talk has all three.
 4. **Build the book.** New preface, closing, cover and page layout, then the ebook, PDF, print and audiobook files. Done when a printed proof is approved.

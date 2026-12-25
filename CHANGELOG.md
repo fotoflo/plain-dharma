@@ -7,6 +7,7 @@ Weft writes this file as cards ship; a version bump moves Unreleased under the n
 
 ### Added
 
+- **Two more suttas on the Eightfold Path: Two Kinds of Thought (MN 19) and With Prince Abhaya (MN 58).** Both are in More Suttas with the original Pāli. Kassapa's closing line now matches the "Birth is ended" wording of the core talks. `packages/content/more/`, `src/content/more.ts`
 - **What It Means to See Clearly (Kaccānagotta Sutta, SN 12.15) joins More Suttas.** `packages/content/more/en/seeing-clearly.mdx`, `packages/content/more.ts`
 - **A More Suttas section, starting with Kassapa the Naked Ascetic (SN 12.17).** plaindharma.com/more-suttas lists plain-English translations beyond the core six, each with the original Pāli. They are website-only and stay out of the book, audiobook, app and Chinese edition. Linked from the home page and footer. Main files: `packages/content/more.ts`, `packages/content/more/`, `src/content/more.ts`, `src/app/more-suttas/`.
 - **A /buy page for the paperback, Kindle and Audible editions.** plaindharma.com/buy is a short link for emails, posts and print: the cover, buttons to the paperback and Kindle on Amazon and the audiobook on Audible, a link to leave a review, and pointers to the free formats. It is a real page, not a redirect, so tagged Amazon links never sit in an email. Main files: `src/app/buy/page.tsx`, `src/views/BuyView.tsx`, `src/lib/book-links.ts`.

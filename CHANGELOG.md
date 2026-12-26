@@ -7,6 +7,7 @@ Weft writes this file as cards ship; a version bump moves Unreleased under the n
 
 ### Added
 
+- **Eight Excuses to Lie Down (AN 8.80) joins More Suttas:** eight excuses for being lazy, and the same eight as reasons to practice. `packages/content/more/en/eight-excuses.mdx`
 - **Trades (AN 5.177) joins More Suttas,** the talk for earning a living that does no harm. `packages/content/more/en/trades.mdx`
 - **Advice to Rāhula (MN 61) joins More Suttas,** the talk for acting decently on the Eightfold Path. `packages/content/more/en/advice-to-rahula.mdx`
 - **Two more suttas on the Eightfold Path: Two Kinds of Thought (MN 19) and With Prince Abhaya (MN 58).** Both are in More Suttas with the original Pāli. Kassapa's closing line now matches the "Birth is ended" wording of the core talks. `packages/content/more/`, `src/content/more.ts`

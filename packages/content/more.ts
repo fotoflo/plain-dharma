@@ -6,7 +6,7 @@
 // (more/en/<slug>.mdx) and the Pāli root (more/pali/<slug>.json, SuttaCentral's
 // bilara format), plus a loader line in src/content/more.ts.
 
-export const MORE_SUTTAS = ["naked-kassapa", "seeing-clearly", "two-kinds-of-thought", "prince-abhaya", "advice-to-rahula", "trades"] as const;
+export const MORE_SUTTAS = ["naked-kassapa", "seeing-clearly", "two-kinds-of-thought", "prince-abhaya", "advice-to-rahula", "trades", "eight-excuses"] as const;
 export type MoreSuttaSlug = (typeof MORE_SUTTAS)[number];
 
 export type MoreSuttaMeta = {
@@ -141,6 +141,26 @@ const META: Record<MoreSuttaSlug, MoreSuttaMeta> = {
       {
         label: "Thanissaro Bhikkhu (dhammatalks.org)",
         url: "https://www.dhammatalks.org/suttas/AN/AN5_177.html",
+      },
+    ],
+  },
+  "eight-excuses": {
+    slug: "eight-excuses",
+    title: "Eight Excuses to Lie Down",
+    subtitle:
+      "Eight good excuses for being lazy, and the same eight as reasons to practice.",
+    teaser: "Too hungry, too full, too tired: there's always a reason to lie down.",
+    paliName: "Kusītārambhavatthu Sutta",
+    reference: "AN 8.80",
+    seoTitle: "Kusītārambhavatthu Sutta (AN 8.80) in Plain English",
+    seoDescription:
+      "The Kusītārambhavatthu Sutta (AN 8.80) in plain modern English, with the original Pāli: eight excuses for being lazy, and eight reasons to practice. Free to read and share.",
+    updated: "2026-12-27",
+    links: [
+      { label: "SuttaCentral", url: "https://suttacentral.net/an8.80" },
+      {
+        label: "Thanissaro Bhikkhu (dhammatalks.org)",
+        url: "https://www.dhammatalks.org/suttas/AN/AN8_95.html",
       },
     ],
   },

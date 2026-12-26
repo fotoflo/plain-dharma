@@ -1,6 +1,6 @@
 # Plain Dharma — second edition plan
 
-*Last updated: 2026-12-25*
+*Last updated: 2026-12-27*
 
 A long-run plan. For now, new talks only go into More Suttas on the website.
 
@@ -28,11 +28,13 @@ Twelve of the 15 are published, and three are still to translate. The order and 
 | 8 | With Prince Abhaya (MN 58) | The path | Speaking honestly | On the site |
 | 9 | Advice to Rāhula (MN 61) | The path | Acting decently | On the site |
 | 10 | Trades (AN 5.177) | The path | Earning a living that does no harm | On the site |
-| 11 | With Soṇa (AN 6.55) | The path | Making steady effort | Not started |
+| 11 | To be chosen | The path | Making steady effort | Not started |
 | 12 | The Foundations of Mindfulness (MN 10) | The path | Staying mindful | In the first edition |
 | 13 | Five Factors (AN 5.28) | The path | Focusing deeply | Not started |
 | 14 | On Loving-Kindness (Snp 1.8) | Living it | | In the first edition |
 | 15 | How to Decide What to Believe (AN 3.65) | Living it | | In the first edition |
+
+*With Soṇa* (AN 6.55) was drafted for "making steady effort" and set aside. *Eight Excuses to Lie Down* (AN 8.80) is on the site in More Suttas, but it is not one of the 15.
 
 ## How each talk gets made
 

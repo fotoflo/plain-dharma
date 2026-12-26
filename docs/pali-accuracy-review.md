@@ -22,12 +22,15 @@ wording. Chinese: check "大的、小的" in Not-Self.
 
 1. **Kālāma, "even if that teacher is me."** The Pāli says "the ascetic is our
    teacher". "Me" is an interpretation.
-2. **Kālāma, "Not 'because I said so' — because you looked, and you saw."** Not
-   in the Pāli.
+2. **Kālāma, "Not 'because I said so' — because you looked, and you saw."** A
+   loose paraphrase with a real source: AN 3.65:41.3–41.4, "don't go by 'the
+   ascetic is our teacher'... when you know for yourselves".
 3. **Kālāma, "There's nothing to fear in living decently and seeing clearly."**
-   Not in the Pāli.
+   A summary of the four assurances (AN 3.65:43–46). No sentence there says it.
 4. **Mindfulness, "You don't have to chase the good ones or shove away the bad
-   ones."** Not in the Pāli.
+   ones."** Not in the feelings passage it's sourced to (MN 10:32). The nearest
+   support is elsewhere: setting aside craving and distress (3.3), not grasping
+   (33.3). The second half of the quote is sourced, at 33.2.
 5. **Kālāma ending.** The Kālāmas "thanked him". In the Pāli they become his
    followers for life.
 6. **Kālāma reassurance.** "In good standing" for the next life; the Pāli says
@@ -42,5 +45,5 @@ wording. Chinese: check "大的、小的" in Not-Self.
     and the fire-tending past come from the monastic code, not these two talks.
 11. **Advice to Rāhula.** His age, seven, comes from the later commentary.
 
-Items 2, 3 and 4 are also on `/quotes`, where each is described as "A real Buddha
-quote". Relabel or retire those first.
+Items 2, 3 and 4 are also on `/quotes`, described as "A real Buddha quote". 2 can
+stay as a plain-English rendering. 3 and 4 need a new label or a trim.

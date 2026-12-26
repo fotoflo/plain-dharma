@@ -20,7 +20,7 @@ Runs on **the m1mini** (`ssh lanbox`), where Chrome is signed in to Alex's Faceb
 
 - `docs/marketing-places.csv` — where to post: tier, URL, which identity to post as (`post_as`), what fits, and notes. Tiers: `home` (discussion, as Alex), `california`, `broadcast` (quote videos, as the Page), `own`, `reddit`/`forum`/`discord` (**never** post to these: leave them out of this skill).
 - `src/content/shorts.json` — the 18 quote Shorts: `id`, `quote`, `transcript`, `sutta`, `seconds`. Media: `https://ffoiltrarbdbibmymlqm.supabase.co/storage/v1/object/public/assets/downloads/shorts/<id>.mp4` (and `.jpg` for the poster).
-- `src/content/quotes.ts` — 23 pull quotes, each word for word from the book, with a **quote graphic**: `https://plaindharma.com/quotes/<id>/buddha-quote.png` (1080×1080), and a page `https://plaindharma.com/quotes/<id>` whose link preview *is* the quote card. The quote's `short` names its matching video.
+- `src/content/quotes.ts` — 23 pull quotes, each word for word from the book, with a **quote graphic**: `https://plaindharma.com/quotes/<id>/buddha-quote.png` (1080×1080), and a page `https://plaindharma.com/quotes/<id>` whose link preview *is* the quote card. The quote's `short` names its matching video. Every quote needs an entry in `src/content/quote-sources.ts`: its Pāli and sutra reference are printed small on the graphic. Run `pnpm check-quotes` after adding one.
 - `packages/content/en/<sutta>.mdx` — the full text, for passages beyond the quotes.
 - The log: `~/plain-dharma-posting/log.csv` on this machine (create it with the header `date,window,channel,place,identity,short_id,variant,kind,url,status,note` if missing). **Every action appends a row.** Read the last 30 days before choosing anything.
 

@@ -6,6 +6,7 @@ import { Wash } from "@/components/Wash";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteActions } from "@/components/QuoteActions";
 import { QUOTES, FAKE_QUOTES, getQuote, quoteTopics, topicSlug, type Quote } from "@/content/quotes";
+import { QUOTE_SOURCES, sourceRef } from "@/content/quote-sources";
 import { SITE_NAME, SITE_URL } from "@/lib/og-meta";
 import { breadcrumbJsonLd, graph } from "@/lib/structured-data";
 
@@ -78,7 +79,8 @@ const FAQ: { q: string; a: React.ReactNode }[] = [
         translation of six early Pāli suttas, the oldest record of what the
         Buddha taught. Each quote names the talk it comes from and its
         reference in the Pāli Canon (like SN 56.11), so you can check it
-        against the scholarly translations linked on that talk&rsquo;s page.
+        against the original Pāli on the quote&rsquo;s own page. Where a
+        quote paraphrases or sums up a passage, that page says so.
         Many &ldquo;Buddha quotes&rdquo; that circulate online aren&rsquo;t
         in any sutta; these are.
       </>
@@ -273,6 +275,10 @@ export function QuotesView() {
                       </Link>
                     </blockquote>
                     <p className="mt-2 font-sans text-xs text-ink/60">
+                      <Link href={`/quotes/${q.id}#source`} className="text-ink/60">
+                        {sourceRef(ref, QUOTE_SOURCES[q.id])}
+                      </Link>
+                      {" · "}
                       {q.topics.map((t, j) => (
                         <span key={t}>
                           {j > 0 && " · "}

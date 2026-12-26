@@ -3,6 +3,9 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { getMeta } from "@plain-dharma/content";
 import { publicImageDataUrl } from "@/lib/og-card";
+import { CANONICAL_LINKS } from "@plain-dharma/content/canonical-links";
+import { getSegments } from "@/content/canonical";
+import { QUOTE_SOURCES, sourceRef } from "@/content/quote-sources";
 import type { Quote } from "@/content/quotes";
 
 // The quote graphic: one quote on parchment, in Garamond, with the teaching
@@ -60,12 +63,30 @@ function quoteSize(text: string, shape: "square" | "og") {
 /** Typographer's apostrophes: Garamond's straight ' reads as a prime mark. */
 const curly = (s: string) => s.replace(/(\w)'(\w)/g, "$1’$2").replace(/'/g, "’");
 
+/**
+ * Garamond Libre has the dots of ṁ ṇ ṭ ḍ ḷ ṅ as combining marks but not the
+ * finished letters, which would fall back to a sans font mid-word.
+ */
+const splitDots = (s: string) => s.replace(/[ṁṃṇṭḍḷṅ]/gi, (c) => c.normalize("NFD"));
+
+/** The small print on every graphic: the Pāli, and the sutta it comes from. */
+function smallPrint(quote: Quote) {
+  const source = QUOTE_SOURCES[quote.id];
+  if (!source) throw new Error(`Quote "${quote.id}" needs a source in quote-sources.ts`);
+  const { pali } = getSegments(quote.sutta, source.from, source.to);
+  const { paliReference } = CANONICAL_LINKS[quote.sutta];
+  return {
+    pali: splitDots((source.card ?? pali).replace(/[“”‘’]/g, "").trim()),
+    ref: `${getMeta("en", quote.sutta).pali_name}, ${sourceRef(paliReference, source)}`,
+  };
+}
+
 export async function renderQuoteCard(quote: Quote, shape: "square" | "og") {
   const [fonts, art] = await Promise.all([
     loadFonts(),
     publicImageDataUrl(`/illustrations/${quote.sutta}.png`),
   ]);
-  const meta = getMeta("en", quote.sutta);
+  const { pali, ref } = smallPrint(quote);
   const size = shape === "square" ? QUOTE_SQUARE : QUOTE_OG;
   const fontSize = quoteSize(quote.text, shape);
   const pad = shape === "square" ? 96 : 72;
@@ -144,8 +165,11 @@ export async function renderQuoteCard(quote: Quote, shape: "square" | "og") {
           <div style={{ display: "flex", fontSize: shape === "square" ? 40 : 30, fontWeight: 700, color: ACCENT_STRONG }}>
             — The Buddha
           </div>
-          <div style={{ display: "flex", fontSize: shape === "square" ? 32 : 24, fontStyle: "italic", opacity: 0.78, marginTop: 6 }}>
-            {curly(meta.title)} · {meta.pali_name}
+          <div style={{ display: "flex", fontSize: shape === "square" ? 23 : 18, fontStyle: "italic", lineHeight: 1.3, opacity: 0.8, marginTop: 10 }}>
+            {pali}
+          </div>
+          <div style={{ display: "flex", fontSize: shape === "square" ? 20 : 16, opacity: 0.7, marginTop: 4 }}>
+            {ref}
           </div>
           <div style={{ display: "flex", fontSize: shape === "square" ? 28 : 22, opacity: 0.55, marginTop: 14 }}>
             plaindharma.com · free to share
@@ -194,7 +218,7 @@ export async function renderQuotePhotoCard(
     loadFonts(),
     publicImageDataUrl(`/downloads/quote-photos/${photo}.jpg`),
   ]);
-  const meta = getMeta("en", quote.sutta);
+  const { pali, ref } = smallPrint(quote);
   const size = shape === "square" ? QUOTE_SQUARE : QUOTE_OG;
   const fontSize = Math.round(quoteSize(quote.text, shape) * 0.86);
   const pad = shape === "square" ? 80 : 60;
@@ -261,8 +285,11 @@ export async function renderQuotePhotoCard(
           <div style={{ display: "flex", marginTop: shape === "square" ? 34 : 22, fontSize: shape === "square" ? 38 : 28, fontWeight: 700, color: "#e9a35f" }}>
             — The Buddha
           </div>
-          <div style={{ display: "flex", fontSize: shape === "square" ? 28 : 21, fontStyle: "italic", opacity: 0.85, marginTop: 4 }}>
-            {curly(meta.title)} · {meta.pali_name}
+          <div style={{ display: "flex", fontSize: shape === "square" ? 22 : 17, fontStyle: "italic", lineHeight: 1.3, opacity: 0.88, marginTop: 8 }}>
+            {pali}
+          </div>
+          <div style={{ display: "flex", fontSize: shape === "square" ? 19 : 15, opacity: 0.8, marginTop: 4 }}>
+            {ref}
           </div>
           <div style={{ display: "flex", fontSize: shape === "square" ? 25 : 19, opacity: 0.65, marginTop: 12 }}>
             plaindharma.com · free to share

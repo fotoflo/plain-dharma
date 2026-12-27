@@ -5,6 +5,7 @@
  * link, a kicker, and an h1 — then your content.
  */
 
+import type { Href } from "expo-router";
 import { ScrollView, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
@@ -17,12 +18,15 @@ export function SubScreen({
   kicker,
   title,
   back,
+  backTo,
   children,
 }: {
   kicker: string;
   title: string;
   /** Back link text, for screens that weren't reached from the More tab. */
   back?: string;
+  /** Where back goes when there is no screen to pop to. */
+  backTo?: Href;
   children: React.ReactNode;
 }) {
   const { palette } = useTheme();
@@ -41,7 +45,7 @@ export function SubScreen({
         keyboardShouldPersistTaps="handled"
         automaticallyAdjustKeyboardInsets
       >
-        <BackLink label={back} />
+        <BackLink label={back} to={backTo} />
 
         <Text style={[styles.kicker, { color: palette.link }]}>{kicker.toUpperCase()}</Text>
         <Text style={[styles.h1, { color: palette.ink, fontFamily: FONTS.serifBold }]}>{title}</Text>

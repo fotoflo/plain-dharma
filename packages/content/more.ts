@@ -1,10 +1,12 @@
-// "More suttas": translations published on the website alongside the core six.
+// "More suttas": translations published on the website and in the app alongside
+// the core six.
 //
-// Kept out of SUTTAS on purpose. That tuple also drives the book, audiobook,
-// mobile app and ZH edition, and every entry there needs an illustration,
-// narration and a Chinese text. An entry here needs only an English MDX file
+// Kept out of SUTTAS on purpose. That tuple also drives the book, audiobook and
+// ZH edition, and every entry there needs an illustration, narration and a
+// Chinese text. An entry here needs only an English MDX file
 // (more/en/<slug>.mdx) and the Pāli root (more/pali/<slug>.json, SuttaCentral's
-// bilara format), plus a loader line in src/content/more.ts.
+// bilara format), plus a line in each loader: more-pali.ts, src/content/more.ts
+// (web) and apps/mobile/src/content/markdown.ts (app).
 
 import type { SuttaSlug } from "./index";
 

@@ -116,6 +116,13 @@ the package, drop the MDX into `packages/content/{locale}/`, then register it in
 both web `LOADERS` (`src/content/index.ts`) and mobile `RAW` (`markdown.ts`).
 The web `LOADERS` record is exhaustive — TS errors if a slug is missing.
 
+**The "More suttas" have their own registry** — `more.ts`, not `SUTTAS`. They
+have English text and Pāli only. A new one needs its MDX (`more/en/`), Pāli JSON
+(`more/pali/`), an entry in `more.ts` with its path step or group, and a line in
+three loaders: `more-pali.ts` (Pāli, web and app), `src/content/more.ts` (web
+text) and `apps/mobile/src/content/markdown.ts` (app text). All three are
+exhaustive records, so TS errors if one is missing.
+
 **`getAvailableLocales(slug)`** is derived from `SUTTA_DISPLAY` (the per-locale
 content map), not from a bundler-specific loader map — keeping it
 platform-agnostic and O(1).

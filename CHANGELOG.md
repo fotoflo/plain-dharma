@@ -7,6 +7,7 @@ Weft writes this file as cards ship; a version bump moves Unreleased under the n
 
 ### Added
 
+- **Eight more talks in the app.** More suttas, under the six on the home screen, lists the Eightfold Path step by step with a talk for each, plus Kassapa the Naked Ascetic and Eight Excuses to Lie Down. You can highlight, take notes and share as in the other talks, and the original Pāli is at the end of each. English only, with no audio yet. `apps/mobile/src/app/more-suttas.tsx`, `apps/mobile/src/content/talk.ts`, `packages/content/more-pali.ts`
 - **The Eightfold Path has its own page, plaindharma.com/path.** It lists the eight steps in order with a talk for each, and the talks now live at addresses like /path/right-view/kaccana. The old /more-suttas links redirect. More Suttas keeps the talks that are not a step, in groups. `packages/content/more.ts`, `src/app/path/`, `src/views/PathView.tsx`
 - **How to Stop Bad Thoughts (MN 20) joins the Eightfold Path** as a second talk for living with intention: five things to try when a bad thought won't leave. `packages/content/more/en/stop-bad-thoughts.mdx`
 - **Eight Excuses to Lie Down (AN 8.80) joins More Suttas:** eight excuses for being lazy, and the same eight as reasons to practice. `packages/content/more/en/eight-excuses.mdx`

@@ -29,9 +29,9 @@ import { useCallback, useMemo, useRef, useState } from "react";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import * as Clipboard from "expo-clipboard";
 
-import { getMeta } from "@plain-dharma/content";
-import type { Locale, SuttaSlug } from "@plain-dharma/content";
+import type { Locale } from "@plain-dharma/content";
 import { legacySectionId, type ContentSection } from "@/content/markdown";
+import { getTalkHeader, isTalkSlug } from "@/content/talk";
 import type { InlineHighlight, SelectionRect } from "@/components/MarkdownRenderer";
 import { useZhConvert } from "@/i18n/LocaleContext";
 import { useMarginalia } from "./AuthContext";
@@ -86,9 +86,9 @@ export function useSuttaMarginalia(slug: string, locale: Locale) {
   const toastTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
 
   const title = useMemo(() => {
-    if (!slug) return "Plain Dharma";
-    const meta = getMeta(locale, slug as SuttaSlug);
-    return meta?.title ? `${meta.title} · Plain Dharma` : "Plain Dharma";
+    return isTalkSlug(slug)
+      ? `${getTalkHeader(locale, slug).title} · Plain Dharma`
+      : "Plain Dharma";
   }, [slug, locale]);
 
   const marksForSlug = useMemo(() => marks.filter((m) => m.slug === slug), [marks, slug]);

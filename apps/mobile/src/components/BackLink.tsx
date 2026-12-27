@@ -4,21 +4,21 @@
  * current screen slides off to the right — instead of `<Link href="/more">`,
  * which is a forward *navigate* into the nested tab route and animates as a push
  * (slide in from the right, i.e. the wrong direction). Falls back to replacing
- * with `/more` when there's nothing to pop to (e.g. a cold deep link).
+ * with `/more` (or `to`) when there's nothing to pop to (e.g. a cold deep link).
  */
 
-import { useRouter } from "expo-router";
+import { useRouter, type Href } from "expo-router";
 import { StyleSheet, Text } from "react-native";
 
 import { useTheme } from "@/theme/ThemeContext";
 import { FONTS } from "@/theme/tokens";
 
-export function BackLink({ label = "← More" }: { label?: string }) {
+export function BackLink({ label = "← More", to = "/more" }: { label?: string; to?: Href }) {
   const router = useRouter();
   const { palette } = useTheme();
   return (
     <Text
-      onPress={() => (router.canGoBack() ? router.back() : router.replace("/more"))}
+      onPress={() => (router.canGoBack() ? router.back() : router.replace(to))}
       accessibilityRole="button"
       style={[styles.back, { color: palette.link, fontFamily: FONTS.serif }]}
     >

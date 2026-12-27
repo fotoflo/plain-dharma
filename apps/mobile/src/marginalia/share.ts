@@ -11,6 +11,7 @@
  * (scroll-to + flash) resolves the mark.
  */
 
+import { talkWebPath } from "@/content/talk";
 import { SITE_ORIGIN } from "@/lib/site";
 import { encodeSelector, type AnnotationSelector } from "./textAnchor";
 
@@ -28,7 +29,7 @@ export function buildSharePayload(
   selector: AnnotationSelector,
   title: string,
 ): SharePayload {
-  const url = `${SITE_ORIGIN}/${slug}?h=${encodeSelector(selector)}`;
+  const url = `${SITE_ORIGIN}${talkWebPath(slug)}?h=${encodeSelector(selector)}`;
   const quote = selector.quote;
   return {
     url,

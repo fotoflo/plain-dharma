@@ -80,6 +80,17 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
   return <LocaleContext.Provider value={value}>{children}</LocaleContext.Provider>;
 }
 
+/**
+ * Reads everything inside as English, whatever the app language: the right
+ * font, no script conversion, and notes saved as "en". For talks that have no
+ * Chinese text.
+ */
+export function EnglishOnly({ children }: { children: ReactNode }) {
+  const app = useLocale();
+  const value = useMemo<LocaleContextValue>(() => ({ ...app, locale: "en" }), [app]);
+  return <LocaleContext.Provider value={value}>{children}</LocaleContext.Provider>;
+}
+
 export function useLocale(): LocaleContextValue {
   const ctx = useContext(LocaleContext);
   if (!ctx) throw new Error("useLocale must be used within a LocaleProvider");

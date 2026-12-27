@@ -1,5 +1,8 @@
 import type { Locale, SuttaSlug } from "@plain-dharma/content";
+import { isMoreSuttaSlug, type MoreSuttaSlug } from "@plain-dharma/content/more";
 import { sectionIdFromHeading } from "@plain-dharma/content/narration";
+
+import type { TalkSlug } from "./talk";
 
 // Raw Markdown bodies, inlined as strings at build time by
 // babel-plugin-inline-import (see babel.config.js). The shared `.mdx` files are
@@ -20,6 +23,14 @@ import zhFireSermon from "../../../../packages/content/zh/fire-sermon.mdx";
 import zhLovingKindness from "../../../../packages/content/zh/loving-kindness.mdx";
 import zhMindfulness from "../../../../packages/content/zh/mindfulness.mdx";
 import zhHowToDecide from "../../../../packages/content/zh/how-to-decide.mdx";
+import moreKaccana from "../../../../packages/content/more/en/kaccana.mdx";
+import moreTwoKindsOfThought from "../../../../packages/content/more/en/two-kinds-of-thought.mdx";
+import moreStopBadThoughts from "../../../../packages/content/more/en/stop-bad-thoughts.mdx";
+import morePrinceAbhaya from "../../../../packages/content/more/en/prince-abhaya.mdx";
+import moreAdviceToRahula from "../../../../packages/content/more/en/advice-to-rahula.mdx";
+import moreTrades from "../../../../packages/content/more/en/trades.mdx";
+import moreNakedKassapa from "../../../../packages/content/more/en/naked-kassapa.mdx";
+import moreEightExcuses from "../../../../packages/content/more/en/eight-excuses.mdx";
 
 const RAW: Record<Locale, Record<SuttaSlug, string>> = {
   en: {
@@ -40,6 +51,18 @@ const RAW: Record<Locale, Record<SuttaSlug, string>> = {
   },
 };
 
+// The "More suttas" are English only: the same text whatever the app language.
+const MORE: Record<MoreSuttaSlug, string> = {
+  kaccana: moreKaccana,
+  "two-kinds-of-thought": moreTwoKindsOfThought,
+  "stop-bad-thoughts": moreStopBadThoughts,
+  "prince-abhaya": morePrinceAbhaya,
+  "advice-to-rahula": moreAdviceToRahula,
+  trades: moreTrades,
+  "naked-kassapa": moreNakedKassapa,
+  "eight-excuses": moreEightExcuses,
+};
+
 /** Strip a leading YAML frontmatter block (`--- ... ---`) if present. */
 export function stripFrontmatter(src: string): string {
   const text = src.charCodeAt(0) === 0xfeff ? src.slice(1) : src;
@@ -58,8 +81,9 @@ export function stripPauseMarkers(src: string): string {
 }
 
 /** The plain-Markdown body of a sutta for the given locale, frontmatter removed. */
-export function getSuttaMarkdown(locale: Locale, slug: SuttaSlug): string {
-  return stripPauseMarkers(stripFrontmatter(RAW[locale][slug]));
+export function getSuttaMarkdown(locale: Locale, slug: TalkSlug): string {
+  const raw = isMoreSuttaSlug(slug) ? MORE[slug] : RAW[locale][slug];
+  return stripPauseMarkers(stripFrontmatter(raw));
 }
 
 /**

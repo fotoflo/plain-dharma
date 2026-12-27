@@ -25,7 +25,10 @@ export function FloatingControls({
   // open it and it survives the bounce back to Read); the reading panel is local.
   const { audioOpen, setAudioOpen } = useAudioPanel();
   const [readingOpen, setReadingOpen] = useState(false);
-  const open = audioOpen ? "audio" : readingOpen ? "reading" : null;
+  // Talks without audio pass no slug: no Listen button, and an audio panel left
+  // open on another screen doesn't count here.
+  const hasAudio = combined || slug != null;
+  const open = audioOpen && hasAudio ? "audio" : readingOpen ? "reading" : null;
 
   const closeAll = () => {
     setAudioOpen(false);
@@ -53,13 +56,15 @@ export function FloatingControls({
         open={open === "reading"}
         onToggle={toggleReading}
       />
-      <FloatingAudioPlayer
-        locale={locale}
-        slug={slug}
-        combined={combined}
-        open={open === "audio"}
-        onToggle={toggleAudio}
-      />
+      {hasAudio ? (
+        <FloatingAudioPlayer
+          locale={locale}
+          slug={slug}
+          combined={combined}
+          open={open === "audio"}
+          onToggle={toggleAudio}
+        />
+      ) : null}
     </>
   );
 }

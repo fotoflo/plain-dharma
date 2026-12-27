@@ -8,9 +8,11 @@ import { breadcrumbJsonLd, graph } from "@/lib/structured-data";
 import { Wash } from "@/components/Wash";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteActions } from "@/components/QuoteActions";
+import { QuoteSource } from "@/components/QuoteSource";
 import { QUOTES, getQuote } from "@/content/quotes";
 import { shortVideoUrl, quoteRef, quotationJsonLd } from "@/views/QuotesView";
 import { topicSlug } from "@/content/quotes";
+import { QUOTE_SOURCES, sourceRef } from "@/content/quote-sources";
 
 export const dynamicParams = false;
 
@@ -28,7 +30,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const meta = getMeta("en", quote.sutta);
   const short = quote.text.length > 60 ? quote.text.slice(0, 57).trimEnd() + "…" : quote.text;
   const title = `Buddha Quote on ${cap(quote.topics[0])}: “${short}”`;
-  const description = `“${quote.text}” — the Buddha, ${meta.title} (${meta.pali_name}, ${quoteRef(quote)}). A real Buddha quote in plain English, with a free image to share.`;
+  const source = QUOTE_SOURCES[quote.id];
+  const kind = source.fit === "translation" ? "A real Buddha quote" : "The Buddha's teaching";
+  const description = `“${quote.text}” — the Buddha, ${meta.title} (${meta.pali_name}, ${sourceRef(quoteRef(quote), source)}). ${kind} in plain English, with the original Pāli and a free image to share.`;
   const url = `/quotes/${quote.id}`;
   return {
     title,
@@ -134,6 +138,8 @@ export default async function QuotePage({ params }: Props) {
           />
         )}
       </div>
+
+      <QuoteSource quote={quote} />
 
       <p className="relative mt-10 font-serif text-base leading-relaxed text-ink/75">
         This line is from <Link href={`/${quote.sutta}`}>{meta.title}</Link>{" "}

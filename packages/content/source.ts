@@ -203,7 +203,7 @@ const EN_ALIGNMENT: Alignment = {
     {
       from: "sn56.11:5.1",
       to: "sn56.11:5.3",
-      en: "For each of these four truths, my understanding deepened in three steps. Take suffering: first I saw clearly, this is suffering; then I understood, this is something to be fully grasped; then I knew, I have fully grasped it.",
+      en: "For each of these four truths, my understanding deepened in three steps. Take suffering: first I saw clearly, this is suffering; then I realized, this is something to be fully understood; then I knew, I have fully understood it.",
     },
     {
       from: "sn56.11:6.1",

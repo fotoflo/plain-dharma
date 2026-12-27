@@ -104,3 +104,18 @@ export function getCanonical(slug: SuttaSlug): Canonical {
     paragraphs,
   };
 }
+
+/** The Pāli and Sujato's English for a run of segments ("2.1" to "2.3"), inclusive. */
+export function getSegments(slug: SuttaSlug, from: string, to: string) {
+  const doc = DOCS[slug];
+  const start = doc.order.indexOf(`${doc.uid}:${from}`);
+  const end = doc.order.indexOf(`${doc.uid}:${to}`);
+  if (start < 0 || end < start) {
+    throw new Error(`No segments ${doc.uid}:${from}–${to} in canonical/${slug}.json`);
+  }
+  const ids = doc.order.slice(start, end + 1);
+  // <j> marks a line break in SuttaCentral's verse; <em> is dropped here.
+  const join = (text: Record<string, string>) =>
+    ids.map((id) => (text[id] ?? "").replace(/<[^>]+>/g, "").trim()).filter(Boolean).join(" ");
+  return { uid: doc.uid, pali: join(doc.pali), en: join(doc.translation) };
+}

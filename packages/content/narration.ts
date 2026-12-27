@@ -40,7 +40,7 @@ export function sectionIdFromHeading(heading: string): string {
 }
 
 export type NarrationParagraph = {
-  /** "<section id>/<n>", n counting from 0 within the section. */
+  /** "<section id>/<n>", n counting from 0 within the section; the traditional name is "title/name". */
   id: string;
   text: string;
   /** Fingerprint of `text`: a take made from older wording no longer counts. */
@@ -94,9 +94,12 @@ export function buildNarrationScript(
   markdown: string,
 ): NarrationSection[] {
   const meta = getMeta(locale, slug);
-  const out: NarrationSection[] = [
-    section("title", [{ text: meta.title, heading: true }, { text: meta.subtitle }]),
-  ];
+  const title = section("title", [{ text: meta.title, heading: true }, { text: meta.subtitle }]);
+  // The traditional name, as the pages show it. It was added after people had
+  // begun recording, so it has an id of its own and the subtitle keeps title/1.
+  const name = meta.kicker_override ?? meta.pali_name;
+  title.paragraphs.splice(1, 0, { id: "title/name", text: name, hash: textHash(name) });
+  const out: NarrationSection[] = [title];
   if (slug === "first-talk") out.push(section("preface", blocksOf(PREFACE[locale])));
   const [opening, ...rest] = markdown.split(/^## /m);
   if (opening.trim()) out.push(section("opening", blocksOf(opening)));
@@ -160,10 +163,18 @@ export function addRecording(
   file: RecordedFile,
   marks: Mark[],
 ): NarrationProject {
+  // Going back while recording reads a paragraph twice in one file, so the
+  // second reading needs an id of its own. The last one read is chosen.
+  const readings = new Map<string, number>();
+  const idFor = (paragraphId: string) => {
+    const n = (readings.get(paragraphId) ?? 0) + 1;
+    readings.set(paragraphId, n);
+    return `${file.name}#${paragraphId}${n > 1 ? `#${n}` : ""}`;
+  };
   const takes = marks
     .filter((m) => m.endMs - m.startMs >= MIN_TAKE_MS)
     .map((m) => ({
-      id: `${file.name}#${m.paragraph.id}`,
+      id: idFor(m.paragraph.id),
       paragraphId: m.paragraph.id,
       hash: m.paragraph.hash,
       file: file.name,
@@ -217,6 +228,21 @@ export function progress(project: NarrationProject, script: NarrationSection[]) 
     /** Index of the first paragraph still to read, or -1 when finished. */
     next,
   };
+}
+
+/**
+ * What "Carry on reading" goes through: every paragraph up to the first gap,
+ * so the narrator can go back into them, then whatever is still unread.
+ * `from` is where recording starts.
+ */
+export function readingOrder<T extends { paragraph: NarrationParagraph }>(
+  project: NarrationProject,
+  lines: T[],
+): { lines: T[]; from: number } {
+  const gap = lines.findIndex((l) => !chosenTake(project, l.paragraph));
+  if (gap < 0) return { lines, from: 0 };
+  const unread = lines.slice(gap).filter((l) => !chosenTake(project, l.paragraph));
+  return { lines: [...lines.slice(0, gap), ...unread], from: gap };
 }
 
 /** What gets sent: the chosen takes in reading order, and only their files. */

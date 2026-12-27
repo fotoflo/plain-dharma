@@ -1,13 +1,13 @@
 # Reader narration
 
-*Last updated: 25 Dec 2026*
+*Last updated: 27 Dec 2026*
 
 Readers record a talk in the app and send it to Alex. Why, and what comes next: [the plan](../plans/narrators.md).
 
 ## Flow
 
 1. Listen → **Narrate this talk** → `apps/mobile/src/app/narrate/[slug].tsx`. Only talks in `NARRATABLE` (`packages/content/narration.ts`) show the button.
-2. Recording: one file per section, with a time mark at each paragraph.
+2. Recording: a new file at every section break, with a time mark at each paragraph. **Go back** drops the unfinished paragraph and reads the one before it again, carrying on from there. The earlier reading stays as an older take, and the newest is chosen.
 3. Send: `narration-submit` checks the details and returns upload links, the phone uploads, `narration-complete` confirms every file and emails Alex and the narrator.
 4. Status is then `sent` in `public.narrations`. Nothing in the app plays it. Publishing an approved reading is not built yet.
 
@@ -32,7 +32,9 @@ Readers record a talk in the app and send it to Alex. Why, and what comes next: 
 4. **Changing a talk's text retires the takes of the paragraphs that changed.** Each take stores a hash of the words that were on screen.
 5. **Changing the release wording means a new `RELEASE_VERSION`**, added to `RELEASES` in `rules.ts` and deployed before the app that sends it.
 6. **Any edit after sending starts a new submission.**
-7. The sound check limits in `SoundCheck.tsx` are guesses. Tune them against real recordings.
+7. **One file can hold two readings of a paragraph**, after going back. Take ids stay unique because `addRecording` numbers the repeats; never build one from file and paragraph alone.
+8. **Paragraph ids are saved on people's phones.** Adding a line to the middle of a section shifts the ids after it and drops their takes. Give it a named id instead, as `title/name` (the traditional name) does.
+9. The sound check limits in `SoundCheck.tsx` are guesses. Tune them against real recordings.
 
 ## Deploy (once, before a build that can send)
 
@@ -78,4 +80,5 @@ None of this could be checked in the workspace that built it: it needs an iPhone
 6. Call the phone mid-paragraph. Recording should stop and keep the finished paragraphs.
 7. Lock the phone mid-paragraph. The same.
 8. Read past a section heading. Listen for clipped words at the start of the next section.
-9. Send a complete reading. Check both emails and the links.
+9. Read two paragraphs, press **Go back** twice, and read on. Do the same just after a section heading, and just after Stop and Carry on reading. The list should show two takes, with the newest chosen.
+10. Send a complete reading. Check both emails and the links.

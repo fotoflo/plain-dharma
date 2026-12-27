@@ -1,11 +1,15 @@
 /**
- * Continuous recording, one file per section.
+ * Continuous recording, with a new file at every section break.
  *
  * The narrator reads and taps; `next()` only writes down the time, so the mic
  * never stops inside a section. At a section break the file is closed and a new
  * one opened, which is where a reader pauses anyway. Short files also mean a
  * crash can cost one section at most, because an .m4a that was never closed
  * can't be opened.
+ *
+ * `back()` works the same way: inside a section it only writes down the time,
+ * and going back over a section break opens another file for that section. A
+ * reading that was already finished is kept as an older take.
  *
  * iPhone records Apple Lossless; Android records 256 kbit/s AAC, the best that
  * expo-audio offers there.
@@ -139,14 +143,14 @@ export function useNarrationRecorder({
     setPhase("recording");
   };
 
-  /** Count down from three, then record these lines in order. */
-  const start = async (todo: Line[]) => {
+  /** Count down from three, then record these lines in order, from `from` on. */
+  const start = async (todo: Line[], from = 0) => {
     if (phaseRef.current !== "idle" || todo.length === 0) return;
     const mine = ++run.current;
     lines.current = todo;
-    at.current = 0;
+    at.current = from;
     marks.current = [];
-    setIndex(0);
+    setIndex(from);
     setCount(3);
     setPhase("countdown");
     try {
@@ -169,18 +173,12 @@ export function useNarrationRecorder({
     }
   };
 
-  /** This paragraph is read. Carry on with the next, or finish. */
-  const next = async () => {
-    if (phaseRef.current !== "recording") return;
-    const now = nowMs(recorder);
-    const line = lines.current[at.current];
-    marks.current.push({ paragraph: line.paragraph, startMs: startMs.current, endMs: now });
-    const following = lines.current[at.current + 1];
-    if (!following) return end(false);
-    if (following.sectionId === line.sectionId) {
+  /** Go to another line, still rolling; over a section break, in a new file. */
+  const moveTo = async (target: number, now: number) => {
+    if (lines.current[target].sectionId === lines.current[at.current].sectionId) {
       startMs.current = now;
-      at.current += 1;
-      setIndex(at.current);
+      at.current = target;
+      setIndex(target);
       return;
     }
     const mine = run.current;
@@ -190,14 +188,30 @@ export function useNarrationRecorder({
       if (run.current !== mine) return;
       await recorder.prepareToRecordAsync(RECORDING_OPTIONS);
       if (run.current !== mine) return;
-      at.current += 1;
-      setIndex(at.current);
+      at.current = target;
+      setIndex(target);
       roll();
     } catch {
       await endRecordingSession().catch(() => {});
       setPhase("idle");
       cb.current.onDone(true);
     }
+  };
+
+  /** This paragraph is read. Carry on with the next, or finish. */
+  const next = async () => {
+    if (phaseRef.current !== "recording") return;
+    const now = nowMs(recorder);
+    const { paragraph } = lines.current[at.current];
+    marks.current.push({ paragraph, startMs: startMs.current, endMs: now });
+    if (at.current + 1 >= lines.current.length) return end(false);
+    return moveTo(at.current + 1, now);
+  };
+
+  /** Read the paragraph before this one again, and carry on from there. */
+  const back = async () => {
+    if (phaseRef.current !== "recording" || at.current === 0) return;
+    return moveTo(at.current - 1, nowMs(recorder));
   };
 
   /** Stumbled: this paragraph starts again from here, still rolling. */
@@ -244,5 +258,5 @@ export function useNarrationRecorder({
     [],
   );
 
-  return { recorder, phase, count, index, level, start, next, again, stop };
+  return { recorder, phase, count, index, level, start, next, back, again, stop };
 }

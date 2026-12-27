@@ -20,6 +20,10 @@ export type Palette = {
   link: string;
   /** Warm hairline dividers / hr (--color-border-warm). */
   divider: string;
+  /** Bottom sheets, the player bar and cards. */
+  sheet: string;
+  /** Hairlines on a sheet. */
+  sheetLine: string;
 };
 
 export const PALETTE: Record<ThemeName, Palette> = {
@@ -31,6 +35,8 @@ export const PALETTE: Record<ThemeName, Palette> = {
     onAccent: "#ffffff",
     link: "#8b3a0f",
     divider: "#e0d4b8",
+    sheet: "#fbf7ec",
+    sheetLine: "#e0d4b8",
   },
   dark: {
     bg: "#101a30",
@@ -40,6 +46,8 @@ export const PALETTE: Record<ThemeName, Palette> = {
     onAccent: "#ffffff",
     link: "#e0a05a",
     divider: "#283450",
+    sheet: "#18233d",
+    sheetLine: "#33415f",
   },
 };
 

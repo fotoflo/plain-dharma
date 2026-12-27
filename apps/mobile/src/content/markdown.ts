@@ -101,6 +101,12 @@ export function legacySectionId(sectionMarkdown: string): string | null {
     .replace(/-+/g, "-");
 }
 
+/** The heading of one section, or null for the opening, which has none. */
+export function sectionTitle(locale: Locale, slug: TalkSlug, id: string): string | null {
+  const section = splitSections(getSuttaMarkdown(locale, slug)).find((s) => s.id === id);
+  return (section && /^##\s+(.+?)\s*$/m.exec(section.markdown)?.[1]) ?? null;
+}
+
 export type ContentSection = { id: string; markdown: string };
 
 /**

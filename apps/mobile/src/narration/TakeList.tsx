@@ -42,7 +42,7 @@ export function TakeList({
   const [open, setOpen] = useState<string | null>(null);
 
   return (
-    <View style={{ marginTop: 24 }}>
+    <View>
       {script.map((sec) =>
         sec.paragraphs.map((p) => {
           const chosen = chosenTake(project, p);
@@ -56,20 +56,18 @@ export function TakeList({
                 accessibilityLabel={`${toDisplay(p.text)}. ${chosen ? "" : s.notRead}`}
                 style={styles.head}
               >
-                <Ionicons
-                  name={chosen ? "checkmark-circle" : "ellipse-outline"}
-                  size={20}
-                  color={palette.accent}
-                />
+                <View style={styles.mark}>
+                  {chosen ? <Ionicons name="checkmark" size={20} color={palette.link} /> : null}
+                </View>
                 <Text
                   numberOfLines={isOpen ? undefined : 2}
                   style={{
                     flex: 1,
                     color: palette.ink,
-                    opacity: chosen ? 1 : 0.65,
+                    opacity: chosen ? 1 : 0.72,
                     fontFamily: p.heading ? FONTS.serifBold : FONTS.serif,
-                    fontSize: 16,
-                    lineHeight: 24,
+                    fontSize: 18,
+                    lineHeight: 25,
                   }}
                 >
                   {toDisplay(p.text)}
@@ -116,9 +114,10 @@ export function TakeList({
 }
 
 const styles = StyleSheet.create({
-  row: { borderBottomWidth: 1 },
-  head: { flexDirection: "row", gap: 12, paddingVertical: 14, alignItems: "flex-start", minHeight: 48 },
-  takes: { gap: 10, paddingLeft: 32, paddingBottom: 16 },
+  row: { borderBottomWidth: StyleSheet.hairlineWidth },
+  head: { flexDirection: "row", gap: 14, paddingVertical: 14, alignItems: "flex-start", minHeight: 48 },
+  mark: { width: 22, paddingTop: 2 },
+  takes: { gap: 10, paddingLeft: 36, paddingBottom: 16 },
   take: {
     flexDirection: "row",
     alignItems: "center",

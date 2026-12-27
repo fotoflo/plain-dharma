@@ -75,7 +75,7 @@ The reader (`[slug].tsx`) opens any `TalkSlug` (`src/content/talk.ts`): the six
 core talks or a "More sutta". The extra ones have no Chinese, audio, illustration
 or source alignment, so on those pages:
 
-- There is no Listen button, and the page doesn't follow audio from another talk.
+- There is no Listen or Narrate row, and the page doesn't follow audio from another talk.
 - `<EnglishOnly>` makes everything inside read as English when the app is in
   Chinese: the right font, no script conversion, and notes saved as `en`.
 - Tapping a paragraph shows nothing; `MoreSuttaFooter` has the whole Pāli text,
@@ -85,7 +85,35 @@ or source alignment, so on those pages:
   doesn't jump to the shared passage there: its margin notes only cover the six.
 
 `SUTTAS` still drives audio, downloads, `/read` and narration, so those are
-unchanged. `/more-suttas` lists the talks (English copy, as on the website).
+unchanged. Home lists the extra talks under the six (English copy, as on the website).
+
+## Screens
+
+- **One "•••" menu per page** (`components/TalkMenu.tsx`): Listen, Share this talk,
+  My notes, Narrate this talk, then the text settings (`TextSettings.tsx`). Nothing
+  floats over the text.
+- **Sheets** (`components/Sheet.tsx`): every menu and the player use `Sheet` +
+  `useSheet()`. iOS can't present a second modal while the first is closing, so
+  anything that opens the share sheet, an alert or another sheet goes through
+  `sheet.closeThen(...)`.
+- **Carry on** (`lib/place.ts`): the last section read or heard, one for the whole
+  app. The reader saves it on scroll and the audio saves it on every new section.
+  Home links to `/<slug>?at=<section>`. Hearing all six clears it.
+
+### AI preview (hidden)
+
+`src/ai-preview/` has the screens for sutta search, AI drafts beside the Pāli,
+funding a human review, and Ask about this talk. They use sample data: nothing goes
+to Claude and no money moves. `flag.ts` needs both a dev build and
+`EXPO_PUBLIC_AI_PREVIEW=1`, so no store, TestFlight or OTA build can show them:
+
+```bash
+cd apps/mobile && EXPO_PUBLIC_AI_PREVIEW=1 npx expo start --dev-client --clear
+```
+
+With it on, the Read tab is the search. Without it, it is all six talks on one page.
+Real drafts come from `feat/draft-suttas`. Apple requires in-app purchase for
+tips (App Review 3.1.1), so check that before connecting payments on iOS.
 
 ## Theme + reading prefs
 
@@ -100,7 +128,7 @@ unchanged. `/more-suttas` lists the talks (English copy, as on the website).
   `pd-reading-*` keys.
 - Fonts loaded in `app/_layout.tsx` via `expo-font`: Garamond Libre OTFs (reused
   from the web) + Atkinson Hyperlegible (`@expo-google-fonts`, accessible toggle).
-- `FloatingReadingControls` — the "Aa" popover (size / contrast / font / theme).
+- `TextSettings` — size / contrast / font / theme (and 简/繁 in Chinese), in the "•••" menu.
 
 ## Internationalization: locale + script
 
@@ -132,13 +160,16 @@ perms).
 | `manifest.ts` | Manifest types + fetching; `bundledSuttaSections` (app-built snapshot, synchronous); `fetchManifestFromCdn` (live CDN copy, timestamped to bust edge cache); `manifestToSections` derives slow/fast URLs |
 | `service.ts` | Playback service — OS remote controls (lock screen, headphones) |
 | `setup.ts` | Idempotent `setupPlayer` + capabilities |
-| `AudioProvider.tsx` | Queue state; `load(locale, slug)` and `loadCombined(locale)` (stitched /read queue); fraction-preserving slow↔fast pace switch; **queue rebuild on source URL change** (triggers when online→offline, e.g., after download) |
+| `AudioProvider.tsx` | Queue state for the one playlist of all six talks; `playFrom(locale, slug, section?)` loads it if needed and starts there; `current` is what is playing, null once all six are done; fraction-preserving slow↔fast pace switch; **queue rebuild on source URL change** (triggers when online→offline, e.g., after download) |
 | `downloads.ts` | **Stale-while-revalidate (SWR):** `resolveSuttaSections` returns bundled/local manifest instantly; if online, background-fetches fresh CDN copy and hands it to `onRevalidated` callback (if provided). Offline or flaky network keeps the stale copy. Offline: per-language bulk download to `Paths.document`; `isLocaleDownloaded()` checks disk (manifest.json exists for each sutta), not AsyncStorage |
 | `DownloadsProvider.tsx` | Offline download state + progress |
 | `recording-session.ts` | Hands the iOS audio session to the recorder and back. Anything that opens the mic must go through it. See [narration.md](./narration.md) |
 
-`AudioPanel` (TOC + transport + tap-to-seek + pace) and `FloatingAudioPlayer`
-(the "Listen" pill, with `DownloadControl` in-player download button, `combined` prop for /read) are the UI.
+The UI is in `components/player/`. `PlayerProvider` renders one sheet for the whole
+app with three views: the player, the contents (the open talk expands itself; also
+has the offline download) and the end screen, which opens when the queue runs out.
+`PlayerBar` is the strip at the foot of a talk and above the tabs. `useProgress` is
+read only in the player's scrubber, so screens don't re-render while audio plays.
 
 **Lock-screen artwork:** `toTracks()` in `AudioProvider.tsx` attaches the bundled app icon (`assets/images/icon.png`) as lock-screen / Now Playing artwork on every track. The icon is resolved to a URI string via `Image.resolveAssetSource()` to render offline — a local `require()` (not a remote URL) ensures downloaded audio shows artwork without a network round-trip.
 

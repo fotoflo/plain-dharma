@@ -39,6 +39,8 @@ interface SelectableSectionProps {
   /** Tap on a paragraph (its plain text) — the source-peek sheet. Must be
       referentially stable, like the other callbacks (see memo note below). */
   onPressParagraph?: (text: string) => void;
+  /** The narration is on this section. */
+  reading?: boolean;
 }
 
 /**
@@ -57,6 +59,7 @@ function SelectableSectionImpl({
   onSelect,
   onSelectionCleared,
   onPressParagraph,
+  reading,
 }: SelectableSectionProps) {
   return (
     <SelectableSectionText
@@ -66,6 +69,7 @@ function SelectableSectionImpl({
       onSelectQuote={(quote, rect) => onSelect({ sectionId: section.id, quote, rect })}
       onSelectionCleared={onSelectionCleared}
       onPressParagraph={onPressParagraph}
+      reading={reading}
     />
   );
 }
@@ -89,5 +93,6 @@ export const SelectableSection = memo(
     prev.onSelect === next.onSelect &&
     prev.onSelectionCleared === next.onSelectionCleared &&
     prev.onPressParagraph === next.onPressParagraph &&
+    prev.reading === next.reading &&
     sameHighlights(prev.highlights, next.highlights),
 );

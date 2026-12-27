@@ -6,7 +6,7 @@ Readers record a talk in the app and send it to Alex. Why, and what comes next: 
 
 ## Flow
 
-1. Listen → **Narrate this talk** → `apps/mobile/src/app/narrate/[slug].tsx`. Only talks in `NARRATABLE` (`packages/content/narration.ts`) show the button.
+1. ••• → **Narrate this talk** → `apps/mobile/src/app/narrate/[slug].tsx`. Only talks in `NARRATABLE` (`packages/content/narration.ts`) show the row.
 2. Recording: a new file at every section break, with a time mark at each paragraph. **Go back** drops the unfinished paragraph and reads the one before it again, carrying on from there. The earlier reading stays as an older take, and the newest is chosen.
 3. Send: `narration-submit` checks the details and returns upload links, the phone uploads, `narration-complete` confirms every file and emails Alex and the narrator.
 4. Status is then `sent` in `public.narrations`. Nothing in the app plays it. Publishing an approved reading is not built yet.

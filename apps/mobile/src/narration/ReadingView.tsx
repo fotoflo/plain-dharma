@@ -2,7 +2,8 @@
  * The page a narrator reads from. The lit paragraph is the one being recorded;
  * a tap anywhere moves on. The light goes out while the app is not recording
  * (the countdown, and the moment between sections), so a lit paragraph always
- * means the mic is on.
+ * means the mic is on. The bar beside a paragraph never goes out: it shows
+ * which one is next to read before the mic opens.
  */
 
 import { useEffect, useRef } from "react";
@@ -25,6 +26,7 @@ export function ReadingView({
   count,
   level,
   onNext,
+  onBack,
   onAgain,
   onStop,
 }: {
@@ -34,6 +36,7 @@ export function ReadingView({
   count: number;
   level: number;
   onNext: () => void;
+  onBack: () => void;
   onAgain: () => void;
   onStop: () => void;
 }) {
@@ -50,8 +53,11 @@ export function ReadingView({
   const rolling = phase === "recording";
   const last = index === lines.length - 1;
 
+  const showLine = (i: number, animated: boolean) =>
+    scroll.current?.scrollTo({ y: Math.max(0, (tops.current[i] ?? 0) - 40), animated });
+
   useEffect(() => {
-    scroll.current?.scrollTo({ y: Math.max(0, (tops.current[index] ?? 0) - 40), animated: true });
+    showLine(index, true);
   }, [index]);
 
   return (
@@ -70,24 +76,30 @@ export function ReadingView({
       <ScrollView ref={scroll} contentContainerStyle={{ paddingBottom: 280 }}>
         <Pressable onPress={onNext} style={styles.page} accessible={false}>
           {lines.map((l, i) => {
-            const lit = rolling && i === index;
+            const here = i === index;
             return (
-              <Text
+              <View
                 key={l.paragraph.id}
                 onLayout={(e) => {
                   tops.current[i] = e.nativeEvent.layout.y;
+                  // Carrying on starts partway down, before there is a layout.
+                  if (here && phase === "countdown") showLine(i, false);
                 }}
-                style={{
-                  color: palette.ink,
-                  opacity: lit ? 1 : 0.35,
-                  fontFamily: l.paragraph.heading ? fonts.bold : fonts.body,
-                  fontWeight: l.paragraph.heading ? fonts.boldWeight : undefined,
-                  fontSize: type,
-                  lineHeight: type * 1.6,
-                }}
+                style={[styles.line, here && { borderColor: palette.accent }]}
               >
-                {toDisplay(l.paragraph.text)}
-              </Text>
+                <Text
+                  style={{
+                    color: palette.ink,
+                    opacity: here ? (rolling ? 1 : 0.6) : 0.35,
+                    fontFamily: l.paragraph.heading ? fonts.bold : fonts.body,
+                    fontWeight: l.paragraph.heading ? fonts.boldWeight : undefined,
+                    fontSize: type,
+                    lineHeight: type * 1.6,
+                  }}
+                >
+                  {toDisplay(l.paragraph.text)}
+                </Text>
+              </View>
             );
           })}
         </Pressable>
@@ -110,7 +122,16 @@ export function ReadingView({
         <Text style={[styles.hint, { color: palette.ink, fontFamily: FONTS.serif }]}>
           {phase === "saving" ? s.saving : phase === "countdown" ? s.getReady : s.tapHint}
         </Text>
-        <Button label={last ? s.finish : s.next} kind="solid" onPress={onNext} disabled={!rolling} />
+        <View style={styles.row}>
+          {lines.length > 1 ? (
+            <View style={{ flex: 2 }}>
+              <Button label={s.back} onPress={onBack} disabled={!rolling || index === 0} />
+            </View>
+          ) : null}
+          <View style={{ flex: 3 }}>
+            <Button label={last ? s.finish : s.next} kind="solid" onPress={onNext} disabled={!rolling} />
+          </View>
+        </View>
         <View style={styles.row}>
           <View style={{ flex: 1 }}>
             <Button label={s.again} onPress={onAgain} disabled={!rolling} />
@@ -127,7 +148,8 @@ export function ReadingView({
 const styles = StyleSheet.create({
   status: { flexDirection: "row", alignItems: "center", gap: 12, paddingHorizontal: 24, paddingVertical: 12 },
   dot: { width: 12, height: 12, borderRadius: 6 },
-  page: { paddingHorizontal: 24, paddingTop: 12, gap: 24 },
+  page: { paddingLeft: 8, paddingRight: 24, paddingTop: 12, gap: 24 },
+  line: { borderLeftWidth: 3, borderColor: "transparent", paddingLeft: 13 },
   count: { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, alignItems: "center", justifyContent: "center" },
   bar: {
     position: "absolute",

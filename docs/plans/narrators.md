@@ -34,7 +34,7 @@ Recording and listening back need nothing. Name and email are asked for once, on
 1. Open a talk, tap Listen, tap **Narrate this talk**.
 2. **Sound check.** Five seconds of silence, then one spoken line. Warn when the room is loud, the voice is too quiet or clipping, or a Bluetooth mic is in use.
 3. **Record.** 3-2-1, then the text with the current paragraph highlighted. The reader taps anywhere to move on, and recording does not stop.
-4. **Stumble.** Tap **Read it again** to restart the current paragraph, still rolling.
+4. **Stumble.** Tap **Read it again** to restart the current paragraph, still rolling. Tap **Go back** to read the one before it again.
 5. **Review.** Every paragraph is a row: play, retake, pick a take. **Play through** plays the chosen takes in order.
 6. **Send.** Name, email, how to be credited, optional phone or WhatsApp, the release (section 6), then upload.
 7. They get a receipt by email. Later they hear that it is approved, or which paragraphs to redo.

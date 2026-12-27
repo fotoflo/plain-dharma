@@ -160,10 +160,18 @@ export function addRecording(
   file: RecordedFile,
   marks: Mark[],
 ): NarrationProject {
+  // Going back while recording reads a paragraph twice in one file, so the
+  // second reading needs an id of its own. The last one read is chosen.
+  const readings = new Map<string, number>();
+  const idFor = (paragraphId: string) => {
+    const n = (readings.get(paragraphId) ?? 0) + 1;
+    readings.set(paragraphId, n);
+    return `${file.name}#${paragraphId}${n > 1 ? `#${n}` : ""}`;
+  };
   const takes = marks
     .filter((m) => m.endMs - m.startMs >= MIN_TAKE_MS)
     .map((m) => ({
-      id: `${file.name}#${m.paragraph.id}`,
+      id: idFor(m.paragraph.id),
       paragraphId: m.paragraph.id,
       hash: m.paragraph.hash,
       file: file.name,
@@ -217,6 +225,21 @@ export function progress(project: NarrationProject, script: NarrationSection[]) 
     /** Index of the first paragraph still to read, or -1 when finished. */
     next,
   };
+}
+
+/**
+ * What "Carry on reading" goes through: every paragraph up to the first gap,
+ * so the narrator can go back into them, then whatever is still unread.
+ * `from` is where recording starts.
+ */
+export function readingOrder<T extends { paragraph: NarrationParagraph }>(
+  project: NarrationProject,
+  lines: T[],
+): { lines: T[]; from: number } {
+  const gap = lines.findIndex((l) => !chosenTake(project, l.paragraph));
+  if (gap < 0) return { lines, from: 0 };
+  const unread = lines.slice(gap).filter((l) => !chosenTake(project, l.paragraph));
+  return { lines: [...lines.slice(0, gap), ...unread], from: gap };
 }
 
 /** What gets sent: the chosen takes in reading order, and only their files. */

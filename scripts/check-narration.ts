@@ -12,6 +12,7 @@ import {
   chosenTake,
   emptyProject,
   progress,
+  readingOrder,
   submissionOf,
   takesFor,
 } from "../packages/content/narration";
@@ -59,4 +60,26 @@ assert.equal(chosenTake(p, b)?.file, "1.m4a");
 assert.equal(p.sentAt, undefined, "changing a sent talk makes a new submission");
 assert.deepEqual(submissionOf(p, script).files.map((f) => f.name), ["1.m4a"], "unused files stay behind");
 assert.equal(chosenTake(p, { ...b, hash: "changed" }), undefined, "old wording does not count");
+
+// Going back while recording: the same paragraph twice in one file.
+let q = addRecording(emptyProject("en", "first-talk"), file("3.m4a"), [
+  { paragraph: a, startMs: 0, endMs: 2000 },
+  { paragraph: a, startMs: 4000, endMs: 6000 },
+  { paragraph: b, startMs: 6000, endMs: 8000 },
+]);
+assert.equal(new Set(q.takes.map((t) => t.id)).size, 3, "every reading has its own id");
+assert.equal(chosenTake(q, a)?.startMs, 4000, "the reading made after going back is chosen");
+assert.equal(takesFor(q, a).length, 2, "the first reading is kept");
+q = chooseTake(q, takesFor(q, a)[0]);
+assert.equal(chosenTake(q, a)?.startMs, 0, "and can be chosen again");
+
+// Carrying on: what is already read stays in reach behind the starting point.
+const lines = allParagraphs(script).map((paragraph) => ({ paragraph }));
+q = addRecording(q, file("4.m4a"), [{ paragraph: lines[3].paragraph, startMs: 0, endMs: 2000 }]);
+const order = readingOrder(q, lines);
+assert.equal(order.from, 2);
+assert.equal(order.lines[1].paragraph.id, b.id, "one step back is the last paragraph read");
+assert.equal(order.lines[order.from].paragraph.id, c.id);
+assert.equal(order.lines[order.from + 1].paragraph.id, lines[4].paragraph.id, "later finished ones are skipped");
+assert.equal(readingOrder(emptyProject("en", "first-talk"), lines).lines.length, lines.length);
 console.log("✓ section ids match every manifest; take rules hold");

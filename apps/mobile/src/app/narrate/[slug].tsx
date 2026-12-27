@@ -8,6 +8,7 @@ import {
   emptyProject,
   NARRATABLE,
   progress,
+  readingOrder,
   type NarrationProject,
 } from "@plain-dharma/content/narration";
 import { getRecordingPermissionsAsync, requestRecordingPermissionsAsync } from "expo-audio";
@@ -133,13 +134,13 @@ function Narrate({ locale, slug }: { locale: Locale; slug: SuttaSlug }) {
     return granted;
   };
 
-  const record = async (todo: Line[]) => {
+  const record = async (todo: Line[], from = 0) => {
     player.stop();
     setNotice("");
     if (!(await micAllowed())) return;
     setLines(todo);
     try {
-      await rec.start(todo);
+      await rec.start(todo, from);
     } catch {
       setNotice(s.startError);
     }
@@ -152,8 +153,6 @@ function Narrate({ locale, slug }: { locale: Locale; slug: SuttaSlug }) {
   }
 
   const { done, total, next } = progress(project, script);
-  // Straight on from the first gap, over whatever is still unread after it.
-  const unread = everyLine.filter((l) => !chosenTake(project, l.paragraph));
   const finished = next === -1;
 
   if (mode === "send") {
@@ -196,7 +195,10 @@ function Narrate({ locale, slug }: { locale: Locale; slug: SuttaSlug }) {
           <Button
             label={done === 0 ? s.start : s.resume}
             kind="solid"
-            onPress={() => void record(unread)}
+            onPress={() => {
+              const order = readingOrder(project, everyLine);
+              void record(order.lines, order.from);
+            }}
           />
         )}
         <Button
@@ -259,6 +261,7 @@ function Narrate({ locale, slug }: { locale: Locale; slug: SuttaSlug }) {
             count={rec.count}
             level={rec.level}
             onNext={() => void rec.next()}
+            onBack={() => void rec.back()}
             onAgain={rec.again}
             onStop={() => void rec.stop()}
           />

@@ -36,7 +36,9 @@ Twelve of the 15 are published, and three are still to translate. The order and 
 
 *With Soṇa* (AN 6.55) was drafted for "making steady effort" and set aside.
 
-**Appendix.** Two more talks are on the site, but they are not among the 15: *Eight Excuses to Lie Down* (AN 8.80) and *How to Stop Bad Thoughts* (MN 20).
+**Second talk for a step.** *How to Stop Bad Thoughts* (MN 20) follows *Two Kinds of Thought* under living with intention on the site. It is not counted in the 15; whether the book has room for both is still to decide.
+
+**Appendix.** *Eight Excuses to Lie Down* (AN 8.80) is on the site, but it is not among the 15.
 
 On the site, the path talks live at `/path/<step>/<talk>`, with the traditional name of the step in the address (`/path/right-view/kaccana`). Everything else is in More Suttas.
 

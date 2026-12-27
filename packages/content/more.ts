@@ -28,7 +28,7 @@ export type PathStep = {
 
 export const PATH_STEPS: readonly PathStep[] = [
   { number: 1, slug: "right-view", title: "Seeing clearly", name: "Right view", pali: "sammā-diṭṭhi", suttas: ["kaccana"] },
-  { number: 2, slug: "right-intention", title: "Living with intention", name: "Right intention", pali: "sammā-saṅkappa", suttas: ["two-kinds-of-thought"] },
+  { number: 2, slug: "right-intention", title: "Living with intention", name: "Right intention", pali: "sammā-saṅkappa", suttas: ["two-kinds-of-thought", "stop-bad-thoughts"] },
   { number: 3, slug: "right-speech", title: "Speaking honestly", name: "Right speech", pali: "sammā-vācā", suttas: ["prince-abhaya"] },
   { number: 4, slug: "right-action", title: "Acting decently", name: "Right action", pali: "sammā-kammanta", suttas: ["advice-to-rahula"] },
   { number: 5, slug: "right-livelihood", title: "Earning a living that does no harm", name: "Right livelihood", pali: "sammā-ājīva", suttas: ["trades"] },
@@ -43,7 +43,7 @@ export const MORE_SUTTA_GROUPS: readonly {
   suttas: readonly MoreSuttaSlug[];
 }[] = [
   { title: "What the Buddha found", suttas: ["naked-kassapa"] },
-  { title: "Appendix", suttas: ["eight-excuses", "stop-bad-thoughts"] },
+  { title: "Appendix", suttas: ["eight-excuses"] },
 ];
 
 export const OFF_PATH_SUTTAS: readonly MoreSuttaSlug[] =

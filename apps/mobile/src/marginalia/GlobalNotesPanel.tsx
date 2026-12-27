@@ -8,8 +8,10 @@
  * home for the reader's own content (see docs/architecture/more-tab-refactor.md).
  */
 
-import { getMeta, isSuttaSlug, DEFAULT_LOCALE } from "@plain-dharma/content";
+import { DEFAULT_LOCALE } from "@plain-dharma/content";
 import { useMemo, useState } from "react";
+
+import { getTalkHeader, isTalkSlug } from "@/content/talk";
 
 import { useMarginalia } from "./AuthContext";
 import { MarginNotesPanel } from "./MarginNotesPanel";
@@ -36,8 +38,8 @@ export function GlobalNotesPanel({
 
   function shareMark(m: MarginMark) {
     const title =
-      isSuttaSlug(m.slug) && getMeta(DEFAULT_LOCALE, m.slug)?.title
-        ? `${getMeta(DEFAULT_LOCALE, m.slug).title} · Plain Dharma`
+      isTalkSlug(m.slug)
+        ? `${getTalkHeader(DEFAULT_LOCALE, m.slug).title} · Plain Dharma`
         : "Plain Dharma";
     onClose();
     setShare(

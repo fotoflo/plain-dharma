@@ -2,7 +2,7 @@
 
 *Last updated: 2026-12-27*
 
-A long-run plan. For now, new talks only go into More Suttas on the website.
+A long-run plan. For now, new talks only go into More Suttas, on the website and in the app.
 
 ## The idea
 

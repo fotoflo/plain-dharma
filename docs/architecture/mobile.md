@@ -62,11 +62,30 @@ web-specific pieces; the web app depends on `@plain-dharma/content`
 
 The `.mdx` files are plain Markdown (no JSX). `babel-plugin-inline-import`
 (see `apps/mobile/babel.config.js`) inlines each `.mdx` as a **raw string** at
-build time; `apps/mobile/src/content/markdown.ts` imports all twelve via
+build time; `apps/mobile/src/content/markdown.ts` imports them all (six talks in
+two languages, plus the English "More suttas") via
 **relative paths** (inline-import only resolves relative specifiers, not package
 exports), strips the YAML frontmatter, and exposes `getSuttaMarkdown(locale,
 slug)`. `MarkdownRenderer` renders it with `react-native-markdown-display`,
 styled from the theme tokens + reading prefs (mirrors `.prose-dharma`).
+
+### More suttas in the app
+
+The reader (`[slug].tsx`) opens any `TalkSlug` (`src/content/talk.ts`): the six
+core talks or a "More sutta". The extra ones have no Chinese, audio, illustration
+or source alignment, so on those pages:
+
+- There is no Listen button, and the page doesn't follow audio from another talk.
+- `<EnglishOnly>` makes everything inside read as English when the app is in
+  Chinese: the right font, no script conversion, and notes saved as `en`.
+- Tapping a paragraph shows nothing; `MoreSuttaFooter` has the whole Pāli text,
+  folded away, and links to other translations.
+- Shared links use `talkWebPath`, because on the website these talks live under
+  `/path/<step>/` or `/more-suttas/`. The link opens the talk, but the website
+  doesn't jump to the shared passage there: its margin notes only cover the six.
+
+`SUTTAS` still drives audio, downloads, `/read` and narration, so those are
+unchanged. `/more-suttas` lists the talks (English copy, as on the website).
 
 ## Theme + reading prefs
 
@@ -179,7 +198,8 @@ app/
 │   ├── index.tsx       ← home (hero + six-teachings list)
 │   ├── read.tsx        ← combined /read (all six + combined audio); opens FloatingAudioPlayer
 │   └── more.tsx        ← settings, account, support, about+glossary links (iOS Settings-style menu)
-├── [slug].tsx          ← single talk, full-screen above the tab bar
+├── [slug].tsx          ← single talk (core six or a More sutta), full-screen above the tab bar
+├── more-suttas.tsx     ← the Eightfold Path and other extra talks; linked from the home list
 ├── narrate/[slug].tsx  ← record your own reading (narration.md)
 ├── download/           ← book download → donate → Stripe flow (native)
 │   ├── index.tsx       ← edition picker (EPUB / PDF / M4B), mirrors web /download

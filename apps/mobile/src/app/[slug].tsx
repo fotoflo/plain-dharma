@@ -1,4 +1,5 @@
-import { getMeta, isSuttaSlug } from "@plain-dharma/content";
+import { isSuttaSlug } from "@plain-dharma/content";
+import { isMoreSuttaSlug } from "@plain-dharma/content/more";
 import { findSourceRow, hasSourceView, type SourceRow } from "@plain-dharma/content/source";
 import { Ionicons } from "@expo/vector-icons";
 import { Link, useLocalSearchParams } from "expo-router";
@@ -18,11 +19,14 @@ import { ScrollView } from "react-native-gesture-handler";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { useAudio } from "@/audio/AudioProvider";
+import { BackLink } from "@/components/BackLink";
 import { DecorativeBackground } from "@/components/DecorativeBackground";
 import { FloatingControls } from "@/components/FloatingControls";
+import { MoreSuttaFooter } from "@/components/MoreSuttaFooter";
 import { SourcePeek } from "@/components/SourcePeek";
 import { getSuttaMarkdown, splitSections, type ContentSection } from "@/content/markdown";
-import { useLocale, useZhConvert } from "@/i18n/LocaleContext";
+import { getTalkHeader, isTalkSlug } from "@/content/talk";
+import { EnglishOnly, useLocale, useZhConvert } from "@/i18n/LocaleContext";
 import { GlobalNotesPanel } from "@/marginalia/GlobalNotesPanel";
 import { MarginNotesPanel } from "@/marginalia/MarginNotesPanel";
 import { NoteComposer } from "@/marginalia/NoteComposer";
@@ -48,6 +52,18 @@ import { CONTRAST_BG, FONTS } from "@/theme/tokens";
 const PAGE_PADDING = 24;
 
 export default function SuttaScreen() {
+  const { slug } = useLocalSearchParams<{ slug: string }>();
+  if (slug && isMoreSuttaSlug(slug)) {
+    return (
+      <EnglishOnly>
+        <Reader />
+      </EnglishOnly>
+    );
+  }
+  return <Reader />;
+}
+
+function Reader() {
   const { theme, palette } = useTheme();
   const { contrast } = useReadingPrefs();
   const insets = useSafeAreaInsets();
@@ -71,11 +87,15 @@ export default function SuttaScreen() {
   // Margin Notes for this sutta. `slug` may be invalid (handled below) — pass a
   // safe fallback so the hook order stays stable; we only render its UI when the
   // slug is valid.
-  const safeSlug = slug && isSuttaSlug(slug) ? slug : "";
+  const safeSlug = slug && isTalkSlug(slug) ? slug : "";
+  // Set for the six core talks: the ones with audio and a Pāli source view.
+  const coreSlug = slug && isSuttaSlug(slug) ? slug : undefined;
   const mn = useSuttaMarginalia(safeSlug, locale);
 
   // Active audio section, with the combined "slug--section" prefix stripped.
-  const activeId = audioSections[index]?.id?.split("--").pop();
+  // Section ids repeat between talks ("opening"), so a talk without audio must
+  // not follow whatever else is playing.
+  const activeId = coreSlug ? audioSections[index]?.id?.split("--").pop() : undefined;
 
   const recordPos = useCallback((id: string) => (e: LayoutChangeEvent) => {
     positions.current[id] = e.nativeEvent.layout.y;
@@ -131,11 +151,11 @@ export default function SuttaScreen() {
   // through the same marginalia engine as the prose.
   const titleSection = useMemo<ContentSection | null>(() => {
     if (!safeSlug) return null;
-    const m = getMeta(locale, safeSlug);
+    const m = getTalkHeader(locale, safeSlug);
     return {
       id: TITLE_SECTION_ID,
       markdown: toDisplay(
-        titleSectionMarkdown(m.kicker_override ?? m.pali_name, m.title, m.subtitle),
+        titleSectionMarkdown(m.kicker, m.title, m.subtitle),
       ),
     };
   }, [safeSlug, locale, toDisplay]);
@@ -167,19 +187,19 @@ export default function SuttaScreen() {
   useEffect(() => {
     toolbarVisibleRef.current = mn.toolbarVisible;
   }, [mn.toolbarVisible]);
-  const canPeek = !!safeSlug && hasSourceView(locale, safeSlug);
+  const canPeek = !!coreSlug && hasSourceView(locale, coreSlug);
   const handlePressParagraph = useCallback(
     (text: string) => {
-      if (toolbarVisibleRef.current || !safeSlug) return;
-      const row = findSourceRow(locale, safeSlug, text);
+      if (toolbarVisibleRef.current || !coreSlug) return;
+      const row = findSourceRow(locale, coreSlug, text);
       if (row) setPeek(row);
     },
-    [locale, safeSlug],
+    [locale, coreSlug],
   );
 
   const screenBg = CONTRAST_BG[theme][contrast] ?? palette.bg;
 
-  if (!slug || !isSuttaSlug(slug)) {
+  if (!slug || !isTalkSlug(slug)) {
     return (
       <View style={[styles.center, { backgroundColor: palette.bg }]}>
         <Text style={{ color: palette.ink, fontFamily: FONTS.serif }}>Not found.</Text>
@@ -190,7 +210,7 @@ export default function SuttaScreen() {
     );
   }
 
-  const meta = getMeta(locale, slug);
+  const meta = getTalkHeader(locale, slug);
 
   // Toolbar geometry (web parity): the toolbar is a screen-absolute overlay
   // anchored to the selection's window-coordinate rect — centred over the
@@ -223,13 +243,17 @@ export default function SuttaScreen() {
           paddingHorizontal: PAGE_PADDING,
         }}
       >
-        <Link href="/" style={[styles.back, { color: palette.link, fontFamily: FONTS.serif }]}>
-          ← All talks
-        </Link>
+        {coreSlug ? (
+          <Link href="/" style={[styles.back, { color: palette.link, fontFamily: FONTS.serif }]}>
+            ← All talks
+          </Link>
+        ) : (
+          <BackLink label="← More suttas" to="/more-suttas" />
+        )}
 
         <View onLayout={recordPos(TITLE_SECTION_ID)} style={{ marginBottom: 8 }}>
           <SelectableTitle
-            kicker={meta.kicker_override ?? meta.pali_name}
+            kicker={meta.kicker}
             title={meta.title}
             subtitle={meta.subtitle}
             highlights={titleSection ? mn.inlineHighlightsFor(titleSection) : []}
@@ -272,6 +296,8 @@ export default function SuttaScreen() {
             </View>
           );
         })}
+
+        {isMoreSuttaSlug(slug) ? <MoreSuttaFooter slug={slug} /> : null}
       </ScrollView>
 
       {/* Selection toolbar — a screen-absolute overlay anchored to the
@@ -355,9 +381,9 @@ export default function SuttaScreen() {
 
       <Toast message={mn.toast} />
 
-      <SourcePeek row={peek} slug={slug} onClose={() => setPeek(null)} />
+      {coreSlug ? <SourcePeek row={peek} slug={coreSlug} onClose={() => setPeek(null)} /> : null}
 
-      <FloatingControls locale={locale} slug={slug} />
+      <FloatingControls locale={locale} slug={coreSlug} />
     </View>
   );
 }

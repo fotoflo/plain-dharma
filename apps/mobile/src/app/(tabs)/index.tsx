@@ -27,7 +27,8 @@ export default function HomeScreen() {
   const { loadCombined, play } = useAudio();
   const { locale } = useLocale();
   const { toDisplay } = useZhConvert();
-  const s = useStrings().home;
+  const strings = useStrings();
+  const s = strings.home;
   const suttas = getSuttasInOrder(locale);
 
   return (
@@ -196,6 +197,9 @@ export default function HomeScreen() {
           </Link>
         ))}
       </View>
+      <Link href="/more-suttas" style={[styles.moreLink, { color: palette.link }]}>
+        {strings.footer.moreSuttasLink} →
+      </Link>
       </ScrollView>
     </View>
   );
@@ -282,5 +286,6 @@ const styles = StyleSheet.create({
     paddingVertical: 22,
     borderBottomWidth: 1,
   },
+  moreLink: { fontFamily: FONTS.serif, fontSize: 18, paddingVertical: 20 },
   rowHead: { flexDirection: "row", alignItems: "baseline", gap: 10 },
 });

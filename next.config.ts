@@ -78,6 +78,7 @@ const nextConfig: NextConfig = {
     const movedToPath = [
       ["seeing-clearly", "right-view/kaccana"],
       ["two-kinds-of-thought", "right-intention/two-kinds-of-thought"],
+      ["stop-bad-thoughts", "right-intention/stop-bad-thoughts"],
       ["prince-abhaya", "right-speech/prince-abhaya"],
       ["advice-to-rahula", "right-action/advice-to-rahula"],
       ["trades", "right-livelihood/trades"],

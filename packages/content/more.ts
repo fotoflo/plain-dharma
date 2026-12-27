@@ -6,8 +6,58 @@
 // (more/en/<slug>.mdx) and the Pāli root (more/pali/<slug>.json, SuttaCentral's
 // bilara format), plus a loader line in src/content/more.ts.
 
-export const MORE_SUTTAS = ["naked-kassapa", "seeing-clearly", "two-kinds-of-thought", "prince-abhaya", "advice-to-rahula", "trades", "eight-excuses"] as const;
+import type { SuttaSlug } from "./index";
+
+export const MORE_SUTTAS = ["naked-kassapa", "kaccana", "two-kinds-of-thought", "prince-abhaya", "advice-to-rahula", "trades", "eight-excuses", "stop-bad-thoughts"] as const;
 export type MoreSuttaSlug = (typeof MORE_SUTTAS)[number];
+
+export type PathStep = {
+  number: number;
+  /** URL segment, from the traditional name (what people search for). */
+  slug: string;
+  /** Our name for the step, worded as in the First Talk. */
+  title: string;
+  /** The traditional English name. */
+  name: string;
+  pali: string;
+  /** A core sutta for this step. It keeps its own top-level URL. */
+  core?: SuttaSlug;
+  /** Talks for this step, served at /path/<step>/<sutta>. */
+  suttas: readonly MoreSuttaSlug[];
+};
+
+export const PATH_STEPS: readonly PathStep[] = [
+  { number: 1, slug: "right-view", title: "Seeing clearly", name: "Right view", pali: "sammā-diṭṭhi", suttas: ["kaccana"] },
+  { number: 2, slug: "right-intention", title: "Living with intention", name: "Right intention", pali: "sammā-saṅkappa", suttas: ["two-kinds-of-thought"] },
+  { number: 3, slug: "right-speech", title: "Speaking honestly", name: "Right speech", pali: "sammā-vācā", suttas: ["prince-abhaya"] },
+  { number: 4, slug: "right-action", title: "Acting decently", name: "Right action", pali: "sammā-kammanta", suttas: ["advice-to-rahula"] },
+  { number: 5, slug: "right-livelihood", title: "Earning a living that does no harm", name: "Right livelihood", pali: "sammā-ājīva", suttas: ["trades"] },
+  { number: 6, slug: "right-effort", title: "Making steady effort", name: "Right effort", pali: "sammā-vāyāma", suttas: [] },
+  { number: 7, slug: "right-mindfulness", title: "Staying mindful", name: "Right mindfulness", pali: "sammā-sati", core: "mindfulness", suttas: [] },
+  { number: 8, slug: "right-concentration", title: "Focusing deeply", name: "Right concentration", pali: "sammā-samādhi", suttas: [] },
+];
+
+/** Talks that aren't a step on the path, as grouped on /more-suttas. */
+export const MORE_SUTTA_GROUPS: readonly {
+  title: string;
+  suttas: readonly MoreSuttaSlug[];
+}[] = [
+  { title: "What the Buddha found", suttas: ["naked-kassapa"] },
+  { title: "Appendix", suttas: ["eight-excuses", "stop-bad-thoughts"] },
+];
+
+export const OFF_PATH_SUTTAS: readonly MoreSuttaSlug[] =
+  MORE_SUTTA_GROUPS.flatMap((g) => g.suttas);
+
+export function getPathStep(slug: MoreSuttaSlug): PathStep | undefined {
+  return PATH_STEPS.find((s) => s.suttas.includes(slug));
+}
+
+/** The one URL a sutta lives at: under its path step, or in /more-suttas. */
+export function moreSuttaPath(slug: MoreSuttaSlug): string {
+  const step = getPathStep(slug);
+  return step ? `/path/${step.slug}/${slug}` : `/more-suttas/${slug}`;
+}
 
 export type MoreSuttaMeta = {
   slug: MoreSuttaSlug;
@@ -45,8 +95,8 @@ const META: Record<MoreSuttaSlug, MoreSuttaMeta> = {
       },
     ],
   },
-  "seeing-clearly": {
-    slug: "seeing-clearly",
+  kaccana: {
+    slug: "kaccana",
     title: "What It Means to See Clearly",
     subtitle:
       "A monk named Kaccāna asks the Buddha what seeing clearly really means.",
@@ -161,6 +211,25 @@ const META: Record<MoreSuttaSlug, MoreSuttaMeta> = {
       {
         label: "Thanissaro Bhikkhu (dhammatalks.org)",
         url: "https://www.dhammatalks.org/suttas/AN/AN8_95.html",
+      },
+    ],
+  },
+  "stop-bad-thoughts": {
+    slug: "stop-bad-thoughts",
+    title: "How to Stop Bad Thoughts",
+    subtitle: "Five things to try when a bad thought won't leave.",
+    teaser: "Swap it, question it, ignore it, ease off, or grit your teeth.",
+    paliName: "Vitakkasaṇṭhāna Sutta",
+    reference: "MN 20",
+    seoTitle: "Vitakkasaṇṭhāna Sutta (MN 20) in Plain English",
+    seoDescription:
+      "The Vitakkasaṇṭhāna Sutta (MN 20) in plain modern English, with the original Pāli: the Buddha's five ways to stop bad thoughts. Free to read and share.",
+    updated: "2026-12-27",
+    links: [
+      { label: "SuttaCentral", url: "https://suttacentral.net/mn20" },
+      {
+        label: "Thanissaro Bhikkhu (dhammatalks.org)",
+        url: "https://www.dhammatalks.org/suttas/MN/MN20.html",
       },
     ],
   },

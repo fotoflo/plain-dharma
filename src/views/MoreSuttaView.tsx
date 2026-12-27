@@ -2,6 +2,7 @@ import Link from "next/link";
 import {
   getMorePali,
   getMoreSutta,
+  getPathStep,
   loadMoreSutta,
   type MoreSuttaSlug,
 } from "@/content/more";
@@ -12,6 +13,7 @@ const LINK = "text-link underline-offset-2 hover:text-accent hover:underline";
 
 export async function MoreSuttaView({ slug }: { slug: MoreSuttaSlug }) {
   const meta = getMoreSutta(slug);
+  const step = getPathStep(slug);
   const Content = await loadMoreSutta(slug);
 
   return (
@@ -20,6 +22,13 @@ export async function MoreSuttaView({ slug }: { slug: MoreSuttaSlug }) {
       <div className="mx-auto w-full max-w-3xl px-6 py-16 sm:py-20">
         <header className="reading-head relative mb-12 overflow-hidden">
           <Wash size="md" position="top-left" intensity={0.1} />
+          {step && (
+            <p className="mb-3 font-sans text-[0.875em]">
+              <Link href={`/path/${step.slug}`} className={LINK}>
+                Step {step.number} of the path: {step.title}
+              </Link>
+            </p>
+          )}
           <p className="font-sans text-[0.75em] uppercase tracking-[0.2em] text-link">
             {meta.paliName} · {meta.reference}
           </p>
@@ -74,8 +83,11 @@ export async function MoreSuttaView({ slug }: { slug: MoreSuttaSlug }) {
         </aside>
 
         <p className="mt-12 text-center font-sans text-sm">
-          <Link href="/more-suttas" className="text-link hover:text-accent">
-            ← More suttas
+          <Link
+            href={step ? "/path" : "/more-suttas"}
+            className="text-link hover:text-accent"
+          >
+            {step ? "← The Eightfold Path" : "← More suttas"}
           </Link>
         </p>
       </div>

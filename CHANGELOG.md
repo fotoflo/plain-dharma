@@ -7,6 +7,8 @@ Weft writes this file as cards ship; a version bump moves Unreleased under the n
 
 ### Added
 
+- **The Eightfold Path has its own page, plaindharma.com/path.** It lists the eight steps in order with a talk for each, and the talks now live at addresses like /path/right-view/kaccana. The old /more-suttas links redirect. More Suttas keeps the talks that are not a step, in groups. `packages/content/more.ts`, `src/app/path/`, `src/views/PathView.tsx`
+- **How to Stop Bad Thoughts (MN 20) joins More Suttas:** five things to try when a bad thought won't leave. `packages/content/more/en/stop-bad-thoughts.mdx`
 - **Eight Excuses to Lie Down (AN 8.80) joins More Suttas:** eight excuses for being lazy, and the same eight as reasons to practice. `packages/content/more/en/eight-excuses.mdx`
 - **Trades (AN 5.177) joins More Suttas,** the talk for earning a living that does no harm. `packages/content/more/en/trades.mdx`
 - **Advice to Rāhula (MN 61) joins More Suttas,** the talk for acting decently on the Eightfold Path. `packages/content/more/en/advice-to-rahula.mdx`

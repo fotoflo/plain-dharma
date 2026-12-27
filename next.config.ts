@@ -74,7 +74,19 @@ const nextConfig: NextConfig = {
       ),
       { source: "/zh/:slug/:sub(compare|source)", destination: "/:slug/:sub", permanent: true },
     ];
-    return [...assets, ...zhEnOnly];
+    // The Eightfold Path talks moved from /more-suttas to /path/<step>/<sutta>.
+    const movedToPath = [
+      ["seeing-clearly", "right-view/kaccana"],
+      ["two-kinds-of-thought", "right-intention/two-kinds-of-thought"],
+      ["prince-abhaya", "right-speech/prince-abhaya"],
+      ["advice-to-rahula", "right-action/advice-to-rahula"],
+      ["trades", "right-livelihood/trades"],
+    ].map(([from, to]) => ({
+      source: `/more-suttas/${from}`,
+      destination: `/path/${to}`,
+      permanent: true,
+    }));
+    return [...assets, ...zhEnOnly, ...movedToPath];
   },
 };
 

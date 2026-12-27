@@ -40,7 +40,7 @@ export function sectionIdFromHeading(heading: string): string {
 }
 
 export type NarrationParagraph = {
-  /** "<section id>/<n>", n counting from 0 within the section. */
+  /** "<section id>/<n>", n counting from 0 within the section; the traditional name is "title/name". */
   id: string;
   text: string;
   /** Fingerprint of `text`: a take made from older wording no longer counts. */
@@ -94,9 +94,12 @@ export function buildNarrationScript(
   markdown: string,
 ): NarrationSection[] {
   const meta = getMeta(locale, slug);
-  const out: NarrationSection[] = [
-    section("title", [{ text: meta.title, heading: true }, { text: meta.subtitle }]),
-  ];
+  const title = section("title", [{ text: meta.title, heading: true }, { text: meta.subtitle }]);
+  // The traditional name, as the pages show it. It was added after people had
+  // begun recording, so it has an id of its own and the subtitle keeps title/1.
+  const name = meta.kicker_override ?? meta.pali_name;
+  title.paragraphs.splice(1, 0, { id: "title/name", text: name, hash: textHash(name) });
+  const out: NarrationSection[] = [title];
   if (slug === "first-talk") out.push(section("preface", blocksOf(PREFACE[locale])));
   const [opening, ...rest] = markdown.split(/^## /m);
   if (opening.trim()) out.push(section("opening", blocksOf(opening)));

@@ -33,7 +33,8 @@ Readers record a talk in the app and send it to Alex. Why, and what comes next: 
 5. **Changing the release wording means a new `RELEASE_VERSION`**, added to `RELEASES` in `rules.ts` and deployed before the app that sends it.
 6. **Any edit after sending starts a new submission.**
 7. **One file can hold two readings of a paragraph**, after going back. Take ids stay unique because `addRecording` numbers the repeats; never build one from file and paragraph alone.
-8. The sound check limits in `SoundCheck.tsx` are guesses. Tune them against real recordings.
+8. **Paragraph ids are saved on people's phones.** Adding a line to the middle of a section shifts the ids after it and drops their takes. Give it a named id instead, as `title/name` (the traditional name) does.
+9. The sound check limits in `SoundCheck.tsx` are guesses. Tune them against real recordings.
 
 ## Deploy (once, before a build that can send)
 

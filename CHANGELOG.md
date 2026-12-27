@@ -24,6 +24,7 @@ Weft writes this file as cards ship; a version bump moves Unreleased under the n
 
 ### Changed
 
+- **Narrators read the talk's traditional name too,** such as Dhammacakkappavattana Sutra, between the title and the subtitle. Takes already recorded still count. Comes with the same release as Go back. `packages/content/narration.ts`
 - **Go back a paragraph while narrating.** A Go back button reads the previous paragraph again and carries on from there; the earlier reading is kept as a take. A bar now marks the paragraph to read, during the countdown too. Not in 1.1.0 (23); it comes with the next app release. `apps/mobile/src/narration/`, `packages/content/narration.ts`
 - **Clearer Kassapa, with notes in the usual style.** It opens like the core six, the chain of causes is spelled out in words instead of a numbered list, and the "Translation notes" section is gone in favor of short inline notes. The glossary entry for Tathāgata now covers other Buddhas too. `packages/content/more/en/naked-kassapa.mdx`, `src/views/MoreSuttaView.tsx`, `packages/content/glossary.ts`
 - **💬 /buy now sells the book.** A new headline, a reader's quote, the six teachings listed with a line each, three reasons to pick it up, and the buy buttons repeated at the end. A link goes to the reviews on Amazon; the review ask and the "every format is free" line sit at the bottom. `src/views/BuyView.tsx`

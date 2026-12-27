@@ -42,6 +42,21 @@ for (const locale of ["en", "zh"] as const)
 
 const script = buildNarrationScript("en", "first-talk", body("en", "first-talk"));
 const [a, b, c] = allParagraphs(script);
+assert.deepEqual(
+  script[0].paragraphs.map((x) => x.id),
+  ["title/0", "title/name", "title/1"],
+  "the subtitle keeps the id it was first recorded under",
+);
+assert.equal(b.text, "Dhammacakkappavattana Sutra");
+const zhTitle = buildNarrationScript("zh", "first-talk", body("zh", "first-talk"))[0];
+assert.equal(zhTitle.paragraphs[1].text, "转法轮经");
+// Recorded before the name was added: both old takes count, and the name is next.
+const old = addRecording(emptyProject("en", "first-talk"), { name: "0.m4a", durationMs: 9000, bytes: 1 }, [
+  { paragraph: a, startMs: 0, endMs: 2000 },
+  { paragraph: c, startMs: 2000, endMs: 5000 },
+]);
+assert.equal(progress(old, script).done, 2);
+assert.equal(progress(old, script).next, 1);
 const file = (name: string) => ({ name, durationMs: 9000, bytes: 1 });
 let p = emptyProject("en", "first-talk");
 p = addRecording(p, file("1.m4a"), [

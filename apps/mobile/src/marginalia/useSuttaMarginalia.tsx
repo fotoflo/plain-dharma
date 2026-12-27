@@ -31,7 +31,7 @@ import * as Clipboard from "expo-clipboard";
 
 import { getMeta } from "@plain-dharma/content";
 import type { Locale, SuttaSlug } from "@plain-dharma/content";
-import type { ContentSection } from "@/content/markdown";
+import { legacySectionId, type ContentSection } from "@/content/markdown";
 import type { InlineHighlight, SelectionRect } from "@/components/MarkdownRenderer";
 import { useZhConvert } from "@/i18n/LocaleContext";
 import { useMarginalia } from "./AuthContext";
@@ -106,10 +106,12 @@ export function useSuttaMarginalia(slug: string, locale: Locale) {
 
   /** Resolve the inline highlights to paint within a given section. */
   const inlineHighlightsFor = useCallback(
-    (section: ContentSection): InlineHighlight[] =>
-      marksForSlug
-        .filter((m) => m.anchor === section.id && m.quote)
-        .map((m) => ({ markId: m.id, quote: toDisplay(m.quote), color: m.color })),
+    (section: ContentSection): InlineHighlight[] => {
+      const legacy = legacySectionId(section.markdown);
+      return marksForSlug
+        .filter((m) => (m.anchor === section.id || m.anchor === legacy) && m.quote)
+        .map((m) => ({ markId: m.id, quote: toDisplay(m.quote), color: m.color }));
+    },
     [marksForSlug, toDisplay],
   );
 

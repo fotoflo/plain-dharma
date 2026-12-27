@@ -4,7 +4,7 @@ import { BuyView } from "@/views/BuyView";
 
 const TITLE = "Buy the paperback";
 const DESCRIPTION =
-  "Plain Dharma as a small paperback, a Kindle edition, or an Audible audiobook — six of the Buddha's foundational teachings in modern English. Every format is also free on this site.";
+  "Plain Dharma as a small paperback, a Kindle edition, or an audiobook on Spotify — six of the Buddha's foundational teachings in modern English. Every format is also free on this site.";
 
 export const metadata: Metadata = {
   title: TITLE,

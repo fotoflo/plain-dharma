@@ -12,12 +12,14 @@ import {
   type LayoutChangeEvent,
 } from "react-native";
 
-import { type Locale } from "@plain-dharma/content";
+import { type Locale, type SuttaSlug } from "@plain-dharma/content";
+import { NARRATABLE } from "@plain-dharma/content/narration";
 import { getStrings } from "@plain-dharma/content/strings";
 
 import { useAudio } from "@/audio/AudioProvider";
 import { useDownloads } from "@/audio/DownloadsProvider";
 import { sectionDuration } from "@/audio/manifest";
+import { useAudioPanel } from "@/audio/AudioPanelContext";
 import { useZhConvert } from "@/i18n/LocaleContext";
 import { useTheme } from "@/theme/ThemeContext";
 import { FONTS } from "@/theme/tokens";
@@ -125,7 +127,32 @@ function DownloadControl({ locale }: { locale: Locale }) {
   );
 }
 
-export function AudioPanel({ locale }: { locale: Locale }) {
+// The way in to recording your own reading. Only talks open for narration show
+// it, and not the combined /read playlist, which passes no slug.
+function NarrateLink({ locale, slug }: { locale: Locale; slug?: SuttaSlug }) {
+  const { palette } = useTheme();
+  const router = useRouter();
+  const { setAudioOpen } = useAudioPanel();
+  const { toDisplay } = useZhConvert();
+  if (!slug || !NARRATABLE.includes(slug)) return null;
+  const label = toDisplay(getStrings(locale).narrate.entry);
+  return (
+    <Pressable
+      onPress={() => {
+        setAudioOpen(false);
+        router.push({ pathname: "/narrate/[slug]", params: { slug } });
+      }}
+      style={[styles.dlBtn, { borderColor: palette.divider }]}
+      accessibilityRole="button"
+      accessibilityLabel={label}
+    >
+      <Ionicons name="mic-outline" size={16} color={palette.accent} />
+      <Text style={[styles.dlText, { color: palette.accent }]}>{label}</Text>
+    </Pressable>
+  );
+}
+
+export function AudioPanel({ locale, slug }: { locale: Locale; slug?: SuttaSlug }) {
   const { palette } = useTheme();
   const { toDisplay } = useZhConvert();
   const s = getStrings(locale).audio;
@@ -401,6 +428,7 @@ export function AudioPanel({ locale }: { locale: Locale }) {
         </Text>
       </View>
       <DownloadControl locale={locale} />
+      <NarrateLink locale={locale} slug={slug} />
     </View>
   );
 }

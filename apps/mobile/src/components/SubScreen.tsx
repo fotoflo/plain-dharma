@@ -16,10 +16,13 @@ import { FONTS } from "@/theme/tokens";
 export function SubScreen({
   kicker,
   title,
+  back,
   children,
 }: {
   kicker: string;
   title: string;
+  /** Back link text, for screens that weren't reached from the More tab. */
+  back?: string;
   children: React.ReactNode;
 }) {
   const { palette } = useTheme();
@@ -36,8 +39,9 @@ export function SubScreen({
           paddingHorizontal: 24,
         }}
         keyboardShouldPersistTaps="handled"
+        automaticallyAdjustKeyboardInsets
       >
-        <BackLink />
+        <BackLink label={back} />
 
         <Text style={[styles.kicker, { color: palette.link }]}>{kicker.toUpperCase()}</Text>
         <Text style={[styles.h1, { color: palette.ink, fontFamily: FONTS.serifBold }]}>{title}</Text>

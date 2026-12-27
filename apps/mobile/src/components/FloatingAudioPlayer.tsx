@@ -56,7 +56,7 @@ export function FloatingAudioPlayer({
             { backgroundColor: bg, borderColor: palette.accent },
           ]}
         >
-          <AudioPanel locale={locale} />
+          <AudioPanel locale={locale} slug={combined ? undefined : slug} />
         </View>
       ) : null}
       <Pressable

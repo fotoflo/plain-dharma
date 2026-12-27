@@ -1,11 +1,17 @@
 import TrackPlayer, { Event } from "react-native-track-player";
 
+import { isRecordingSession } from "./recording-session";
+
 // RNTP playback service — handles OS-level remote controls (lock screen,
 // notification, headphone buttons). Registered from the app entry (index.js)
 // via TrackPlayer.registerPlaybackService. Runs in its own JS context, so it
 // must only call TrackPlayer methods (no app state/UI here).
 export async function PlaybackService(): Promise<void> {
-  TrackPlayer.addEventListener(Event.RemotePlay, () => TrackPlayer.play());
+  // A headphone or lock-screen "play" while someone is narrating would switch
+  // the phone from recording to playback mid-sentence.
+  TrackPlayer.addEventListener(Event.RemotePlay, () => {
+    if (!isRecordingSession()) void TrackPlayer.play();
+  });
   TrackPlayer.addEventListener(Event.RemotePause, () => TrackPlayer.pause());
   TrackPlayer.addEventListener(Event.RemoteStop, () => TrackPlayer.pause());
   TrackPlayer.addEventListener(Event.RemoteNext, () => TrackPlayer.skipToNext());

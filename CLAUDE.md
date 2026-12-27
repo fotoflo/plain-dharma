@@ -23,6 +23,7 @@ Everything else should remain compatible with `output: 'export'`. Don't add more
 | `pnpm lint` | ESLint (`eslint-config-next`) |
 | `pnpm generate-illustrations` | Run Gemini image generation (needs `GOOGLE_GENERATIVE_AI_KEY` in `.env.local`) |
 | `pnpm transparentize-illustrations` | Alpha-fade backgrounds in-place |
+| `pnpm check-narration` | Checks narration section ids against every audio manifest, plus the take rules |
 | `pnpm generate-audio` | TTS pipeline (run via `node --env-file=.env.local --import tsx`) |
 | `pnpm build-printshop-pdf` | A5 + A6 print-shop editions — a B&W interior + color cover sheet per size, both 12pt. Needs `pnpm render-covers` first. Writes the page/sheet counts `/print` quotes into the committed `src/content/printshop-spec.json`; `PRINTSHOP_KEEP_SIZES=1` leaves the file sizes in it alone (for rebuilding pagination without the real illustrations) |
 | `pnpm build-remix-assets` | Copy MDX source + build the text/audio zips into `public/downloads` for `/remix` |
@@ -90,6 +91,7 @@ Adding a new sutta = update `SUTTAS`, add to `SUTTA_META`/`SUTTA_DISPLAY`, drop 
 - `asset-hosting.md` — heavy media offsite on the Supabase CDN (`assetUrl`, upload flow, redirects)
 - `dev-workflow.md` — ngrok, MDX authoring, phone-on-LAN
 - `deployment.md` — Vercel project `fastmonitor/plain-dharma`, DNS, static-export compatibility
+- `narration.md` — readers recording talks in the app: takes, audio session, upload, storage alert
 - `mobile.md` — React Native (Expo) app, pnpm monorepo (`apps/mobile` + `packages/content`), shared content, audio/offline
 
 `DESIGN_REVIEW.md` at the repo root is a code+rendered-asset review with measured WCAG contrast numbers and prioritized fixes — consult before changing palette tokens or the muted-ink scale.

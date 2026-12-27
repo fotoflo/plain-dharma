@@ -4,9 +4,9 @@ import { getSuttasInOrder } from "@plain-dharma/content";
 import { getStrings } from "@plain-dharma/content/strings";
 import { Wash } from "@/components/Wash";
 import {
-  AUDIBLE_BOUNTY_URL,
   BOOK_LINKS,
   BOOK_LINKS_CANONICAL,
+  SPOTIFY_BUY_URL,
 } from "@/lib/book-links";
 
 // Amazon's own "write a review" form for the paperback listing (the Kindle
@@ -58,12 +58,12 @@ function BuyButtons() {
         Kindle edition on Amazon
       </a>
       <a
-        href={AUDIBLE_BOUNTY_URL}
+        href={SPOTIFY_BUY_URL}
         target="_blank"
-        rel="noopener noreferrer sponsored"
+        rel="noopener noreferrer"
         className={`${BUTTON} border border-divider text-ink hover:border-accent`}
       >
-        Audiobook on Audible
+        Audiobook on Spotify
       </a>
     </>
   );
@@ -125,7 +125,7 @@ export function BuyView() {
             </a>
           </p>
           <p className="mt-3 font-sans text-xs text-ink/50">
-            {s.footer.affiliateLine} The Audible link is a referral link too.
+            {s.footer.affiliateLine}
           </p>
         </div>
       </div>

@@ -116,6 +116,7 @@ perms).
 | `AudioProvider.tsx` | Queue state; `load(locale, slug)` and `loadCombined(locale)` (stitched /read queue); fraction-preserving slow↔fast pace switch; **queue rebuild on source URL change** (triggers when online→offline, e.g., after download) |
 | `downloads.ts` | **Stale-while-revalidate (SWR):** `resolveSuttaSections` returns bundled/local manifest instantly; if online, background-fetches fresh CDN copy and hands it to `onRevalidated` callback (if provided). Offline or flaky network keeps the stale copy. Offline: per-language bulk download to `Paths.document`; `isLocaleDownloaded()` checks disk (manifest.json exists for each sutta), not AsyncStorage |
 | `DownloadsProvider.tsx` | Offline download state + progress |
+| `recording-session.ts` | Hands the iOS audio session to the recorder and back. Anything that opens the mic must go through it. See [narration.md](./narration.md) |
 
 `AudioPanel` (TOC + transport + tap-to-seek + pace) and `FloatingAudioPlayer`
 (the "Listen" pill, with `DownloadControl` in-player download button, `combined` prop for /read) are the UI.
@@ -179,6 +180,7 @@ app/
 │   ├── read.tsx        ← combined /read (all six + combined audio); opens FloatingAudioPlayer
 │   └── more.tsx        ← settings, account, support, about+glossary links (iOS Settings-style menu)
 ├── [slug].tsx          ← single talk, full-screen above the tab bar
+├── narrate/[slug].tsx  ← record your own reading (narration.md)
 ├── download/           ← book download → donate → Stripe flow (native)
 │   ├── index.tsx       ← edition picker (EPUB / PDF / M4B), mirrors web /download
 │   ├── donate.tsx      ← pay-what-you-want; opens web Stripe; offline-listen entry point

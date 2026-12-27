@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SUTTAS } from "@/content";
 import { sourceSlugs } from "@plain-dharma/content/source";
-import { getMoreSuttas } from "@plain-dharma/content/more";
+import { getMoreSuttas, moreSuttaPath, PATH_STEPS } from "@plain-dharma/content/more";
 import { suttaMtime } from "@/lib/sutta-dates";
 import { QUOTES } from "@/content/quotes";
 import { GLOSSARY, glossarySlug } from "@plain-dharma/content/glossary";
@@ -40,6 +40,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // EN-only pull quotes, each with a share graphic (see quotePages below)
     { url: `${SITE_URL}/quotes`,   lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE_URL}/more-suttas`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${SITE_URL}/path`,     lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE_URL}/remix`,    lastModified: now, changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/print`,    lastModified: now, changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/contribute`, lastModified: now, changeFrequency: "yearly", priority: 0.5 },
@@ -80,10 +81,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const moreSuttaPages: MetadataRoute.Sitemap = getMoreSuttas().map((s) => ({
-    url: `${SITE_URL}/more-suttas/${s.slug}`,
+    url: `${SITE_URL}${moreSuttaPath(s.slug)}`,
     lastModified: new Date(s.updated),
     changeFrequency: "yearly" as const,
     priority: 0.7,
+  }));
+
+  // Eightfold Path steps that have a talk (matches /path/[step]).
+  const pathStepPages: MetadataRoute.Sitemap = PATH_STEPS.filter(
+    (s) => s.core || s.suttas.length > 0,
+  ).map((s) => ({
+    url: `${SITE_URL}/path/${s.slug}`,
+    lastModified: now,
+    changeFrequency: "yearly" as const,
+    priority: 0.5,
   }));
 
   const quotePages: MetadataRoute.Sitemap = QUOTES.map((q) => ({
@@ -112,6 +123,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...zhSuttaPages,
     ...sourcePages,
     ...moreSuttaPages,
+    ...pathStepPages,
     ...quotePages,
     ...glossaryPages,
   ];

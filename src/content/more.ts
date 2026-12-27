@@ -2,20 +2,20 @@
 import type { MDXContent } from "mdx/types";
 import type { MoreSuttaSlug } from "@plain-dharma/content/more";
 import nakedKassapaPali from "@plain-dharma/content/more/pali/naked-kassapa.json";
-import seeingClearlyPali from "@plain-dharma/content/more/pali/seeing-clearly.json";
+import kaccanaPali from "@plain-dharma/content/more/pali/kaccana.json";
 import twoKindsPali from "@plain-dharma/content/more/pali/two-kinds-of-thought.json";
 import princeAbhayaPali from "@plain-dharma/content/more/pali/prince-abhaya.json";
 import adviceToRahulaPali from "@plain-dharma/content/more/pali/advice-to-rahula.json";
 import tradesPali from "@plain-dharma/content/more/pali/trades.json";
 import eightExcusesPali from "@plain-dharma/content/more/pali/eight-excuses.json";
+import stopBadThoughtsPali from "@plain-dharma/content/more/pali/stop-bad-thoughts.json";
 
 export * from "@plain-dharma/content/more";
 
 const LOADERS: Record<MoreSuttaSlug, () => Promise<{ default: MDXContent }>> = {
   "naked-kassapa": () =>
     import("@plain-dharma/content/more/en/naked-kassapa.mdx"),
-  "seeing-clearly": () =>
-    import("@plain-dharma/content/more/en/seeing-clearly.mdx"),
+  kaccana: () => import("@plain-dharma/content/more/en/kaccana.mdx"),
   "two-kinds-of-thought": () =>
     import("@plain-dharma/content/more/en/two-kinds-of-thought.mdx"),
   "prince-abhaya": () =>
@@ -25,16 +25,19 @@ const LOADERS: Record<MoreSuttaSlug, () => Promise<{ default: MDXContent }>> = {
   trades: () => import("@plain-dharma/content/more/en/trades.mdx"),
   "eight-excuses": () =>
     import("@plain-dharma/content/more/en/eight-excuses.mdx"),
+  "stop-bad-thoughts": () =>
+    import("@plain-dharma/content/more/en/stop-bad-thoughts.mdx"),
 };
 
 const PALI: Record<MoreSuttaSlug, Record<string, string>> = {
   "naked-kassapa": nakedKassapaPali,
-  "seeing-clearly": seeingClearlyPali,
+  kaccana: kaccanaPali,
   "two-kinds-of-thought": twoKindsPali,
   "prince-abhaya": princeAbhayaPali,
   "advice-to-rahula": adviceToRahulaPali,
   trades: tradesPali,
   "eight-excuses": eightExcusesPali,
+  "stop-bad-thoughts": stopBadThoughtsPali,
 };
 
 export async function loadMoreSutta(slug: MoreSuttaSlug): Promise<MDXContent> {

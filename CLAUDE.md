@@ -51,7 +51,7 @@ Adding a new sutta = update `SUTTAS`, add to `SUTTA_META`/`SUTTA_DISPLAY`, drop 
 **Routing.** App Router. English currently served at `/` with no locale prefix. `src/app/[slug]/page.tsx` calls `generateStaticParams` from `SUTTAS` and sets `dynamicParams = false`, so unknown slugs are build-time 404s. Locale routing under `app/[locale]/...` is planned but not implemented — see `docs/sitemap.md`.
 
 **Adjacent content modules** (canonical copies under `packages/content/`, imported via `@plain-dharma/content/*`):
-- `more.ts` + `more/` — website-only translations beyond the core six, served at `/more-suttas`. Not in `SUTTAS`, so they don't touch the book, audiobook, app or ZH. To add one: MDX in `more/en/`, Pāli JSON in `more/pali/`, an entry in `more.ts`, and a loader in `src/content/more.ts`
+- `more.ts` + `more/` — website-only translations beyond the core six, served at `/path/<step>/<sutta>` if they teach a step of the Eightfold Path (`PATH_STEPS`), otherwise at `/more-suttas/<sutta>` (`MORE_SUTTA_GROUPS`); link with `moreSuttaPath`. Not in `SUTTAS`, so they don't touch the book, audiobook, app or ZH. To add one: MDX in `more/en/`, Pāli JSON in `more/pali/`, an entry in `more.ts` (plus its step or group), and a loader in `src/content/more.ts`
 - `drops.ts` — editorial one-liners (`<Drop />`) and `PREFACE`/`CLOSING` framing for `/read`
 - `canonical-links.ts` — Pali Nikaya references + scholarly translation links
 - `glossary.ts` — glossary entries

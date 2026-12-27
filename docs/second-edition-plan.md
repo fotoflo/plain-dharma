@@ -34,7 +34,11 @@ Twelve of the 15 are published, and three are still to translate. The order and 
 | 14 | On Loving-Kindness (Snp 1.8) | Living it | | In the first edition |
 | 15 | How to Decide What to Believe (AN 3.65) | Living it | | In the first edition |
 
-*With Soṇa* (AN 6.55) was drafted for "making steady effort" and set aside. *Eight Excuses to Lie Down* (AN 8.80) is on the site in More Suttas, but it is not one of the 15.
+*With Soṇa* (AN 6.55) was drafted for "making steady effort" and set aside.
+
+**Appendix.** Two more talks are on the site, but they are not among the 15: *Eight Excuses to Lie Down* (AN 8.80) and *How to Stop Bad Thoughts* (MN 20).
+
+On the site, the path talks live at `/path/<step>/<talk>`, with the traditional name of the step in the address (`/path/right-view/kaccana`). Everything else is in More Suttas.
 
 ## How each talk gets made
 
@@ -45,7 +49,7 @@ One talk at a time, in path order. Alex reads every line before anything goes li
 3. **Read.** Alex reads the draft in chat and stops at any line that is unclear or sounds off.
 4. **Fix.** Each question gets answered from the texts, and the line gets rewritten. If a reader has to ask, the wording needs work.
 5. **Read again.** Alex reads the whole talk from the top.
-6. **Publish.** On Alex's go-ahead, it goes up in More Suttas with the original Pāli.
+6. **Publish.** On Alex's go-ahead, it goes up under its step at /path, or in More Suttas, with the original Pāli.
 
 ## House style
 

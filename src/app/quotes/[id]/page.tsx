@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getMeta } from "@plain-dharma/content";
 import { assetUrl, hasAsset } from "@plain-dharma/content/assets";
 import { ogBase, altLanguages, SITE_NAME, SITE_URL } from "@/lib/og-meta";
 import { breadcrumbJsonLd, graph } from "@/lib/structured-data";
@@ -9,7 +8,7 @@ import { Wash } from "@/components/Wash";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteActions } from "@/components/QuoteActions";
 import { QuoteSource } from "@/components/QuoteSource";
-import { QUOTES, getQuote } from "@/content/quotes";
+import { QUOTES, getQuote, getQuoteTalk } from "@/content/quotes";
 import { shortVideoUrl, quoteRef, quotationJsonLd } from "@/views/QuotesView";
 import { topicSlug } from "@/content/quotes";
 import { QUOTE_SOURCES, sourceRef } from "@/content/quote-sources";
@@ -27,12 +26,12 @@ type Props = { params: Promise<{ id: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const quote = getQuote((await params).id);
   if (!quote) return {};
-  const meta = getMeta("en", quote.sutta);
+  const talk = getQuoteTalk(quote.sutta);
   const short = quote.text.length > 60 ? quote.text.slice(0, 57).trimEnd() + "…" : quote.text;
   const title = `Buddha Quote on ${cap(quote.topics[0])}: “${short}”`;
   const source = QUOTE_SOURCES[quote.id];
   const kind = source.fit === "translation" ? "A real Buddha quote" : "The Buddha's teaching";
-  const description = `“${quote.text}” — the Buddha, ${meta.title} (${meta.pali_name}, ${sourceRef(quoteRef(quote), source)}). ${kind} in plain English, with the original Pāli and a free image to share.`;
+  const description = `“${quote.text}” — the Buddha, ${talk.title} (${talk.paliName}, ${sourceRef(quoteRef(quote), source)}). ${kind} in plain English, with the original Pāli and a free image to share.`;
   const url = `/quotes/${quote.id}`;
   return {
     title,
@@ -46,7 +45,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function QuotePage({ params }: Props) {
   const quote = getQuote((await params).id);
   if (!quote) notFound();
-  const meta = getMeta("en", quote.sutta);
+  const talk = getQuoteTalk(quote.sutta);
   const video = shortVideoUrl(quote);
   const i = QUOTES.indexOf(quote);
   const prev = QUOTES[(i - 1 + QUOTES.length) % QUOTES.length];
@@ -68,14 +67,14 @@ export default async function QuotePage({ params }: Props) {
       <Wash size="md" position="top-right" intensity={0.09} />
 
       <p className="relative font-sans text-xs uppercase tracking-[0.2em] text-link">
-        <Link href="/quotes">Buddha quotes</Link> · {meta.pali_name} · {quoteRef(quote)}
+        <Link href="/quotes">Buddha quotes</Link> · {talk.paliName} · {quoteRef(quote)}
       </p>
 
       <blockquote className="relative mt-6 font-serif text-3xl leading-snug text-ink sm:text-4xl">
         “{quote.text}”
       </blockquote>
       <p className="relative mt-4 font-serif text-lg italic text-ink/75">
-        — The Buddha, <Link href={`/${quote.sutta}`}>{meta.title}</Link>
+        — The Buddha, <Link href={talk.href}>{talk.title}</Link>
       </p>
       <p className="relative mt-2 font-sans text-xs text-ink/60">
         Buddha quote on{" "}
@@ -90,7 +89,7 @@ export default async function QuotePage({ params }: Props) {
       </p>
 
       <div className="relative mt-6">
-        <QuoteActions id={quote.id} text={quote.text} source={meta.title} videoUrl={video} />
+        <QuoteActions id={quote.id} text={quote.text} source={talk.title} videoUrl={video} />
       </div>
 
       <div className="relative mt-10 grid gap-6 sm:grid-cols-2">
@@ -98,7 +97,7 @@ export default async function QuotePage({ params }: Props) {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={`/quotes/${quote.id}/buddha-quote.png`}
-            alt={`Buddha quote on ${quote.topics[0]}: “${quote.text}” — ${meta.title}, ${quoteRef(quote)}`}
+            alt={`Buddha quote on ${quote.topics[0]}: “${quote.text}” — ${talk.title}, ${quoteRef(quote)}`}
             width={1080}
             height={1080}
             className="w-full rounded-md ring-1 ring-divider"
@@ -114,7 +113,7 @@ export default async function QuotePage({ params }: Props) {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={`/quotes/${quote.id}/buddha-quote-photo.png`}
-            alt={`Buddha statue with the quote “${quote.text}” — the Buddha, ${meta.title}`}
+            alt={`Buddha statue with the quote “${quote.text}” — the Buddha, ${talk.title}`}
             width={1080}
             height={1080}
             loading="lazy"
@@ -142,9 +141,11 @@ export default async function QuotePage({ params }: Props) {
       <QuoteSource quote={quote} />
 
       <p className="relative mt-10 font-serif text-base leading-relaxed text-ink/75">
-        This line is from <Link href={`/${quote.sutta}`}>{meta.title}</Link>{" "}
-        ({meta.pali_name}, {quoteRef(quote)} in the Pāli Canon). {meta.subtitle}{" "}
-        Read the whole teaching in plain English, or listen to it, free.
+        This line is from <Link href={talk.href}>{talk.title}</Link>{" "}
+        ({talk.paliName}, {quoteRef(quote)} in the Pāli Canon). {talk.subtitle}{" "}
+        {talk.core
+          ? "Read the whole teaching in plain English, or listen to it, free."
+          : "Read the whole teaching in plain English, free."}
       </p>
 
       {more.length > 0 && (

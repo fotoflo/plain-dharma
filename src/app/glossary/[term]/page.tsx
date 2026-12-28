@@ -14,7 +14,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { graph, breadcrumbJsonLd } from "@/lib/structured-data";
 import { Wash } from "@/components/Wash";
 import { SuttaIllustration } from "@/components/SuttaIllustration";
-import { QUOTES, type Quote } from "@/content/quotes";
+import { QUOTES, getQuoteTalk, type Quote } from "@/content/quotes";
 
 /**
  * One page per glossary term. The single /glossary page drew impressions for
@@ -245,7 +245,7 @@ export default async function GlossaryTermPage({
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={`/quotes/${quote.id}/buddha-quote.png`}
-              alt={`“${quote.text}” — the Buddha, ${getMeta("en", quote.sutta).title}`}
+              alt={`“${quote.text}” — the Buddha, ${getQuoteTalk(quote.sutta).title}`}
               width={540}
               height={540}
               loading="lazy"
@@ -254,7 +254,7 @@ export default async function GlossaryTermPage({
           </Link>
           <figcaption className="mt-3 text-center font-sans text-xs text-ink/60">
             From{" "}
-            <Link href={`/${quote.sutta}`}>{getMeta("en", quote.sutta).title}</Link>
+            <Link href={getQuoteTalk(quote.sutta).href}>{getQuoteTalk(quote.sutta).title}</Link>
             {" · "}
             <Link href="/quotes">More quotes</Link>
           </figcaption>

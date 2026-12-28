@@ -1,11 +1,18 @@
 import Link from "next/link";
-import { getSuttasInOrder, getMeta } from "@plain-dharma/content";
-import { CANONICAL_LINKS } from "@plain-dharma/content/canonical-links";
 import { assetUrl, hasAsset } from "@plain-dharma/content/assets";
 import { Wash } from "@/components/Wash";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteActions } from "@/components/QuoteActions";
-import { QUOTES, FAKE_QUOTES, getQuote, quoteTopics, topicSlug, type Quote } from "@/content/quotes";
+import {
+  QUOTES,
+  FAKE_QUOTES,
+  getQuote,
+  getQuoteTalk,
+  quoteTalks,
+  quoteTopics,
+  topicSlug,
+  type Quote,
+} from "@/content/quotes";
 import { QUOTE_SOURCES, sourceRef } from "@/content/quote-sources";
 import { SITE_NAME, SITE_URL } from "@/lib/og-meta";
 import { breadcrumbJsonLd, graph } from "@/lib/structured-data";
@@ -16,7 +23,7 @@ export function shortVideoUrl(q: Quote): string | undefined {
 }
 
 /** "SN 56.11", the canonical reference of the sutta a quote comes from. */
-export const quoteRef = (q: Quote) => CANONICAL_LINKS[q.sutta].paliReference;
+export const quoteRef = (q: Quote) => getQuoteTalk(q.sutta).reference;
 
 /**
  * The quote graphic as an ImageObject with its licence. Google Images shows a
@@ -24,7 +31,7 @@ export const quoteRef = (q: Quote) => CANONICAL_LINKS[q.sutta].paliReference;
  * and the credit line beside them.
  */
 export function quoteImageJsonLd(q: Quote, variant: "art" | "photo" = "art") {
-  const meta = getMeta("en", q.sutta);
+  const talk = getQuoteTalk(q.sutta);
   const file = variant === "photo" ? "buddha-quote-photo.png" : "buddha-quote.png";
   return {
     "@type": "ImageObject",
@@ -35,7 +42,7 @@ export function quoteImageJsonLd(q: Quote, variant: "art" | "photo" = "art") {
     height: 1080,
     encodingFormat: "image/png",
     name: `Buddha quote on ${q.topics[0]}`,
-    caption: `“${q.text}” — the Buddha, ${meta.title} (${quoteRef(q)})`,
+    caption: `“${q.text}” — the Buddha, ${talk.title} (${quoteRef(q)})`,
     license: "https://creativecommons.org/publicdomain/zero/1.0/",
     acquireLicensePage: `${SITE_URL}/quotes#about`,
     creditText: "Plain Dharma (plaindharma.com)",
@@ -46,7 +53,7 @@ export function quoteImageJsonLd(q: Quote, variant: "art" | "photo" = "art") {
 
 /** schema.org Quotation for one quote: shared by /quotes and /quotes/<id>. */
 export function quotationJsonLd(q: Quote) {
-  const meta = getMeta("en", q.sutta);
+  const talk = getQuoteTalk(q.sutta);
   return {
     "@type": "Quotation",
     "@id": `${SITE_URL}/quotes/${q.id}#quote`,
@@ -57,10 +64,10 @@ export function quotationJsonLd(q: Quote) {
     about: q.topics.map((t) => ({ "@type": "Thing", name: t })),
     isPartOf: {
       "@type": "Article",
-      "@id": `${SITE_URL}/${q.sutta}#article`,
-      name: meta.title,
-      alternateName: `${meta.pali_name} (${quoteRef(q)})`,
-      url: `${SITE_URL}/${q.sutta}`,
+      "@id": `${SITE_URL}${talk.href}#article`,
+      name: talk.title,
+      alternateName: `${talk.paliName} (${quoteRef(q)})`,
+      url: `${SITE_URL}${talk.href}`,
     },
     image: [quoteImageJsonLd(q), quoteImageJsonLd(q, "photo")],
     license: "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -76,7 +83,7 @@ const FAQ: { q: string; a: React.ReactNode }[] = [
     a: (
       <>
         Yes. Every line here is taken word for word from a plain-English
-        translation of six early Pāli suttas, the oldest record of what the
+        translation of the early Pāli suttas, the oldest record of what the
         Buddha taught. Each quote names the talk it comes from and its
         reference in the Pāli Canon (like SN 56.11), so you can check it
         against the original Pāli on the quote&rsquo;s own page. Where a
@@ -113,9 +120,7 @@ const FAQ: { q: string; a: React.ReactNode }[] = [
 
 /** plaindharma.com/quotes — every pull quote, by teaching and by topic, each ready to share. */
 export function QuotesView() {
-  const suttas = getSuttasInOrder("en").filter((s) =>
-    QUOTES.some((q) => q.sutta === s.slug),
-  );
+  const talks = quoteTalks();
   const topics = quoteTopics();
 
   const jsonLd = graph([
@@ -125,7 +130,7 @@ export function QuotesView() {
       url: `${SITE_URL}/quotes`,
       name: "Real Buddha quotes, in plain English",
       description:
-        "Quotes from six early Buddhist suttas, word for word from a plain-English translation, each with its Pāli Canon reference and a free image.",
+        "Quotes from the early Buddhist suttas, word for word from a plain-English translation, each with its Pāli Canon reference and a free image.",
       inLanguage: "en",
       isAccessibleForFree: true,
       license: "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -175,7 +180,7 @@ export function QuotesView() {
               [String(QUOTES.length), "real quotes"],
               [String(QUOTES.length * 2), "free images"],
               [String(videoCount), "narrated videos"],
-              ["6", "sourced suttas"],
+              [String(talks.length), "sourced suttas"],
             ].map(([n, label]) => (
               <div key={label} className="rounded-xl border border-divider px-4 py-3">
                 <dt className="sr-only">{label}</dt>
@@ -223,7 +228,7 @@ export function QuotesView() {
       </header>
 
       <nav aria-label="Teachings" id="gallery" className="relative mt-20 flex scroll-mt-24 flex-wrap gap-2 font-sans text-sm">
-        {suttas.map((s) => (
+        {talks.map((s) => (
           <a key={s.slug} href={`#${s.slug}`} className={chip}>
             {s.title}
           </a>
@@ -232,18 +237,17 @@ export function QuotesView() {
         <a href="#fake-buddha-quotes" className={chip}>Fake Buddha quotes</a>
       </nav>
 
-      {suttas.map((s) => {
-        const meta = getMeta("en", s.slug);
-        const ref = CANONICAL_LINKS[s.slug].paliReference;
+      {talks.map((s) => {
+        const ref = s.reference;
         return (
           <section key={s.slug} id={s.slug} className="relative mt-16 scroll-mt-24">
             <p className={kicker}>
-              {meta.pali_name} · {ref}
+              {s.paliName} · {ref}
             </p>
             <h2 className="mt-2 font-serif text-3xl text-ink">
-              Buddha quotes from <Link href={`/${s.slug}`}>{meta.title}</Link>
+              Buddha quotes from <Link href={s.href}>{s.title}</Link>
             </h2>
-            <p className="mt-2 max-w-2xl font-serif text-base text-ink/70">{meta.subtitle}</p>
+            <p className="mt-2 max-w-2xl font-serif text-base text-ink/70">{s.subtitle}</p>
             <ul className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
               {QUOTES.filter((q) => q.sutta === s.slug).map((q, i) => {
                 const video = shortVideoUrl(q);
@@ -289,7 +293,7 @@ export function QuotesView() {
                       ))}
                     </p>
                     <div className="mt-3">
-                      <QuoteActions id={q.id} text={q.text} source={meta.title} videoUrl={video} />
+                      <QuoteActions id={q.id} text={q.text} source={s.title} videoUrl={video} />
                     </div>
                   </li>
                 );
@@ -340,7 +344,7 @@ export function QuotesView() {
         <ul className="mt-8 space-y-10">
           {FAKE_QUOTES.map((f) => {
             const real = getQuote(f.real)!;
-            const realMeta = getMeta("en", real.sutta);
+            const realTalk = getQuoteTalk(real.sutta);
             return (
               <li key={f.real + f.fake.slice(0, 12)} className="grid gap-4 sm:grid-cols-2">
                 <div>
@@ -356,7 +360,7 @@ export function QuotesView() {
                     <Link href={`/quotes/${real.id}`} className="text-ink">&ldquo;{real.text}&rdquo;</Link>
                   </p>
                   <p className="mt-2 font-serif text-sm italic text-ink/70">
-                    {realMeta.title}, {quoteRef(real)}
+                    {realTalk.title}, {quoteRef(real)}
                   </p>
                 </div>
               </li>

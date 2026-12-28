@@ -7,6 +7,8 @@
 // beside our own plain-English translation. There is no equivalent alignment for
 // the zh surface, so `getCanonical` is only wired up for `en`.
 import type { SuttaSlug } from "@plain-dharma/content";
+import { isMoreSuttaSlug, type MoreSuttaSlug } from "@plain-dharma/content/more";
+import { getMorePaliSegments } from "@plain-dharma/content/more-pali";
 
 import firstTalk from "@plain-dharma/content/canonical/first-talk.json";
 import notSelf from "@plain-dharma/content/canonical/not-self.json";
@@ -105,13 +107,22 @@ export function getCanonical(slug: SuttaSlug): Canonical {
   };
 }
 
+/** The More talks carry the Pāli only, so their `translation` is empty. */
+function segmentDoc(slug: SuttaSlug | MoreSuttaSlug) {
+  if (!isMoreSuttaSlug(slug)) return DOCS[slug];
+  const pali = getMorePaliSegments(slug);
+  const order = Object.keys(pali);
+  const translation: Record<string, string> = {};
+  return { uid: order[0].split(":")[0], order, pali, translation };
+}
+
 /** The Pāli and Sujato's English for a run of segments ("2.1" to "2.3"), inclusive. */
-export function getSegments(slug: SuttaSlug, from: string, to: string) {
-  const doc = DOCS[slug];
+export function getSegments(slug: SuttaSlug | MoreSuttaSlug, from: string, to: string) {
+  const doc = segmentDoc(slug);
   const start = doc.order.indexOf(`${doc.uid}:${from}`);
   const end = doc.order.indexOf(`${doc.uid}:${to}`);
   if (start < 0 || end < start) {
-    throw new Error(`No segments ${doc.uid}:${from}–${to} in canonical/${slug}.json`);
+    throw new Error(`No segments ${doc.uid}:${from}–${to} for ${slug}`);
   }
   const ids = doc.order.slice(start, end + 1);
   // <j> marks a line break in SuttaCentral's verse; <em> is dropped here.

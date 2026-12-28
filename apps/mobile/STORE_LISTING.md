@@ -48,8 +48,8 @@ timing, country availability, iPhone-only vs iPad.
 
 | Field | Value |
 |---|---|
-| **Name** (≤30 → 12) | `Plain Dharma` |
-| **Subtitle** (≤30 → 25) | `Old wisdom, plain English` |
+| **Name** (≤30 → 29) | `Plain Dharma: Buddhist Sutras` |
+| **Subtitle** (≤30 → 27) | `The Buddha in plain English` |
 | **Bundle ID** | `com.plaindharma.app` |
 | **SKU** (internal, not shown) | `plaindharma-ios` `[DECIDE — any unique string]` |
 | **Apple ID** | `6774981366` (auto) |
@@ -101,7 +101,7 @@ Kids → **No**. Result: **4+**.
 |---|---|
 | **Promotional Text** (≤170 → 161; editable without review) | *(block below)* |
 | **Description** (≤4000) | *(block below)* |
-| **Keywords** (≤100 → 98) | *(block below)* |
+| **Keywords** (≤100 → 100) | *(block below)* |
 | **Support URL** | `https://plaindharma.com/contribute` |
 | **Marketing URL** (optional) | `https://plaindharma.com` |
 | **Version** | `1.0.0` |
@@ -117,7 +117,7 @@ Six foundational Buddhist teachings in plain modern English. Free to read, liste
 
 **Keywords**
 ```
-buddhism,buddhist,sutta,sutra,dharma,meditation,mindfulness,pali,theravada,scripture,audiobook,zen
+buddhism,teachings,sutta,pali,canon,theravada,mindfulness,meditation,audiobook,scripture,dhamma,talk
 ```
 
 **Description**
@@ -135,7 +135,7 @@ Six short sutras sit at the root of the whole tradition. Here they are, side by 
 
 Read them. Listen to them — every talk is narrated, with a calm, unhurried pace, and you can download the whole collection for offline listening on a plane or away from signal. Switch between light and dark, adjust the type size and contrast, and read in a serif or a high-legibility face.
 
-Everything here is free. No ads. No account. No tracking. The entire text and narration are released under CC0 — the public domain — so you're free to read, copy, print, share, and reuse any of it, for any purpose, forever.
+Everything here is free. No ads. No account needed. The entire text and narration are released under CC0 — the public domain — so you're free to read, copy, print, share, and reuse any of it, for any purpose, forever.
 
 A gift, freely given.
 

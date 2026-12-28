@@ -16,7 +16,8 @@ import { Wash } from "@/components/Wash";
 import { Drop } from "@/components/Drop";
 import { Preface } from "@/components/Preface";
 import { CanonicalLinks } from "@/components/CanonicalLinks";
-import { QUOTES } from "@/content/quotes";
+import { QuotesFromTalk } from "@/components/QuotesFromTalk";
+import { SEARCH_NOTES } from "@/content/search-notes";
 import { ReadingControls } from "@/components/ReadingControls";
 import { FloatingAudioPlayer } from "@/components/FloatingAudioPlayer";
 
@@ -31,6 +32,7 @@ export async function SuttaView({ locale, slug }: SuttaViewProps) {
   const Content = await loadSutta(locale, slug);
   const { prev, next } = getNeighbors(locale, slug);
   const manifest = await getAudioManifest(locale, slug);
+  const notes = locale === "en" ? SEARCH_NOTES[slug] : undefined;
 
   return (
     <>
@@ -56,6 +58,11 @@ export async function SuttaView({ locale, slug }: SuttaViewProps) {
           <p className="mt-4 font-serif text-[1.125em] italic leading-relaxed text-ink/70">
             {meta.subtitle}
           </p>
+          {notes?.alsoCalled && (
+            <p className="mt-3 font-sans text-sm text-ink/70">
+              Also called the {notes.alsoCalled}.
+            </p>
+          )}
         </header>
 
         {manifest && (
@@ -80,28 +87,21 @@ export async function SuttaView({ locale, slug }: SuttaViewProps) {
           <Drop text={DROPS[locale][slug]} />
         </div>
 
+        {notes?.meaning && (
+          <section className="mt-12 border-t border-divider/80 pt-8">
+            <h2 className="font-serif text-2xl text-ink">{notes.meaning.heading}</h2>
+            {notes.meaning.paragraphs.map((p) => (
+              <p key={p} className="mt-4 font-serif text-lg leading-relaxed text-ink/80">
+                {p}
+              </p>
+            ))}
+          </section>
+        )}
+
         <CanonicalLinks locale={locale} slug={slug} />
 
         {/* EN-only: the quote pages and graphics are English. */}
-        {locale === "en" && QUOTES.some((q) => q.sutta === slug) && (
-          <section className="mt-12 border-t border-divider/80 pt-8">
-            <h2 className="font-sans text-xs uppercase tracking-[0.2em] text-link">
-              Quotes from this teaching
-            </h2>
-            <ul className="mt-4 space-y-2 font-serif text-base">
-              {QUOTES.filter((q) => q.sutta === slug).map((q) => (
-                <li key={q.id}>
-                  <Link href={`/quotes/${q.id}`}>“{q.text}”</Link>
-                </li>
-              ))}
-            </ul>
-            <p className="mt-3 font-sans text-sm">
-              <Link href="/quotes" className="text-link hover:text-accent">
-                All Buddha quotes, with free images →
-              </Link>
-            </p>
-          </section>
-        )}
+        {locale === "en" && <QuotesFromTalk slug={slug} />}
 
         {hasSourceView(locale, slug) && (
           <div className="mt-8 text-center">

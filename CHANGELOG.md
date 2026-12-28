@@ -7,6 +7,8 @@ Weft writes this file as cards ship; a version bump moves Unreleased under the n
 
 ### Added
 
+- **Nine quotes from the newer talks on /quotes,** each with its Pāli, its own page and two images. The More Suttas pages now end with their quotes too. `src/content/quotes.ts`, `src/content/quote-sources.ts`, `src/components/QuotesFromTalk.tsx`
+- **"What the Fire Sermon means",** a short answer at the end of the Fire Sermon page. Four talk pages also show the name people search for, such as "Also called the Satipatthana Sutta, or the Mindfulness Sutra". Website only. `src/content/search-notes.ts`
 - **The app shows how often you've read each talk:** Read once, Read twice, Read 10 times. A reading counts when you reach the end and had the page open long enough to have read it. The counts stay on the phone. `apps/mobile/src/lib/reads.ts`, `apps/mobile/src/lib/useReadCounter.ts`
 - **Topics in the app.** Each talk ends with its category and tags, and Home lists the categories. Tap one for the talks that share it. AI chose the tags. `packages/content/sutta-tags.json`, `apps/mobile/src/content/topics.ts`
 - **A Listen tab in the app,** with all six talks, their sections and the offline download. `apps/mobile/src/app/(tabs)/listen.tsx`
@@ -30,6 +32,7 @@ Weft writes this file as cards ship; a version bump moves Unreleased under the n
 
 ### Changed
 
+- **Page titles and the App Store listing use the words people search for.** New search titles for the Metta, Mindfulness, Read, Download, How to Stop Bad Thoughts and Advice to Rāhula pages. The App Store name becomes "Plain Dharma: Buddhist Sutras" and the subtitle "The Buddha in plain English", from 1.1.0. The listing no longer says "no tracking", because the app sends screen views to Google Analytics. `apps/mobile/store.config.json`, `docs/architecture/seo.md`
 - **Simpler screens in the app.** A talk has one ••• menu for Listen, Share, My notes, Narrate and the text settings, and nothing floats over the text. Listening is one playlist of all six wherever you start: the next talk plays by itself, the contents open at the talk you're on, and there's a short thank-you after the sixth. Home shows the six first and offers to carry on where you stopped. The record screen has one button and its own menu. `apps/mobile/src/components/player/`, `apps/mobile/src/components/TalkMenu.tsx`, `apps/mobile/src/lib/place.ts`
 - **Narrators read the talk's traditional name too,** such as Dhammacakkappavattana Sutra, between the title and the subtitle. Takes already recorded still count. Comes with the same release as Go back. `packages/content/narration.ts`
 - **Go back a paragraph while narrating.** A Go back button reads the previous paragraph again and carries on from there; the earlier reading is kept as a take. A bar now marks the paragraph to read, during the countdown too. Not in 1.1.0 (23); it comes with the next app release. `apps/mobile/src/narration/`, `packages/content/narration.ts`

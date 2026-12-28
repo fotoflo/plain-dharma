@@ -31,3 +31,8 @@ export function getMorePali(slug: MoreSuttaSlug): string[] {
   }
   return [...groups.values()].map((segments) => segments.join(" "));
 }
+
+/** Every Pāli segment of a talk, keyed by SuttaCentral id ("mn20:3.1"), in order. */
+export function getMorePaliSegments(slug: MoreSuttaSlug): Record<string, string> {
+  return PALI[slug];
+}

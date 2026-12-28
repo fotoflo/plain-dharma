@@ -1,12 +1,10 @@
 import { ImageResponse } from "next/og";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
-import { getMeta } from "@plain-dharma/content";
 import { publicImageDataUrl } from "@/lib/og-card";
-import { CANONICAL_LINKS } from "@plain-dharma/content/canonical-links";
 import { getSegments } from "@/content/canonical";
 import { QUOTE_SOURCES, sourceRef } from "@/content/quote-sources";
-import type { Quote } from "@/content/quotes";
+import { getQuoteTalk, type Quote } from "@/content/quotes";
 
 // The quote graphic: one quote on parchment, in Garamond, with the teaching
 // it comes from and its illustration. Two shapes from one layout:
@@ -74,17 +72,19 @@ function smallPrint(quote: Quote) {
   const source = QUOTE_SOURCES[quote.id];
   if (!source) throw new Error(`Quote "${quote.id}" needs a source in quote-sources.ts`);
   const { pali } = getSegments(quote.sutta, source.from, source.to);
-  const { paliReference } = CANONICAL_LINKS[quote.sutta];
+  const talk = getQuoteTalk(quote.sutta);
   return {
     pali: splitDots((source.card ?? pali).replace(/[“”‘’]/g, "").trim()),
-    ref: `${getMeta("en", quote.sutta).pali_name}, ${sourceRef(paliReference, source)}`,
+    ref: `${talk.paliName}, ${sourceRef(talk.reference, source)}`,
   };
 }
 
 export async function renderQuoteCard(quote: Quote, shape: "square" | "og") {
+  // The More talks have no illustration, so they borrow the First Talk's.
+  const artSlug = getQuoteTalk(quote.sutta).core ? quote.sutta : "first-talk";
   const [fonts, art] = await Promise.all([
     loadFonts(),
-    publicImageDataUrl(`/illustrations/${quote.sutta}.png`),
+    publicImageDataUrl(`/illustrations/${artSlug}.png`),
   ]);
   const { pali, ref } = smallPrint(quote);
   const size = shape === "square" ? QUOTE_SQUARE : QUOTE_OG;

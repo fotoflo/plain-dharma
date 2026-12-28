@@ -8,7 +8,7 @@ import { BOOK_LINKS } from "@/lib/book-links";
 import { StoreBadges } from "@/components/StoreBadges";
 import { PRINTSHOP_EDITIONS } from "@/content/printshop";
 
-const TITLE = "Free Dharma Download: Buddha's Teachings PDF & Audiobook";
+const TITLE = "Free Buddhist Book: PDF and Audiobook Download";
 const DESCRIPTION =
   "Download the Buddha's six foundational teachings in plain English, free: PDF ebook and narrated audiobook, yours to keep, copy and share. Or get the paperback.";
 

@@ -4,6 +4,7 @@
 import { readFileSync } from "node:fs";
 import { QUOTES } from "../src/content/quotes";
 import { QUOTE_SOURCES } from "../src/content/quote-sources";
+import { isMoreSuttaSlug } from "../packages/content/more";
 
 const norm = (s: string) =>
   s
@@ -15,9 +16,20 @@ const norm = (s: string) =>
     .trim()
     .toLowerCase();
 
+/** The More talks are stored as a plain map of segment id to Pāli. */
+function paliDoc(slug: string): { uid: string; order: string[]; pali: Record<string, string> } {
+  if (!isMoreSuttaSlug(slug)) {
+    return JSON.parse(readFileSync(`packages/content/canonical/${slug}.json`, "utf8"));
+  }
+  const pali = JSON.parse(readFileSync(`packages/content/more/pali/${slug}.json`, "utf8"));
+  const order = Object.keys(pali);
+  return { uid: order[0].split(":")[0], order, pali };
+}
+
 let bad = 0;
 for (const q of QUOTES) {
-  const mdx = norm(readFileSync(`packages/content/en/${q.sutta}.mdx`, "utf8"));
+  const dir = isMoreSuttaSlug(q.sutta) ? "more/en" : "en";
+  const mdx = norm(readFileSync(`packages/content/${dir}/${q.sutta}.mdx`, "utf8"));
   if (!mdx.includes(norm(q.text))) {
     bad++;
     console.log(`✗ ${q.id} (${q.sutta}): not found verbatim`);
@@ -26,7 +38,7 @@ for (const q of QUOTES) {
 for (const q of QUOTES) {
   const src = QUOTE_SOURCES[q.id];
   if (!src) { bad++; console.log(`✗ ${q.id}: no Pāli source`); continue; }
-  const doc = JSON.parse(readFileSync(`packages/content/canonical/${q.sutta}.json`, "utf8"));
+  const doc = paliDoc(q.sutta);
   const [a, b] = [src.from, src.to].map((n) => doc.order.indexOf(`${doc.uid}:${n}`));
   if (a < 0 || b < a) { bad++; console.log(`✗ ${q.id}: bad segments ${src.from}–${src.to}`); }
   const passage = doc.order.slice(a, b + 1).map((id: string) => doc.pali[id].replace(/<[^>]+>/g, "").trim()).join(" ");

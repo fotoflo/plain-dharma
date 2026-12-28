@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SUTTAS } from "@/content";
 import { sourceSlugs } from "@plain-dharma/content/source";
-import { getMoreSuttas, moreSuttaPath, PATH_STEPS } from "@plain-dharma/content/more";
+import { getMoreSutta, getMoreSuttas, isMoreSuttaSlug, moreSuttaPath, PATH_STEPS } from "@plain-dharma/content/more";
 import { suttaMtime } from "@/lib/sutta-dates";
 import { QUOTES } from "@/content/quotes";
 import { GLOSSARY, glossarySlug } from "@plain-dharma/content/glossary";
@@ -99,7 +99,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const quotePages: MetadataRoute.Sitemap = QUOTES.map((q) => ({
     url: `${SITE_URL}/quotes/${q.id}`,
-    lastModified: suttaMtime(q.sutta, "en"),
+    lastModified: isMoreSuttaSlug(q.sutta)
+      ? new Date(getMoreSutta(q.sutta).updated)
+      : suttaMtime(q.sutta, "en"),
     changeFrequency: "yearly" as const,
     priority: 0.5,
     // Image sitemap entry, so the quote graphic is found by Google Images.

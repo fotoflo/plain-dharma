@@ -37,12 +37,12 @@ const SEO: Record<SuttaSlug, { title: string; description: string }> = {
       "The Buddha's Fire Sermon in plain modern English: everything is burning, with wanting, anger and confusion, and how to let go. Free to read and hear.",
   },
   "loving-kindness": {
-    title: "Loving-Kindness in Plain English: The Mettā Sutta",
+    title: "The Metta Sutta in Plain English (Loving-Kindness)",
     description:
       "The Mettā Sutta, the Buddha's teaching on loving-kindness, in plain modern English. Short, almost a poem. Read online free, or download the PDF and audio.",
   },
   mindfulness: {
-    title: "The Foundations of Mindfulness (Satipaṭṭhāna Sutta)",
+    title: "The Four Foundations of Mindfulness (Satipatthana Sutta)",
     description:
       "The Satipaṭṭhāna Sutta in plain modern English: the Buddha's step-by-step guide to mindfulness of body, feelings, mind and experience. Free to read and hear.",
   },

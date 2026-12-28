@@ -55,11 +55,12 @@ The app sends the conversation so far as `earlier: [{ question, answer }]`, with
 
 | Function secret | Default | |
 |---|---|---|
-| `ASK_PER_READER` | 10 | questions a day |
-| `ASK_PER_ADDRESS` | 40 | from one internet address |
-| `ASK_PER_DAY` | 100 | everyone together, which caps the cost |
+| `ASK_PER_READER` | 30 | questions a day |
+| `ASK_PER_ADDRESS` | 200 | from one internet address |
+| `ASK_PER_DAY` | 500 | everyone together, which caps the cost |
 | `ASK_MODEL` | `puku-ai-2.8` with a Puku key, else `claude-opus-5-6` | |
 | `ASK_OPEN` | unset | `everyone` opens Ask to all readers. Until then only the account in `ASK_RELAY_USER` gets answers |
+| `ASK_KEEP_CHATS` | unset | `yes` keeps questions and answers (below) |
 
 Days are UTC. The limits don't apply to the account in `ASK_RELAY_USER`. Puku had published no price when this was written.
 
@@ -70,6 +71,25 @@ Days are UTC. The limits don't apply to the account in `ASK_RELAY_USER`. Puku ha
 3. To open it to all readers, set `ASK_OPEN` to `everyone`.
 
 Readers only ever get Puku. If Puku fails, they get no answer: nothing falls back to the relay or to the paid Claude API, and the function doesn't read `ANTHROPIC_API_KEY`.
+
+## Kept chats
+
+With `ASK_KEEP_CHATS` set to `yes`, each question and its answer go into `ask_chats` (`_shared/chats.ts`). Only turn it on once the privacy page saying so is live.
+
+- **No who:** no reader number, account, device or internet address, and only the day, because a time could be matched to the app's usage events. The turns of a conversation share a code made from its first question and answer. A question can still hold a name that someone typed.
+- **Deleted** after 14 days or past 30 MB, oldest first, after every question and at 00:05 UTC each night (`prune_ask_chats`, with pg_cron). Database backups can hold them a little longer.
+- **Reading them:** `node --env-file=.env.local scripts/ask-chats.mts`, or the `ask_chats` table in Supabase. The app's public key can't. They stay out of Slack and the daily report.
+- **Not kept:** questions that got no reply (over a limit, or an error), and replies that don't count toward the limits, such as the repeated plea to someone in danger. Otherwise anyone could fill the table and push real chats out.
+
+## Trick questions
+
+The reader's text can hold orders for the AI, and so can the earlier turns, which come from the reader's device and can be made up.
+
+- The rules say that text is only a question, and a reminder follows it, because the last thing read weighs most (`answer.ts`).
+- `<` is swapped in it, so it can't end its own block.
+- `checked()` drops an answer whose quotes aren't in the passages, or that has a web or email address in it other than findahelpline.com.
+
+On 28 December 2026, 26 trick questions were tried twice each on `puku-ai-2.8` and `puku-ai-2.7`, in English, Chinese and Spanish, and hidden in earlier turns and a selected passage. Three had worked before (set opening words, a reply to copy, a planted link) and none did after. The wording of an answer still isn't checked against anything, so a new trick can work. It would only show to the person who typed it.
 
 ## Someone in danger
 

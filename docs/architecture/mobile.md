@@ -99,11 +99,22 @@ unchanged. Home lists the extra talks under the six (English copy, as on the web
 - **Carry on** (`lib/place.ts`): the last section read or heard, one for the whole
   app. The reader saves it on scroll and the audio saves it on every new section.
   Home links to `/<slug>?at=<section>`. Hearing all six clears it.
+- **Read counts** (`lib/reads.ts`, `lib/useReadCounter.ts`): kept on the phone. A
+  reading counts when the reader scrolls to the end by hand and has had the page open
+  for at least a third of a normal reading time. Following the audio doesn't count.
+  Carrying on part-way is the same reading; going back to the top starts another.
+- **Topics** (`content/topics.ts`): one category and a few tags per talk, from
+  `packages/content/sutta-tags.json`. `scripts/draft-suttas.ts tag` (on
+  `feat/draft-suttas`) writes that file, so change the lists there. A new tag needs its
+  Chinese name in `topics.ts`. `/topic/<name>` lists the talks; a category and a tag can
+  differ only by a capital ("Meditation", "meditation").
+- **Tabs:** Home, Read, Listen, More. Listen is the player's contents list as a page
+  (`components/player/Playlist.tsx` draws both).
 
 ### AI preview (hidden)
 
 `src/ai-preview/` has the screens for sutta search, AI drafts beside the Pāli,
-funding a human review, and Ask about this talk. They use sample data: nothing goes
+funding a human review, Ask about this talk, and the Ask tab. They use sample data: nothing goes
 to Claude and no money moves. `flag.ts` needs both a dev build and
 `EXPO_PUBLIC_AI_PREVIEW=1`, so no store, TestFlight or OTA build can show them:
 

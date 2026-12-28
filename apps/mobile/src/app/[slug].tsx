@@ -3,7 +3,7 @@ import { isMoreSuttaSlug } from "@plain-dharma/content/more";
 import { findSourceRow, hasSourceView, type SourceRow } from "@plain-dharma/content/source";
 import { Ionicons } from "@expo/vector-icons";
 import { NARRATABLE } from "@plain-dharma/content/narration";
-import { Link, useLocalSearchParams, useRouter } from "expo-router";
+import { Link, useLocalSearchParams, useNavigation, useRouter } from "expo-router";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   Dimensions,
@@ -32,15 +32,18 @@ import { PlayerBar } from "@/components/player/PlayerBar";
 import { shareLink, usePlayer } from "@/components/player/PlayerSheet";
 import { HEADER_HEIGHT, ScreenHeader } from "@/components/ScreenHeader";
 import { useSheet } from "@/components/Sheet";
+import { SuttaEnd } from "@/components/SuttaEnd";
 import { SourcePeek } from "@/components/SourcePeek";
 import { TalkMenu } from "@/components/TalkMenu";
 import { Txt } from "@/components/Txt";
 import { getSuttaMarkdown, splitSections, type ContentSection } from "@/content/markdown";
 import { getTalkHeader, isTalkSlug, talkWebPath } from "@/content/talk";
+import { topicsOf } from "@/content/topics";
 import { EnglishOnly, useLocale, useZhConvert } from "@/i18n/LocaleContext";
 import { useStrings } from "@/i18n/strings";
 import { savePlace } from "@/lib/place";
 import { SITE_ORIGIN } from "@/lib/site";
+import { useReadCounter } from "@/lib/useReadCounter";
 import { GlobalNotesPanel } from "@/marginalia/GlobalNotesPanel";
 import { MarginNotesPanel } from "@/marginalia/MarginNotesPanel";
 import { NoteComposer } from "@/marginalia/NoteComposer";
@@ -65,6 +68,10 @@ import { CONTRAST_BG, FONTS } from "@/theme/tokens";
 
 const PAGE_PADDING = 24;
 
+/** Where to scroll to for a passage, given its section's place on the page. */
+const passageTop = (y: number, height: number, p: Passage) =>
+  Math.max(0, y + height * p.fraction - 80);
+
 export default function SuttaScreen() {
   const { slug } = useLocalSearchParams<{ slug: string }>();
   if (slug && isMoreSuttaSlug(slug)) {
@@ -82,9 +89,17 @@ function Reader() {
   const { contrast } = useReadingPrefs();
   const insets = useSafeAreaInsets();
   const { locale } = useLocale();
-  // `at` is the section to open on, from Home's "Carry on".
-  const { slug, at } = useLocalSearchParams<{ slug: string; at?: string }>();
+  // `at` is the section to open on, from Home's "Carry on". `find` is a run of
+  // the talk's words to open on, from the Ask tab.
+  const { slug, at, find } = useLocalSearchParams<{ slug: string; at?: string; find?: string }>();
   const router = useRouter();
+  const navigation = useNavigation();
+  // Home lists all the talks. From anywhere else, back is just "Back".
+  const [fromHome] = useState(() => {
+    const stack = navigation.getState();
+    const before = stack?.routes[stack.index - 1];
+    return !before || (before.name === "(tabs)" && !before.state?.index);
+  });
   const s = useStrings().app;
   const { current, play, playFrom } = useAudio();
   const { openPlayer } = usePlayer();
@@ -94,12 +109,13 @@ function Reader() {
   const positions = useRef<Record<string, number>>({});
   const heights = useRef<Record<string, number>>({});
   const didMount = useRef(false);
-  // Cleared once the reader takes over the scrolling.
   const openAt = useRef(at);
+  // Whether the reader, and not the app, last moved the page.
+  const byHand = useRef(false);
 
   // AI preview only: the ask sheet, and the passage an answer pointed to.
   const [asking, setAsking] = useState(false);
-  const [passage, setPassage] = useState<Passage | null>(null);
+  const [picked, setPicked] = useState<Passage | null>(null);
 
   // Global "all notes" list (every mark across all suttas), reachable from the
   // per-talk panel's footer — the reader is the home for the reader's own
@@ -121,16 +137,6 @@ function Reader() {
   // The section the narration is on. Section ids repeat between talks
   // ("opening"), so only follow the audio while it is on this talk.
   const activeId = current && current.slug === coreSlug ? current.sectionId : undefined;
-
-  const recordPos = useCallback((id: string) => (e: LayoutChangeEvent) => {
-    const { y, height } = e.nativeEvent.layout;
-    positions.current[id] = y;
-    heights.current[id] = height;
-    // Text above can still grow as it is measured, so land again if it moves.
-    if (id === openAt.current && id !== "opening") {
-      scrollRef.current?.scrollTo({ y: Math.max(0, y - 2), animated: false });
-    }
-  }, []);
 
   // Remember the section at the top of the page, for "Carry on".
   const rememberPlace = useCallback(
@@ -166,6 +172,7 @@ function Reader() {
     if (!activeId || toolbarVisibleRef.current) return;
     const y = positions.current[activeId];
     if (y != null) {
+      byHand.current = false;
       scrollRef.current?.scrollTo({ y: Math.max(0, y - 2), animated: true });
     }
   }, [activeId]);
@@ -200,6 +207,40 @@ function Reader() {
         : [],
     [safeSlug, locale, toDisplay],
   );
+
+  const found = useMemo(
+    () => (AI_PREVIEW && find ? findPassage(contentSections, find) : null),
+    [find, contentSections],
+  );
+  const passage = picked ?? found;
+
+  const recordPos = useCallback(
+    (id: string) => (e: LayoutChangeEvent) => {
+      const { y, height } = e.nativeEvent.layout;
+      positions.current[id] = y;
+      heights.current[id] = height;
+      // Text above can still grow as it is measured, so land again if it moves.
+      if (byHand.current) return;
+      if (id === found?.sectionId) {
+        scrollRef.current?.scrollTo({ y: passageTop(y, height, found), animated: false });
+      } else if (id === openAt.current && id !== "opening") {
+        scrollRef.current?.scrollTo({ y: Math.max(0, y - 2), animated: false });
+      }
+    },
+    [found],
+  );
+
+  const startAt = Math.max(0, contentSections.findIndex((sec) => sec.id === at));
+  const reading = useReadCounter({
+    id: safeSlug,
+    locale,
+    characters: contentSections.slice(startAt).reduce((n, sec) => n + sec.markdown.length, 0),
+    resumed: at != null || find != null,
+  });
+  const onStop = (e: NativeSyntheticEvent<NativeScrollEvent>) => {
+    rememberPlace(e);
+    if (byHand.current) reading.onStop(e);
+  };
 
   // The title block (kicker + title + subtitle) is selectable too, as a
   // synthetic section anchored to TITLE_SECTION_ID so its highlights round-trip
@@ -276,10 +317,10 @@ function Reader() {
 
   const showPassage = (p: Passage) => {
     setAsking(false);
-    setPassage(p);
-    const top = positions.current[p.sectionId] ?? 0;
-    const down = (heights.current[p.sectionId] ?? 0) * p.fraction;
-    scrollRef.current?.scrollTo({ y: Math.max(0, top + down - 80), animated: true });
+    setPicked(p);
+    const { [p.sectionId]: y = 0 } = positions.current;
+    const { [p.sectionId]: height = 0 } = heights.current;
+    scrollRef.current?.scrollTo({ y: passageTop(y, height, p), animated: true });
   };
 
   // Toolbar geometry (web parity): the toolbar is a screen-absolute overlay
@@ -304,15 +345,17 @@ function Reader() {
   return (
     <View style={{ flex: 1, backgroundColor: screenBg }}>
       <DecorativeBackground />
-      <ScreenHeader back={s.allTalks} onMenu={() => menu.open("menu")} />
+      <ScreenHeader back={fromHome ? s.allTalks : s.back} onMenu={() => menu.open("menu")} />
       <ScrollView
         ref={scrollRef}
         style={{ backgroundColor: "transparent" }}
         onScrollBeginDrag={() => {
           openAt.current = undefined;
+          byHand.current = true;
         }}
-        onScrollEndDrag={rememberPlace}
-        onMomentumScrollEnd={rememberPlace}
+        onScrollEndDrag={onStop}
+        onMomentumScrollEnd={onStop}
+        onLayout={reading.onViewLayout}
         contentContainerStyle={{
           paddingTop: 22,
           paddingBottom: insets.bottom + 48,
@@ -383,6 +426,8 @@ function Reader() {
             </View>
           );
         })}
+
+        <SuttaEnd id={slug} topics={topicsOf(slug)} onLayout={reading.onEndLayout} />
 
         {isMoreSuttaSlug(slug) ? <MoreSuttaFooter slug={slug} /> : null}
       </ScrollView>

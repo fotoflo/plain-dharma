@@ -8,6 +8,8 @@ import { getSuttasInOrder } from "@plain-dharma/content";
 import { getMoreSutta, MORE_SUTTAS } from "@plain-dharma/content/more";
 import { PALI_SOURCE } from "@plain-dharma/content/source";
 
+import { topicsOf, type Topics } from "@/content/topics";
+
 export type DraftPassage = { en: string; sujato: string; pali: string };
 
 export type Draft = {
@@ -18,6 +20,8 @@ export type Draft = {
   reference: string;
   /** Words a reader might search for that aren't in the title or line. */
   about: string;
+  category: string;
+  tags: string[];
   /** What readers have given so far, and what one review costs, in dollars. */
   raised: number;
   goal: number;
@@ -33,6 +37,8 @@ export const DRAFTS: Draft[] = [
     paliName: "Akkosa Sutta",
     reference: "SN 7.2",
     about: "angry anger insult someone shouting abuse",
+    category: "Working with your mind",
+    tags: ["anger", "patience", "speech"],
     raised: 42,
     goal: 150,
     passages: [
@@ -74,6 +80,8 @@ export const DRAFTS: Draft[] = [
     paliName: "Kodhana Sutta",
     reference: "AN 7.64",
     about: "angry anger someone enemy",
+    category: "Working with your mind",
+    tags: ["anger", "conflict"],
     raised: 0,
     goal: 150,
     passages: [],
@@ -85,6 +93,8 @@ export const DRAFTS: Draft[] = [
     paliName: "Kakacūpama Sutta",
     reference: "MN 21",
     about: "angry anger someone insult patience",
+    category: "Working with your mind",
+    tags: ["anger", "patience", "kindness"],
     raised: 15,
     goal: 400,
     passages: [],
@@ -117,10 +127,10 @@ export function findSuttas(query: string): { ours: Found[]; drafts: Draft[] } {
   const words = (query.toLowerCase().match(/[\p{L}\p{N}.]+/gu) ?? []).filter(
     (w) => w.length > 2 && !SMALL.has(w),
   );
-  const hit = (f: Omit<Found, "key">) => {
+  const hit = (f: Omit<Found, "key">, topics?: Topics) => {
     if (words.length === 0) return query.trim() === "";
-    const text = `${f.title} ${f.line} ${f.reference} ${f.about}`.toLowerCase();
+    const text = `${f.title} ${f.line} ${f.reference} ${f.about} ${topics?.tags.join(" ")}`.toLowerCase();
     return words.some((w) => text.includes(w));
   };
-  return { ours: OURS.filter(hit), drafts: DRAFTS.filter(hit) };
+  return { ours: OURS.filter((f) => hit(f, topicsOf(f.key))), drafts: DRAFTS.filter((d) => hit(d, d)) };
 }

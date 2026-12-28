@@ -361,6 +361,7 @@ const en = {
   // The phone app's talk page, player and home.
   app: {
     allTalks: "All talks",
+    back: "Back",
     menu: "Menu",
     close: "Close",
     // Templates: `{n}`, `{done}` and `{total}` are interpolated at render time.
@@ -392,6 +393,11 @@ const en = {
     theBook: "The book",
     theBookNote: "Paperback, ebook and audiobook",
     newsletterNote: "Updates by email",
+    listenLead: "All six talks, one after another. {n} min in all.",
+    readOnce: "Read once",
+    readTwice: "Read twice",
+    readTimes: "Read {n} times",
+    topics: "Topics",
   },
   narrate: {
     entry: "Narrate this talk",
@@ -803,6 +809,7 @@ const zh: Strings = {
   },
   app: {
     allTalks: "全部开示",
+    back: "返回",
     menu: "菜单",
     close: "关闭",
     minutes: "{n} 分钟",
@@ -833,6 +840,11 @@ const zh: Strings = {
     theBook: "这本书",
     theBookNote: "纸质书、电子书和有声书",
     newsletterNote: "通过电子邮件接收更新",
+    listenLead: "六篇开示，一篇接一篇，共 {n} 分钟。",
+    readOnce: "读过一遍",
+    readTwice: "读过两遍",
+    readTimes: "读过 {n} 遍",
+    topics: "主题",
   },
   narrate: {
     entry: "由你来朗读",

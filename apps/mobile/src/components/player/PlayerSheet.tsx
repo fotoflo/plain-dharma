@@ -25,14 +25,15 @@ import {
 import { Event, useProgress, useTrackPlayerEvents } from "react-native-track-player";
 
 import { useAudio } from "@/audio/AudioProvider";
-import { useDownloads } from "@/audio/DownloadsProvider";
-import { formatTime, sectionDuration, talkMinutes } from "@/audio/manifest";
+import { formatTime, sectionDuration } from "@/audio/manifest";
 import { ProgressLine, Sheet, SolidButton, useSheet } from "@/components/Sheet";
 import { Txt } from "@/components/Txt";
 import { useLocale, useZhConvert } from "@/i18n/LocaleContext";
 import { useStrings } from "@/i18n/strings";
 import { SITE_ORIGIN } from "@/lib/site";
 import { useTheme } from "@/theme/ThemeContext";
+
+import { Playlist, SaveOffline } from "./Playlist";
 
 type SheetName = "player" | "contents" | "end";
 
@@ -272,11 +273,8 @@ function Scrubber() {
 
 function Contents({ onBack }: { onBack: () => void }) {
   const { palette } = useTheme();
-  const { locale: appLocale } = useLocale();
-  const { toDisplay } = useZhConvert();
   const s = useStrings().app;
-  const { sections, current, index, speed, playFrom } = useAudio();
-  const locale = current?.locale ?? appLocale;
+  const { current } = useAudio();
   const scroll = useRef<ScrollView>(null);
 
   return (
@@ -293,101 +291,11 @@ function Contents({ onBack }: { onBack: () => void }) {
         </Pressable>
       ) : null}
       <ScrollView ref={scroll} style={styles.list}>
-        {SUTTAS.map((slug) => {
-          const on = current?.slug === slug;
-          const minutes = talkMinutes(locale, slug);
-          return (
-            <View
-              key={slug}
-              onLayout={(e) => {
-                // Bring the open talk to the top, whichever of the six it is.
-                if (on) scroll.current?.scrollTo({ y: e.nativeEvent.layout.y, animated: true });
-              }}
-            >
-              <Pressable
-                onPress={() => void playFrom(locale, slug)}
-                accessibilityRole="button"
-                accessibilityState={{ expanded: on }}
-                style={[styles.talk, { borderColor: palette.sheetLine }]}
-              >
-                <Txt size={19} bold accent={on} style={styles.fill}>
-                  {toDisplay(getMeta(locale, slug).title)}
-                </Txt>
-                {minutes ? (
-                  <Txt size={16} accent={on} dim={0.8}>
-                    {s.minutes.replace("{n}", String(minutes))}
-                  </Txt>
-                ) : null}
-              </Pressable>
-              {on
-                ? sections.map((sec, i) => {
-                    const [talk, id] = sec.id.split("--");
-                    if (talk !== slug || id === "title") return null;
-                    return (
-                      <Pressable
-                        key={sec.id}
-                        onPress={() => void playFrom(locale, slug, id)}
-                        accessibilityRole="button"
-                        accessibilityState={{ selected: i === index }}
-                        style={[styles.section, { borderColor: palette.sheetLine }]}
-                      >
-                        <Txt accent={i === index} style={styles.fill}>
-                          {toDisplay(sec.title)}
-                        </Txt>
-                        <Txt size={16} accent={i === index} dim={0.8} style={styles.tabular}>
-                          {formatTime(sectionDuration(sec, speed))}
-                        </Txt>
-                      </Pressable>
-                    );
-                  })
-                : null}
-            </View>
-          );
-        })}
+        {/* Bring the open talk to the top, whichever of the six it is. */}
+        <Playlist onOpenTalk={(y) => scroll.current?.scrollTo({ y, animated: true })} />
       </ScrollView>
-      <Offline />
+      <SaveOffline />
     </View>
-  );
-}
-
-/** Saves all six talks to the phone. Starts at once: nothing is asked for first. */
-function Offline() {
-  const { palette } = useTheme();
-  const { locale } = useLocale();
-  const s = useStrings();
-  const { downloaded, busyLocale, progress, error, download } = useDownloads();
-
-  if (downloaded[locale]) {
-    return (
-      <View style={styles.offline} accessibilityLiveRegion="polite">
-        <Ionicons name="checkmark" size={22} color={palette.link} />
-        <Txt size={19}>{s.app.savedOffline}</Txt>
-      </View>
-    );
-  }
-  if (busyLocale === locale) {
-    const { done, total } = progress ?? { done: 0, total: 0 };
-    return (
-      <View style={styles.downloading} accessibilityLiveRegion="polite">
-        <View style={styles.downloadLine}>
-          <Txt>{s.app.downloadingNarration}</Txt>
-          {total > 0 ? (
-            <Txt dim={0.8}>
-              {s.app.countOf.replace("{done}", String(done)).replace("{total}", String(total))}
-            </Txt>
-          ) : null}
-        </View>
-        <ProgressLine value={total > 0 ? done / total : 0} />
-      </View>
-    );
-  }
-  return (
-    <Pressable onPress={() => void download(locale)} accessibilityRole="button" style={styles.offline}>
-      <Ionicons name="arrow-down-circle-outline" size={22} color={palette.link} />
-      <Txt size={error ? 17 : 19} style={styles.fill}>
-        {error ? s.app.downloadFailed : s.audio.downloadForOffline}
-      </Txt>
-    </Pressable>
   );
 }
 
@@ -473,26 +381,6 @@ const styles = StyleSheet.create({
   },
   back: { flexDirection: "row", alignItems: "center", gap: 10, minHeight: 48 },
   list: { maxHeight: 470 },
-  talk: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 12,
-    minHeight: 56,
-    paddingVertical: 6,
-    borderBottomWidth: StyleSheet.hairlineWidth,
-  },
-  section: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 12,
-    minHeight: 48,
-    paddingLeft: 18,
-    paddingVertical: 4,
-    borderBottomWidth: StyleSheet.hairlineWidth,
-  },
-  offline: { flexDirection: "row", alignItems: "center", gap: 14, minHeight: 56 },
-  downloading: { paddingTop: 14, paddingBottom: 12, gap: 10 },
-  downloadLine: { flexDirection: "row", justifyContent: "space-between" },
   endTitle: { textAlign: "center", marginTop: 14, marginBottom: 6 },
   endThanks: { textAlign: "center", marginBottom: 20 },
   again: { minHeight: 50, marginTop: 6, alignItems: "center", justifyContent: "center" },

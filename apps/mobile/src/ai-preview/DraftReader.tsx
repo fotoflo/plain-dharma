@@ -6,8 +6,10 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { DecorativeBackground } from "@/components/DecorativeBackground";
 import { ScreenHeader } from "@/components/ScreenHeader";
 import { ProgressLine, Sheet, SheetRow, SolidButton, useSheet } from "@/components/Sheet";
+import { SuttaEnd } from "@/components/SuttaEnd";
 import { TextSettings } from "@/components/TextSettings";
 import { Txt } from "@/components/Txt";
+import { useReadCounter } from "@/lib/useReadCounter";
 import { Toast } from "@/marginalia/Toast";
 import { useReadingPrefs } from "@/theme/ReadingPrefsContext";
 import { useTheme } from "@/theme/ThemeContext";
@@ -29,6 +31,12 @@ export function DraftReader({ draft }: { draft: Draft }) {
   const [toast, setToast] = useState<string | null>(null);
   const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
 
+  const reading = useReadCounter({
+    id: draft.id,
+    locale: "en",
+    characters: draft.passages.reduce((n, p) => n + p.en.length, 0),
+  });
+
   const say = (message: string) => {
     setToast(message);
     clearTimeout(timer.current);
@@ -44,6 +52,9 @@ export function DraftReader({ draft }: { draft: Draft }) {
       <DecorativeBackground />
       <ScreenHeader back="Find a sutta" backTo="/read" onMenu={() => sheet.open("menu")} />
       <ScrollView
+        onLayout={reading.onViewLayout}
+        onScrollEndDrag={reading.onStop}
+        onMomentumScrollEnd={reading.onStop}
         contentContainerStyle={{
           paddingTop: 22,
           paddingHorizontal: 24,
@@ -101,6 +112,8 @@ export function DraftReader({ draft }: { draft: Draft }) {
             </Txt>
           </Pressable>
         ))}
+
+        <SuttaEnd id={draft.id} topics={draft} onLayout={reading.onEndLayout} />
 
         {draft.passages.length > 0 && !reviewed ? (
           <FundReview

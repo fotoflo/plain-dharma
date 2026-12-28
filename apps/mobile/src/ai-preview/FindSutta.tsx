@@ -5,7 +5,10 @@ import { Pressable, ScrollView, StyleSheet, TextInput, View } from "react-native
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { DecorativeBackground } from "@/components/DecorativeBackground";
+import { TimesRead } from "@/components/TimesRead";
+import { TopicChips } from "@/components/TopicChips";
 import { Txt } from "@/components/Txt";
+import { CATEGORIES } from "@/content/topics";
 import { useTabBarInset } from "@/navigation/TabBar";
 import { useTheme } from "@/theme/ThemeContext";
 import { FONTS } from "@/theme/tokens";
@@ -52,10 +55,17 @@ export function FindSutta() {
           />
         </View>
 
+        {query.trim() ? null : (
+          <View style={styles.topics}>
+            <TopicChips topics={CATEGORIES} />
+          </View>
+        )}
+
         {ours.length > 0 ? <Heading>In plain English</Heading> : null}
         {ours.map((f) => (
           <Result
             key={f.key}
+            id={f.key}
             href={`/${f.key}` as Href}
             title={f.title}
             line={f.line}
@@ -67,6 +77,7 @@ export function FindSutta() {
         {drafts.map((d) => (
           <Result
             key={d.id}
+            id={d.id}
             href={`/draft/${d.id}` as Href}
             title={d.title}
             line={d.line}
@@ -93,11 +104,13 @@ function Heading({ children }: { children: string }) {
 }
 
 function Result({
+  id,
   href,
   title,
   line,
   reference,
 }: {
+  id: string;
   href: Href;
   title: string;
   line: string;
@@ -117,6 +130,7 @@ function Result({
           <Txt size={16} dim={0.75} style={styles.line}>
             {line}
           </Txt>
+          <TimesRead id={id} />
         </View>
         <Txt size={16} dim={0.75}>
           {reference}
@@ -139,6 +153,7 @@ const styles = StyleSheet.create({
     marginTop: 14,
   },
   input: { flex: 1, minHeight: 52, fontFamily: FONTS.serif, fontSize: 19 },
+  topics: { marginTop: 16 },
   heading: { marginTop: 26, marginBottom: 2 },
   row: {
     flexDirection: "row",

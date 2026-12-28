@@ -7,6 +7,9 @@ Weft writes this file as cards ship; a version bump moves Unreleased under the n
 
 ### Added
 
+- **The app shows how often you've read each talk:** Read once, Read twice, Read 10 times. A reading counts when you reach the end and had the page open long enough to have read it. The counts stay on the phone. `apps/mobile/src/lib/reads.ts`, `apps/mobile/src/lib/useReadCounter.ts`
+- **Topics in the app.** Each talk ends with its category and tags, and Home lists the categories. Tap one for the talks that share it. AI chose the tags. `packages/content/sutta-tags.json`, `apps/mobile/src/content/topics.ts`
+- **A Listen tab in the app,** with all six talks, their sections and the offline download. `apps/mobile/src/app/(tabs)/listen.tsx`
 - **Eight more talks in the app.** The home screen lists them under the six: a talk for each step of the Eightfold Path that has one, plus Kassapa the Naked Ascetic and Eight Excuses to Lie Down. You can highlight, take notes and share as in the other talks, and the original Pāli is at the end of each. English only, with no audio yet. `apps/mobile/src/app/(tabs)/index.tsx`, `apps/mobile/src/content/talk.ts`, `packages/content/more-pali.ts`
 - **The Eightfold Path has its own page, plaindharma.com/path.** It lists the eight steps in order with a talk for each, and the talks now live at addresses like /path/right-view/kaccana. The old /more-suttas links redirect. More Suttas keeps the talks that are not a step, in groups. `packages/content/more.ts`, `src/app/path/`, `src/views/PathView.tsx`
 - **How to Stop Bad Thoughts (MN 20) joins the Eightfold Path** as a second talk for living with intention: five things to try when a bad thought won't leave. `packages/content/more/en/stop-bad-thoughts.mdx`
@@ -34,6 +37,7 @@ Weft writes this file as cards ship; a version bump moves Unreleased under the n
 
 ### Fixed
 
+- **The end of a long section no longer goes missing in the app.** On Loving-Kindness lost its last line, "in this whole cycle again." `apps/mobile/src/marginalia/SelectableRuns.tsx`
 - **Talk titles in the app follow the 繁體 setting.** They stayed in simplified characters while the text changed. `apps/mobile/src/app/[slug].tsx`
 - **/buy links to the audiobook on Spotify instead of the Audible listing, which is down.** `src/views/BuyView.tsx`, `src/lib/book-links.ts`
 - **Chinese sections in the app have proper ids.** Every Chinese heading had an empty one, so the page couldn't follow the audio. `packages/content/narration.ts`, `apps/mobile/src/content/markdown.ts`

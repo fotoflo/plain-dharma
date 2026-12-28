@@ -146,7 +146,7 @@ async function gather(): Promise<{ concat: ConcatEntry[]; chapters: Chapter[] }>
       // also emit it inline as first-talk's second track.
       if (meta.slug === "first-talk" && section.id === "preface") continue;
       // Since the offsite-asset migration, getAudioManifest resolves `file` to a
-      // full Supabase CDN URL (with a `?v=` cache-bust). The audiobook stitches
+      // full asset CDN URL (with a `?v=` cache-bust). The audiobook stitches
       // the LOCAL mp3s, so take the basename — works for a URL or a bare name.
       const fileName = section.file.split("?")[0].split("/").pop()!;
       const filePath = join(AUDIO_DIR, meta.slug, fileName);

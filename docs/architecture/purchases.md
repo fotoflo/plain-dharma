@@ -27,7 +27,9 @@ The groundwork only. **Nothing is for sale, and readers see no change.** What to
 2. Apple takes the money and gives the phone a signed transaction.
 3. The app sends that to the function, with a random id made on the phone (`pd-buyer`) and, for a review, the talk.
 4. The function checks it and writes one row. The transaction id is the key, so the same purchase again adds nothing.
-5. Only then does the app finish the transaction. Until then Apple keeps it, and the app sends it again when it starts or comes back to the front.
+5. Only then does the app finish the transaction. Until then it keeps a copy (`pd-buyer-unsent`), and sends it again when it starts or comes back to the front.
+
+The copy matters. In the iOS 26.5 simulator, Apple's lists of unfinished purchases can be read once each time the app runs, and `expo-iap` uses that up as it connects. Without the copy, a purchase the server missed was never sent again. One gap is left: if iOS closes the app after Apple takes the money but before the app hears of it, there is no copy yet, and we rely on Apple to hand it over at the next start. Try that on a real iPhone.
 
 `buy` says how it went: `done`, `cancelled`, `waiting` (Ask to Buy), `offline`, `unconfirmed` (paid, and will be sent again) or `failed`.
 
@@ -81,3 +83,5 @@ deno test --allow-env supabase/functions/_shared/purchases.test.ts
 ```
 
 In the simulator, use a StoreKit configuration file with made-up ids, and point `EXPO_PUBLIC_SUPABASE_URL` at a local copy of the function with its own product list. Xcode signs those purchases itself, so the real function refuses them by design. Keep the file and the ids out of the repo.
+
+`SKTestSession` works only from a unit test that runs inside the app, not from a UI test. The app also needs the `get-task-allow` entitlement, which our simulator build leaves out. Without either, StoreKit finds no products and says little about why.

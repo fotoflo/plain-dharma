@@ -3,8 +3,8 @@
  * it does nothing and asks nobody anything. docs/architecture/purchases.md
  *
  * What is for sale comes from the `purchase` function on Supabase, never from here. A purchase is
- * finished only after that function has accepted it. Until then Apple keeps it, and we send it
- * again when the app starts or comes back to the front. The function counts it once.
+ * finished only after that function has accepted it. Until then we keep a copy, and send it again
+ * when the app starts or comes back to the front. The function counts it once.
  */
 
 import AsyncStorage from "@react-native-async-storage/async-storage";
@@ -34,6 +34,8 @@ export type Bought =
 const BUYER_KEY = "pd-buyer";
 /** Which talk each unfinished review purchase is for, by the id Apple hands back with it. */
 const TALKS_KEY = "pd-buyer-talks";
+/** Purchases our server hasn't accepted yet, by transaction id. */
+const UNSENT_KEY = "pd-buyer-unsent";
 const TIMEOUT_MS = 30_000;
 
 /**
@@ -55,7 +57,7 @@ function connect(): Promise<Iap | null> {
     // Ask to Buy, and purchases that were interrupted or made outside the app.
     iap.purchaseUpdatedListener((p) => void settle(iap, p));
     await iap.initConnection();
-    AppState.addEventListener("change", (s) => s === "active" && void sendUnfinished(iap));
+    AppState.addEventListener("change", (s) => s === "active" && void sendAll(iap));
     return iap;
   })().catch(() => {
     connected = undefined;
@@ -94,6 +96,23 @@ async function buyer(): Promise<string> {
 const talks = async (): Promise<Record<string, string>> =>
   JSON.parse((await AsyncStorage.getItem(TALKS_KEY)) ?? "{}");
 
+/**
+ * Our own copy, because Apple's lists of unfinished purchases can't be relied on: on iOS 26 they
+ * can be read once each time the app runs, and the library uses that up as it connects.
+ */
+let unsent: Promise<Record<string, Purchase>> | undefined;
+const loadUnsent = () =>
+  (unsent ??= AsyncStorage.getItem(UNSENT_KEY)
+    .then((saved) => JSON.parse(saved ?? "{}"))
+    .catch(() => ({})));
+
+async function keep(id: string, purchase: Purchase | null): Promise<void> {
+  const all = await loadUnsent();
+  if (purchase) all[id] = purchase;
+  else delete all[id];
+  await AsyncStorage.setItem(UNSENT_KEY, JSON.stringify(all));
+}
+
 /** By transaction id, because Apple can hand us the same purchase twice at once. */
 const settling = new Map<string, Promise<boolean>>();
 
@@ -104,11 +123,13 @@ function settle(iap: Iap, purchase: Purchase): Promise<boolean> {
   let job = settling.get(id);
   if (!job) {
     job = (async () => {
+      await keep(id, purchase).catch(() => {});
       const notes = await talks();
       const talk = token ? notes[token] : undefined;
       const reply = await post({ transaction: purchaseToken, buyer: await buyer(), talk });
       if (reply?.accepted !== true) return false;
       await iap.finishTransaction({ purchase, isConsumable: true });
+      await keep(id, null);
       if (token && talk) {
         const left = await talks();
         delete left[token];
@@ -126,18 +147,20 @@ function settle(iap: Iap, purchase: Purchase): Promise<boolean> {
   return job;
 }
 
-async function sendUnfinished(iap: Iap): Promise<string[]> {
-  const unfinished = await iap.getPendingTransactionsIOS().catch(() => []);
-  const accepted: string[] = [];
-  for (const p of unfinished) if (await settle(iap, p)) accepted.push(p.productId);
-  return accepted;
+/** What we kept, and what Apple lists: things kept for good, and anything we never saw. */
+async function sendAll(iap: Iap): Promise<string[]> {
+  const all: Record<string, Purchase> = { ...(await loadUnsent()) };
+  for (const p of await iap.getAllTransactionsIOS().catch(() => [])) if (!p.revocationDateIOS) all[p.id] = p;
+  const accepted = new Set<string>();
+  for (const p of Object.values(all)) if (await settle(iap, p)) accepted.add(p.productId);
+  return [...accepted];
 }
 
 /** Once, as the app starts. Does nothing for someone who has never tried to buy anything. */
 export async function startPurchases(): Promise<void> {
   const known = await AsyncStorage.getItem(BUYER_KEY).catch(() => null);
   const iap = known ? await connect() : null;
-  if (iap) await sendUnfinished(iap);
+  if (iap) await sendAll(iap);
 }
 
 /**
@@ -191,8 +214,5 @@ export async function restore(): Promise<string[]> {
   const iap = await connect();
   if (!iap) return [];
   await iap.restorePurchases().catch(() => {});
-  const accepted = await sendUnfinished(iap);
-  const kept = await iap.getAvailablePurchases({ onlyIncludeActiveItemsIOS: true }).catch(() => []);
-  for (const p of kept) if (await settle(iap, p)) accepted.push(p.productId);
-  return [...new Set(accepted)];
+  return sendAll(iap);
 }

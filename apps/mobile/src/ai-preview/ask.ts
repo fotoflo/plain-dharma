@@ -7,6 +7,7 @@
  */
 
 import AsyncStorage from "@react-native-async-storage/async-storage";
+import type { Href } from "expo-router";
 
 import { isTalkSlug, type TalkSlug } from "@/content/talk";
 import { getSupabase, SUPABASE_URL } from "@/lib/supabase";
@@ -18,9 +19,10 @@ export type AnswerPassage = {
   quote: string;
   /** Words to find in the talk, to open it there. */
   find: string;
-  /** The talk to open. Without it, `link` if there is one. */
+  /** The talk to open, when it's one of ours. */
   talk?: TalkSlug;
-  link?: string;
+  /** Any other sutta, to open in our saved copy: "thag6.12". */
+  uid?: string;
   /** Where it's from, and whose words it is. */
   source?: string;
 };
@@ -43,7 +45,6 @@ type Cited = {
   title: string;
   quote: string;
   talk: string | null;
-  link: string | null;
   source: "published" | "sujato" | "draft";
 };
 
@@ -66,7 +67,7 @@ function readerId(): Promise<string> {
 }
 
 /** "mn58" → "MN 58", "thag6.12" → "Thag 6.12". */
-const reference = (uid: string) =>
+export const reference = (uid: string) =>
   uid.replace(/^[a-z-]+/, (book) =>
     /^[dmsa]n$/.test(book) ? `${book.toUpperCase()} ` : `${book[0].toUpperCase()}${book.slice(1)} `,
   );
@@ -83,9 +84,15 @@ function toPassage(p: Cited): AnswerPassage {
     quote: `“${p.quote}”`,
     find: p.quote,
     talk: p.talk && isTalkSlug(p.talk) ? p.talk : undefined,
-    link: p.link ?? undefined,
+    uid: p.uid,
     source: by ? `${name}, ${by}` : name,
   };
+}
+
+/** Where a quote opens: always in the app, at its own words. */
+export function placeOf({ talk, uid, find }: AnswerPassage): Href | null {
+  if (talk) return { pathname: "/[slug]", params: { slug: talk, find } };
+  return uid ? { pathname: "/sutta/[uid]", params: { uid, find } } : null;
 }
 
 const NOT_READY: Trouble = { trouble: "Ask isn't ready yet. Please come back later.", retry: false };

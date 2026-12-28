@@ -7,6 +7,7 @@ Weft writes this file as cards ship; a version bump moves Unreleased under the n
 
 ### Added
 
+- **Quotes in Ask open in the app.** Tapping one used to open SuttaCentral's website for any sutta we haven't put in our own words. Now it opens our saved copy of Bhikkhu Sujato's translation, at the quote. `apps/mobile/src/app/sutta/[uid].tsx`, `supabase/functions/sutta/`
 - **Ask about a passage, in the app.** Select words in a talk and tap Ask. Pick a question or type your own, and AI answers from the suttas. Nothing is sent until you ask. `apps/mobile/src/ai-preview/PassageSheet.tsx`
 - **Nine quotes from the newer talks on /quotes,** each with its Pāli, its own page and two images. The More Suttas pages now end with their quotes too. `src/content/quotes.ts`, `src/content/quote-sources.ts`, `src/components/QuotesFromTalk.tsx`
 - **"What the Fire Sermon means",** a short answer at the end of the Fire Sermon page. Four talk pages also show the name people search for, such as "Also called the Satipatthana Sutta, or the Mindfulness Sutra". Website only. `src/content/search-notes.ts`

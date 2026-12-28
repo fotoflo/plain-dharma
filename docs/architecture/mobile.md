@@ -147,6 +147,8 @@ cd apps/mobile && EXPO_PUBLIC_AI_PREVIEW=1 npx expo start --dev-client --clear
   `EXPO_PUBLIC_ASK_USER`, which isn't in the repo or in EAS. Set it in the shell for every
   `eas update` and `eas build`, or the switch goes away. It must be the same id as the function's
   `ASK_RELAY_USER` secret, which is what really decides.
+- **Quotes never leave the app.** Our own talks open on their page. Any other sutta opens in `app/sutta/[uid].tsx`,
+  which gets the text from the `sutta` function and needs a connection the first time.
 - **Ask about a passage** (`PassageSheet.tsx`) is live too, from Ask on the bar over selected text. The
   function takes one question of up to 500 characters, so the reader's question goes first, then the
   talk's name and the passage, cut short if it doesn't fit.

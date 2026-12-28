@@ -118,7 +118,7 @@ export function AskPanel({
                 <Pressable
                   key={p.find}
                   onPress={() => onPassage(p)}
-                  accessibilityRole={p.link ? "link" : "button"}
+                  accessibilityRole="button"
                   style={[styles.row, line]}
                 >
                   <View style={styles.fill}>
@@ -129,11 +129,7 @@ export function AskPanel({
                       </Txt>
                     ) : null}
                   </View>
-                  <Ionicons
-                    name={p.link ? "open-outline" : "chevron-forward"}
-                    size={20}
-                    color={palette.link}
-                  />
+                  <Ionicons name="chevron-forward" size={20} color={palette.link} />
                 </Pressable>
               ))}
               {reply.readNext ? (

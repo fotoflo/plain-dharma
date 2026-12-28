@@ -1,12 +1,11 @@
 import { useRouter } from "expo-router";
-import * as WebBrowser from "expo-web-browser";
 import { useRef, useState } from "react";
 
 import { Sheet } from "@/components/Sheet";
 import { getTalkHeader, type TalkSlug } from "@/content/talk";
 import { useZhConvert } from "@/i18n/LocaleContext";
 
-import { askSuttas, type AnswerPassage } from "./ask";
+import { askSuttas, placeOf, type AnswerPassage } from "./ask";
 import { AskPanel } from "./AskPanel";
 import { useEngine } from "./EngineSwitch";
 import { useIsOwner } from "./useIsOwner";
@@ -48,11 +47,11 @@ export function PassageSheet({
   const [visit, setVisit] = useState(0);
   const next = useRef<(() => void) | null>(null);
 
-  const open = ({ talk, find, link }: AnswerPassage) => {
-    if (talk === slug) return onPassage(find);
-    if (talk) next.current = () => router.push({ pathname: "/[slug]", params: { slug: talk, find } });
-    else if (link) next.current = () => void WebBrowser.openBrowserAsync(link);
-    else return;
+  const open = (p: AnswerPassage) => {
+    if (p.talk === slug) return onPassage(p.find);
+    const place = placeOf(p);
+    if (!place) return;
+    next.current = () => router.push(place);
     onClose();
   };
 

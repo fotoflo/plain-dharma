@@ -1,9 +1,8 @@
 import { useRouter } from "expo-router";
-import * as WebBrowser from "expo-web-browser";
 import { ScrollView, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
-import { askSuttas } from "@/ai-preview/ask";
+import { askSuttas, placeOf } from "@/ai-preview/ask";
 import { AskPanel } from "@/ai-preview/AskPanel";
 import { EngineSwitch, useEngine } from "@/ai-preview/EngineSwitch";
 import { useIsOwner } from "@/ai-preview/useIsOwner";
@@ -53,9 +52,9 @@ export default function AskScreen() {
           extra={owner ? <EngineSwitch engine={engine} onPick={setEngine} /> : null}
           from="From the suttas"
           note="The quotes are word for word from the translations."
-          onPassage={({ talk, find, link }) => {
-            if (talk) router.push({ pathname: "/[slug]", params: { slug: talk, find } });
-            else if (link) void WebBrowser.openBrowserAsync(link);
+          onPassage={(p) => {
+            const place = placeOf(p);
+            if (place) router.push(place);
           }}
         />
       </ScrollView>

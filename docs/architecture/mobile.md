@@ -89,9 +89,10 @@ unchanged. Home lists the extra talks under the six (English copy, as on the web
 
 ## Screens
 
-- **One "•••" menu per page** (`components/TalkMenu.tsx`): Listen, Share this talk,
-  My notes, Narrate this talk, then the text settings (`TextSettings.tsx`). Nothing
-  floats over the text.
+- **One "•••" menu per page** (`components/TalkMenu.tsx`): the talk's name, Listen,
+  Share this talk, My notes, Narrate this talk, then the text settings
+  (`TextSettings.tsx`). It works out its rows from the talk, so every page shows the
+  same ones. On the Read tab it is for the talk on screen. Nothing floats over the text.
 - **Sheets** (`components/Sheet.tsx`): every menu and the player use `Sheet` +
   `useSheet()`. iOS can't present a second modal while the first is closing, so
   anything that opens the share sheet, an alert or another sheet goes through

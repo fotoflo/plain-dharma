@@ -2,8 +2,7 @@ import { isSuttaSlug } from "@plain-dharma/content";
 import { isMoreSuttaSlug } from "@plain-dharma/content/more";
 import { findSourceRow, hasSourceView, type SourceRow } from "@plain-dharma/content/source";
 import { Ionicons } from "@expo/vector-icons";
-import { NARRATABLE } from "@plain-dharma/content/narration";
-import { Link, useLocalSearchParams, useNavigation, useRouter } from "expo-router";
+import { Link, useLocalSearchParams, useNavigation } from "expo-router";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   Dimensions,
@@ -23,13 +22,12 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { AskSheet, findPassage, type Passage } from "@/ai-preview/AskSheet";
 import { AI_PREVIEW } from "@/ai-preview/flag";
-import { hasSampleAnswers } from "@/ai-preview/sampleAnswers";
 import { useAudio } from "@/audio/AudioProvider";
 import { talkMinutes } from "@/audio/manifest";
 import { DecorativeBackground } from "@/components/DecorativeBackground";
 import { MoreSuttaFooter } from "@/components/MoreSuttaFooter";
 import { PlayerBar } from "@/components/player/PlayerBar";
-import { shareLink, usePlayer } from "@/components/player/PlayerSheet";
+import { useListen } from "@/components/player/useListen";
 import { HEADER_HEIGHT, ScreenHeader } from "@/components/ScreenHeader";
 import { useSheet } from "@/components/Sheet";
 import { SuttaEnd } from "@/components/SuttaEnd";
@@ -37,12 +35,11 @@ import { SourcePeek } from "@/components/SourcePeek";
 import { TalkMenu } from "@/components/TalkMenu";
 import { Txt } from "@/components/Txt";
 import { getSuttaMarkdown, splitSections, type ContentSection } from "@/content/markdown";
-import { getTalkHeader, isTalkSlug, talkWebPath } from "@/content/talk";
+import { getTalkHeader, isTalkSlug } from "@/content/talk";
 import { topicsOf } from "@/content/topics";
 import { EnglishOnly, useLocale, useZhConvert } from "@/i18n/LocaleContext";
 import { useStrings } from "@/i18n/strings";
 import { savePlace } from "@/lib/place";
-import { SITE_ORIGIN } from "@/lib/site";
 import { useReadCounter } from "@/lib/useReadCounter";
 import { GlobalNotesPanel } from "@/marginalia/GlobalNotesPanel";
 import { MarginNotesPanel } from "@/marginalia/MarginNotesPanel";
@@ -90,9 +87,14 @@ function Reader() {
   const insets = useSafeAreaInsets();
   const { locale } = useLocale();
   // `at` is the section to open on, from Home's "Carry on". `find` is a run of
-  // the talk's words to open on, from the Ask tab.
-  const { slug, at, find } = useLocalSearchParams<{ slug: string; at?: string; find?: string }>();
-  const router = useRouter();
+  // the talk's words to open on, from the Ask tab. `notes` opens on its notes,
+  // from the Read tab's menu.
+  const { slug, at, find, notes } = useLocalSearchParams<{
+    slug: string;
+    at?: string;
+    find?: string;
+    notes?: string;
+  }>();
   const navigation = useNavigation();
   // Home lists all the talks. From anywhere else, back is just "Back".
   const [fromHome] = useState(() => {
@@ -101,8 +103,8 @@ function Reader() {
     return !before || (before.name === "(tabs)" && !before.state?.index);
   });
   const s = useStrings().app;
-  const { current, play, playFrom } = useAudio();
-  const { openPlayer } = usePlayer();
+  const { current } = useAudio();
+  const listen = useListen();
   const menu = useSheet<"menu">();
 
   const scrollRef = useRef<ScrollView>(null);
@@ -133,6 +135,10 @@ function Reader() {
   // Set for the six core talks: the ones with audio and a Pāli source view.
   const coreSlug = slug && isSuttaSlug(slug) ? slug : undefined;
   const mn = useSuttaMarginalia(safeSlug, locale);
+  const { setPanelOpen } = mn;
+  useEffect(() => {
+    if (notes) setPanelOpen(true);
+  }, [notes, setPanelOpen]);
 
   // The section the narration is on. Section ids repeat between talks
   // ("opening"), so only follow the audio while it is on this talk.
@@ -308,13 +314,6 @@ function Reader() {
   const meta = getTalkHeader(locale, slug);
   const minutes = coreSlug ? talkMinutes(locale, coreSlug) : null;
 
-  // Carries on if this talk is the one loaded. Otherwise the six start here.
-  const listen = (talk: NonNullable<typeof coreSlug>) => {
-    if (current?.slug === talk && current.locale === locale) play();
-    else void playFrom(locale, talk, at);
-    openPlayer();
-  };
-
   const showPassage = (p: Passage) => {
     setAsking(false);
     setPicked(p);
@@ -376,7 +375,7 @@ function Reader() {
 
         {coreSlug && minutes ? (
           <Pressable
-            onPress={() => listen(coreSlug)}
+            onPress={() => listen(coreSlug, at)}
             accessibilityRole="button"
             accessibilityLabel={s.listenMinutes.replace("{n}", String(minutes))}
             style={styles.listen}
@@ -448,28 +447,11 @@ function Reader() {
       <PlayerBar bottomInset={insets.bottom} />
 
       <TalkMenu
-        visible={menu.visible}
-        onClose={menu.close}
-        onClosed={menu.onClosed}
-        onListen={coreSlug ? () => menu.closeThen(() => listen(coreSlug)) : undefined}
-        onAsk={
-          AI_PREVIEW && locale === "en" && hasSampleAnswers(slug)
-            ? () => menu.closeThen(() => setAsking(true))
-            : undefined
-        }
-        onShare={() =>
-          menu.closeThen(() => void shareLink(meta.title, `${SITE_ORIGIN}${talkWebPath(slug)}`))
-        }
-        onNotes={() => menu.closeThen(() => mn.setPanelOpen(true))}
-        notes={mn.marksForSlug.length}
-        onNarrate={
-          coreSlug && NARRATABLE.includes(coreSlug)
-            ? () =>
-                menu.closeThen(() =>
-                  router.push({ pathname: "/narrate/[slug]", params: { slug: coreSlug } }),
-                )
-            : undefined
-        }
+        sheet={menu}
+        slug={slug}
+        at={at}
+        onNotes={() => mn.setPanelOpen(true)}
+        onAsk={() => setAsking(true)}
       />
 
       {AI_PREVIEW ? (

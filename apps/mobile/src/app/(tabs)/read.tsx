@@ -1,15 +1,14 @@
-import { getSuttasInOrder, SUTTAS } from "@plain-dharma/content";
+import { getSuttasInOrder, SUTTAS, type SuttaSlug } from "@plain-dharma/content";
 import { CLOSING, DROPS, PREFACE } from "@plain-dharma/content/drops";
 import { getStrings } from "@plain-dharma/content/strings";
-import { Link } from "expo-router";
+import { Link, useRouter } from "expo-router";
+import { useRef, useState } from "react";
 import { ScrollView, StyleSheet, Text, View } from "react-native";
 
 import { AI_PREVIEW } from "@/ai-preview/flag";
 import { FindSutta } from "@/ai-preview/FindSutta";
-import { useAudio } from "@/audio/AudioProvider";
 import { DecorativeBackground } from "@/components/DecorativeBackground";
 import { MarkdownRenderer } from "@/components/MarkdownRenderer";
-import { usePlayer } from "@/components/player/PlayerSheet";
 import { ScreenHeader } from "@/components/ScreenHeader";
 import { useSheet } from "@/components/Sheet";
 import { TalkMenu } from "@/components/TalkMenu";
@@ -37,8 +36,18 @@ function ReadAllSix() {
   const { theme, palette } = useTheme();
   const { contrast, font } = useReadingPrefs();
   const menu = useSheet<"menu">();
-  const { current, playFrom } = useAudio();
-  const { openPlayer } = usePlayer();
+  const router = useRouter();
+  // The menu acts on the talk on screen, found when it opens.
+  const [talk, setTalk] = useState<SuttaSlug>(SUTTAS[0]);
+  const tops = useRef<Partial<Record<SuttaSlug, number>>>({});
+  const scrolled = useRef(0);
+  const viewHeight = useRef(0);
+  const openMenu = () => {
+    // The talk a third of the way down the page, where people read.
+    const y = scrolled.current + viewHeight.current / 3;
+    setTalk(SUTTAS.findLast((slug) => (tops.current[slug] ?? Infinity) <= y) ?? SUTTAS[0]);
+    menu.open("menu");
+  };
   const onScroll = useTabBarScroll();
   const tabBarInset = useTabBarInset();
   const { locale } = useLocale();
@@ -53,10 +62,16 @@ function ReadAllSix() {
   return (
     <View style={{ flex: 1, backgroundColor: screenBg }}>
       <DecorativeBackground />
-      <ScreenHeader onMenu={() => menu.open("menu")} />
+      <ScreenHeader onMenu={openMenu} />
       <ScrollView
         style={{ backgroundColor: "transparent" }}
-        onScroll={onScroll}
+        onScroll={(e) => {
+          scrolled.current = e.nativeEvent.contentOffset.y;
+          onScroll(e);
+        }}
+        onLayout={(e) => {
+          viewHeight.current = e.nativeEvent.layout.height;
+        }}
         scrollEventThrottle={16}
         contentContainerStyle={{
           paddingTop: 24,
@@ -75,7 +90,13 @@ function ReadAllSix() {
         </Text>
 
         {suttas.map((meta) => (
-          <View key={meta.slug} style={styles.section}>
+          <View
+            key={meta.slug}
+            onLayout={(e) => {
+              tops.current[meta.slug] = e.nativeEvent.layout.y;
+            }}
+            style={styles.section}
+          >
             <View style={[styles.sectionHead, { borderColor: palette.divider }]}>
               <Text style={[styles.sectionKicker, { color: palette.link }]}>
                 {String(meta.ordinal).padStart(2, "0")} ·{" "}
@@ -126,15 +147,9 @@ function ReadAllSix() {
         </View>
       </ScrollView>
       <TalkMenu
-        visible={menu.visible}
-        onClose={menu.close}
-        onClosed={menu.onClosed}
-        onListen={() =>
-          menu.closeThen(() => {
-            if (!current) void playFrom(locale, SUTTAS[0]);
-            openPlayer();
-          })
-        }
+        sheet={menu}
+        slug={talk}
+        onNotes={() => router.push({ pathname: "/[slug]", params: { slug: talk, notes: "1" } })}
       />
     </View>
   );

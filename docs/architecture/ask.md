@@ -67,4 +67,4 @@ headers: { ...(data.session && { Authorization: `Bearer ${data.session.access_to
 
 **How it works:** `ask` has Supabase check the token and compares the user id with the secret `ASK_RELAY_USER`. It puts the question in `ask_relay` and waits up to 75 seconds. `scripts/ask-relay.ts`, running on that computer, asks for questions every 3 seconds and writes back Claude's output, whose quotes `ask` checks as usual. The row is then deleted. The daily limits don't apply.
 
-**Turning it off:** saving `ANTHROPIC_API_KEY` is enough. To remove it, stop the program, unset `ASK_RELAY_USER`, delete `relay.ts`, `ask-relay.ts` and the `relayed` lines in `ask/index.ts`, and drop what `20261228110000_ask_relay.sql` made.
+**Turning it off:** saving `ANTHROPIC_API_KEY` is enough. To remove it, stop the program (the launch agent `com.plaindharma.ask-relay`), unset `ASK_RELAY_USER`, delete `relay.ts`, `ask-relay.ts` and the `relayed` lines in `ask/index.ts`, and drop what `20261228110000_ask_relay.sql` made.

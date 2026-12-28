@@ -231,10 +231,10 @@ const en = {
       "Besides any highlights and notes you haven't synced, the site uses your browser's local storage to remember your choices — your light/dark theme and reading preferences — so the page looks the way you left it. Google Analytics also sets cookies, as described above. We don't use cookies for advertising.",
     h2App: "The mobile app",
     pApp:
-      "The app reads the same content from plaindharma.com — the text, illustrations, and audio are streamed from the site. If you choose to download readings for offline listening, those files are stored only on your own device and are never uploaded anywhere. If you record yourself reading a talk, the recording also stays on your device unless you choose to send it to us. If you send it, we store the recording with the name, email address and (if you give it) phone number you enter, so we can listen, reply and credit you. These are kept in our Supabase project, and the notices about them go through Resend. Write to hello@plaindharma.com to have them deleted.",
+      "The app reads the same content from plaindharma.com — the text, illustrations, and audio are streamed from the site. If you choose to download readings for offline listening, those files are stored only on your own device and are never uploaded anywhere. The app sends us simple usage events: when it is opened, which screens you open, when you finish reading a talk or start listening to one, when you make a highlight or a note (not what it says), when you sign in, when you ask a question (not the question itself), and when the app hits an error. Each event carries a random number made for that copy of the app, not your name, email or account. We keep them in our Supabase project for 90 days. Which screens you open, visits to the donation page, and the steps of recording a reading also go to Google Analytics with the same random number. If you record yourself reading a talk, the recording also stays on your device unless you choose to send it to us. If you send it, we store the recording with the name, email address and (if you give it) phone number you enter, so we can listen, reply and credit you. These are kept in our Supabase project, and the notices about them go through Resend. Write to hello@plaindharma.com to have them deleted.",
     h2Sharing2: "Data we share",
     pShare:
-      "We do not sell your data. To run the service we rely on a few trusted providers, which process data only on our behalf: Google Analytics (usage analytics), Supabase (accounts and the storage of your synced highlights and notes), Resend (sending the newsletter and contact-form emails), and Stripe (donation payments). Each is named, with a policy link, in the relevant section above.",
+      "We do not sell your data. To run the service we rely on a few trusted providers, which process data only on our behalf: Google Analytics (usage analytics), Supabase (accounts, the storage of your synced highlights and notes, and the app's usage events), Resend (sending the newsletter and contact-form emails), and Stripe (donation payments). Each is named, with a policy link, in the relevant section above.",
     h2Children: "Children",
     pChildren:
       "Plain Dharma is suitable for all ages and does not knowingly collect any information from children.",
@@ -686,10 +686,10 @@ const zh: Strings = {
       "除了你尚未同步的标注与笔记之外，网站还会用你浏览器的本地存储来记住你的选择——明暗主题与阅读偏好——这样页面会保持你离开时的样子。如上所述，Google Analytics 也会设置 Cookie。我们不会将 Cookie 用于广告。",
     h2App: "手机应用",
     pApp:
-      "应用读取的是 plaindharma.com 上同样的内容——文字、插图和音频都从网站流式获取。如果你选择下载经文以便离线收听，这些文件只保存在你自己的设备上，绝不会上传到任何地方。如果你录下自己朗读的声音，录音同样只留在你的设备上，除非你选择发送给我们。发送之后，我们会保存这份录音，以及你填写的姓名、电子邮箱和（如果你填了）电话号码，以便收听、回复和署名。这些内容存放在我们的 Supabase 项目里，相关通知邮件通过 Resend 发送。想要删除，请写信到 hello@plaindharma.com。",
+      "应用读取的是 plaindharma.com 上同样的内容——文字、插图和音频都从网站流式获取。如果你选择下载经文以便离线收听，这些文件只保存在你自己的设备上，绝不会上传到任何地方。应用会向我们发送简单的使用事件：打开应用、你打开了哪些页面、读完一篇经文或开始收听、添加标注或笔记（不包括内容）、登录、提问（不包括问题本身），以及应用出错。每个事件都带有为这一份应用生成的随机编号，不含你的姓名、邮箱或账户。这些记录在我们的 Supabase 项目里保存 90 天。你打开的页面、访问捐赠页面以及录制朗读的步骤，也会连同这个随机编号发送给 Google Analytics。如果你录下自己朗读的声音，录音同样只留在你的设备上，除非你选择发送给我们。发送之后，我们会保存这份录音，以及你填写的姓名、电子邮箱和（如果你填了）电话号码，以便收听、回复和署名。这些内容存放在我们的 Supabase 项目里，相关通知邮件通过 Resend 发送。想要删除，请写信到 hello@plaindharma.com。",
     h2Sharing2: "我们分享的数据",
     pShare:
-      "我们不会出售你的数据。为了运营本服务，我们依靠几家可信赖的服务商，它们仅代表我们处理数据：Google Analytics（使用情况分析）、Supabase（账户，以及你已同步的标注与笔记的存储）、Resend（发送邮件订阅与联系表单邮件），以及 Stripe（捐赠付款）。上文相关章节中均已列出它们的名称及政策链接。",
+      "我们不会出售你的数据。为了运营本服务，我们依靠几家可信赖的服务商，它们仅代表我们处理数据：Google Analytics（使用情况分析）、Supabase（账户、你已同步的标注与笔记的存储，以及应用的使用事件）、Resend（发送邮件订阅与联系表单邮件），以及 Stripe（捐赠付款）。上文相关章节中均已列出它们的名称及政策链接。",
     h2Children: "儿童",
     pChildren: "Plain Dharma 适合所有年龄段，且不会有意收集任何来自儿童的信息。",
     h2Choices: "你的选择",

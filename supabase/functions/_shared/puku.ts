@@ -2,8 +2,9 @@
 // Used by `ask` when PUKU_API_KEY is set, and by scripts/try-puku.ts.
 
 import { prompt, SCHEMA, SYSTEM, type Passage } from "./answer.ts";
+import { type Tokens, tokens } from "./usage.ts";
 
-export type PukuReply = { output: unknown; model: string; in: number; out: number };
+export type PukuReply = { output?: unknown; failure?: string; model: string; used: Tokens };
 
 // The rules go in the user turn, not in `system`: Puku's gateway has dropped that field
 // without an error (September 2026), and these rules cover readers in danger.
@@ -15,13 +16,14 @@ function object(reply: string): unknown {
   return JSON.parse(reply.slice(reply.indexOf("{"), reply.lastIndexOf("}") + 1));
 }
 
-/** `output` is null when the model declined. Throws when there is no usable reply after two tries. */
+/** `output` is null when the model declined. `failure` says why there is no usable reply after two tries. */
 export async function askPuku(
   { apiKey, baseUrl, model }: { apiKey: string; baseUrl: string; model: string },
   question: string,
   shown: Passage[],
 ): Promise<PukuReply> {
   let failure = "";
+  const used: Tokens = { in: null, out: null }; // both tries together
   for (let attempt = 0; attempt < 2; attempt++) {
     try {
       const res = await fetch(`${baseUrl.replace(/\/+$/, "")}/v1/messages`, {
@@ -41,14 +43,15 @@ export async function askPuku(
         continue;
       }
       const r = await res.json();
-      const usage = { model: String(r.model), in: r.usage?.input_tokens ?? 0, out: r.usage?.output_tokens ?? 0 };
-      if (r.stop_reason === "refusal") return { output: null, ...usage };
+      const t = tokens(r.usage);
+      if (t.in !== null) { used.in = (used.in ?? 0) + t.in; used.out = (used.out ?? 0) + (t.out ?? 0); }
+      if (r.stop_reason === "refusal") return { output: null, model: String(r.model), used };
       if (r.stop_reason !== "end_turn") { failure = `stopped: ${r.stop_reason}`; continue; }
       const reply = (r.content as { type: string; text?: string }[]).filter((b) => b.type === "text").map((b) => b.text).join("");
-      return { output: object(reply), ...usage };
+      return { output: object(reply), model: String(r.model), used };
     } catch (e) {
       failure = (e as Error).name; // never the message: it can hold part of the reply
     }
   }
-  throw new Error(`no usable answer from Puku: ${failure}`);
+  return { failure, model, used };
 }

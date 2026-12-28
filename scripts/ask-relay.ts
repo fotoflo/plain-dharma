@@ -1,6 +1,6 @@
 /**
- * TEMPORARY: answers Alex's own questions from the app with Claude Code signed in on this
- * computer, until `ask` has an API key. Only Alex's signed-in account can put a question in
+ * For testing: answers Alex's own questions from the app with Claude Code signed in on this
+ * computer, when Alex picks Claude there. Only Alex's signed-in account can put a question in
  * the table (supabase/functions/_shared/relay.ts). It fetches; nothing connects to it.
  *
  *   node --env-file=.env.local scripts/ask-relay.ts
@@ -30,7 +30,7 @@ async function db(path: string, method: string, body: unknown) {
   return res;
 }
 
-async function answer(job: Job): Promise<{ output: unknown } | { error: "limit" | "failed" }> {
+async function answer(job: Job): Promise<{ output: unknown; usage?: unknown } | { error: "limit" | "failed" }> {
   const run = promisify(execFile)(
     process.env.CLAUDE ?? "claude",
     [
@@ -43,9 +43,9 @@ async function answer(job: Job): Promise<{ output: unknown } | { error: "limit" 
   run.child.stdin!.on("error", () => {});
   run.child.stdin!.end(job.prompt);
   const stdout: string = await run.then((r) => r.stdout, (e) => String(e.stdout ?? ""));
-  let r: { is_error?: boolean; result?: string; structured_output?: unknown } = {};
+  let r: { is_error?: boolean; result?: string; structured_output?: unknown; usage?: unknown } = {};
   try { r = JSON.parse(stdout); } catch { /* no usable reply */ }
-  if (!r.is_error && r.structured_output) return { output: r.structured_output };
+  if (!r.is_error && r.structured_output) return { output: r.structured_output, usage: r.usage };
   log(`no answer: ${String(r.result ?? "no reply").slice(0, 150)}`);
   return { error: /limit/i.test(r.result ?? "") && !/login|authenticate/i.test(r.result ?? "") ? "limit" : "failed" };
 }

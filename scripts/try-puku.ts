@@ -18,6 +18,7 @@ async function one(question: string) {
   const shown = toShow((await res.json()).passages);
   const start = Date.now();
   const r = await askPuku({ apiKey: apiKey!, baseUrl, model }, question, shown);
+  if (r.failure) throw new Error(r.failure);
   const a = checked(r.output, shown);
   const listed = (r.output as { passages?: unknown[] } | null)?.passages?.length ?? 0;
   console.log(
@@ -25,7 +26,7 @@ async function one(question: string) {
       `\n## ${question}`,
       `${a.answered ? "" : "[not answered] "}${a.answer}`,
       ...a.passages.map((p) => `- "${p.quote}" ${p.title} (${p.uid}, ${p.source}) ${p.talk ?? p.link}`),
-      `  ${model}, ${((Date.now() - start) / 1000).toFixed(1)}s; quotes dropped: ${listed - a.passages.length}; ${r.in} tokens in, ${r.out} out`,
+      `  ${model}, ${((Date.now() - start) / 1000).toFixed(1)}s; quotes dropped: ${listed - a.passages.length}; ${r.used.in} tokens in, ${r.used.out} out`,
     ].join("\n"),
   );
 }

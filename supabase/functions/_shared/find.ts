@@ -17,8 +17,8 @@ export async function findPassages(question: string): Promise<Passage[]> {
 }
 
 /** The question in a request, or "" if there isn't one. */
-export async function questionIn(req: Request): Promise<{ question: string; reader: string }> {
+export async function questionIn(req: Request): Promise<{ question: string; reader: string; engine: string }> {
   const raw = await req.json().catch(() => null);
   const text = (v: unknown, max: number) => (typeof v === "string" ? v.trim().slice(0, max) : "");
-  return { question: text(raw?.question, 500), reader: text(raw?.reader, 100) };
+  return { question: text(raw?.question, 500), reader: text(raw?.reader, 100), engine: text(raw?.engine, 20) };
 }

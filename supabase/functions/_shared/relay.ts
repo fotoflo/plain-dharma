@@ -1,8 +1,9 @@
-// TEMPORARY: until `ask` has an API key, Alex's own questions are answered by Claude Code on
+// For testing: when Alex picks Claude in the app, Alex's own questions are answered by Claude Code on
 // Alex's own computer, which fetches them from the ask_relay table (scripts/ask-relay.ts).
 // Nobody else's questions go there. Off unless ASK_RELAY_USER, Alex's user id, is set.
 
 import { admin } from "./server.ts";
+import type { Usage } from "./usage.ts";
 
 const WAIT_MS = 75_000;
 const sleep = (ms: number) => new Promise((done) => setTimeout(done, ms));
@@ -17,7 +18,7 @@ export async function isOwner(req: Request): Promise<boolean> {
 }
 
 /** Claude's output, or a sentence for the reader saying why there is none. */
-export async function relay(job: Record<string, unknown>): Promise<{ output: unknown } | { error: string }> {
+export async function relay(job: Record<string, unknown>): Promise<{ output: unknown; usage?: Usage } | { error: string }> {
   const db = admin();
   const { data: worker } = await db.from("ask_relay_worker").select("seen_at").maybeSingle();
   if (!worker || Date.now() - Date.parse(worker.seen_at) > 20_000) {
@@ -31,7 +32,7 @@ export async function relay(job: Record<string, unknown>): Promise<{ output: unk
       if (!data) break;
       if (data.result?.error === "limit") return { error: "Claude's usage limit is reached for now. Try again later." };
       if (data.result?.error) return { error: "That didn't work. Try again." };
-      if (data.result) return { output: data.result.output };
+      if (data.result) return { output: data.result.output, usage: data.result.usage };
     }
     return { error: "The answer took too long. Try again." };
   } finally {

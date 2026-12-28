@@ -7,11 +7,14 @@ A reader asks a question, the search finds the passages that fit, and an AI mode
 | `scripts/sutta-search.ts` | Builds the index (`build`), tests it (`test`, `ask`) and puts it live (`upload`) |
 | `supabase/migrations/20261228000000_sutta_search.sql` | Table `sutta_passages` and function `search_suttas` |
 | `supabase/functions/sutta-search/` | `{ question }` in, `{ passages }` out. No key, no cost per call |
-| `supabase/functions/ask/` | `{ question, reader? }` in, an answer out. Needs an API key |
+| `supabase/functions/ask/` | `{ question, reader?, engine? }` in, an answer out. Needs an API key |
 | `supabase/functions/_shared/answer.ts` | The prompt, the answer's shape, and the check on its quotes |
 | `supabase/functions/_shared/puku.ts` | Sends the question to Puku and reads its reply |
+| `supabase/functions/_shared/tokens.ts` | Records the tokens each answer used |
 | `supabase/functions/_shared/sutta-words.ts` | What Pāli words mean, added to a question before it is searched |
 | `supabase/migrations/20261228100000_ask_limits.sql` | Daily limits |
+| `supabase/migrations/20261228120000_ask_tokens.sql` | Table `ask_tokens` |
+| `scripts/ask-usage.mts` | Shows the tokens used, on your own computer |
 | `scripts/try-ask.ts` | Tries answers with Claude Code on your own computer, without the key |
 | `scripts/try-puku.ts` | Tries answers through Puku, with the key from an env file |
 
@@ -46,15 +49,32 @@ Reply: `{ answered, answer, passages: [{ uid, title, quote, talk, link, source }
 | `ASK_MODEL` | `puku-ai-2.8` with a Puku key, else `claude-opus-5-6` | |
 | `ASK_OPEN` | unset | `everyone` opens Ask to all readers. Until then only the account in `ASK_RELAY_USER` gets answers |
 
-Days are UTC. With Claude an answer cost 6 to 8 cents in tests, so 100 a day is about $6 to $8 a day at most use. Puku had published no price when this was written.
+Days are UTC. The limits don't apply to the account in `ASK_RELAY_USER`. With Claude an answer cost 6 to 8 cents in tests, so 100 a day is about $6 to $8 a day at most use. Puku had published no price when this was written.
 
 ## Turning on the answers
 
 1. In Supabase: Edge Functions, Secrets, add `PUKU_API_KEY`. Never in the app, the repo or a chat. Don't save a Puku key as `ANTHROPIC_API_KEY`: it would go to Anthropic, which refuses it.
-2. The account in `ASK_RELAY_USER` now gets answers from Puku. Everyone else still gets "Ask isn't ready yet".
+2. The account in `ASK_RELAY_USER` gets answers and picks who gives them (below). Everyone else gets "Ask isn't ready yet".
 3. To open it to all readers, set `ASK_OPEN` to `everyone`.
 
-To use Claude instead, add `ANTHROPIC_API_KEY` (Claude Console, a workspace of its own with a monthly spend limit) and no `PUKU_API_KEY`. If both are there, Puku answers.
+Readers then get Puku. Without `PUKU_API_KEY` they get the paid Claude API with `ANTHROPIC_API_KEY` (Claude Console, a workspace of its own with a monthly spend limit). Nothing else uses that key.
+
+## Picking who answers
+
+For testing, the Ask tab has a switch, sent as `engine`. Only the account in `ASK_RELAY_USER` can pick:
+
+- `puku`: Puku. Also when nothing is picked.
+- `claude`: Claude Code on Alex's own Mac, through the relay below. Never the paid API.
+
+## Tokens used
+
+Each answer adds a row to `ask_tokens`: when, who answered, the model, whether it answered, and tokens in and out (cached ones count as in). No question or reader. To see it in `@aimhuge/token-terminal`:
+
+```bash
+node --env-file=.env.local scripts/ask-usage.mts
+```
+
+Then open http://localhost:8017, on that computer only. The package isn't released yet, so the script reads it from `~/dev/components`. No costs are shown: the Mac uses a subscription, and Puku has no known price. The counts for Claude include what Claude Code adds to each question.
 
 After changing the function: `supabase functions deploy ask --no-verify-jwt`.
 
@@ -63,11 +83,10 @@ After changing the function: `supabase functions deploy ask --no-verify-jwt`.
 - The API has the form of Anthropic's Messages API, at `https://api.sdk.puku.sh` (`PUKU_BASE_URL` changes it).
 - The rules go in the user turn, because the gateway has dropped the `system` field without an error (September 2026; it worked again on 28 December 2026).
 - The gateway accepts model names it doesn't list and gives the same name back, so the name in a reply doesn't prove which model wrote it. Its public list has `puku-ai-2.8` and `puku-ai-2.7`.
-- The app says questions go to "Claude, an AI made by Anthropic". Change that line before the app uses Puku.
 
-## Until there's a key: the relay (temporary)
+## The relay: Claude on Alex's Mac (for testing)
 
-Alex's own questions can be answered by Claude Code on Alex's own computer. Everyone else still gets "Ask isn't ready yet".
+Alex's own questions can be answered by Claude Code on Alex's own computer. Nobody else's go there.
 
 **What the app must send:** the signed-in session's access token, on the same request:
 
@@ -80,4 +99,4 @@ headers: { ...(data.session && { Authorization: `Bearer ${data.session.access_to
 
 **How it works:** `ask` has Supabase check the token and compares the user id with the secret `ASK_RELAY_USER`. It puts the question in `ask_relay` and waits up to 75 seconds. `scripts/ask-relay.ts`, running on that computer, asks for questions every 3 seconds and writes back Claude's output, whose quotes `ask` checks as usual. The row is then deleted. The daily limits don't apply.
 
-**Turning it off:** saving `PUKU_API_KEY` or `ANTHROPIC_API_KEY` is enough. To remove it, stop the program (the launch agent `com.plaindharma.ask-relay`), delete `ask-relay.ts`, `relay` in `relay.ts` and the `relayed` lines in `ask/index.ts`, and drop what `20261228110000_ask_relay.sql` made.
+**Removing it:** stop the program (the launch agent `com.plaindharma.ask-relay`), delete `ask-relay.ts`, `relay` in `relay.ts` and the `relayed` lines in `ask/index.ts`, and drop what `20261228110000_ask_relay.sql` made.

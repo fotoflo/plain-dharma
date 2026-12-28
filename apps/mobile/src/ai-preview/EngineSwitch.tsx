@@ -5,7 +5,7 @@ import { Pressable, StyleSheet, View } from "react-native";
 import { Txt } from "@/components/Txt";
 import { useTheme } from "@/theme/ThemeContext";
 
-/** Who answers on the Ask tab. For testing: only the account that sees the tab can pick. */
+/** Who answers on the Ask tab. For testing: only the owner sees this (useIsOwner.ts). */
 export type Engine = "puku" | "claude";
 
 const KEY = "pd-ask-engine";

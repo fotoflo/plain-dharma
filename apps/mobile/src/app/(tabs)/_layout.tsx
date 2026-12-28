@@ -1,7 +1,6 @@
 import { Ionicons } from "@expo/vector-icons";
 import { Tabs } from "expo-router";
 
-import { useMayAsk } from "@/ai-preview/useMayAsk";
 import { useStrings } from "@/i18n/strings";
 import {
   AnimatedTabBar,
@@ -12,7 +11,6 @@ import { useTheme } from "@/theme/ThemeContext";
 export default function TabsLayout() {
   const { palette } = useTheme();
   const { nav, audio } = useStrings();
-  const mayAsk = useMayAsk();
   return (
     <TabBarVisibilityProvider>
       <Tabs
@@ -49,18 +47,15 @@ export default function TabsLayout() {
           ),
         }}
       />
-      {/* Hidden from readers: see ai-preview/useMayAsk.ts. */}
-      <Tabs.Protected guard={mayAsk}>
-        <Tabs.Screen
-          name="ask"
-          options={{
-            title: "Ask",
-            tabBarIcon: ({ color, size }) => (
-              <Ionicons name="chatbubble-ellipses-outline" size={size} color={color} />
-            ),
-          }}
-        />
-      </Tabs.Protected>
+      <Tabs.Screen
+        name="ask"
+        options={{
+          title: "Ask",
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons name="chatbubble-ellipses-outline" size={size} color={color} />
+          ),
+        }}
+      />
       <Tabs.Screen
         name="more"
         options={{

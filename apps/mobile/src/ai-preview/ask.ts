@@ -2,9 +2,8 @@
  * Asks the `ask` function on Supabase, which finds passages in the suttas and has
  * Puku or Claude answer from them. The function and its replies: docs/architecture/ask.md.
  *
- * It gets the question, a random id for the daily limit, and the sign-in if there is
- * one, which decides whether the relay may answer. The id is only for this: it isn't
- * the analytics id.
+ * It gets the question and a random id for the daily limit. The id is only for this: it
+ * isn't the analytics id. The owner's sign-in goes too, with their pick of who answers.
  */
 
 import AsyncStorage from "@react-native-async-storage/async-storage";
@@ -96,10 +95,11 @@ const FAILED: Trouble = { trouble: "Something went wrong, so there's no answer."
 export async function askSuttas(
   question: string,
   signal: AbortSignal,
-  engine: Engine,
+  /** Only for the owner: everyone else gets Puku. */
+  engine?: Engine,
 ): Promise<Answer | Trouble> {
   if (!SUPABASE_URL) return NOT_READY;
-  track("ask", undefined, engine);
+  track("ask", undefined, engine ?? "puku");
   const stop = new AbortController();
   const onAbort = () => stop.abort();
   signal.addEventListener("abort", onAbort);
@@ -109,8 +109,8 @@ export async function askSuttas(
     stop.abort();
   }, TIMEOUT_MS);
   try {
-    const { data } = (await getSupabase()?.auth.getSession()) ?? {};
-    const token = data?.session?.access_token;
+    const session = engine && (await getSupabase()?.auth.getSession());
+    const token = session?.data.session?.access_token;
     const res = await fetch(`${SUPABASE_URL}/functions/v1/ask`, {
       method: "POST",
       headers: {

@@ -21,7 +21,7 @@ export function AskPanel({
   from,
   note,
   page = false,
-  privacy = "Your question goes to Claude, an AI made by Anthropic.",
+  privacy = "Your question goes to Puku, an AI service.",
   extra,
   onPassage,
   onLeave,
@@ -95,6 +95,10 @@ export function AskPanel({
             <View accessibilityLiveRegion="polite">
               <Txt size={19} leading={1.45} style={styles.answer}>
                 {reply.trouble}
+              </Txt>
+              <Txt size={16} leading={1.4} dim={0.8} style={styles.help}>
+                If you’re in danger or thinking of hurting yourself, call your local emergency
+                number or a crisis line now. findahelpline.com lists them by country.
               </Txt>
               {reply.retry ? (
                 <SolidButton label="Try again" onPress={() => void send(question)} />
@@ -252,6 +256,7 @@ const styles = StyleSheet.create({
   },
   waiting: { flexDirection: "row", alignItems: "center", gap: 12, minHeight: 96 },
   answer: { marginTop: 10, marginBottom: 18 },
+  help: { marginBottom: 18 },
   source: { marginTop: 4 },
   note: { marginTop: 14 },
   field: {

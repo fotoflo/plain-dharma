@@ -23,7 +23,6 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { AskSheet } from "@/ai-preview/AskSheet";
 import { findPassage, type Passage } from "@/ai-preview/findPassage";
 import { AI_PREVIEW } from "@/ai-preview/flag";
-import { useMayAsk } from "@/ai-preview/useMayAsk";
 import { useAudio } from "@/audio/AudioProvider";
 import { talkMinutes } from "@/audio/manifest";
 import { DecorativeBackground } from "@/components/DecorativeBackground";
@@ -216,10 +215,9 @@ function Reader() {
     [safeSlug, locale, toDisplay],
   );
 
-  const mayAsk = useMayAsk();
   const found = useMemo(
-    () => (mayAsk && find ? findPassage(contentSections, find) : null),
-    [mayAsk, find, contentSections],
+    () => (find ? findPassage(contentSections, find) : null),
+    [find, contentSections],
   );
   const passage = picked ?? found;
 

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
 
 import { LineIcon } from "@/components/icons";
+import { LinkedText } from "@/components/LinkedText";
 import { askSuttas, type Answer, type Passage, type Trouble } from "@/lib/ask";
 
 type Exchange = {
@@ -171,14 +172,14 @@ function Reply({
   if ("trouble" in reply) {
     return (
       <>
-        <p className="mt-3 font-serif text-lg leading-relaxed text-ink">{reply.trouble}</p>
+        <p className="mt-3 font-serif text-lg leading-relaxed text-ink">
+          <LinkedText>{reply.trouble}</LinkedText>
+        </p>
         <p className="mt-3 font-serif text-base leading-relaxed text-ink/80">
-          If you’re in danger or thinking of hurting yourself, call your local emergency number or a
-          crisis line now.{" "}
-          <a href="https://findahelpline.com" target="_blank" rel="noopener noreferrer">
-            findahelpline.com
-          </a>{" "}
-          lists them by country.
+          <LinkedText>
+            If you’re in danger or thinking of hurting yourself, call your local emergency number or a
+            crisis line now. findahelpline.com lists them by country.
+          </LinkedText>
         </p>
         {reply.retry && onRetry && (
           <button
@@ -194,7 +195,9 @@ function Reply({
   }
   return (
     <>
-      <p className="mt-3 whitespace-pre-line font-serif text-lg leading-relaxed text-ink">{reply.answer}</p>
+      <p className="mt-3 whitespace-pre-line font-serif text-lg leading-relaxed text-ink">
+        <LinkedText>{reply.answer}</LinkedText>
+      </p>
       {reply.passages.length > 0 && (
         <div className="mt-5">
           <h3 className="font-sans text-sm text-ink/70">From the suttas</h3>

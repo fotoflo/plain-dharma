@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Locale } from "@/content";
 import { getStrings } from "@plain-dharma/content/strings";
 import { localizedHref } from "@/lib/locale-href";
+import { LinkedText } from "@/components/LinkedText";
 import { Wash } from "@/components/Wash";
 
 export function PrivacyView({ locale }: { locale: Locale }) {
@@ -36,7 +37,7 @@ export function PrivacyView({ locale }: { locale: Locale }) {
           >
             {s.privacy.pAnalyticsLinkText}
           </a>
-          {s.privacy.pAnalyticsSuffix}
+          <LinkedText>{s.privacy.pAnalyticsSuffix}</LinkedText>
         </p>
 
         <h2>{s.privacy.h2Accounts}</h2>
@@ -81,10 +82,14 @@ export function PrivacyView({ locale }: { locale: Locale }) {
         <p>{s.privacy.pStorage}</p>
 
         <h2>{s.privacy.h2Ask}</h2>
-        <p>{s.privacy.pAsk}</p>
+        <p>
+          <LinkedText>{s.privacy.pAsk}</LinkedText>
+        </p>
 
         <h2>{s.privacy.h2App}</h2>
-        <p>{s.privacy.pApp}</p>
+        <p>
+          <LinkedText>{s.privacy.pApp}</LinkedText>
+        </p>
 
         <h2>{s.privacy.h2Sharing2}</h2>
         <p>{s.privacy.pShare}</p>

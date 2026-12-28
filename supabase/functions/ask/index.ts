@@ -1,6 +1,6 @@
 // Answers a reader's question from the suttas: { question, earlier?, reader?, engine? } in,
 // { answered, answer, passages } out. `earlier` is the conversation so far, kept by the app only. `reader` is a random id the app makes and keeps.
-// Questions are not stored or logged.
+// Never logged. Kept for up to 14 days, without who asked, once ASK_KEEP_CHATS is "yes" (chats.ts).
 //
 // Puku answers (PUKU_API_KEY). The signed-in account ASK_RELAY_USER can pick "claude" as the
 // `engine` instead, which is Claude Code on Alex's own computer (relay.ts). Nobody else's
@@ -12,8 +12,9 @@
 //   supabase functions deploy ask --no-verify-jwt
 
 import { type Answer, checked, NO_ANSWER, prompt, SCHEMA, SYSTEM, toShow } from "../_shared/answer.ts";
+import { keep } from "../_shared/chats.ts";
 import { findPassages, questionIn } from "../_shared/find.ts";
-import { help, mayBeInDanger } from "../_shared/help.ts";
+import { help, mayBeInDanger, wasInDanger } from "../_shared/help.ts";
 import { askPuku } from "../_shared/puku.ts";
 import { isOwner, relay } from "../_shared/relay.ts";
 import { admin, json, serve, sha256 } from "../_shared/server.ts";
@@ -33,19 +34,26 @@ serve(async (req) => {
   const owner = await isOwner(req);
   const open = Deno.env.get("ASK_OPEN") === "everyone" && !!pukuKey;
   if (!open && !owner) return json({ error: "Ask isn't ready yet" }, 503);
+  // For the rest of a conversation where the reader was told to get help, that is the only reply.
+  if (wasInDanger(earlier)) return json(help(question));
   // Someone may have said it a few questions ago.
   const danger = mayBeInDanger([...earlier.map((t) => t.question), question].join("\n"));
   /** Instead of an answer. Nobody in danger is told to come back tomorrow. */
   const without = (body: Record<string, string>, status: number) => danger ? json(help(question)) : json(body, status);
   // The AI declined, or nothing it quoted was real: that isn't an answer either.
-  const send = (a: Answer) => json(a.answer === NO_ANSWER && danger ? help(question) : a);
+  const final = (a: Answer) => a.answer === NO_ANSWER && danger ? help(question) : a;
+  // Kept only past the limits below, or anyone could fill the table and push real chats out.
+  const send = async (a: Answer) => {
+    await keep(question, final(a), earlier);
+    return json(final(a));
+  };
 
   const shown = toShow(await findPassages(question, earlier));
-  if (!shown.length) return send({ answered: false, answer: NO_ANSWER, passages: [] });
+  if (!shown.length) return json(final({ answered: false, answer: NO_ANSWER, passages: [] }));
 
   if (owner && (engine === "claude" || !pukuKey)) {
     const model = "claude-opus-5-6";
-    const r = await relay({ model, effort: "low", system: SYSTEM, schema: SCHEMA, prompt: prompt(question, shown, earlier) });
+    const r = await relay({ model, effort: "low", system: SYSTEM, schema: SCHEMA, prompt: prompt(question, shown, earlier, danger) });
     const answer = "error" in r ? null : checked(r.output, shown);
     await record("claude on the Mac", model, tokens("error" in r ? null : r.usage), answer);
     return answer ? send(answer) : without({ error: "error" in r ? r.error : "That didn't work. Try again.", limit: "relay" }, 429);
@@ -58,8 +66,8 @@ serve(async (req) => {
     reader: await hash(`reader ${reader || address}`),
     address: await hash(`address ${address}`),
     reader_max: setting("ASK_PER_READER", 10),
-    address_max: setting("ASK_PER_ADDRESS", 40),
-    total_max: setting("ASK_PER_DAY", 100),
+    address_max: setting("ASK_PER_ADDRESS", 200),
+    total_max: setting("ASK_PER_DAY", 500),
   });
   if (error) throw error;
   if (verdict === "reader") return without({ error: "That's all your questions for today. Come back tomorrow.", limit: "reader" }, 429);
@@ -74,6 +82,7 @@ serve(async (req) => {
     question,
     shown,
     earlier,
+    danger,
   );
   const answer = r.failure ? null : checked(r.output, shown);
   await record("puku", r.model, r.used, answer);

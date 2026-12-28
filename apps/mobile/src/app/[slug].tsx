@@ -20,7 +20,8 @@ import {
 import { ScrollView } from "react-native-gesture-handler";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
-import { AskSheet, findPassage, type Passage } from "@/ai-preview/AskSheet";
+import { AskSheet } from "@/ai-preview/AskSheet";
+import { findPassage, type Passage } from "@/ai-preview/findPassage";
 import { AI_PREVIEW } from "@/ai-preview/flag";
 import { useAudio } from "@/audio/AudioProvider";
 import { talkMinutes } from "@/audio/manifest";

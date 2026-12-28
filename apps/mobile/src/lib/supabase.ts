@@ -29,7 +29,7 @@ type SupabaseExtra = { url?: string; publishableKey?: string };
 
 const extra = (Constants.expoConfig?.extra?.supabase ?? {}) as SupabaseExtra;
 
-const URL = process.env.EXPO_PUBLIC_SUPABASE_URL ?? extra.url ?? "";
+export const SUPABASE_URL = process.env.EXPO_PUBLIC_SUPABASE_URL ?? extra.url ?? "";
 const KEY =
   process.env.EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY ?? extra.publishableKey ?? "";
 
@@ -37,8 +37,8 @@ let client: SupabaseClient | null = null;
 
 export function getSupabase(): SupabaseClient | null {
   if (client) return client;
-  if (!URL || !KEY) return null;
-  client = createClient(URL, KEY, {
+  if (!SUPABASE_URL || !KEY) return null;
+  client = createClient(SUPABASE_URL, KEY, {
     auth: {
       storage: AsyncStorage,
       flowType: "implicit",
@@ -52,5 +52,5 @@ export function getSupabase(): SupabaseClient | null {
 
 /** Whether sync is even possible (env present). UI uses this to gate features. */
 export function isSyncConfigured(): boolean {
-  return Boolean(URL && KEY);
+  return Boolean(SUPABASE_URL && KEY);
 }

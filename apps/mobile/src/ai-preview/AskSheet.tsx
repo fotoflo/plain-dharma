@@ -1,37 +1,19 @@
 import { useState } from "react";
 
 import { Sheet } from "@/components/Sheet";
-import type { ContentSection } from "@/content/markdown";
 import type { TalkSlug } from "@/content/talk";
-import { sectionToRuns } from "@/marginalia/sectionRuns";
 
+import type { Answer } from "./ask";
 import { AskPanel } from "./AskPanel";
 import { sampleAnswers } from "./sampleAnswers";
 
-export type Passage = {
-  sectionId: string;
-  /** The whole paragraph, as the page shows it. */
-  quote: string;
-  /** How far down its section it starts, 0 to 1. */
-  fraction: number;
-};
-
-/** Finds the paragraph that holds a run of the talk's words. */
-export function findPassage(sections: ContentSection[], fragment: string): Passage | null {
-  for (const section of sections) {
-    const { plainText } = sectionToRuns(section.markdown);
-    const at = plainText.indexOf(fragment);
-    if (at < 0) continue;
-    const before = plainText.lastIndexOf("\n\n", at);
-    const start = before < 0 ? 0 : before + 2;
-    const end = plainText.indexOf("\n\n", at);
-    return {
-      sectionId: section.id,
-      quote: plainText.slice(start, end < 0 ? undefined : end),
-      fraction: start / plainText.length,
-    };
-  }
-  return null;
+/** Stands in for the function, which can't yet answer from one talk only. */
+async function sampleReply(slug: TalkSlug, question: string): Promise<Answer> {
+  await new Promise((done) => setTimeout(done, 1200));
+  const known = sampleAnswers(slug).find(
+    (a) => a.question.toLowerCase() === question.toLowerCase(),
+  );
+  return known ?? { answered: false, answer: "This talk doesn't say.", passages: [] };
 }
 
 /** Questions about the talk on the page. */
@@ -62,8 +44,10 @@ export function AskSheet({
         title="Ask about this talk"
         lead="AI answers from the text and shows you where."
         reading="Reading the talk…"
-        samples={sampleAnswers(slug)}
-        noAnswer="This talk doesn't say."
+        questions={sampleAnswers(slug).map((a) => a.question)}
+        ask={(question) => sampleReply(slug, question)}
+        from="From the talk"
+        note="The passages are the talk's own words."
         onPassage={(p) => onPassage(p.find)}
         onLeave={onClose}
       />

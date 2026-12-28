@@ -115,13 +115,22 @@ unchanged. Home lists the extra talks under the six (English copy, as on the web
 ### AI preview (hidden)
 
 `src/ai-preview/` has the screens for sutta search, AI drafts beside the Pāli,
-funding a human review, Ask about this talk, and the Ask tab. They use sample data: nothing goes
-to Claude and no money moves. `flag.ts` needs both a dev build and
-`EXPO_PUBLIC_AI_PREVIEW=1`, so no store, TestFlight or OTA build can show them:
+funding a human review, Ask about this talk, and the Ask tab. `flag.ts` needs both a
+dev build and `EXPO_PUBLIC_AI_PREVIEW=1`, so no store, TestFlight or OTA build can show them:
 
 ```bash
 cd apps/mobile && EXPO_PUBLIC_AI_PREVIEW=1 npx expo start --dev-client --clear
 ```
+
+- **The Ask tab is live** (`ask.ts`): it calls the `ask` function on Supabase, so it needs
+  `EXPO_PUBLIC_SUPABASE_URL` too. Without that, or until the function has its key, it
+  says "Ask isn't ready yet". It sends the question and a random id kept in `pd-ask-reader`,
+  used only for the daily limit. No sign-in or analytics id goes with it.
+- A reply without an answer is shown whole with nothing under it, because it may be
+  telling someone in danger to get help.
+- `findPassage.ts` finds a quote on the talk's page by its letters only.
+- **Everything else is sample data.** Ask about this talk waits for the function to take a
+  single talk. No money moves.
 
 With it on, the Read tab is the search. Without it, it is all six talks on one page.
 Real drafts come from `feat/draft-suttas`. Apple requires in-app purchase for

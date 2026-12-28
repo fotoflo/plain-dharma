@@ -33,6 +33,7 @@ import {
 } from "react";
 
 import { getSupabase, isSyncConfigured } from "@/lib/supabase";
+import { track } from "@/lib/telemetry";
 
 import {
   deleteRemote,
@@ -54,6 +55,7 @@ export const AUTH_REDIRECT_URL = Linking.createURL("auth/callback");
 type AuthContextValue = {
   marks: MarginMark[];
   signedIn: boolean;
+  userId: string | null;
   email: string | null;
   syncAvailable: boolean;
   add: (mark: MarginMark) => void;
@@ -183,7 +185,12 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     if (!sb) return;
     const tokens = tokensFromUrl(incomingUrl);
     if (tokens) {
-      sb.auth.setSession(tokens).catch(() => {});
+      sb.auth
+        .setSession(tokens)
+        .then(({ error }) => {
+          if (!error) track("sign_in");
+        })
+        .catch(() => {});
     }
   }, [incomingUrl]);
 
@@ -263,6 +270,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     () => ({
       marks,
       signedIn: userId != null,
+      userId,
       email,
       syncAvailable: isSyncConfigured(),
       add,

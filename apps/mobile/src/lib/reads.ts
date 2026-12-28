@@ -1,10 +1,13 @@
 /**
- * How many times the reader has read each sutta to the end. Kept on this phone.
+ * How many times the reader has read each sutta to the end. Kept on this phone, though
+ * each finish is also a telemetry event.
  * `useReadCounter` decides what counts.
  */
 
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { useSyncExternalStore } from "react";
+
+import { track } from "./telemetry";
 
 const KEY = "pd-reads";
 
@@ -29,6 +32,7 @@ function update(id: string, change: (r: Reading) => Reading) {
     const after = change(before);
     if (after.times === before.times && after.done === before.done) return;
     reads = { ...reads, [id]: after };
+    if (after.times > before.times) track("finished", id);
     listeners.forEach((l) => l());
     AsyncStorage.setItem(KEY, JSON.stringify(reads)).catch(() => {});
   });

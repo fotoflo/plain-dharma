@@ -20,6 +20,7 @@ import TrackPlayer, {
 } from "react-native-track-player";
 
 import { clearPlace, savePlace } from "@/lib/place";
+import { track } from "@/lib/telemetry";
 
 import { resolveSuttaSections } from "./downloads";
 import {
@@ -277,6 +278,7 @@ export function AudioProvider({ children }: { children: ReactNode }) {
       await TrackPlayer.skip(i);
       setIndex(i);
       setStarted(true);
+      track("listen", slug);
       await TrackPlayer.play();
     },
     [loadAll]

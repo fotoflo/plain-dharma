@@ -34,6 +34,7 @@ import { legacySectionId, type ContentSection } from "@/content/markdown";
 import { getTalkHeader, isTalkSlug } from "@/content/talk";
 import type { InlineHighlight, SelectionRect } from "@/components/MarkdownRenderer";
 import { useZhConvert } from "@/i18n/LocaleContext";
+import { track } from "@/lib/telemetry";
 import { useMarginalia } from "./AuthContext";
 import {
   DEFAULT_HIGHLIGHT_COLOR,
@@ -172,6 +173,7 @@ export function useSuttaMarginalia(slug: string, locale: Locale) {
           color,
         }),
       );
+      track(note ? "note" : "highlight", slug);
       showToast(note ? "Note saved" : "Highlighted");
       void maybePromptSave();
     },

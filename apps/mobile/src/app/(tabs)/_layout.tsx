@@ -1,7 +1,6 @@
 import { Ionicons } from "@expo/vector-icons";
 import { Tabs } from "expo-router";
 
-import { AI_PREVIEW } from "@/ai-preview/flag";
 import { useStrings } from "@/i18n/strings";
 import {
   AnimatedTabBar,
@@ -48,18 +47,15 @@ export default function TabsLayout() {
           ),
         }}
       />
-      {/* Hidden from readers until Claude is connected: see ai-preview/flag.ts. */}
-      <Tabs.Protected guard={AI_PREVIEW}>
-        <Tabs.Screen
-          name="ask"
-          options={{
-            title: "Ask",
-            tabBarIcon: ({ color, size }) => (
-              <Ionicons name="chatbubble-ellipses-outline" size={size} color={color} />
-            ),
-          }}
-        />
-      </Tabs.Protected>
+      <Tabs.Screen
+        name="ask"
+        options={{
+          title: "Ask",
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons name="chatbubble-ellipses-outline" size={size} color={color} />
+          ),
+        }}
+      />
       <Tabs.Screen
         name="more"
         options={{

@@ -109,19 +109,38 @@ unchanged. Home lists the extra talks under the six (English copy, as on the web
   `feat/draft-suttas`) writes that file, so change the lists there. A new tag needs its
   Chinese name in `topics.ts`. `/topic/<name>` lists the talks; a category and a tag can
   differ only by a capital ("Meditation", "meditation").
-- **Tabs:** Home, Read, Listen, More. Listen is the player's contents list as a page
+- **Tabs:** Home, Read, Listen, Ask, More. Listen is the player's contents list as a page
   (`components/player/Playlist.tsx` draws both).
 
 ### AI preview (hidden)
 
 `src/ai-preview/` has the screens for sutta search, AI drafts beside the Pāli,
-funding a human review, Ask about this talk, and the Ask tab. They use sample data: nothing goes
-to Claude and no money moves. `flag.ts` needs both a dev build and
-`EXPO_PUBLIC_AI_PREVIEW=1`, so no store, TestFlight or OTA build can show them:
+funding a human review, Ask about this talk, and the Ask tab. `flag.ts` needs both a
+dev build and `EXPO_PUBLIC_AI_PREVIEW=1`, so no store, TestFlight or OTA build can show them,
+except the Ask tab, which is for everyone (below):
 
 ```bash
 cd apps/mobile && EXPO_PUBLIC_AI_PREVIEW=1 npx expo start --dev-client --clear
 ```
+
+- **The Ask tab is live** (`ask.ts`): it calls the `ask` function on Supabase, so it needs
+  `EXPO_PUBLIC_SUPABASE_URL` too. Without that, or until the function has its key, it
+  says "Ask isn't ready yet". It sends the question and a random id kept in `pd-ask-reader`,
+  used only for the daily limit. No analytics id goes with it.
+- **Everyone sees the Ask tab**, and Puku answers. The function decides whether readers get
+  answers (`ASK_OPEN`, `docs/architecture/ask.md`), so open that before an update ships the tab.
+- **The owner can pick Claude** on their own Mac (`EngineSwitch.tsx`, kept in `pd-ask-engine`), and
+  only then does the sign-in go with the question. `useIsOwner.ts` compares the user id with
+  `EXPO_PUBLIC_ASK_USER`, which isn't in the repo or in EAS. Set it in the shell for every
+  `eas update` and `eas build`, or the switch goes away. It must be the same id as the function's
+  `ASK_RELAY_USER` secret, which is what really decides.
+- When no answer comes, the app always adds where to get help, for someone in danger. The function
+  also answers with that alone when the question sounds like it (`_shared/help.ts`).
+- A reply without an answer is shown whole with nothing under it, because it may be
+  telling someone in danger to get help.
+- `findPassage.ts` finds a quote on the talk's page by its letters only.
+- **Everything else is sample data.** Ask about this talk waits for the function to take a
+  single talk. No money moves.
 
 With it on, the Read tab is the search. Without it, it is all six talks on one page.
 Real drafts come from `feat/draft-suttas`. Apple requires in-app purchase for
@@ -495,6 +514,11 @@ See [more-tab-refactor.md](./more-tab-refactor.md) for details.
   Protocol** over `fetch` (no Firebase/native SDK → OTA-safe), gated to
   production. Reads `EXPO_PUBLIC_GA_MEASUREMENT_ID` (the `G-1Y9P9S2Z8Z` app data
   stream) + `EXPO_PUBLIC_GA_API_SECRET`.
+- **Telemetry** (added 2026-12): `src/lib/telemetry.ts` adds rows to `app_events` in our own Supabase, for the
+  daily Slack report (`docs/architecture/ask.md`): the app opened, screens, a sutta read to the end, listening
+  started, a highlight or note made, sign-in, a question asked, and JavaScript errors by kind. Each has the same
+  random id as Analytics and never the account or any text. Rows are deleted after 90 days. Nothing is sent in
+  development. Anything new here also needs a line in the privacy page.
 - **Margin Notes** (updated 2026-06): magic-link (passwordless) Supabase auth +
   highlights/notes synced to the same `public.marginalia` table as web. Native iOS
   `UITextView` (react-native-uitextview, Fabric-only) enables paragraph-spanning

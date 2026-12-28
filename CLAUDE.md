@@ -92,6 +92,7 @@ Adding a new sutta = update `SUTTAS`, add to `SUTTA_META`/`SUTTA_DISPLAY`, drop 
 - `dev-workflow.md` — ngrok, MDX authoring, phone-on-LAN
 - `deployment.md` — Vercel project `fastmonitor/plain-dharma`, DNS, static-export compatibility
 - `narration.md` — readers recording talks in the app: takes, audio session, upload, storage alert
+- `ask.md` — the search over every sutta and the Ask tab's answers: index, live table, functions, daily limits, API key
 - `mobile.md` — React Native (Expo) app, pnpm monorepo (`apps/mobile` + `packages/content`), shared content, audio/offline
 
 `DESIGN_REVIEW.md` at the repo root is a code+rendered-asset review with measured WCAG contrast numbers and prioritized fixes — consult before changing palette tokens or the muted-ink scale.

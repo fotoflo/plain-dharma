@@ -1,5 +1,5 @@
 // Once a day: yesterday's Ask tokens, new people and what they did in the app, to Slack.
-// Also deletes app events older than 90 days. { day?, preview: true } returns the words
+// Also deletes app events older than 90 days, and the counts behind Ask's daily limits. { day?, preview: true } returns the words
 // without sending them.
 //
 // Needs the function secrets SLACK_WEBHOOK_URL and CRON_SECRET. Schedule it with
@@ -20,6 +20,8 @@ serve(async (req) => {
 
   const { error: old } = await db.from("app_events").delete().lt("at", new Date(Date.now() - 90 * 86400e3).toISOString());
   if (old) console.error("old events not deleted", old.message);
+  const { error: counts } = await db.from("ask_usage").delete().lt("day", new Date().toISOString().slice(0, 10));
+  if (counts) console.error("old counts not deleted", counts.message);
   if (!await slack(text)) throw new Error("the daily report didn't reach Slack");
   return json({ ok: true });
 });

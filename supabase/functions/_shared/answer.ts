@@ -78,8 +78,23 @@ export function prompt(question: string, shown: Passage[]): string {
   return `${passages.join("\n\n")}\n\n<question>\n${question.replaceAll("<", "‹")}\n</question>`;
 }
 
+// <j> marks a line of verse in SuttaCentral's text.
 const plain = (t: string) =>
-  t.replace(/[*_]|\[\^[^\]]*\]/g, "").replace(/[“”]/g, '"').replace(/[‘’]/g, "'").replace(/\s+/g, " ").trim();
+  t.replace(/<[^>]*>/g, "").replace(/[*_]|\[\^[^\]]*\]/g, "").replace(/[“”]/g, '"').replace(/[‘’]/g, "'").replace(/\s+/g, " ").trim();
+
+/** The passage's own text for a quote with the same words in the same order, or null. Case, spaces and punctuation may differ. */
+function find(quote: string, body: string): string | null {
+  const text = plain(body);
+  const words = (t: string) => [...t.matchAll(/[\p{L}\p{N}\p{M}]+/gu)];
+  const want = words(plain(quote)).map((w) => w[0].toLowerCase());
+  const have = words(text);
+  if (want.length < 3) return null;
+  const at = have.findIndex((_, i) => want.every((w, j) => have[i + j]?.[0].toLowerCase() === w));
+  if (at < 0) return null;
+  const last = have[at + want.length - 1];
+  const end = last.index + last[0].length;
+  return text.slice(have[at].index, end) + (text.slice(end).match(/^[.,;:!?]/)?.[0] ?? "");
+}
 
 /** Keeps only quotes that really are in the passage. An answer left with none is not an answer. */
 export function checked(raw: unknown, shown: Passage[]): Answer {
@@ -91,8 +106,8 @@ export function checked(raw: unknown, shown: Passage[]): Answer {
   const passages: Cited[] = [];
   for (const c of r.passages) {
     const p = shown[c.number - 1];
-    const quote = plain(String(c.quote)).replace(/^["'.… ]+|["'… ]+$/g, "");
-    if (!p || quote.length < 8 || !plain(p.body).includes(quote)) continue;
+    const quote = p && find(String(c.quote), p.body);
+    if (!quote) continue;
     if (passages.length === 3 || passages.some((x) => x.quote === quote)) continue;
     passages.push({
       uid: p.uid, title: p.title, quote, talk: p.slug, source: p.source,

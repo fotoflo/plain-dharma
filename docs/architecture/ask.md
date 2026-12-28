@@ -49,15 +49,19 @@ Reply: `{ answered, answer, passages: [{ uid, title, quote, talk, link, source }
 | `ASK_MODEL` | `puku-ai-2.8` with a Puku key, else `claude-opus-5-6` | |
 | `ASK_OPEN` | unset | `everyone` opens Ask to all readers. Until then only the account in `ASK_RELAY_USER` gets answers |
 
-Days are UTC. The limits don't apply to the account in `ASK_RELAY_USER`. With Claude an answer cost 6 to 8 cents in tests, so 100 a day is about $6 to $8 a day at most use. Puku had published no price when this was written.
+Days are UTC. The limits don't apply to the account in `ASK_RELAY_USER`. Puku had published no price when this was written.
 
 ## Turning on the answers
 
-1. In Supabase: Edge Functions, Secrets, add `PUKU_API_KEY`. Never in the app, the repo or a chat. Don't save a Puku key as `ANTHROPIC_API_KEY`: it would go to Anthropic, which refuses it.
+1. In Supabase: Edge Functions, Secrets, add `PUKU_API_KEY`. Never in the app, the repo or a chat. 
 2. The account in `ASK_RELAY_USER` gets answers and picks who gives them (below). Everyone else gets "Ask isn't ready yet".
 3. To open it to all readers, set `ASK_OPEN` to `everyone`.
 
-Readers then get Puku. Without `PUKU_API_KEY` they get the paid Claude API with `ANTHROPIC_API_KEY` (Claude Console, a workspace of its own with a monthly spend limit). Nothing else uses that key.
+Readers only ever get Puku. If Puku fails, they get no answer: nothing falls back to the relay or to the paid Claude API, and the function doesn't read `ANTHROPIC_API_KEY`.
+
+## Someone in danger
+
+Puku is told to write only a plea to get help, with no teaching. When there is no answer to send (over a limit, Puku failed or declined), `_shared/help.ts` looks for words that suggest danger, in English and Chinese, and sends the same kind of plea in place of "Come back tomorrow". It can miss some, and other languages, so the app also adds a line on where to get help under every reply without an answer.
 
 ## Picking who answers
 

@@ -2,25 +2,24 @@
 // { answered, answer, passages } out. `reader` is a random id the app makes and keeps.
 // Questions are not stored or logged.
 //
-// The signed-in account ASK_RELAY_USER picks who answers: `engine` is "puku" (PUKU_API_KEY) or
-// "claude", which is Claude Code on Alex's own computer (relay.ts) and never the paid API.
-// Nobody else gets answers until ASK_OPEN is "everyone". Then Puku answers, or without its key
-// the paid Claude API (ANTHROPIC_API_KEY). Optional: ASK_MODEL, PUKU_BASE_URL, and the daily limits ASK_PER_READER,
-// ASK_PER_ADDRESS and ASK_PER_DAY (everyone together, which caps the cost).
+// Puku answers (PUKU_API_KEY). The signed-in account ASK_RELAY_USER can pick "claude" as the
+// `engine` instead, which is Claude Code on Alex's own computer (relay.ts). Nobody else's
+// question can go there, and nothing here calls the paid Claude API.
+// Only that account gets answers until ASK_OPEN is "everyone". Optional: ASK_MODEL,
+// PUKU_BASE_URL, and the daily limits ASK_PER_READER, ASK_PER_ADDRESS and ASK_PER_DAY
+// (everyone together).
 // Callers have no account, so deploy without the JWT check:
 //   supabase functions deploy ask --no-verify-jwt
 
-import Anthropic from "npm:@anthropic-ai/sdk@1.25.0";
-
-import { checked, NO_ANSWER, prompt, SCHEMA, SYSTEM, toShow } from "../_shared/answer.ts";
+import { type Answer, checked, NO_ANSWER, prompt, SCHEMA, SYSTEM, toShow } from "../_shared/answer.ts";
 import { findPassages, questionIn } from "../_shared/find.ts";
+import { help, mayBeInDanger } from "../_shared/help.ts";
 import { askPuku } from "../_shared/puku.ts";
 import { isOwner, relay } from "../_shared/relay.ts";
 import { admin, json, serve, sha256 } from "../_shared/server.ts";
 import { record } from "../_shared/tokens.ts";
 import { tokens } from "../_shared/usage.ts";
 
-const EFFORT = "low";
 const setting = (name: string, fallback: number) => {
   const n = Number(Deno.env.get(name) ?? fallback);
   return Number.isInteger(n) && n >= 0 ? n : fallback;
@@ -30,22 +29,24 @@ serve(async (req) => {
   const { question, reader, engine } = await questionIn(req);
   if (!question) return json({ error: "Ask a question" }, 400);
   const pukuKey = Deno.env.get("PUKU_API_KEY");
-  const apiKey = Deno.env.get("ANTHROPIC_API_KEY");
   // A saved key doesn't open Ask to readers: ASK_OPEN does. The relay is never open.
   const owner = await isOwner(req);
-  const open = Deno.env.get("ASK_OPEN") === "everyone" && !!(pukuKey || apiKey);
+  const open = Deno.env.get("ASK_OPEN") === "everyone" && !!pukuKey;
   if (!open && !owner) return json({ error: "Ask isn't ready yet" }, 503);
-  const relayed = owner && (engine === "claude" || !pukuKey);
+  /** Instead of an answer. Nobody in danger is told to come back tomorrow. */
+  const without = (body: Record<string, string>, status: number) => mayBeInDanger(question) ? json(help(question)) : json(body, status);
+  // The AI declined, or nothing it quoted was real: that isn't an answer either.
+  const send = (a: Answer) => json(a.answer === NO_ANSWER && mayBeInDanger(question) ? help(question) : a);
 
   const shown = toShow(await findPassages(question));
-  if (!shown.length) return json({ answered: false, answer: NO_ANSWER, passages: [] });
+  if (!shown.length) return send({ answered: false, answer: NO_ANSWER, passages: [] });
 
-  const model = Deno.env.get("ASK_MODEL") ?? (pukuKey && !relayed ? "puku-ai-2.8" : "claude-opus-5-6");
-  if (relayed) {
-    const r = await relay({ model, effort: EFFORT, system: SYSTEM, schema: SCHEMA, prompt: prompt(question, shown) });
+  if (owner && (engine === "claude" || !pukuKey)) {
+    const model = "claude-opus-5-6";
+    const r = await relay({ model, effort: "low", system: SYSTEM, schema: SCHEMA, prompt: prompt(question, shown) });
     const answer = "error" in r ? null : checked(r.output, shown);
     await record("claude on the Mac", model, tokens("error" in r ? null : r.usage), answer);
-    return answer ? json(answer) : json({ ...r, limit: "relay" }, 429);
+    return answer ? send(answer) : without({ error: "error" in r ? r.error : "That didn't work. Try again.", limit: "relay" }, 429);
   }
 
   // Limits, but not on Alex's own questions. Hashed with a secret, and deleted after a day.
@@ -59,33 +60,21 @@ serve(async (req) => {
     total_max: setting("ASK_PER_DAY", 100),
   });
   if (error) throw error;
-  if (verdict === "reader") return json({ error: "That's all your questions for today. Come back tomorrow.", limit: "reader" }, 429);
-  if (verdict !== "ok") return json({ error: "Ask has answered all it can today. Come back tomorrow.", limit: "everyone" }, 429);
+  if (verdict === "reader") return without({ error: "That's all your questions for today. Come back tomorrow.", limit: "reader" }, 429);
+  if (verdict !== "ok") return without({ error: "Ask has answered all it can today. Come back tomorrow.", limit: "everyone" }, 429);
 
-  if (pukuKey) {
-    const baseUrl = Deno.env.get("PUKU_BASE_URL") ?? "https://api.sdk.puku.sh";
-    const r = await askPuku({ apiKey: pukuKey, baseUrl, model }, question, shown);
-    const answer = r.failure ? null : checked(r.output, shown);
-    await record("puku", r.model, r.used, answer);
-    if (!answer) throw new Error(`no usable answer from Puku: ${r.failure}`);
-    return json(answer);
-  }
-
-  const client = new Anthropic({ apiKey: apiKey!, timeout: 60_000, maxRetries: 1 });
-  const res = await client.beta.messages.create({
-    model,
-    max_tokens: 3000,
-    // If the model declines, another one tries within the same call.
-    betas: ["server-side-fallback-2026-07-01"],
-    fallbacks: "default",
-    output_config: { effort: EFFORT, format: { type: "json_schema", schema: SCHEMA } },
-    system: SYSTEM,
-    messages: [{ role: "user", content: prompt(question, shown) }],
-  });
-  let text = "null"; // a refusal, or no text: not an answer
-  if (res.stop_reason === "end_turn") for (const block of res.content) if (block.type === "text") text = block.text;
-  const answer = ["end_turn", "refusal"].includes(res.stop_reason ?? "") ? checked(JSON.parse(text), shown) : null;
-  await record("claude api", res.model, tokens(res.usage), answer);
-  if (!answer) throw new Error(`no usable answer: ${res.stop_reason}`);
-  return json(answer);
+  const r = await askPuku(
+    {
+      apiKey: pukuKey!, // or the owner was sent to the relay, and nobody else gets this far
+      baseUrl: Deno.env.get("PUKU_BASE_URL") ?? "https://api.sdk.puku.sh",
+      model: Deno.env.get("ASK_MODEL") ?? "puku-ai-2.8",
+    },
+    question,
+    shown,
+  );
+  const answer = r.failure ? null : checked(r.output, shown);
+  await record("puku", r.model, r.used, answer);
+  if (answer) return send(answer);
+  console.error("no usable answer from Puku:", r.failure);
+  return without({ error: "Something went wrong" }, 500);
 });

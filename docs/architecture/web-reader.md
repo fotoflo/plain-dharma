@@ -28,6 +28,7 @@ What the website shares with the app beyond the text. The app's side is in `mobi
 - English only. A question in Chinese finds nothing useful yet, so `/zh` has no Ask.
 - No key: the function takes questions from anyone, and the app and the website share its daily limits (`ask.md`). The reader id is a random number in local storage, used for nothing else.
 - **Questions stay out of analytics.** PostHog skips anything inside `ph-no-capture`, and the passage to open is handed to the next page in memory (`setWordsFor`), not in its address. Keep both when changing it: the privacy page promises this.
+- **The donation card** (`DonateCard`, `src/lib/donation-card.ts`) shows under the third answer of the reader's day, once a day, and never blocks the next question. It stays away for the rest of the day once a reply isn't an answer, like the one that tells them to get help, or once the reader's words sound like danger, grief, illness or money trouble. The word list is English and wide, because a false match only means nobody is asked for money. Words with accents or in another alphabet count as a match, but it can miss another language written without them.
 - `/sutta?uid=mn21` shows a sutta from the `sutta` function. Search engines are kept off it.
 - Web and email addresses in a reply are links (`LinkedText`), because the server writes them as plain text, like the one in `help.ts`. `AskPanel` keeps clicks on them from reaching Google Analytics, which would record the address.
 - A passage is marked with a CSS highlight (`::highlight(asked-words)`), so React's elements aren't touched. Older browsers only scroll to it.
@@ -39,6 +40,7 @@ What the website shares with the app beyond the text. The app's side is in `mobi
 | `pd-reads` | How often each talk was read to the end |
 | `pd-place` | The last section read or heard |
 | `pd-ask-reader` | The random id for Ask's daily limit |
+| `pd-ask-today` | How many answers Ask gave today, and whether the donation card is done for the day |
 | `pd-audio-loop` | Loop on or off |
 
 A reading counts as in the app: to the end by hand, with the page open for at least a third of a normal reading time.

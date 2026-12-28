@@ -74,15 +74,23 @@ export async function email(to: "owner" | string, subject: string, text: string,
   if (!res.ok) throw new Error(`Resend ${res.status}: ${await res.text()}`);
 }
 
-/** Optional: only if a Slack incoming webhook has been set. Never fatal. */
-async function slack(text: string) {
+/** Optional: only if a Slack incoming webhook has been set. Never throws; says if it got there. */
+export async function slack(text: string): Promise<boolean> {
   const url = Deno.env.get("SLACK_WEBHOOK_URL");
-  if (!url) return;
-  await fetch(url, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ text }),
-  }).catch((err) => console.error("slack", err));
+  if (!url) return false;
+  try {
+    const res = await fetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ text }),
+      signal: AbortSignal.timeout(5000),
+    });
+    if (!res.ok) console.error("slack", res.status);
+    return res.ok;
+  } catch (err) {
+    console.error("slack", (err as Error).name);
+    return false;
+  }
 }
 
 /**

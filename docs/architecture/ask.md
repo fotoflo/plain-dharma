@@ -84,6 +84,21 @@ After changing the function: `supabase functions deploy ask --no-verify-jwt`.
 - The rules go in the user turn, because the gateway has dropped the `system` field without an error (September 2026; it worked again on 28 December 2026).
 - The gateway accepts model names it doesn't list and gives the same name back, so the name in a reply doesn't prove which model wrote it. Its public list has `puku-ai-2.8` and `puku-ai-2.7`.
 
+## Slack: the busy alert and the daily report
+
+Both are plain code, with no AI, and post through the function secret `SLACK_WEBHOOK_URL` (a Slack incoming webhook). Without it neither sends anything.
+
+- **Busy alert:** after an answer is recorded, `ask_busy()` adds up the last hour. At 50,000 tokens (about 7 to 10 answers) Slack gets one message, and at most one an hour.
+- **Daily report:** `daily-report` runs at 8:20 am in Chiang Mai (`supabase/snippets/schedule-daily-report.sql`) and covers the day before: questions and tokens, new accounts, people in the app, and what they did, each beside a usual day of the week before. `daily_numbers()` does the counting and `_shared/report.ts` writes the words.
+
+What people did comes from `app_events`, which the app fills (`mobile.md`, Telemetry). The app adds rows with the public key and can't read them. The table accepts only known event names and short codes, up to 500 a day from one install and 20,000 in all. The report deletes them after 90 days. `ask_tokens` still holds no question and no reader.
+
+To read a day without sending it:
+
+```bash
+node --env-file=.env.local -e 'fetch(process.env.NEXT_PUBLIC_SUPABASE_URL+"/functions/v1/daily-report",{method:"POST",headers:{"x-cron-secret":process.env.CRON_SECRET},body:JSON.stringify({preview:true})}).then(r=>r.json()).then(r=>console.log(r.text??r))'
+```
+
 ## The relay: Claude on Alex's Mac (for testing)
 
 Alex's own questions can be answered by Claude Code on Alex's own computer. Nobody else's go there.

@@ -1,6 +1,6 @@
 import { Ionicons } from "@expo/vector-icons";
 import { useRouter, type Href } from "expo-router";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { ActivityIndicator, Pressable, StyleSheet, TextInput, View } from "react-native";
 
 import { SolidButton } from "@/components/Sheet";
@@ -21,6 +21,8 @@ export function AskPanel({
   from,
   note,
   page = false,
+  privacy = "Your question goes to Claude, an AI made by Anthropic.",
+  extra,
   onPassage,
   onLeave,
 }: {
@@ -37,6 +39,10 @@ export function AskPanel({
   note: string;
   /** On a tab, not in a sheet. */
   page?: boolean;
+  /** Says who gets the question. */
+  privacy?: string;
+  /** Goes at the end. */
+  extra?: ReactNode;
   onPassage: (p: AnswerPassage) => void;
   /** Called before opening another talk. */
   onLeave?: () => void;
@@ -184,8 +190,9 @@ export function AskPanel({
       )}
       <AskField onAsk={(q) => void send(q)} background={page ? palette.sheet : palette.bg} />
       <Txt size={15} leading={1.35} dim={0.75} style={styles.privacy}>
-        Your question goes to Claude, an AI made by Anthropic.
+        {privacy}
       </Txt>
+      {extra}
     </>
   );
 }

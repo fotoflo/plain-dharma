@@ -1,6 +1,6 @@
 /**
  * Asks the `ask` function on Supabase, which finds passages in the suttas and has
- * Claude answer from them. The function and its replies: docs/architecture/ask.md.
+ * Puku or Claude answer from them. The function and its replies: docs/architecture/ask.md.
  *
  * It gets the question, a random id for the daily limit, and the sign-in if there is
  * one, which decides whether the relay may answer. The id is only for this: it isn't
@@ -11,6 +11,8 @@ import AsyncStorage from "@react-native-async-storage/async-storage";
 
 import { isTalkSlug, type TalkSlug } from "@/content/talk";
 import { getSupabase, SUPABASE_URL } from "@/lib/supabase";
+
+import type { Engine } from "./EngineSwitch";
 
 export type AnswerPassage = {
   quote: string;
@@ -45,7 +47,7 @@ type Cited = {
   source: "published" | "sujato" | "draft";
 };
 
-// The function gives Claude a minute, and tries twice.
+// The function gives each model about a minute, and Puku two tries.
 const TIMEOUT_MS = 130_000;
 const READER_KEY = "pd-ask-reader";
 
@@ -90,7 +92,11 @@ const NOT_READY: Trouble = { trouble: "Ask isn't ready yet. Please come back lat
 const FAILED: Trouble = { trouble: "Something went wrong, so there's no answer.", retry: true };
 
 /** Never throws. Stopping it with `signal` gives a Trouble nobody needs to see. */
-export async function askSuttas(question: string, signal: AbortSignal): Promise<Answer | Trouble> {
+export async function askSuttas(
+  question: string,
+  signal: AbortSignal,
+  engine: Engine,
+): Promise<Answer | Trouble> {
   if (!SUPABASE_URL) return NOT_READY;
   const stop = new AbortController();
   const onAbort = () => stop.abort();
@@ -109,7 +115,7 @@ export async function askSuttas(question: string, signal: AbortSignal): Promise<
         "Content-Type": "application/json",
         ...(token && { Authorization: `Bearer ${token}` }),
       },
-      body: JSON.stringify({ question, reader: await readerId() }),
+      body: JSON.stringify({ question, reader: await readerId(), engine }),
       signal: stop.signal,
     });
     const body = await res.json().catch(() => null);

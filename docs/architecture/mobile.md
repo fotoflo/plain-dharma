@@ -132,6 +132,8 @@ cd apps/mobile && EXPO_PUBLIC_AI_PREVIEW=1 npx expo start --dev-client --clear
   user id with `EXPO_PUBLIC_ASK_USER`, which isn't in the repo or in EAS. Set it in the shell for
   every `eas update` and `eas build`, or the tab goes away for that account too. It must be
   the same id as the function's `ASK_RELAY_USER` secret.
+- **Who answers** (`EngineSwitch.tsx`): Puku, or Claude on Alex’s own Mac. It is kept in `pd-ask-engine` and sent
+  as `engine`; the function obeys it for that one account only. Remove it before readers get the tab.
 - A reply without an answer is shown whole with nothing under it, because it may be
   telling someone in danger to get help.
 - `findPassage.ts` finds a quote on the talk's page by its letters only.

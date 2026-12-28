@@ -7,7 +7,7 @@ import { DRAFTS } from "@/ai-preview/sampleDrafts";
 import { DecorativeBackground } from "@/components/DecorativeBackground";
 import { PlayerBar } from "@/components/player/PlayerBar";
 import { ScreenHeader } from "@/components/ScreenHeader";
-import { LinkRow, SuttaRow } from "@/components/SuttaRow";
+import { LinkCard, SuttaCard } from "@/components/SuttaCard";
 import { Txt } from "@/components/Txt";
 import { isAbout, talksAbout, topicLabel } from "@/content/topics";
 import { useLocale, useZhConvert } from "@/i18n/LocaleContext";
@@ -41,7 +41,7 @@ export default function TopicScreen() {
           {toDisplay(topicLabel(locale, name))}
         </Txt>
         {talks.map((slug) => (
-          <SuttaRow key={slug} slug={slug} />
+          <SuttaCard key={slug} slug={slug} />
         ))}
         {drafts.length > 0 ? (
           <Txt size={17} accent accessibilityRole="header" style={styles.heading}>
@@ -49,16 +49,16 @@ export default function TopicScreen() {
           </Txt>
         ) : null}
         {drafts.map((d) => (
-          <LinkRow key={d.id} href={`/draft/${d.id}` as Href} style={styles.draft}>
+          <LinkCard key={d.id} href={`/draft/${d.id}` as Href}>
             <View style={styles.fill}>
-              <Txt size={20} leading={1.2}>
+              <Txt size={20} leading={1.2} bold>
                 {d.title}
               </Txt>
               <Txt size={16} dim={0.75}>
                 {d.line}
               </Txt>
             </View>
-          </LinkRow>
+          </LinkCard>
         ))}
       </ScrollView>
       <PlayerBar bottomInset={insets.bottom} />
@@ -70,5 +70,4 @@ const styles = StyleSheet.create({
   fill: { flex: 1 },
   title: { marginBottom: 8 },
   heading: { marginTop: 26 },
-  draft: { minHeight: 72, paddingVertical: 12 },
 });

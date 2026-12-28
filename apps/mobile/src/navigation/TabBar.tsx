@@ -200,7 +200,10 @@ export function AnimatedTabBar({ state, descriptors, navigation }: TabBarProps) 
               style={styles.item}
             >
               {options.tabBarIcon?.({ focused, color, size: 24 })}
-              <Text style={[styles.label, { color }]}>{label}</Text>
+              {/* Past this size five labels no longer fit side by side. */}
+              <Text maxFontSizeMultiplier={1.8} style={[styles.label, { color }]}>
+                {label}
+              </Text>
             </Pressable>
           );
         })}

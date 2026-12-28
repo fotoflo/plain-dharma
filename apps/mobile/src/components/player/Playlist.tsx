@@ -10,6 +10,7 @@ import { Txt } from "@/components/Txt";
 import { useLocale, useZhConvert } from "@/i18n/LocaleContext";
 import { useStrings } from "@/i18n/strings";
 import { useTheme } from "@/theme/ThemeContext";
+import { useBigText } from "@/theme/useBigText";
 
 /** The six talks. The one that's playing opens to show its sections. */
 export function Playlist({ onOpenTalk }: { onOpenTalk?: (y: number) => void }) {
@@ -19,6 +20,7 @@ export function Playlist({ onOpenTalk }: { onOpenTalk?: (y: number) => void }) {
   const s = useStrings().app;
   const { sections, current, index, speed, playFrom } = useAudio();
   const locale = current?.locale ?? appLocale;
+  const bigText = useBigText();
 
   return SUTTAS.map((slug) => {
     const on = current?.slug === slug;
@@ -34,9 +36,9 @@ export function Playlist({ onOpenTalk }: { onOpenTalk?: (y: number) => void }) {
           onPress={() => void playFrom(locale, slug)}
           accessibilityRole="button"
           accessibilityState={{ expanded: on }}
-          style={[styles.talk, { borderColor: palette.sheetLine }]}
+          style={[styles.talk, bigText && styles.stacked, { borderColor: palette.sheetLine }]}
         >
-          <Txt size={19} bold accent={on} style={styles.fill}>
+          <Txt size={19} bold accent={on} style={bigText ? null : styles.fill}>
             {toDisplay(getMeta(locale, slug).title)}
           </Txt>
           {minutes ? (
@@ -124,6 +126,7 @@ const styles = StyleSheet.create({
     paddingVertical: 6,
     borderBottomWidth: StyleSheet.hairlineWidth,
   },
+  stacked: { flexDirection: "column", alignItems: "stretch", gap: 2, paddingVertical: 12 },
   section: {
     flexDirection: "row",
     alignItems: "center",

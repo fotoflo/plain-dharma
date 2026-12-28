@@ -15,7 +15,7 @@ import { useAudio } from "@/audio/AudioProvider";
 import { DecorativeBackground } from "@/components/DecorativeBackground";
 import { usePlayer } from "@/components/player/PlayerSheet";
 import { SolidButton } from "@/components/Sheet";
-import { LinkRow, SuttaRow } from "@/components/SuttaRow";
+import { LinkCard, SuttaCard } from "@/components/SuttaCard";
 import { TopicChips } from "@/components/TopicChips";
 import { Txt } from "@/components/Txt";
 import { sectionTitle } from "@/content/markdown";
@@ -26,6 +26,7 @@ import { useStrings } from "@/i18n/strings";
 import { usePlace, type Place } from "@/lib/place";
 import { useTabBarInset, useTabBarScroll } from "@/navigation/TabBar";
 import { useTheme } from "@/theme/ThemeContext";
+import { useBigText } from "@/theme/useBigText";
 
 /** Our other suttas, in path order, each under the name of its step or group. */
 const MORE: { slug: MoreSuttaSlug; label: string }[] = [
@@ -82,7 +83,7 @@ export default function HomeScreen() {
         )}
 
         {SUTTAS.map((slug) => (
-          <SuttaRow key={slug} slug={slug} />
+          <SuttaCard key={slug} slug={slug} />
         ))}
 
         <Txt size={26} bold accessibilityRole="header" style={styles.h2}>
@@ -92,7 +93,7 @@ export default function HomeScreen() {
           {s.moreSuttasNote}
         </Txt>
         {MORE.map(({ slug, label }) => (
-          <SuttaRow key={slug} slug={slug} label={label} />
+          <SuttaCard key={slug} slug={slug} label={label} />
         ))}
 
         <Txt size={26} bold accessibilityRole="header" style={styles.h2}>
@@ -103,7 +104,7 @@ export default function HomeScreen() {
         </View>
 
         <View style={styles.foot}>
-          <LinkRow href="/download" style={styles.footRow}>
+          <LinkCard href="/download">
             <Image
               source={assetUrl("downloads/plain-dharma-cover.jpg")}
               style={styles.cover}
@@ -112,13 +113,13 @@ export default function HomeScreen() {
               alt=""
             />
             <FootText title={s.theBook} note={s.theBookNote} />
-          </LinkRow>
-          <LinkRow href="/newsletter" style={styles.footRow}>
+          </LinkCard>
+          <LinkCard href="/newsletter">
             <View style={[styles.cover, styles.footIcon]}>
               <Ionicons name="mail-outline" size={26} color={palette.link} />
             </View>
             <FootText title={strings.more.newsletter} note={s.newsletterNote} />
-          </LinkRow>
+          </LinkCard>
         </View>
       </ScrollView>
     </View>
@@ -131,6 +132,7 @@ function CarryOn({ place }: { place: Place }) {
   const { locale } = useLocale();
   const { toDisplay } = useZhConvert();
   const s = useStrings();
+  const bigText = useBigText();
   return (
     <Link href={`/${place.slug}?at=${encodeURIComponent(place.sectionId)}` as Href} asChild>
       <Pressable
@@ -148,7 +150,7 @@ function CarryOn({ place }: { place: Place }) {
             {toDisplay(sectionTitle(locale, place.slug, place.sectionId) ?? s.audio.trackOpening)}
           </Txt>
         </View>
-        <Ionicons name="chevron-forward" size={22} color={palette.link} />
+        {bigText ? null : <Ionicons name="chevron-forward" size={22} color={palette.link} />}
       </Pressable>
     </Link>
   );
@@ -180,14 +182,12 @@ const styles = StyleSheet.create({
     borderRadius: 16,
     paddingVertical: 16,
     paddingHorizontal: 18,
-    marginBottom: 8,
   },
   teaser: { marginTop: 2 },
   h2: { marginTop: 36 },
   h2Note: { marginTop: 4, marginBottom: 6 },
   topics: { marginTop: 14 },
-  foot: { marginTop: 28 },
-  footRow: { gap: 16, minHeight: 84, paddingVertical: 10 },
+  foot: { marginTop: 20 },
   cover: { width: 42, height: 63, borderRadius: 3 },
   footIcon: { alignItems: "center", justifyContent: "center" },
 });

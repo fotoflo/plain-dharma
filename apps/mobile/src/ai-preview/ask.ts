@@ -2,14 +2,15 @@
  * Asks the `ask` function on Supabase, which finds passages in the suttas and has
  * Claude answer from them. The function and its replies: docs/architecture/ask.md.
  *
- * It gets the question and a random id, for the daily limit. The id is only for
- * this: it isn't the analytics id, and no sign-in is sent.
+ * It gets the question, a random id for the daily limit, and the sign-in if there is
+ * one, which decides whether the relay may answer. The id is only for this: it isn't
+ * the analytics id.
  */
 
 import AsyncStorage from "@react-native-async-storage/async-storage";
 
 import { isTalkSlug, type TalkSlug } from "@/content/talk";
-import { SUPABASE_URL } from "@/lib/supabase";
+import { getSupabase, SUPABASE_URL } from "@/lib/supabase";
 
 export type AnswerPassage = {
   quote: string;
@@ -100,9 +101,14 @@ export async function askSuttas(question: string, signal: AbortSignal): Promise<
     stop.abort();
   }, TIMEOUT_MS);
   try {
+    const { data } = (await getSupabase()?.auth.getSession()) ?? {};
+    const token = data?.session?.access_token;
     const res = await fetch(`${SUPABASE_URL}/functions/v1/ask`, {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: {
+        "Content-Type": "application/json",
+        ...(token && { Authorization: `Bearer ${token}` }),
+      },
       body: JSON.stringify({ question, reader: await readerId() }),
       signal: stop.signal,
     });

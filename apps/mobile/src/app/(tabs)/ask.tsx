@@ -15,7 +15,7 @@ const QUESTIONS = [
   "When is it right to tell someone a hard truth?",
 ];
 
-/** Questions about all the suttas at once. In the tab bar only with the AI preview on. */
+/** Questions about all the suttas at once. In the tab bar only when useMayAsk says so. */
 export default function AskScreen() {
   const { palette } = useTheme();
   const insets = useSafeAreaInsets();

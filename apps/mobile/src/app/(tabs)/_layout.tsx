@@ -1,7 +1,7 @@
 import { Ionicons } from "@expo/vector-icons";
 import { Tabs } from "expo-router";
 
-import { AI_PREVIEW } from "@/ai-preview/flag";
+import { useMayAsk } from "@/ai-preview/useMayAsk";
 import { useStrings } from "@/i18n/strings";
 import {
   AnimatedTabBar,
@@ -12,6 +12,7 @@ import { useTheme } from "@/theme/ThemeContext";
 export default function TabsLayout() {
   const { palette } = useTheme();
   const { nav, audio } = useStrings();
+  const mayAsk = useMayAsk();
   return (
     <TabBarVisibilityProvider>
       <Tabs
@@ -48,8 +49,8 @@ export default function TabsLayout() {
           ),
         }}
       />
-      {/* Hidden from readers until Claude is connected: see ai-preview/flag.ts. */}
-      <Tabs.Protected guard={AI_PREVIEW}>
+      {/* Hidden from readers: see ai-preview/useMayAsk.ts. */}
+      <Tabs.Protected guard={mayAsk}>
         <Tabs.Screen
           name="ask"
           options={{

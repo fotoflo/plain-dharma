@@ -116,7 +116,8 @@ unchanged. Home lists the extra talks under the six (English copy, as on the web
 
 `src/ai-preview/` has the screens for sutta search, AI drafts beside the Pāli,
 funding a human review, Ask about this talk, and the Ask tab. `flag.ts` needs both a
-dev build and `EXPO_PUBLIC_AI_PREVIEW=1`, so no store, TestFlight or OTA build can show them:
+dev build and `EXPO_PUBLIC_AI_PREVIEW=1`, so no store, TestFlight or OTA build can show them,
+except the Ask tab for one account (below):
 
 ```bash
 cd apps/mobile && EXPO_PUBLIC_AI_PREVIEW=1 npx expo start --dev-client --clear
@@ -125,7 +126,12 @@ cd apps/mobile && EXPO_PUBLIC_AI_PREVIEW=1 npx expo start --dev-client --clear
 - **The Ask tab is live** (`ask.ts`): it calls the `ask` function on Supabase, so it needs
   `EXPO_PUBLIC_SUPABASE_URL` too. Without that, or until the function has its key, it
   says "Ask isn't ready yet". It sends the question and a random id kept in `pd-ask-reader`,
-  used only for the daily limit. No sign-in or analytics id goes with it.
+  used only for the daily limit. No analytics id goes with it. If the reader is signed in,
+  their session goes too, so the function can tell whether the relay may answer them.
+- **One account can see the Ask tab in a real build.** `useMayAsk.ts` compares the signed-in
+  user id with `EXPO_PUBLIC_ASK_USER`, which isn't in the repo or in EAS. Set it in the shell for
+  every `eas update` and `eas build`, or the tab goes away for that account too. It must be
+  the same id as the function's `ASK_RELAY_USER` secret.
 - A reply without an answer is shown whole with nothing under it, because it may be
   telling someone in danger to get help.
 - `findPassage.ts` finds a quote on the talk's page by its letters only.

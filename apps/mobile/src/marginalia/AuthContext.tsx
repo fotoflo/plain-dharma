@@ -54,6 +54,7 @@ export const AUTH_REDIRECT_URL = Linking.createURL("auth/callback");
 type AuthContextValue = {
   marks: MarginMark[];
   signedIn: boolean;
+  userId: string | null;
   email: string | null;
   syncAvailable: boolean;
   add: (mark: MarginMark) => void;
@@ -263,6 +264,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     () => ({
       marks,
       signedIn: userId != null,
+      userId,
       email,
       syncAvailable: isSyncConfigured(),
       add,

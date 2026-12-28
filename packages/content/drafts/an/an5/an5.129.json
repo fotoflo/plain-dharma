@@ -1,0 +1,70 @@
+{
+  "uid": "an5.129",
+  "status": "AI draft, not reviewed",
+  "title": "Five Things That Lead to Hell",
+  "subtitle": "The Buddha lists five acts that fester like a wound and can't be cured. Told in plain modern English.",
+  "pali_name": "Parikuppasutta",
+  "category": "Life and death",
+  "tags": [
+    "heaven and hell",
+    "karma",
+    "violence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T01:08:24.276Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.074,
+    "output_tokens": 1917
+  },
+  "passages": [
+    {
+      "from": "an5.129:1.1",
+      "to": "an5.129:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are five things that send a person to a place of misery, to hell. They fester like a wound, and they can't be cured. Which five?",
+      "pali": "“Pañcime, bhikkhave, āpāyikā nerayikā parikuppā atekicchā. Katame pañca?",
+      "sujato": "“Mendicants, these five fatal wounds lead to a place of loss, to hell. What five?"
+    },
+    {
+      "from": "an5.129:1.3",
+      "to": "an5.129:1.3",
+      "en": "1. Killing your mother\n2. Killing your father\n3. Killing a fully awakened person\n4. Wounding a Buddha, with hatred in your heart, so that he bleeds\n5. Splitting the community of monks\n\n*(For \"a Buddha,\" the original says \"the Tathāgata,\" the Buddha's name for himself and for every Buddha.)*",
+      "pali": "Mātā jīvitā voropitā hoti, pitā jīvitā voropito hoti, arahaṁ jīvitā voropito hoti, tathāgatassa duṭṭhena cittena lohitaṁ uppāditaṁ hoti, saṅgho bhinno hoti.",
+      "sujato": "Murdering your mother or father or a perfected one; maliciously shedding the blood of a Realized One; and causing a schism in the Saṅgha."
+    },
+    {
+      "from": "an5.129:1.4",
+      "to": "an5.129:1.4",
+      "en": "\"These are the five things that send a person to a place of misery, to hell. They fester like a wound, and they can't be cured.\"",
+      "pali": "Ime kho, bhikkhave, pañca āpāyikā nerayikā parikuppā atekicchā”ti.",
+      "sujato": "These five fatal wounds lead to a place of loss, to hell.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.129:1.5",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "parikuppā is a rare word. It comes from a root meaning to be stirred up or disturbed, and the commentary explains it as having the nature of festering, like an old wound. I followed that with 'fester like a wound'. Sujato has 'fatal wounds'. The wound image comes from the commentary and is not explicit in the Pāli.",
+      "atekicchā means 'incurable' or 'beyond treatment'. Grammatically, these adjectives could describe the five acts or the people who do them ('five who are bound for hell, festering, incurable'). I took them as describing the acts, since the list that follows is of acts.",
+      "The Pāli has no opening scene or named speaker in this segment. 'The Buddha said to the monks' is added from the address 'bhikkhave', as in the published talks.",
+      "saṅgho is given as 'the community of monks'. A formal split in the Saṅgha is a matter of monastic law, and the word can also cover the nuns' community.",
+      "parikuppā (1.1, 1.4): the word literally means something like 'agitated' or 'badly disturbed'. 'Fester like a wound' follows the commentary's comparison to an old wound, which is not spelled out in the Pāli itself. Is that image acceptable in the text without a note?",
+      "āpāyikā nerayikā parikuppā atekicchā (1.1, 1.4): these adjectives could describe the five acts or the people who do them ('five who are bound for hell and can't be cured'). The draft takes them as the acts, which fits the list in 1.3. Is that the preferred reading?",
+      "lohitaṁ uppāditaṁ (1.3): the Pāli says only that blood is caused to appear, and the commentarial tradition takes this as a bruise under the skin, not an open wound. Is 'wounding a Buddha so that he bleeds' fine, or would 'drawing a Buddha's blood' be safer?",
+      "saṅgho (1.3): the Pāli says only 'the Saṅgha', without 'bhikkhu'. Is 'the community of monks' right here, or should it be 'the community of monks and nuns'?"
+    ]
+  }
+}

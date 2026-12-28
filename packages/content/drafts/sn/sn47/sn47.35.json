@@ -1,0 +1,95 @@
+{
+  "uid": "sn47.35",
+  "status": "AI draft, not reviewed",
+  "title": "Mindful and Aware",
+  "subtitle": "The Buddha tells his monks how to live, and explains the two words he uses. Told in plain modern English.",
+  "pali_name": "Satisutta",
+  "category": "Meditation",
+  "tags": [
+    "mindfulness",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T00:57:15.593Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1013,
+    "output_tokens": 2523
+  },
+  "passages": [
+    {
+      "from": "sn47.35:1.1",
+      "to": "sn47.35:1.3",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, live mindful and aware. That's my advice to you.",
+      "pali": "Sāvatthinidānaṁ. “Sato, bhikkhave, bhikkhu vihareyya sampajāno. Ayaṁ vo amhākaṁ anusāsanī.",
+      "sujato": "At Sāvatthī. “Mendicants, a mendicant should live mindful and aware. This is my instruction to you."
+    },
+    {
+      "from": "sn47.35:2.1",
+      "to": "sn47.35:2.6",
+      "heading": "Mindful",
+      "en": "\"How is a monk mindful?\n\n\"He keeps watching the body as just body. He is determined, aware, and mindful, and he has put aside longing and unhappiness about the world.\n\n\"He keeps watching feelings as just feelings, in the same way. He keeps watching the mind as just mind, in the same way.\n\n\"And he keeps watching the contents of experience as just what they are. He is determined, aware, and mindful, and he has put aside longing and unhappiness about the world.\n\n\"That's how a monk is mindful.\n\n*(These four are often called the Four Foundations of Mindfulness.)*",
+      "pali": "Kathañca, bhikkhave, bhikkhu sato hoti? Idha, bhikkhave, bhikkhu kāye kāyānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṁ; vedanāsu …pe… citte …pe… dhammesu dhammānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṁ. Evaṁ kho, bhikkhave, bhikkhu sato hoti.",
+      "sujato": "And how is a mendicant mindful? It’s when a mendicant meditates by observing an aspect of the body—keen, aware, and mindful, rid of covetousness and displeasure for the world. They meditate observing an aspect of feelings … mind … principles—keen, aware, and mindful, rid of covetousness and displeasure for the world. That’s how a mendicant is mindful."
+    },
+    {
+      "from": "sn47.35:3.1",
+      "to": "sn47.35:3.5",
+      "heading": "Aware",
+      "en": "\"And how is a monk aware?\n\n\"When feelings come up, he knows it. While they're there, he knows it. When they end, he knows it.\n\n\"When thoughts come up, he knows it. While they're there, he knows it. When they end, he knows it.\n\n\"When perceptions come up, he knows it. While they're there, he knows it. When they end, he knows it.\n\n\"That's how a monk is aware.",
+      "pali": "Kathañca, bhikkhave, bhikkhu sampajāno hoti? Idha, bhikkhave, bhikkhuno viditā vedanā uppajjanti, viditā upaṭṭhahanti, viditā abbhatthaṁ gacchanti. Viditā vitakkā uppajjanti, viditā upaṭṭhahanti, viditā abbhatthaṁ gacchanti. Viditā saññā uppajjanti, viditā upaṭṭhahanti, viditā abbhatthaṁ gacchanti. Evaṁ kho, bhikkhave, bhikkhu sampajāno hoti.",
+      "sujato": "And how is a mendicant aware? It’s when a mendicant knows feelings as they arise, as they remain, and as they go away. They know thoughts as they arise, as they remain, and as they go away. They know perceptions as they arise, as they remain, and as they go away. That’s how a mendicant is aware."
+    },
+    {
+      "from": "sn47.35:3.6",
+      "to": "sn47.35:3.7",
+      "en": "\"Monks, live mindful and aware. That's my advice to you.\"",
+      "pali": "Sato, bhikkhave, bhikkhu vihareyya sampajāno. Ayaṁ vo amhākaṁ anusāsanī”ti.",
+      "sujato": "A mendicant should live mindful and aware. This is my instruction to you.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn47.35:3.8",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn47.35:1.1",
+        "problem": "\"This is my instruction to you\" is Sujato's sentence word for word and a little stiff; our published MN 19 already puts this kind of closing line as \"That's my advice to you.\"",
+        "pali": "Ayaṁ vo amhākaṁ anusāsanī.",
+        "before": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, live mindful and aware. This is my instruction to you."
+      },
+      {
+        "from": "sn47.35:3.1",
+        "problem": "\"Knows feelings as they arise ... as they go away\" follows Sujato's wording almost exactly, and the three long sentences are stiff to read aloud.",
+        "pali": "viditā vedanā uppajjanti, viditā upaṭṭhahanti, viditā abbhatthaṁ gacchanti",
+        "before": "\"And how is a monk aware?\n\n\"He knows feelings as they arise, he knows them while they're there, and he knows them as they go away.\n\n\"He knows thoughts as they arise, he knows them while they're there, and he knows them as they go away.\n\n\"He knows perceptions as they arise, he knows them while they're there, and he knows them as they go away.\n\n\"That's how a monk is aware."
+      },
+      {
+        "from": "sn47.35:3.6",
+        "problem": "The closing line repeats Sujato's sentence word for word and should match the corrected opening.",
+        "pali": "Ayaṁ vo amhākaṁ anusāsanī",
+        "before": "\"Monks, live mindful and aware. This is my instruction to you.\""
+      }
+    ],
+    "open_questions": [
+      "2.2 kāye kāyānupassī (literally 'watching body in the body'): Sujato reads it as observing 'an aspect of the body'. I followed the reading 'the body as just body', which matches the published mindfulness talk.",
+      "2.5 dhammesu dhammānupassī: dhammā here is disputed (principles, phenomena, mental objects, teachings). I used 'the contents of experience', as in the published mindfulness talk.",
+      "2.2 vineyya loke abhijjhādomanassaṁ: vineyya can mean 'having put aside' or describe the putting aside as part of the practice. I took it as already done, as Sujato does.",
+      "Sampajāna is translated 'aware', which is also close to the house word 'awareness' for viññāṇa, one of the five khandhas. The two are different terms in Pāli; 'clearly aware' is an alternative if the overlap is a concern.",
+      "2.2 and 2.5, vineyya loke abhijjhādomanassaṁ: the draft reads this as already done (\"he has put aside\"). Some scholars read it as happening during the practice (\"putting aside\"). The draft's reading is well supported and matches our published mindfulness talk, so I left it.",
+      "2.5, dhammesu dhammānupassī: \"the contents of experience\" follows our published mindfulness talk, but scholars disagree on whether dhammā here means mental objects, principles, or the teachings."
+    ]
+  }
+}

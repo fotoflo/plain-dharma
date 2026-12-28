@@ -19,11 +19,13 @@ import { LinkCard, SuttaCard } from "@/components/SuttaCard";
 import { TopicChips } from "@/components/TopicChips";
 import { Txt } from "@/components/Txt";
 import { sectionTitle } from "@/content/markdown";
+import { readingFor, readingStart } from "@/content/readings";
 import { getTalkHeader } from "@/content/talk";
 import { CATEGORIES } from "@/content/topics";
 import { useLocale, useZhConvert } from "@/i18n/LocaleContext";
 import { useStrings } from "@/i18n/strings";
 import { usePlace, type Place } from "@/lib/place";
+import { useToday } from "@/lib/useToday";
 import { useTabBarInset, useTabBarScroll } from "@/navigation/TabBar";
 import { useTheme } from "@/theme/ThemeContext";
 import { useBigText } from "@/theme/useBigText";
@@ -81,6 +83,8 @@ export default function HomeScreen() {
             />
           </View>
         )}
+
+        <TodaysReading />
 
         {SUTTAS.map((slug) => (
           <SuttaCard key={slug} slug={slug} />
@@ -153,6 +157,26 @@ function CarryOn({ place }: { place: Place }) {
         {bigText ? null : <Ionicons name="chevron-forward" size={22} color={palette.link} />}
       </Pressable>
     </Link>
+  );
+}
+
+/** How today's reading begins. The page it opens has the rest, and the reminder. */
+function TodaysReading() {
+  const { locale } = useLocale();
+  const { toDisplay } = useZhConvert();
+  const s = useStrings().app;
+  const reading = readingFor(locale, useToday());
+  return (
+    <LinkCard href={`/reading/${reading.id}` as Href}>
+      <View style={styles.fill}>
+        <Txt size={16} accent>
+          {s.todaysReading}
+        </Txt>
+        <Txt size={20} leading={1.35} style={styles.teaser}>
+          {toDisplay(readingStart(reading, locale === "zh" ? 45 : 90))}
+        </Txt>
+      </View>
+    </LinkCard>
   );
 }
 

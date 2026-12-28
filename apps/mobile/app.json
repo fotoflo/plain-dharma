@@ -3,7 +3,7 @@
     "name": "Plain Dharma",
     "slug": "plain-dharma",
     "owner": "fotoflo",
-    "version": "1.1.0",
+    "version": "2.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "mobile",
@@ -69,6 +69,13 @@
         }
       ],
       "expo-sharing",
+      "./plugins/local-notifications-only",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/android-icon-monochrome.png"
+        }
+      ],
       [
         "expo-audio",
         {

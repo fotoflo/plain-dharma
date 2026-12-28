@@ -14,6 +14,7 @@ import { AudioProvider } from "@/audio/AudioProvider";
 import { DownloadsProvider } from "@/audio/DownloadsProvider";
 import { PlayerProvider } from "@/components/player/PlayerSheet";
 import { LocaleProvider } from "@/i18n/LocaleContext";
+import { useReadingReminder } from "@/lib/reminder";
 import { startTelemetry } from "@/lib/telemetry";
 import { useScreenTracking } from "@/lib/useScreenTracking";
 import { AuthProvider } from "@/marginalia/AuthContext";
@@ -27,6 +28,7 @@ function Navigator() {
   const { theme, palette } = useTheme();
   // Fire GA4 screen_view on every expo-router navigation (prod only).
   useScreenTracking();
+  useReadingReminder();
   return (
     <>
       <StatusBar style={theme === "dark" ? "light" : "dark"} />

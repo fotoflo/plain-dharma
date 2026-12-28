@@ -55,7 +55,7 @@ The app sends the conversation so far as `earlier: [{ question, answer }]`, with
 
 | Function secret | Default | |
 |---|---|---|
-| `ASK_PER_READER` | 30 | questions a day |
+| `ASK_PER_READER` | 10 | questions a day |
 | `ASK_PER_ADDRESS` | 200 | from one internet address |
 | `ASK_PER_DAY` | 500 | everyone together, which caps the cost |
 | `ASK_MODEL` | `puku-ai-2.8` with a Puku key, else `claude-opus-5-6` | |

@@ -65,7 +65,7 @@ serve(async (req) => {
   const { data: verdict, error } = owner ? { data: "ok", error: null } : await admin().rpc("count_question", {
     reader: await hash(`reader ${reader || address}`),
     address: await hash(`address ${address}`),
-    reader_max: setting("ASK_PER_READER", 30),
+    reader_max: setting("ASK_PER_READER", 10),
     address_max: setting("ASK_PER_ADDRESS", 200),
     total_max: setting("ASK_PER_DAY", 500),
   });

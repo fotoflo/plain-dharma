@@ -51,3 +51,20 @@ Days are UTC. In tests an answer cost 6 to 8 cents, so 100 a day is about $6 to 
 2. In Supabase: Edge Functions, Secrets, add `ANTHROPIC_API_KEY`. Never in the app, the repo or a chat.
 
 The limits table and the function are already live. Without the key the function replies "Ask isn't ready yet". After changing it: `supabase functions deploy ask --no-verify-jwt`.
+
+## Until there's a key: the relay (temporary)
+
+Alex's own questions can be answered by Claude Code on Alex's own computer. Everyone else still gets "Ask isn't ready yet".
+
+**What the app must send:** the signed-in session's access token, on the same request:
+
+```ts
+const { data } = await supabase.auth.getSession();
+headers: { ...(data.session && { Authorization: `Bearer ${data.session.access_token}` }) }
+```
+
+`getSession` refreshes an old token. Sending it for every signed-in reader is fine, and it does nothing once there's a key. A good reply has the same form as always. If the relay can't answer, the reply is 429 with `limit: "relay"` and a sentence in `error` to show. Allow 90 seconds.
+
+**How it works:** `ask` has Supabase check the token and compares the user id with the secret `ASK_RELAY_USER`. It puts the question in `ask_relay` and waits up to 75 seconds. `scripts/ask-relay.ts`, running on that computer, asks for questions every 3 seconds and writes back Claude's output, whose quotes `ask` checks as usual. The row is then deleted. The daily limits don't apply.
+
+**Turning it off:** saving `ANTHROPIC_API_KEY` is enough. To remove it, stop the program, unset `ASK_RELAY_USER`, delete `relay.ts`, `ask-relay.ts` and the `relayed` lines in `ask/index.ts`, and drop what `20261228110000_ask_relay.sql` made.

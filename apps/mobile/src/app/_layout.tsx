@@ -14,6 +14,7 @@ import { AudioProvider } from "@/audio/AudioProvider";
 import { DownloadsProvider } from "@/audio/DownloadsProvider";
 import { PlayerProvider } from "@/components/player/PlayerSheet";
 import { LocaleProvider } from "@/i18n/LocaleContext";
+import { startPurchases } from "@/lib/purchases";
 import { useReadingReminder } from "@/lib/reminder";
 import { startTelemetry } from "@/lib/telemetry";
 import { useScreenTracking } from "@/lib/useScreenTracking";
@@ -23,6 +24,7 @@ import { ThemeProvider, useTheme } from "@/theme/ThemeContext";
 
 SplashScreen.preventAutoHideAsync();
 startTelemetry();
+void startPurchases();
 
 function Navigator() {
   const { theme, palette } = useTheme();

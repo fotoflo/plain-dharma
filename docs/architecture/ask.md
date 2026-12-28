@@ -74,7 +74,7 @@ Each answer adds a row to `ask_tokens`: when, who answered, the model, whether i
 node --env-file=.env.local scripts/ask-usage.mts
 ```
 
-Then open http://localhost:8017, on that computer only. The package isn't released yet, so the script reads it from `~/dev/components`. No costs are shown: the Mac uses a subscription, and Puku has no known price. The counts for Claude include what Claude Code adds to each question.
+Then open http://localhost:8017, on that computer only. The script reads the package from `~/dev/components`, where it was released in v0.12.0. No costs are shown: the Mac uses a subscription, and Puku has no known price. The counts for Claude include what Claude Code adds to each question.
 
 After changing the function: `supabase functions deploy ask --no-verify-jwt`.
 

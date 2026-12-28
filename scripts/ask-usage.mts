@@ -3,7 +3,7 @@
  *
  *   node --env-file=.env.local scripts/ask-usage.mts      then open http://localhost:8017
  *
- * The package isn't released yet, so it is read from ~/dev/components (TOKEN_TERMINAL to change).
+ * The package is read from ~/dev/components (TOKEN_TERMINAL to change). Released in v0.12.0 there.
  */
 import { createServer } from "node:http";
 import { homedir } from "node:os";

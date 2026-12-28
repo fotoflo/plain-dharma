@@ -5,7 +5,6 @@ import { Ionicons } from "@expo/vector-icons";
 import { Link, useLocalSearchParams, useNavigation } from "expo-router";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
-  Dimensions,
   Pressable,
   StyleSheet,
   Text,
@@ -21,6 +20,7 @@ import { ScrollView } from "react-native-gesture-handler";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { AskSheet } from "@/ai-preview/AskSheet";
+import { PassageSheet } from "@/ai-preview/PassageSheet";
 import { findPassage, type Passage } from "@/ai-preview/findPassage";
 import { AI_PREVIEW } from "@/ai-preview/flag";
 import { useAudio } from "@/audio/AudioProvider";
@@ -29,7 +29,7 @@ import { DecorativeBackground } from "@/components/DecorativeBackground";
 import { MoreSuttaFooter } from "@/components/MoreSuttaFooter";
 import { PlayerBar } from "@/components/player/PlayerBar";
 import { useListen } from "@/components/player/useListen";
-import { HEADER_HEIGHT, ScreenHeader } from "@/components/ScreenHeader";
+import { ScreenHeader } from "@/components/ScreenHeader";
 import { useSheet } from "@/components/Sheet";
 import { SuttaEnd } from "@/components/SuttaEnd";
 import { SourcePeek } from "@/components/SourcePeek";
@@ -52,11 +52,7 @@ import {
   TITLE_SECTION_ID,
   titleSectionMarkdown,
 } from "@/marginalia/SelectableTitle";
-import {
-  SelectionToolbar,
-  TOOLBAR_HEIGHT,
-  TOOLBAR_WIDTH,
-} from "@/marginalia/SelectionToolbar";
+import { SelectionToolbar } from "@/marginalia/SelectionToolbar";
 import { ShareSheet } from "@/marginalia/ShareSheet";
 import { Toast } from "@/marginalia/Toast";
 import { useSuttaMarginalia } from "@/marginalia/useSuttaMarginalia";
@@ -116,7 +112,12 @@ function Reader() {
   // Whether the reader, and not the app, last moved the page.
   const byHand = useRef(false);
 
-  // AI preview only: the ask sheet, and the passage an answer pointed to.
+  // The part of the screen between the header and the player bar.
+  const [page, setPage] = useState({ top: 0, bottom: 0 });
+
+  // The words a reader is asking about, kept while the sheet closes.
+  const [askAbout, setAskAbout] = useState({ passage: "", visible: false });
+  // The ask sheet (AI preview only), and the passage an answer pointed to.
   const [asking, setAsking] = useState(false);
   const [picked, setPicked] = useState<Passage | null>(null);
 
@@ -323,25 +324,6 @@ function Reader() {
     scrollRef.current?.scrollTo({ y: passageTop(y, height, p), animated: true });
   };
 
-  // Toolbar geometry (web parity): the toolbar is a screen-absolute overlay
-  // anchored to the selection's window-coordinate rect — centred over the
-  // selection, clamped to the viewport, floating just above it and flipping
-  // below when it would clip the top (under the safe-area inset).
-  const screen = Dimensions.get("window");
-  const toolbarPos = mn.toolbar
-    ? (() => {
-        const r = mn.toolbar;
-        const centerX = r.x + r.width / 2;
-        const left = Math.min(
-          Math.max(centerX - TOOLBAR_WIDTH / 2, 8),
-          screen.width - TOOLBAR_WIDTH - 8,
-        );
-        const above = r.y - TOOLBAR_HEIGHT - 8;
-        const top = above < insets.top + HEADER_HEIGHT + 8 ? r.y + r.height + 8 : above;
-        return { left, top };
-      })()
-    : null;
-
   return (
     <View style={{ flex: 1, backgroundColor: screenBg }}>
       <DecorativeBackground />
@@ -355,7 +337,11 @@ function Reader() {
         }}
         onScrollEndDrag={onStop}
         onMomentumScrollEnd={onStop}
-        onLayout={reading.onViewLayout}
+        onLayout={(e) => {
+          const { y, height } = e.nativeEvent.layout;
+          setPage({ top: y, bottom: y + height });
+          reading.onViewLayout(e);
+        }}
         contentContainerStyle={{
           paddingTop: 22,
           paddingBottom: insets.bottom + 48,
@@ -435,17 +421,35 @@ function Reader() {
       {/* Selection toolbar — a screen-absolute overlay anchored to the
           selection's window-coordinate rect (sibling of the ScrollView, not a
           child, so it positions in window space and stays above the content). */}
-      {mn.toolbarVisible && toolbarPos && (
+      {mn.toolbar && (
         <SelectionToolbar
-          anchor={toolbarPos}
+          selection={mn.toolbar}
+          top={page.top}
+          bottom={page.bottom}
           onHighlight={mn.highlightSelection}
           onNote={mn.noteFromSelection}
           onCopy={mn.copyFromSelection}
           onShare={mn.shareFromSelection}
+          onAsk={() => {
+            setAskAbout({ passage: mn.selectedQuote ?? "", visible: true });
+            closeSelection();
+          }}
         />
       )}
 
       <PlayerBar bottomInset={insets.bottom} />
+
+      <PassageSheet
+        visible={askAbout.visible}
+        passage={askAbout.passage}
+        slug={slug}
+        onClose={() => setAskAbout((a) => ({ ...a, visible: false }))}
+        onPassage={(words) => {
+          setAskAbout((a) => ({ ...a, visible: false }));
+          const p = findPassage(contentSections, words);
+          if (p) showPassage(p);
+        }}
+      />
 
       <TalkMenu
         sheet={menu}

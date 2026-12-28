@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any -- rows and JSON from outside */
 /**
  * Draft plain-English translations of the suttas with Claude Code (headless), from
  * the Pāli, with Bhikkhu Sujato's English as a check, then check each against the Pāli.

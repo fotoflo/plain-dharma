@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any -- rows and JSON from outside */
 /**
  * Build and try out the sutta search index (RAG) used by the sutta-search Edge Function.
  *

@@ -1,139 +1,127 @@
 /**
- * Floating selection toolbar — the mobile counterpart of the web Marginalia
- * toolbar (src/components/marginalia/Marginalia.tsx).
+ * The bar over selected text: Highlight, Note, Copy, Share, Ask. The web's is in
+ * src/components/marginalia/Marginalia.tsx.
  *
- * Web order is: Highlight · Note · Copy · Share, anchored above the selection
- * and flipping below when it would collide with the fixed nav. Mobile mirrors
- * the feel: a rounded pill that floats just above the dragged selection (and
- * flips below near the top of the screen). The web's single amber "Highlight"
- * button is expanded into the project's color swatches (tapping one creates the
- * highlight in that color immediately — the web only has amber); then Note and
- * Share, matching the web's ordering. Copy is folded into the share sheet's
- * "Copy passage" affordance, same as the existing mobile ShareSheet.
+ * It measures itself, so it stays on the screen however large the reader's text is, and
+ * wraps onto a second row when five actions don't fit on one.
  */
 
 import { Ionicons } from "@expo/vector-icons";
-import { Pressable, StyleSheet, Text, View } from "react-native";
+import { useState, type ComponentProps } from "react";
+import { Pressable, StyleSheet, useWindowDimensions, View } from "react-native";
 
+import { Txt } from "@/components/Txt";
 import { useTheme } from "@/theme/ThemeContext";
-import { FONTS } from "@/theme/tokens";
 import { DEFAULT_HIGHLIGHT_COLOR, HIGHLIGHT_COLORS } from "./colors";
 import { MARGINALIA_STRINGS as t } from "./strings";
 
-/** Absolute position (within the scroll content) + flip direction. */
-export interface ToolbarAnchor {
-  /** Left edge of the pill (already clamped to the viewport by the reader). */
-  left: number;
-  /** Top edge of the pill. */
-  top: number;
-}
+/** Between the bar and the edges of the screen. */
+const EDGE = 8;
+/** Between the bar and the selection: iOS draws its round handles here. */
+const HANDLE_GAP = 20;
+
+type Rect = { x: number; y: number; width: number; height: number };
 
 export function SelectionToolbar({
-  anchor,
+  selection,
+  top,
+  bottom,
   onHighlight,
   onNote,
   onCopy,
   onShare,
+  onAsk,
 }: {
-  anchor: ToolbarAnchor;
-  /** Tap the amber circle → create the highlight (single color, web parity). */
+  /** The selected text, in window coordinates. */
+  selection: Rect;
+  /** The bar stays between these two, also in window coordinates. */
+  top: number;
+  bottom: number;
   onHighlight: () => void;
   onNote: () => void;
   onCopy: () => void;
   onShare: () => void;
+  onAsk: () => void;
 }) {
   const { theme, palette } = useTheme();
+  const screen = useWindowDimensions();
+  const [size, setSize] = useState<{ width: number; height: number } | null>(null);
+
+  const place = () => {
+    if (!size) return { left: EDGE, top, opacity: 0 };
+    const centered = selection.x + selection.width / 2 - size.width / 2;
+    const left = Math.max(EDGE, Math.min(centered, screen.width - size.width - EDGE));
+    const above = selection.y - HANDLE_GAP - size.height;
+    const below = selection.y + selection.height + HANDLE_GAP;
+    if (above >= top + EDGE) return { left, top: above };
+    // A selection that fills the screen leaves room only over its last lines.
+    return { left, top: Math.min(below, bottom - size.height - EDGE) };
+  };
 
   return (
     <View
+      onLayout={(e) => {
+        const { width, height } = e.nativeEvent.layout;
+        setSize({ width, height });
+      }}
       style={[
-        styles.pill,
-        {
-          left: anchor.left,
-          top: anchor.top,
-          backgroundColor: palette.bg,
-          borderColor: palette.divider,
-        },
+        styles.bar,
+        { maxWidth: screen.width - EDGE * 2 },
+        { backgroundColor: palette.bg, borderColor: palette.divider },
+        place(),
       ]}
     >
-      {/* Highlight — a labeled action like the rest (web parity: one color),
-          with a filled amber dot as its "icon" so the swatch reads as Highlight. */}
-      <Pressable
-        accessibilityLabel={t.highlight}
-        hitSlop={6}
-        onPress={onHighlight}
-        style={styles.action}
-      >
+      <Action label={t.highlight} onPress={onHighlight}>
         <View
           style={[
             styles.dot,
             { backgroundColor: HIGHLIGHT_COLORS[DEFAULT_HIGHLIGHT_COLOR][theme].swatch },
           ]}
         />
-        <Text style={[styles.label, { color: palette.ink, fontFamily: FONTS.serif }]}>
-          {t.highlight}
-        </Text>
-      </Pressable>
-
-      <View style={[styles.sep, { backgroundColor: palette.divider }]} />
-
-      <Pressable
-        accessibilityLabel={t.note}
-        hitSlop={6}
-        onPress={onNote}
-        style={styles.action}
-      >
-        <Ionicons name="pencil-outline" size={17} color={palette.ink} />
-        <Text style={[styles.label, { color: palette.ink, fontFamily: FONTS.serif }]}>
-          {t.note}
-        </Text>
-      </Pressable>
-
-      <View style={[styles.sep, { backgroundColor: palette.divider }]} />
-
-      <Pressable
-        accessibilityLabel={t.copy}
-        hitSlop={6}
-        onPress={onCopy}
-        style={styles.action}
-      >
-        <Ionicons name="copy-outline" size={17} color={palette.ink} />
-        <Text style={[styles.label, { color: palette.ink, fontFamily: FONTS.serif }]}>
-          {t.copy}
-        </Text>
-      </Pressable>
-
-      <View style={[styles.sep, { backgroundColor: palette.divider }]} />
-
-      <Pressable
-        accessibilityLabel={t.share}
-        hitSlop={6}
-        onPress={onShare}
-        style={styles.action}
-      >
-        <Ionicons name="share-outline" size={18} color={palette.ink} />
-        <Text style={[styles.label, { color: palette.ink, fontFamily: FONTS.serif }]}>
-          {t.share}
-        </Text>
-      </Pressable>
+      </Action>
+      <Action label={t.note} icon="pencil-outline" onPress={onNote} />
+      <Action label={t.copy} icon="copy-outline" onPress={onCopy} />
+      <Action label={t.share} icon="share-outline" onPress={onShare} />
+      <Action label={t.ask} icon="chatbubble-ellipses-outline" onPress={onAsk} />
     </View>
   );
 }
 
-/** Width estimate used by the reader to clamp the pill within the viewport. */
-export const TOOLBAR_WIDTH = 320;
-/** Height used to flip the pill below the selection near the top of the screen. */
-export const TOOLBAR_HEIGHT = 40;
+function Action({
+  label,
+  icon,
+  onPress,
+  children,
+}: {
+  label: string;
+  icon?: ComponentProps<typeof Ionicons>["name"];
+  onPress: () => void;
+  children?: React.ReactNode;
+}) {
+  const { palette } = useTheme();
+  return (
+    <Pressable
+      onPress={onPress}
+      accessibilityRole="button"
+      accessibilityLabel={label}
+      style={styles.action}
+    >
+      {icon ? <Ionicons name={icon} size={17} color={palette.ink} /> : children}
+      <Txt size={14} numberOfLines={1} maxFontSizeMultiplier={2}>
+        {label}
+      </Txt>
+    </Pressable>
+  );
+}
 
 const styles = StyleSheet.create({
-  pill: {
+  bar: {
     position: "absolute",
     flexDirection: "row",
-    alignItems: "center",
-    gap: 7,
-    height: TOOLBAR_HEIGHT,
-    paddingHorizontal: 12,
-    borderRadius: 999,
+    flexWrap: "wrap",
+    justifyContent: "center",
+    paddingHorizontal: 6,
+    borderRadius: 22,
     borderWidth: 1,
     zIndex: 40,
     shadowColor: "#000",
@@ -142,8 +130,12 @@ const styles = StyleSheet.create({
     shadowOffset: { width: 0, height: 3 },
     elevation: 6,
   },
+  action: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 5,
+    minHeight: 44,
+    paddingHorizontal: 7,
+  },
   dot: { width: 14, height: 14, borderRadius: 7 },
-  sep: { width: 1, height: 20, opacity: 0.8 },
-  action: { flexDirection: "row", alignItems: "center", gap: 4, paddingHorizontal: 2 },
-  label: { fontSize: 14 },
 });

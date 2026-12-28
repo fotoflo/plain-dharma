@@ -191,6 +191,7 @@ The reader's title block (Pali-name kicker + title + subtitle) is now a selectab
 - **Note** — open composer (NoteComposer.tsx) to add/edit a note
 - **Copy** — expo-clipboard
 - **Share** — RN Share API (e.g., iMessage, Mail, Notes, etc.)
+- **Ask** — questions about the passage (see [mobile.md](./mobile.md#ai-preview-hidden))
 
 ### Native patch: react-native-uitextview
 

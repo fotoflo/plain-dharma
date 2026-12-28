@@ -19,6 +19,7 @@ export const MARGINALIA_STRINGS = {
   copy: "Copy",
   copied: "Copied",
   share: "Share",
+  ask: "Ask",
 
   // mark actions
   addNote: "Add note",

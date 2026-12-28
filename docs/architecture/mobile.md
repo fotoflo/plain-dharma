@@ -147,6 +147,9 @@ cd apps/mobile && EXPO_PUBLIC_AI_PREVIEW=1 npx expo start --dev-client --clear
   `EXPO_PUBLIC_ASK_USER`, which isn't in the repo or in EAS. Set it in the shell for every
   `eas update` and `eas build`, or the switch goes away. It must be the same id as the function's
   `ASK_RELAY_USER` secret, which is what really decides.
+- **Ask about a passage** (`PassageSheet.tsx`) is live too, from Ask on the bar over selected text. The
+  function takes one question of up to 500 characters, so the reader's question goes first, then the
+  talk's name and the passage, cut short if it doesn't fit.
 - When no answer comes, the app always adds where to get help, for someone in danger. The function
   also answers with that alone when the question sounds like it (`_shared/help.ts`).
 - A reply without an answer is shown whole with nothing under it, because it may be
@@ -538,7 +541,8 @@ See [more-tab-refactor.md](./more-tab-refactor.md) for details.
   `UITextView` (react-native-uitextview, Fabric-only) enables paragraph-spanning
   selection. `sectionRuns.ts` flattens markdown AST to styled runs + plain text.
   Highlights paint by offset-based matching. Toolbar offers Highlight / Note /
-  Copy / Share. `SelectionToolbar.tsx` anchors to the selection rect.
+  Copy / Share / Ask. `SelectionToolbar.tsx` measures itself and stays on the screen at every text size,
+  above the selection or below it, clear of the handles.
   `SignInCard` moved to top "Account" section on More tab. See [marginalia.md](./marginalia.md) for full details.
   Reads `EXPO_PUBLIC_SUPABASE_URL` + `EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY`
   (now in development + preview EAS envs, previously production-only); the

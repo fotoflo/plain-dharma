@@ -300,6 +300,7 @@ export function useSuttaMarginalia(slug: string, locale: Locale) {
     onSelect,
     closeSelection,
     toolbar: pending?.toolbar ?? null,
+    selectedQuote: pending?.selector.quote ?? null,
     toolbarVisible: pending != null,
     highlightSelection,
     noteFromSelection,

@@ -7,6 +7,7 @@ Weft writes this file as cards ship; a version bump moves Unreleased under the n
 
 ### Added
 
+- **Ask about a passage, in the app.** Select words in a talk and tap Ask. Pick a question or type your own, and AI answers from the suttas. Nothing is sent until you ask. `apps/mobile/src/ai-preview/PassageSheet.tsx`
 - **Nine quotes from the newer talks on /quotes,** each with its Pāli, its own page and two images. The More Suttas pages now end with their quotes too. `src/content/quotes.ts`, `src/content/quote-sources.ts`, `src/components/QuotesFromTalk.tsx`
 - **"What the Fire Sermon means",** a short answer at the end of the Fire Sermon page. Four talk pages also show the name people search for, such as "Also called the Satipatthana Sutta, or the Mindfulness Sutra". Website only. `src/content/search-notes.ts`
 - **A reading a day in the app.** Home has a card with one short passage from the published talks, a new one each day: 38 in English and 23 in Chinese before they repeat. The reader can choose a time for a daily notification that opens it. The phone does the scheduling, with no account. Needs app version 2.0.0 (new notification code, so a new store build). `packages/content/readings.ts`, `apps/mobile/src/app/reading/[id].tsx`, `apps/mobile/src/lib/reminder.ts`
@@ -43,6 +44,7 @@ Weft writes this file as cards ship; a version bump moves Unreleased under the n
 
 ### Fixed
 
+- **The app's bar over selected text stays on the screen.** With large text it ran off both edges and covered the selection's handle. It now wraps onto a second row. `apps/mobile/src/marginalia/SelectionToolbar.tsx`
 - **The end of a long section no longer goes missing in the app.** On Loving-Kindness lost its last line, "in this whole cycle again." `apps/mobile/src/marginalia/SelectableRuns.tsx`
 - **Talk titles in the app follow the 繁體 setting.** They stayed in simplified characters while the text changed. `apps/mobile/src/app/[slug].tsx`
 - **/buy links to the audiobook on Spotify instead of the Audible listing, which is down.** `src/views/BuyView.tsx`, `src/lib/book-links.ts`

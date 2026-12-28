@@ -1,9 +1,9 @@
 import { useRouter } from "expo-router";
-import * as WebBrowser from "expo-web-browser";
+import { useRef } from "react";
 import { ScrollView, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
-import { askSuttas } from "@/ai-preview/ask";
+import { askSuttas, placeOf } from "@/ai-preview/ask";
 import { AskPanel } from "@/ai-preview/AskPanel";
 import { EngineSwitch, useEngine } from "@/ai-preview/EngineSwitch";
 import { useIsOwner } from "@/ai-preview/useIsOwner";
@@ -13,7 +13,7 @@ import { useTheme } from "@/theme/ThemeContext";
 
 const QUESTIONS = [
   "How do I stop being angry?",
-  "Which jobs should I stay out of?",
+  "Which kinds of business should I stay out of?",
   "When is it right to tell someone a hard truth?",
 ];
 
@@ -23,12 +23,14 @@ export default function AskScreen() {
   const insets = useSafeAreaInsets();
   const tabBarInset = useTabBarInset();
   const router = useRouter();
+  const scroller = useRef<ScrollView>(null);
   const [engine, setEngine] = useEngine();
   const owner = useIsOwner();
   return (
     <View style={{ flex: 1, backgroundColor: palette.bg }}>
       <DecorativeBackground />
       <ScrollView
+        ref={scroller}
         automaticallyAdjustKeyboardInsets
         keyboardShouldPersistTaps="handled"
         keyboardDismissMode="on-drag"
@@ -44,18 +46,16 @@ export default function AskScreen() {
           lead="AI answers from over 4,000 suttas and shows you where."
           reading="Searching the suttas…"
           questions={QUESTIONS}
-          ask={(question, signal) => askSuttas(question, signal, owner ? engine : undefined)}
-          privacy={
-            owner && engine === "claude"
-              ? "Your question goes to Claude, an AI made by Anthropic, through your own Mac."
-              : undefined
-          }
+          ask={(question, earlier, signal) =>
+            askSuttas(question, earlier, signal, owner ? engine : undefined)}
+          scroller={scroller}
+          top={insets.top + 12}
           extra={owner ? <EngineSwitch engine={engine} onPick={setEngine} /> : null}
           from="From the suttas"
           note="The quotes are word for word from the translations."
-          onPassage={({ talk, find, link }) => {
-            if (talk) router.push({ pathname: "/[slug]", params: { slug: talk, find } });
-            else if (link) void WebBrowser.openBrowserAsync(link);
+          onPassage={(p) => {
+            const place = placeOf(p);
+            if (place) router.push(place);
           }}
         />
       </ScrollView>

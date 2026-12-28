@@ -109,12 +109,11 @@ unchanged. Home lists the extra talks under the six (English copy, as on the web
   `feat/draft-suttas`) writes that file, so change the lists there. A new tag needs its
   Chinese name in `topics.ts`. `/topic/<name>` lists the talks; a category and a tag can
   differ only by a capital ("Meditation", "meditation").
-- **Daily reading** (`packages/content/readings.ts`, `app/reading/[id].tsx`): one
-  passage a day, the same for everyone, by calendar date. The list holds only the
-  opening words of each passage's first and last paragraph; the text is cut from the
-  talk, so it can't drift from it. Run `pnpm check-readings` after editing a talk or the
-  list (`--print` shows them all). Only published talks: no AI drafts until reviewed.
-  Chinese readers get the ones from the six core talks.
+- **Daily reading** (`content/readings.ts`): one whole talk a day, the same for everyone, by
+  calendar date. It goes round `SUTTAS` and then `MORE_SUTTAS`, so a new talk joins as soon as
+  it is published (that shifts the order once). Chinese readers get the six core talks. The
+  card and the notification show the talk's title and teaser, never a passage, so they make
+  sense alone. Opened that way (`?daily=1`), the talk has the reminder setting at its end.
 - **Daily reminder** (`lib/reminder.ts`, `components/ReminderSheet.tsx`): local
   notifications, no account or server. iOS keeps 64 pending per app, so the next 60 days
   are scheduled and topped up each time the app opens. Permission is asked for only by
@@ -138,15 +137,17 @@ cd apps/mobile && EXPO_PUBLIC_AI_PREVIEW=1 npx expo start --dev-client --clear
 
 - **The Ask tab is live** (`ask.ts`): it calls the `ask` function on Supabase, so it needs
   `EXPO_PUBLIC_SUPABASE_URL` too. Without that, or until the function has its key, it
-  says "Ask isn't ready yet". It sends the question and a random id kept in `pd-ask-reader`,
+  says "Ask isn't ready yet". It sends the question, the conversation so far and a random id kept in `pd-ask-reader`,
   used only for the daily limit. No analytics id goes with it.
 - **Everyone sees the Ask tab**, and Puku answers. The function decides whether readers get
   answers (`ASK_OPEN`, `docs/architecture/ask.md`), so open that before an update ships the tab.
 - **The owner can pick Claude** on their own Mac (`EngineSwitch.tsx`, kept in `pd-ask-engine`), and
   only then does the sign-in go with the question. `useIsOwner.ts` compares the user id with
   `EXPO_PUBLIC_ASK_USER`, which isn't in the repo or in EAS. Set it in the shell for every
-  `eas update` and `eas build`, or the switch goes away. It must be the same id as the function's
+  `eas update`, or the switch goes away. A cloud `eas build` doesn't see it, so follow each with an update. It must be the same id as the function's
   `ASK_RELAY_USER` secret, which is what really decides.
+- **Quotes never leave the app.** Our own talks open on their page. Any other sutta opens in `app/sutta/[uid].tsx`,
+  which gets the text from the `sutta` function and needs a connection the first time.
 - **Ask about a passage** (`PassageSheet.tsx`) is live too, from Ask on the bar over selected text. The
   function takes one question of up to 500 characters, so the reader's question goes first, then the
   talk's name and the passage, cut short if it doesn't fit.
@@ -278,7 +279,7 @@ app/
 │   └── more.tsx        ← settings, account, support, about+glossary links (iOS Settings-style menu)
 ├── [slug].tsx          ← single talk (core six or a More sutta), full-screen above the tab bar
 ├── more-suttas.tsx     ← the Eightfold Path and other extra talks; linked from the home list
-├── reading/[id].tsx    ← one day's reading; notifications open it
+├── sutta/[uid].tsx     ← a sutta we haven't published, in Sujato's translation; Ask's quotes open it
 ├── narrate/[slug].tsx  ← record your own reading (narration.md)
 ├── download/           ← book download → donate → Stripe flow (native)
 │   ├── index.tsx       ← edition picker (EPUB / PDF / M4B), mirrors web /download

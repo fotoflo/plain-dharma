@@ -29,6 +29,7 @@ import { DecorativeBackground } from "@/components/DecorativeBackground";
 import { MoreSuttaFooter } from "@/components/MoreSuttaFooter";
 import { PlayerBar } from "@/components/player/PlayerBar";
 import { useListen } from "@/components/player/useListen";
+import { ReminderRow } from "@/components/ReminderRow";
 import { ScreenHeader } from "@/components/ScreenHeader";
 import { useSheet } from "@/components/Sheet";
 import { SuttaEnd } from "@/components/SuttaEnd";
@@ -85,12 +86,13 @@ function Reader() {
   const { locale } = useLocale();
   // `at` is the section to open on, from Home's "Carry on". `find` is a run of
   // the talk's words to open on, from the Ask tab. `notes` opens on its notes,
-  // from the Read tab's menu.
-  const { slug, at, find, notes } = useLocalSearchParams<{
+  // from the Read tab's menu. `daily` is set when it's opened as today's reading.
+  const { slug, at, find, notes, daily } = useLocalSearchParams<{
     slug: string;
     at?: string;
     find?: string;
     notes?: string;
+    daily?: string;
   }>();
   const navigation = useNavigation();
   // Home lists all the talks. From anywhere else, back is just "Back".
@@ -414,6 +416,8 @@ function Reader() {
         })}
 
         <SuttaEnd id={slug} topics={topicsOf(slug)} onLayout={reading.onEndLayout} />
+
+        {daily ? <ReminderRow /> : null}
 
         {isMoreSuttaSlug(slug) ? <MoreSuttaFooter slug={slug} /> : null}
       </ScrollView>

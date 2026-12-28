@@ -19,7 +19,7 @@ import { LinkCard, SuttaCard } from "@/components/SuttaCard";
 import { TopicChips } from "@/components/TopicChips";
 import { Txt } from "@/components/Txt";
 import { sectionTitle } from "@/content/markdown";
-import { readingFor, readingStart } from "@/content/readings";
+import { readingCard, readingFor } from "@/content/readings";
 import { getTalkHeader } from "@/content/talk";
 import { CATEGORIES } from "@/content/topics";
 import { useLocale, useZhConvert } from "@/i18n/LocaleContext";
@@ -160,20 +160,24 @@ function CarryOn({ place }: { place: Place }) {
   );
 }
 
-/** How today's reading begins. The page it opens has the rest, and the reminder. */
+/** Today's talk. Opened from here, it has the daily reminder at its end. */
 function TodaysReading() {
   const { locale } = useLocale();
   const { toDisplay } = useZhConvert();
   const s = useStrings().app;
-  const reading = readingFor(locale, useToday());
+  const slug = readingFor(locale, useToday());
+  const { title, teaser } = readingCard(locale, slug);
   return (
-    <LinkCard href={`/reading/${reading.id}` as Href}>
+    <LinkCard href={{ pathname: "/[slug]", params: { slug, daily: "1" } }}>
       <View style={styles.fill}>
         <Txt size={16} accent>
           {s.todaysReading}
         </Txt>
-        <Txt size={20} leading={1.35} style={styles.teaser}>
-          {toDisplay(readingStart(reading, locale === "zh" ? 45 : 90))}
+        <Txt size={20} leading={1.2} bold style={styles.teaser}>
+          {toDisplay(title)}
+        </Txt>
+        <Txt size={16} dim={0.75} style={styles.teaser}>
+          {toDisplay(teaser)}
         </Txt>
       </View>
     </LinkCard>

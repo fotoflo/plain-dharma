@@ -2,11 +2,12 @@
  * Asks the `ask` function on Supabase, which finds passages in the suttas and has
  * Puku or Claude answer from them. The function and its replies: docs/architecture/ask.md.
  *
- * It gets the question and a random id for the daily limit. The id is only for this: it
+ * It gets the question, the conversation so far and a random id for the daily limit. The id is only for this: it
  * isn't the analytics id. The owner's sign-in goes too, with their pick of who answers.
  */
 
 import AsyncStorage from "@react-native-async-storage/async-storage";
+import type { Href } from "expo-router";
 
 import { isTalkSlug, type TalkSlug } from "@/content/talk";
 import { getSupabase, SUPABASE_URL } from "@/lib/supabase";
@@ -18,9 +19,10 @@ export type AnswerPassage = {
   quote: string;
   /** Words to find in the talk, to open it there. */
   find: string;
-  /** The talk to open. Without it, `link` if there is one. */
+  /** The talk to open, when it's one of ours. */
   talk?: TalkSlug;
-  link?: string;
+  /** Any other sutta, to open in our saved copy: "thag6.12". */
+  uid?: string;
   /** Where it's from, and whose words it is. */
   source?: string;
 };
@@ -35,6 +37,9 @@ export type Answer = {
   readNext?: TalkSlug;
 };
 
+/** What was asked before, and the answer: "" if none came. */
+export type Turn = { question: string; answer: string };
+
 /** No answer came. `retry` if asking again could work. */
 export type Trouble = { trouble: string; retry: boolean };
 
@@ -43,7 +48,6 @@ type Cited = {
   title: string;
   quote: string;
   talk: string | null;
-  link: string | null;
   source: "published" | "sujato" | "draft";
 };
 
@@ -66,7 +70,7 @@ function readerId(): Promise<string> {
 }
 
 /** "mn58" → "MN 58", "thag6.12" → "Thag 6.12". */
-const reference = (uid: string) =>
+export const reference = (uid: string) =>
   uid.replace(/^[a-z-]+/, (book) =>
     /^[dmsa]n$/.test(book) ? `${book.toUpperCase()} ` : `${book[0].toUpperCase()}${book.slice(1)} `,
   );
@@ -83,9 +87,15 @@ function toPassage(p: Cited): AnswerPassage {
     quote: `“${p.quote}”`,
     find: p.quote,
     talk: p.talk && isTalkSlug(p.talk) ? p.talk : undefined,
-    link: p.link ?? undefined,
+    uid: p.uid,
     source: by ? `${name}, ${by}` : name,
   };
+}
+
+/** Where a quote opens: always in the app, at its own words. */
+export function placeOf({ talk, uid, find }: AnswerPassage): Href | null {
+  if (talk) return { pathname: "/[slug]", params: { slug: talk, find } };
+  return uid ? { pathname: "/sutta/[uid]", params: { uid, find } } : null;
 }
 
 const NOT_READY: Trouble = { trouble: "Ask isn't ready yet. Please come back later.", retry: false };
@@ -94,6 +104,7 @@ const FAILED: Trouble = { trouble: "Something went wrong, so there's no answer."
 /** Never throws. Stopping it with `signal` gives a Trouble nobody needs to see. */
 export async function askSuttas(
   question: string,
+  earlier: Turn[],
   signal: AbortSignal,
   /** Only for the owner: everyone else gets Puku. */
   engine?: Engine,
@@ -117,7 +128,7 @@ export async function askSuttas(
         "Content-Type": "application/json",
         ...(token && { Authorization: `Bearer ${token}` }),
       },
-      body: JSON.stringify({ question, reader: await readerId(), engine }),
+      body: JSON.stringify({ question, earlier, reader: await readerId(), engine }),
       signal: stop.signal,
     });
     const body = await res.json().catch(() => null);

@@ -7,7 +7,8 @@ A reader asks a question, the search finds the passages that fit, and an AI mode
 | `scripts/sutta-search.ts` | Builds the index (`build`), tests it (`test`, `ask`) and puts it live (`upload`) |
 | `supabase/migrations/20261228000000_sutta_search.sql` | Table `sutta_passages` and function `search_suttas` |
 | `supabase/functions/sutta-search/` | `{ question }` in, `{ passages }` out. No key, no cost per call |
-| `supabase/functions/ask/` | `{ question, reader?, engine? }` in, an answer out. Needs an API key |
+| `supabase/functions/sutta/` | `{ uid }` in, that sutta's whole text out, put together from its passages. Never an AI draft |
+| `supabase/functions/ask/` | `{ question, earlier?, reader?, engine? }` in, an answer out. Needs an API key |
 | `supabase/functions/_shared/answer.ts` | The prompt, the answer's shape, and the check on its quotes |
 | `supabase/functions/_shared/puku.ts` | Sends the question to Puku and reads its reply |
 | `supabase/functions/_shared/tokens.ts` | Records the tokens each answer used |
@@ -30,7 +31,7 @@ A reader asks a question, the search finds the passages that fit, and an AI mode
 
 Reply: `{ answered, answer, passages: [{ uid, title, quote, talk, link, source }] }`, one to three passages.
 
-- `talk` is the slug when we have the talk. Otherwise `link` goes to the passage on SuttaCentral.
+- `talk` is the slug when we have the talk. Otherwise the app opens the sutta by its `uid`, from the `sutta` function. `link`, to SuttaCentral, is only for app versions before that.
 - `source` is `published`, `sujato` or `draft`. Credit Bhikkhu Sujato beside a `sujato` quote.
 - `answered: false` means the suttas found don't answer it. `answer` then says so.
 - A quote that isn't word for word in its passage is dropped, and an answer with no quote left is not shown.
@@ -38,6 +39,17 @@ Reply: `{ answered, answer, passages: [{ uid, title, quote, talk, link, source }
 - We don't store or log questions. What Puku keeps is up to its Commercial Terms, not checked yet.
 
 `reader` is a random id the app makes once and keeps. Without it, everyone behind one internet address shares a limit.
+
+## Follow-up questions
+
+The app sends the conversation so far as `earlier: [{ question, answer }]`, with `""` where no answer came. Nothing is kept on the server, and older app versions don't send it.
+
+- **Search:** a follow-up is searched twice, once with the two questions before it and once alone in case the subject changed. The two lists take turns, up to the length of one.
+- **Prompt:** the last four turns go in, to understand the question only. The answer still has to rest on the passages.
+- **Danger:** the check in `help.ts` reads the reader's questions from up to 20 earlier turns.
+- **Limits:** every follow-up counts as a question. The prompt grows only by the earlier turns, usually 100 to 400 tokens on top of several thousand.
+
+`scripts/try-ask.ts --chat` tries a whole conversation.
 
 ## Limits and cost
 
@@ -80,7 +92,7 @@ node --env-file=.env.local scripts/ask-usage.mts
 
 Then open http://localhost:8017, on that computer only. The script reads the package from `~/dev/components`, where it was released in v0.12.0. No costs are shown: the Mac uses a subscription, and Puku has no known price. The counts for Claude include what Claude Code adds to each question.
 
-After changing the function: `supabase functions deploy ask --no-verify-jwt`.
+After changing the function: `supabase functions deploy ask --no-verify-jwt`. The same goes for `sutta`.
 
 ## Puku
 

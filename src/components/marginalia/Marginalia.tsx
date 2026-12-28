@@ -354,7 +354,9 @@ function MarginaliaLayer({ pathname }: { pathname: string }) {
 
   const onAsk = () => {
     if (!toolbar || !isTalkSlug(toolbar.slug)) return;
-    setAsking({ quote: toolbar.selector.quote.replace(/\s+/g, " ").trim(), slug: toolbar.slug });
+    // Its own quote marks would double the ones it is shown and sent in.
+    const quote = toolbar.selector.quote.replace(/\s+/g, " ").replace(/^[\s"“”]+|[\s"“”]+$/g, "");
+    setAsking({ quote, slug: toolbar.slug });
     clearSelection();
     setToolbar(null);
   };

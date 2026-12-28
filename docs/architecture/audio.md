@@ -7,6 +7,10 @@ ElevenLabs' API, mirrored into MDX files with inline pause/emphasis tags (for El
 then served from long-cached static mp3s. Per-sutta playlists appear on individual teaching
 pages; a combined playlist stitches all six together on `/read`.
 
+> **Since December 2026 the talks play in one site-wide player**, described in
+> [web-reader.md](web-reader.md). `FloatingAudioPlayer` is gone, and `AudioPlayer` below is
+> only for the samples on `/how-it-was-made`.
+
 ## Overview
 
 ```
@@ -24,20 +28,16 @@ src/content/audio.ts
 
 src/app/[slug]/page.tsx
   → id="title" / id="preface" / id="opening" / id="drop" anchors
-  → renders <FloatingAudioPlayer manifest={manifest} />
+  → data-talk on the page, so the site-wide player can follow it
 
 src/app/read/page.tsx
   → <section id={slug}> for each of six suttas
-  → <FloatingAudioPlayer manifest={combinedAudio} /> with cross-sutta playback
 
 src/components/AudioPlayer.tsx
   → cross-section fade-out (700ms) + silence gap (1400ms)
   → MediaSession API integration (lock-screen player controls)
   → auto-scroll-to-anchor when section changes (rehype-slug H2 anchors + page-level ids)
   → memoized getFileUrl() so player survives popup toggle
-
-src/components/FloatingAudioPlayer.tsx
-  → keeps AudioPlayer mounted when popup closes to avoid interrupting playback
 ```
 
 ## Key files
@@ -50,7 +50,6 @@ src/components/FloatingAudioPlayer.tsx
 | `scripts/make-audio-variant.ts` | Renders an alternate-speed set (`fast/`, −7.5%) from `candidates/orig-*` and patches `duration_fast_sec` into manifests |
 | `packages/content/strings.ts` | `getStrings(locale).audio` — UI labels (listen, pause, play, prev, next, back5, forward5, seek, close, section templates) |
 | `src/components/AudioPlayer.tsx` | Two-mode playback UI: TOC (section list) ↔ Player (transport row + scrubber); accepts `locale` prop; strings from `getStrings` |
-| `src/components/FloatingAudioPlayer.tsx` | Wraps AudioPlayer in a closeable popup; keeps audio mounted; passes `locale` through |
 | `public/audio/{locale}/{slug}/` | Output: per-sutta mp3s + manifest.json (URLs include cache-bust `?v=<mtime>` suffix) |
 | `next.config.ts` | `rehypePlugins: [["rehype-slug"]]` adds id="..." to H2 headings |
 | `.env.local` | `OPENAI_API_KEY` or `ELEVEN_LABS_API_KEY` required |
@@ -195,19 +194,6 @@ Combined manifest (for `/read`) has:
 - section IDs prefixed with slug (`"first-talk--opening"`, `"first-talk--the-three-marks"`, etc.)
 - absolute `/audio/...` file paths with cache-bust suffixes (since sections live in different per-sutta dirs)
 
-## Playback flow
-
-**Per-sutta pages** (`/first-talk`, etc.):
-1. `src/app/[slug]/page.tsx` calls `getAudioManifest(locale, slug)`
-2. `<FloatingAudioPlayer manifest={manifest} audioBaseUrl="/audio/en/first-talk" />`
-3. Player loads sections sequentially; each section is a separate mp3 file
-
-**Combined reading** (`/read`):
-1. `src/app/read/page.tsx` calls `getCombinedAudioManifest(locale)`
-2. Stitches all 6 per-sutta manifests into one playlist
-3. `<FloatingAudioPlayer manifest={combinedAudio} audioBaseUrl="" />`
-4. Player seamlessly streams across all six suttas without reload
-
 ## Pause markers
 
 Audio pauses are authored in the canonical MDX as **invisible MDX comments**:
@@ -306,15 +292,7 @@ AudioPlayer switches between TOC (section list) and Player (transport controls) 
 - `getFileUrl()` callback is memoized on `audioBaseUrl`
 - Per-sutta manifests: bare filenames ("01-opening.mp3?v=...") → resolved to "/audio/en/slug/01-opening.mp3?v=..."
 - Combined manifest: absolute paths ("/audio/en/first-talk/01-opening.mp3?v=...") → passed through
-- Prevents listener re-attachment when parent re-renders (e.g., FloatingAudioPlayer toggle)
-
-## Floating popup behavior
-
-`FloatingAudioPlayer` wraps `AudioPlayer` in a collapsible popup:
-- Popup state: button at bottom-right of page
-- When closed: `display: none` on the popup container, but `AudioPlayer` stays mounted in DOM
-- Prevents audio interruption on toggle
-- `audio` HTML element is controlled by the unmounted-but-still-in-memory AudioPlayer ref
+- Prevents listener re-attachment when parent re-renders
 
 ## Cache headers
 
@@ -338,7 +316,7 @@ at load time (during RSC/build), appends `?v=<mtime-seconds>` to the file URL in
 and the browser cache automatically invalidates when the file is regenerated. This mirrors
 the illustrations pattern. Server-only; never import `versionSuffix()` into Client Components.
 
-**`locale` prop is required** — AudioPlayer and FloatingAudioPlayer both accept a `locale`
+**`locale` prop is required** — AudioPlayer takes a `locale`
 prop to fetch UI strings from `getStrings(locale).audio`. All button labels, aria-labels,
 and template strings come from there for i18n. Missing locale will cause a runtime error.
 

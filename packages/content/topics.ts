@@ -25,9 +25,8 @@ export const topicsOf = (slug: string): Topics | undefined => BY_SLUG.get(slug);
 export const isAbout = (t: Topics | undefined, topic: string) =>
   t != null && (t.category === topic || t.tags.includes(topic));
 
-/** With a language, only the talks it has: the six, in Chinese. */
-export const talksAbout = (topic: string, locale: Locale = "en"): TalkSlug[] =>
-  (locale === "en" ? ALL : SUTTAS).filter((slug) => isAbout(topicsOf(slug), topic));
+export const talksAbout = (topic: string): TalkSlug[] =>
+  ALL.filter((slug) => isAbout(topicsOf(slug), topic));
 
 /** The categories that have a talk in this language. Only the six have Chinese. */
 export const categoriesIn = (locale: Locale): string[] => [
@@ -86,19 +85,29 @@ export function topicLabel(locale: Locale, topic: string): string {
   return topic[0].toUpperCase() + topic.slice(1);
 }
 
-/** "eightfold path" → "eightfold-path", for a web address. */
+/**
+ * For the website, where an address has no capitals: the category "Meditation" and the tag
+ * "meditation" share a page there. "eightfold path" → "eightfold-path".
+ */
 export const topicSlug = (topic: string) => topic.toLowerCase().replace(/[^a-z]+/g, "-");
 
-/** Every category and tag that a talk in this language has. Only the six have Chinese. */
-export function topicsIn(locale: Locale): string[] {
-  const slugs = locale === "en" ? ALL : SUTTAS;
-  const all = slugs.flatMap((slug) => {
-    const t = topicsOf(slug);
-    return t ? [t.category, ...t.tags] : [];
-  });
-  return [...new Set(all)];
+/** A talk's category and tags, each address once. */
+export function chipsOf(slug: string): string[] {
+  const t = topicsOf(slug);
+  return t ? oncePerSlug([t.category, ...t.tags]) : [];
 }
 
-/** The address part back to the topic, if a talk in this language has it. */
+const oncePerSlug = (topics: string[]) =>
+  topics.filter((t, i) => topics.findIndex((x) => topicSlug(x) === topicSlug(t)) === i);
+
+/** Every category and tag that a talk in this language has. Only the six have Chinese. */
+export const topicsIn = (locale: Locale): string[] =>
+  oncePerSlug((locale === "en" ? ALL : SUTTAS).flatMap(chipsOf));
+
+/** The address back to the topic, if a talk in this language has it. */
 export const topicFromSlug = (locale: Locale, slug: string): string | undefined =>
   topicsIn(locale).find((t) => topicSlug(t) === slug);
+
+/** The talks on a topic's page. */
+export const talksAt = (locale: Locale, slug: string): TalkSlug[] =>
+  (locale === "en" ? ALL : SUTTAS).filter((s) => chipsOf(s).some((t) => topicSlug(t) === slug));

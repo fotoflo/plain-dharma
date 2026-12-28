@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 import type { Locale } from "@/content";
 import { getStrings } from "@plain-dharma/content/strings";
-import { talksAbout, topicFromSlug, topicLabel, topicSlug } from "@plain-dharma/content/topics";
+import { talksAt, topicFromSlug, topicLabel, topicSlug } from "@plain-dharma/content/topics";
 
 import { altLanguages, ogBase } from "./og-meta";
 
@@ -30,7 +30,7 @@ export function topicMetadata(locale: Locale, topic: string): Metadata {
     description,
     alternates,
     // One card is no page to land on from a search.
-    ...(talksAbout(topic, locale).length < 2 ? { robots: { index: false } } : {}),
+    ...(talksAt(locale, slug).length < 2 ? { robots: { index: false } } : {}),
     openGraph: { ...ogBase(locale), type: "website", url: alternates.canonical, title, description },
     twitter: { card: "summary_large_image", title, description },
   };

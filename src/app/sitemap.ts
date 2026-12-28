@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { SUTTAS } from "@/content";
 import { sourceSlugs } from "@plain-dharma/content/source";
 import { getMoreSutta, getMoreSuttas, isMoreSuttaSlug, moreSuttaPath, PATH_STEPS } from "@plain-dharma/content/more";
-import { talksAbout, topicSlug, topicsIn } from "@plain-dharma/content/topics";
+import { talksAt, topicSlug, topicsIn } from "@plain-dharma/content/topics";
 import { suttaMtime } from "@/lib/sutta-dates";
 import { QUOTES } from "@/content/quotes";
 import { GLOSSARY, glossarySlug } from "@plain-dharma/content/glossary";
@@ -118,7 +118,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // Topics that at least two talks share. A page with one card is kept off search engines.
   const topicPages: MetadataRoute.Sitemap = topicsIn("en")
-    .filter((topic) => talksAbout(topic, "en").length > 1)
+    .filter((topic) => talksAt("en", topicSlug(topic)).length > 1)
     .map((topic) => ({
       url: `${SITE_URL}/topics/${topicSlug(topic)}`,
       lastModified: now,

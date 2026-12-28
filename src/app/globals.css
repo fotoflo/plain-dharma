@@ -413,6 +413,7 @@ html.font-accessible-pref .reading-head :where(h1, h2, p) {
      other fixed buttons, and the end of the page, clear it. */
   html:has(dialog[open]) {
     overflow: hidden;
+    scrollbar-gutter: stable;
   }
   .sheet::backdrop {
     background: rgb(0 0 0 / 0.35);

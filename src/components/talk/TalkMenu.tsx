@@ -81,10 +81,9 @@ export function TalkMenu({
         </svg>
       </button>
 
-      <Sheet open={talk !== null} onClose={close} label={s.menu} closeLabel={s.close}>
+      <Sheet open={talk !== null} onClose={close} label={s.menu} closeLabel={s.close} title={talk?.title}>
         {talk && (
           <>
-            <h2 className="-mt-9 mb-2 pr-12 font-serif text-xl font-bold leading-tight text-ink">{talk.title}</h2>
             {core && playlist && (
               <Row
                 icon="listen"

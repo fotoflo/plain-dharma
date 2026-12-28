@@ -3,7 +3,7 @@ import { Wash } from "@/components/Wash";
 import { isSuttaSlug, type Locale } from "@/content";
 import { getPlaylist } from "@/content/audio";
 import { minutesOf } from "@/lib/playlist";
-import { talksAbout, topicLabel } from "@plain-dharma/content/topics";
+import { talksAt, topicLabel, topicSlug } from "@plain-dharma/content/topics";
 
 /** Every talk in one category, or with one tag. */
 export async function TopicView({ locale, topic }: { locale: Locale; topic: string }) {
@@ -14,7 +14,7 @@ export async function TopicView({ locale, topic }: { locale: Locale; topic: stri
       <div className="relative">
         <h1 className="font-serif text-4xl leading-tight text-ink sm:text-5xl">{topicLabel(locale, topic)}</h1>
         <ul className="mt-8 grid gap-4 sm:grid-cols-2">
-          {talksAbout(topic, locale).map((slug) => (
+          {talksAt(locale, topicSlug(topic)).map((slug) => (
             <li key={slug}>
               <TalkCard
                 locale={locale}

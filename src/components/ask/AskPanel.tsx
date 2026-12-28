@@ -6,7 +6,7 @@ import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "rea
 import { LineIcon } from "@/components/icons";
 import { LinkedText } from "@/components/LinkedText";
 import { askSuttas, type Answer, type Passage, type Trouble } from "@/lib/ask";
-import { countAnswer, doneForToday, soundsHard, useCardDue } from "@/lib/donation-card";
+import { cardSeen, noCardToday, noteReply, soundsHard, useCards } from "@/lib/donation-card";
 
 import { DonateCard } from "./DonateCard";
 
@@ -74,8 +74,11 @@ export function AskPanel({
 
   const count = talk.length;
   const waiting = talk.at(-1)?.reply === null;
-  const cardDue = useCardDue();
-  const cardShown = cardDue && count > 0 && talk.every(isCalm);
+  const cards = useCards();
+  const latestReply = talk.at(-1)?.reply;
+  const cardAfterAnswer = cards.afterAnswer && count > 0 && talk.every(isCalm);
+  const cardAtStop =
+    cards.atStop && !!latestReply && "stop" in latestReply && !!latestReply.stop && !talk.some((t) => soundsHard(t.question));
   const settled = useRef(false);
   // To the new question when it's sent, and again when its answer comes, but not on
   // coming back: the browser returns to where the reader was.
@@ -92,8 +95,8 @@ export function AskPanel({
     asking.current?.abort();
     const mine = new AbortController();
     asking.current = mine;
-    // They saw the card and asked on, or this may be no day to ask them for money.
-    if (cardShown || soundsHard(question)) doneForToday();
+    if (cardAfterAnswer) cardSeen(); // and they asked on
+    if (soundsHard(question)) noCardToday();
     setTalk([...before, { question, reply: null }]);
     const earlier = before.map(({ question: q, reply }) => ({
       question: q,
@@ -101,10 +104,7 @@ export function AskPanel({
     }));
     const reply = await askSuttas(phrase(question), earlier, mine.signal);
     if (mine.signal.aborted) return;
-    if ("answer" in reply) {
-      if (reply.answered) countAnswer();
-      else doneForToday(); // It may be telling them to get help.
-    }
+    if ("answer" in reply) noteReply(reply);
     setTalk([...before, { question, reply }]);
   };
   const leave = () => {
@@ -171,7 +171,10 @@ export function AskPanel({
         );
       })}
 
-      {cardShown && <DonateCard onKeep={() => top.current?.querySelector<HTMLInputElement>("form input")?.focus()} />}
+      {cardAfterAnswer && (
+        <DonateCard onKeep={() => top.current?.querySelector<HTMLInputElement>("form input")?.focus()} />
+      )}
+      {cardAtStop && <DonateCard />}
       <AskField
         placeholder={count > 0 ? "Ask a follow-up" : "Ask your own question"}
         waiting={waiting}

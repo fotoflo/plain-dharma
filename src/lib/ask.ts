@@ -27,8 +27,8 @@ export type Passage = {
 /** `answered` is false when the suttas don't answer, and when someone needs help instead. */
 export type Answer = { answered: boolean; answer: string; passages: Passage[] };
 
-/** No answer came. `retry` if asking again could work. */
-export type Trouble = { trouble: string; retry: boolean };
+/** No answer came. `retry` if asking again could work, `stop` if the day's questions are used up. */
+export type Trouble = { trouble: string; retry: boolean; stop?: boolean };
 
 /** What was asked before, and the answer: "" if none came. */
 export type Turn = { question: string; answer: string };
@@ -88,6 +88,15 @@ function toPassage({ uid, title, quote, talk, source }: Cited): Passage {
 const NOT_READY: Trouble = { trouble: "Ask isn’t ready yet. Please come back later.", retry: false };
 const FAILED: Trouble = { trouble: "Something went wrong, so there’s no answer.", retry: true };
 
+/** The limits start again at midnight UTC, which is another hour, and maybe today, for the reader. */
+function askAgain(): string {
+  const now = new Date();
+  const reset = new Date(now);
+  reset.setUTCHours(24, 0, 0, 0);
+  const time = reset.toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" });
+  return `You can ask again at ${time} ${reset.getDate() === now.getDate() ? "today" : "tomorrow"}.`;
+}
+
 /** Never throws. Stopping it with `signal` gives a Trouble nobody needs to see. */
 export async function askSuttas(
   question: string,
@@ -110,6 +119,11 @@ export async function askSuttas(
       signal: stop.signal,
     });
     const body = await res.json().catch(() => null);
+    if (res.status === 429 && (body?.limit === "reader" || body?.limit === "everyone")) {
+      const what =
+        body.limit === "reader" ? "That’s all your questions for today." : "Ask has answered all it can today.";
+      return { trouble: `${what} ${askAgain()}`, retry: false, stop: true };
+    }
     if (res.status === 429 && typeof body?.error === "string") {
       return { trouble: body.error, retry: false };
     }

@@ -1,6 +1,7 @@
 import { type SuttaSlug } from "@plain-dharma/content";
 import { assetUrl } from "@plain-dharma/content/assets";
 import { Image } from "expo-image";
+import { StyleSheet, View } from "react-native";
 
 import { useTheme } from "@/theme/ThemeContext";
 
@@ -18,13 +19,22 @@ export function SuttaIllustration({
   const { theme } = useTheme();
   const file = theme === "dark" ? `${slug}-dark` : slug;
   return (
-    <Image
-      source={assetUrl(`illustrations/${file}.png`)}
-      style={{ width: size, height: size }}
-      contentFit="contain"
-      transition={200}
-      alt=""
-      accessibilityIgnoresInvertColors
-    />
+    <View style={[styles.frame, { width: size, height: size }]}>
+      <Image
+        source={assetUrl(`illustrations/${file}.png`)}
+        style={{ width: size * ZOOM, height: size * ZOOM }}
+        contentFit="contain"
+        transition={200}
+        alt=""
+        accessibilityIgnoresInvertColors
+      />
+    </View>
   );
 }
+
+/** The art has a wide empty margin. This crops most of it off. */
+const ZOOM = 1.25;
+
+const styles = StyleSheet.create({
+  frame: { overflow: "hidden", alignItems: "center", justifyContent: "center" },
+});

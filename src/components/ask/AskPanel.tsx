@@ -51,6 +51,16 @@ export function AskPanel({
   const top = useRef<HTMLDivElement>(null);
   const latest = useRef<HTMLDivElement>(null);
   useEffect(() => () => asking.current?.abort(), []);
+  // Google Analytics listens on the document for links to other sites and records the
+  // address. Which one a reader followed from a reply, like a crisis line, is theirs alone.
+  useEffect(() => {
+    const panel = top.current;
+    const keep = (e: MouseEvent) => {
+      if ((e.target as Element).closest('a[target="_blank"]')) e.stopPropagation();
+    };
+    panel?.addEventListener("click", keep);
+    return () => panel?.removeEventListener("click", keep);
+  }, []);
   useEffect(() => {
     if (page) kept = talk.filter((t) => t.reply !== null);
   }, [page, talk]);

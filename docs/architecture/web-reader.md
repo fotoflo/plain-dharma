@@ -29,7 +29,7 @@ What the website shares with the app beyond the text. The app's side is in `mobi
 - No key: the function takes questions from anyone, and the app and the website share its daily limits (`ask.md`). The reader id is a random number in local storage, used for nothing else.
 - **Questions stay out of analytics.** PostHog skips anything inside `ph-no-capture`, and the passage to open is handed to the next page in memory (`setWordsFor`), not in its address. Keep both when changing it: the privacy page promises this.
 - `/sutta?uid=mn21` shows a sutta from the `sutta` function. Search engines are kept off it.
-- Web and email addresses in a reply are links (`LinkedText`), because the server writes them as plain text, like the one in `help.ts`.
+- Web and email addresses in a reply are links (`LinkedText`), because the server writes them as plain text, like the one in `help.ts`. `AskPanel` keeps clicks on them from reaching Google Analytics, which would record the address.
 - A passage is marked with a CSS highlight (`::highlight(asked-words)`), so React's elements aren't touched. Older browsers only scroll to it.
 
 ## Kept in the browser

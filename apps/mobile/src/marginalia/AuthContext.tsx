@@ -33,6 +33,7 @@ import {
 } from "react";
 
 import { getSupabase, isSyncConfigured } from "@/lib/supabase";
+import { track } from "@/lib/telemetry";
 
 import {
   deleteRemote,
@@ -184,7 +185,12 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     if (!sb) return;
     const tokens = tokensFromUrl(incomingUrl);
     if (tokens) {
-      sb.auth.setSession(tokens).catch(() => {});
+      sb.auth
+        .setSession(tokens)
+        .then(({ error }) => {
+          if (!error) track("sign_in");
+        })
+        .catch(() => {});
     }
   }, [incomingUrl]);
 

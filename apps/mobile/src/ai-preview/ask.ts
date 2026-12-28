@@ -11,6 +11,7 @@ import AsyncStorage from "@react-native-async-storage/async-storage";
 
 import { isTalkSlug, type TalkSlug } from "@/content/talk";
 import { getSupabase, SUPABASE_URL } from "@/lib/supabase";
+import { track } from "@/lib/telemetry";
 
 import type { Engine } from "./EngineSwitch";
 
@@ -98,6 +99,7 @@ export async function askSuttas(
   engine: Engine,
 ): Promise<Answer | Trouble> {
   if (!SUPABASE_URL) return NOT_READY;
+  track("ask", undefined, engine);
   const stop = new AbortController();
   const onAbort = () => stop.abort();
   signal.addEventListener("abort", onAbort);

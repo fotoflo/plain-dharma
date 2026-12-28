@@ -512,6 +512,11 @@ See [more-tab-refactor.md](./more-tab-refactor.md) for details.
   Protocol** over `fetch` (no Firebase/native SDK → OTA-safe), gated to
   production. Reads `EXPO_PUBLIC_GA_MEASUREMENT_ID` (the `G-1Y9P9S2Z8Z` app data
   stream) + `EXPO_PUBLIC_GA_API_SECRET`.
+- **Telemetry** (added 2026-12): `src/lib/telemetry.ts` adds rows to `app_events` in our own Supabase, for the
+  daily Slack report (`docs/architecture/ask.md`): the app opened, screens, a sutta read to the end, listening
+  started, a highlight or note made, sign-in, a question asked, and JavaScript errors by kind. Each has the same
+  random id as Analytics and never the account or any text. Rows are deleted after 90 days. Nothing is sent in
+  development. Anything new here also needs a line in the privacy page.
 - **Margin Notes** (updated 2026-06): magic-link (passwordless) Supabase auth +
   highlights/notes synced to the same `public.marginalia` table as web. Native iOS
   `UITextView` (react-native-uitextview, Fabric-only) enables paragraph-spanning

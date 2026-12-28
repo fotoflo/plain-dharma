@@ -14,12 +14,14 @@ import { AudioProvider } from "@/audio/AudioProvider";
 import { DownloadsProvider } from "@/audio/DownloadsProvider";
 import { PlayerProvider } from "@/components/player/PlayerSheet";
 import { LocaleProvider } from "@/i18n/LocaleContext";
+import { startTelemetry } from "@/lib/telemetry";
 import { useScreenTracking } from "@/lib/useScreenTracking";
 import { AuthProvider } from "@/marginalia/AuthContext";
 import { ReadingPrefsProvider } from "@/theme/ReadingPrefsContext";
 import { ThemeProvider, useTheme } from "@/theme/ThemeContext";
 
 SplashScreen.preventAutoHideAsync();
+startTelemetry();
 
 function Navigator() {
   const { theme, palette } = useTheme();

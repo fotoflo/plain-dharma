@@ -100,7 +100,7 @@ export function BuyView() {
         <div className="text-center md:text-left">
           <p className={kicker}>The book</p>
           <h1 className="mt-3 font-serif text-4xl leading-tight text-ink sm:text-5xl">
-            What the Buddha said, in words you’d use yourself
+            The Buddha’s Six Foundational Teachings in Plain English.
           </h1>
           <p className="mt-4 font-serif text-lg leading-relaxed text-ink/75">
             Plain Dharma is six of his foundational teachings in modern

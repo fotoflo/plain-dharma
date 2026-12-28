@@ -49,7 +49,7 @@ timing, country availability, iPhone-only vs iPad.
 | Field | Value |
 |---|---|
 | **Name** (≤30 → 29) | `Plain Dharma: Buddhist Sutras` |
-| **Subtitle** (≤30 → 27) | `The Buddha in plain English` |
+| **Subtitle** (≤30 → 30) | `Buddha’s Wisdom, Plain English` |
 | **Bundle ID** | `com.plaindharma.app` |
 | **SKU** (internal, not shown) | `plaindharma-ios` `[DECIDE — any unique string]` |
 | **Apple ID** | `6774981366` (auto) |
@@ -117,7 +117,7 @@ Six foundational Buddhist teachings in plain modern English. Free to read, liste
 
 **Keywords**
 ```
-buddhism,teachings,sutta,pali,canon,theravada,mindfulness,meditation,audiobook,scripture,dhamma,talk
+buddhism,teachings,sutta,pali,canon,theravada,mindfulness,meditation,audiobook,dhamma,philosophy,ask
 ```
 
 **Description**

@@ -7,8 +7,8 @@ import { admin } from "./server.ts";
 const WAIT_MS = 75_000;
 const sleep = (ms: number) => new Promise((done) => setTimeout(done, ms));
 
-/** True only for a request that carries the signed-in session of the relay's one user. */
-export async function mayRelay(req: Request): Promise<boolean> {
+/** True only for a request that carries the signed-in session of ASK_RELAY_USER, Alex. */
+export async function isOwner(req: Request): Promise<boolean> {
   const user = Deno.env.get("ASK_RELAY_USER");
   const token = req.headers.get("authorization")?.replace(/^Bearer\s+/i, "");
   if (!user || !token) return false;

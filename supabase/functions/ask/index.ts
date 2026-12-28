@@ -2,8 +2,10 @@
 // { answered, answer, passages } out. `reader` is a random id the app makes and keeps.
 // Questions are not stored or logged.
 //
-// Needs the function secret ANTHROPIC_API_KEY. Optional: ASK_MODEL, and the daily limits
-// ASK_PER_READER, ASK_PER_ADDRESS and ASK_PER_DAY (everyone together, which caps the cost).
+// Needs a function secret: PUKU_API_KEY, or ANTHROPIC_API_KEY, which is used only without
+// the first. Until ASK_OPEN is "everyone", only the signed-in account ASK_RELAY_USER gets
+// answers. Optional: ASK_MODEL, PUKU_BASE_URL, and the daily limits ASK_PER_READER,
+// ASK_PER_ADDRESS and ASK_PER_DAY (everyone together, which caps the cost).
 // Callers have no account, so deploy without the JWT check:
 //   supabase functions deploy ask --no-verify-jwt
 
@@ -11,7 +13,8 @@ import Anthropic from "npm:@anthropic-ai/sdk@1.25.0";
 
 import { checked, NO_ANSWER, prompt, SCHEMA, SYSTEM, toShow } from "../_shared/answer.ts";
 import { findPassages, questionIn } from "../_shared/find.ts";
-import { mayRelay, relay } from "../_shared/relay.ts";
+import { askPuku } from "../_shared/puku.ts";
+import { isOwner, relay } from "../_shared/relay.ts";
 import { admin, json, serve, sha256 } from "../_shared/server.ts";
 
 const EFFORT = "low";
@@ -23,14 +26,17 @@ const setting = (name: string, fallback: number) => {
 serve(async (req) => {
   const { question, reader } = await questionIn(req);
   if (!question) return json({ error: "Ask a question" }, 400);
+  const pukuKey = Deno.env.get("PUKU_API_KEY");
   const apiKey = Deno.env.get("ANTHROPIC_API_KEY");
-  const relayed = !apiKey && await mayRelay(req); // temporary, see relay.ts
-  if (!apiKey && !relayed) return json({ error: "Ask isn't ready yet" }, 503);
+  const relayed = !pukuKey && !apiKey; // temporary, see relay.ts
+  // A saved key doesn't open Ask to readers: ASK_OPEN does. The relay is never open.
+  const open = !relayed && Deno.env.get("ASK_OPEN") === "everyone";
+  if (!open && !await isOwner(req)) return json({ error: "Ask isn't ready yet" }, 503);
 
   const shown = toShow(await findPassages(question));
   if (!shown.length) return json({ answered: false, answer: NO_ANSWER, passages: [] });
 
-  const model = Deno.env.get("ASK_MODEL") ?? "claude-opus-5-6";
+  const model = Deno.env.get("ASK_MODEL") ?? (pukuKey ? "puku-ai-2.8" : "claude-opus-5-6");
   if (relayed) {
     const r = await relay({ model, effort: EFFORT, system: SYSTEM, schema: SCHEMA, prompt: prompt(question, shown) });
     return "error" in r ? json({ ...r, limit: "relay" }, 429) : json(checked(r.output, shown));
@@ -49,6 +55,13 @@ serve(async (req) => {
   if (error) throw error;
   if (verdict === "reader") return json({ error: "That's all your questions for today. Come back tomorrow.", limit: "reader" }, 429);
   if (verdict !== "ok") return json({ error: "Ask has answered all it can today. Come back tomorrow.", limit: "everyone" }, 429);
+
+  if (pukuKey) {
+    const baseUrl = Deno.env.get("PUKU_BASE_URL") ?? "https://api.sdk.puku.sh";
+    const { output, ...used } = await askPuku({ apiKey: pukuKey, baseUrl, model }, question, shown);
+    console.log(JSON.stringify(used));
+    return json(checked(output, shown));
+  }
 
   const client = new Anthropic({ apiKey: apiKey!, timeout: 60_000, maxRetries: 1 });
   const res = await client.beta.messages.create({

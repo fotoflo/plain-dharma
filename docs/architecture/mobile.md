@@ -109,6 +109,19 @@ unchanged. Home lists the extra talks under the six (English copy, as on the web
   `feat/draft-suttas`) writes that file, so change the lists there. A new tag needs its
   Chinese name in `topics.ts`. `/topic/<name>` lists the talks; a category and a tag can
   differ only by a capital ("Meditation", "meditation").
+- **Daily reading** (`packages/content/readings.ts`, `app/reading/[id].tsx`): one
+  passage a day, the same for everyone, by calendar date. The list holds only the
+  opening words of each passage's first and last paragraph; the text is cut from the
+  talk, so it can't drift from it. Run `pnpm check-readings` after editing a talk or the
+  list (`--print` shows them all). Only published talks: no AI drafts until reviewed.
+  Chinese readers get the ones from the six core talks.
+- **Daily reminder** (`lib/reminder.ts`, `components/ReminderSheet.tsx`): local
+  notifications, no account or server. iOS keeps 64 pending per app, so the next 60 days
+  are scheduled and topped up each time the app opens. Permission is asked for only by
+  the button in the sheet. `plugins/local-notifications-only.js` removes the remote-push
+  entitlement that expo-notifications adds; keep it listed before that plugin.
+  `expo-notifications` is pinned to 56.0.15, the version that shares our
+  `expo-constants`; later ones install a second copy. Raise it with the next Expo update.
 - **Tabs:** Home, Read, Listen, Ask, More. Listen is the player's contents list as a page
   (`components/player/Playlist.tsx` draws both).
 
@@ -262,6 +275,7 @@ app/
 │   └── more.tsx        ← settings, account, support, about+glossary links (iOS Settings-style menu)
 ├── [slug].tsx          ← single talk (core six or a More sutta), full-screen above the tab bar
 ├── more-suttas.tsx     ← the Eightfold Path and other extra talks; linked from the home list
+├── reading/[id].tsx    ← one day's reading; notifications open it
 ├── narrate/[slug].tsx  ← record your own reading (narration.md)
 ├── download/           ← book download → donate → Stripe flow (native)
 │   ├── index.tsx       ← edition picker (EPUB / PDF / M4B), mirrors web /download

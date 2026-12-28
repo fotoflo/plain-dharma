@@ -7,6 +7,7 @@ Weft writes this file as cards ship; a version bump moves Unreleased under the n
 
 ### Added
 
+- **Links you can tap, everywhere in the app.** Web and email addresses that were plain text, such as findahelpline.com in Ask, now open. `apps/mobile/src/components/Linked.tsx`, `apps/mobile/src/lib/addresses.ts`
 - **Ask carries on a conversation.** Ask a follow-up, such as "What about at work?", and it knows what you were talking about. The conversation stays on screen until you close it and isn't saved. The line about Puku under the question box is gone. `apps/mobile/src/ai-preview/AskPanel.tsx`, `supabase/functions/_shared/answer.ts`
 - **Quotes in Ask open in the app.** Tapping one used to open SuttaCentral's website for any sutta we haven't put in our own words. Now it opens our saved copy of Bhikkhu Sujato's translation, at the quote. `apps/mobile/src/app/sutta/[uid].tsx`, `supabase/functions/sutta/`
 - **Ask about a passage, in the app.** Select words in a talk and tap Ask. Pick a question or type your own, and AI answers from the suttas. Nothing is sent until you ask. `apps/mobile/src/ai-preview/PassageSheet.tsx`

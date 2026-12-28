@@ -22,6 +22,7 @@ import {
   View,
 } from "react-native";
 
+import { Linked } from "@/components/Linked";
 import { useTheme } from "@/theme/ThemeContext";
 import { FONTS } from "@/theme/tokens";
 import { MARGINALIA_STRINGS as t } from "./strings";
@@ -88,7 +89,9 @@ export function SavePrompt({
                 <Text style={[styles.h, { color: palette.ink, fontFamily: FONTS.serifBold }]}>
                   {t.savePromptTitle}
                 </Text>
-                <Text style={[styles.body, { color: palette.ink }]}>{t.savePromptBody}</Text>
+                <Text style={[styles.body, { color: palette.ink }]}>
+                  <Linked>{t.savePromptBody}</Linked>
+                </Text>
                 <Text style={[styles.reassure, { color: palette.ink }]}>
                   {t.savePromptReassure}
                 </Text>

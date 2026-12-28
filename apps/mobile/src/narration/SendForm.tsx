@@ -6,6 +6,7 @@ import { Ionicons } from "@expo/vector-icons";
 import { useEffect, useState } from "react";
 import { Pressable, StyleSheet, Text, TextInput, View, type TextInputProps } from "react-native";
 
+import { Linked } from "@/components/Linked";
 import { useStrings } from "@/i18n/strings";
 import { logEvent } from "@/lib/analytics";
 import { useTheme } from "@/theme/ThemeContext";
@@ -116,7 +117,9 @@ export function SendForm({
       })}
       {field("credit", s.credit, { placeholder: s.creditHint, maxLength: 200 })}
 
-      <Body dim>{s.releaseNote}</Body>
+      <Body dim>
+        <Linked>{s.releaseNote}</Linked>
+      </Body>
       <Check label={s.agreeVoice} on={voice} onToggle={() => setVoice((v) => !v)} />
       <Check label={s.agreeRelease} on={release} onToggle={() => setRelease((v) => !v)} />
 

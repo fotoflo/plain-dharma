@@ -11,6 +11,7 @@ import {
   type ScrollView,
 } from "react-native";
 
+import { Linked } from "@/components/Linked";
 import { SolidButton } from "@/components/Sheet";
 import { Txt } from "@/components/Txt";
 import { getTalkHeader } from "@/content/talk";
@@ -223,8 +224,10 @@ function Reply({
           {reply.trouble}
         </Txt>
         <Txt size={16} leading={1.4} dim={0.8} style={styles.help}>
-          If you’re in danger or thinking of hurting yourself, call your local emergency number or a
-          crisis line now. findahelpline.com lists them by country.
+          <Linked>
+            If you’re in danger or thinking of hurting yourself, call your local emergency number or
+            a crisis line now. findahelpline.com lists them by country.
+          </Linked>
         </Txt>
         {reply.retry && onRetry ? <SolidButton label="Try again" onPress={onRetry} /> : null}
       </View>
@@ -234,7 +237,7 @@ function Reply({
   return (
     <View accessibilityLiveRegion="polite">
       <Txt size={19} leading={1.45} selectable style={styles.answer}>
-        {reply.answer}
+        <Linked>{reply.answer}</Linked>
       </Txt>
       {reply.passages.length > 0 ? (
         <Txt size={15} dim={0.75}>

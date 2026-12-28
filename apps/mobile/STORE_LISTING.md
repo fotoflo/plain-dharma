@@ -101,7 +101,7 @@ Kids → **No**. Result: **4+**.
 |---|---|
 | **Promotional Text** (≤170 → 161; editable without review) | *(block below)* |
 | **Description** (≤4000) | *(block below)* |
-| **Keywords** (≤100 → 100) | *(block below)* |
+| **Keywords** (≤100 → 96) | *(block below)* |
 | **Support URL** | `https://plaindharma.com/contribute` |
 | **Marketing URL** (optional) | `https://plaindharma.com` |
 | **Version** | `1.0.0` |
@@ -117,7 +117,7 @@ Six foundational Buddhist teachings in plain modern English. Free to read, liste
 
 **Keywords**
 ```
-buddhism,teachings,sutta,pali,canon,theravada,mindfulness,meditation,audiobook,dhamma,philosophy,ask
+buddhism,daily,sutta,pali,canon,theravada,mindfulness,meditation,audiobook,dhamma,philosophy,ask
 ```
 
 **Description**

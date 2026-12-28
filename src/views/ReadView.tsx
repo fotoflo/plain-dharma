@@ -8,19 +8,19 @@ import {
 import { DROPS } from "@plain-dharma/content/drops";
 import { getStrings } from "@plain-dharma/content/strings";
 import { hasSourceView } from "@plain-dharma/content/source";
-import { getCombinedAudioManifest } from "@/content/audio";
+import { getPlaylist } from "@/content/audio";
 import { localizedHref } from "@/lib/locale-href";
 import { Wash } from "@/components/Wash";
 import { Drop } from "@/components/Drop";
 import { Preface } from "@/components/Preface";
 import { Closing } from "@/components/Closing";
-import { ReadingControls } from "@/components/ReadingControls";
-import { FloatingAudioPlayer } from "@/components/FloatingAudioPlayer";
+import { PlayFromLink } from "@/components/player/ListenButton";
+import { TalkMenu } from "@/components/talk/TalkMenu";
 
 // Six MDX files render on a single page, so `rehype-slug`'s per-file
 // deduping isn't enough — multiple suttas share H2 text like "How They
 // Heard It". Prefix every heading id with the sutta slug so they stay
-// unique AND match the combined-audio manifest's "{slug}--{section}" ids.
+// unique AND match the "{slug}--{section}" ids the player follows (Player.tsx).
 function prefixedMdxComponents(slug: string) {
   const prefix = (id: string | undefined) => (id ? `${slug}--${id}` : undefined);
   return {
@@ -36,26 +36,20 @@ function prefixedMdxComponents(slug: string) {
 export async function ReadView({ locale }: { locale: Locale }) {
   const s = getStrings(locale);
   const suttasInOrder = getSuttasInOrder(locale);
-  const [sections, combinedAudio] = await Promise.all([
+  const [sections, playlist] = await Promise.all([
     Promise.all(
       suttasInOrder.map(async (meta) => ({
         meta,
         Content: await loadSutta(locale, meta.slug),
       }))
     ),
-    getCombinedAudioManifest(locale),
+    getPlaylist(locale),
   ]);
 
   return (
     <>
-      <ReadingControls />
-      {combinedAudio && (
-        <FloatingAudioPlayer
-          manifest={combinedAudio}
-          audioBaseUrl=""
-          locale={locale}
-        />
-      )}
+      <TalkMenu locale={locale} playlist={playlist} />
+      {playlist && <PlayFromLink playlist={playlist} />}
       <div className="mx-auto w-full max-w-5xl px-6 py-12 sm:py-16">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-[16rem_1fr]">
           <aside className="lg:sticky lg:top-8 lg:max-h-[calc(100vh-4rem)] lg:self-start lg:overflow-y-auto">

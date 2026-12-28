@@ -3,6 +3,7 @@
 import { useSyncExternalStore, useState, useEffect, useRef, useCallback } from "react";
 import { usePathname } from "next/navigation";
 import { getStrings } from "@plain-dharma/content/strings";
+import type { Locale } from "@/content";
 import { getLocaleFromPathname } from "@/lib/locale-href";
 
 // ── Types ─────────────────────────────────────────────────────────────────────
@@ -118,9 +119,8 @@ function segmentedBtn(active: boolean) {
 
 // ── Component ─────────────────────────────────────────────────────────────────
 
-export function ReadingControls() {
-  const pathname = usePathname() ?? "/";
-  const locale = getLocaleFromPathname(pathname);
+/** Text size, contrast and font. In the "•••" menu of a talk, and in the "Aa" button's panel. */
+export function ReadingSettings({ locale }: { locale: Locale }) {
   const s = getStrings(locale);
 
   const SIZES: { key: ReadingSize; label: string; ariaLabel: string; scale: number }[] = [
@@ -145,6 +145,117 @@ export function ReadingControls() {
   const currentContrast = useSyncExternalStore(subscribeContrast, getContrastSnapshot, getServerContrastSnapshot);
   const currentFont     = useSyncExternalStore(subscribeFont,     getFontSnapshot,     getServerFontSnapshot);
 
+  // Arrow keys move within a row
+  const handleKeyDown = useCallback((e: React.KeyboardEvent) => {
+    if (e.key === "ArrowDown" || e.key === "ArrowRight") {
+      e.preventDefault();
+      // Find buttons in the same role="group" as the focused button
+      const focused = document.activeElement as HTMLButtonElement;
+      const group = focused?.closest('[role="group"]');
+      const btns = Array.from(
+        group?.querySelectorAll<HTMLButtonElement>("button") ?? []
+      );
+      const idx = btns.indexOf(focused);
+      btns[(idx + 1) % btns.length]?.focus();
+    }
+    if (e.key === "ArrowUp" || e.key === "ArrowLeft") {
+      e.preventDefault();
+      const focused = document.activeElement as HTMLButtonElement;
+      const group = focused?.closest('[role="group"]');
+      const btns = Array.from(
+        group?.querySelectorAll<HTMLButtonElement>("button") ?? []
+      );
+      const idx = btns.indexOf(focused);
+      btns[(idx - 1 + btns.length) % btns.length]?.focus();
+    }
+  }, []);
+
+  return (
+    <div className="flex flex-col gap-3" onKeyDown={handleKeyDown}>
+      {/* ── Size ── */}
+      <div>
+        <p className="mb-1.5 text-xs uppercase tracking-wide text-ink/60 font-sans">{s.readingControls.sectionSize}</p>
+        <div role="group" aria-label={s.readingControls.a11ySize} className="flex flex-row gap-1">
+          {SIZES.map((size) => {
+            const active = currentSize === size.key;
+            const label = `${size.ariaLabel} ${s.readingControls.a11ySizeSuffix}${active ? ` ${s.readingControls.a11ySelectedSuffix}` : ""}`;
+            return (
+              <button
+                key={size.key}
+                type="button"
+                aria-label={label}
+                aria-pressed={active}
+                onClick={() => applySize(size.key)}
+                className={[
+                  "flex h-9 w-10 items-center justify-center rounded-xl font-sans font-medium transition-colors",
+                  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50",
+                  active
+                    ? "bg-accent text-white"
+                    : "border border-accent/40 bg-transparent text-ink/70 hover:border-accent hover:text-accent",
+                ].join(" ")}
+                style={{ fontSize: `${size.scale * 0.9}rem` }}
+              >
+                {size.label}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
+      {/* ── Contrast ── */}
+      <div>
+        <p className="mb-1.5 text-xs uppercase tracking-wide text-ink/60 font-sans">{s.readingControls.sectionContrast}</p>
+        <div role="group" aria-label={s.readingControls.a11yContrast} className="flex flex-row gap-1">
+          {CONTRASTS.map((c) => {
+            const active = currentContrast === c.key;
+            const label = `${c.label} ${s.readingControls.a11yContrastSuffix}${active ? ` ${s.readingControls.a11ySelectedSuffix}` : ""}`;
+            return (
+              <button
+                key={c.key}
+                type="button"
+                aria-label={label}
+                aria-pressed={active}
+                onClick={() => applyContrast(c.key)}
+                className={segmentedBtn(active)}
+              >
+                {c.label}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
+      {/* ── Font ── */}
+      <div>
+        <p className="mb-1.5 text-xs uppercase tracking-wide text-ink/60 font-sans">{s.readingControls.sectionFont}</p>
+        <div role="group" aria-label={s.readingControls.a11yFont} className="flex flex-row gap-1">
+          {FONTS.map((f) => {
+            const active = currentFont === f.key;
+            const label = `${f.label} ${s.readingControls.a11yFontSuffix}${active ? ` ${s.readingControls.a11ySelectedSuffix}` : ""}`;
+            return (
+              <button
+                key={f.key}
+                type="button"
+                aria-label={label}
+                aria-pressed={active}
+                onClick={() => applyFont(f.key)}
+                className={segmentedBtn(active)}
+              >
+                {f.label}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export function ReadingControls() {
+  const pathname = usePathname() ?? "/";
+  const locale = getLocaleFromPathname(pathname);
+  const s = getStrings(locale);
+
   const [open, setOpen] = useState(false);
   const popoverRef = useRef<HTMLDivElement>(null);
   const buttonRef  = useRef<HTMLButtonElement>(null);
@@ -166,33 +277,10 @@ export function ReadingControls() {
     return () => document.removeEventListener("mousedown", handler);
   }, [open]);
 
-  // Keyboard: Escape closes; arrow keys navigate within each row
   const handlePopoverKeyDown = useCallback((e: React.KeyboardEvent) => {
     if (e.key === "Escape") {
       setOpen(false);
       buttonRef.current?.focus();
-      return;
-    }
-    if (e.key === "ArrowDown" || e.key === "ArrowRight") {
-      e.preventDefault();
-      // Find buttons in the same role="group" as the focused button
-      const focused = document.activeElement as HTMLButtonElement;
-      const group = focused?.closest('[role="group"]');
-      const btns = Array.from(
-        (group ?? popoverRef.current)?.querySelectorAll<HTMLButtonElement>("button") ?? []
-      );
-      const idx = btns.indexOf(focused);
-      btns[(idx + 1) % btns.length]?.focus();
-    }
-    if (e.key === "ArrowUp" || e.key === "ArrowLeft") {
-      e.preventDefault();
-      const focused = document.activeElement as HTMLButtonElement;
-      const group = focused?.closest('[role="group"]');
-      const btns = Array.from(
-        (group ?? popoverRef.current)?.querySelectorAll<HTMLButtonElement>("button") ?? []
-      );
-      const idx = btns.indexOf(focused);
-      btns[(idx - 1 + btns.length) % btns.length]?.focus();
     }
   }, []);
 
@@ -229,81 +317,7 @@ export function ReadingControls() {
             "border border-accent/25 bg-paper/97 shadow-md backdrop-blur-sm",
           ].join(" ")}
         >
-          {/* ── Size ── */}
-          <div>
-            <p className="mb-1.5 text-xs uppercase tracking-wide text-ink/60 font-sans">{s.readingControls.sectionSize}</p>
-            <div role="group" aria-label={s.readingControls.a11ySize} className="flex flex-row gap-1">
-              {SIZES.map((size) => {
-                const active = currentSize === size.key;
-                const label = `${size.ariaLabel} ${s.readingControls.a11ySizeSuffix}${active ? ` ${s.readingControls.a11ySelectedSuffix}` : ""}`;
-                return (
-                  <button
-                    key={size.key}
-                    type="button"
-                    aria-label={label}
-                    aria-pressed={active}
-                    onClick={() => applySize(size.key)}
-                    className={[
-                      "flex h-9 w-10 items-center justify-center rounded-xl font-sans font-medium transition-colors",
-                      "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50",
-                      active
-                        ? "bg-accent text-white"
-                        : "border border-accent/40 bg-transparent text-ink/70 hover:border-accent hover:text-accent",
-                    ].join(" ")}
-                    style={{ fontSize: `${size.scale * 0.9}rem` }}
-                  >
-                    {size.label}
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-
-          {/* ── Contrast ── */}
-          <div>
-            <p className="mb-1.5 text-xs uppercase tracking-wide text-ink/60 font-sans">{s.readingControls.sectionContrast}</p>
-            <div role="group" aria-label={s.readingControls.a11yContrast} className="flex flex-row gap-1">
-              {CONTRASTS.map((c) => {
-                const active = currentContrast === c.key;
-                const label = `${c.label} ${s.readingControls.a11yContrastSuffix}${active ? ` ${s.readingControls.a11ySelectedSuffix}` : ""}`;
-                return (
-                  <button
-                    key={c.key}
-                    type="button"
-                    aria-label={label}
-                    aria-pressed={active}
-                    onClick={() => applyContrast(c.key)}
-                    className={segmentedBtn(active)}
-                  >
-                    {c.label}
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-
-          {/* ── Font ── */}
-          <div>
-            <p className="mb-1.5 text-xs uppercase tracking-wide text-ink/60 font-sans">{s.readingControls.sectionFont}</p>
-            <div role="group" aria-label={s.readingControls.a11yFont} className="flex flex-row gap-1">
-              {FONTS.map((f) => {
-                const active = currentFont === f.key;
-                const label = `${f.label} ${s.readingControls.a11yFontSuffix}${active ? ` ${s.readingControls.a11ySelectedSuffix}` : ""}`;
-                return (
-                  <button
-                    key={f.key}
-                    type="button"
-                    aria-label={label}
-                    aria-pressed={active}
-                    onClick={() => applyFont(f.key)}
-                    className={segmentedBtn(active)}
-                  >
-                    {f.label}
-                  </button>
-                );
-              })}
-            </div>
-          </div>
+          <ReadingSettings locale={locale} />
         </div>
       )}
     </div>

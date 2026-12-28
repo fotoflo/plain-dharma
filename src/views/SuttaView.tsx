@@ -9,7 +9,7 @@ import {
 import { DROPS } from "@plain-dharma/content/drops";
 import { getStrings } from "@plain-dharma/content/strings";
 import { hasSourceView } from "@plain-dharma/content/source";
-import { getAudioManifest } from "@/content/audio";
+import { getPlaylist } from "@/content/audio";
 import { localizedHref } from "@/lib/locale-href";
 import { SuttaIllustration } from "@/components/SuttaIllustration";
 import { Wash } from "@/components/Wash";
@@ -18,8 +18,11 @@ import { Preface } from "@/components/Preface";
 import { CanonicalLinks } from "@/components/CanonicalLinks";
 import { QuotesFromTalk } from "@/components/QuotesFromTalk";
 import { SEARCH_NOTES } from "@/content/search-notes";
-import { ReadingControls } from "@/components/ReadingControls";
-import { FloatingAudioPlayer } from "@/components/FloatingAudioPlayer";
+import { SolidIcon } from "@/components/icons";
+import { ListenButton } from "@/components/player/ListenButton";
+import { TalkEnd } from "@/components/talk/TalkEnd";
+import { TalkMenu } from "@/components/talk/TalkMenu";
+import { minutesOf } from "@/lib/playlist";
 
 type SuttaViewProps = {
   locale: Locale;
@@ -31,13 +34,24 @@ export async function SuttaView({ locale, slug }: SuttaViewProps) {
   const meta = getMeta(locale, slug);
   const Content = await loadSutta(locale, slug);
   const { prev, next } = getNeighbors(locale, slug);
-  const manifest = await getAudioManifest(locale, slug);
+  const playlist = await getPlaylist(locale);
+  const spoken = playlist?.tracks.some((t) => t.slug === slug) ? playlist : null;
   const notes = locale === "en" ? SEARCH_NOTES[slug] : undefined;
 
   return (
     <>
-      <ReadingControls />
-      <div className="mx-auto w-full max-w-3xl px-6 py-16 sm:py-20">
+      <TalkMenu
+        locale={locale}
+        slug={slug}
+        title={meta.title}
+        path={localizedHref(locale, slug)}
+        playlist={spoken}
+      />
+      <div
+        data-talk={slug}
+        data-locale={locale}
+        className="mx-auto w-full max-w-3xl px-6 py-16 sm:py-20"
+      >
         <header id="title" className="reading-head relative mb-12 overflow-hidden scroll-mt-8">
           {/* Opposite-side composition vs. the homepage hero for visual rhythm */}
           <Wash size="md" position="top-left" intensity={0.1} />
@@ -63,15 +77,17 @@ export async function SuttaView({ locale, slug }: SuttaViewProps) {
               Also called the {notes.alsoCalled}.
             </p>
           )}
+          {spoken && (
+            <ListenButton
+              playlist={spoken}
+              slug={slug}
+              className="mt-6 inline-flex min-h-11 items-center gap-2.5 rounded-full border border-accent/40 bg-sheet px-5 font-sans text-base text-link transition-colors hover:border-accent"
+            >
+              <SolidIcon name="play" className="h-4 w-4" />
+              {s.app.listenMinutes.replace("{n}", String(minutesOf(spoken, slug)))}
+            </ListenButton>
+          )}
         </header>
-
-        {manifest && (
-          <FloatingAudioPlayer
-            manifest={manifest}
-            audioBaseUrl={`/audio/${locale}/${slug}`}
-            locale={locale}
-          />
-        )}
 
         {slug === "first-talk" && (
           <div id="preface" className="scroll-mt-8">
@@ -86,6 +102,8 @@ export async function SuttaView({ locale, slug }: SuttaViewProps) {
         <div id="drop" className="scroll-mt-8">
           <Drop text={DROPS[locale][slug]} />
         </div>
+
+        <TalkEnd locale={locale} slug={slug} />
 
         {notes?.meaning && (
           <section className="mt-12 border-t border-divider/80 pt-8">

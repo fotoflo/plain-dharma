@@ -80,6 +80,9 @@ export function PrivacyView({ locale }: { locale: Locale }) {
         <h2>{s.privacy.h2Storage}</h2>
         <p>{s.privacy.pStorage}</p>
 
+        <h2>{s.privacy.h2Ask}</h2>
+        <p>{s.privacy.pAsk}</p>
+
         <h2>{s.privacy.h2App}</h2>
         <p>{s.privacy.pApp}</p>
 

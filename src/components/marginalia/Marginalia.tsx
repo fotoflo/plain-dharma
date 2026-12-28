@@ -3,7 +3,11 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import { getLocaleFromPathname } from "@/lib/locale-href";
+import { PassageSheet } from "@/components/ask/PassageSheet";
+import { OPEN_NOTES } from "@/components/talk/TalkMenu";
 import { SUTTAS } from "@/content";
+import { isMoreSuttaSlug } from "@plain-dharma/content/more";
+import { isTalkSlug, type TalkSlug } from "@plain-dharma/content/talk";
 import {
   type AnnotationSelector,
   decodeSelector,
@@ -26,14 +30,16 @@ const NAV_H = 80; // keep the toolbar clear of the fixed site nav
 const PROMPT_KEY = "pd-mn-prompt";
 const SUTTA_SLUGS = SUTTAS as readonly string[];
 
-/** Page grouping key from the path: a sutta slug on /[slug], "read" on /read,
- *  else the page name ("about", "home", …). Locale prefix is stripped so a
- *  passage keeps the same key in every language. */
+/** Page grouping key from the path: a sutta slug on /[slug], /path/<step>/<slug> and
+ *  /more-suttas/<slug>, "read" on /read, else the page name ("about", "home", …).
+ *  Locale prefix is stripped so a passage keeps the same key in every language. */
 function pageKeyFromPath(pathname: string): string {
   const stripped = pathname
     .replace(/^\/(?:zh)(?=\/|$)/, "")
     .replace(/^\//, "")
     .replace(/\/$/, "");
+  const last = stripped.split("/").at(-1) ?? "";
+  if (isMoreSuttaSlug(last)) return last;
   return stripped || "home";
 }
 
@@ -60,6 +66,13 @@ function IconCopy() {
     </svg>
   );
 }
+function IconAsk() {
+  return (
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M4 5h16v11H10l-4 4v-4H4z" />
+    </svg>
+  );
+}
 function IconShare() {
   return (
     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -75,7 +88,7 @@ export default function Marginalia() {
   // /contribute, /download, glossary — anywhere that isn't the texts themselves.
   const reading = useMemo(() => {
     const key = pageKeyFromPath(pathname);
-    return key === "read" || SUTTA_SLUGS.includes(key);
+    return key === "read" || isTalkSlug(key);
   }, [pathname]);
   if (!reading) return null;
   return <MarginaliaLayer pathname={pathname} />;
@@ -98,12 +111,13 @@ function MarginaliaLayer({ pathname }: { pathname: string }) {
   const [share, setShare] = useState<{ url: string; quote: string; title: string } | null>(null);
   const [panelOpen, setPanelOpen] = useState(false);
   const [savePrompt, setSavePrompt] = useState(false);
+  const [asking, setAsking] = useState<{ quote: string; slug: TalkSlug } | null>(null);
   const [toast, setToast] = useState<string | null>(null);
 
   const paintedRef = useRef<Set<string>>(new Set());
   const toastTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
 
-  const modalOpen = composer !== null || share !== null || panelOpen || savePrompt;
+  const modalOpen = composer !== null || share !== null || panelOpen || savePrompt || asking !== null;
   const modalOpenRef = useRef(false);
   useEffect(() => {
     modalOpenRef.current = modalOpen;
@@ -224,6 +238,13 @@ function MarginaliaLayer({ pathname }: { pathname: string }) {
     };
   }, [pageKey]);
 
+  /* ── "My notes" in the talk's menu ─────────────────────────────────────── */
+  useEffect(() => {
+    const onOpen = () => setPanelOpen(true);
+    window.addEventListener(OPEN_NOTES, onOpen);
+    return () => window.removeEventListener(OPEN_NOTES, onOpen);
+  }, []);
+
   /* ── clicking a painted mark → popover ────────────────────────────────── */
   useEffect(() => {
     const onClick = (e: MouseEvent) => {
@@ -331,6 +352,13 @@ function MarginaliaLayer({ pathname }: { pathname: string }) {
     setToolbar(null);
   };
 
+  const onAsk = () => {
+    if (!toolbar || !isTalkSlug(toolbar.slug)) return;
+    setAsking({ quote: toolbar.selector.quote.replace(/\s+/g, " ").trim(), slug: toolbar.slug });
+    clearSelection();
+    setToolbar(null);
+  };
+
   const jump = useCallback((mark: MarginMark) => {
     setPanelOpen(false);
     const els = document.querySelectorAll<HTMLElement>(`mark[data-mark-id="${CSS.escape(mark.id)}"]`);
@@ -372,9 +400,18 @@ function MarginaliaLayer({ pathname }: { pathname: string }) {
     const r = toolbar.rect;
     const above = r.top - 50;
     const top = above < NAV_H ? r.bottom + 8 : above;
-    const left = Math.min(Math.max(r.left + r.width / 2, 150), window.innerWidth - 150);
-    return { top, left } as const;
+    return { top, middle: r.left + r.width / 2 } as const;
   }, [toolbar]);
+
+  // It measures itself, so all of it stays on the screen however large the text is.
+  const placeToolbar = useCallback(
+    (el: HTMLDivElement | null) => {
+      if (!el || !toolbarStyle) return;
+      const left = toolbarStyle.middle - el.offsetWidth / 2;
+      el.style.left = `${Math.max(8, Math.min(left, document.documentElement.clientWidth - el.offsetWidth - 8))}px`;
+    },
+    [toolbarStyle],
+  );
 
   const popoverStyle = useMemo(() => {
     if (!popover) return undefined;
@@ -391,14 +428,19 @@ function MarginaliaLayer({ pathname }: { pathname: string }) {
       {/* selection toolbar */}
       {toolbar && toolbarStyle && (
         <div
-          className="fixed z-50 flex -translate-x-1/2 items-center gap-0.5 rounded-full border border-divider bg-paper/97 px-1 py-1 shadow-md backdrop-blur-sm"
-          style={toolbarStyle}
+          ref={placeToolbar}
+          className="fixed left-2 z-50 flex max-w-[calc(100vw-1rem)] flex-wrap items-center justify-center gap-0.5 rounded-3xl border border-divider bg-paper/97 px-1 py-1 shadow-md backdrop-blur-sm"
+          style={{ top: toolbarStyle.top }}
           onMouseDown={stopMouseDown}
         >
           <ToolbarButton onClick={onHighlight} icon={<IconHighlight />} label={t.highlight} />
           <ToolbarButton onClick={onNote} icon={<IconNote />} label={t.note} />
           <ToolbarButton onClick={onCopy} icon={<IconCopy />} label={t.copy} />
           <ToolbarButton onClick={onShare} icon={<IconShare />} label={t.share} />
+          {/* English only: a question in Chinese finds nothing useful yet. */}
+          {locale === "en" && isTalkSlug(toolbar.slug) && (
+            <ToolbarButton onClick={onAsk} icon={<IconAsk />} label={t.ask} />
+          )}
         </div>
       )}
 
@@ -430,18 +472,7 @@ function MarginaliaLayer({ pathname }: { pathname: string }) {
         </div>
       )}
 
-      {/* floating panel trigger — only once the reader has a mark on this page */}
-      {pageMarks.length > 0 && (
-        <button
-          type="button"
-          onClick={() => setPanelOpen(true)}
-          aria-label={t.panelTitle}
-          className="fixed bottom-6 left-4 z-50 flex h-9 items-center gap-1.5 rounded-full border border-accent/40 bg-paper/95 px-3 text-accent shadow-sm backdrop-blur-sm transition-colors hover:border-accent hover:bg-paper sm:bottom-auto sm:top-20 sm:left-5"
-        >
-          <IconNote />
-          <span className="font-sans text-xs font-medium">{pageMarks.length}</span>
-        </button>
-      )}
+      <PassageSheet about={asking} onClose={() => setAsking(null)} />
 
       {composer && (
         <NoteComposer

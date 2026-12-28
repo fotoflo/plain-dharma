@@ -38,8 +38,7 @@
     "archive-audio-takes": "node --env-file=.env.local --import tsx scripts/archive-audio-takes.ts",
     "publish-archive": "node --env-file=.env.local --import tsx scripts/publish-archive.ts",
     "check-quotes": "node --import tsx scripts/check-quotes.ts",
-    "check-narration": "node --import tsx scripts/check-narration.ts",
-    "check-readings": "node --import tsx scripts/check-readings.ts"
+    "check-narration": "node --import tsx scripts/check-narration.ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",

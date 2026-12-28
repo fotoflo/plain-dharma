@@ -1,17 +1,34 @@
 import { Ionicons } from "@expo/vector-icons";
 import { useRouter, type Href } from "expo-router";
-import { useEffect, useRef, useState, type ReactNode } from "react";
-import { ActivityIndicator, Pressable, StyleSheet, TextInput, View } from "react-native";
+import { useEffect, useRef, useState, type ReactNode, type RefObject } from "react";
+import {
+  ActivityIndicator,
+  Keyboard,
+  Pressable,
+  StyleSheet,
+  TextInput,
+  View,
+  type ScrollView,
+} from "react-native";
 
 import { SolidButton } from "@/components/Sheet";
 import { Txt } from "@/components/Txt";
 import { getTalkHeader } from "@/content/talk";
 import { useTheme } from "@/theme/ThemeContext";
-import { FONTS } from "@/theme/tokens";
+import { FONTS, type Palette } from "@/theme/tokens";
 
-import type { Answer, AnswerPassage, Trouble } from "./ask";
+import type { Answer, AnswerPassage, Trouble, Turn } from "./ask";
 
-/** Ask a question, and get a short answer with the passages it rests on. */
+type Exchange = {
+  question: string;
+  /** Null while the answer is on its way. */
+  reply: Answer | Trouble | null;
+};
+
+/**
+ * Ask a question, get a short answer with the passages it rests on, and carry on from there.
+ * The conversation is kept only while this is open. It must sit directly in its ScrollView.
+ */
 export function AskPanel({
   title,
   lead,
@@ -21,7 +38,8 @@ export function AskPanel({
   from,
   note,
   page = false,
-  privacy = "Your question goes to Puku, an AI service.",
+  scroller,
+  top = 0,
   extra,
   onPassage,
   onLeave,
@@ -32,15 +50,17 @@ export function AskPanel({
   reading: string;
   /** Ones to tap. */
   questions: string[];
-  ask: (question: string, signal: AbortSignal) => Promise<Answer | Trouble>;
+  ask: (question: string, earlier: Turn[], signal: AbortSignal) => Promise<Answer | Trouble>;
   /** Heads the passages. */
   from: string;
   /** What the passages are, after "AI can get this wrong." */
   note: string;
   /** On a tab, not in a sheet. */
   page?: boolean;
-  /** Says who gets the question. */
-  privacy?: string;
+  /** The ScrollView it is in, to bring a new question to the top. */
+  scroller: RefObject<ScrollView | null>;
+  /** Room to leave above that question. */
+  top?: number;
   /** Goes at the end. */
   extra?: ReactNode;
   onPassage: (p: AnswerPassage) => void;
@@ -48,122 +68,43 @@ export function AskPanel({
   onLeave?: () => void;
 }) {
   const { palette } = useTheme();
-  const router = useRouter();
-  const [question, setQuestion] = useState<string | null>(null);
-  // Null while the answer is on its way.
-  const [reply, setReply] = useState<Answer | Trouble | null>(null);
+  const [talk, setTalk] = useState<Exchange[]>([]);
   const asking = useRef<AbortController | null>(null);
   useEffect(() => () => asking.current?.abort(), []);
+  const waiting = talk.at(-1)?.reply === null;
 
-  const send = async (q: string) => {
+  /** `before` is the conversation this question follows. */
+  const send = async (question: string, before: Exchange[]) => {
+    Keyboard.dismiss();
     asking.current?.abort();
     const mine = new AbortController();
     asking.current = mine;
-    setQuestion(q);
-    setReply(null);
-    const r = await ask(q, mine.signal);
-    if (!mine.signal.aborted) setReply(r);
+    setTalk([...before, { question, reply: null }]);
+    const earlier = before.map(({ question: q, reply }) => ({
+      question: q,
+      answer: reply && "answer" in reply ? reply.answer : "",
+    }));
+    const reply = await ask(question, earlier, mine.signal);
+    if (!mine.signal.aborted) setTalk([...before, { question, reply }]);
   };
   const leave = () => {
     asking.current?.abort();
-    setQuestion(null);
+    setTalk([]);
+    scroller.current?.scrollTo({ y: 0, animated: false });
   };
-  const line = { borderColor: page ? palette.divider : palette.sheetLine };
 
   return (
     <>
-      {question !== null ? (
-        <>
-          <Pressable
-            onPress={leave}
-            accessibilityRole="button"
-            accessibilityLabel="Questions"
-            style={styles.back}
-          >
-            <Ionicons name="arrow-back" size={20} color={palette.link} />
-            <Txt accent>Questions</Txt>
-          </Pressable>
-          <Txt size={24} leading={1.2} bold accessibilityRole="header">
-            {question}
-          </Txt>
-          {reply === null ? (
-            <View style={styles.waiting}>
-              <ActivityIndicator color={palette.accent} />
-              <Txt dim={0.8}>{reading}</Txt>
-            </View>
-          ) : "trouble" in reply ? (
-            <View accessibilityLiveRegion="polite">
-              <Txt size={19} leading={1.45} style={styles.answer}>
-                {reply.trouble}
-              </Txt>
-              <Txt size={16} leading={1.4} dim={0.8} style={styles.help}>
-                If you’re in danger or thinking of hurting yourself, call your local emergency
-                number or a crisis line now. findahelpline.com lists them by country.
-              </Txt>
-              {reply.retry ? (
-                <SolidButton label="Try again" onPress={() => void send(question)} />
-              ) : null}
-            </View>
-          ) : (
-            <View accessibilityLiveRegion="polite">
-              <Txt size={19} leading={1.45} selectable style={styles.answer}>
-                {reply.answer}
-              </Txt>
-              {reply.passages.length > 0 ? (
-                <Txt size={15} dim={0.75}>
-                  {from}
-                </Txt>
-              ) : null}
-              {reply.passages.map((p) => (
-                <Pressable
-                  key={p.find}
-                  onPress={() => onPassage(p)}
-                  accessibilityRole="button"
-                  style={[styles.row, line]}
-                >
-                  <View style={styles.fill}>
-                    <Txt leading={1.35}>{p.quote}</Txt>
-                    {p.source ? (
-                      <Txt size={15} accent style={styles.source}>
-                        {p.source}
-                      </Txt>
-                    ) : null}
-                  </View>
-                  <Ionicons name="chevron-forward" size={20} color={palette.link} />
-                </Pressable>
-              ))}
-              {reply.readNext ? (
-                <>
-                  <Txt size={15} dim={0.75}>
-                    Read next
-                  </Txt>
-                  <Pressable
-                    onPress={() => {
-                      onLeave?.();
-                      router.push(`/${reply.readNext}` as Href);
-                    }}
-                    accessibilityRole="link"
-                    style={[styles.row, line]}
-                  >
-                    <View style={styles.fill}>
-                      <Txt>{getTalkHeader("en", reply.readNext).title}</Txt>
-                      <Txt size={16} dim={0.75}>
-                        {getTalkHeader("en", reply.readNext).subtitle}
-                      </Txt>
-                    </View>
-                    <Ionicons name="chevron-forward" size={20} color={palette.link} />
-                  </Pressable>
-                </>
-              ) : null}
-              {/* Not under a reply without an answer: it may be telling someone to get help. */}
-              {reply.answered ? (
-                <Txt size={15} leading={1.35} dim={0.75} style={styles.note}>
-                  AI can get this wrong. {note}
-                </Txt>
-              ) : null}
-            </View>
-          )}
-        </>
+      {talk.length > 0 ? (
+        <Pressable
+          onPress={leave}
+          accessibilityRole="button"
+          accessibilityLabel="Questions"
+          style={styles.back}
+        >
+          <Ionicons name="arrow-back" size={20} color={palette.link} />
+          <Txt accent>Questions</Txt>
+        </Pressable>
       ) : (
         <>
           <Txt size={page ? 34 : 26} leading={1.2} bold accessibilityRole="header">
@@ -173,42 +114,191 @@ export function AskPanel({
             {lead}
           </Txt>
           {questions.map((q) => (
-            <Pressable
-              key={q}
-              onPress={() => void send(q)}
-              accessibilityRole="button"
-              accessibilityLabel={q}
-              style={[styles.row, line]}
-            >
-              <Txt size={19} style={styles.fill}>
-                {q}
-              </Txt>
-              <Ionicons name="chevron-forward" size={20} color={palette.link} />
-            </Pressable>
+            <Row key={q} page={page} label={q} onPress={() => void send(q, [])}>
+              <Txt size={19}>{q}</Txt>
+            </Row>
           ))}
         </>
       )}
-      <AskField onAsk={(q) => void send(q)} background={page ? palette.sheet : palette.bg} />
-      <Txt size={15} leading={1.35} dim={0.75} style={styles.privacy}>
-        {privacy}
-      </Txt>
+      {talk.map(({ question, reply }, i) => {
+        const last = i === talk.length - 1;
+        return (
+          <View
+            key={i}
+            // Comes when the question is sent, and again when its answer arrives.
+            onLayout={
+              last
+                ? (e) => {
+                    const y = i === 0 ? 0 : e.nativeEvent.layout.y - top;
+                    scroller.current?.scrollTo({ y, animated: true });
+                  }
+                : undefined
+            }
+            style={i > 0 && [styles.next, { borderColor: line(palette, page) }]}
+          >
+            <Txt size={24} leading={1.2} bold accessibilityRole="header">
+              {question}
+            </Txt>
+            {reply === null ? (
+              <View style={styles.waiting}>
+                <ActivityIndicator color={palette.accent} />
+                <Txt dim={0.8}>{reading}</Txt>
+              </View>
+            ) : (
+              <Reply
+                reply={reply}
+                from={from}
+                note={note}
+                page={page}
+                onRetry={last ? () => void send(question, talk.slice(0, i)) : undefined}
+                onPassage={onPassage}
+                onLeave={onLeave}
+              />
+            )}
+          </View>
+        );
+      })}
+      <AskField
+        placeholder={talk.length > 0 ? "Ask a follow-up" : "Ask your own question"}
+        waiting={waiting}
+        onAsk={(q) => void send(q, talk)}
+        background={page ? palette.sheet : palette.bg}
+      />
       {extra}
     </>
   );
 }
 
+const line = (palette: Palette, page: boolean) => (page ? palette.divider : palette.sheetLine);
+
+function Row({
+  page,
+  label,
+  link = false,
+  onPress,
+  children,
+}: {
+  page: boolean;
+  label?: string;
+  link?: boolean;
+  onPress: () => void;
+  children: ReactNode;
+}) {
+  const { palette } = useTheme();
+  return (
+    <Pressable
+      onPress={onPress}
+      accessibilityRole={link ? "link" : "button"}
+      accessibilityLabel={label}
+      style={[styles.row, { borderColor: line(palette, page) }]}
+    >
+      <View style={styles.fill}>{children}</View>
+      <Ionicons name="chevron-forward" size={20} color={palette.link} />
+    </Pressable>
+  );
+}
+
+function Reply({
+  reply,
+  from,
+  note,
+  page,
+  onRetry,
+  onPassage,
+  onLeave,
+}: {
+  reply: Answer | Trouble;
+  from: string;
+  note: string;
+  page: boolean;
+  onRetry?: () => void;
+  onPassage: (p: AnswerPassage) => void;
+  onLeave?: () => void;
+}) {
+  const router = useRouter();
+  if ("trouble" in reply) {
+    return (
+      <View accessibilityLiveRegion="polite">
+        <Txt size={19} leading={1.45} style={styles.answer}>
+          {reply.trouble}
+        </Txt>
+        <Txt size={16} leading={1.4} dim={0.8} style={styles.help}>
+          If you’re in danger or thinking of hurting yourself, call your local emergency number or a
+          crisis line now. findahelpline.com lists them by country.
+        </Txt>
+        {reply.retry && onRetry ? <SolidButton label="Try again" onPress={onRetry} /> : null}
+      </View>
+    );
+  }
+  const { readNext } = reply;
+  return (
+    <View accessibilityLiveRegion="polite">
+      <Txt size={19} leading={1.45} selectable style={styles.answer}>
+        {reply.answer}
+      </Txt>
+      {reply.passages.length > 0 ? (
+        <Txt size={15} dim={0.75}>
+          {from}
+        </Txt>
+      ) : null}
+      {reply.passages.map((p) => (
+        <Row key={p.find} page={page} onPress={() => onPassage(p)}>
+          <Txt leading={1.35}>{p.quote}</Txt>
+          {p.source ? (
+            <Txt size={15} accent style={styles.source}>
+              {p.source}
+            </Txt>
+          ) : null}
+        </Row>
+      ))}
+      {readNext ? (
+        <>
+          <Txt size={15} dim={0.75}>
+            Read next
+          </Txt>
+          <Row
+            page={page}
+            link
+            onPress={() => {
+              onLeave?.();
+              router.push(`/${readNext}` as Href);
+            }}
+          >
+            <Txt>{getTalkHeader("en", readNext).title}</Txt>
+            <Txt size={16} dim={0.75}>
+              {getTalkHeader("en", readNext).subtitle}
+            </Txt>
+          </Row>
+        </>
+      ) : null}
+      {/* Not under a reply without an answer: it may be telling someone to get help. */}
+      {reply.answered ? (
+        <Txt size={15} leading={1.35} dim={0.75} style={styles.note}>
+          AI can get this wrong. {note}
+        </Txt>
+      ) : null}
+    </View>
+  );
+}
+
 function AskField({
+  placeholder,
+  waiting,
   onAsk,
   background,
 }: {
+  placeholder: string;
+  /** For an answer. The next question can be typed, but not sent. */
+  waiting: boolean;
   onAsk: (question: string) => void;
   background: string;
 }) {
   const { palette } = useTheme();
   const [text, setText] = useState("");
+  const ready = !!text.trim() && !waiting;
   const send = (typed: string) => {
     const q = typed.trim();
-    if (!q) return;
+    if (!q || waiting) return;
     setText("");
     onAsk(q);
   };
@@ -219,7 +309,7 @@ function AskField({
         onChangeText={setText}
         // `text` can be a few letters behind fast typing.
         onSubmitEditing={(e) => send(e.nativeEvent.text)}
-        placeholder="Ask your own question"
+        placeholder={placeholder}
         placeholderTextColor={`${palette.ink}99`}
         returnKeyType="send"
         maxLength={300}
@@ -227,10 +317,10 @@ function AskField({
       />
       <Pressable
         onPress={() => send(text)}
-        disabled={!text.trim()}
+        disabled={!ready}
         accessibilityRole="button"
         accessibilityLabel="Send"
-        style={[styles.send, { opacity: text.trim() ? 1 : 0.5 }]}
+        style={[styles.send, { opacity: ready ? 1 : 0.5 }]}
       >
         <Ionicons name="arrow-up-circle" size={34} color={palette.link} />
       </Pressable>
@@ -266,5 +356,5 @@ const styles = StyleSheet.create({
   },
   input: { flex: 1, minHeight: 52, fontFamily: FONTS.serif, fontSize: 18 },
   send: { width: 52, height: 52, alignItems: "center", justifyContent: "center" },
-  privacy: { marginTop: 10, marginBottom: 6 },
+  next: { marginTop: 22, paddingTop: 18, borderTopWidth: StyleSheet.hairlineWidth },
 });

@@ -15,6 +15,7 @@ import {
   useState,
   type ComponentProps,
   type ReactNode,
+  type RefObject,
 } from "react";
 import {
   Animated,
@@ -77,8 +78,8 @@ export function Sheet({
   onClose: () => void;
   /** The sheet has finished going away. */
   onClosed?: () => void;
-  /** Let the whole sheet scroll when it is taller than the screen. */
-  scroll?: boolean;
+  /** Let the whole sheet scroll when it is taller than the screen. A ref can move it. */
+  scroll?: boolean | RefObject<ScrollView | null>;
   children: ReactNode;
 }) {
   const { palette } = useTheme();
@@ -139,6 +140,7 @@ export function Sheet({
           <View style={[styles.grabber, { backgroundColor: palette.sheetLine }]} />
           {scroll ? (
             <ScrollView
+              ref={scroll === true ? undefined : scroll}
               bounces={false}
               keyboardShouldPersistTaps="handled"
               showsVerticalScrollIndicator={false}

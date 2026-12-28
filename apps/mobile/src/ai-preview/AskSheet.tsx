@@ -1,4 +1,5 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
+import type { ScrollView } from "react-native";
 
 import { Sheet } from "@/components/Sheet";
 import type { TalkSlug } from "@/content/talk";
@@ -30,6 +31,7 @@ export function AskSheet({
   onPassage: (fragment: string) => void;
 }) {
   // A new key once it has closed, so it opens on the questions again.
+  const scroller = useRef<ScrollView>(null);
   const [visit, setVisit] = useState(0);
   return (
     <Sheet
@@ -37,7 +39,7 @@ export function AskSheet({
       label="Ask about this talk"
       onClose={onClose}
       onClosed={() => setVisit((n) => n + 1)}
-      scroll
+      scroll={scroller}
     >
       <AskPanel
         key={visit}
@@ -45,6 +47,7 @@ export function AskSheet({
         lead="AI answers from the text and shows you where."
         reading="Reading the talk…"
         questions={sampleAnswers(slug).map((a) => a.question)}
+        scroller={scroller}
         ask={(question) => sampleReply(slug, question)}
         from="From the talk"
         note="The passages are the talk's own words."

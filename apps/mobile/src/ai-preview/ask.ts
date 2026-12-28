@@ -2,7 +2,7 @@
  * Asks the `ask` function on Supabase, which finds passages in the suttas and has
  * Puku or Claude answer from them. The function and its replies: docs/architecture/ask.md.
  *
- * It gets the question and a random id for the daily limit. The id is only for this: it
+ * It gets the question, the conversation so far and a random id for the daily limit. The id is only for this: it
  * isn't the analytics id. The owner's sign-in goes too, with their pick of who answers.
  */
 
@@ -36,6 +36,9 @@ export type Answer = {
   /** When the talk has no answer: another talk that says more. */
   readNext?: TalkSlug;
 };
+
+/** What was asked before, and the answer: "" if none came. */
+export type Turn = { question: string; answer: string };
 
 /** No answer came. `retry` if asking again could work. */
 export type Trouble = { trouble: string; retry: boolean };
@@ -101,6 +104,7 @@ const FAILED: Trouble = { trouble: "Something went wrong, so there's no answer."
 /** Never throws. Stopping it with `signal` gives a Trouble nobody needs to see. */
 export async function askSuttas(
   question: string,
+  earlier: Turn[],
   signal: AbortSignal,
   /** Only for the owner: everyone else gets Puku. */
   engine?: Engine,
@@ -124,7 +128,7 @@ export async function askSuttas(
         "Content-Type": "application/json",
         ...(token && { Authorization: `Bearer ${token}` }),
       },
-      body: JSON.stringify({ question, reader: await readerId(), engine }),
+      body: JSON.stringify({ question, earlier, reader: await readerId(), engine }),
       signal: stop.signal,
     });
     const body = await res.json().catch(() => null);

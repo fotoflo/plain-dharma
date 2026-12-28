@@ -2,7 +2,7 @@
  * The daily reading's notification. The phone schedules it: no account, no
  * server, and nothing leaves the phone.
  *
- * Each day has its own text, so each is scheduled as its own notification. iOS
+ * Each day has its own talk, so each is scheduled as its own notification. iOS
  * keeps only the soonest 64 per app, so we set the next DAYS and top them up
  * whenever the app opens. Someone who never opens it stops hearing from it.
  */
@@ -14,7 +14,8 @@ import { useRouter } from "expo-router";
 import { useEffect, useSyncExternalStore } from "react";
 import { AppState, Platform } from "react-native";
 
-import { readingFor, readingStart } from "@/content/readings";
+import { readingCard, readingFor } from "@/content/readings";
+import { isTalkSlug } from "@/content/talk";
 import { useLocale, useZhConvert } from "@/i18n/LocaleContext";
 import { useStrings } from "@/i18n/strings";
 
@@ -105,7 +106,8 @@ async function schedule(time: ReminderTime | null, words: Wording, stale: () => 
       const date = atTime(time, new Date(now.getFullYear(), now.getMonth(), now.getDate() + i));
       if (date <= now) continue;
       if (stale()) return;
-      const reading = readingFor(words.locale, date);
+      const slug = readingFor(words.locale, date);
+      const { title, teaser } = readingCard(words.locale, slug);
       const [year, month, day] = [date.getFullYear(), date.getMonth() + 1, date.getDate()];
       // A day keeps its identifier, so setting it again replaces it.
       const identifier = `${ID_PREFIX}${year}-${month}-${day}`;
@@ -114,9 +116,9 @@ async function schedule(time: ReminderTime | null, words: Wording, stale: () => 
         identifier,
         content: {
           title: words.title,
-          body: words.toDisplay(readingStart(reading)),
+          body: words.toDisplay(`${title}\n${teaser}`),
           sound: true,
-          data: { reading: reading.id },
+          data: { reading: slug },
         },
         // On iOS, by the clock on the wall, so it stays at 8:00 after a flight.
         trigger:
@@ -159,7 +161,7 @@ Notifications.setNotificationHandler({
   }),
 });
 
-/** Keeps the schedule full, and opens the reading a tapped notification is for. */
+/** Keeps the schedule full, and opens the talk a tapped notification is for. */
 export function useReadingReminder() {
   const router = useRouter();
   const { locale } = useLocale();
@@ -185,6 +187,8 @@ export function useReadingReminder() {
     const id = tapped?.notification.request.content.data?.reading;
     if (typeof id !== "string") return;
     Notifications.clearLastNotificationResponse();
-    router.navigate({ pathname: "/reading/[id]", params: { id } });
-  }, [tapped, router]);
+    // Older notifications name a passage instead of a talk.
+    const slug = isTalkSlug(id) ? id : readingFor(locale, new Date());
+    router.navigate({ pathname: "/[slug]", params: { slug, daily: "1" } });
+  }, [tapped, router, locale]);
 }

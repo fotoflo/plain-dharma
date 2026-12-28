@@ -8,7 +8,7 @@ A reader asks a question, the search finds the passages that fit, and an AI mode
 | `supabase/migrations/20261228000000_sutta_search.sql` | Table `sutta_passages` and function `search_suttas` |
 | `supabase/functions/sutta-search/` | `{ question }` in, `{ passages }` out. No key, no cost per call |
 | `supabase/functions/sutta/` | `{ uid }` in, that sutta's whole text out, put together from its passages. Never an AI draft |
-| `supabase/functions/ask/` | `{ question, reader?, engine? }` in, an answer out. Needs an API key |
+| `supabase/functions/ask/` | `{ question, earlier?, reader?, engine? }` in, an answer out. Needs an API key |
 | `supabase/functions/_shared/answer.ts` | The prompt, the answer's shape, and the check on its quotes |
 | `supabase/functions/_shared/puku.ts` | Sends the question to Puku and reads its reply |
 | `supabase/functions/_shared/tokens.ts` | Records the tokens each answer used |
@@ -39,6 +39,17 @@ Reply: `{ answered, answer, passages: [{ uid, title, quote, talk, link, source }
 - We don't store or log questions. What Puku keeps is up to its Commercial Terms, not checked yet.
 
 `reader` is a random id the app makes once and keeps. Without it, everyone behind one internet address shares a limit.
+
+## Follow-up questions
+
+The app sends the conversation so far as `earlier: [{ question, answer }]`, with `""` where no answer came. Nothing is kept on the server, and older app versions don't send it.
+
+- **Search:** a follow-up is searched twice, once with the two questions before it and once alone in case the subject changed. The two lists take turns, up to the length of one.
+- **Prompt:** the last four turns go in, to understand the question only. The answer still has to rest on the passages.
+- **Danger:** the check in `help.ts` reads the reader's questions from up to 20 earlier turns.
+- **Limits:** every follow-up counts as a question. The prompt grows only by the earlier turns, usually 100 to 400 tokens on top of several thousand.
+
+`scripts/try-ask.ts --chat` tries a whole conversation.
 
 ## Limits and cost
 

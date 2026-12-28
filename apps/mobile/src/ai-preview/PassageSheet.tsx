@@ -1,5 +1,6 @@
 import { useRouter } from "expo-router";
 import { useRef, useState } from "react";
+import type { ScrollView } from "react-native";
 
 import { Sheet } from "@/components/Sheet";
 import { getTalkHeader, type TalkSlug } from "@/content/talk";
@@ -45,6 +46,7 @@ export function PassageSheet({
   const owner = useIsOwner();
   // A new key once it has closed, so it opens on the questions again.
   const [visit, setVisit] = useState(0);
+  const scroller = useRef<ScrollView>(null);
   const next = useRef<(() => void) | null>(null);
 
   const open = (p: AnswerPassage) => {
@@ -65,7 +67,7 @@ export function PassageSheet({
         next.current?.();
         next.current = null;
       }}
-      scroll
+      scroll={scroller}
     >
       <AskPanel
         key={visit}
@@ -73,14 +75,15 @@ export function PassageSheet({
         lead={`“${shorten(toDisplay(passage), 300)}”`}
         reading="Searching the suttas…"
         questions={QUESTIONS}
-        ask={(question, signal) =>
-          askSuttas(aboutPassage(question, passage, slug), signal, owner ? engine : undefined)
+        ask={(question, earlier, signal) =>
+          askSuttas(
+            aboutPassage(question, passage, slug),
+            earlier,
+            signal,
+            owner ? engine : undefined,
+          )
         }
-        privacy={
-          owner && engine === "claude"
-            ? "Your question and this passage go to Claude, an AI made by Anthropic, through your own Mac."
-            : "Your question and this passage go to Puku, an AI service."
-        }
+        scroller={scroller}
         from="From the suttas"
         note="The quotes are word for word from the translations."
         onPassage={open}

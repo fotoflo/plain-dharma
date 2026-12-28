@@ -1,7 +1,6 @@
-import { CANONICAL_LINKS } from "@plain-dharma/content/canonical-links";
 import { getSegments } from "@/content/canonical";
 import { QUOTE_SOURCES, sourceRef, sourceUrl, type QuoteFit } from "@/content/quote-sources";
-import type { Quote } from "@/content/quotes";
+import { getQuoteTalk, type Quote } from "@/content/quotes";
 
 const FIT_LABEL: Record<QuoteFit, string> = {
   translation: "Our plain-English translation of these lines.",
@@ -14,7 +13,7 @@ export function QuoteSource({ quote }: { quote: Quote }) {
   const source = QUOTE_SOURCES[quote.id];
   if (!source) return null;
   const { uid, pali, en } = getSegments(quote.sutta, source.from, source.to);
-  const ref = sourceRef(CANONICAL_LINKS[quote.sutta].paliReference, source);
+  const ref = sourceRef(getQuoteTalk(quote.sutta).reference, source);
 
   return (
     <section id="source" className="relative mt-12 scroll-mt-24">

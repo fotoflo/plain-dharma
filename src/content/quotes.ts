@@ -1,18 +1,28 @@
-import type { SuttaSlug } from "@plain-dharma/content";
+import { CANONICAL_LINKS } from "@plain-dharma/content/canonical-links";
+import { getMeta, type SuttaSlug } from "@plain-dharma/content";
+import {
+  getMoreSutta,
+  isMoreSuttaSlug,
+  moreSuttaPath,
+  type MoreSuttaSlug,
+} from "@plain-dharma/content/more";
 
 /**
  * Pull quotes for /quotes and their graphics. Every `text` is lifted word for
- * word from the English MDX in packages/content/en (scripts/check-quotes.ts
- * checks it), so a shared quote is always what the book says.
+ * word from the English MDX in packages/content/en or more/en
+ * (scripts/check-quotes.ts checks it), so a shared quote is always what the
+ * talk says.
  *
  * `id` is the URL: plaindharma.com/quotes/<id>, its square graphic at
  * /quotes/<id>/buddha-quote.png. Never rename an id once shared. Where a quote Short
  * says the same thing, `short` names it (src/content/shorts.json), so the
  * page can play the video.
  */
+export type QuoteTalkSlug = SuttaSlug | MoreSuttaSlug;
+
 export type Quote = {
   id: string;
-  sutta: SuttaSlug;
+  sutta: QuoteTalkSlug;
   text: string;
   /** What it's about, in the words people search with ("Buddha quotes on …"). */
   topics: string[];
@@ -195,7 +205,116 @@ export const QUOTES: Quote[] = [
     text: "Either way, they come out fine.",
     short: "either-way",
   },
+
+  // The More talks. Keep these after the six: a quote's photo is picked by its
+  // place in this list, so adding one higher up changes images already shared.
+
+  // Advice to Rāhula (MN 61)
+  {
+    id: "not-even-as-a-joke",
+    topics: ["honesty"],
+    sutta: "advice-to-rahula",
+    text: "I won't tell a lie, not even as a joke.",
+  },
+  {
+    id: "look-before",
+    topics: ["living well", "kindness"],
+    sutta: "advice-to-rahula",
+    text: "Before you do something, look at it: ‘Will this hurt me, or someone else, or both of us?’",
+  },
+
+  // Two Kinds of Thought (MN 19)
+  {
+    id: "mind-leans",
+    topics: ["thoughts", "mindfulness"],
+    sutta: "two-kinds-of-thought",
+    text: "Whatever you keep thinking about, that's the way your mind starts to lean.",
+  },
+  {
+    id: "away-from-peace",
+    topics: ["desire", "peace"],
+    sutta: "two-kinds-of-thought",
+    text: "Here's a thought of wanting. It hurts me, it hurts others, it hurts us both. It clouds my understanding, it brings trouble, and it leads away from peace.",
+  },
+  {
+    id: "dont-put-it-off",
+    topics: ["meditation"],
+    sutta: "two-kinds-of-thought",
+    text: "Meditate. Don't put it off, or you'll regret it later.",
+  },
+
+  // How to Stop Bad Thoughts (MN 20)
+  {
+    id: "something-good",
+    topics: ["thoughts", "peace"],
+    sutta: "stop-bad-thoughts",
+    text: "Turn your mind to something else, something good. Then the bad thoughts fade, and your mind settles and grows still.",
+  },
+  {
+    id: "what-you-want-to-think",
+    topics: ["thoughts", "freedom"],
+    sutta: "stop-bad-thoughts",
+    text: "You'll think what you want to think, and you won't think what you don't want to think.",
+  },
+
+  // What It Means to See Clearly (SN 12.15)
+  {
+    id: "trapped",
+    topics: ["letting go"],
+    sutta: "kaccana",
+    text: "Most people are trapped by what they grab hold of, cling to, and insist on. Someone who sees clearly doesn't get caught up in that.",
+  },
+  {
+    id: "in-the-middle",
+    topics: ["the middle way", "suffering"],
+    sutta: "kaccana",
+    text: "Buddhas don't go to either extreme. They show what's in the middle: suffering arises from causes, one leading to the next.",
+  },
 ];
+
+export type QuoteTalk = {
+  slug: QuoteTalkSlug;
+  title: string;
+  subtitle: string;
+  paliName: string;
+  /** Pāli Canon reference, e.g. "SN 56.11". */
+  reference: string;
+  /** Path of the talk's page. */
+  href: string;
+  /** The six have narration and an illustration; the More talks don't. */
+  core: boolean;
+};
+
+/** The talk a quote comes from, whichever set it belongs to. */
+export function getQuoteTalk(slug: QuoteTalkSlug): QuoteTalk {
+  if (isMoreSuttaSlug(slug)) {
+    const m = getMoreSutta(slug);
+    return {
+      slug,
+      title: m.title,
+      subtitle: m.subtitle,
+      paliName: m.paliName,
+      reference: m.reference,
+      href: moreSuttaPath(slug),
+      core: false,
+    };
+  }
+  const m = getMeta("en", slug);
+  return {
+    slug,
+    title: m.title,
+    subtitle: m.subtitle,
+    paliName: m.pali_name,
+    reference: CANONICAL_LINKS[slug].paliReference,
+    href: `/${slug}`,
+    core: true,
+  };
+}
+
+/** Every talk with at least one quote, in the order the quotes list them. */
+export function quoteTalks(): QuoteTalk[] {
+  return [...new Set(QUOTES.map((q) => q.sutta))].map(getQuoteTalk);
+}
 
 /** Every topic, with its quotes, most-quoted first. */
 export function quoteTopics(): { topic: string; slug: string; quotes: Quote[] }[] {

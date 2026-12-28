@@ -96,9 +96,9 @@ const en = {
     readAllOnOnePage: "Read all six on one page →",
   },
   read: {
-    metadataTitle: "Six Core Buddhist Suttas in Plain English",
+    metadataTitle: "Six Core Buddhist Sutras in Plain English",
     metadataDescription:
-      "The six core Buddhist suttas — the Buddha's foundational teachings — in plain modern English. Free to read, about an hour for all six.",
+      "The six core Buddhist sutras (suttas) — the Buddha's foundational teachings — in plain modern English. Free to read, about an hour for all six.",
     kicker: "All six teachings",
     h1: "The Buddha's foundational teachings",
     subtitle:

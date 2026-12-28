@@ -197,3 +197,11 @@ From the 90-day Search Console report (21 clicks, 843 impressions, avg position 
 - **Search titles.** Sutta pages use a separate `SEO` map in `src/app/[slug]/page.tsx` (traditional names), so on-page titles in `SUTTA_DISPLAY` and the app are unchanged. `/source`, `/download` and `/glossary` metadata were rewritten to match real queries.
 - **Indexing notes.** `/zh/*` pages show "Discovered, not indexed" (young site, not a bug); `/compare` is intentionally `noindex`.
 
+## 9. Search words (Dec 2026)
+
+From Google Keyword Planner (US, 151 phrases) and three months of Search Console (33 clicks, about 1,490 impressions, average position 36.6):
+
+- **"Sutta" and "sutra" are both searched.** The talk names are searched as "sutta" (metta sutta, satipatthana sutta); the whole collection is searched as "buddhist sutras". On-page text keeps "Sutra" (house style). Search titles and the "Also called" line in `src/content/search-notes.ts` carry the other spelling.
+- **Search notes are website only.** `SEARCH_NOTES` holds `alsoCalled` and `meaning` per talk, shown by `SuttaView` in English. They are not part of the talk, so the book, audiobook and app don't have them.
+- **Quotes can come from the More talks.** `getQuoteTalk()` in `src/content/quotes.ts` gives the title, reference and link for either kind of talk. Add new quotes at the end of `QUOTES`, because the photo is picked by index.
+- **App Store listing.** Apple indexes the name, subtitle and keywords, and says not to repeat words between them. The keyword line is 96 of 100 characters, so adding a word usually means dropping one. Name, subtitle and description change only with a new version. The 2.0.0 text is saved in App Store Connect, not submitted: it describes Ask, a daily reading and over 4,000 suttas, so it waits until readers have all three, and it needs a 2.0.0 build (`version` in `app.json` is still 1.1.0).

@@ -165,7 +165,7 @@ const META: Record<MoreSuttaSlug, MoreSuttaMeta> = {
     teaser: "Before, while, and after: look at what you do.",
     paliName: "Ambalaṭṭhikarāhulovāda Sutta",
     reference: "MN 61",
-    seoTitle: "Ambalaṭṭhikarāhulovāda Sutta (MN 61) in Plain English",
+    seoTitle: "The Buddha's Advice to His Son Rahula (MN 61)",
     seoDescription:
       "The Buddha's advice to his son Rāhula (MN 61) in plain modern English, with the original Pāli: on lying, and looking at what you do. Free to read and share.",
     updated: "2026-12-26",
@@ -223,9 +223,9 @@ const META: Record<MoreSuttaSlug, MoreSuttaMeta> = {
     teaser: "Swap it, question it, ignore it, ease off, or grit your teeth.",
     paliName: "Vitakkasaṇṭhāna Sutta",
     reference: "MN 20",
-    seoTitle: "Vitakkasaṇṭhāna Sutta (MN 20) in Plain English",
+    seoTitle: "How to Stop Bad Thoughts: The Buddha's Five Ways (MN 20)",
     seoDescription:
-      "The Vitakkasaṇṭhāna Sutta (MN 20) in plain modern English, with the original Pāli: the Buddha's five ways to stop bad thoughts. Free to read and share.",
+      "The Buddha's five ways to stop bad thoughts, in plain modern English, with the original Pāli. This is the Vitakkasaṇṭhāna Sutta (MN 20). Free to read and share.",
     updated: "2026-12-27",
     links: [
       { label: "SuttaCentral", url: "https://suttacentral.net/mn20" },

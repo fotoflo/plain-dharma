@@ -1,7 +1,7 @@
 /**
  * Where each /quotes entry comes from in the Pāli, by SuttaCentral segment.
- * The segments are in packages/content/canonical/<sutta>.json, so the quote
- * page can show the original lines. scripts/check-quotes.ts checks that every
+ * The segments are in packages/content/canonical/<sutta>.json (more/pali/ for
+ * the More talks), so the quote page can show the original lines. scripts/check-quotes.ts checks that every
  * quote has a source and that its segments exist.
  *
  * `fit` says how close the English is, and the page tells the reader:
@@ -95,6 +95,38 @@ export const QUOTE_SOURCES: Record<string, QuoteSource> = {
     to: "46.1",
     fit: "summary", card: "cattāro assāsā adhigatā honti",
     note: "This sums up the four reassurances the Buddha gives here. No single line in the Pāli says it.",
+  },
+  // Advice to Rāhula (MN 61)
+  "not-even-as-a-joke": { from: "7.10", to: "7.10", fit: "translation", card: "hassāpi na musā bhaṇissāmī" },
+  "look-before": {
+    from: "9.1",
+    to: "9.2",
+    fit: "translation", card: "attabyābādhāyapi saṁvatteyya, parabyābādhāyapi saṁvatteyya, ubhayabyābādhāyapi saṁvatteyya",
+    note: "These lines are about what you do with your body. The Buddha then says the same of words and thoughts.",
+  },
+  // Two Kinds of Thought (MN 19)
+  "mind-leans": { from: "6.1", to: "6.1", fit: "translation", card: "tathā tathā nati hoti cetaso" },
+  "away-from-peace": { from: "3.3", to: "3.4", fit: "translation", card: "paññānirodhiko vighātapakkhiko anibbānasaṁvattaniko" },
+  "dont-put-it-off": { from: "27.2", to: "27.2", fit: "translation", card: "jhāyatha, bhikkhave, mā pamādattha; mā pacchā vippaṭisārino ahuvattha." },
+  // How to Stop Bad Thoughts (MN 20)
+  "something-good": {
+    from: "3.1",
+    to: "3.3",
+    fit: "translation", card: "aññaṁ nimittaṁ manasi kātabbaṁ kusalūpasaṁhitaṁ",
+    note: "This is the first of five ways the talk gives.",
+  },
+  "what-you-want-to-think": { from: "8.12", to: "8.12", fit: "translation" },
+  // What It Means to See Clearly (SN 12.15)
+  trapped: {
+    from: "2.4",
+    to: "2.5",
+    fit: "translation", card: "Upayupādānābhinivesavinibandho khvāyaṁ, kaccāna, loko yebhuyyena.",
+  },
+  "in-the-middle": {
+    from: "3.3",
+    to: "3.6",
+    fit: "paraphrase", card: "ubho ante anupagamma majjhena tathāgato dhammaṁ deseti",
+    note: "The Pāli says “the Tathāgata”, the Buddha's name for himself, and then lists the causes one by one. “Suffering arises from causes, one leading to the next” sums up that list.",
   },
 };
 

@@ -6,6 +6,7 @@ import {
   loadMoreSutta,
   type MoreSuttaSlug,
 } from "@/content/more";
+import { QuotesFromTalk } from "@/components/QuotesFromTalk";
 import { ReadingControls } from "@/components/ReadingControls";
 import { Wash } from "@/components/Wash";
 
@@ -46,6 +47,8 @@ export async function MoreSuttaView({ slug }: { slug: MoreSuttaSlug }) {
         <article className="prose-dharma">
           <Content />
         </article>
+
+        <QuotesFromTalk slug={slug} />
 
         <details className="mt-16 border-t border-divider pt-8">
           <summary className="cursor-pointer font-serif text-2xl text-ink hover:text-accent">

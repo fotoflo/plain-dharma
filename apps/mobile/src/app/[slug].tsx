@@ -2,7 +2,8 @@ import { isSuttaSlug } from "@plain-dharma/content";
 import { isMoreSuttaSlug } from "@plain-dharma/content/more";
 import { findSourceRow, hasSourceView, type SourceRow } from "@plain-dharma/content/source";
 import { Ionicons } from "@expo/vector-icons";
-import { Link, useLocalSearchParams } from "expo-router";
+import { NARRATABLE } from "@plain-dharma/content/narration";
+import { Link, useLocalSearchParams, useNavigation, useRouter } from "expo-router";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   Dimensions,
@@ -11,6 +12,8 @@ import {
   Text,
   View,
   type LayoutChangeEvent,
+  type NativeScrollEvent,
+  type NativeSyntheticEvent,
 } from "react-native";
 // gesture-handler's ScrollView coordinates with nested Gesture.Pan recognizers
 // (the plain RN ScrollView swallows the long-press-to-select drag). Same
@@ -18,15 +21,29 @@ import {
 import { ScrollView } from "react-native-gesture-handler";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
+import { AskSheet, findPassage, type Passage } from "@/ai-preview/AskSheet";
+import { AI_PREVIEW } from "@/ai-preview/flag";
+import { hasSampleAnswers } from "@/ai-preview/sampleAnswers";
 import { useAudio } from "@/audio/AudioProvider";
-import { BackLink } from "@/components/BackLink";
+import { talkMinutes } from "@/audio/manifest";
 import { DecorativeBackground } from "@/components/DecorativeBackground";
-import { FloatingControls } from "@/components/FloatingControls";
 import { MoreSuttaFooter } from "@/components/MoreSuttaFooter";
+import { PlayerBar } from "@/components/player/PlayerBar";
+import { shareLink, usePlayer } from "@/components/player/PlayerSheet";
+import { HEADER_HEIGHT, ScreenHeader } from "@/components/ScreenHeader";
+import { useSheet } from "@/components/Sheet";
+import { SuttaEnd } from "@/components/SuttaEnd";
 import { SourcePeek } from "@/components/SourcePeek";
+import { TalkMenu } from "@/components/TalkMenu";
+import { Txt } from "@/components/Txt";
 import { getSuttaMarkdown, splitSections, type ContentSection } from "@/content/markdown";
-import { getTalkHeader, isTalkSlug } from "@/content/talk";
+import { getTalkHeader, isTalkSlug, talkWebPath } from "@/content/talk";
+import { topicsOf } from "@/content/topics";
 import { EnglishOnly, useLocale, useZhConvert } from "@/i18n/LocaleContext";
+import { useStrings } from "@/i18n/strings";
+import { savePlace } from "@/lib/place";
+import { SITE_ORIGIN } from "@/lib/site";
+import { useReadCounter } from "@/lib/useReadCounter";
 import { GlobalNotesPanel } from "@/marginalia/GlobalNotesPanel";
 import { MarginNotesPanel } from "@/marginalia/MarginNotesPanel";
 import { NoteComposer } from "@/marginalia/NoteComposer";
@@ -51,6 +68,10 @@ import { CONTRAST_BG, FONTS } from "@/theme/tokens";
 
 const PAGE_PADDING = 24;
 
+/** Where to scroll to for a passage, given its section's place on the page. */
+const passageTop = (y: number, height: number, p: Passage) =>
+  Math.max(0, y + height * p.fraction - 80);
+
 export default function SuttaScreen() {
   const { slug } = useLocalSearchParams<{ slug: string }>();
   if (slug && isMoreSuttaSlug(slug)) {
@@ -68,12 +89,33 @@ function Reader() {
   const { contrast } = useReadingPrefs();
   const insets = useSafeAreaInsets();
   const { locale } = useLocale();
-  const { slug } = useLocalSearchParams<{ slug: string }>();
-  const { sections: audioSections, index } = useAudio();
+  // `at` is the section to open on, from Home's "Carry on". `find` is a run of
+  // the talk's words to open on, from the Ask tab.
+  const { slug, at, find } = useLocalSearchParams<{ slug: string; at?: string; find?: string }>();
+  const router = useRouter();
+  const navigation = useNavigation();
+  // Home lists all the talks. From anywhere else, back is just "Back".
+  const [fromHome] = useState(() => {
+    const stack = navigation.getState();
+    const before = stack?.routes[stack.index - 1];
+    return !before || (before.name === "(tabs)" && !before.state?.index);
+  });
+  const s = useStrings().app;
+  const { current, play, playFrom } = useAudio();
+  const { openPlayer } = usePlayer();
+  const menu = useSheet<"menu">();
 
   const scrollRef = useRef<ScrollView>(null);
   const positions = useRef<Record<string, number>>({});
+  const heights = useRef<Record<string, number>>({});
   const didMount = useRef(false);
+  const openAt = useRef(at);
+  // Whether the reader, and not the app, last moved the page.
+  const byHand = useRef(false);
+
+  // AI preview only: the ask sheet, and the passage an answer pointed to.
+  const [asking, setAsking] = useState(false);
+  const [picked, setPicked] = useState<Passage | null>(null);
 
   // Global "all notes" list (every mark across all suttas), reachable from the
   // per-talk panel's footer — the reader is the home for the reader's own
@@ -92,14 +134,32 @@ function Reader() {
   const coreSlug = slug && isSuttaSlug(slug) ? slug : undefined;
   const mn = useSuttaMarginalia(safeSlug, locale);
 
-  // Active audio section, with the combined "slug--section" prefix stripped.
-  // Section ids repeat between talks ("opening"), so a talk without audio must
-  // not follow whatever else is playing.
-  const activeId = coreSlug ? audioSections[index]?.id?.split("--").pop() : undefined;
+  // The section the narration is on. Section ids repeat between talks
+  // ("opening"), so only follow the audio while it is on this talk.
+  const activeId = current && current.slug === coreSlug ? current.sectionId : undefined;
 
-  const recordPos = useCallback((id: string) => (e: LayoutChangeEvent) => {
-    positions.current[id] = e.nativeEvent.layout.y;
-  }, []);
+  // Remember the section at the top of the page, for "Carry on".
+  const rememberPlace = useCallback(
+    (e: NativeSyntheticEvent<NativeScrollEvent>) => {
+      if (!safeSlug) return;
+      const y = e.nativeEvent.contentOffset.y + 80;
+      let top = "opening";
+      let best = -1;
+      for (const [id, pos] of Object.entries(positions.current)) {
+        if (pos <= y && pos > best) {
+          best = pos;
+          top = id;
+        }
+      }
+      savePlace(safeSlug, top);
+    },
+    [safeSlug],
+  );
+  useEffect(() => {
+    if (safeSlug) savePlace(safeSlug, openAt.current ?? "opening");
+  }, [safeSlug]);
+
+  const toolbarVisibleRef = useRef(false);
 
   // Follow the audio: scroll to the section it just moved to. Skip the first
   // run so we don't yank the page on load.
@@ -108,16 +168,18 @@ function Reader() {
       didMount.current = true;
       return;
     }
-    if (!activeId) return;
+    // Moving the page would drop a selection the reader is making.
+    if (!activeId || toolbarVisibleRef.current) return;
     const y = positions.current[activeId];
     if (y != null) {
-      scrollRef.current?.scrollTo({ y: Math.max(0, y - 16), animated: true });
+      byHand.current = false;
+      scrollRef.current?.scrollTo({ y: Math.max(0, y - 2), animated: true });
     }
   }, [activeId]);
 
   const scrollToAnchor = useCallback((anchor: string) => {
     const y = positions.current[anchor];
-    if (y != null) scrollRef.current?.scrollTo({ y: Math.max(0, y - 16), animated: true });
+    if (y != null) scrollRef.current?.scrollTo({ y: Math.max(0, y - 2), animated: true });
   }, []);
 
   // Section list + selection callbacks are memoized/stable so opening the
@@ -145,6 +207,40 @@ function Reader() {
         : [],
     [safeSlug, locale, toDisplay],
   );
+
+  const found = useMemo(
+    () => (AI_PREVIEW && find ? findPassage(contentSections, find) : null),
+    [find, contentSections],
+  );
+  const passage = picked ?? found;
+
+  const recordPos = useCallback(
+    (id: string) => (e: LayoutChangeEvent) => {
+      const { y, height } = e.nativeEvent.layout;
+      positions.current[id] = y;
+      heights.current[id] = height;
+      // Text above can still grow as it is measured, so land again if it moves.
+      if (byHand.current) return;
+      if (id === found?.sectionId) {
+        scrollRef.current?.scrollTo({ y: passageTop(y, height, found), animated: false });
+      } else if (id === openAt.current && id !== "opening") {
+        scrollRef.current?.scrollTo({ y: Math.max(0, y - 2), animated: false });
+      }
+    },
+    [found],
+  );
+
+  const startAt = Math.max(0, contentSections.findIndex((sec) => sec.id === at));
+  const reading = useReadCounter({
+    id: safeSlug,
+    locale,
+    characters: contentSections.slice(startAt).reduce((n, sec) => n + sec.markdown.length, 0),
+    resumed: at != null || find != null,
+  });
+  const onStop = (e: NativeSyntheticEvent<NativeScrollEvent>) => {
+    rememberPlace(e);
+    if (byHand.current) reading.onStop(e);
+  };
 
   // The title block (kicker + title + subtitle) is selectable too, as a
   // synthetic section anchored to TITLE_SECTION_ID so its highlights round-trip
@@ -183,7 +279,6 @@ function Reader() {
   // guard on SelectableSection needs that), so the live toolbar state is read
   // through a ref: a tap-away that dismisses an active selection must not ALSO
   // pop the peek sheet.
-  const toolbarVisibleRef = useRef(false);
   useEffect(() => {
     toolbarVisibleRef.current = mn.toolbarVisible;
   }, [mn.toolbarVisible]);
@@ -204,13 +299,29 @@ function Reader() {
       <View style={[styles.center, { backgroundColor: palette.bg }]}>
         <Text style={{ color: palette.ink, fontFamily: FONTS.serif }}>Not found.</Text>
         <Link href="/" style={{ color: palette.link, marginTop: 12 }}>
-          ← Home
+          ← {s.allTalks}
         </Link>
       </View>
     );
   }
 
   const meta = getTalkHeader(locale, slug);
+  const minutes = coreSlug ? talkMinutes(locale, coreSlug) : null;
+
+  // Carries on if this talk is the one loaded. Otherwise the six start here.
+  const listen = (talk: NonNullable<typeof coreSlug>) => {
+    if (current?.slug === talk && current.locale === locale) play();
+    else void playFrom(locale, talk, at);
+    openPlayer();
+  };
+
+  const showPassage = (p: Passage) => {
+    setAsking(false);
+    setPicked(p);
+    const { [p.sectionId]: y = 0 } = positions.current;
+    const { [p.sectionId]: height = 0 } = heights.current;
+    scrollRef.current?.scrollTo({ y: passageTop(y, height, p), animated: true });
+  };
 
   // Toolbar geometry (web parity): the toolbar is a screen-absolute overlay
   // anchored to the selection's window-coordinate rect — centred over the
@@ -226,7 +337,7 @@ function Reader() {
           screen.width - TOOLBAR_WIDTH - 8,
         );
         const above = r.y - TOOLBAR_HEIGHT - 8;
-        const top = above < insets.top + 8 ? r.y + r.height + 8 : above;
+        const top = above < insets.top + HEADER_HEIGHT + 8 ? r.y + r.height + 8 : above;
         return { left, top };
       })()
     : null;
@@ -234,28 +345,28 @@ function Reader() {
   return (
     <View style={{ flex: 1, backgroundColor: screenBg }}>
       <DecorativeBackground />
+      <ScreenHeader back={fromHome ? s.allTalks : s.back} onMenu={() => menu.open("menu")} />
       <ScrollView
         ref={scrollRef}
         style={{ backgroundColor: "transparent" }}
+        onScrollBeginDrag={() => {
+          openAt.current = undefined;
+          byHand.current = true;
+        }}
+        onScrollEndDrag={onStop}
+        onMomentumScrollEnd={onStop}
+        onLayout={reading.onViewLayout}
         contentContainerStyle={{
-          paddingTop: insets.top + 24,
-          paddingBottom: insets.bottom + 96,
+          paddingTop: 22,
+          paddingBottom: insets.bottom + 48,
           paddingHorizontal: PAGE_PADDING,
         }}
       >
-        {coreSlug ? (
-          <Link href="/" style={[styles.back, { color: palette.link, fontFamily: FONTS.serif }]}>
-            ← All talks
-          </Link>
-        ) : (
-          <BackLink label="← More suttas" to="/more-suttas" />
-        )}
-
-        <View onLayout={recordPos(TITLE_SECTION_ID)} style={{ marginBottom: 8 }}>
+        <View onLayout={recordPos(TITLE_SECTION_ID)}>
           <SelectableTitle
-            kicker={meta.kicker}
-            title={meta.title}
-            subtitle={meta.subtitle}
+            kicker={meta.kicker && toDisplay(meta.kicker)}
+            title={toDisplay(meta.title)}
+            subtitle={toDisplay(meta.subtitle)}
             highlights={titleSection ? mn.inlineHighlightsFor(titleSection) : []}
             onPressHighlight={handlePressHighlight}
             onSelect={handleSelect}
@@ -263,8 +374,26 @@ function Reader() {
           />
         </View>
 
+        {coreSlug && minutes ? (
+          <Pressable
+            onPress={() => listen(coreSlug)}
+            accessibilityRole="button"
+            accessibilityLabel={s.listenMinutes.replace("{n}", String(minutes))}
+            style={styles.listen}
+          >
+            <Ionicons name="play" size={18} color={palette.link} />
+            <Txt accent>{s.listenMinutes.replace("{n}", String(minutes))}</Txt>
+          </Pressable>
+        ) : (
+          <View style={styles.gap} />
+        )}
+
         {contentSections.map((sec) => {
-          const inline = mn.inlineHighlightsFor(sec);
+          const marks = mn.inlineHighlightsFor(sec);
+          const inline =
+            passage?.sectionId === sec.id
+              ? [...marks, { markId: "ask", quote: passage.quote, color: "amber" }]
+              : marks;
           const marked = mn.markedAnchors.has(sec.id);
           // Inline shading is the primary affordance (web parity). The accent
           // rail is only a fallback for a marked section whose quote couldn't be
@@ -292,10 +421,13 @@ function Reader() {
                 onSelect={handleSelect}
                 onSelectionCleared={closeSelection}
                 onPressParagraph={canPeek ? handlePressParagraph : undefined}
+                reading={sec.id === activeId}
               />
             </View>
           );
         })}
+
+        <SuttaEnd id={slug} topics={topicsOf(slug)} onLayout={reading.onEndLayout} />
 
         {isMoreSuttaSlug(slug) ? <MoreSuttaFooter slug={slug} /> : null}
       </ScrollView>
@@ -313,22 +445,44 @@ function Reader() {
         />
       )}
 
-      {/* "My notes" floating button — count badge, opens the per-sutta list. */}
-      <Pressable
-        onPress={() => mn.setPanelOpen(true)}
-        accessibilityLabel="Margin notes"
-        style={[
-          styles.notesFab,
-          { borderColor: palette.accent, backgroundColor: palette.bg, bottom: insets.bottom + 20 },
-        ]}
-      >
-        <Ionicons name="bookmark-outline" size={18} color={palette.accent} />
-        {mn.marksForSlug.length > 0 ? (
-          <Text style={{ color: palette.accent, fontFamily: FONTS.serif, fontSize: 14 }}>
-            {mn.marksForSlug.length}
-          </Text>
-        ) : null}
-      </Pressable>
+      <PlayerBar bottomInset={insets.bottom} />
+
+      <TalkMenu
+        visible={menu.visible}
+        onClose={menu.close}
+        onClosed={menu.onClosed}
+        onListen={coreSlug ? () => menu.closeThen(() => listen(coreSlug)) : undefined}
+        onAsk={
+          AI_PREVIEW && locale === "en" && hasSampleAnswers(slug)
+            ? () => menu.closeThen(() => setAsking(true))
+            : undefined
+        }
+        onShare={() =>
+          menu.closeThen(() => void shareLink(meta.title, `${SITE_ORIGIN}${talkWebPath(slug)}`))
+        }
+        onNotes={() => menu.closeThen(() => mn.setPanelOpen(true))}
+        notes={mn.marksForSlug.length}
+        onNarrate={
+          coreSlug && NARRATABLE.includes(coreSlug)
+            ? () =>
+                menu.closeThen(() =>
+                  router.push({ pathname: "/narrate/[slug]", params: { slug: coreSlug } }),
+                )
+            : undefined
+        }
+      />
+
+      {AI_PREVIEW ? (
+        <AskSheet
+          visible={asking}
+          slug={slug}
+          onClose={() => setAsking(false)}
+          onPassage={(fragment) => {
+            const p = findPassage(contentSections, fragment);
+            if (p) showPassage(p);
+          }}
+        />
+      ) : null}
 
       <MarginNotesPanel
         visible={mn.panelOpen}
@@ -382,30 +536,12 @@ function Reader() {
       <Toast message={mn.toast} />
 
       {coreSlug ? <SourcePeek row={peek} slug={coreSlug} onClose={() => setPeek(null)} /> : null}
-
-      <FloatingControls locale={locale} slug={coreSlug} />
     </View>
   );
 }
 
 const styles = StyleSheet.create({
   center: { flex: 1, alignItems: "center", justifyContent: "center", padding: 24 },
-  back: { fontSize: 16, marginBottom: 20 },
-  notesFab: {
-    position: "absolute",
-    left: 20,
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 5,
-    height: 38,
-    paddingHorizontal: 12,
-    borderRadius: 999,
-    borderWidth: 1,
-    zIndex: 20,
-    shadowColor: "#000",
-    shadowOpacity: 0.12,
-    shadowRadius: 5,
-    shadowOffset: { width: 0, height: 2 },
-    elevation: 3,
-  },
+  listen: { flexDirection: "row", alignItems: "center", gap: 10, minHeight: 48, marginBottom: 8 },
+  gap: { height: 16 },
 });

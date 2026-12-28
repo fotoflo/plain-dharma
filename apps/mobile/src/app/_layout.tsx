@@ -10,9 +10,9 @@ import { StatusBar } from "expo-status-bar";
 import { useEffect } from "react";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 
-import { AudioPanelProvider } from "@/audio/AudioPanelContext";
 import { AudioProvider } from "@/audio/AudioProvider";
 import { DownloadsProvider } from "@/audio/DownloadsProvider";
+import { PlayerProvider } from "@/components/player/PlayerSheet";
 import { LocaleProvider } from "@/i18n/LocaleContext";
 import { useScreenTracking } from "@/lib/useScreenTracking";
 import { AuthProvider } from "@/marginalia/AuthContext";
@@ -66,11 +66,11 @@ export default function RootLayout() {
           <AuthProvider>
             <DownloadsProvider>
               <AudioProvider>
-                <AudioPanelProvider>
-                  <LocaleProvider>
+                <LocaleProvider>
+                  <PlayerProvider>
                     <Navigator />
-                  </LocaleProvider>
-                </AudioPanelProvider>
+                  </PlayerProvider>
+                </LocaleProvider>
               </AudioProvider>
             </DownloadsProvider>
           </AuthProvider>

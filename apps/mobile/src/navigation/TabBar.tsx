@@ -21,6 +21,8 @@ import {
 } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
+import { useAudio } from "@/audio/AudioProvider";
+import { PlayerBar } from "@/components/player/PlayerBar";
 import { useReadingPrefs } from "@/theme/ReadingPrefsContext";
 import { useTheme } from "@/theme/ThemeContext";
 import { CONTRAST_BG, FONTS } from "@/theme/tokens";
@@ -29,7 +31,8 @@ import { CONTRAST_BG, FONTS } from "@/theme/tokens";
 //   1. Tint the bar to match the Read screen's *contrast* background (the
 //      reading-controls "contrast" override changes the page bg, and the bar
 //      should follow it — but only on Read, so Home/More stay on the theme bg).
-//   2. Slide the bar away on scroll-down and back on scroll-up.
+//   2. Slide the bar away on scroll-down and back on scroll-up. It stays put
+//      while the player bar is sitting on top of it.
 // It's absolutely positioned, so scenes pad their bottom by `useTabBarInset()`.
 
 type TabBarCtx = {
@@ -53,8 +56,11 @@ export function TabBarVisibilityProvider({ children }: { children: ReactNode }) 
   const hidden = useRef(false);
   const primed = useRef(false);
 
+  const docked = useAudio().current != null;
+
   const animate = useCallback(
-    (toHidden: boolean) => {
+    (wantHidden: boolean) => {
+      const toHidden = wantHidden && !docked;
       if (hidden.current === toHidden) return;
       hidden.current = toHidden;
       Animated.timing(translateY, {
@@ -63,8 +69,12 @@ export function TabBarVisibilityProvider({ children }: { children: ReactNode }) 
         useNativeDriver: true,
       }).start();
     },
-    [translateY],
+    [translateY, docked],
   );
+
+  useEffect(() => {
+    if (docked) animate(false);
+  }, [docked, animate]);
 
   const onScroll = useCallback(
     (e: NativeSyntheticEvent<NativeScrollEvent>) => {
@@ -126,19 +136,6 @@ export function useTabBarInset(): number {
   return height > 0 ? height : insets.bottom + 56;
 }
 
-/**
- * How much the tab bar overlaps content *above* the safe-area inset — i.e. the
- * extra a bottom-anchored floating control must clear to sit above the bar.
- * Returns 0 when there's no tab bar in the tree (safe outside the provider), so
- * floating controls can use it unconditionally.
- */
-export function useTabBarOverlap(): number {
-  const ctx = useContext(Ctx);
-  const insets = useSafeAreaInsets();
-  if (!ctx || ctx.height <= 0) return 0;
-  return Math.max(0, ctx.height - insets.bottom);
-}
-
 // Derive the exact props expo-router hands the `tabBar` render prop straight
 // from the public `Tabs` type, so we stay in sync with React Navigation's
 // generics without importing its internal build path.
@@ -166,6 +163,7 @@ export function AnimatedTabBar({ state, descriptors, navigation }: TabBarProps) 
       onLayout={(e) => setHeight(e.nativeEvent.layout.height)}
       style={[styles.wrap, { transform: [{ translateY }] }]}
     >
+      <PlayerBar />
       <View
         style={[
           styles.row,

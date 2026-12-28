@@ -1,35 +1,49 @@
-import { getSuttasInOrder } from "@plain-dharma/content";
+import { Ionicons } from "@expo/vector-icons";
+import { SUTTAS } from "@plain-dharma/content";
 import { assetUrl } from "@plain-dharma/content/assets";
+import {
+  MORE_SUTTA_GROUPS,
+  PATH_STEPS,
+  type MoreSuttaSlug,
+} from "@plain-dharma/content/more";
 import { Image } from "expo-image";
-import { Link, useRouter } from "expo-router";
-import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
+import { Link, type Href } from "expo-router";
+import { Pressable, ScrollView, StyleSheet, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { useAudio } from "@/audio/AudioProvider";
 import { DecorativeBackground } from "@/components/DecorativeBackground";
-import { NewsletterSignup } from "@/components/NewsletterSignup";
-import { SuttaIllustration } from "@/components/SuttaIllustration";
+import { usePlayer } from "@/components/player/PlayerSheet";
+import { SolidButton } from "@/components/Sheet";
+import { LinkRow, SuttaRow } from "@/components/SuttaRow";
+import { TopicChips } from "@/components/TopicChips";
+import { Txt } from "@/components/Txt";
+import { sectionTitle } from "@/content/markdown";
+import { getTalkHeader } from "@/content/talk";
+import { CATEGORIES } from "@/content/topics";
 import { useLocale, useZhConvert } from "@/i18n/LocaleContext";
 import { useStrings } from "@/i18n/strings";
+import { usePlace, type Place } from "@/lib/place";
 import { useTabBarInset, useTabBarScroll } from "@/navigation/TabBar";
 import { useTheme } from "@/theme/ThemeContext";
-import { FONTS } from "@/theme/tokens";
 
-// Faithful port of the web HomeView (hero → newsletter → six-teachings list).
-// Deferred for v1: the decorative Wash glow + NightSky star field, and the
-// editorial two-row staggered illustration composition (simplified to one row).
+/** Our other suttas, in path order, each under the name of its step or group. */
+const MORE: { slug: MoreSuttaSlug; label: string }[] = [
+  ...PATH_STEPS.flatMap((step) => step.suttas.map((slug) => ({ slug, label: step.name }))),
+  ...MORE_SUTTA_GROUPS.flatMap((g) => g.suttas.map((slug) => ({ slug, label: g.title }))),
+];
+
 export default function HomeScreen() {
   const { palette } = useTheme();
   const insets = useSafeAreaInsets();
   const onScroll = useTabBarScroll();
   const tabBarInset = useTabBarInset();
-  const router = useRouter();
-  const { loadCombined, play } = useAudio();
+  const { playFrom } = useAudio();
+  const { openPlayer } = usePlayer();
   const { locale } = useLocale();
-  const { toDisplay } = useZhConvert();
   const strings = useStrings();
-  const s = strings.home;
-  const suttas = getSuttasInOrder(locale);
+  const s = strings.app;
+  const place = usePlace();
 
   return (
     <View style={{ flex: 1, backgroundColor: palette.bg }}>
@@ -39,253 +53,141 @@ export default function HomeScreen() {
         onScroll={onScroll}
         scrollEventThrottle={16}
         contentContainerStyle={{
-          paddingTop: insets.top + 24,
+          paddingTop: insets.top + 20,
           paddingBottom: tabBarInset + 24,
           paddingHorizontal: 24,
         }}
       >
-      {/* HERO */}
-      <Text style={[styles.kicker, { color: palette.link }]}>
-        {s.kicker.toUpperCase()}
-      </Text>
+        {place ? (
+          <CarryOn place={place} />
+        ) : (
+          <View style={styles.hero}>
+            <Txt size={36} leading={1.12} bold accessibilityRole="header">
+              {strings.home.heroLine1}
+              {"\n"}
+              {strings.home.heroLine2}
+            </Txt>
+            <Txt leading={1.4} dim={0.85} style={styles.heroSub}>
+              {strings.home.heroSubtitle}
+            </Txt>
+            <SolidButton
+              icon="play"
+              label={s.listenToAll}
+              onPress={() => {
+                void playFrom(locale, SUTTAS[0]);
+                openPlayer();
+              }}
+            />
+          </View>
+        )}
 
-      <View style={styles.heroArt}>
-        {suttas.map((sutta) => (
-          <Link key={sutta.slug} href={`/${sutta.slug}`} asChild>
-            <Pressable accessibilityRole="link" accessibilityLabel={sutta.title}>
-              <SuttaIllustration slug={sutta.slug} size={92} />
-            </Pressable>
-          </Link>
+        {SUTTAS.map((slug) => (
+          <SuttaRow key={slug} slug={slug} />
         ))}
-      </View>
 
-      <Text style={[styles.heroTitle, { color: palette.ink, fontFamily: FONTS.serifBold }]}>
-        {s.heroLine1}
-        {"\n"}
-        {s.heroLine2}
-      </Text>
-      <Text style={[styles.heroSubtitle, { color: palette.ink }]}>{s.heroSubtitle}</Text>
-
-      <View style={styles.ctaRow}>
-        <Link href="/read" asChild>
-          <Pressable
-            style={StyleSheet.flatten([styles.ctaPrimary, { backgroundColor: palette.accentStrong }])}
-          >
-            <Text style={{ color: palette.onAccent, fontFamily: FONTS.serif, fontSize: 15 }}>
-              {s.ctaReadAll}
-            </Text>
-          </Pressable>
-        </Link>
-        <Link href="/download" asChild>
-          <Pressable
-            style={StyleSheet.flatten([styles.ctaSecondary, { borderColor: palette.divider }])}
-          >
-            <Text style={{ color: palette.ink, fontFamily: FONTS.serif, fontSize: 15 }}>
-              {s.ctaDownload}
-            </Text>
-          </Pressable>
-        </Link>
-      </View>
-
-      <Text style={[styles.blurb, { color: palette.ink, fontFamily: FONTS.serif }]}>
-        {s.heroBlurb}
-      </Text>
-
-      {/* DOWNLOAD THE BOOK — mirrors the web home section: cover + formats +
-          Free Download / Listen CTAs. Store badges omitted (already in-app).
-          Listen loads the combined audiobook, starts playback (native, no
-          autoplay restriction), then lands on the read tab where the player
-          lives. */}
-      <View style={[styles.bookCard, { borderColor: palette.divider }]}>
-        <View style={styles.coverWrap}>
-          <Image
-            source={assetUrl("downloads/plain-dharma-cover.jpg")}
-            style={styles.cover}
-            contentFit="cover"
-            transition={200}
-            alt={s.bookTitle}
-          />
-        </View>
-        <Text style={[styles.bookTitle, { color: palette.ink, fontFamily: FONTS.serifBold }]}>
-          {s.bookTitle}
-        </Text>
-        <Text style={[styles.bookFormats, { color: palette.ink }]}>
-          {s.bookFormats}
-        </Text>
-        <View style={styles.ctaRow}>
-          <Link href="/download" asChild>
-            <Pressable
-              style={StyleSheet.flatten([styles.ctaPrimary, { backgroundColor: palette.accentStrong }])}
-            >
-              <Text style={{ color: palette.onAccent, fontFamily: FONTS.serif, fontSize: 15 }}>
-                {s.bookCta}
-              </Text>
-            </Pressable>
-          </Link>
-          <Pressable
-            accessibilityRole="button"
-            accessibilityLabel={s.bookCtaListen}
-            onPress={async () => {
-              await loadCombined(locale);
-              play();
-              router.push("/read");
-            }}
-            style={StyleSheet.flatten([styles.ctaSecondary, { borderColor: palette.divider }])}
-          >
-            <Text style={{ color: palette.ink, fontFamily: FONTS.serif, fontSize: 15 }}>
-              {s.bookCtaListen}
-            </Text>
-          </Pressable>
-        </View>
-      </View>
-
-      {/* NEWSLETTER */}
-      <View style={styles.section}>
-        <NewsletterSignup />
-      </View>
-
-      {/* SIX TEACHINGS */}
-      <Text style={[styles.listLabel, { color: palette.ink }]}>
-        {s.sixTeachingsLabel.toUpperCase()}
-      </Text>
-      <View style={{ borderTopWidth: 1, borderColor: palette.divider, marginTop: 16 }}>
-        {suttas.map((sutta) => (
-          <Link key={sutta.slug} href={`/${sutta.slug}`} asChild>
-            <Pressable
-              style={StyleSheet.flatten([styles.row, { borderColor: palette.divider }])}
-            >
-              <SuttaIllustration slug={sutta.slug} size={72} />
-              <View style={{ flex: 1 }}>
-                <View style={styles.rowHead}>
-                  <Text style={{ color: palette.accent, fontWeight: "600", fontSize: 14 }}>
-                    {String(sutta.ordinal).padStart(2, "0")}
-                  </Text>
-                  <Text
-                    style={{
-                      flex: 1,
-                      color: palette.ink,
-                      fontFamily: FONTS.serif,
-                      fontSize: 21,
-                    }}
-                  >
-                    {toDisplay(sutta.title)}
-                  </Text>
-                </View>
-                <Text
-                  style={{
-                    color: palette.ink,
-                    opacity: 0.7,
-                    fontFamily: FONTS.serifItalic,
-                    fontSize: 15,
-                    marginTop: 4,
-                  }}
-                >
-                  {toDisplay(sutta.teaser)}
-                </Text>
-                <Text
-                  style={{
-                    color: palette.link,
-                    fontSize: 11,
-                    letterSpacing: 1,
-                    marginTop: 6,
-                  }}
-                >
-                  {toDisplay(sutta.kicker_override ?? sutta.pali_name).toUpperCase()}
-                </Text>
-              </View>
-            </Pressable>
-          </Link>
+        <Txt size={26} bold accessibilityRole="header" style={styles.h2}>
+          {s.moreSuttas}
+        </Txt>
+        <Txt size={17} leading={1.35} dim={0.8} style={styles.h2Note}>
+          {s.moreSuttasNote}
+        </Txt>
+        {MORE.map(({ slug, label }) => (
+          <SuttaRow key={slug} slug={slug} label={label} />
         ))}
-      </View>
-      <Link href="/more-suttas" style={[styles.moreLink, { color: palette.link }]}>
-        {strings.footer.moreSuttasLink} →
-      </Link>
+
+        <Txt size={26} bold accessibilityRole="header" style={styles.h2}>
+          {s.topics}
+        </Txt>
+        <View style={styles.topics}>
+          <TopicChips topics={CATEGORIES} />
+        </View>
+
+        <View style={styles.foot}>
+          <LinkRow href="/download" style={styles.footRow}>
+            <Image
+              source={assetUrl("downloads/plain-dharma-cover.jpg")}
+              style={styles.cover}
+              contentFit="cover"
+              transition={200}
+              alt=""
+            />
+            <FootText title={s.theBook} note={s.theBookNote} />
+          </LinkRow>
+          <LinkRow href="/newsletter" style={styles.footRow}>
+            <View style={[styles.cover, styles.footIcon]}>
+              <Ionicons name="mail-outline" size={26} color={palette.link} />
+            </View>
+            <FootText title={strings.more.newsletter} note={s.newsletterNote} />
+          </LinkRow>
+        </View>
       </ScrollView>
     </View>
   );
 }
 
+/** Back to where the reader stopped, reading or listening. */
+function CarryOn({ place }: { place: Place }) {
+  const { palette } = useTheme();
+  const { locale } = useLocale();
+  const { toDisplay } = useZhConvert();
+  const s = useStrings();
+  return (
+    <Link href={`/${place.slug}?at=${encodeURIComponent(place.sectionId)}` as Href} asChild>
+      <Pressable
+        accessibilityRole="button"
+        style={StyleSheet.flatten([styles.carryOn, { backgroundColor: palette.sheet }])}
+      >
+        <View style={styles.fill}>
+          <Txt size={16} accent>
+            {s.app.carryOn}
+          </Txt>
+          <Txt size={22} leading={1.2} bold>
+            {toDisplay(getTalkHeader(locale, place.slug).title)}
+          </Txt>
+          <Txt size={17} dim={0.8} style={styles.teaser}>
+            {toDisplay(sectionTitle(locale, place.slug, place.sectionId) ?? s.audio.trackOpening)}
+          </Txt>
+        </View>
+        <Ionicons name="chevron-forward" size={22} color={palette.link} />
+      </Pressable>
+    </Link>
+  );
+}
+
+function FootText({ title, note }: { title: string; note: string }) {
+  const { palette } = useTheme();
+  return (
+    <>
+      <View style={styles.fill}>
+        <Txt size={20}>{title}</Txt>
+        <Txt size={16} dim={0.75}>
+          {note}
+        </Txt>
+      </View>
+      <Ionicons name="chevron-forward" size={20} color={palette.link} />
+    </>
+  );
+}
+
 const styles = StyleSheet.create({
-  kicker: {
-    textAlign: "center",
-    fontSize: 13,
-    letterSpacing: 2,
-  },
-  heroArt: {
+  fill: { flex: 1 },
+  hero: { marginBottom: 16 },
+  heroSub: { marginTop: 8, marginBottom: 18 },
+  carryOn: {
     flexDirection: "row",
-    flexWrap: "wrap",
-    justifyContent: "center",
-    gap: 8,
-    marginVertical: 20,
-  },
-  heroTitle: {
-    textAlign: "center",
-    fontSize: 40,
-    lineHeight: 44,
-    letterSpacing: -0.5,
-  },
-  heroSubtitle: {
-    textAlign: "center",
-    fontSize: 17,
-    lineHeight: 25,
-    opacity: 0.7,
-    marginTop: 14,
-  },
-  ctaRow: {
-    flexDirection: "row",
-    flexWrap: "wrap",
-    justifyContent: "center",
+    alignItems: "center",
     gap: 12,
-    marginTop: 24,
-  },
-  ctaPrimary: { borderRadius: 999, paddingHorizontal: 22, paddingVertical: 11 },
-  ctaSecondary: {
-    borderRadius: 999,
-    borderWidth: 1,
-    paddingHorizontal: 22,
-    paddingVertical: 11,
-  },
-  blurb: {
-    textAlign: "center",
-    fontSize: 16,
-    lineHeight: 25,
-    opacity: 0.75,
-    marginTop: 28,
-  },
-  section: { marginTop: 40 },
-  bookCard: {
-    marginTop: 40,
-    borderWidth: 1,
     borderRadius: 16,
-    paddingHorizontal: 24,
-    paddingVertical: 28,
-    alignItems: "center",
+    paddingVertical: 16,
+    paddingHorizontal: 18,
+    marginBottom: 8,
   },
-  coverWrap: {
-    borderRadius: 6,
-    shadowColor: "#1f1812",
-    shadowOpacity: 0.3,
-    shadowRadius: 16,
-    shadowOffset: { width: 0, height: 8 },
-    elevation: 8,
-  },
-  cover: { width: 168, height: 252, borderRadius: 6 },
-  bookTitle: { textAlign: "center", fontSize: 30, lineHeight: 34, marginTop: 24 },
-  bookFormats: {
-    textAlign: "center",
-    fontSize: 16,
-    lineHeight: 23,
-    opacity: 0.7,
-    marginTop: 10,
-  },
-  listLabel: { fontSize: 12, letterSpacing: 2, opacity: 0.6, marginTop: 48 },
-  row: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 16,
-    paddingVertical: 22,
-    borderBottomWidth: 1,
-  },
-  moreLink: { fontFamily: FONTS.serif, fontSize: 18, paddingVertical: 20 },
-  rowHead: { flexDirection: "row", alignItems: "baseline", gap: 10 },
+  teaser: { marginTop: 2 },
+  h2: { marginTop: 36 },
+  h2Note: { marginTop: 4, marginBottom: 6 },
+  topics: { marginTop: 14 },
+  foot: { marginTop: 28 },
+  footRow: { gap: 16, minHeight: 84, paddingVertical: 10 },
+  cover: { width: 42, height: 63, borderRadius: 3 },
+  footIcon: { alignItems: "center", justifyContent: "center" },
 });

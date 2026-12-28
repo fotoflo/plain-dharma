@@ -29,6 +29,7 @@ export function SelectableSectionText({
   onSelectQuote,
   onSelectionCleared,
   onPressParagraph,
+  reading = false,
 }: {
   markdown: string;
   highlights: InlineHighlight[];
@@ -41,6 +42,8 @@ export function SelectableSectionText({
    * arrives as one block). Powers the source-peek sheet.
    */
   onPressParagraph?: (text: string) => void;
+  /** The narration is on this section: its heading takes the accent colour. */
+  reading?: boolean;
 }) {
   const { theme, palette } = useTheme();
   const { scale, contrast, font } = useReadingPrefs();
@@ -83,12 +86,18 @@ export function SelectableSectionText({
       bold: { fontFamily: f.bold, color: ink, ...boldWeight },
       italic: { fontFamily: f.italic },
       // Headings can't carry block margin inside a UITextView; keep them bold +
-      // a touch larger so they still read as headings.
-      heading: { fontFamily: f.bold, color: ink, fontSize: fontSize * 1.15, ...boldWeight },
+      // larger so they still read as headings.
+      heading: {
+        fontFamily: f.bold,
+        color: reading ? palette.link : ink,
+        fontSize: fontSize * 1.5,
+        lineHeight: fontSize * 1.8,
+        ...boldWeight,
+      },
       link: { color: palette.link, textDecorationLine: "underline" as const },
       marker: { color: ink, fontFamily: f.body },
     });
-  }, [theme, palette, scale, contrast, font, locale]);
+  }, [theme, palette, scale, contrast, font, locale, reading]);
 
   const runStyle = useCallback(
     (s: RunStyle): TextStyle | undefined => {

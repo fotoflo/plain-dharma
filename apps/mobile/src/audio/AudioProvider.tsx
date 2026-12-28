@@ -16,9 +16,10 @@ import TrackPlayer, {
   RepeatMode,
   useActiveTrack,
   useIsPlaying,
-  useProgress,
   useTrackPlayerEvents,
 } from "react-native-track-player";
+
+import { clearPlace, savePlace } from "@/lib/place";
 
 import { resolveSuttaSections } from "./downloads";
 import {
@@ -30,31 +31,30 @@ import {
 } from "./manifest";
 import { setupAudioPlayer } from "./setup";
 
+/** What the queue is on: section ids carry their talk, as "slug--section". */
+export type NowPlaying = { locale: Locale; slug: SuttaSlug; sectionId: string };
+
 type AudioContextValue = {
-  /** Dedup key of the loaded queue ("en/first-talk" or "all/en"), or null. */
-  loadedKey: string | null;
+  /** All six talks, in order, as one playlist. Empty until something loads it. */
   sections: PlayerSection[];
   index: number;
+  /** Null before anything has played, and again once all six are done. */
+  current: NowPlaying | null;
   isPlaying: boolean;
-  position: number;
-  duration: number;
   speed: Speed;
-  /** Queue repeats forever instead of stopping at the last section. */
+  /** Queue repeats forever instead of stopping after the sixth talk. */
   loop: boolean;
   hasFast: boolean;
-  isLoaded: boolean;
   loading: boolean;
   error: string | null;
-  /** Lazily fetch + queue a sutta's audio (no-op if already loaded). */
-  load: (locale: Locale, slug: SuttaSlug) => Promise<void>;
-  /** Lazily fetch + queue the combined all-talks /read playlist. */
-  loadCombined: (locale: Locale) => Promise<void>;
+  /** Lazily fetch + queue the six-talk playlist (no-op if already loaded). */
+  loadAll: (locale: Locale) => Promise<void>;
+  /** Play a talk from its start, or from one of its sections. */
+  playFrom: (locale: Locale, slug: SuttaSlug, sectionId?: string) => Promise<void>;
+  /** Stop and mark the six as finished. */
+  finish: () => void;
   play: () => void;
-  pause: () => void;
   togglePlay: () => void;
-  next: () => void;
-  prev: () => void;
-  jumpTo: (index: number) => void;
   seekTo: (sec: number) => void;
   seekBy: (delta: number) => void;
   setSpeed: (s: Speed) => void;
@@ -98,21 +98,23 @@ function sectionsEqual(a: PlayerSection[], b: PlayerSection[]): boolean {
 function toTracks(
   sections: PlayerSection[],
   speed: Speed,
-  album: string
+  locale: Locale
 ) {
   return sections.map((s) => ({
     id: s.id,
     url: sectionUrl(s, speed),
     title: s.title,
     artist: "Plain Dharma",
-    album,
+    // The lock screen names the talk under the section.
+    album: getMeta(locale, s.id.split("--")[0] as SuttaSlug).title,
     artwork: ARTWORK,
     duration: sectionDuration(s, speed),
   }));
 }
 
 export function AudioProvider({ children }: { children: ReactNode }) {
-  const [loadedKey, setLoadedKey] = useState<string | null>(null);
+  const [queueLocale, setQueueLocale] = useState<Locale>("en");
+  const [started, setStarted] = useState(false);
   const [sections, setSections] = useState<PlayerSection[]>([]);
   const [speed, setSpeedState] = useState<Speed>("slow");
   const [index, setIndex] = useState(0);
@@ -126,13 +128,11 @@ export function AudioProvider({ children }: { children: ReactNode }) {
   const speedRef = useRef<Speed>("slow");
   const loopRef = useRef(false);
   const localeRef = useRef<Locale>("en");
-  const albumRef = useRef<string>("");
 
   const { playing } = useIsPlaying();
   const isPlaying = playing ?? false;
   const isPlayingRef = useRef(false);
 
-  const { position, duration } = useProgress(250);
   const activeTrack = useActiveTrack();
 
   // Mirror isPlaying state in a ref for use in stable callbacks.
@@ -144,14 +144,19 @@ export function AudioProvider({ children }: { children: ReactNode }) {
   useTrackPlayerEvents([Event.PlaybackActiveTrackChanged], (e) => {
     if (e.index != null) setIndex(e.index);
   });
+  useTrackPlayerEvents([Event.PlaybackQueueEnded], () => {
+    if (loopRef.current) return;
+    setStarted(false);
+    clearPlace();
+  });
 
   // Install a set of sections as the active queue.
   const installQueue = useCallback(
-    async (secs: PlayerSection[], album: string) => {
-      albumRef.current = album;
+    async (secs: PlayerSection[], locale: Locale) => {
+      localeRef.current = locale;
       await setupAudioPlayer();
       await TrackPlayer.reset();
-      await TrackPlayer.add(toTracks(secs, speedRef.current, album));
+      await TrackPlayer.add(toTracks(secs, speedRef.current, locale));
       // reset() drops the repeat mode along with the queue, so re-apply the
       // user's loop preference to every queue we install.
       await TrackPlayer.setRepeatMode(
@@ -173,10 +178,10 @@ export function AudioProvider({ children }: { children: ReactNode }) {
     async (
       locale: Locale,
       key: string,
-      build: () => Promise<{ secs: PlayerSection[]; album: string }>
+      build: () => Promise<PlayerSection[]>
     ) => {
       setError(null);
-      let resolved: { secs: PlayerSection[]; album: string };
+      let resolved: PlayerSection[];
       try {
         resolved = await build();
       } catch (err) {
@@ -185,8 +190,8 @@ export function AudioProvider({ children }: { children: ReactNode }) {
         }
         return;
       }
-      const nextUrl = resolved.secs[0]
-        ? sectionUrl(resolved.secs[0], speedRef.current)
+      const nextUrl = resolved[0]
+        ? sectionUrl(resolved[0], speedRef.current)
         : "";
       const curUrl = sectionsRef.current[0]
         ? sectionUrl(sectionsRef.current[0], speedRef.current)
@@ -195,14 +200,12 @@ export function AudioProvider({ children }: { children: ReactNode }) {
         return; // already loaded from the same source — keep playing
       }
       loadedKeyRef.current = key;
-      localeRef.current = locale;
-      setLoadedKey(key);
+      setQueueLocale(locale);
       setLoading(true);
       try {
-        await installQueue(resolved.secs, resolved.album);
+        await installQueue(resolved, locale);
       } catch (err) {
         loadedKeyRef.current = null;
-        setLoadedKey(null);
         setError(err instanceof Error ? err.message : "Failed to load audio");
       } finally {
         setLoading(false);
@@ -232,24 +235,11 @@ export function AudioProvider({ children }: { children: ReactNode }) {
     []
   );
 
-  const load = useCallback(
-    (locale: Locale, slug: SuttaSlug) => {
-      const key = `${locale}/${slug}`;
-      return loadKey(locale, key, async () => ({
-        secs: await resolveSuttaSections(locale, slug, (fresh) => {
-          void applyRevalidated(key, fresh);
-        }),
-        album: getMeta(locale, slug).title,
-      }));
-    },
-    [loadKey, applyRevalidated]
-  );
-
-  // Combined /read playlist: stitch every talk's sections (offline-aware via
+  // The one playlist: stitch every talk's sections (offline-aware via
   // resolveSuttaSections), prefixing ids with the slug to keep them unique. Each
   // talk revalidates independently; a fresh result rebuilds the whole combined
   // list from the latest known sections per slug and applies it in place.
-  const loadCombined = useCallback(
+  const loadAll = useCallback(
     (locale: Locale) => {
       const key = `all/${locale}`;
       return loadKey(locale, key, async () => {
@@ -270,30 +260,39 @@ export function AudioProvider({ children }: { children: ReactNode }) {
           bySlug.set(slug, secs);
           all.push(...prefix(slug, secs));
         }
-        return { secs: all, album: "The Buddha's foundational teachings" };
+        return all;
       });
     },
     [loadKey, applyRevalidated]
   );
 
+  const playFrom = useCallback(
+    async (locale: Locale, slug: SuttaSlug, sectionId?: string) => {
+      await loadAll(locale);
+      if (loadedKeyRef.current !== `all/${locale}`) return;
+      const secs = sectionsRef.current;
+      const at = sectionId ? secs.findIndex((s) => s.id === `${slug}--${sectionId}`) : -1;
+      const i = at >= 0 ? at : secs.findIndex((s) => s.id.startsWith(`${slug}--`));
+      if (i < 0) return;
+      await TrackPlayer.skip(i);
+      setIndex(i);
+      setStarted(true);
+      await TrackPlayer.play();
+    },
+    [loadAll]
+  );
+  const finish = useCallback(() => {
+    void TrackPlayer.pause();
+    setStarted(false);
+    clearPlace();
+  }, []);
+
   const play = useCallback(() => {
     void TrackPlayer.play();
-  }, []);
-  const pause = useCallback(() => {
-    void TrackPlayer.pause();
   }, []);
   const togglePlay = useCallback(() => {
     if (isPlayingRef.current) void TrackPlayer.pause();
     else void TrackPlayer.play();
-  }, []);
-  const next = useCallback(() => {
-    void TrackPlayer.skipToNext();
-  }, []);
-  const prev = useCallback(() => {
-    void TrackPlayer.skipToPrevious();
-  }, []);
-  const jumpTo = useCallback((i: number) => {
-    void TrackPlayer.skip(i).then(() => TrackPlayer.play());
   }, []);
   const seekTo = useCallback((sec: number) => {
     void TrackPlayer.seekTo(sec);
@@ -325,7 +324,7 @@ export function AudioProvider({ children }: { children: ReactNode }) {
     speedRef.current = next;
     setSpeedState(next);
     await TrackPlayer.reset();
-    await TrackPlayer.add(toTracks(secs, next, albumRef.current));
+    await TrackPlayer.add(toTracks(secs, next, localeRef.current));
     await TrackPlayer.setRepeatMode(
       loopRef.current ? RepeatMode.Queue : RepeatMode.Off
     );
@@ -371,52 +370,53 @@ export function AudioProvider({ children }: { children: ReactNode }) {
     ).catch(() => {});
   }, []);
 
+  const id = sections[index]?.id;
+  const current = useMemo<NowPlaying | null>(() => {
+    if (!started || !id) return null;
+    const [slug, sectionId] = id.split("--");
+    return { locale: queueLocale, slug: slug as SuttaSlug, sectionId };
+  }, [started, id, queueLocale]);
+
+  // Home's "Carry on" goes back to the last thing heard as well as read.
+  useEffect(() => {
+    if (current && isPlaying) savePlace(current.slug, current.sectionId);
+  }, [current, isPlaying]);
+
   const value = useMemo<AudioContextValue>(
     () => ({
-      loadedKey,
       sections,
       index,
+      current,
       isPlaying,
-      position,
-      duration,
       speed,
       loop,
       hasFast: hasFastVariant(sections),
-      isLoaded: duration > 0,
       loading,
       error,
-      load,
-      loadCombined,
+      loadAll,
+      playFrom,
+      finish,
       play,
-      pause,
       togglePlay,
-      next,
-      prev,
-      jumpTo,
       seekTo,
       seekBy,
       setSpeed: setSpeedSafe,
       toggleLoop,
     }),
     [
-      loadedKey,
       sections,
       index,
+      current,
       isPlaying,
-      position,
-      duration,
       speed,
       loop,
       loading,
       error,
-      load,
-      loadCombined,
+      loadAll,
+      playFrom,
+      finish,
       play,
-      pause,
       togglePlay,
-      next,
-      prev,
-      jumpTo,
       seekTo,
       seekBy,
       setSpeedSafe,

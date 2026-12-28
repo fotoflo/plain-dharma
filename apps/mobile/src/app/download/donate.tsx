@@ -13,8 +13,8 @@ import {
 } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
-import { useAudioPanel } from "@/audio/AudioPanelContext";
 import { useDownloads } from "@/audio/DownloadsProvider";
+import { usePlayer } from "@/components/player/PlayerSheet";
 import { useLocale } from "@/i18n/LocaleContext";
 import { logEvent } from "@/lib/analytics";
 import { deliverBookFile } from "@/lib/download-file";
@@ -49,7 +49,7 @@ function DonateScreenInner() {
   const router = useRouter();
   const { locale } = useLocale();
   const { download } = useDownloads();
-  const { setAudioOpen } = useAudioPanel();
+  const { openPlayer } = usePlayer();
 
   const { file, ref } = useLocalSearchParams<{ file?: string; ref?: string }>();
   const slug = asDownloadFormat(file);
@@ -73,13 +73,13 @@ function DonateScreenInner() {
   }, [ref, slug]);
 
   // Kick off the in-app offline-audio download (runs globally in
-  // DownloadsProvider), ask the listen panel to reopen, and bounce back to the
+  // DownloadsProvider), open the contents list, which shows its progress, and bounce back to the
   // Read tab — so the reader lands on the player with the download in progress.
   const startOfflineListen = useCallback(() => {
     void download(locale);
-    setAudioOpen(true);
+    openPlayer("contents");
     router.replace("/read");
-  }, [download, locale, setAudioOpen, router]);
+  }, [download, locale, openPlayer, router]);
 
   // The in-app browser (openBrowserAsync) doesn't intercept the return itself,
   // so we listen for the link the OS hands back once Stripe finishes — either

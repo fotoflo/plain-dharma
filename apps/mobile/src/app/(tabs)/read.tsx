@@ -1,13 +1,18 @@
-import { getSuttasInOrder } from "@plain-dharma/content";
+import { getSuttasInOrder, SUTTAS } from "@plain-dharma/content";
 import { CLOSING, DROPS, PREFACE } from "@plain-dharma/content/drops";
 import { getStrings } from "@plain-dharma/content/strings";
 import { Link } from "expo-router";
 import { ScrollView, StyleSheet, Text, View } from "react-native";
-import { useSafeAreaInsets } from "react-native-safe-area-context";
 
+import { AI_PREVIEW } from "@/ai-preview/flag";
+import { FindSutta } from "@/ai-preview/FindSutta";
+import { useAudio } from "@/audio/AudioProvider";
 import { DecorativeBackground } from "@/components/DecorativeBackground";
-import { FloatingControls } from "@/components/FloatingControls";
 import { MarkdownRenderer } from "@/components/MarkdownRenderer";
+import { usePlayer } from "@/components/player/PlayerSheet";
+import { ScreenHeader } from "@/components/ScreenHeader";
+import { useSheet } from "@/components/Sheet";
+import { TalkMenu } from "@/components/TalkMenu";
 import { getSuttaMarkdown } from "@/content/markdown";
 import { useLocale, useZhConvert } from "@/i18n/LocaleContext";
 import { useTabBarInset, useTabBarScroll } from "@/navigation/TabBar";
@@ -23,12 +28,17 @@ function paragraphs(text: string): string[] {
 }
 
 // Combined reading of all six talks (mirrors the web ReadView): preface,
-// per-sutta header + body + editorial drop, then a closing. Combined audio is
-// a follow-up; per-sutta audio lives on each talk's own page.
+// per-sutta header + body + editorial drop, then a closing.
 export default function ReadScreen() {
+  return AI_PREVIEW ? <FindSutta /> : <ReadAllSix />;
+}
+
+function ReadAllSix() {
   const { theme, palette } = useTheme();
   const { contrast, font } = useReadingPrefs();
-  const insets = useSafeAreaInsets();
+  const menu = useSheet<"menu">();
+  const { current, playFrom } = useAudio();
+  const { openPlayer } = usePlayer();
   const onScroll = useTabBarScroll();
   const tabBarInset = useTabBarInset();
   const { locale } = useLocale();
@@ -43,12 +53,13 @@ export default function ReadScreen() {
   return (
     <View style={{ flex: 1, backgroundColor: screenBg }}>
       <DecorativeBackground />
+      <ScreenHeader onMenu={() => menu.open("menu")} />
       <ScrollView
         style={{ backgroundColor: "transparent" }}
         onScroll={onScroll}
         scrollEventThrottle={16}
         contentContainerStyle={{
-          paddingTop: insets.top + 24,
+          paddingTop: 24,
           paddingBottom: tabBarInset + 24,
           paddingHorizontal: 24,
         }}
@@ -114,7 +125,17 @@ export default function ReadScreen() {
           ))}
         </View>
       </ScrollView>
-      <FloatingControls locale={locale} combined />
+      <TalkMenu
+        visible={menu.visible}
+        onClose={menu.close}
+        onClosed={menu.onClosed}
+        onListen={() =>
+          menu.closeThen(() => {
+            if (!current) void playFrom(locale, SUTTAS[0]);
+            openPlayer();
+          })
+        }
+      />
     </View>
   );
 }

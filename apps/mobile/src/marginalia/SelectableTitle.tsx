@@ -74,13 +74,12 @@ export function SelectableTitle({
       StyleSheet.create({
         body: { color: palette.ink, fontFamily: FONTS.serif, fontSize: 18 },
         kicker: {
-          color: palette.accent,
+          color: palette.link,
           fontFamily: FONTS.serif,
-          fontSize: 14,
-          letterSpacing: 1,
-          textTransform: "uppercase" as const,
+          fontSize: 17,
+          lineHeight: 24,
         },
-        h1: { color: palette.ink, fontFamily: FONTS.serifBold, fontSize: 30, lineHeight: 36 },
+        h1: { color: palette.ink, fontFamily: FONTS.serifBold, fontSize: 36, lineHeight: 41 },
         subtitle: {
           color: palette.ink,
           fontFamily: FONTS.serifItalic,

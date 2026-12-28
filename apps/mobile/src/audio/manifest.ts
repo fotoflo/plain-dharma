@@ -102,3 +102,16 @@ export function sectionDuration(section: PlayerSection, speed: Speed): number {
     ? section.durationFastSec
     : section.durationSec;
 }
+
+/** How long a talk's narration is, in whole minutes, or null if none is bundled. */
+export function talkMinutes(locale: Locale, slug: SuttaSlug): number | null {
+  const secs = bundledSuttaSections(locale, slug);
+  if (!secs) return null;
+  return Math.max(1, Math.round(secs.reduce((n, s) => n + s.durationSec, 0) / 60));
+}
+
+/** "1:22" */
+export function formatTime(sec: number): string {
+  const s = Math.max(0, Math.floor(sec));
+  return `${Math.floor(s / 60)}:${(s % 60).toString().padStart(2, "0")}`;
+}

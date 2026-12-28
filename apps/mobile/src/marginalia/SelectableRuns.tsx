@@ -20,6 +20,14 @@ import type { Run, RunStyle } from "./sectionRuns";
 import type { InlineHighlight, SelectionRect } from "@/components/MarkdownRenderer";
 import type { ThemeName } from "@/theme/tokens";
 
+/**
+ * iOS leaves out the last line when the box is even a fraction of a point too
+ * short, and over a long section the measured height can be. A tiny line at the
+ * end takes the shortfall instead of the text. It is past the end of plainText,
+ * so selections and quotes never include it.
+ */
+const SPARE_LINE: TextStyle = { fontSize: 1, lineHeight: 3 };
+
 export function SelectableRuns({
   runs,
   plainText,
@@ -196,6 +204,11 @@ export function SelectableRuns({
         }
       }
     }
+    out.push(
+      <UITextView key="spare" style={SPARE_LINE}>
+        {"\n\u200b"}
+      </UITextView>,
+    );
     return out;
   }, [runs, plainText, highlights, runStyle, theme, onPressHighlight, onPressAt]);
 

@@ -14,9 +14,14 @@ import {
 import { getRecordingPermissionsAsync, requestRecordingPermissionsAsync } from "expo-audio";
 import { Redirect, useLocalSearchParams } from "expo-router";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { Alert, Linking, StyleSheet, View } from "react-native";
+import { Alert, Linking, ScrollView, StyleSheet, View } from "react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 
+import { DecorativeBackground } from "@/components/DecorativeBackground";
+import { ScreenHeader } from "@/components/ScreenHeader";
+import { Sheet, SheetRow, SolidButton, useSheet } from "@/components/Sheet";
 import { SubScreen } from "@/components/SubScreen";
+import { Txt } from "@/components/Txt";
 import { getSuttaMarkdown } from "@/content/markdown";
 import { useLocale, useZhConvert } from "@/i18n/LocaleContext";
 import { useStrings } from "@/i18n/strings";
@@ -33,7 +38,8 @@ import {
   saveProject,
 } from "@/narration/store";
 import { TakeList } from "@/narration/TakeList";
-import { Body, Button } from "@/narration/ui";
+import { Body } from "@/narration/ui";
+import { useTheme } from "@/theme/ThemeContext";
 import {
   useNarrationRecorder,
   type FinishedFile,
@@ -52,7 +58,11 @@ export default function NarrateScreen() {
 type Mode = "overview" | "check" | "send";
 
 function Narrate({ locale, slug }: { locale: Locale; slug: SuttaSlug }) {
-  const s = useStrings().narrate;
+  const strings = useStrings();
+  const s = strings.narrate;
+  const { palette } = useTheme();
+  const insets = useSafeAreaInsets();
+  const menu = useSheet<"menu">();
   const { toDisplay } = useZhConvert();
   const script = useMemo(
     () => buildNarrationScript(locale, slug, getSuttaMarkdown(locale, slug)),
@@ -149,7 +159,11 @@ function Narrate({ locale, slug }: { locale: Locale; slug: SuttaSlug }) {
   const title = toDisplay(getMeta(locale, slug).title);
   const back = `← ${title}`;
   if (!project) {
-    return <SubScreen back={back} kicker={s.kicker} title={title}>{null}</SubScreen>;
+    return (
+      <View style={{ flex: 1, backgroundColor: palette.bg }}>
+        <ScreenHeader back={title} />
+      </View>
+    );
   }
 
   const { done, total, next } = progress(project, script);
@@ -180,76 +194,119 @@ function Narrate({ locale, slug }: { locale: Locale; slug: SuttaSlug }) {
 
   const readyTakes = allParagraphs(script).flatMap((p) => chosenTake(project, p) ?? []);
 
-  return (
-    <View style={{ flex: 1 }}>
-    <SubScreen back={back} kicker={s.kicker} title={title}>
-      <View style={{ gap: 14, marginTop: 14 }}>
-        <Body>{s.intro}</Body>
-        {done === 0 ? <Body dim>{s.tip}</Body> : null}
-        <Body dim>{s.progress.replace("{done}", String(done)).replace("{total}", String(total))}</Body>
-        {notice || player.error ? <Body>{notice || s.playError}</Body> : null}
+  const confirmDelete = () =>
+    Alert.alert(s.deleteAll, s.deleteConfirm, [
+      { text: s.cancel, style: "cancel" },
+      {
+        text: s.delete,
+        style: "destructive",
+        onPress: () => {
+          player.stop();
+          deleteProject(locale, slug);
+          latest.current = emptyProject(locale, slug);
+          setProject(latest.current);
+        },
+      },
+    ]);
 
-        {finished ? (
-          <Button label={project.sentAt ? s.sent : s.send} kind="solid" onPress={() => setMode("send")} />
+  return (
+    <View style={{ flex: 1, backgroundColor: palette.bg }}>
+      <DecorativeBackground />
+      <ScreenHeader back={title} backTo={`/${slug}`} onMenu={() => menu.open("menu")} />
+      <ScrollView contentContainerStyle={styles.page}>
+        <Txt size={32} leading={1.15} bold accessibilityRole="header">
+          {s.entry}
+        </Txt>
+        {done === 0 ? (
+          <View style={styles.intro}>
+            <Body>{s.intro}</Body>
+            <Body dim>{s.tip}</Body>
+          </View>
         ) : (
-          <Button
+          <Txt size={17} dim={0.8} style={styles.hint}>
+            {s.rowHint}
+          </Txt>
+        )}
+        <TakeList
+          project={project}
+          script={script}
+          playing={player.playing}
+          onPlay={(t) => void player.play([t])}
+          onStop={player.stop}
+          onChoose={(t) => change((p) => chooseTake(p, t))}
+          onRecord={(sectionId, paragraph) => void record([{ sectionId, paragraph }])}
+        />
+      </ScrollView>
+
+      <View
+        style={[
+          styles.footer,
+          { borderColor: palette.divider, paddingBottom: Math.max(insets.bottom, 16) },
+        ]}
+      >
+        {notice || player.error ? (
+          <Txt size={16} leading={1.35} accessibilityLiveRegion="polite" style={styles.status}>
+            {notice || s.playError}
+          </Txt>
+        ) : done > 0 ? (
+          <Txt size={15} dim={0.75} style={styles.status}>
+            {s.progress.replace("{done}", String(done)).replace("{total}", String(total))}
+          </Txt>
+        ) : null}
+        {player.playing ? (
+          <SolidButton bold icon="stop" label={s.stopPlaying} onPress={player.stop} />
+        ) : finished ? (
+          <SolidButton
+            bold
+            label={project.sentAt ? s.sent : s.send}
+            onPress={() => setMode("send")}
+          />
+        ) : (
+          <SolidButton
+            bold
             label={done === 0 ? s.start : s.resume}
-            kind="solid"
             onPress={() => {
               const order = readingOrder(project, everyLine);
               void record(order.lines, order.from);
             }}
           />
         )}
-        <Button
-          label={s.soundCheck}
-          onPress={() => {
-            player.stop();
-            void micAllowed().then((ok) => ok && setMode("check"));
-          }}
-        />
-        {done > 0 ? (
-          <Button
-            label={player.playing ? s.stopPlaying : s.playAll}
-            onPress={() => (player.playing ? player.stop() : void player.play(readyTakes))}
-          />
-        ) : null}
       </View>
 
-      <TakeList
-        project={project}
-        script={script}
-        playing={player.playing}
-        onPlay={(t) => void player.play([t])}
-        onStop={player.stop}
-        onChoose={(t) => change((p) => chooseTake(p, t))}
-        onRecord={(sectionId, paragraph) => void record([{ sectionId, paragraph }])}
-      />
-
-      {project.takes.length > 0 ? (
-        <View style={{ marginTop: 28 }}>
-          <Button
-            label={s.deleteAll}
-            kind="quiet"
-            onPress={() =>
-              Alert.alert(s.deleteAll, s.deleteConfirm, [
-                { text: s.cancel, style: "cancel" },
-                {
-                  text: s.delete,
-                  style: "destructive",
-                  onPress: () => {
-                    player.stop();
-                    deleteProject(locale, slug);
-                    latest.current = emptyProject(locale, slug);
-                    setProject(latest.current);
-                  },
-                },
-              ])
-            }
+      <Sheet
+        visible={menu.visible}
+        label={strings.app.menu}
+        onClose={menu.close}
+        onClosed={menu.onClosed}
+      >
+        {done > 0 ? (
+          <SheetRow
+            icon="play-outline"
+            label={s.playAll}
+            onPress={() => menu.closeThen(() => void player.play(readyTakes))}
           />
-        </View>
-      ) : null}
-    </SubScreen>
+        ) : null}
+        <SheetRow
+          icon="pulse-outline"
+          label={s.soundCheck}
+          last={project.takes.length === 0}
+          onPress={() =>
+            menu.closeThen(() => {
+              player.stop();
+              void micAllowed().then((ok) => ok && setMode("check"));
+            })
+          }
+        />
+        {project.takes.length > 0 ? (
+          <SheetRow
+            icon="trash-outline"
+            label={s.deleteAll}
+            last
+            onPress={() => menu.closeThen(confirmDelete)}
+          />
+        ) : null}
+      </Sheet>
+
       {/* Laid over the list, not swapped for it, so a retake comes back to the
           same paragraph, still open. */}
       {rec.phase !== "idle" ? (
@@ -272,5 +329,10 @@ function Narrate({ locale, slug }: { locale: Locale; slug: SuttaSlug }) {
 }
 
 const styles = StyleSheet.create({
+  page: { paddingTop: 22, paddingHorizontal: 24, paddingBottom: 24 },
+  intro: { gap: 12, marginTop: 10, marginBottom: 8 },
+  hint: { marginTop: 4, marginBottom: 6 },
+  footer: { paddingTop: 12, paddingHorizontal: 24, borderTopWidth: StyleSheet.hairlineWidth },
+  status: { textAlign: "center", marginBottom: 10 },
   cover: { position: "absolute", top: 0, left: 0, right: 0, bottom: 0 },
 });

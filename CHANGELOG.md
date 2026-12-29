@@ -7,6 +7,7 @@ Weft writes this file as cards ship; a version bump moves Unreleased under the n
 
 ### Added
 
+- **Links you can tap, everywhere in the app.** Web and email addresses that were plain text, such as findahelpline.com in Ask, now open. `apps/mobile/src/components/Linked.tsx`, `apps/mobile/src/lib/addresses.ts`
 - **A notification when your answer is ready.** Leave the app while Ask is still writing, and it tells you when the answer has come. It says only that, never the question or the answer. `apps/mobile/src/ai-preview/waiting.ts`, `supabase/functions/_shared/waiting.ts`
 - **An "Update now" screen in the app.** It appears when an update has already downloaded, and never while you're listening, recording or in the middle of a page. `apps/mobile/src/components/UpdateScreen.tsx`
 - **New sample questions on the Ask screen,** in the app and on the website, and the box now says "Ask Plain Dharma". `apps/mobile/src/app/(tabs)/ask.tsx`, `src/components/ask/AskPage.tsx`

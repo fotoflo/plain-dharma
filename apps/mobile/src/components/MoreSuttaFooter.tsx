@@ -11,6 +11,8 @@ import { FONTS } from "@/theme/tokens";
 export function MoreSuttaFooter({ slug }: { slug: MoreSuttaSlug }) {
   const { palette } = useTheme();
   const [open, setOpen] = useState(false);
+  // SuttaCentral is always the first.
+  const { links } = getMoreSutta(slug);
 
   return (
     <View style={[styles.wrap, { borderColor: palette.divider }]}>
@@ -36,7 +38,16 @@ export function MoreSuttaFooter({ slug }: { slug: MoreSuttaSlug }) {
             </Text>
           ))}
           <Text style={[styles.fine, { color: palette.ink }]}>
-            Mahāsaṅgīti edition, via SuttaCentral. Public domain (CC0).
+            Mahāsaṅgīti edition, via{" "}
+            <Text
+              accessibilityRole="link"
+              suppressHighlighting
+              onPress={() => void WebBrowser.openBrowserAsync(`${links[0].url}/pli/ms`)}
+              style={{ color: palette.link, textDecorationLine: "underline" }}
+            >
+              SuttaCentral
+            </Text>
+            . Public domain (CC0).
           </Text>
         </>
       ) : null}
@@ -45,7 +56,7 @@ export function MoreSuttaFooter({ slug }: { slug: MoreSuttaSlug }) {
         <Text style={[styles.linksLabel, { color: palette.ink }]}>
           Compare with other versions:
         </Text>
-        {getMoreSutta(slug).links.map((l) => (
+        {links.map((l) => (
           <Text
             key={l.url}
             accessibilityRole="link"

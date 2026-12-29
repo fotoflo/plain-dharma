@@ -7,7 +7,9 @@ import {
   type MoreSuttaSlug,
 } from "@/content/more";
 import { QuotesFromTalk } from "@/components/QuotesFromTalk";
-import { ReadingControls } from "@/components/ReadingControls";
+import { TalkEnd } from "@/components/talk/TalkEnd";
+import { TalkMenu } from "@/components/talk/TalkMenu";
+import { moreSuttaPath } from "@plain-dharma/content/more";
 import { Wash } from "@/components/Wash";
 
 const LINK = "text-link underline-offset-2 hover:text-accent hover:underline";
@@ -19,9 +21,9 @@ export async function MoreSuttaView({ slug }: { slug: MoreSuttaSlug }) {
 
   return (
     <>
-      <ReadingControls />
+      <TalkMenu locale="en" slug={slug} title={meta.title} path={moreSuttaPath(slug)} />
       <div className="mx-auto w-full max-w-3xl px-6 py-16 sm:py-20">
-        <header className="reading-head relative mb-12 overflow-hidden">
+        <header id="title" className="reading-head relative mb-12 overflow-hidden scroll-mt-8">
           <Wash size="md" position="top-left" intensity={0.1} />
           {step && (
             <p className="mb-3 font-sans text-[0.875em]">
@@ -44,9 +46,11 @@ export async function MoreSuttaView({ slug }: { slug: MoreSuttaSlug }) {
           </p>
         </header>
 
-        <article className="prose-dharma">
+        <article id="opening" className="prose-dharma scroll-mt-8">
           <Content />
         </article>
+
+        <TalkEnd locale="en" slug={slug} />
 
         <QuotesFromTalk slug={slug} />
 

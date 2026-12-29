@@ -9,6 +9,7 @@ import { Footer } from "@/components/layout/Footer";
 import { themeInitScript } from "@/components/ThemeToggle";
 import { readingPrefsInitScript } from "@/components/ReadingControls";
 import { NightSky } from "@/components/NightSky";
+import { PlayerProvider } from "@/components/player/Player";
 import Marginalia from "@/components/marginalia/Marginalia";
 import { SITE_URL, SITE_DESCRIPTION, ogBase } from "@/lib/og-meta";
 import { JsonLd } from "@/components/JsonLd";
@@ -81,15 +82,17 @@ export default function RootLayout({
       </head>
       <body suppressHydrationWarning className={`min-h-full flex flex-col ${atkinson.variable}`}>
         <NightSky />
-        <Header />
-        <main className="flex-1" data-mn-scope>
-          {children}
-        </main>
-        {/* Margin Notes layer — global so highlights/notes work on every page's
-            reading content (titles, preface, prose, drops). Mounted outside
-            <main> so its own fixed UI sits outside the annotatable scope. */}
-        <Marginalia />
-        <Footer />
+        <PlayerProvider>
+          <Header />
+          <main className="flex-1" data-mn-scope>
+            {children}
+          </main>
+          {/* Margin Notes layer — global so highlights/notes work on every page's
+              reading content (titles, preface, prose, drops). Mounted outside
+              <main> so its own fixed UI sits outside the annotatable scope. */}
+          <Marginalia />
+          <Footer />
+        </PlayerProvider>
         {GA_ENABLED && (
           <>
             <Script

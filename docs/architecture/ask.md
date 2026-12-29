@@ -38,7 +38,9 @@ Reply: `{ answered, answer, passages: [{ uid, title, quote, talk, link, source }
 - Errors: 400 no question, 429 limit reached (`limit` is `reader` or `everyone`), 503 no key yet or not open to this reader, 500 anything else. Each has a sentence in `error`.
 - We don't store or log questions. What Puku keeps is up to its Commercial Terms, not checked yet.
 
-`reader` is a random id the app makes once and keeps. Without it, everyone behind one internet address shares a limit.
+The website calls the same function from `src/lib/ask.ts` (`web-reader.md`), so its questions count toward the same 100 a day.
+
+`reader` is a random id the app or the browser makes once and keeps. Without it, everyone behind one internet address shares a limit.
 
 ## Asking about one sutta
 

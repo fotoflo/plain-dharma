@@ -71,7 +71,7 @@ styled from the theme tokens + reading prefs (mirrors `.prose-dharma`).
 
 ### More suttas in the app
 
-The reader (`[slug].tsx`) opens any `TalkSlug` (`src/content/talk.ts`): the six
+The reader (`[slug].tsx`) opens any `TalkSlug` (`packages/content/talk.ts`): the six
 core talks or a "More sutta". The extra ones have no Chinese, audio, illustration
 or source alignment, so on those pages:
 
@@ -108,12 +108,12 @@ unchanged. Home lists the extra talks under the six (English copy, as on the web
   reading counts when the reader scrolls to the end by hand and has had the page open
   for at least a third of a normal reading time. Following the audio doesn't count.
   Carrying on part-way is the same reading; going back to the top starts another.
-- **Topics** (`content/topics.ts`): one category and a few tags per talk, from
+- **Topics** (`packages/content/topics.ts`, shared with the website): one category and a few tags per talk, from
   `packages/content/sutta-tags.json`. `scripts/draft-suttas.ts tag` (on
   `feat/draft-suttas`) writes that file, so change the lists there. A new tag needs its
   Chinese name in `topics.ts`. `/topic/<name>` lists the talks; a category and a tag can
   differ only by a capital ("Meditation", "meditation").
-- **Daily reading** (`content/readings.ts`): one whole talk a day, the same for everyone, by
+- **Daily reading** (`packages/content/readings.ts`, shared with the website): one whole talk a day, the same for everyone, by
   calendar date. It goes round `SUTTAS` and then `MORE_SUTTAS`, so a new talk joins as soon as
   it is published (that shifts the order once). Chinese readers get the six core talks. The
   card and the notification show the talk's title and teaser, never a passage, so they make

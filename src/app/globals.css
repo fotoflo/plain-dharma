@@ -18,6 +18,7 @@
   --color-accent-strong: var(--color-accent-strong-raw);
   --color-link: var(--color-link-raw);
   --color-divider: var(--color-border-warm);
+  --color-sheet: var(--color-sheet-raw);
 
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
@@ -65,6 +66,8 @@
   --color-accent-strong-raw: #b25916;
   --color-link-raw: #8b3a0f;
   --color-border-warm: #e0d4b8;
+  /* Cards, the player bar and sheets: a step lighter than the page. */
+  --color-sheet-raw: #fbf7ec;
 
   /* Margin Notes highlight — a warm amber wash over cream; dark ink stays well
      above WCAG AA on top of it. -strong is the hover / flash state. */
@@ -117,6 +120,7 @@
   --color-accent-strong-raw: #b25916;
   --color-link-raw: #e0a05a;
   --color-border-warm: #283450;
+  --color-sheet-raw: #18233d;
 
   /* Warm glow against the night sky; off-white reading ink stays legible. */
   --color-highlight: rgba(224, 131, 58, 0.30);
@@ -173,11 +177,11 @@ html.reading-size-xl { --reading-scale: 1.35; }
    ──────────────────────────────────────────────────────────────────────────── */
 html:not(.dark).contrast-low  { --reading-ink: #5c4d3a; }
 html:not(.dark).contrast-med  { --reading-ink: #1f1812; }
-html:not(.dark).contrast-high { --reading-ink: #000000; --color-bg: #ffffff; }
+html:not(.dark).contrast-high { --reading-ink: #000000; --color-bg: #ffffff; --color-sheet-raw: #ffffff; }
 
-html.dark.contrast-low  { --reading-ink: #9a9285; --color-bg: #000000; }
+html.dark.contrast-low  { --reading-ink: #9a9285; --color-bg: #000000; --color-sheet-raw: #14161c; }
 html.dark.contrast-med  { --reading-ink: #ece3d2; --color-bg: #101a30; }
-html.dark.contrast-high { --reading-ink: #ffffff; --color-bg: #000000; }
+html.dark.contrast-high { --reading-ink: #ffffff; --color-bg: #000000; --color-sheet-raw: #14161c; }
 
 /* ── Reader font choice ──────────────────────────────────────────────────────
    font-serif-pref: keeps Garamond Libre (the default — no-op class).
@@ -402,6 +406,24 @@ html.font-accessible-pref .reading-head :where(h1, h2, p) {
     text-decoration: underline;
     text-decoration-color: var(--color-link-raw);
     text-underline-offset: 0.2em;
+  }
+
+  /* ── Sheets and the player bar ───────────────────────────────────────────
+     The player sets --player-bar on <html> while something is loaded, so the
+     other fixed buttons, and the end of the page, clear it. */
+  html:has(dialog[open]) {
+    overflow: hidden;
+    scrollbar-gutter: stable;
+  }
+  .sheet::backdrop {
+    background: rgb(0 0 0 / 0.35);
+  }
+  body {
+    padding-bottom: var(--player-bar, 0px);
+  }
+  /* The words an Ask answer pointed to. See src/lib/words.ts. */
+  ::highlight(asked-words) {
+    background-color: var(--color-highlight-strong);
   }
 
   /* ── Margin Notes marks ──────────────────────────────────────────────────

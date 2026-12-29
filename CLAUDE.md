@@ -60,9 +60,11 @@ Adding a new sutta = update `SUTTAS`, add to `SUTTA_META`/`SUTTA_DISPLAY`, drop 
 - `audio.ts` — platform-agnostic audio types + the pure `combineManifests` stitcher; `getAudioFileUrl` resolves a track to its CDN URL via `assets.ts`
 - `assets.ts` — `assetUrl`/`assetDownloadUrl`/`assetSize`/`hasAsset`: resolve a bucket-relative path to its public Supabase CDN URL (cache-busted from `asset-version.json`). The one place that knows where the heavy binaries live; used by both web and mobile
 
+- `talk.ts`, `readings.ts`, `topics.ts` — any talk by slug (the six and the newer ones), the talk for each day, and categories and tags
+
 **Web-only content modules** (stay under `src/content/`):
 - `illustrations.ts` — `getIllustrationUrl(slug)` returns the CDN URL via `assetUrl` (no `fs` — safe anywhere)
-- `audio.ts` — a shim that re-exports `@plain-dharma/content/audio` and adds the `fs`-based manifest reader (`getAudioManifest`/`getCombinedAudioManifest`): reads the local `manifest.json` for metadata, resolves track URLs to the CDN
+- `audio.ts` — a shim that re-exports `@plain-dharma/content/audio` and adds the `fs`-based manifest reader (`getPlaylist` for the site-wide player, `getAudioManifest`/`getCombinedAudioManifest` for samples): reads the local `manifest.json` for metadata, resolves track URLs to the CDN
 - `en_tts/`, `zh_tts/` — TTS narration source text (intentionally distinct from the reading MDX); consumed by `scripts/generate-audio.ts`
 
 **Illustration pipeline.** `scripts/generate-illustrations.ts` calls Gemini's image model (tries several model names — Google's preview endpoints rename often; update `MODEL_CANDIDATES` when they change), writes to `public/illustrations/{slug}.png`, skips slugs whose file already exists (safe re-runs). Then `scripts/transparentize-illustrations.ts` alpha-fades the near-white Gemini background to transparent (luma > 0.86 + low saturation, soft edge) using ImageMagick if available, else `sharp`. Optional `{slug}-dark.png` variants render via `dark:hidden` / `hidden dark:block` in `SuttaIllustration.tsx` (CSS-only, no hydration).
@@ -92,6 +94,7 @@ Adding a new sutta = update `SUTTAS`, add to `SUTTA_META`/`SUTTA_DISPLAY`, drop 
 - `dev-workflow.md` — ngrok, MDX authoring, phone-on-LAN
 - `deployment.md` — Vercel project `fastmonitor/plain-dharma`, DNS, static-export compatibility
 - `narration.md` — readers recording talks in the app: takes, audio session, upload, storage alert
+- `web-reader.md` — the website's player, "•••" menu, Ask pages, daily reading, and what it keeps in the browser
 - `ask.md` — the search over every sutta and the Ask tab's answers: index, live table, functions, daily limits, API key
 - `mobile.md` — React Native (Expo) app, pnpm monorepo (`apps/mobile` + `packages/content`), shared content, audio/offline
 

@@ -12,6 +12,7 @@ export interface MarginaliaStrings {
   copy: string;
   copied: string;
   share: string;
+  ask: string;
   // mark popover
   addNote: string;
   editNote: string;
@@ -62,6 +63,7 @@ export const MARGINALIA_STRINGS: MarginaliaStrings = {
   copy: "Copy",
   copied: "Copied",
   share: "Share",
+  ask: "Ask",
 
   addNote: "Add note",
   editNote: "Edit note",

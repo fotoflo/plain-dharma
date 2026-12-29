@@ -99,8 +99,8 @@ const FAQ: { q: string; a: React.ReactNode }[] = [
       <>
         Yes, for anything, with no permission needed. The translation, the
         images and the videos are free (creative commons, dedicated to the
-        public domain). A link back to plaindharma.com is welcome but not
-        required.
+        public domain). A link back to{" "}
+        <Link href="/">plaindharma.com</Link> is welcome but not required.
       </>
     ),
   },

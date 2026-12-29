@@ -1,10 +1,18 @@
 import Link from "next/link";
 import { assetUrl } from "@plain-dharma/content/assets";
 import { getSuttasInOrder, type Locale, type SuttaMeta } from "@/content";
+import { getPlaylist } from "@/content/audio";
+import { MORE_SUTTA_GROUPS, PATH_STEPS } from "@plain-dharma/content/more";
 import { getStrings } from "@plain-dharma/content/strings";
+import { categoriesIn } from "@plain-dharma/content/topics";
 import { localizedHref } from "@/lib/locale-href";
 import { SuttaIllustration } from "@/components/SuttaIllustration";
+import { ListenButton } from "@/components/player/ListenButton";
+import { HomeToday } from "@/components/talk/HomeToday";
+import { TalkCard } from "@/components/talk/TalkCard";
+import { TopicChips } from "@/components/talk/TopicChips";
 import { Wash } from "@/components/Wash";
+import { minutesOf, type Playlist } from "@/lib/playlist";
 import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { StoreBadges } from "@/components/StoreBadges";
 import { APP_LINKS, APP_PUBLISHED } from "@/lib/app-links";
@@ -36,8 +44,15 @@ const HERO_SPOTS: HeroSpot[] = [
   { sizeClass: "lg:h-48 lg:w-48", offsetClass: "lg:mt-8" },        // ~192px (scale), dropped
 ];
 
-export function HomeView({ locale }: { locale: Locale }) {
+/** Our other suttas, in path order, each under the name of its step or group. */
+const MORE = [
+  ...PATH_STEPS.flatMap((step) => step.suttas.map((slug) => ({ slug, label: step.name }))),
+  ...MORE_SUTTA_GROUPS.flatMap((g) => g.suttas.map((slug) => ({ slug, label: g.title }))),
+];
+
+export async function HomeView({ locale }: { locale: Locale }) {
   const s = getStrings(locale);
+  const playlist = await getPlaylist(locale);
   const suttasInOrder = getSuttasInOrder(locale);
   const topRow = suttasInOrder.slice(0, 3);
   const bottomRow = suttasInOrder.slice(3, 6);
@@ -116,80 +131,69 @@ export function HomeView({ locale }: { locale: Locale }) {
         </p>
       </section>
 
-      {/* DOWNLOAD THE BOOK — cover render + formats + store badges, placed
-          directly under the hero so it reads above the fold. Shows on both
+      <HomeToday locale={locale} />
+
+      <section className="mx-auto mt-14 max-w-4xl">
+        <h2 className="font-serif text-3xl font-bold leading-tight text-ink">
+          {s.home.sixTeachingsLabel}
+        </h2>
+        <ul className="mt-5 grid gap-4 sm:grid-cols-2">
+          {suttasInOrder.map(({ slug }) => (
+            <li key={slug}>
+              <TalkCard
+                locale={locale}
+                slug={slug}
+                minutes={playlist ? minutesOf(playlist, slug) : undefined}
+              />
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      {/* EN-only: these translations have no ZH text. */}
+      {locale === "en" && (
+        <section className="mx-auto mt-14 max-w-4xl">
+          <h2 className="font-serif text-3xl font-bold leading-tight text-ink">{s.app.moreSuttas}</h2>
+          <p className="mt-2 font-serif text-lg text-ink/80">{s.app.moreSuttasNote}</p>
+          <ul className="mt-5 grid gap-4 sm:grid-cols-2">
+            {MORE.map(({ slug, label }) => (
+              <li key={slug}>
+                <TalkCard locale={locale} slug={slug} label={label} />
+              </li>
+            ))}
+          </ul>
+          <p className="mt-5 font-sans text-base">
+            <Link href="/path">Walk the Eightfold Path, step by step →</Link>
+          </p>
+        </section>
+      )}
+
+      <section className="mx-auto mt-14 max-w-4xl">
+        <h2 className="font-serif text-3xl font-bold leading-tight text-ink">{s.app.topics}</h2>
+        <div className="mt-5">
+          <TopicChips locale={locale} topics={categoriesIn(locale)} />
+        </div>
+      </section>
+
+      {/* THE BOOK — cover render + formats + store badges. Shows on both
           locales but always points at the EN download route. */}
-      <BookSection locale={locale} />
+      <BookSection locale={locale} playlist={playlist} />
 
       {/* APP BAND — the phone + the app pitch + the install CTA. Borderless
           (no card) so it breathes between the bordered book card above and the
           newsletter below rather than stacking a third heavy box. */}
       <AppBand locale={locale} />
 
-      {/* Newsletter signup — placed between the book CTA and the list so it's
-          visible above the fold on most desktops but doesn't interrupt the
-          editorial composition above. */}
       <section className="mt-20">
         <div className="mx-auto max-w-2xl">
           <NewsletterSignup />
         </div>
       </section>
-
-      {/* Existing list of the six teachings */}
-      <section className="mt-20">
-        <h2 className="font-sans text-xs uppercase tracking-[0.2em] text-ink/65">
-          {s.home.sixTeachingsLabel}
-        </h2>
-        <ul className="mt-6 divide-y divide-divider/80 border-y border-divider/80">
-          {suttasInOrder.map((sutta) => (
-            <li key={sutta.slug}>
-              <Link
-                href={localizedHref(locale, sutta.slug)}
-                className="group flex flex-col gap-3 py-8 no-underline hover:no-underline sm:flex-row sm:items-center sm:justify-between sm:gap-8"
-              >
-                <div className="flex flex-1 items-center gap-5">
-                  <SuttaIllustration
-                    slug={sutta.slug}
-                    alt=""
-                    width={80}
-                    height={80}
-                    className="h-20 w-20 flex-shrink-0 object-contain"
-                  />
-                  <div className="flex-1 space-y-2">
-                    <div className="flex items-baseline gap-3">
-                      <span className="font-sans text-base font-semibold tracking-wide text-accent">
-                        {String(sutta.ordinal).padStart(2, "0")}
-                      </span>
-                      <h3 className="font-serif text-2xl leading-snug text-ink group-hover:text-accent">
-                        {sutta.title}
-                      </h3>
-                    </div>
-                    <p className="font-serif text-base italic text-ink/70">
-                      {sutta.teaser}
-                    </p>
-                  </div>
-                </div>
-                <span className="font-sans text-xs uppercase tracking-wider text-link sm:flex-shrink-0">
-                  {sutta.kicker_override ?? sutta.pali_name}
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-        {/* EN-only: these translations have no ZH text. */}
-        {locale === "en" && (
-          <p className="mt-6 font-sans text-sm">
-            <Link href="/more-suttas" className="text-link hover:text-accent">
-              More suttas →
-            </Link>
-          </p>
-        )}
-      </section>
     </div>
   );
 }
 
-function BookSection({ locale }: { locale: Locale }) {
+function BookSection({ locale, playlist }: { locale: Locale; playlist: Playlist | null }) {
   const s = getStrings(locale);
   return (
     <section className="relative mt-24 overflow-hidden rounded-2xl border border-divider/70 px-6 py-14 sm:py-16">
@@ -233,12 +237,14 @@ function BookSection({ locale }: { locale: Locale }) {
             >
               {s.home.bookCtaPaperback}
             </a>
-            <Link
-              href={`${localizedHref(locale, "read")}?play=1`}
-              className="inline-flex items-center justify-center rounded-full border border-divider px-6 py-2.5 font-sans text-sm font-medium text-ink no-underline hover:no-underline hover:border-accent"
-            >
-              {s.home.bookCtaListen}
-            </Link>
+            {playlist && (
+              <ListenButton
+                playlist={playlist}
+                className="inline-flex items-center justify-center rounded-full border border-divider px-6 py-2.5 font-sans text-sm font-medium text-ink hover:border-accent"
+              >
+                {s.home.bookCtaListen}
+              </ListenButton>
+            )}
             <a
               href={SPOTIFY_SHOW_URL}
               target="_blank"

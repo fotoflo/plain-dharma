@@ -1,7 +1,7 @@
 /**
  * Publish the ARCHIVE — every superseded narration take, the pacing
  * experiments, the un-stretched TTS masters, and the older book builds — to the
- * public `assets` bucket under an `archive/` prefix, and write the curated
+ * public R2 bucket under an `archive/` prefix, and write the curated
  * index the /assets page renders.
  *
  * Why: these recordings only ever existed on one laptop. The May 27 English
@@ -16,30 +16,38 @@
  * asset-version.json rather than rewriting it.
  *
  * Outputs:
- *   - bucket:  assets/archive/**
+ *   - bucket:  plain-dharma-assets/archive/**
  *   - commit:  packages/content/archive.json      (the curated index)
  *   - commit:  packages/content/asset-version.json (merged: hashes + sizes)
  *
- * Requires in .env.local: NEXT_PUBLIC_SUPABASE_URL and SUPABASE_SECRET_KEY
- * (or SUPABASE_SERVICE_ROLE_KEY). Run:
+ * Requires R2_ACCESS_KEY_ID and R2_SECRET_ACCESS_KEY in .env.local (see
+ * scripts/lib/r2.ts). Run:
  *   pnpm publish-archive            # upload + write both files
  *   pnpm publish-archive --dry-run     # plan only, no network writes
  *   pnpm publish-archive --index-only  # rebuild archive.json, upload nothing
  */
 
-import { createClient } from "@supabase/supabase-js";
 import { execFileSync } from "node:child_process";
-import { createHash } from "node:crypto";
 import { existsSync, readFileSync, readdirSync, statSync, writeFileSync } from "node:fs";
-import { basename, dirname, extname, join, relative } from "node:path";
+import { basename, dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
+
+import {
+  ASSETS_BUCKET as BUCKET,
+  bucketKeyFor,
+  contentType,
+  getObject,
+  listKeys,
+  putObject,
+  versionHash,
+  type VersionEntry,
+} from "./lib/r2";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const WORKTREE = join(ROOT, ".claude/worktrees/rn-mobile/public/audio");
 const DIST = join(ROOT, "dist");
 const VERSION_MAP_PATH = join(ROOT, "packages/content/asset-version.json");
 const ARCHIVE_INDEX_PATH = join(ROOT, "packages/content/archive.json");
-const BUCKET = "assets";
 const PREFIX = "archive";
 const DRY = process.argv.includes("--dry-run");
 // Rebuild archive.json from what's already published, without re-uploading a
@@ -47,49 +55,7 @@ const DRY = process.argv.includes("--dry-run");
 // shape/labels are. Use after changing how the page groups tracks.
 const INDEX_ONLY = process.argv.includes("--index-only");
 
-const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
-const key = process.env.SUPABASE_SECRET_KEY ?? process.env.SUPABASE_SERVICE_ROLE_KEY;
-if (!url || !key) {
-  console.error(
-    "ERROR: need NEXT_PUBLIC_SUPABASE_URL and SUPABASE_SECRET_KEY " +
-      "(or SUPABASE_SERVICE_ROLE_KEY) in .env.local.\n" +
-      "Get a secret key at:\n" +
-      "  https://supabase.com/dashboard/project/ffoiltrarbdbibmymlqm/settings/api-keys"
-  );
-  process.exit(1);
-}
-const supabase = createClient(url, key, { auth: { persistSession: false } });
-
-// ── shared helpers (same contract as upload-assets-to-supabase.ts) ───────────
-
-function contentType(path: string): string {
-  switch (extname(path).toLowerCase()) {
-    case ".mp3": return "audio/mpeg";
-    case ".m4b": return "audio/mp4";
-    case ".json": return "application/json";
-    case ".pdf": return "application/pdf";
-    case ".epub": return "application/epub+zip";
-    case ".png": return "image/png";
-    case ".jpg":
-    case ".jpeg": return "image/jpeg";
-    case ".mdx":
-    case ".md": return "text/markdown; charset=utf-8";
-    default: return "application/octet-stream";
-  }
-}
-
-/** Supabase rejects non-ASCII object keys; substitute a stable hash per segment. */
-function bucketKeyFor(relKey: string): string {
-  return relKey
-    .split("/")
-    .map((seg) => {
-      if (/^[A-Za-z0-9._-]+$/.test(seg)) return seg;
-      const dot = seg.lastIndexOf(".");
-      const ext = dot >= 0 && /^\.[A-Za-z0-9]+$/.test(seg.slice(dot)) ? seg.slice(dot) : "";
-      return createHash("sha1").update(seg).digest("hex").slice(0, 16) + ext;
-    })
-    .join("/");
-}
+// ── shared helpers ────────────────────────────────────────────────────────────
 
 function* walk(dir: string): Generator<string> {
   for (const e of readdirSync(dir, { withFileTypes: true })) {
@@ -352,7 +318,6 @@ function buildGroups(): Group[] {
 
 // ── main ─────────────────────────────────────────────────────────────────────
 
-type VersionEntry = { v: string; bytes: number; key?: string };
 /** One row in archive.json — what the page actually renders. */
 type IndexItem = {
   label: string;
@@ -399,20 +364,14 @@ async function main(): Promise<void> {
       let bytes = map[item.path]?.bytes ?? 0;
       if (!INDEX_ONLY) {
         const buf = readFileSync(item.src);
-        const v = createHash("sha256").update(buf).digest("hex").slice(0, 8);
+        const v = versionHash(buf);
         // Already published byte-for-byte — re-uploading 190 MB to change a
         // label would be pure waste, so re-runs only send what actually changed.
         if (map[item.path]?.v === v) {
           skipped += 1;
           bytes = buf.length;
         } else {
-        const { error } = await supabase.storage
-          .from(BUCKET)
-          .upload(bucketKey, buf, { contentType: contentType(item.src), upsert: true });
-        if (error) {
-          console.error(`  ✗ ${bucketKey}: ${error.message}`);
-          process.exit(1);
-        }
+        await putObject(BUCKET, bucketKey, buf, contentType(item.src));
         map[item.path] = {
           v,
           bytes: buf.length,
@@ -440,15 +399,14 @@ async function main(): Promise<void> {
   // put them there) but were never in the version map, so nothing could link
   // them. Hash the REMOTE bytes — two of them are older takes than anything on
   // disk, superseded by the June 26 front-matter re-record.
-  const masters = await listRemote("audio-masters");
+  const masters = await listKeys(BUCKET, "audio-masters/");
   const masterItems: IndexItem[] = [];
   for (const path of masters) {
     let bytes = map[path]?.bytes ?? 0;
     if (!INDEX_ONLY || !bytes) {
-      const { data } = await supabase.storage.from(BUCKET).download(path);
-      if (!data) continue;
-      const buf = Buffer.from(await data.arrayBuffer());
-      map[path] = { v: createHash("sha256").update(buf).digest("hex").slice(0, 8), bytes: buf.length };
+      const buf = await getObject(BUCKET, path);
+      if (!buf) continue;
+      map[path] = { v: versionHash(buf), bytes: buf.length };
       bytes = buf.length;
     }
     const [, , slug] = path.split("/");
@@ -502,18 +460,6 @@ async function main(): Promise<void> {
           `(${done - skipped} uploaded, ${skipped} already current)`
   );
   console.log(`[archive] wrote ${relative(ROOT, ARCHIVE_INDEX_PATH)} + merged ${relative(ROOT, VERSION_MAP_PATH)}`);
-}
-
-/** Every object key under a bucket prefix. */
-async function listRemote(prefix: string, out: string[] = []): Promise<string[]> {
-  const { data, error } = await supabase.storage.from(BUCKET).list(prefix, { limit: 1000 });
-  if (error || !data) return out;
-  for (const e of data) {
-    const p = `${prefix}/${e.name}`;
-    if (e.id === null) await listRemote(p, out);
-    else if (e.name !== ".DS_Store") out.push(p);
-  }
-  return out;
 }
 
 main().catch((err) => {

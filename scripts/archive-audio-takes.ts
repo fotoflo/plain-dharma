@@ -1,9 +1,9 @@
 /**
- * Archive EVERY audio take to Supabase Storage — a durable, deduplicated take
+ * Archive EVERY audio take to Cloudflare R2 — a durable, deduplicated take
  * library, so no recording is ever lost across regenerations. Non-destructive:
- * it never touches the public `assets` bucket the live site plays from.
+ * it never touches the public bucket the live site plays from.
  *
- * Structure (private `audio-archive` bucket):
+ * Structure (private `plain-dharma-audio-archive` bucket):
  *   <locale>/<slug>/<section>/<date>-<kind>[-takeN].mp3
  *     date = the take's recording date (file mtime, YYYY-MM-DD)
  *     kind ∈ current | fast | orig | candidate   (inferred from the local path)
@@ -14,29 +14,20 @@
  * name and never overwrites an older one. A content hash underneath means
  * identical bytes are skipped (no dupes). Run before/after any generate-audio.
  *
- * Requires in .env.local: NEXT_PUBLIC_SUPABASE_URL and SUPABASE_SECRET_KEY
- * (or SUPABASE_SERVICE_ROLE_KEY). Run:
+ * Requires R2_ACCESS_KEY_ID and R2_SECRET_ACCESS_KEY in .env.local (see
+ * scripts/lib/r2.ts). Run:
  *   node --env-file=.env.local --import tsx scripts/archive-audio-takes.ts
  */
 
-import { createClient } from "@supabase/supabase-js";
-import { createHash } from "node:crypto";
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { ARCHIVE_BUCKET as BUCKET, getObject, putObject, versionHash } from "./lib/r2";
+
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const AUDIO_DIR = join(ROOT, "public", "audio");
-const BUCKET = "audio-archive";
 const INDEX = "_index.json";
-
-const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
-const key = process.env.SUPABASE_SECRET_KEY ?? process.env.SUPABASE_SERVICE_ROLE_KEY;
-if (!url || !key) {
-  console.error("ERROR: need NEXT_PUBLIC_SUPABASE_URL + SUPABASE_SECRET_KEY in .env.local");
-  process.exit(1);
-}
-const supabase = createClient(url, key, { auth: { persistSession: false } });
 
 type Take = { locale: string; slug: string; section: string; kind: string; date: string; sha: string; bytes: number; src: string; dest: string };
 
@@ -63,26 +54,14 @@ function classify(rel: string): { locale: string; slug: string; section: string;
   return { locale, slug, section: strip(tail), kind: "current" };
 }
 
-async function ensureBucket(): Promise<void> {
-  const { data } = await supabase.storage.getBucket(BUCKET);
-  if (data) return;
-  const { error } = await supabase.storage.createBucket(BUCKET, { public: false });
-  if (error) throw error;
-  console.log(`[archive] created private bucket "${BUCKET}"`);
-}
-
 async function loadIndex(): Promise<Record<string, Take>> {
-  const { data } = await supabase.storage.from(BUCKET).download(INDEX);
-  if (!data) return {};
-  try {
-    return JSON.parse(await data.text());
-  } catch {
-    return {};
-  }
+  // A missing index means a fresh archive. Any other failure must throw: carrying
+  // on with an empty index would overwrite the real one.
+  const data = await getObject(BUCKET, INDEX);
+  return data ? JSON.parse(data.toString("utf8")) : {};
 }
 
 async function main(): Promise<void> {
-  await ensureBucket();
   const index = await loadIndex();
   const seenSha = new Set(Object.values(index).map((t) => t.sha));
 
@@ -94,7 +73,7 @@ async function main(): Promise<void> {
     const rel = relative(AUDIO_DIR, file).split(/[\\/]/).join("/");
     const { locale, slug, section, kind } = classify(rel);
     const buf = readFileSync(file);
-    const sha = createHash("sha256").update(buf).digest("hex").slice(0, 8);
+    const sha = versionHash(buf);
     byKind[kind] = (byKind[kind] ?? 0) + 1;
     if (seenSha.has(sha)) continue; // identical bytes already archived — no dupe
 
@@ -103,26 +82,14 @@ async function main(): Promise<void> {
     let dest = `${base}.mp3`;
     for (let n = 2; index[dest]; n++) dest = `${base}-take${n}.mp3`; // same date+kind, different audio
 
-    const { error } = await supabase.storage
-      .from(BUCKET)
-      .upload(dest, buf, { contentType: "audio/mpeg", upsert: true });
-    if (error) {
-      console.error(`  ✗ ${dest}: ${error.message}`);
-      process.exit(1);
-    }
+    await putObject(BUCKET, dest, buf);
     index[dest] = { locale, slug, section, kind, date, sha, bytes: buf.length, src: rel, dest };
     seenSha.add(sha);
     added += 1;
     if (added % 15 === 0) console.log(`  …+${added} new takes`);
   }
 
-  const { error } = await supabase.storage
-    .from(BUCKET)
-    .upload(INDEX, Buffer.from(JSON.stringify(index, null, 2)), {
-      contentType: "application/json",
-      upsert: true,
-    });
-  if (error) throw error;
+  await putObject(BUCKET, INDEX, Buffer.from(JSON.stringify(index, null, 2)));
 
   const total = Object.keys(index).length;
   console.log(

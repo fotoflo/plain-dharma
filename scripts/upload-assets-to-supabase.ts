@@ -1,6 +1,6 @@
 /**
- * Upload the heavy binary assets to the PUBLIC Supabase Storage bucket `assets`
- * and write the version map the site reads at build time.
+ * Upload the heavy binary assets to the public Cloudflare R2 bucket
+ * (`plain-dharma-assets`) and write the version map the site reads at build time.
  *
  * Why: the mp3s, illustrations, and download bundles used to live in git and be
  * served from Vercel /public. Regenerating audio re-committed fresh blobs, so
@@ -15,10 +15,8 @@
  *   illustrations/<file>.png          + originals.zip
  *   downloads/<file>                   (m4b, pdf, epub, jpg covers, *.zip)
  *
- * Requires in .env.local (upload only — reading a public bucket needs no key):
- *   NEXT_PUBLIC_SUPABASE_URL
- *   SUPABASE_SECRET_KEY            (sb_secret_…)  — or —  SUPABASE_SERVICE_ROLE_KEY
- *   Get one: https://supabase.com/dashboard/project/ffoiltrarbdbibmymlqm/settings/api-keys
+ * Requires R2_ACCESS_KEY_ID and R2_SECRET_ACCESS_KEY in .env.local (upload only;
+ * reading the public files needs no key). See scripts/lib/r2.ts.
  *
  * Run (after `pnpm build-remix-assets` so the zips exist):
  *   pnpm upload-assets
@@ -28,8 +26,6 @@
  *   pnpm upload-assets --only audio/en/how-to-decide/,downloads/plain-dharma.m4b   (comma-separated)
  */
 
-import { createClient } from "@supabase/supabase-js";
-import { createHash } from "node:crypto";
 import {
   existsSync,
   readFileSync,
@@ -37,8 +33,17 @@ import {
   statSync,
   writeFileSync,
 } from "node:fs";
-import { dirname, extname, join, relative } from "node:path";
+import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
+
+import {
+  ASSETS_BUCKET as BUCKET,
+  bucketKeyFor,
+  contentType,
+  putObject,
+  versionHash,
+  type VersionEntry,
+} from "./lib/r2";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const PUBLIC_DIR = join(ROOT, "public");
@@ -48,82 +53,14 @@ const VERSION_MAP_PATH = join(
   "content",
   "asset-version.json"
 );
-const BUCKET = "assets";
 
-const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
-const key =
-  process.env.SUPABASE_SECRET_KEY ?? process.env.SUPABASE_SERVICE_ROLE_KEY;
-
-if (!url || !key) {
-  console.error(
-    "ERROR: need NEXT_PUBLIC_SUPABASE_URL and SUPABASE_SECRET_KEY " +
-      "(or SUPABASE_SERVICE_ROLE_KEY) in .env.local.\n" +
-      "Get a secret key at:\n" +
-      "  https://supabase.com/dashboard/project/ffoiltrarbdbibmymlqm/settings/api-keys"
-  );
-  process.exit(1);
-}
-
-const supabase = createClient(url, key, { auth: { persistSession: false } });
-
-function contentType(path: string): string {
-  switch (extname(path).toLowerCase()) {
-    case ".mp3":
-      return "audio/mpeg";
-    case ".json":
-      return "application/json";
-    case ".png":
-      return "image/png";
-    case ".jpg":
-    case ".jpeg":
-      return "image/jpeg";
-    case ".pdf":
-      return "application/pdf";
-    case ".epub":
-      return "application/epub+zip";
-    case ".m4b":
-      return "audio/mp4";
-    case ".zip":
-      return "application/zip";
-    case ".mp4":
-      return "video/mp4";
-    case ".mdx":
-    case ".md":
-      return "text/markdown; charset=utf-8";
-    default:
-      return "application/octet-stream";
-  }
-}
-
-/**
- * Supabase Storage rejects non-ASCII object keys (it decodes percent-encoding
- * before validating, so encoding doesn't help). Some zh narration files keep
- * Chinese names (e.g. `02-同一把火，烧遍一切.mp3`). For any path segment that
- * isn't already ASCII-safe, substitute a deterministic `<sha1>.<ext>` so the
- * bucket key is pure ASCII. The local filename is unchanged; assetUrl maps the
- * original (Chinese) relative path to this key via the version map's `key`.
- */
-function bucketKeyFor(relKey: string): string {
-  return relKey
-    .split("/")
-    .map((seg) => {
-      if (/^[A-Za-z0-9._-]+$/.test(seg)) return seg;
-      const dot = seg.lastIndexOf(".");
-      const ext = dot >= 0 && /^\.[A-Za-z0-9]+$/.test(seg.slice(dot))
-        ? seg.slice(dot)
-        : "";
-      return createHash("sha1").update(seg).digest("hex").slice(0, 16) + ext;
-    })
-    .join("/");
-}
-
-/** Recursively yield files under `dir`, skipping any `candidates/` subtree. */
+/** Recursively yield files under `dir`, skipping any `candidates/` subtree and .DS_Store. */
 function* walk(dir: string): Generator<string> {
   for (const entry of readdirSync(dir, { withFileTypes: true })) {
     if (entry.isDirectory()) {
       if (entry.name === "candidates") continue;
       yield* walk(join(dir, entry.name));
-    } else if (entry.isFile()) {
+    } else if (entry.isFile() && entry.name !== ".DS_Store") {
       yield join(dir, entry.name);
     }
   }
@@ -158,25 +95,7 @@ function collect(): string[] {
   return out;
 }
 
-async function ensureBucket(): Promise<void> {
-  const { data } = await supabase.storage.getBucket(BUCKET);
-  if (data) {
-    if (!data.public) {
-      await supabase.storage.updateBucket(BUCKET, { public: true });
-      console.log(`[assets] made bucket "${BUCKET}" public`);
-    }
-    return;
-  }
-  const { error } = await supabase.storage.createBucket(BUCKET, {
-    public: true,
-  });
-  if (error) throw error;
-  console.log(`[assets] created public bucket "${BUCKET}"`);
-}
-
 async function main(): Promise<void> {
-  await ensureBucket();
-
   // --only <prefix>[,<prefix>…]: upload just the files under those bucket paths, so publishing a
   // new folder (say downloads/shorts/) doesn't re-push every local file, some of
   // which may be older than what's already in the bucket.
@@ -204,34 +123,25 @@ async function main(): Promise<void> {
   //
   // Entries for genuinely deleted objects are pruned by
   // `pnpm sync-version-map --prune`, which checks the bucket first.
-  const existing: Record<string, { v: string; bytes: number; key?: string }> =
+  const existing: Record<string, VersionEntry> =
     existsSync(VERSION_MAP_PATH)
       ? JSON.parse(readFileSync(VERSION_MAP_PATH, "utf8"))
       : {};
-  const versionMap: Record<
-    string,
-    { v: string; bytes: number; key?: string }
-  > = { ...existing };
+  const versionMap: Record<string, VersionEntry> = { ...existing };
   const carried = Object.keys(versionMap).length;
   let uploaded = 0;
   let bytes = 0;
 
   for (const file of files) {
     // `path` is the original relative path (the key callers pass to assetUrl,
-    // possibly containing Chinese). `bucketKey` is the ASCII key Supabase will
-    // accept — equal to `path` for ASCII files.
+    // possibly containing Chinese). `bucketKey` is the ASCII key it is
+    // stored under — equal to `path` for ASCII files.
     const path = relative(PUBLIC_DIR, file).split(/[\\/]/).join("/");
     const bucketKey = bucketKeyFor(path);
     const buf = readFileSync(file);
-    const { error } = await supabase.storage
-      .from(BUCKET)
-      .upload(bucketKey, buf, { contentType: contentType(file), upsert: true });
-    if (error) {
-      console.error(`  ✗ ${bucketKey}: ${error.message}`);
-      process.exit(1);
-    }
+    await putObject(BUCKET, bucketKey, buf, contentType(file));
     versionMap[path] = {
-      v: createHash("sha256").update(buf).digest("hex").slice(0, 8),
+      v: versionHash(buf),
       bytes: statSync(file).size,
       ...(bucketKey !== path ? { key: bucketKey } : {}),
     };

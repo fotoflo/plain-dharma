@@ -2,7 +2,7 @@
 //
 // No fs/network here. Web reads per-sutta manifests from disk at build time
 // (apps' src/content/audio.ts keeps those fs readers); mobile fetches the same
-// manifests over HTTP. The mp3s themselves live in the public Supabase bucket,
+// manifests over HTTP. The mp3s themselves live in the public R2 bucket,
 // so file URLs resolve through assetUrl (see ./assets). Both platforms share
 // these types, the URL helper, and the pure combine logic for the /read playlist.
 
@@ -34,7 +34,7 @@ export type AudioManifest = {
 /**
  * Absolute CDN URL for a per-sutta audio file. `file` is a bucket-relative
  * filename ("01-opening.mp3") or `fast/<file>`; the result is the cache-busted
- * Supabase public URL. Returns the input unchanged if it's already absolute
+ * asset CDN URL. Returns the input unchanged if it's already absolute
  * (callers that pass an already-resolved manifest URL stay idempotent).
  */
 export function getAudioFileUrl(

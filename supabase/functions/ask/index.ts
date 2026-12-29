@@ -13,7 +13,7 @@
 
 import { type Answer, checked, NO_ANSWER, prompt, SCHEMA, SYSTEM, toShow } from "../_shared/answer.ts";
 import { findPassages, questionIn } from "../_shared/find.ts";
-import { help, mayBeInDanger } from "../_shared/help.ts";
+import { help, mayBeInDanger, wasInDanger } from "../_shared/help.ts";
 import { askPuku } from "../_shared/puku.ts";
 import { isOwner, relay } from "../_shared/relay.ts";
 import { admin, json, serve, sha256 } from "../_shared/server.ts";
@@ -33,6 +33,8 @@ serve(async (req) => {
   const owner = await isOwner(req);
   const open = Deno.env.get("ASK_OPEN") === "everyone" && !!pukuKey;
   if (!open && !owner) return json({ error: "Ask isn't ready yet" }, 503);
+  // For the rest of a conversation where the reader was told to get help, that is the only reply.
+  if (wasInDanger(earlier)) return json(help(question));
   // Someone may have said it a few questions ago.
   const danger = mayBeInDanger([...earlier.map((t) => t.question), question].join("\n"));
   /** Instead of an answer. Nobody in danger is told to come back tomorrow. */
@@ -45,7 +47,7 @@ serve(async (req) => {
 
   if (owner && (engine === "claude" || !pukuKey)) {
     const model = "claude-opus-5-6";
-    const r = await relay({ model, effort: "low", system: SYSTEM, schema: SCHEMA, prompt: prompt(question, shown, earlier) });
+    const r = await relay({ model, effort: "low", system: SYSTEM, schema: SCHEMA, prompt: prompt(question, shown, earlier, danger) });
     const answer = "error" in r ? null : checked(r.output, shown);
     await record("claude on the Mac", model, tokens("error" in r ? null : r.usage), answer);
     return answer ? send(answer) : without({ error: "error" in r ? r.error : "That didn't work. Try again.", limit: "relay" }, 429);
@@ -74,6 +76,7 @@ serve(async (req) => {
     question,
     shown,
     earlier,
+    danger,
   );
   const answer = r.failure ? null : checked(r.output, shown);
   await record("puku", r.model, r.used, answer);

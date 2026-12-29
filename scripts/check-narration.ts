@@ -4,10 +4,13 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { SUTTAS } from "../packages/content/index";
+import { MORE_SUTTAS } from "../packages/content/more";
 import {
   addRecording,
   allParagraphs,
   buildNarrationScript,
+  buildTextScript,
+  canNarrate,
   chooseTake,
   chosenTake,
   emptyProject,
@@ -16,6 +19,7 @@ import {
   submissionOf,
   takesFor,
 } from "../packages/content/narration";
+import { parseSubmission, TALKS } from "../supabase/functions/_shared/rules";
 
 const body = (locale: string, slug: string) =>
   readFileSync(`packages/content/${locale}/${slug}.mdx`, "utf8")
@@ -39,6 +43,37 @@ for (const locale of ["en", "zh"] as const)
     for (const p of all) assert.ok(p.text && !/[*{}]|^#|^---/m.test(p.text), `markup in: ${p.text}`);
     console.log(`${locale}/${slug}: ${script.length} sections, ${all.length} paragraphs`);
   }
+
+for (const slug of MORE_SUTTAS) {
+  const script = buildNarrationScript("en", slug, body("more/en", slug));
+  const all = allParagraphs(script);
+  assert.equal(new Set(all.map((p) => p.id)).size, all.length, `${slug}: duplicate paragraph ids`);
+  for (const p of all) assert.ok(p.text && !/[*{}[\]]|^#|^---/m.test(p.text), `markup in: ${p.text}`);
+  assert.ok(canNarrate(all.map((p) => p.text)));
+  console.log(`${slug}: ${script.length} sections, ${all.length} paragraphs`);
+}
+
+// A sutta without headings.
+const long = Array.from({ length: 50 }, (_, i) => `${i} ${"word ".repeat(100)}`);
+const text = buildTextScript("A Long One", long);
+assert.deepEqual(text.map((s) => s.id), ["title", "opening", "part-2", "part-3", "part-4"]);
+assert.deepEqual(allParagraphs(text).slice(1).map((p) => p.text), long, "nothing is lost");
+assert.equal(allParagraphs(text).at(-1)?.id, "text/49");
+assert.ok(canNarrate(long) && !canNarrate([...long, ...long, ...long]));
+
+// The server takes every talk and every sutta, and nothing else.
+assert.deepEqual([...TALKS].sort(), [...SUTTAS, ...MORE_SUTTAS].sort(), "TALKS in rules.ts is out of date");
+const sending = (slug: string) =>
+  parseSubmission({
+    locale: "en",
+    slug,
+    release: "2026-12-25",
+    contact: { name: "A", email: "a@example.com" },
+    files: [{ name: "abcdef1.m4a", durationMs: 1, bytes: 1 }],
+    takes: [{ paragraphId: "text/0", hash: "00000000", file: "abcdef1.m4a", startMs: 0, endMs: 1 }],
+  });
+for (const slug of ["trades", "sn7.21", "an1.1-10", "thag6.12"]) assert.ok(sending(slug), slug);
+for (const slug of ["", "no-such-talk", "../mn1", "mn"]) assert.equal(sending(slug), null, slug);
 
 const script = buildNarrationScript("en", "first-talk", body("en", "first-talk"));
 const [a, b, c] = allParagraphs(script);

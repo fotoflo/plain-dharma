@@ -367,6 +367,7 @@ const en = {
     // Templates: `{n}`, `{done}` and `{total}` are interpolated at render time.
     minutes: "{n} min",
     listenMinutes: "Listen, {n} min",
+    askTalk: "Ask about this talk",
     shareTalk: "Share this talk",
     myNotes: "My notes",
     talkOfSix: "Talk {n} of 6",
@@ -824,6 +825,7 @@ const zh: Strings = {
     close: "关闭",
     minutes: "{n} 分钟",
     listenMinutes: "聆听，{n} 分钟",
+    askTalk: "问问这篇开示",
     shareTalk: "分享这篇开示",
     myNotes: "我的笔记",
     talkOfSix: "第 {n} 篇，共 6 篇",

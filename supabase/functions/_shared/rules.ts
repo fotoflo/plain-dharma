@@ -1,6 +1,8 @@
 // The rules, with no Deno or network in them, so scripts/check-narration-server.ts
 // can run them in Node.
 
+import { isUid } from "./sutta-text.ts";
+
 export const MB = 1_000_000;
 /** Stop taking recordings here, so the site's own files always have room. */
 export const FULL_AT = 950 * MB;
@@ -10,7 +12,12 @@ export const MAX_TAKES = 400;
 export const MAX_TOTAL = 200 * MB;
 export const PER_EMAIL_PER_DAY = 5;
 export const RELEASES = ["2026-12-25"];
-const SLUGS = ["first-talk", "not-self", "fire-sermon", "loving-kindness", "mindfulness", "how-to-decide"];
+/** Our own talks: `SUTTAS` and `MORE_SUTTAS` in packages/content. `pnpm check-narration` compares them. */
+export const TALKS = [
+  "first-talk", "not-self", "fire-sermon", "loving-kindness", "mindfulness", "how-to-decide",
+  "naked-kassapa", "kaccana", "two-kinds-of-thought", "prince-abhaya", "advice-to-rahula", "trades",
+  "eight-excuses", "stop-bad-thoughts",
+];
 
 export type FileRow = { name: string; durationMs: number; bytes: number };
 export type TakeRow = {
@@ -49,7 +56,7 @@ export function parseSubmission(raw: unknown): Submission | null {
   const email = line(c.email, 254).toLowerCase();
   if (!name || !/^[^\s@<>,;"]+@[^\s@<>,;"]+\.[^\s@<>,;"]+$/.test(email)) return null;
   if (b.locale !== "en" && b.locale !== "zh") return null;
-  if (typeof b.slug !== "string" || !SLUGS.includes(b.slug)) return null;
+  if (typeof b.slug !== "string" || !(TALKS.includes(b.slug) || isUid(b.slug))) return null;
   if (typeof b.release !== "string" || !RELEASES.includes(b.release)) return null;
   if (!Array.isArray(b.files) || !Array.isArray(b.takes)) return null;
   if (!b.files.length || b.files.length > MAX_FILES) return null;

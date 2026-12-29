@@ -121,8 +121,9 @@ unchanged. Home lists the extra talks under the six (English copy, as on the web
 - **Daily reminder** (`lib/reminder.ts`, `components/ReminderSheet.tsx`): local
   notifications, no account or server. iOS keeps 64 pending per app, so the next 60 days
   are scheduled and topped up each time the app opens. Permission is asked for only by
-  the button in the sheet. `plugins/local-notifications-only.js` removes the remote-push
-  entitlement that expo-notifications adds; keep it listed before that plugin.
+  the button in the sheet. The app also has Apple's push permission (`aps-environment`,
+  from build 28), for notifications sent from a server. Nothing sends any yet, and the app
+  doesn't ask Apple for a push token.
   `expo-notifications` is pinned to 56.0.15, the version that shares our
   `expo-constants`; later ones install a second copy. Raise it with the next Expo update.
 - **Tabs:** Home, Read, Listen, Ask, More. Listen is the player's contents list as a page

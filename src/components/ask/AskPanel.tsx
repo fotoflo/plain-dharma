@@ -6,6 +6,9 @@ import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "rea
 import { LineIcon } from "@/components/icons";
 import { LinkedText } from "@/components/LinkedText";
 import { askSuttas, type Answer, type Passage, type Trouble } from "@/lib/ask";
+import { cardSeen, noCardToday, noteReply, soundsHard, useCards } from "@/lib/donation-card";
+
+import { DonateCard } from "./DonateCard";
 
 type Exchange = {
   /** As the reader sees it. */
@@ -13,6 +16,10 @@ type Exchange = {
   /** Null while the answer is on its way. */
   reply: Answer | Trouble | null;
 };
+
+/** Answered, and nothing in the reader's words sounds like a hard time. */
+const isCalm = ({ question, reply }: Exchange) =>
+  reply !== null && "answer" in reply && reply.answered && !soundsHard(question);
 
 /** The Ask page's conversation, for coming back from a passage. Gone when the tab reloads. */
 let kept: Exchange[] = [];
@@ -67,6 +74,11 @@ export function AskPanel({
 
   const count = talk.length;
   const waiting = talk.at(-1)?.reply === null;
+  const cards = useCards();
+  const latestReply = talk.at(-1)?.reply;
+  const cardAfterAnswer = cards.afterAnswer && count > 0 && talk.every(isCalm);
+  const cardAtStop =
+    cards.atStop && !!latestReply && "stop" in latestReply && !!latestReply.stop && !talk.some((t) => soundsHard(t.question));
   const settled = useRef(false);
   // To the new question when it's sent, and again when its answer comes, but not on
   // coming back: the browser returns to where the reader was.
@@ -83,13 +95,17 @@ export function AskPanel({
     asking.current?.abort();
     const mine = new AbortController();
     asking.current = mine;
+    if (cardAfterAnswer) cardSeen(); // and they asked on
+    if (soundsHard(question)) noCardToday();
     setTalk([...before, { question, reply: null }]);
     const earlier = before.map(({ question: q, reply }) => ({
       question: q,
       answer: reply && "answer" in reply ? reply.answer : "",
     }));
     const reply = await askSuttas(phrase(question), earlier, mine.signal);
-    if (!mine.signal.aborted) setTalk([...before, { question, reply }]);
+    if (mine.signal.aborted) return;
+    if ("answer" in reply) noteReply(reply);
+    setTalk([...before, { question, reply }]);
   };
   const leave = () => {
     asking.current?.abort();
@@ -155,6 +171,10 @@ export function AskPanel({
         );
       })}
 
+      {cardAfterAnswer && (
+        <DonateCard onKeep={() => top.current?.querySelector<HTMLInputElement>("form input")?.focus()} />
+      )}
+      {cardAtStop && <DonateCard />}
       <AskField
         placeholder={count > 0 ? "Ask a follow-up" : "Ask your own question"}
         waiting={waiting}

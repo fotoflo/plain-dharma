@@ -228,7 +228,7 @@ const en = {
       ". Plain Dharma never sees your card number. Stripe creates a customer record for the donation so we can recognize repeat donors in our dashboard.",
     h2Storage: "Cookies and local storage",
     pStorage:
-      "Besides any highlights and notes you haven't synced, the site uses your browser's local storage to remember your choices — your light/dark theme and reading preferences — so the page looks the way you left it. It also remembers there how many times you have read each talk and where you stopped, and never sends us that. Google Analytics also sets cookies, as described above. We don't use cookies for advertising.",
+      "Besides any highlights and notes you haven't synced, the site uses your browser's local storage to remember your choices — your light/dark theme and reading preferences — so the page looks the way you left it. It also remembers there how many times you have read each talk, where you stopped and how many answers Ask gave you today (to know when to show its donation card), and never sends us that. Google Analytics also sets cookies, as described above. We don't use cookies for advertising.",
     h2Ask: "Ask",
     pAsk:
       "If you use Ask, on the website or in the app, your question (with the passage, if you selected one) goes through our server to an AI service that writes the answer: Puku, run by Poridhi io Limited in Bangladesh, or Anthropic, the company that makes Claude. If you ask a follow-up, the earlier questions and answers in that conversation go with it. We don't save the question or the answer, and we don't send them your name, email or account. Each handles the question under its own privacy policy (puku.sh/privacy and anthropic.com/legal/privacy). Puku's allows it to use questions to run, analyse and improve its service, so please leave out names and private details. To keep Ask free we limit how many questions can be asked each day: we count them against scrambled forms of a random number, kept in your browser or app only for this, and of your internet address, and delete those counts within about a day. We also record how much text each answer used, but not who asked. On the website, our analytics can see that you opened the Ask page, but we keep your question and the answer out of them.",
@@ -703,7 +703,7 @@ const zh: Strings = {
       " 约束。Plain Dharma 绝不会看到你的卡号。Stripe 会为这笔捐赠创建一条客户记录，方便我们在后台辨认回头的捐赠者。",
     h2Storage: "Cookie 与本地存储",
     pStorage:
-      "除了你尚未同步的标注与笔记之外，网站还会用你浏览器的本地存储来记住你的选择——明暗主题与阅读偏好——这样页面会保持你离开时的样子。它还会在那里记住每篇开示你读过几遍、上次停在哪里，这些不会发送给我们。如上所述，Google Analytics 也会设置 Cookie。我们不会将 Cookie 用于广告。",
+      "除了你尚未同步的标注与笔记之外，网站还会用你浏览器的本地存储来记住你的选择——明暗主题与阅读偏好——这样页面会保持你离开时的样子。它还会在那里记住每篇开示你读过几遍、上次停在哪里、今天得到了几次提问的回答（用来决定何时显示捐助卡片），这些不会发送给我们。如上所述，Google Analytics 也会设置 Cookie。我们不会将 Cookie 用于广告。",
     h2Ask: "提问",
     pAsk:
       "如果你在网站或应用里使用提问功能，你的问题（以及你选中的段落）会经由我们的服务器发送给撰写回答的 AI 服务：由孟加拉国 Poridhi io Limited 运营的 Puku，或开发 Claude 的公司 Anthropic。如果你接着追问，这次对话里之前的问题和回答也会一起发送。我们不保存问题和回答，也不会把你的姓名、邮箱或账户发给它们。它们各自按照自己的隐私政策（puku.sh/privacy 和 anthropic.com/legal/privacy）处理问题。Puku 的政策允许它用这些问题来运营、分析和改进服务，所以请不要写入姓名和私人信息。为了让提问保持免费，我们限制每天的提问次数：计数时使用经过加密处理的随机编号（只为此保存在你的浏览器或应用里）和网络地址，并在大约一天内删除。我们还会记录每次回答用了多少文字，但不记录是谁提问的。在网站上，我们的分析统计能看到你打开了提问页面，但我们不让它们记录你的问题和回答。",

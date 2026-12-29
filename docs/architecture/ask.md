@@ -105,6 +105,19 @@ node --env-file=.env.local scripts/ask-usage.mts
 
 Then open http://localhost:8017, on that computer only. The script reads the package from `~/dev/components`, where it was released in v0.12.0. No costs are shown: the Mac uses a subscription, and Puku has no known price. The counts for Claude include what Claude Code adds to each question.
 
+### Your answer is ready
+
+For a reader who leaves the app before the answer comes. iPhone only, from build 31, which has Apple's push permission.
+
+1. Sending a question also sends a random ticket, and asks for permission to notify if they've never been asked. The question goes whatever they say.
+2. If they allow it, `ask-answer` keeps a hash of the ticket and the phone's push address in `ask_waiting`.
+3. When the answer comes, `ask` waits 3 seconds. If the app hasn't said it has it, the answer goes in that row, the phone is told through Expo's push service, and the address is cleared.
+4. The app collects the answer once, and the row goes. An hourly job deletes anything left after 22 hours. The question is never in the table, only on the phone.
+
+If no answer could be written, there's no notification. A tapped notification opens the Ask tab with the question and its answer, but not the turns before it.
+
+Needs a push key from Apple, kept by Expo (`eas credentials`), the migration `20261229100000_ask_waiting.sql`, and `ask-answer` deployed before `ask`.
+
 After changing the function: `supabase functions deploy ask --no-verify-jwt`. The same goes for `sutta`.
 
 ## Puku

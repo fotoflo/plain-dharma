@@ -2,6 +2,7 @@ import { admin } from "./server.ts";
 import { type About, mix, partsOf, type Passage, searches, toShow, type Turn } from "./answer.ts";
 import { isUid } from "./sutta-text.ts";
 import { withMeanings } from "./sutta-words.ts";
+import { ticketIn } from "./waiting.ts";
 
 // gte-small comes with the Edge Runtime, so searching needs no key and costs nothing per call.
 const model = new Supabase.ai.Session("gte-small");
@@ -53,11 +54,11 @@ export async function passagesFor(
 }
 
 /** The question in a request, or "" if there isn't one, and the turns before it. */
-export async function questionIn(req: Request): Promise<{ question: string; earlier: Turn[]; reader: string; engine: string; about: string }> {
+export async function questionIn(req: Request): Promise<{ question: string; earlier: Turn[]; reader: string; engine: string; about: string; ticket: string | null }> {
   const raw = await req.json().catch(() => null);
   const text = (v: unknown, max: number) => (typeof v === "string" ? v.trim().slice(0, max) : "");
   const earlier = (Array.isArray(raw?.earlier) ? raw.earlier : []).slice(-20)
     .map((t: Partial<Turn> | null) => ({ question: text(t?.question, 500), answer: text(t?.answer, 1500) }))
     .filter((t: Turn) => t.question);
-  return { question: text(raw?.question, 500), earlier, reader: text(raw?.reader, 100), engine: text(raw?.engine, 20), about: text(raw?.about, 60) };
+  return { question: text(raw?.question, 500), earlier, reader: text(raw?.reader, 100), engine: text(raw?.engine, 20), about: text(raw?.about, 60), ticket: ticketIn(raw?.ticket) };
 }

@@ -13,6 +13,7 @@ import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { AudioProvider } from "@/audio/AudioProvider";
 import { DownloadsProvider } from "@/audio/DownloadsProvider";
 import { PlayerProvider } from "@/components/player/PlayerSheet";
+import { UpdateScreen } from "@/components/UpdateScreen";
 import { LocaleProvider } from "@/i18n/LocaleContext";
 import { useReadingReminder } from "@/lib/reminder";
 import { startTelemetry } from "@/lib/telemetry";
@@ -42,6 +43,7 @@ function Navigator() {
           animation: "slide_from_right",
         }}
       />
+      <UpdateScreen />
     </>
   );
 }

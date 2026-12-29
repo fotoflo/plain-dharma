@@ -1,0 +1,60 @@
+{
+  "uid": "thag1.49",
+  "status": "AI draft, not reviewed",
+  "title": "A Mind the Noise Can't Shake",
+  "subtitle": "A short verse by the monk Rāmaṇeyyaka about staying steady in the middle of noise. Told in plain modern English.",
+  "pali_name": "Rāmaṇeyyakattheragāthā",
+  "category": "Meditation",
+  "tags": [
+    "focus",
+    "peace",
+    "meditation",
+    "solitude"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:10:37.869Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0736,
+    "output_tokens": 2108
+  },
+  "passages": [
+    {
+      "from": "thag1.49:1.1",
+      "to": "thag1.49:1.4",
+      "en": "> \"Chirping rings out all around,  \n> and the birds call and cry,  \n> but this mind of mine doesn't waver,  \n> because it loves being gathered into one.\"",
+      "pali": "“Cihacihābhinadite, sippikābhirutehi ca; Na me taṁ phandati cittaṁ, ekattanirataṁ hi me”ti.",
+      "sujato": "Even with all the sounds, the chirping and cheeping of the birds, my mind doesn’t flounder, for I’m devoted to oneness."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.49:1.5",
+      "pali": "… Rāmaṇeyyako thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.49:1.1",
+        "problem": "\"Loves to be at one\" leaves the reader asking \"at one with what?\", and can suggest merging with something, when the Pāli says the mind delights in oneness, being single and undivided.",
+        "pali": "ekattanirataṁ hi me",
+        "before": "> \"Chirping rings out all around,  \n> and the birds call and cry,  \n> but this mind of mine doesn't waver,  \n> because it loves to be at one.\""
+      }
+    ],
+    "open_questions": [
+      "sippikā (1.2): the meaning of this rare word is uncertain. It names some noisy creature, taken by some as a bird and by others as a squirrel. The draft says 'birds', in line with Sujato, but the Pāli has no ordinary word for bird here.",
+      "ekatta (1.4): this can mean oneness, a mind gathered into one, or being alone, solitude. The draft says 'to be at one', because the verse is about the mind not wavering. If solitude is preferred, the last line could read 'because it loves to be alone'.",
+      "Who is making the noise in sippikābhirutehi? The word sippikā is rare. The draft follows Sujato in reading birds, but the traditional commentary seems to take it as a tree-dwelling animal, perhaps a kind of squirrel. Should line 2 say \"squirrels\", or something neutral such as \"the creatures call and cry\"?",
+      "Does ekatta here mean a unified, focused mind or being alone (solitude)? Both readings have support. The correction follows the unified mind, since nirataṁ agrees with cittaṁ. A reader of Pāli should confirm this."
+    ]
+  }
+}

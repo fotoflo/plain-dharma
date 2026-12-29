@@ -1,0 +1,76 @@
+{
+  "uid": "sn8.11",
+  "status": "AI draft, not reviewed",
+  "title": "Like the Moon in a Clear Sky",
+  "subtitle": "Beside a lotus pond, a monk named Vaṅgīsa praises the Buddha in verse. Told in plain modern English.",
+  "pali_name": "Gaggarāsutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "faith",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:20:35.584Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1065,
+    "output_tokens": 2542
+  },
+  "passages": [
+    {
+      "from": "sn8.11:1.1",
+      "to": "sn8.11:1.2",
+      "en": "The Buddha was staying at Campā, on the bank of the Gaggarā lotus pond. With him were a large community of about five hundred monks, seven hundred laymen and seven hundred laywomen who followed him, and many thousands of gods. The Buddha outshone them all in beauty and in glory.",
+      "pali": "Ekaṁ samayaṁ bhagavā campāyaṁ viharati gaggarāya pokkharaṇiyā tīre mahatā bhikkhusaṅghena saddhiṁ pañcamattehi bhikkhusatehi sattahi ca upāsakasatehi sattahi ca upāsikāsatehi anekehi ca devatāsahassehi. Tyāssudaṁ bhagavā atirocati vaṇṇena ceva yasasā ca.",
+      "sujato": "At one time the Buddha was staying near Campā on the banks of the Gaggarā Lotus Pond, together with a large Saṅgha of five hundred mendicants, seven hundred male and seven hundred female lay followers, and many thousands of deities. But the Buddha outshone them all in beauty and glory."
+    },
+    {
+      "from": "sn8.11:1.3",
+      "to": "sn8.11:1.6",
+      "en": "Then a monk named Vaṅgīsa thought, \"Here is the Buddha, staying by the Gaggarā lotus pond with all these monks, laymen, laywomen, and gods, and he outshines them all in beauty and in glory. Why don't I praise him, face to face, with a verse that suits him?\"",
+      "pali": "Atha kho āyasmato vaṅgīsassa etadahosi: “ayaṁ kho bhagavā campāyaṁ viharati gaggarāya pokkharaṇiyā tīre mahatā bhikkhusaṅghena saddhiṁ pañcamattehi bhikkhusatehi sattahi ca upāsakasatehi sattahi ca upāsikāsatehi anekehi ca devatāsahassehi. Tyāssudaṁ bhagavā atirocati vaṇṇena ceva yasasā ca. Yannūnāhaṁ bhagavantaṁ sammukhā sāruppāya gāthāya abhitthaveyyan”ti.",
+      "sujato": "Then Venerable Vaṅgīsa thought, “The Buddha is staying near Campā on the banks of the Gaggarā Lotus Pond, together with a large Saṅgha of five hundred mendicants, seven hundred male and seven hundred female lay followers, and many thousands of deities. And he outshines them all in beauty and glory. Why don’t I extoll him in his presence with fitting verses?”"
+    },
+    {
+      "from": "sn8.11:2.1",
+      "to": "sn8.11:2.3",
+      "en": "So Vaṅgīsa got up from his seat, arranged his robe over one shoulder, and raised his joined palms toward the Buddha.\n\n\"Something is coming to me, sir!\" he said. \"Something is coming to me!\"\n\n\"Then let it come, Vaṅgīsa,\" said the Buddha.",
+      "pali": "Atha kho āyasmā vaṅgīso uṭṭhāyāsanā ekaṁsaṁ uttarāsaṅgaṁ karitvā yena bhagavā tenañjaliṁ paṇāmetvā bhagavantaṁ etadavoca: “paṭibhāti maṁ, bhagavā, paṭibhāti maṁ, sugatā”ti. “Paṭibhātu taṁ, vaṅgīsā”ti bhagavā avoca.",
+      "sujato": "Then Venerable Vaṅgīsa rose from his seat, arranged his robe over one shoulder, raised his cupped palms toward the Buddha, and said, “I feel inspired to speak, Blessed One! I feel inspired to speak, Holy One!” “Then speak as you feel inspired,” said the Buddha."
+    },
+    {
+      "from": "sn8.11:2.4",
+      "to": "sn8.11:3.4",
+      "en": "Then Vaṅgīsa praised the Buddha, face to face, with a verse that suited him:\n\n> \"As the moon shines in a sky clear of clouds,  \n> as the sun shines, spotless and bright,  \n> so do you, Aṅgīrasa, great sage,  \n> outshine the whole world with your glory.\"\n\n*(Aṅgīrasa is a name for the Buddha. It comes from an ancient family of sages.)*",
+      "pali": "Atha kho āyasmā vaṅgīso bhagavantaṁ sammukhā sāruppāya gāthāya abhitthavi: “Cando yathā vigatavalāhake nabhe, Virocati vigatamalova bhāṇumā; Evampi aṅgīrasa tvaṁ mahāmuni, Atirocasi yasasā sabbalokan”ti.",
+      "sujato": "Then Vaṅgīsa extolled the Buddha in his presence with fitting verses: “Like the moon on a cloudless night, like the shining immaculate sun, so too Aṅgīrasa, O great sage, your glory outshines the entire world.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn8.11:2.1",
+        "problem": "\"Blessed One\" and \"Holy One\" are churchy titles that the house style avoids and that match Sujato's wording, and \"Then say it\" loses the Buddha's echo of Vaṅgīsa's own verb (\"let it come to you\").",
+        "pali": "paṭibhāti maṁ, bhagavā, paṭibhāti maṁ, sugatā … Paṭibhātu taṁ, vaṅgīsā",
+        "before": "So Vaṅgīsa got up from his seat, arranged his robe over one shoulder, and raised his joined palms toward the Buddha.\n\n\"Something comes to me, Blessed One!\" he said. \"Something comes to me, Holy One!\"\n\n\"Then say it, Vaṅgīsa,\" said the Buddha."
+      }
+    ],
+    "open_questions": [
+      "2.2: The house style is \"the Buddha\", not \"the Blessed One\", but here Vaṅgīsa calls out to him with two different titles, bhagavā and sugata. I kept them as \"Blessed One\" and \"Holy One\" so the pair stays distinct. \"Holy One\" for sugata (literally \"well-gone\") is also Sujato's choice. Would \"sir\" be preferred?",
+      "3.2: vigatamalova bhāṇumā can be read as the spotless sun as a second comparison beside the moon, or more loosely as one image running on from line 1. I followed the usual reading of two comparisons, moon and sun.",
+      "3.3: Aṅgīrasa is a clan name linked to an ancient line of sages. The commentaries also explain it as \"radiant\", from light shining from his limbs, which would suit this verse. The note gives only the family sense. Should the second sense be mentioned?",
+      "1.1: campāyaṁ is literally \"at Campā\". Sujato has \"near Campā\". I kept \"at\".",
+      "The two forms of address in 2.2, bhagavā and sugata (literally \"well-gone\"), are both covered by a single \"sir\" in the correction. Should sugata have its own plain English equivalent across the site?",
+      "The note on Aṅgīrasa explains it as an ancient family name. The commentaries also connect it with light shining from the Buddha's body, which would suit the sun and moon images here. Should the note mention that?"
+    ]
+  }
+}

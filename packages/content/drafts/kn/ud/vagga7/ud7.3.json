@@ -1,0 +1,67 @@
+{
+  "uid": "ud7.3",
+  "status": "AI draft, not reviewed",
+  "title": "Stuck on Pleasure",
+  "subtitle": "The monks tell the Buddha about a city hooked on pleasure, and he answers with a short verse. Told in plain modern English.",
+  "pali_name": "Paṭhamasattasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:17:44.024Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0881,
+    "output_tokens": 1892
+  },
+  "passages": [
+    {
+      "from": "ud7.3:1.1",
+      "to": "ud7.3:1.3",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery that Anāthapiṇḍika had given.\n\nAt that time, most of the people in Sāvatthī were far too attached to pleasure. They were full of desire for it, greedy for it, tied to it, infatuated with it, and sunk in it. They spent their lives drunk on pleasure.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena sāvatthiyā manussā yebhuyyena kāmesu ativelaṁ sattā (…) rattā giddhā gathitā mucchitā ajjhosannā sammattakajātā kāmesu viharanti.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Now at that time most of the people in Sāvatthī overly clung to sensual pleasures. Lustful, greedy, tied, infatuated, they lived completely addicted to sensual pleasures."
+    },
+    {
+      "from": "ud7.3:2.1",
+      "to": "ud7.3:2.4",
+      "en": "One morning, a number of monks got dressed, took their bowls and robes, and went into Sāvatthī to collect food. After they had eaten and come back, they went to the Buddha, bowed, and sat down respectfully to one side. They said to him:\n\n\"Sir, most of the people in Sāvatthī are far too attached to pleasure. They're full of desire for it, greedy for it, tied to it, infatuated with it, and sunk in it. They spend their lives drunk on pleasure.\"",
+      "pali": "Atha kho sambahulā bhikkhū pubbaṇhasamayaṁ nivāsetvā pattacīvaramādāya sāvatthiyaṁ piṇḍāya pāvisiṁsu. Sāvatthiyaṁ piṇḍāya caritvā pacchābhattaṁ piṇḍapātapaṭikkantā yena bhagavā tenupasaṅkamiṁsu; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdiṁsu. Ekamantaṁ nisinnā kho te bhikkhū bhagavantaṁ etadavocuṁ: “idha, bhante, sāvatthiyā manussā yebhuyyena kāmesu ativelaṁ sattā rattā giddhā gathitā mucchitā ajjhosannā sammattakajātā kāmesu viharantī”ti.",
+      "sujato": "Then several mendicants robed up in the morning and, taking their bowls and robes, entered Sāvatthī for alms. Then, after the meal, when they returned from almsround, they went up to the Buddha, bowed, sat down to one side, and told him what was happening."
+    },
+    {
+      "from": "ud7.3:3.1",
+      "to": "ud7.3:4.4",
+      "en": "The Buddha understood what this meant, and he spoke this verse from the heart:\n\n> \"Stuck on pleasures, stuck in the ties of pleasure,  \n> they see nothing wrong with the chains that hold them.  \n> Stuck in the ties of those chains, they will never  \n> cross the flood, so wide and so mighty.\"",
+      "pali": "Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Kāmesu sattā kāmasaṅgasattā, Saṁyojane vajjamapassamānā; Na hi jātu saṁyojanasaṅgasattā, Oghaṁ tareyyuṁ vipulaṁ mahantan”ti.",
+      "sujato": "Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment: “Clinging to sensual pleasures, <j>to the chains of the senses, blind to the faults of the fetters, clinging to the chain of the fetters, they’ll never cross the flood so vast.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud7.3:4.5",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.3 and 2.4: 'sammattakajātā' is read here as 'intoxicated' (from matta, drunk), giving 'drunk on pleasure'. Sujato has 'completely addicted'.",
+      "1.3: the source marks '(…)' after 'sattā', which suggests a variant or missing word in some editions. Nothing has been supplied for it.",
+      "4.1: 'kāmasaṅgasattā' is read as 'stuck in the ties (saṅga) of pleasure'. The compound could also be taken as 'stuck through attachment to pleasure'. The same choice applies to 'saṁyojanasaṅgasattā' in 4.3.",
+      "4.4: 'the flood' (ogha) is a standard image for what sweeps beings along through rebirth. The verse doesn't explain it, so it is left without a note.",
+      "In 1.3 and 2.4, sammattakajātā is taken as 'intoxicated' (\"drunk on pleasure\"), while Sujato has 'completely addicted'. Is the image of drunkenness the best reading here?",
+      "In 4.1 and 4.3, saṅga is taken as a 'tie' (\"stuck in the ties of pleasure\", \"stuck in the ties of those chains\"). It could also mean the clinging itself, giving 'stuck through clinging to pleasure' and 'stuck through clinging to the chains'. Which is better?"
+    ]
+  }
+}

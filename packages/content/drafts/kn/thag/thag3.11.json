@@ -1,0 +1,67 @@
+{
+  "uid": "thag3.11",
+  "status": "AI draft, not reviewed",
+  "title": "Advice for a New Monk",
+  "subtitle": "Three short verses by the monk Upāli on how someone new to the monk's life should live. Told in plain modern English.",
+  "pali_name": "Upālittheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "friendship",
+    "faith"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:16:23.291Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0763,
+    "output_tokens": 1869
+  },
+  "passages": [
+    {
+      "from": "thag3.11:1.1",
+      "to": "thag3.11:1.4",
+      "en": "> \"When you've left home out of faith,  \n> a new monk, new to this life,  \n> spend your time with good friends  \n> who make their living purely and never get lazy.",
+      "pali": "“Saddhāya abhinikkhamma, navapabbajito navo; Mitte bhajeyya kalyāṇe, suddhājīve atandite.",
+      "sujato": "One newly gone forth, who has left their home out of faith, should mix with spiritual friends, who are tireless and pure of livelihood."
+    },
+    {
+      "from": "thag3.11:2.1",
+      "to": "thag3.11:2.4",
+      "en": "> \"When you've left home out of faith,  \n> a new monk, new to this life,  \n> live in the community of monks,  \n> be wise, and train in the monks' rules.",
+      "pali": "Saddhāya abhinikkhamma, navapabbajito navo; Saṅghasmiṁ viharaṁ bhikkhu, sikkhetha vinayaṁ budho.",
+      "sujato": "One newly gone forth, who has left their home out of faith, a mendicant staying in the Saṅgha, being wise, would train in monastic discipline."
+    },
+    {
+      "from": "thag3.11:3.1",
+      "to": "thag3.11:3.4",
+      "en": "> \"When you've left home out of faith,  \n> a new monk, new to this life,  \n> know well what's allowed and what isn't,  \n> and live without looking to be put first.\"",
+      "pali": "Saddhāya abhinikkhamma, navapabbajito navo; Kappākappesu kusalo, careyya apurakkhato”ti.",
+      "sujato": "One newly gone forth, who has left their home out of faith, skilled in what is appropriate and what is not, would wander undistracted."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag3.11:3.5",
+      "pali": "… Upālitthero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "3.4 apurakkhato literally means 'not put in front'. I took it as not looking for honor or to be put first, which follows the literal sense and, as I recall it, part of the traditional commentary's explanation (not checked here). It can also be read as not being led by craving, and Sujato has 'undistracted'.",
+      "3.3 kappākappa means what is proper and improper. I took it as what is allowed and not allowed for a monk, since the verse before is about the monks' rules (vinaya). Sujato's 'appropriate' is broader.",
+      "The Pāli is in the third person ('a new monk should...'). I used 'you' because it is a general rule. The verses speak of a monk (bhikkhu, 2.3), so I kept 'monk' throughout.",
+      "3.4 apurakkhato: the draft takes it as not looking to be honoured or put first. The word literally means 'not put in front', so it could also mean not being led by craving and the like, and Sujato has 'undistracted'. Is the draft's reading the best supported one?",
+      "2.4 vinayaṁ: the draft has 'the monks' rules'. Should it be broader, such as 'the monks' training', since vinaya can cover the whole discipline as well as the rules?"
+    ]
+  }
+}

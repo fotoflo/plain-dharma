@@ -1,0 +1,78 @@
+{
+  "uid": "sn17.12",
+  "status": "AI draft, not reviewed",
+  "title": "A Silver Bowl Full of Gold Dust",
+  "subtitle": "The Buddha describes how an honest monk can end up telling lies. Told in plain modern English.",
+  "pali_name": "Rūpiyapātisutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "honesty",
+    "greed",
+    "speech"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:42:39.216Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0849,
+    "output_tokens": 2277
+  },
+  "passages": [
+    {
+      "from": "sn17.12:1.1",
+      "to": "sn17.12:1.2",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, getting things, being honored, and being praised are brutal. They're bitter and harsh, and they get in the way of reaching the highest safety there is.",
+      "pali": "Sāvatthiyaṁ viharati. “Dāruṇo, bhikkhave, lābhasakkārasiloko …pe…",
+      "sujato": "At Sāvatthī. “Possessions, honor, and popularity are grim …"
+    },
+    {
+      "from": "sn17.12:1.3",
+      "to": "sn17.12:1.4",
+      "en": "\"Sometimes I read a person's mind with my own, and I know: 'This monk wouldn't tell a lie on purpose, not even for a silver bowl full of gold dust.'",
+      "pali": "idhāhaṁ, bhikkhave, ekaccaṁ puggalaṁ evaṁ cetasā ceto paricca pajānāmi: ‘na cāyamāyasmā rūpiyapātiyāpi suvaṇṇacuṇṇaparipūrāya hetu sampajānamusā bhāseyyā’ti.",
+      "sujato": "When I’ve comprehended the mind of a certain individual, I understand: ‘This venerable would not tell a deliberate lie even for the sake of a silver cup filled with gold powder.’"
+    },
+    {
+      "from": "sn17.12:1.5",
+      "to": "sn17.12:1.5",
+      "en": "\"Then, some time later, I see him telling a lie on purpose, because getting things, being honored, and being praised have beaten him and taken over his mind.",
+      "pali": "Tamenaṁ passāmi aparena samayena lābhasakkārasilokena abhibhūtaṁ pariyādiṇṇacittaṁ sampajānamusā bhāsantaṁ.",
+      "sujato": "But some time later I see them tell a deliberate lie because their mind is overcome and overwhelmed by possessions, honor, and popularity."
+    },
+    {
+      "from": "sn17.12:1.6",
+      "to": "sn17.12:1.6",
+      "en": "\"That's how brutal they are, monks. So train yourselves like this: 'When we're given things, honored, or praised, we'll let go of it. We won't let it take over our minds.'\"",
+      "pali": "Evaṁ dāruṇo kho, bhikkhave, lābhasakkārasiloko …pe…",
+      "sujato": "So grim are possessions, honor, and popularity. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn17.12:1.7",
+      "pali": "evañhi vo, bhikkhave, sikkhitabban”ti."
+    },
+    {
+      "id": "sn17.12:1.8",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli abbreviates the opening and closing lines (…pe…). I filled them in from the standard formula in the first talks of this chapter (SN 17.1 onward): 'bitter, harsh, an obstacle to reaching the unsurpassed safety (yogakkhema)' and the closing training line. Should these stay filled in, or be left shorter?",
+      "Siloka can mean fame, popularity or praise. I used 'being praised'; Sujato has 'popularity'.",
+      "The Pāli says 'a certain person' (puggala) and then 'this venerable' (āyasmā), a respectful term normally used for monks. I translated the second as 'this monk' and used 'him' afterward.",
+      "The Pāli abbreviates the opening and the ending (…pe…). The draft fills them from the standard formula of this collection (kaṭuko pharuso antarāyiko anuttarassa yogakkhemassa adhigamāya; and uppannaṁ lābhasakkārasilokaṁ pajahissāma, na ca no uppanno lābhasakkārasiloko cittaṁ pariyādāya ṭhassati). That wording is not in the segments supplied, so please confirm it against the full text of the first talks in SN 17.",
+      "Siloka can mean praise or fame/popularity. The draft uses 'being praised'. Whichever is chosen should be the same across all the SN 17 talks."
+    ]
+  }
+}

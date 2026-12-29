@@ -1,0 +1,65 @@
+{
+  "uid": "thag1.5",
+  "status": "AI draft, not reviewed",
+  "title": "Dabba, Who Was Hard to Tame",
+  "subtitle": "A short poem by the monk Dabba about a hard man to tame who found peace. Told in plain modern English.",
+  "pali_name": "Dabbattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "peace",
+    "fear",
+    "doubt"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:08:09.974Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0767,
+    "output_tokens": 2129
+  },
+  "passages": [
+    {
+      "from": "thag1.5:1.1",
+      "to": "thag1.5:1.4",
+      "en": "> He was hard to tame, but training tamed him.  \n> Able and content, he has left doubt behind.  \n> He has won, and his fears are gone.  \n> Dabba is steady in himself, and completely at peace.\n\n*(\"Completely at peace\" is* parinibbuto *in the original: he has reached nirvana.)*",
+      "pali": "“Yo duddamiyo damena danto, Dabbo santusito vitiṇṇakaṅkho; Vijitāvī apetabheravo hi, Dabbo so parinibbuto ṭhitatto”ti.",
+      "sujato": "Once hard to tame, now tamed himself; proficient, content, with doubt overcome; victorious since his fears have vanished: Dabba is steadfast, and has become fully quenched."
+    },
+    {
+      "from": "thag1.5:1.5",
+      "to": "thag1.5:1.5",
+      "en": "That is the verse spoken by the senior monk Dabba.",
+      "pali": "Itthaṁ sudaṁ āyasmā dabbo thero gāthaṁ abhāsitthāti.",
+      "sujato": "That is how this verse was recited by the senior venerable Dabba."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.5:1.1",
+        "problem": "\"The taming tamed him\" is stiff and hard to follow on a first reading, and the note adds an explanation about \"the fires of craving\" that the verse does not give.",
+        "pali": "Yo duddamiyo damena danto; Dabbo so parinibbuto ṭhitatto",
+        "before": "> He was hard to tame, but the taming tamed him.  \n> Able and content, he has left doubt behind.  \n> He has won, and his fears are gone.  \n> Dabba is steady in himself, and completely at peace.\n\n*(\"Completely at peace\" is parinibbuto in the original: the fires of craving have gone out. It's the peace of nirvana.)*"
+      }
+    ],
+    "open_questions": [
+      "1.2 and 1.4: \"dabbo\" is both the monk's name and an adjective meaning able or worthy, so the verse puns on it. I read it as the adjective in 1.2 (\"able\") and as the name in 1.4, as Sujato does. Either line could be read the other way, and the pun is lost in English.",
+      "1.1: \"damena danto\" is literally \"tamed by taming\". It doesn't say who did the taming. Sujato has \"now tamed himself\", which may suggest he did it alone, so I kept \"the taming tamed him\".",
+      "1.3: \"hi\" can mean \"for\" or \"because\", or simply add emphasis. Sujato takes it as giving the reason (victorious since his fears have vanished). I took it as emphasis and set the two side by side.",
+      "1.4: \"parinibbuto\" is used here of a living person, so I rendered it \"completely at peace\" and explained it in a note, to avoid suggesting that he had died. The note's mention of the fires of craving is an explanation and is not in the Pāli.",
+      "1.4: \"ṭhitatto\" is literally \"with a self (or mind) that stands firm\". \"Steady in himself\" is meant as ordinary idiom, not as a claim about a lasting self.",
+      "\"Dabbo\" appears in both line 2 and line 4. It is the monk's name and also an adjective meaning able or worthy. The draft takes it as the adjective in line 2 and the name in line 4, which loses the wordplay. Should line 2 also carry the name, or should a note mention the pun?",
+      "\"Parinibbuto\" is said here of a living man, so it is taken as nirvana reached in this life, not as his death. Is \"completely at peace\" with a note strong enough, or should the verse itself say \"nirvana\"?"
+    ]
+  }
+}

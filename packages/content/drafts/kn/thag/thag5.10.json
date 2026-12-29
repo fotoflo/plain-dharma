@@ -1,0 +1,104 @@
+{
+  "uid": "thag5.10",
+  "status": "AI draft, not reviewed",
+  "title": "Listening to Find Fault",
+  "subtitle": "A monk named Yasadatta on two ways of listening to the Buddha, and where each one leads. Told in plain modern English.",
+  "pali_name": "Yasadattattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "faith",
+    "wisdom",
+    "freedom",
+    "peace"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:18:04.307Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1182,
+    "output_tokens": 3418
+  },
+  "passages": [
+    {
+      "from": "thag5.10:1.1",
+      "to": "thag5.10:1.4",
+      "en": "> \"A fool who only wants to find fault  \n> listens to what the Buddha taught.  \n> He's a long way from the true teaching,  \n> like the earth from the sky.\n\n*(The original calls the Buddha \"the victor.\")*",
+      "pali": "“Upārambhacitto dummedho, suṇāti jinasāsanaṁ; Ārakā hoti saddhammā, nabhaso pathavī yathā.",
+      "sujato": "With fault-finding mind, the simpleton listens to the victor’s instruction. They’re as far from the true teaching as the earth is from the sky."
+    },
+    {
+      "from": "thag5.10:2.1",
+      "to": "thag5.10:2.4",
+      "en": "> \"A fool who only wants to find fault  \n> listens to what the Buddha taught.  \n> He slips away from the true teaching  \n> like the moon in the weeks when it shrinks.",
+      "pali": "Upārambhacitto dummedho, suṇāti jinasāsanaṁ; Parihāyati saddhammā, kāḷapakkheva candimā.",
+      "sujato": "With fault-finding mind, the simpleton listens to the victor’s instruction. They fall away from the true teaching, like the moon in the waning fortnight."
+    },
+    {
+      "from": "thag5.10:3.1",
+      "to": "thag5.10:3.4",
+      "en": "> \"A fool who only wants to find fault  \n> listens to what the Buddha taught.  \n> He dries up in the true teaching  \n> like a fish where there's hardly any water.",
+      "pali": "Upārambhacitto dummedho, suṇāti jinasāsanaṁ; Parisussati saddhamme, maccho appodake yathā.",
+      "sujato": "With fault-finding mind, the simpleton listens to the victor’s instruction. They wither away in the true teaching, like a fish in a little puddle."
+    },
+    {
+      "from": "thag5.10:4.1",
+      "to": "thag5.10:4.4",
+      "en": "> \"A fool who only wants to find fault  \n> listens to what the Buddha taught.  \n> He doesn't grow in the true teaching,  \n> just as a rotten seed won't grow in a field.",
+      "pali": "Upārambhacitto dummedho, suṇāti jinasāsanaṁ; Na virūhati saddhamme, khette bījaṁva pūtikaṁ.",
+      "sujato": "With fault-finding mind, the simpleton listens to the victor’s instruction. They don’t thrive in the true teaching, like a rotten seed in a field."
+    },
+    {
+      "from": "thag5.10:5.1",
+      "to": "thag5.10:5.6",
+      "en": "> \"But someone who listens with a glad mind  \n> to what the Buddha taught  \n> puts an end to everything that clouds the mind,  \n> sees for himself what can't be shaken,  \n> and reaches the highest peace.  \n> With nothing left to cloud his mind, he reaches complete nirvana.\"",
+      "pali": "Yo ca tuṭṭhena cittena, suṇāti jinasāsanaṁ; Khepetvā āsave sabbe, sacchikatvā akuppataṁ; Pappuyya paramaṁ santiṁ, parinibbātināsavo”ti.",
+      "sujato": "But one with contented mind who listens to the victor’s instruction— having wiped out all defilements; having witnessed the unshakable; having arrived at ultimate peace— the undefiled are fully extinguished."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag5.10:5.7",
+      "pali": "… Yasadatto thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag5.10:1.1",
+        "problem": "The last two lines repeat Sujato's wording almost exactly (\"as far from the true teaching / as the earth is from the sky\").",
+        "pali": "Ārakā hoti saddhammā, nabhaso pathavī yathā",
+        "before": "> \"A fool who only wants to find fault  \n> listens to what the Buddha taught.  \n> He's as far from the true teaching  \n> as the earth is from the sky.\n\n*(The original calls the Buddha \"the victor.\")*"
+      },
+      {
+        "from": "thag5.10:4.1",
+        "problem": "The last line is Sujato's word for word, and \"doesn't grow, like a rotten seed\" can be misread on a first reading.",
+        "pali": "Na virūhati saddhamme, khette bījaṁva pūtikaṁ",
+        "before": "> \"A fool who only wants to find fault  \n> listens to what the Buddha taught.  \n> He doesn't grow in the true teaching,  \n> like a rotten seed in a field."
+      },
+      {
+        "from": "thag5.10:5.1",
+        "problem": "\"Taints\", \"taint\" and \"completely quenched\" are stiff, scholarly wording that needs a note to be understood, where the house word is nirvana; the fire comparison in the note is also not in the Pāli.",
+        "pali": "Khepetvā āsave sabbe ... parinibbātināsavo",
+        "before": "> \"But someone who listens with a glad mind  \n> to what the Buddha taught  \n> puts an end to everything that taints the mind,  \n> sees for himself what can't be shaken,  \n> and reaches the highest peace.  \n> Free of every taint, he is completely quenched.\"\n\n*(\"Completely quenched\" means reaching final nirvana, like a fire that has gone out.)*"
+      }
+    ],
+    "open_questions": [
+      "5.6 parinibbāti: this can mean the full quenching of awakening in this life, or final nirvana at death. The verse line says only 'completely quenched', but the note says 'final nirvana', which may lean too far toward the second reading. Should the note say just 'nirvana'?",
+      "5.1 tuṭṭhena cittena: tuṭṭha can mean glad, pleased or contented. I chose 'glad' because it stands opposite the fault-finding mind; Sujato has 'contented'.",
+      "5.3 and 5.6 āsava: there is no house word for this. I used 'everything that taints the mind' and 'taint'. Is that plain enough?",
+      "1.1 upārambhacitto: literally 'with a fault-finding mind'. 'Only wants to find fault' adds a slight 'only' to make the attitude clear in English.",
+      "jinasāsana: literally 'the victor's instruction'. I used 'what the Buddha taught' in the verse and gave 'the victor' in a note.",
+      "parinibbāti (5.6): does this mean the complete nirvana reached in this life, when the āsavas end, or final nirvana at death? The correction says \"complete nirvana\" to leave both readings open.",
+      "āsava (5.3, 5.6): is \"everything that clouds the mind\" close enough, or should the site settle on one house word for this term?",
+      "upārambhacitto (1.1 and the refrain): \"only wants to find fault\" is slightly stronger than the literal \"with a fault-finding mind\". Is \"only\" acceptable here?"
+    ]
+  }
+}

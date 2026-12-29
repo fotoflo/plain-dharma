@@ -1,0 +1,77 @@
+{
+  "uid": "thag2.1",
+  "status": "AI draft, not reviewed",
+  "title": "No Life Lasts Forever",
+  "subtitle": "A short poem by Uttara, an elder monk, about why he has no use for another life. Told in plain modern English.",
+  "pali_name": "Uttarattheragāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "rebirth",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:13:28.722Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0827,
+    "output_tokens": 2285
+  },
+  "passages": [
+    {
+      "from": "thag2.1:1.1",
+      "to": "thag2.1:1.4",
+      "en": "> \"No life lasts forever,  \n> and nothing made by causes does either.  \n> Body, feelings, perceptions, impulses, awareness:  \n> they arise and pass away, again and again.",
+      "pali": "“Natthi koci bhavo nicco, saṅkhārā vāpi sassatā; Uppajjanti ca te khandhā, cavanti aparāparaṁ.",
+      "sujato": "No life is permanent, and no conditions last forever. The aggregates are reborn and pass away, again and again."
+    },
+    {
+      "from": "thag2.1:2.1",
+      "to": "thag2.1:2.4",
+      "en": "> \"I've understood the danger in this,  \n> and I don't want any more lives.  \n> I'm free from every pleasure of the senses.  \n> I've reached the end of everything that clouds the mind.\"",
+      "pali": "Etamādīnavaṁ ñatvā, bhavenamhi anatthiko; Nissaṭo sabbakāmehi, patto me āsavakkhayo”ti.",
+      "sujato": "Knowing this danger, I have no need for another life. I’ve escaped all sensual pleasures, and attained the ending of defilements."
+    },
+    {
+      "from": "thag2.1:2.5",
+      "to": "thag2.1:2.5",
+      "en": "That's how the elder monk Uttara spoke these verses.",
+      "pali": "Itthaṁ sudaṁ āyasmā uttaro thero gāthāyo abhāsitthāti.",
+      "sujato": "That is how these verses were recited by the senior venerable Uttara."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.1:1.1",
+        "problem": "The first line, \"No life is permanent,\" is Sujato's wording exactly, so it needs its own phrasing; the meaning was right.",
+        "pali": "Natthi koci bhavo nicco, saṅkhārā vāpi sassatā",
+        "before": "> \"No life is permanent,  \n> and nothing made by causes lasts forever.  \n> Body, feelings, perceptions, impulses, awareness:  \n> they arise and pass away, again and again."
+      },
+      {
+        "from": "thag2.1:2.1",
+        "problem": "The first three lines follow Sujato almost word for word (\"Knowing this danger\", \"I have no need for another life\", \"I've escaped all sensual pleasures\"), so they need their own phrasing.",
+        "pali": "Etamādīnavaṁ ñatvā, bhavenamhi anatthiko; Nissaṭo sabbakāmehi",
+        "before": "> \"I know this danger,  \n> and I have no use for another life.  \n> I've escaped from all pleasures of the senses.  \n> I've reached the end of everything that clouds the mind.\""
+      }
+    ],
+    "open_questions": [
+      "1.2 saṅkhārā: taken broadly as all conditioned things ('nothing made by causes'), not as the fourth khandha, which the house style calls 'impulses'. This fits the general statement about impermanence.",
+      "1.3 te khandhā: the Pāli says only 'those khandhas'. The five are named here because the house style has no single plain word for them.",
+      "1.3-1.4 uppajjanti ... cavanti: cavati often means passing away from one life to the next, so Sujato has 'reborn'. The verb uppajjanti can also mean simply 'arise', which could include moment-to-moment change. 'Arise and pass away' leaves both open.",
+      "2.3 sabbakāmehi: kāma can mean sense pleasures or the desire for them. Taken here as the pleasures.",
+      "2.4 āsavakkhayo: there is no house word for āsava. 'Everything that clouds the mind' is a plain paraphrase of a term whose literal sense is closer to 'outflows' or 'influxes'. An editor may want one fixed wording across the talks.",
+      "In 2.3, \"sabbakāmehi\" can mean the pleasures of the senses or the desires for them. The draft and the correction take it as pleasures; should it be \"every desire for pleasure\"?",
+      "In 1.3-1.4, \"uppajjanti\" and \"cavanti aparāparaṁ\" can describe the five khandhas being reborn and dying from life to life, or arising and passing all the time. \"Arise and pass away, again and again\" leaves both open; should rebirth be made explicit, given \"bhavo\" in 1.1?"
+    ]
+  }
+}

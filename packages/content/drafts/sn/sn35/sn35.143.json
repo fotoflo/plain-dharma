@@ -1,0 +1,84 @@
+{
+  "uid": "sn35.143",
+  "status": "AI draft, not reviewed",
+  "title": "Why the Things We Sense Don't Last",
+  "subtitle": "A short talk on sights, sounds, and everything else we sense, and why none of it can be permanent. Told in plain modern English.",
+  "pali_name": "Bāhirāniccahetusutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "cause and effect",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:38:29.980Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0966,
+    "output_tokens": 2728
+  },
+  "passages": [
+    {
+      "from": "sn35.143:1.1",
+      "to": "sn35.143:1.3",
+      "en": "The Buddha said to the monks:\n\n\"Monks, sights don't last. Whatever causes sights to arise, and whatever conditions they depend on, don't last either. Sights come from what doesn't last, so how could they be permanent?",
+      "pali": "“Rūpā, bhikkhave, aniccā. Yopi hetu, yopi paccayo rūpānaṁ uppādāya, sopi anicco. Aniccasambhūtā, bhikkhave, rūpā kuto niccā bhavissanti.",
+      "sujato": "“Mendicants, sights are impermanent. The cause and reason that gives rise to sights is also impermanent. Since sights are produced by what is impermanent, how could they be permanent?"
+    },
+    {
+      "from": "sn35.143:1.4",
+      "to": "sn35.143:1.7",
+      "en": "\"It's the same with sounds, smells, tastes, and the things you touch. They don't last, and neither does whatever causes them to arise. They come from what doesn't last, so how could they be permanent?",
+      "pali": "Saddā … gandhā … rasā … phoṭṭhabbā …",
+      "sujato": "Sounds … Smells … Tastes … Touches …"
+    },
+    {
+      "from": "sn35.143:1.8",
+      "to": "sn35.143:1.10",
+      "en": "\"The things you think of don't last. Whatever causes them to arise, and whatever conditions they depend on, don't last either. They come from what doesn't last, monks, so how could they be permanent?",
+      "pali": "dhammā aniccā. Yopi hetu, yopi paccayo dhammānaṁ uppādāya, sopi anicco. Aniccasambhūtā, bhikkhave, dhammā kuto niccā bhavissanti.",
+      "sujato": "Ideas are impermanent. The cause and reason that gives rise to ideas is also impermanent. Since ideas are produced by what is impermanent, how could they be permanent?"
+    },
+    {
+      "from": "sn35.143:1.11",
+      "to": "sn35.143:1.12",
+      "en": "\"When a well-taught follower of the noble ones sees this, they lose interest in sights, sounds, smells, tastes, the things they touch, and the things they think of. When they lose interest, the wanting fades away. When the wanting fades away, they're free. And when they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "Evaṁ passaṁ …pe… nāparaṁ itthattāyā’ti pajānātī”ti.",
+      "sujato": "Seeing this … They understand: ‘… there is nothing further for this place.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn35.143:1.13",
+      "pali": "Dasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn35.143:1.11",
+        "problem": "The meaning is right, but \"grows disenchanted\" and \"Being disenchanted\" are stiff, scholarly English that a first-time reader would stumble on.",
+        "pali": "Evaṁ passaṁ …pe… nāparaṁ itthattāyā’ti pajānātī (the abbreviated stock passage includes nibbindati, nibbindaṁ virajjati, virāgā vimuccati)",
+        "before": "\"A well-taught follower of the noble ones who sees this grows disenchanted with sights, sounds, smells, tastes, the things they touch, and the things they think of. Being disenchanted, they stop wanting. When the wanting fades away, they're free. And when they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli shortens the ending with '…pe…' (1.11). It is filled in here from the standard passage used across this collection: the well-taught noble disciple grows disenchanted with each of the six, wanting fades, they are freed, and they know it. Please check that this is the expansion you want.",
+      "'Dhammā' (1.8) is taken as the objects of the mind, the sixth in the set of sense objects, and translated 'the things you think of'. Sujato has 'ideas'. The Pāli term may be wider than either, covering anything the mind is aware of.",
+      "'Hetu' and 'paccaya' (1.2, 1.9) are often treated as near-synonyms. They are kept apart here as what 'causes' something and the 'conditions' it depends on, but shortened to the cause alone in the middle passage, where the Pāli itself abbreviates.",
+      "'Nāparaṁ itthattāya' (1.12) is literally 'nothing further for this state of being'. The site's established wording, 'there is no more becoming', is used.",
+      "The Pāli given names no speaker or place. 'The Buddha said to the monks' is added as an opening, following the published talks.",
+      "The Pāli abbreviates the ending with …pe…. The draft fills it in from the stock passage found in neighbouring talks (sutavā ariyasāvako … nibbindati … virajjati … vimuccati), applied to the six sense objects. Is that the right expansion here?",
+      "Dhammā, as the object of the mind, is translated \"the things you think of\". Some readers of Pāli take it more broadly, as any mental object or phenomenon. Is the narrower wording acceptable?",
+      "Ariyasāvako can mean \"follower of the noble ones\" or \"noble follower\". Which should the site use throughout?"
+    ]
+  }
+}

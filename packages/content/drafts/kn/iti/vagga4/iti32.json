@@ -1,0 +1,88 @@
+{
+  "uid": "iti32",
+  "status": "AI draft, not reviewed",
+  "title": "Two Things That Lead to Hell",
+  "subtitle": "A very short talk on where bad behavior and bad views take a person after death. Told in plain modern English.",
+  "pali_name": "Paṭhamasīlasutta",
+  "category": "Life and death",
+  "tags": [
+    "heaven and hell",
+    "karma",
+    "rebirth",
+    "belief"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:24:23.052Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0788,
+    "output_tokens": 1764
+  },
+  "passages": [
+    {
+      "from": "iti32:1.1",
+      "to": "iti32:1.1",
+      "en": "The Buddha, who was fully awakened, said this. This is what I heard:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti32:2.1",
+      "to": "iti32:2.4",
+      "en": "\"Monks, a person with two things ends up in hell, as surely as if they'd been carried off and put there. Which two?\n\n1. Bad behavior\n2. Bad views\n\n\"A person with these two things ends up in hell, as surely as if they'd been carried off and put there.\"",
+      "pali": "“Dvīhi, bhikkhave, dhammehi samannāgato puggalo yathābhataṁ nikkhitto evaṁ niraye. Katamehi dvīhi? Pāpakena ca sīlena, pāpikāya ca diṭṭhiyā. Imehi kho, bhikkhave, dvīhi dhammehi samannāgato puggalo yathābhataṁ nikkhitto evaṁ niraye”ti.",
+      "sujato": "“Mendicants, an individual with two qualities is placed in hell as if delivered there. What two? Bad conduct and bad view. An individual with these two qualities is placed in hell as if delivered there.”"
+    },
+    {
+      "from": "iti32:2.5",
+      "to": "iti32:2.6",
+      "en": "That's what the Buddha said. And about this, there's a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti32:3.1",
+      "to": "iti32:3.6",
+      "en": "> \"Bad behavior  \n> and bad views:  \n> when someone has  \n> these two things,  \n> that foolish person, when their body breaks apart,  \n> is reborn in hell.\"",
+      "pali": "“Pāpakena ca sīlena, pāpikāya ca diṭṭhiyā; Etehi dvīhi dhammehi, yo samannāgato naro; Kāyassa bhedā duppañño, nirayaṁ sopapajjatī”ti.",
+      "sujato": "“If a person possesses these two qualities— bad conduct and bad views— when their body breaks up, that witless person is reborn in hell.”"
+    },
+    {
+      "from": "iti32:4.1",
+      "to": "iti32:4.1",
+      "en": "This too was said by the Buddha. That is what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti32:4.2",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti32:1.1",
+        "problem": "\"The Perfected One\" is Sujato's own phrase and a churchy title that a new reader won't understand; the published talks say \"fully awakened\" for an arahant.",
+        "pali": "vuttamarahatā",
+        "before": "The Buddha, the Perfected One, said this. This is what I heard:"
+      }
+    ],
+    "open_questions": [
+      "yathābhataṁ nikkhitto (2.1, 2.4): literally 'put down as if carried [there]'. I read it as a picture of certainty, as if the person had been carried to hell and put there. 'As surely as' spells out that sense and is not a separate word in the Pāli.",
+      "diṭṭhi (2.3, 3.2) is singular in the Pāli, 'a bad view'. I used the plural 'bad views' because it reads more naturally in English. The talk doesn't say which views are meant.",
+      "The opening formula calls the Buddha \"arahat\". \"Fully awakened\" follows the published talks' wording for arahants, but it could also suggest sammāsambuddha. Whichever wording is chosen should be used across all the Itivuttaka talks.",
+      "\"Yathābhataṁ nikkhitto evaṁ niraye\" literally means \"placed in hell just as if carried and put there\". The draft's \"as surely as\" takes the comparison to be about certainty. Is that acceptable, or should it be the more neutral \"as if they'd been carried off and put there\"?"
+    ]
+  }
+}

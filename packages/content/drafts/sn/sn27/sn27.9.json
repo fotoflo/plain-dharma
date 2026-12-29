@@ -1,0 +1,83 @@
+{
+  "uid": "sn27.9",
+  "status": "AI draft, not reviewed",
+  "title": "Wanting and the Six Elements",
+  "subtitle": "The Buddha names six things that stain the mind when we want them, from earth to awareness. Told in plain modern English.",
+  "pali_name": "Dhātusutta",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "greed"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:33:58.466Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0982,
+    "output_tokens": 2950
+  },
+  "passages": [
+    {
+      "from": "sn27.9:1.1",
+      "to": "sn27.9:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthinidānaṁ.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn27.9:1.2",
+      "to": "sn27.9:1.7",
+      "en": "1. \"Wanting and greed for the element of **earth** is a stain on the mind.\n2. \"Wanting and greed for the element of **water** is a stain on the mind.\n3. \"Wanting and greed for the element of **fire** is a stain on the mind.\n4. \"Wanting and greed for the element of **air** is a stain on the mind.\n5. \"Wanting and greed for the element of **space** is a stain on the mind.\n6. \"Wanting and greed for the element of **awareness** is a stain on the mind.",
+      "pali": "“Yo, bhikkhave, pathavīdhātuyā chandarāgo, cittasseso upakkileso. Yo āpodhātuyā … yo tejodhātuyā … yo vāyodhātuyā … yo ākāsadhātuyā … yo viññāṇadhātuyā chandarāgo, cittasseso upakkileso.",
+      "sujato": "“Mendicants, desire and greed for the earth element, the water element, the fire element, the air element, the space element, or the consciousness element is a corruption of the mind. …”"
+    },
+    {
+      "from": "sn27.9:1.8",
+      "to": "sn27.9:1.9",
+      "en": "\"When a monk has got rid of the stain on the mind in these six cases, his mind leans toward letting go of pleasures. A mind steeped in letting go of pleasures shows itself ready for work, ready for the things that are to be known directly and experienced for oneself.\"",
+      "pali": "Yato kho, bhikkhave, bhikkhuno imesu chasu ṭhānesu cetaso upakkileso pahīno hoti, nekkhammaninnañcassa cittaṁ hoti. Nekkhammaparibhāvitaṁ cittaṁ kammaniyaṁ khāyati, abhiññā sacchikaraṇīyesu dhammesū”ti.",
+      "sujato": ""
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn27.9:1.10",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn27.9:1.2",
+        "problem": "The draft adds an opening summary sentence about \"any of the six elements\" that the Pāli does not have; the talk goes straight to the earth element.",
+        "pali": "Yo, bhikkhave, pathavīdhātuyā chandarāgo, cittasseso upakkileso.",
+        "before": "\"Wanting and greed for any of the six elements is a stain on the mind:\n\n1. Wanting and greed for the element of **earth** is a stain on the mind.\n2. Wanting and greed for the element of **water** is a stain on the mind.\n3. Wanting and greed for the element of **fire** is a stain on the mind.\n4. Wanting and greed for the element of **air** is a stain on the mind.\n5. Wanting and greed for the element of **space** is a stain on the mind.\n6. Wanting and greed for the element of **awareness** is a stain on the mind."
+      },
+      {
+        "from": "sn27.9:1.8",
+        "problem": "\"Letting go\" is used both for giving up the stain (pahīna) and for nekkhamma, so \"that letting go\" is unclear; \"worldly\" is added, khāyati (\"shows itself\") is dropped, and \"realized through direct knowledge\" is stiff.",
+        "pali": "cetaso upakkileso pahīno hoti, nekkhammaninnañcassa cittaṁ hoti. Nekkhammaparibhāvitaṁ cittaṁ kammaniyaṁ khāyati, abhiññā sacchikaraṇīyesu dhammesu",
+        "before": "\"When a monk has let go of the stain on the mind in these six cases, his mind leans toward letting go of worldly pleasures. A mind that has been steeped in that letting go is ready to be put to work on the things that can be realized through direct knowledge.\""
+      }
+    ],
+    "open_questions": [
+      "Nekkhamma (1.8, 1.9) is given as 'letting go of worldly pleasures'. It can also mean leaving home for the monk's life. The published talks use 'letting go' for it, and 'of worldly pleasures' is added here to keep it distinct from pahīna, 'has let go of', in the same sentence.",
+      "Abhiññā sacchikaraṇīyesu dhammesu (1.9) is given as 'the things that can be realized through direct knowledge'. Abhiññā may point to the higher knowledges, including psychic powers, or to direct knowledge in general. The wording leaves both open.",
+      "Khāyati (1.9) literally means 'appears' or 'seems': the mind 'appears workable'. It is rendered simply as 'is ready to be put to work'.",
+      "The Pāli gives only the setting, Sāvatthī, and the address 'monks'. 'The Buddha was staying' and 'he said to the monks' fill in the standard opening.",
+      "Viññāṇa is given as 'awareness', following the house word for the five khandhas. The published talks on dependent arising use 'consciousness' instead.",
+      "The opening words 'any of the six elements' bring forward the number six, which the Pāli gives only in 1.8 ('these six cases'), and the name 'element' (dhātu), which it attaches to each item.",
+      "Nekkhamma (1.8-1.9) is translated as \"letting go of pleasures\". The Pāli word stands alone and can also suggest leaving home life; should it be plain \"letting go\", as in the published \"Two Kinds of Thought\"?",
+      "In 1.8, nekkhammaninnañcassa cittaṁ hoti can be read as the result of giving up the stain (as here) or as a second condition alongside it (\"when the stain is given up and his mind leans toward letting go\"). Which reading is preferred?",
+      "The subtitle says the six things \"stain the mind when we want them\", but in the Pāli the stain is the wanting and greed (chandarāgo), not the elements. Consider: \"The Buddha says that wanting any of the six elements, from earth to awareness, is a stain on the mind. Told in plain modern English.\""
+    ]
+  }
+}

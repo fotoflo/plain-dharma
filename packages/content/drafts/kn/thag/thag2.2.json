@@ -1,0 +1,71 @@
+{
+  "uid": "thag2.2",
+  "status": "AI draft, not reviewed",
+  "title": "Food and Honor",
+  "subtitle": "A senior monk's short poem on why he goes looking for food, and why being honored is a trap. Told in plain modern English.",
+  "pali_name": "Piṇḍolabhāradvājattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "food",
+    "simple living",
+    "pride"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:13:41.926Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.095,
+    "output_tokens": 2816
+  },
+  "passages": [
+    {
+      "from": "thag2.2:1.1",
+      "to": "thag2.2:1.4",
+      "en": "> I don't stay alive by doing wrong.  \n> Food doesn't bring peace to the heart.  \n> But the body keeps going on food.  \n> I've seen that, so I go out looking for some.",
+      "pali": "“Nayidaṁ anayena jīvitaṁ, Nāhāro hadayassa santiko; Āhāraṭṭhitiko samussayo, Iti disvāna carāmi esanaṁ.",
+      "sujato": "You can’t live by fasting, but food doesn’t lead to peace of heart. Seeing how this bag of bones is sustained by food, I wander, seeking."
+    },
+    {
+      "from": "thag2.2:2.1",
+      "to": "thag2.2:2.4",
+      "en": "> Mud is what they've called it,  \n> the bowing and respect that families give.  \n> Honor is a thin dart, hard to pull out,  \n> and hard for a bad man to give up.",
+      "pali": "Paṅkoti hi naṁ pavedayuṁ, Yāyaṁ vandanapūjanā kulesu; Sukhumaṁ sallaṁ durubbahaṁ, Sakkāro kāpurisena dujjaho”ti.",
+      "sujato": "They know it’s just a swamp, this homage and veneration in respectable families. Honor is a subtle dart, hard to extract, and hard for a reprobate to give up."
+    },
+    {
+      "from": "thag2.2:2.5",
+      "to": "thag2.2:2.5",
+      "en": "Those are the verses spoken by the senior monk Piṇḍola Bhāradvāja.",
+      "pali": "Itthaṁ sudaṁ āyasmā piṇḍolabhāradvājo thero gāthāyo abhāsitthāti.",
+      "sujato": "That is how these verses were recited by the senior venerable Bhāradvāja the Alms-Gatherer."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.2:2.1",
+        "problem": "\"And they know\" is added: pavedayuṁ says only that they declared it to be mud; also, \"a fine dart\" can be misread as an excellent dart, when sukhumaṁ means thin or hard to see.",
+        "pali": "Paṅkoti hi naṁ pavedayuṁ; Sukhumaṁ sallaṁ durubbahaṁ",
+        "before": "> The bowing and the respect that families give:  \n> they call it mud, and they know.  \n> Honor is a fine dart, hard to pull out,  \n> and hard for a bad man to give up."
+      }
+    ],
+    "open_questions": [
+      "1.1 \"Nayidaṁ anayena jīvitaṁ\": I read anayena as \"by wrong means\", which is how the commentary, as I recall it, takes the line: he doesn't get his living improperly. Sujato has \"You can't live by fasting\". The line could also mean that life can't be kept up without a proper method. The Pāli has no \"I\" here; it is supplied from \"carāmi\" (I go) in 1.4.",
+      "1.2 \"Nāhāro hadayassa santiko\": santiko can be read as \"bringing peace\" (followed here, as in Sujato) or as \"near\", giving \"food is not near to the heart\".",
+      "2.1 \"pavedayuṁ\": the Pāli doesn't say who \"they\" are. The commentary, as I recall it, takes them to be the Buddha and other awakened people. The verb can mean \"declare\" or \"know\", so the English carries both: \"they call it mud, and they know\". Please check that this isn't too full.",
+      "2.5 \"Piṇḍola\" is kept as part of his name. Sujato translates it as \"the Alms-Gatherer\".",
+      "1.1 anayena: the draft takes it as \"by wrong means\" (I don't make my living improperly), while Sujato takes it as living without food. Is \"by wrong means\" the preferred reading?",
+      "1.2 santiko: the draft takes it as \"bringing peace\" to the heart, but it can also be read as \"near\" (food is not close to my heart). Which should stand?",
+      "2.1 pavedayuṁ: the Pāli does not say who \"they\" are. Should the text leave this open, or should a note say it probably means the Buddhas or the wise?"
+    ]
+  }
+}

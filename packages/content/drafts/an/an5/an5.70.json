@@ -1,0 +1,109 @@
+{
+  "uid": "an5.70",
+  "status": "AI draft, not reviewed",
+  "title": "Five Things That End What Keeps Us Trapped",
+  "subtitle": "Five things for a monk to keep in view, from the body to his own death. Told in plain modern English.",
+  "pali_name": "Āsavakkhayasutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "impermanence",
+    "death",
+    "body",
+    "food"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:29:40.970Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0879,
+    "output_tokens": 2521
+  },
+  "passages": [
+    {
+      "from": "an5.70:1.1",
+      "to": "an5.70:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are five things that, if you develop them and practice them often, lead to the end of the mind's corruptions. Which five?\n\n*(The Pāli word for these corruptions is āsava. They are usually listed as craving for pleasure, craving to go on existing, and ignorance. Ending them is full awakening.)*",
+      "pali": "“Pañcime, bhikkhave, dhammā bhāvitā bahulīkatā āsavānaṁ khayāya saṁvattanti. Katame pañca?",
+      "sujato": "“Mendicants, these five things, when developed and cultivated, lead to the ending of defilements. What five?"
+    },
+    {
+      "from": "an5.70:1.3",
+      "to": "an5.70:1.3",
+      "en": "1. \"A monk keeps seeing that the body is not beautiful.\n2. \"He sees food as disgusting.\n3. \"He sees nothing in the whole world to delight in.\n4. \"He keeps seeing that everything that comes from causes is impermanent.\n5. \"And he keeps the thought of death firmly settled in his mind.",
+      "pali": "Idha, bhikkhave, bhikkhu asubhānupassī kāye viharati, āhāre paṭikūlasaññī, sabbaloke anabhiratasaññī, sabbasaṅkhāresu aniccānupassī, maraṇasaññā kho panassa ajjhattaṁ sūpaṭṭhitā hoti.",
+      "sujato": "A mendicant meditates observing the ugliness of the body, perceives the repulsiveness of food, perceives dissatisfaction with the whole world, observes the impermanence of all conditions, and has well established the perception of their own death."
+    },
+    {
+      "from": "an5.70:1.4",
+      "to": "an5.70:1.4",
+      "en": "\"These are the five things that, if you develop them and practice them often, lead to the end of the mind's corruptions.\"",
+      "pali": "Ime kho, bhikkhave, pañca dhammā bhāvitā bahulīkatā āsavānaṁ khayāya saṁvattantī”ti.",
+      "sujato": "These five things, when developed and cultivated, lead to the ending of defilements.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.70:1.5",
+      "pali": "Dasamaṁ."
+    },
+    {
+      "id": "an5.70:1.6",
+      "pali": "Saññāvaggo dutiyo."
+    },
+    {
+      "id": "an5.70:2.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "an5.70:2.1",
+      "pali": "Dve ca saññā dve vaḍḍhī ca,"
+    },
+    {
+      "id": "an5.70:2.2",
+      "pali": "sākacchena ca sājīvaṁ;"
+    },
+    {
+      "id": "an5.70:2.3",
+      "pali": "Iddhipādā ca dve vuttā,"
+    },
+    {
+      "id": "an5.70:2.4",
+      "pali": "nibbidā cāsavakkhayāti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.70:1.1",
+        "problem": "The Pāli says these five things lead to the ending of the āsavas, not that they directly bring them to an end, and \"deepest\" is added.",
+        "pali": "āsavānaṁ khayāya saṁvattanti",
+        "before": "The Buddha said to the monks:\n\n\"There are five things that, if you develop them and practice them often, bring the mind's deepest corruptions to an end. Which five?\n\n*(The Pāli word for these corruptions is āsava. They are usually listed as craving for pleasure, craving to go on existing, and ignorance. Ending them is full awakening.)*"
+      },
+      {
+        "from": "an5.70:1.4",
+        "problem": "As in the opening, \"lead to the end\" was turned into \"bring to an end\", and \"deepest\" is added.",
+        "pali": "āsavānaṁ khayāya saṁvattantī",
+        "before": "\"These are the five things that, if you develop them and practice them often, bring the mind's deepest corruptions to an end.\""
+      }
+    ],
+    "open_questions": [
+      "āsava has no house word. I used \"the mind's deepest corruptions\" with a note, since \"defilements\" is on the avoid list. The note's three-part list comes from other suttas, not this one. Please confirm the wording for use across talks.",
+      "asubha is literally \"not beautiful\". Sujato has \"ugliness\". I kept the literal negative.",
+      "sabbaloke anabhiratasaññī: I read this as finding no delight in anything in the world. Sujato has \"dissatisfaction with the whole world\".",
+      "sabbasaṅkhāresu: I took saṅkhārā in the broad sense, everything that comes from causes, not the narrower \"impulses\" used for the fourth khandha.",
+      "maraṇasaññā ... ajjhattaṁ: the Pāli says the perception of death is well established \"internally\". I took this as \"in his mind\". Sujato takes it as the perception of \"their own\" death. The subtitle follows that sense with \"his own death\", so change it if you want the subtitle as neutral as the text.",
+      "The Pāli given has no opening line naming the speaker. I added \"The Buddha said to the monks\", as in the published Aṅguttara talks.",
+      "asubhānupassī kāye: \"not beautiful\" is the literal sense of asubha, but the term usually has the stronger sense of \"ugly\" or \"foul\". Should item 1 say \"ugly\" so the teaching isn't softened?",
+      "maraṇasaññā ajjhattaṁ sūpaṭṭhitā: the Pāli says the perception of death is well established \"internally\". The draft's list takes this as \"in his mind\", while its subtitle says \"his own death\", which follows Sujato's reading. Should the subtitle just say \"death\"?"
+    ]
+  }
+}

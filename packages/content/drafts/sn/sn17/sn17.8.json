@@ -1,0 +1,85 @@
+{
+  "uid": "sn17.8",
+  "status": "AI draft, not reviewed",
+  "title": "The Old Jackal with Mange",
+  "subtitle": "The Buddha compares a monk hooked on gifts, honor, and fame to a sick jackal that can't get comfortable anywhere. Told in plain modern English.",
+  "pali_name": "Siṅgālasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "greed",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:41:58.273Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0975,
+    "output_tokens": 2512
+  },
+  "passages": [
+    {
+      "from": "sn17.8:1.1",
+      "to": "sn17.8:1.2",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Gifts, honor, and fame are brutal, monks. They're bitter and harsh, and they stop you from reaching the highest safety, where nothing ties you down.",
+      "pali": "Sāvatthiyaṁ viharati. “Dāruṇo, bhikkhave, lābhasakkārasiloko …pe… adhigamāya.",
+      "sujato": "At Sāvatthī. “Possessions, honor, and popularity are grim …"
+    },
+    {
+      "from": "sn17.8:1.3",
+      "to": "sn17.8:1.4",
+      "en": "\"Did you hear an old jackal howling just before dawn?\"\n\n\"Yes, sir.\"",
+      "pali": "Assuttha no tumhe, bhikkhave, rattiyā paccūsasamayaṁ jarasiṅgālassa vassamānassā”ti? “Evaṁ, bhante”.",
+      "sujato": "Mendicants, did you hear an old jackal howling at the crack of dawn?” “Yes, sir.”"
+    },
+    {
+      "from": "sn17.8:1.5",
+      "to": "sn17.8:1.6",
+      "en": "\"That old jackal has a disease called mange. He's not happy in his den, he's not happy at the foot of a tree, and he's not happy out in the open. Wherever he goes, wherever he stands, sits, or lies down, he comes to grief and ruin.",
+      "pali": "“Eso kho, bhikkhave, jarasiṅgālo ukkaṇḍakena nāma rogajātena phuṭṭho neva bilagato ramati, na rukkhamūlagato ramati, na ajjhokāsagato ramati; yena yena gacchati, yattha yattha tiṭṭhati, yattha yattha nisīdati, yattha yattha nipajjati; tattha tattha anayabyasanaṁ āpajjati.",
+      "sujato": "“That old jackal has the disease called mange. He’s not happy in his den, or at the root of a tree, or out in the open. Wherever he goes, stands, sits, or lies down he meets with tragedy and disaster."
+    },
+    {
+      "from": "sn17.8:1.7",
+      "to": "sn17.8:1.8",
+      "en": "\"It's the same with a monk who is overcome by gifts, honor, and fame, when they've taken over his mind. He's not happy in an empty hut, he's not happy at the foot of a tree, and he's not happy out in the open. Wherever he goes, wherever he stands, sits, or lies down, he comes to grief and ruin.",
+      "pali": "Evameva kho, bhikkhave, idhekacco bhikkhu lābhasakkārasilokena abhibhūto pariyādiṇṇacitto neva suññāgāragato ramati, na rukkhamūlagato ramati, na ajjhokāsagato ramati; yena yena gacchati, yattha yattha tiṭṭhati, yattha yattha nisīdati, yattha yattha nipajjati; tattha tattha anayabyasanaṁ āpajjati.",
+      "sujato": "In the same way, take a certain mendicant whose mind is overcome and overwhelmed by possessions, honor, and popularity. They’re not happy in an empty hut, at the root of a tree, or out in the open. Wherever they go, stand, sit, or lie down they meet with tragedy and disaster."
+    },
+    {
+      "from": "sn17.8:1.9",
+      "to": "sn17.8:1.9",
+      "en": "\"That's how brutal gifts, honor, and fame are. They're bitter and harsh, and they stop you from reaching the highest safety, where nothing ties you down. So train yourselves like this: 'When gifts, honor, and fame come to us, we'll let them go. We won't let them take over our minds.' That's how you should train.\"",
+      "pali": "Evaṁ dāruṇo kho, bhikkhave, lābhasakkārasiloko …pe…",
+      "sujato": "So grim are possessions, honor, and popularity. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn17.8:1.10",
+      "pali": "evañhi vo, bhikkhave, sikkhitabban”ti."
+    },
+    {
+      "id": "sn17.8:1.11",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli abbreviates the opening (1.2) and the ending (1.9) with …pe…. Both are filled in from the stock wording of the first talk in this chapter (SN 17.1), recalled from memory and not supplied with the segments: 'kaṭuko pharuso antarāyiko anuttarassa yogakkhemassa' and the closing 'tasmātiha … sikkhitabbaṁ' training. Please check it against SN 17.1.",
+      "'Ukkaṇḍaka' (1.5) is a rare word for a skin disease. 'Mange' follows Sujato and fits the context, but the exact disease is uncertain.",
+      "'Yogakkhema', in the filled-in formula, is literally safety or rest from the yoke. It is rendered here as 'safety, where nothing ties you down'.",
+      "'Lābha' is rendered 'gifts', since what monks gain is what people give them. It could also be 'gain' or 'possessions'.",
+      "The disease name `ukkaṇḍakena` (1.5) is rare and its exact meaning is uncertain. The draft's 'mange' agrees with Sujato, but a Pāli reader may want to confirm it against the commentary and variant readings.",
+      "The Pāli abbreviates with …pe… at 1.2 and 1.9. The draft fills these in from the stock formula used elsewhere in this chapter (kaṭuko pharuso antarāyiko anuttarassa yogakkhemassa adhigamāya, and the closing 'evaṁ sikkhitabbaṁ' training passage). This looks right, but the full wording is not in the supplied segments and should be checked against the first talk of the chapter."
+    ]
+  }
+}

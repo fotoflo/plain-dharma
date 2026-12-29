@@ -1,0 +1,97 @@
+{
+  "uid": "an9.15",
+  "status": "AI draft, not reviewed",
+  "title": "The Body Is Like a Boil",
+  "subtitle": "The Buddha compares the body to an old boil with nine open sores. Told in plain modern English.",
+  "pali_name": "Gaṇḍasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "body",
+    "impermanence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:39:13.484Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1137,
+    "output_tokens": 3305
+  },
+  "passages": [
+    {
+      "from": "an9.15:1.1",
+      "to": "an9.15:1.6",
+      "en": "The Buddha said to the monks:\n\n\"Imagine a boil that's many years old. It has nine openings, nine open sores that nobody cut. Whatever oozed out of them would be dirty, stinking, and disgusting. Whatever ran out of them would be dirty, stinking, and disgusting.",
+      "pali": "“Seyyathāpi, bhikkhave, gaṇḍo anekavassagaṇiko. Tassassu gaṇḍassa nava vaṇamukhāni nava abhedanamukhāni. Tato yaṁ kiñci pagghareyya— asuciyeva pagghareyya, duggandhaṁyeva pagghareyya, jegucchiyaṁyeva pagghareyya; yaṁ kiñci pasaveyya— asuciyeva pasaveyya, duggandhaṁyeva pasaveyya, jegucchiyaṁyeva pasaveyya.",
+      "sujato": "“Mendicants, suppose there was a boil that was many years old. And that boil had nine orifices that were continually open wounds. Whatever oozed out of them would be filthy, stinking, and disgusting. Whatever exuded from them would be filthy, stinking, and disgusting."
+    },
+    {
+      "from": "an9.15:2.1",
+      "to": "an9.15:2.1",
+      "en": "\"'Boil' is a name for this body. It's made of the four elements. It came from a mother and a father, and it was built up from rice and porridge. It's sure to change, to be worn down and rubbed away, to break up and fall apart.",
+      "pali": "Gaṇḍoti kho, bhikkhave, imassetaṁ cātumahābhūtikassa kāyassa adhivacanaṁ mātāpettikasambhavassa odanakummāsūpacayassa aniccucchādanaparimaddanabhedanaviddhaṁsanadhammassa.",
+      "sujato": "‘Boil’ is a term for this body made up of the four principal states, produced by mother and father, built up from rice and porridge, liable to impermanence, to wearing away and erosion, to breaking up and destruction."
+    },
+    {
+      "from": "an9.15:2.2",
+      "to": "an9.15:2.6",
+      "en": "\"That boil has nine openings, nine open sores that nobody cut. Whatever oozes out of them is dirty, stinking, and disgusting. Whatever runs out of them is dirty, stinking, and disgusting.",
+      "pali": "Tassassu gaṇḍassa nava vaṇamukhāni nava abhedanamukhāni. Tato yaṁ kiñci paggharati— asuciyeva paggharati, duggandhaṁyeva paggharati, jegucchiyaṁyeva paggharati; yaṁ kiñci pasavati— asuciyeva pasavati, duggandhaṁyeva pasavati, jegucchiyaṁyeva pasavati.",
+      "sujato": "And that boil has nine orifices that are continually open wounds. Whatever oozes out of them is filthy, stinking, and disgusting. Whatever exudes from them is filthy, stinking, and disgusting."
+    },
+    {
+      "from": "an9.15:2.7",
+      "to": "an9.15:2.7",
+      "en": "\"So, monks, stop being enchanted by this body.\"",
+      "pali": "Tasmātiha, bhikkhave, imasmiṁ kāye nibbindathā”ti.",
+      "sujato": "So, mendicants, have no illusion about this body.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an9.15:2.8",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an9.15:2.1",
+        "problem": "The draft lists the elements as \"earth, water, fire, and air\", but the Pāli only says the body is made of the four elements and does not name them here.",
+        "pali": "imassetaṁ cātumahābhūtikassa kāyassa adhivacanaṁ",
+        "before": "\"'Boil' is a name for this body. It's made of the four elements: earth, water, fire, and air. It came from a mother and a father, and it was built up from rice and porridge. It's sure to change, to be worn down and rubbed away, to break up and fall apart."
+      },
+      {
+        "from": "an9.15:2.2",
+        "problem": "The note listing the nine openings is an added explanation that is not in the Pāli, and \"the two below\" is coy and unclear.",
+        "pali": "Tassassu gaṇḍassa nava vaṇamukhāni nava abhedanamukhāni.",
+        "before": "\"This boil has nine openings too, nine open sores that nobody cut. Whatever oozes out of them is dirty, stinking, and disgusting. Whatever runs out of them is dirty, stinking, and disgusting.\n\n*(The nine openings are the two eyes, two ears, two nostrils, the mouth, and the two below.)*"
+      },
+      {
+        "from": "an9.15:2.7",
+        "problem": "One verb was turned into two separate instructions, \"turn away\" and \"stop being enchanted\".",
+        "pali": "imasmiṁ kāye nibbindathā",
+        "before": "\"So, monks, turn away from this body, and stop being enchanted by it.\""
+      }
+    ],
+    "open_questions": [
+      "abhedanamukhāni (1.2, 2.2): the word is unusual. I read it as openings that were not made by cutting or lancing, so they are there by themselves ('that nobody cut'). Sujato takes it as 'continually open'. Please check against the commentary.",
+      "nibbindatha (2.7): rendered with two phrases, 'turn away from' and 'stop being enchanted by', to carry both the weariness and the disenchantment in the one Pāli verb. Sujato has 'have no illusion about'. A single stronger choice would be 'be disgusted with'.",
+      "aniccucchādanaparimaddanabhedanaviddhaṁsanadhamma (2.1): ucchādana and parimaddana can mean rubbing and massaging the body as care, or wearing away and erosion. I followed the second reading, as Sujato does.",
+      "The Pāli names only 'the four great elements'. I listed them as earth, water, fire, and air so a new reader can follow.",
+      "The Pāli does not list the nine openings. The italic note gives the traditional list.",
+      "The segments start directly with the Buddha's words. I added 'The Buddha said to the monks:' as the published talks do.",
+      "abhedanamukhāni: the draft's \"that nobody cut\" takes it as openings not made by anyone breaking the skin, as the commentary does. Sujato has \"continually open wounds\". Is the commentary's reading the one to keep?",
+      "nibbindatha: is \"stop being enchanted by\" strong enough after the image of the boil, or should it lean toward being sick and tired of the body?",
+      "ucchādana and parimaddana can mean rubbing and massaging the body as care for it, as well as wearing and rubbing away. The draft follows the second sense. Is that right here?",
+      "Should a note name the nine openings for readers who can't work them out? The Pāli here doesn't list them, so I removed it. If one is wanted, it should name all nine plainly: two eyes, two ears, two nostrils, the mouth, and the openings for urine and excrement."
+    ]
+  }
+}

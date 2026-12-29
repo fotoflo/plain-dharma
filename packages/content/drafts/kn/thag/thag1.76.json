@@ -1,0 +1,59 @@
+{
+  "uid": "thag1.76",
+  "status": "AI draft, not reviewed",
+  "title": "When Others Rise, Settle Down",
+  "subtitle": "A four-line poem by a monk named Piyañjaha about going the other way from everyone else. Told in plain modern English.",
+  "pali_name": "Piyañjahattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "effort",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:11:41.386Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0737,
+    "output_tokens": 2134
+  },
+  "passages": [
+    {
+      "from": "thag1.76:1.1",
+      "to": "thag1.76:1.4",
+      "en": "> \"When others rise up, settle down.  \n> When others settle down, rise up.  \n> When others don't stay, stay.  \n> When others are enjoying themselves, don't enjoy yourself.\"",
+      "pali": "“Uppatantesu nipate, nipatantesu uppate; Vase avasamānesu, ramamānesu no rame”ti.",
+      "sujato": "Settle down when others spring up; spring up when others settle down. Remain when others have departed; don’t delight when others delight."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.76:1.5",
+      "pali": "… Piyañjaho thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.76:1.1",
+        "problem": "The last line turned \"don't delight\" into \"don't join in\", which is about taking part and not about enjoying, and the first two lines used two different verbs (\"settle down\", \"sink down\") where the Pāli mirrors one verb exactly.",
+        "pali": "ramamānesu no rame; nipate / nipatantesu",
+        "before": "> \"When others rise up, settle down.  \n> When others sink down, rise up.  \n> When others don't stay, stay.  \n> When others are having their fun, don't join in.\""
+      }
+    ],
+    "open_questions": [
+      "Lines 1-2: uppatati and nipatati literally mean 'fly or spring up' and 'fall or drop down'. The verse doesn't say what kind of rising and falling is meant. The commentary, as I recall it (not checked here), takes rising as pride and restlessness, and sinking as laziness, so that you stay humble when others are puffed up and make effort when others slack off. The translation leaves this open. 'Settle down' and 'sink down' both translate nipatati, so the exact verbal mirror is slightly loosened to keep the first as advice and the second as something to rise from.",
+      "Line 3: avasamānesu is read as the negative of vasati, 'when others are not staying or living'. Sujato has 'when others have departed'. The commentary, again from memory, takes it as living the spiritual life when others don't live it. The plain 'stay' leaves room for that but doesn't state it.",
+      "Line 4: ramati means 'delight' or 'enjoy oneself'. 'Having their fun' assumes worldly enjoyment, which fits the context, but the Pāli names no object.",
+      "Nipatati literally means to fall or drop down. The commentary's sense seems to be staying humble and calm when others are puffed up or restless, and making effort when others sink into laziness. Is \"settle down\" the best single verb for both lines, given that it sounds positive in the second line and is also Sujato's choice?",
+      "Vase avasamānesu may mean staying in a place when others leave, or living the holy life when others don't. The verse leaves this open, and \"stay\" leans toward the first. Is that acceptable?"
+    ]
+  }
+}

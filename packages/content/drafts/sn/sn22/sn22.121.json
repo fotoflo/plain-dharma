@@ -1,0 +1,72 @@
+{
+  "uid": "sn22.121",
+  "status": "AI draft, not reviewed",
+  "title": "What We Cling To",
+  "subtitle": "The Buddha explains the difference between clinging and the things we cling to. Told in plain modern English.",
+  "pali_name": "Upādāniyasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:14:39.303Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0815,
+    "output_tokens": 2005
+  },
+  "passages": [
+    {
+      "from": "sn22.121:1.1",
+      "to": "sn22.121:1.4",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, I'll teach you about the things that get clung to, and about clinging. Listen.\n\n\"What are the things that get clung to? And what is clinging?",
+      "pali": "Sāvatthinidānaṁ. “Upādāniye ca, bhikkhave, dhamme desessāmi upādānañca. Taṁ suṇātha. Katame ca, bhikkhave, upādāniyā dhammā, katamaṁ upādānaṁ?",
+      "sujato": "At Sāvatthī. “Mendicants, I will teach you the things that fuel grasping, and the grasping. Listen … What are the things that fuel grasping? And what is the grasping?"
+    },
+    {
+      "from": "sn22.121:1.5",
+      "to": "sn22.121:1.11",
+      "en": "1. \"The **body** is something that gets clung to. Whatever desire and greed you have for it, that's the clinging.\n2. \"**Feelings** are things that get clung to. Whatever desire and greed you have for them, that's the clinging.\n3. \"**Perceptions** are things that get clung to. Whatever desire and greed you have for them, that's the clinging.\n4. \"**Impulses** are things that get clung to. Whatever desire and greed you have for them, that's the clinging.\n5. \"**Awareness** is something that gets clung to. Whatever desire and greed you have for it, that's the clinging.",
+      "pali": "Rūpaṁ, bhikkhave, upādāniyo dhammo, yo tattha chandarāgo, taṁ tattha upādānaṁ. Vedanā …pe… saññā … saṅkhārā … viññāṇaṁ upādāniyo dhammo; yo tattha chandarāgo, taṁ tattha upādānaṁ.",
+      "sujato": "Form is something that fuels grasping. The desire and greed for it is the grasping. Feeling … Perception … Choices … Consciousness is something that fuels grasping. The desire and greed for it is the grasping."
+    },
+    {
+      "from": "sn22.121:1.12",
+      "to": "sn22.121:1.12",
+      "en": "\"These are called the things that get clung to, and this is the clinging.\"",
+      "pali": "Ime vuccanti, bhikkhave, upādāniyā dhammā, idaṁ upādānan”ti.",
+      "sujato": "These are called the things that fuel grasping, and this is the grasping.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn22.121:1.13",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn22.121:1.5",
+        "problem": "\"The desire and greed for it is the clinging\" repeats Sujato's sentence with one word swapped and loses the Pāli's \"whatever... that\" structure, and \"Feelings are something that gets clung to\" is awkward English in items 2 to 4.",
+        "pali": "yo tattha chandarāgo, taṁ tattha upādānaṁ",
+        "before": "1. \"The **body** is something that gets clung to. The desire and greed for it is the clinging.\n2. \"**Feelings** are something that gets clung to. The desire and greed for them is the clinging.\n3. \"**Perceptions** are something that gets clung to. The desire and greed for them is the clinging.\n4. \"**Impulses** are something that gets clung to. The desire and greed for them is the clinging.\n5. \"**Awareness** is something that gets clung to. The desire and greed for it is the clinging."
+      }
+    ],
+    "open_questions": [
+      "upādāniya (1.2 and throughout): it can mean 'able to be clung to, a basis for clinging' or, drawing on upādāna as 'fuel', 'what fuels clinging' (Sujato: 'things that fuel grasping'). I chose 'things that get clung to', because the text locates the desire and greed in each item (tattha), which makes the item the object of clinging. The fuel image is lost in this wording.",
+      "chandarāga (1.6, 1.11): translated as two words, 'desire and greed'. It could also be read as a single idea, 'desirous passion'.",
+      "The opening (1.1) is only 'Sāvatthinidānaṁ' in the Pāli, a short tag for the setting. I filled it out as 'The Buddha was staying at Sāvatthī, and he said to the monks', without naming Jeta's Grove, since the text here doesn't.",
+      "upādāniyā dhammā: the draft reads this as things that get clung to (the objects of clinging), while Sujato has things that \"fuel grasping\". The draft's reading fits the grammar and the line \"yo tattha chandarāgo\", but upādāna can also mean fuel. Should the text say \"get clung to\", \"can be clung to\", or keep some sense of fuel?"
+    ]
+  }
+}

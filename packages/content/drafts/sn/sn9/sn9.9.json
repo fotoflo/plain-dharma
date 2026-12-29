@@ -1,0 +1,92 @@
+{
+  "uid": "sn9.9",
+  "status": "AI draft, not reviewed",
+  "title": "Alone in the Woods on Party Night",
+  "subtitle": "A monk hears music from the city and feels sorry for himself, until a god of the forest answers him. Told in plain modern English.",
+  "pali_name": "Vajjiputtasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "solitude",
+    "envy",
+    "gods"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:22:13.988Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1031,
+    "output_tokens": 2711
+  },
+  "passages": [
+    {
+      "from": "sn9.9:1.1",
+      "to": "sn9.9:1.3",
+      "en": "Once, a monk from the Vajji people was staying in a forest near Vesālī.\n\n*(Vesālī was the Vajjis' main city.)*\n\nAt that time, an all-night Vajji festival was going on in Vesālī. The monk heard the noise coming from the city, the beating of drums and the playing of instruments. Lamenting, he spoke this verse:",
+      "pali": "Ekaṁ samayaṁ aññataro vajjiputtako bhikkhu vesāliyaṁ viharati aññatarasmiṁ vanasaṇḍe. Tena kho pana samayena vesāliyaṁ vajjiputtako sabbaratticāro hoti. Atha kho so bhikkhu vesāliyā tūriyatāḷitavāditanigghosasaddaṁ sutvā paridevamāno tāyaṁ velāyaṁ imaṁ gāthaṁ abhāsi:",
+      "sujato": "At one time a certain Vajjian mendicant was staying near Vesālī in a certain forest grove. Now at that time the Vajjis were holding an all-night event in Vesālī. Then that mendicant, complaining at the noise of musical instruments being beaten and played, on that occasion spoke this verse:"
+    },
+    {
+      "from": "sn9.9:2.1",
+      "to": "sn9.9:2.4",
+      "en": "> \"We live alone in the wilderness,  \n> like a log thrown away in the woods.  \n> On a night like this,  \n> who is worse off than we are?\"",
+      "pali": "“Ekakā mayaṁ araññe viharāma, Apaviddhaṁva vanasmiṁ dārukaṁ; Etādisikāya rattiyā, Ko su nāmamhehi pāpiyo”ti.",
+      "sujato": "“We dwell alone in the wilderness, like a log dumped in the forest. On a night like this, who’s worse off than me?”"
+    },
+    {
+      "from": "sn9.9:3.1",
+      "to": "sn9.9:3.1",
+      "en": "A god who lived in that forest cared about the monk and wanted what was good for him. Wanting to stir him up, the god went to him and answered in verse:",
+      "pali": "Atha kho yā tasmiṁ vanasaṇḍe adhivatthā devatā tassa bhikkhuno anukampikā atthakāmā taṁ bhikkhuṁ saṁvejetukāmā yena so bhikkhu tenupasaṅkami; upasaṅkamitvā taṁ bhikkhuṁ gāthāya ajjhabhāsi:",
+      "sujato": "The deity haunting that forest had sympathy for that mendicant, and wanted what’s best for them. So they approached that mendicant wanting to stir them up, and addressed them in verse:"
+    },
+    {
+      "from": "sn9.9:4.1",
+      "to": "sn9.9:4.4",
+      "en": "> \"You live alone in the wilderness,  \n> like a log thrown away in the woods.  \n> Many people envy you,  \n> as beings in hell envy those on their way to heaven.\"",
+      "pali": "“Ekakova tvaṁ araññe viharasi, Apaviddhaṁva vanasmiṁ dārukaṁ; Tassa te bahukā pihayanti, Nerayikā viya saggagāminan”ti.",
+      "sujato": "“You dwell alone in the wilderness, like a log dumped in the forest. Lots of people are jealous of you, like beings in hell of those going to heaven.”"
+    },
+    {
+      "from": "sn9.9:5.1",
+      "to": "sn9.9:5.1",
+      "en": "Stirred up by the god, the monk was shaken, and a feeling of urgency came over him.",
+      "pali": "Atha kho so bhikkhu tāya devatāya saṁvejito saṁvegamāpādīti.",
+      "sujato": "Impelled by that deity, that mendicant was struck with a sense of urgency."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn9.9:1.1",
+        "problem": "\"Feeling sorry for himself\" replaces the monk's voiced lament with a comment on his inner motive that the Pāli does not make.",
+        "pali": "paridevamāno tāyaṁ velāyaṁ imaṁ gāthaṁ abhāsi",
+        "before": "Once, a monk from the Vajji people was staying in a forest near Vesālī.\n\n*(Vesālī was the Vajjis' main city.)*\n\nAt that time, an all-night Vajji festival was going on in Vesālī. The monk heard the noise coming from the city, the beating of drums and the playing of instruments. Feeling sorry for himself, he spoke this verse:"
+      },
+      {
+        "from": "sn9.9:5.1",
+        "problem": "\"How urgent his practice was\" adds an object, his practice, that the Pāli does not state; it says only that he was stirred and came to feel saṁvega, a shaken sense of urgency.",
+        "pali": "tāya devatāya saṁvejito saṁvegamāpādi",
+        "before": "Stirred up by the god, the monk felt how urgent his practice was."
+      }
+    ],
+    "open_questions": [
+      "1.2: The Pāli has 'vajjiputtako sabbaratticāro', which is grammatically odd, since 'vajjiputtako' is the same word used for the monk. I read it, as Sujato does, as an all-night festival of the Vajjis.",
+      "1.3: 'Paridevamāno' literally means lamenting or wailing. Sujato has the monk complaining at the noise. I took it as self-pity ('feeling sorry for himself') because his verse is about being worse off than anyone, not about the noise.",
+      "2.1 and 2.4: The monk says 'we' (mayaṁ, amhehi), while the god answers with the singular 'you'. The plural may just be a poetic way of saying 'I', as Sujato takes it in the last line. I kept 'we' to follow the Pāli.",
+      "3.1: 'Devatā' is a grammatically feminine word for a deity of either sex. I used 'god' and avoided a pronoun.",
+      "5.1: 'Saṁvega' is a shaken sense of urgency. The Pāli doesn't say what the urgency is about. 'His practice' is supplied from the usual sense of the term, and could be cut to 'was shaken into a sense of urgency' for a stricter reading.",
+      "Saṁvega (5.1) covers shock, being deeply moved, and urgency. Is \"shaken, and a feeling of urgency came over him\" the best plain rendering?",
+      "The monk says \"we\" (ekakā mayaṁ, amhehi) in 2.1 and 2.4, while the god answers with the singular \"you\" (ekakova tvaṁ). The draft keeps the plural literally. Should it stay, or is it only a way of saying \"I\", as Sujato takes it in 2.4?",
+      "The subtitle also says the monk \"feels sorry for himself\". If the correction to 1.3 is accepted, should the subtitle change to something like \"laments being alone\"?"
+    ]
+  }
+}

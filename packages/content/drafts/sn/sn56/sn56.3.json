@@ -1,0 +1,81 @@
+{
+  "uid": "sn56.3",
+  "status": "AI draft, not reviewed",
+  "title": "Why People Become Monks",
+  "subtitle": "The Buddha names the four truths that everyone who rightly leaves home sets out to understand. Told in plain modern English.",
+  "pali_name": "Paṭhamakulaputtasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "wisdom",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:35:41.646Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0957,
+    "output_tokens": 2318
+  },
+  "passages": [
+    {
+      "from": "sn56.3:1.1",
+      "to": "sn56.3:1.3",
+      "en": "\"Monks, everyone from a good family who rightly left home for the homeless life in the past did it to understand the four noble truths, just as they really are.\n\n\"Everyone from a good family who rightly leaves home for the homeless life in the future will do it to understand the four noble truths, just as they really are.\n\n\"And everyone from a good family who is rightly leaving home for the homeless life now is doing it to understand the four noble truths, just as they really are.",
+      "pali": "“Ye hi keci, bhikkhave, atītamaddhānaṁ kulaputtā sammā agārasmā anagāriyaṁ pabbajiṁsu, sabbe te catunnaṁ ariyasaccānaṁ yathābhūtaṁ abhisamayāya. Ye hi keci, bhikkhave, anāgatamaddhānaṁ kulaputtā sammā agārasmā anagāriyaṁ pabbajissanti, sabbe te catunnaṁ ariyasaccānaṁ yathābhūtaṁ abhisamayāya. Ye hi keci, bhikkhave, etarahi kulaputtā sammā agārasmā anagāriyaṁ pabbajanti, sabbe te catunnaṁ ariyasaccānaṁ yathābhūtaṁ abhisamayāya.",
+      "sujato": "“Mendicants, whatever gentlemen—past, future, or present—rightly go forth from the lay life to homelessness, all of them do so in order to truly comprehend the four noble truths."
+    },
+    {
+      "from": "sn56.3:2.1",
+      "to": "sn56.3:2.2",
+      "en": "\"Which four?\n\n1. The noble truth of suffering\n2. The noble truth of where suffering comes from\n3. The noble truth of how suffering ends\n4. The noble truth of the way to the end of suffering",
+      "pali": "Katamesaṁ catunnaṁ? Dukkhassa ariyasaccassa dukkhasamudayassa ariyasaccassa dukkhanirodhassa ariyasaccassa dukkhanirodhagāminiyā paṭipadāya ariyasaccassa.",
+      "sujato": "What four? The noble truths of suffering, the origin of suffering, the cessation of suffering, and the practice that leads to the cessation of suffering."
+    },
+    {
+      "from": "sn56.3:2.3",
+      "to": "sn56.3:2.5",
+      "en": "\"Everyone from a good family who rightly left home in the past, everyone who will in the future, and everyone who is doing it now: all of them do it to understand these same four noble truths, just as they really are.",
+      "pali": "Ye hi keci, bhikkhave, atītamaddhānaṁ kulaputtā sammā agārasmā anagāriyaṁ pabbajiṁsu …pe… pabbajissanti …pe… pabbajanti, sabbe te imesaṁyeva catunnaṁ ariyasaccānaṁ yathābhūtaṁ abhisamayāya.",
+      "sujato": "Whatever gentlemen—past, future, or present—rightly go forth from the lay life to homelessness, all of them do so in order to truly comprehend the four noble truths."
+    },
+    {
+      "from": "sn56.3:3.1",
+      "to": "sn56.3:3.1",
+      "en": "\"So, monks, make the effort to see: 'This is suffering.' Make the effort to see: 'This is where suffering comes from.' Make the effort to see: 'This is how suffering ends.' Make the effort to see: 'This is the way to the end of suffering.'\"",
+      "pali": "Tasmātiha, bhikkhave, ‘idaṁ dukkhan’ti yogo karaṇīyo, ‘ayaṁ dukkhasamudayo’ti yogo karaṇīyo, ‘ayaṁ dukkhanirodho’ti yogo karaṇīyo, ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti yogo karaṇīyo”ti.",
+      "sujato": "That’s why you should practice meditation to understand: ‘This is suffering’ … ‘This is the origin of suffering’ … ‘This is the cessation of suffering’ … ‘This is the practice that leads to the cessation of suffering’.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.3:3.2",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn56.3:1.1",
+        "problem": "The Pāli says that whoever rightly leaves home does it to understand the four truths, but the draft turned this into a separate claim that people left home, and narrowed 'sammā' (rightly) to 'for the right reason', which also clashes with 'rightly' in the later passage.",
+        "pali": "Ye hi keci … kulaputtā sammā agārasmā anagāriyaṁ pabbajiṁsu, sabbe te … abhisamayāya",
+        "before": "\"Monks, in the past, people from good families left home and took up the homeless life for the right reason. All of them did it to understand four noble truths, just as they really are.\n\n\"In the future, people from good families will leave home for the right reason. All of them will do it to understand the four noble truths, just as they really are.\n\n\"And right now, people from good families are leaving home for the right reason. All of them are doing it to understand the four noble truths, just as they really are."
+      }
+    ],
+    "open_questions": [
+      "kulaputta (1.1-2.5) is literally 'son of a good family'. I used 'people from good families', which loses the masculine form. 'Young men from good families' would be closer to the literal wording, but 'young' is only implied.",
+      "sammā ... pabbajiṁsu (1.1-2.5): sammā means 'rightly' or 'properly'. I first render it 'for the right reason', since the sentence goes on to give the purpose, and later 'rightly'. It could also mean leaving home in the proper way.",
+      "yogo karaṇīyo (3.1) is literally 'effort (or application) should be made'. Sujato takes yoga as meditation. I kept the broader 'make the effort', and added 'to see' to link it to the quoted statements; the Pāli has no verb of seeing there.",
+      "'Kulaputtā' is literally 'sons of (good) families'. The draft's 'from a good family' leaves out the male wording. Should it be kept as 'sons of good families', or is the word general enough here?",
+      "'Yogo karaṇīyo' literally means 'effort should be made' or 'practice should be done'. The Pāli has no verb for 'to see', which the draft supplies, and Sujato takes 'yogo' as meditation. Is 'make the effort to see' the best plain reading?"
+    ]
+  }
+}

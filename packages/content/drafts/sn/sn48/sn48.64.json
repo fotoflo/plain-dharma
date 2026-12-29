@@ -1,0 +1,93 @@
+{
+  "uid": "sn48.64",
+  "status": "AI draft, not reviewed",
+  "title": "Five Strengths That Set You Free",
+  "subtitle": "The Buddha names five abilities to build up, and four things they lead to. Told in plain modern English.",
+  "pali_name": "Āsavakkhayasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "faith",
+    "effort",
+    "mindfulness",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:01:14.605Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1013,
+    "output_tokens": 2812
+  },
+  "passages": [
+    {
+      "from": "sn48.64:1.1",
+      "to": "sn48.64:1.3",
+      "en": "The Buddha said to the monks:\n\n\"There are five abilities that, when you develop them and practice them often, lead to the end of the corruptions. Which five?\n\n1. Faith\n2. Energy\n3. Mindfulness\n4. Deep focus\n5. Wisdom\n\n*(These are often called the Five Spiritual Faculties. The corruptions, āsava in Pāli, are usually listed as craving for pleasure, craving to go on existing, and ignorance.)*",
+      "pali": "“Pañcimāni, bhikkhave, indriyāni bhāvitāni bahulīkatāni āsavānaṁ khayāya saṁvattanti. Katamāni pañca? Saddhindriyaṁ …pe… paññindriyaṁ—",
+      "sujato": "“Mendicants, when these five faculties are developed and cultivated they lead to the ending of defilements. What five? The faculties of faith, energy, mindfulness, immersion, and wisdom."
+    },
+    {
+      "from": "sn48.64:1.4",
+      "to": "sn48.64:1.4",
+      "en": "\"When you develop these five abilities and practice them often, they lead to the end of the corruptions.",
+      "pali": "imāni kho, bhikkhave, pañcindriyāni bhāvitāni bahulīkatāni āsavānaṁ khayāya saṁvattantīti.",
+      "sujato": "When these five faculties are developed and cultivated they lead to the ending of defilements.”"
+    },
+    {
+      "from": "sn48.64:2.1",
+      "to": "sn48.64:2.3",
+      "heading": "Four Things They Lead To",
+      "en": "\"Monks, there are five abilities that, when you develop them and practice them often, lead to:\n\n1. Letting go of the chains that bind you\n2. Pulling out your buried tendencies by the root\n3. Fully understanding the long journey\n4. The end of the corruptions\n\n*(The long journey is usually taken to mean going from life to life, being born and dying again and again.)*\n\n\"Which five? Faith, energy, mindfulness, deep focus, and wisdom.",
+      "pali": "Pañcimāni, bhikkhave, indriyāni bhāvitāni bahulīkatāni saṁyojanappahānāya saṁvattanti, anusayasamugghātāya saṁvattanti, addhānapariññāya saṁvattanti, āsavānaṁ khayāya saṁvattanti. Katamāni pañca? Saddhindriyaṁ …pe… paññindriyaṁ—",
+      "sujato": "“Mendicants, when these five faculties are developed and cultivated they lead to giving up the fetters, uprooting the underlying tendencies, completely understanding the course of time, and ending the defilements. What five? The faculties of faith, energy, mindfulness, immersion, and wisdom."
+    },
+    {
+      "from": "sn48.64:2.4",
+      "to": "sn48.64:2.4",
+      "en": "\"When you develop these five abilities and practice them often, they lead to letting go of the chains, pulling out the buried tendencies by the root, fully understanding the long journey, and the end of the corruptions.\"",
+      "pali": "imāni kho, bhikkhave, pañcindriyāni bhāvitāni bahulīkatāni saṁyojanappahānāya saṁvattanti, anusayasamugghātāya saṁvattanti, addhānapariññāya saṁvattanti, āsavānaṁ khayāya saṁvattantī”ti.",
+      "sujato": "When these five faculties are developed and cultivated they lead to giving up the fetters, uprooting the underlying tendencies, completely understanding the course of time, and ending the defilements.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn48.64:2.5",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn48.64:1.1",
+        "problem": "\"The mind's deepest\" is added: the Pāli says only \"the ending of the āsavas\", with nothing about depth or a ranking.",
+        "pali": "āsavānaṁ khayāya saṁvattanti",
+        "before": "The Buddha said to the monks:\n\n\"There are five abilities that, when you develop them and practice them often, lead to the end of the mind's deepest corruptions. Which five?\n\n1. Faith\n2. Energy\n3. Mindfulness\n4. Deep focus\n5. Wisdom\n\n*(These are often called the Five Spiritual Faculties. The corruptions, āsava in Pāli, are usually listed as craving for pleasure, craving to go on existing, and ignorance.)*"
+      },
+      {
+        "from": "sn48.64:2.1",
+        "problem": "\"Through birth and death\" is an explanation put into the Buddha's mouth, since the Pāli says only \"the long stretch\" or \"course\", and \"they lead to four things\" adds a count the Pāli does not give; the explanation belongs in a note.",
+        "pali": "addhānapariññāya saṁvattanti",
+        "before": "\"Monks, when you develop five abilities and practice them often, they lead to four things:\n\n1. Letting go of the chains that bind you\n2. Pulling out your buried tendencies by the root\n3. Fully understanding the long journey through birth and death\n4. The end of the corruptions\n\n\"Which five? Faith, energy, mindfulness, deep focus, and wisdom."
+      }
+    ],
+    "open_questions": [
+      "addhānapariññā (2.1, 2.4): addhāna can mean a stretch of time or a long journey. Sujato has 'the course of time'. I read it as the long journey through rebirth, and added 'through birth and death' to make that clear; the Pāli has only the one word.",
+      "āsava (1.1 and throughout): there is no house word for this. I used 'corruptions' and explained it in a note, using the common list of three; some texts add a fourth, views.",
+      "The Pāli has no opening line naming the speaker. 'The Buddha said to the monks' is supplied from the address 'bhikkhave' and the house style.",
+      "The Pāli does not number the four results in 2.1. The number and the list format are added for easy reading.",
+      "1.4 closes with 'ti' and 2.1 has no opening quote mark in the Pāli, so these may be two separate short talks (Sujato closes and reopens the quotation). They are presented here as one continuous talk with a heading between them.",
+      "addhānapariññā: does addhāna here mean the long journey of rebirth (saṁsāra), as the draft takes it, or more generally the course or stretch of time, as Sujato has it? The corrected text says \"the long journey\" and puts the rebirth reading in a note.",
+      "āsava is rendered \"corruptions\", which is a little formal for this site. Is there a plainer house word that should be used across all the talks?",
+      "The first part closes with \"ti\" at 1.4 and the second starts over with the same opening, so these may be two separate short talks joined under one number. Should the page say so, or keep them as one talk with a heading?"
+    ]
+  }
+}

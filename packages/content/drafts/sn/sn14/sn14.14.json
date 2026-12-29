@@ -1,0 +1,73 @@
+{
+  "uid": "sn14.14",
+  "status": "AI draft, not reviewed",
+  "title": "Like Goes with Like",
+  "subtitle": "The Buddha explains why people end up with others who lean the same way they do. Told in plain modern English.",
+  "pali_name": "Hīnādhimuttikasutta",
+  "category": "Everyday life",
+  "tags": [
+    "friendship",
+    "community"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:49:19.559Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0756,
+    "output_tokens": 1395
+  },
+  "passages": [
+    {
+      "from": "sn14.14:1.1",
+      "to": "sn14.14:1.4",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Living beings come together and fit together according to their nature. Those who lean toward low things come together and fit together with others who lean toward low things. Those who lean toward good things come together and fit together with others who lean toward good things.",
+      "pali": "Sāvatthiyaṁ viharati. “Dhātusova, bhikkhave, sattā saṁsandanti samenti. Hīnādhimuttikā hīnādhimuttikehi saddhiṁ saṁsandanti samenti; kalyāṇādhimuttikā kalyāṇādhimuttikehi saddhiṁ saṁsandanti samenti.",
+      "sujato": "At Sāvatthī. “Mendicants, sentient beings join together and converge because of an element. Those who have inferior convictions join together and converge with those who have inferior convictions. Those who have good convictions join together and converge with those who have good convictions."
+    },
+    {
+      "from": "sn14.14:2.1",
+      "to": "sn14.14:2.3",
+      "en": "\"In the past, too, living beings came together and fit together according to their nature. Those who leaned toward low things came together with others who did, and those who leaned toward good things came together with others who did.",
+      "pali": "Atītampi kho, bhikkhave, addhānaṁ dhātusova sattā saṁsandiṁsu samiṁsu. Hīnādhimuttikā hīnādhimuttikehi saddhiṁ saṁsandiṁsu samiṁsu; kalyāṇādhimuttikā kalyāṇādhimuttikehi saddhiṁ saṁsandiṁsu samiṁsu.",
+      "sujato": "In the past, too, sentient beings came together and converged because of an element. …"
+    },
+    {
+      "from": "sn14.14:3.1",
+      "to": "sn14.14:3.3",
+      "en": "\"In the future, too, living beings will come together and fit together according to their nature. Those who lean toward low things will come together with others who do, and those who lean toward good things will come together with others who do.",
+      "pali": "Anāgatampi kho, bhikkhave, addhānaṁ dhātusova sattā saṁsandissanti samessanti. Hīnādhimuttikā hīnādhimuttikehi saddhiṁ saṁsandissanti samessanti; kalyāṇādhimuttikā kalyāṇādhimuttikehi saddhiṁ saṁsandissanti samessanti.",
+      "sujato": "In the future, too, sentient beings will join together and converge because of an element. …"
+    },
+    {
+      "from": "sn14.14:4.1",
+      "to": "sn14.14:4.3",
+      "en": "\"And now, in the present, too, living beings come together and fit together according to their nature. Those who lean toward low things come together and fit together with others who lean toward low things. Those who lean toward good things come together and fit together with others who lean toward good things.\"",
+      "pali": "Etarahipi kho, bhikkhave, paccuppannaṁ addhānaṁ dhātusova sattā saṁsandanti samenti. Hīnādhimuttikā hīnādhimuttikehi saddhiṁ saṁsandanti samenti; kalyāṇādhimuttikā kalyāṇādhimuttikehi saddhiṁ saṁsandanti samentī”ti.",
+      "sujato": "At present, too, sentient beings join together and converge because of an element. Those who have inferior convictions join together and converge with those who have inferior convictions. Those who have good convictions join together and converge with those who have good convictions.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn14.14:4.4",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "dhātuso: literally 'by element' or 'according to element'. Sujato has 'because of an element'. I took dhātu here as the basic makeup or disposition that sorts beings, and wrote 'according to their nature'. This loses the verbal link to the other talks on elements (dhātu) in this collection.",
+      "adhimutti / adhimuttika: can mean conviction, inclination or disposition. Sujato has 'convictions'. I chose 'lean toward', since the word describes what a being is inclined to, and not only what they believe.",
+      "hīna: 'low' or 'inferior'. I kept 'low' to hold the contrast with kalyāṇa ('good') without softening it to 'less good'.",
+      "\"Dhātuso\" is literally \"by element\". The draft says \"according to their nature\", which is plain and well supported, but it hides the link to the other talks on the elements (dhātu) in this collection. Should an italic note give the literal word?",
+      "\"Adhimuttika\" can mean what someone is inclined toward or what they are convinced of (Sujato has \"convictions\"). The draft's \"lean toward low things / good things\" takes it as inclination. Is that the preferred reading here?"
+    ]
+  }
+}

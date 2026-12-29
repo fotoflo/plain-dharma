@@ -1,0 +1,89 @@
+{
+  "uid": "sn15.4",
+  "status": "AI draft, not reviewed",
+  "title": "More Milk Than the Oceans",
+  "subtitle": "The Buddha asks how much mother's milk we've drunk over all our lives. Told in plain modern English.",
+  "pali_name": "Khīrasutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "suffering",
+    "craving",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:53:48.341Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1041,
+    "output_tokens": 2708
+  },
+  "passages": [
+    {
+      "from": "sn15.4:1.1",
+      "to": "sn15.4:1.3",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, this wandering from life to life has no beginning that anyone can know. Living beings are blocked by not understanding and chained by craving. They run on and wander on, from one life to the next, and no first point can be found.",
+      "pali": "Sāvatthiyaṁ viharati. “Anamataggoyaṁ, bhikkhave, saṁsāro. Pubbā koṭi na paññāyati avijjānīvaraṇānaṁ sattānaṁ taṇhāsaṁyojanānaṁ sandhāvataṁ saṁsarataṁ.",
+      "sujato": "At Sāvatthī. “Mendicants, this transmigration has no known beginning. No first point is found of sentient beings roaming and transmigrating, shrouded by ignorance and fettered by craving."
+    },
+    {
+      "from": "sn15.4:1.4",
+      "to": "sn15.4:1.4",
+      "en": "\"What do you think, monks? Which is more: the mother's milk you've drunk in all this long time of running on and wandering on, or the water in the four great oceans?\"",
+      "pali": "Taṁ kiṁ maññatha, bhikkhave, katamaṁ nu kho bahutaraṁ, yaṁ vā vo iminā dīghena addhunā sandhāvataṁ saṁsarataṁ mātuthaññaṁ pītaṁ, yaṁ vā catūsu mahāsamuddesu udakan”ti?",
+      "sujato": "What do you think? Which is more: the mother’s milk you’ve drunk while roaming and transmigrating for such a very long time, or the water in the four oceans?”"
+    },
+    {
+      "from": "sn15.4:1.5",
+      "to": "sn15.4:1.5",
+      "en": "\"Sir, as we understand your teaching, it's the milk. The mother's milk we've drunk in all this long time is more than the water in the four great oceans.\"",
+      "pali": "“Yathā kho mayaṁ, bhante, bhagavatā dhammaṁ desitaṁ ājānāma, etadeva, bhante, bahutaraṁ yaṁ no iminā dīghena addhunā sandhāvataṁ saṁsarataṁ mātuthaññaṁ pītaṁ, na tveva catūsu mahāsamuddesu udakan”ti.",
+      "sujato": "“As we understand the Buddha’s teaching, the mother’s milk we’ve drunk while roaming and transmigrating is more than the water in the four oceans.”"
+    },
+    {
+      "from": "sn15.4:2.1",
+      "to": "sn15.4:2.2",
+      "en": "\"Good, monks, good! It's good that you understand my teaching this way. The mother's milk you've drunk in all this long time of running on and wandering on is more than the water in the four great oceans.",
+      "pali": "“Sādhu sādhu, bhikkhave, sādhu kho me tumhe, bhikkhave, evaṁ dhammaṁ desitaṁ ājānātha. Etadeva, bhikkhave, bahutaraṁ yaṁ vo iminā dīghena addhunā sandhāvataṁ saṁsarataṁ mātuthaññaṁ pītaṁ, na tveva catūsu mahāsamuddesu udakaṁ.",
+      "sujato": "“Good, good, mendicants! It’s good that you understand my teaching like this. The mother’s milk you’ve drunk while roaming and transmigrating for such a very long time is more than the water in the four oceans."
+    },
+    {
+      "from": "sn15.4:2.3",
+      "to": "sn15.4:2.5",
+      "en": "\"Why is that? Because this wandering from life to life has no beginning that anyone can know. Living beings are blocked by not understanding and chained by craving. They run on and wander on, and no first point can be found.\n\n\"For all that long time you've been through suffering, you've been through agony, you've been through disaster, and you've filled the cemeteries. That's enough, monks, to grow weary of everything that comes from causes. It's enough to let the wanting fade. It's enough to be free.\"",
+      "pali": "Taṁ kissa hetu? Anamataggoyaṁ, bhikkhave, saṁsāro …pe… alaṁ vimuccitun”ti.",
+      "sujato": "Why is that? This transmigration has no known beginning. … This is quite enough for you to become disillusioned, dispassionate, and freed regarding all conditions.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn15.4:2.6",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn15.4:2.3",
+        "problem": "\"Disenchanted with everything that's made by causes\" is stiff, bookish English that a first-time reader would stumble on, at the point where the talk lands.",
+        "pali": "…pe… alaṁ vimuccituṁ (abbreviating the stock ending: alameva sabbasaṅkhāresu nibbindituṁ alaṁ virajjituṁ alaṁ vimuccituṁ)",
+        "before": "\"Why is that? Because this wandering from life to life has no beginning that anyone can know. Living beings are blocked by not understanding and chained by craving. They run on and wander on, and no first point can be found.\n\n\"For all that long time you've been through suffering, you've been through agony, you've been through disaster, and you've filled the cemeteries. That's enough, monks, to be disenchanted with everything that's made by causes. It's enough to let the wanting fade. It's enough to be free.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli abbreviates the ending with …pe… at 2.4. I filled it in from the full closing formula in the first talks of this chapter (SN 15.1 onward), including the lines about suffering, agony, disaster and filling the cemeteries. Sujato's English here restores only the last line. Please confirm that you want the full formula.",
+      "Anamatagga is of disputed derivation: 'with no known beginning' or 'with no conceivable beginning or end'. I followed the first, which fits the next line, 'no first point can be found'.",
+      "Sabbasaṅkhārā, in the restored ending, is given as 'everything that's made by causes'. The house word 'impulses' is for saṅkhārā as one of the five khandhas, and would be too narrow here.",
+      "At 2.4 the Pāli here only has …pe…. The lines about suffering, agony, disaster and the cemeteries, and about growing weary and letting the wanting fade, are filled in from the stock ending given in full in SN 15.1, which was not among the segments supplied. Please confirm the wording against that text.",
+      "In that stock ending, is \"grow weary of everything that comes from causes\" the best plain wording for sabbasaṅkhāresu nibbindituṁ? It should match whatever the other talks in SN 15 use."
+    ]
+  }
+}

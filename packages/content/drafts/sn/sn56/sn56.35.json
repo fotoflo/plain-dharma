@@ -1,0 +1,84 @@
+{
+  "uid": "sn56.35",
+  "status": "AI draft, not reviewed",
+  "title": "Three Hundred Spears a Day",
+  "subtitle": "The Buddha describes a terrible bargain, and says why it would be worth taking. Told in plain modern English.",
+  "pali_name": "Sattisatasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "wisdom",
+    "happiness",
+    "effort",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:39:37.349Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1026,
+    "output_tokens": 2495
+  },
+  "passages": [
+    {
+      "from": "sn56.35:1.1",
+      "to": "sn56.35:1.4",
+      "en": "The Buddha said to the monks:\n\n\"Imagine a man who has a hundred years to live. Someone says to him, 'Listen, my man. They'll stab you with a hundred spears in the morning, a hundred spears at midday, and a hundred spears in the late afternoon. You'll live out your hundred years being stabbed with three hundred spears, day after day. And when the hundred years are over, you'll understand the four noble truths, which you've never understood before.'",
+      "pali": "“Seyyathāpi, bhikkhave, puriso vassasatāyuko vassasatajīvī. Tamenaṁ evaṁ vadeyya: ‘ehambho purisa, pubbaṇhasamayaṁ taṁ sattisatena hanissanti, majjhanhikasamayaṁ sattisatena hanissanti, sāyanhasamayaṁ sattisatena hanissanti. So kho tvaṁ, ambho purisa, divase divase tīhi tīhi sattisatehi haññamāno vassasatāyuko vassasatajīvī vassasatassa accayena anabhisametāni cattāri ariyasaccāni abhisamessasī’ti.",
+      "sujato": "“Mendicants, suppose there was a man with a lifespan of a hundred years. And someone might say to him: ‘Come now, my man, they’ll strike you with a hundred spears in the morning, at midday, and in the late afternoon. And you’ll live for a hundred years being struck with three hundred spears every day. But when a hundred years have passed, you will comprehend the four noble truths for the first time.’"
+    },
+    {
+      "from": "sn56.35:2.1",
+      "to": "sn56.35:2.4",
+      "en": "\"Someone from a good family who knows what's good for him would do well to accept. Why? Because this round of birth and death has no beginning that anyone can find. No first point can be seen of all the blows from spears, swords, arrows, and axes.",
+      "pali": "Atthavasikena, bhikkhave, kulaputtena alaṁ upagantuṁ. Taṁ kissa hetu? Anamataggoyaṁ, bhikkhave, saṁsāro; pubbā koṭi nappaññāyati sattippahārānaṁ asippahārānaṁ usuppahārānaṁ pharasuppahārānaṁ.",
+      "sujato": "For an earnest gentleman this is sufficient reason to submit. Why is that? This transmigration has no known beginning. No first point is found of blows by spears, swords, arrows, and axes."
+    },
+    {
+      "from": "sn56.35:2.5",
+      "to": "sn56.35:2.9",
+      "en": "\"Even if it were like that, monks, I don't say that understanding the four noble truths comes with pain and sadness. I say that it comes only with happiness and joy.\n\n\"Which four? The noble truth of suffering, the noble truth of where it comes from, the noble truth of how it ends, and the noble truth of the way there.",
+      "pali": "Evañcetaṁ, bhikkhave, assa. Na kho panāhaṁ, bhikkhave, saha dukkhena, saha domanassena catunnaṁ ariyasaccānaṁ abhisamayaṁ vadāmi; api cāhaṁ, bhikkhave, sahāva sukhena, sahāva somanassena catunnaṁ ariyasaccānaṁ abhisamayaṁ vadāmi. Katamesaṁ catunnaṁ? Dukkhassa ariyasaccassa …pe… dukkhanirodhagāminiyā paṭipadāya ariyasaccassa.",
+      "sujato": "Now this may be so. But the comprehension of the four noble truths doesn’t come with pain or sadness, I say. Rather, the comprehension of the four noble truths comes only with pleasure and happiness, I say. What four? The noble truths of suffering, its origin, its cessation, and the path."
+    },
+    {
+      "from": "sn56.35:3.1",
+      "to": "sn56.35:3.1",
+      "en": "\"So, monks, make an effort to understand: 'This is suffering.' Make an effort to understand: 'This is where suffering comes from.' Make an effort to understand: 'This is how suffering ends.' And make an effort to understand: 'This is the way to the end of suffering.'\"",
+      "pali": "Tasmātiha, bhikkhave, ‘idaṁ dukkhan’ti yogo karaṇīyo …pe… ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti yogo karaṇīyo”ti.",
+      "sujato": "That’s why you should practice meditation …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.35:3.2",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn56.35:2.5",
+        "problem": "\"That's how it would be, monks\" turns a concession into a flat confirmation of the bargain, so the reader misses that the Buddha is granting the point only to say that understanding does not in fact come with pain.",
+        "pali": "Evañcetaṁ, bhikkhave, assa. Na kho panāhaṁ, bhikkhave, saha dukkhena, saha domanassena catunnaṁ ariyasaccānaṁ abhisamayaṁ vadāmi",
+        "before": "\"That's how it would be, monks. But I don't say that understanding the four noble truths comes with pain and sadness. I say that it comes only with happiness and joy.\n\n\"Which four? The noble truth of suffering, the noble truth of where it comes from, the noble truth of how it ends, and the noble truth of the way there."
+      }
+    ],
+    "open_questions": [
+      "1.1: The given Pāli starts directly with the Buddha's words. 'The Buddha said to the monks' is added as a frame, based on the address 'bhikkhave' and the style of the published talks.",
+      "2.1: 'Atthavasikena kulaputtena' is read as 'someone from a good family who knows what's good for him' (literally, one moved by his own good or benefit). Sujato has 'an earnest gentleman' and takes the phrase as giving sufficient reason. 'Alaṁ upagantuṁ' is read as 'fit to accept', meaning the bargain.",
+      "2.5: 'Evañcetaṁ, bhikkhave, assa' is brief and ambiguous. It could mean 'that is how it would be', 'this may be so', or 'even if this were so'. The draft takes it as referring to the bargain just described.",
+      "3.1: 'Yogo karaṇīyo' literally means 'an effort should be made'. Sujato takes it as practicing meditation. The draft uses 'make an effort to understand', with 'to understand' supplied from the context of the four truths. The two middle truths, abbreviated in the Pāli, are written out.",
+      "2.5 \"Evañcetaṁ, bhikkhave, assa\": this can be read as a concession (\"even if this were so\", evaṁ ce taṁ) or as a plain statement (\"and this may be so\", evañ ca etaṁ). The correction takes it as a concession leading into the next sentence. Is that the best reading?",
+      "2.3 \"Anamataggo\": the derivation is disputed (\"without a knowable beginning\" or \"with an inconceivable beginning and end\"). The draft's \"no beginning that anyone can find\" follows the usual reading, supported by \"pubbā koṭi nappaññāyati\"."
+    ]
+  }
+}

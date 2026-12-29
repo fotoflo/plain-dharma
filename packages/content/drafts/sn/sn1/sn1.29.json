@@ -1,0 +1,73 @@
+{
+  "uid": "sn1.29",
+  "status": "AI draft, not reviewed",
+  "title": "Four Wheels and Nine Doors",
+  "subtitle": "A short riddle in verse about the body, and the Buddha's answer. Told in plain modern English.",
+  "pali_name": "Catucakkasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "body",
+    "greed",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:43:36.822Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0949,
+    "output_tokens": 2937
+  },
+  "passages": [
+    {
+      "from": "sn1.29:1.1",
+      "to": "sn1.29:1.4",
+      "en": "> \"It has four wheels and nine doors.  \n> It's full, and tied up with greed.  \n> It was born from mud.  \n> Great hero, how will there be a way out?\"\n\n*(The riddle is usually explained as being about the body. The four wheels are walking, standing, sitting, and lying down. The nine doors are its openings: two eyes, two ears, two nostrils, the mouth, and the openings for urine and feces.)*",
+      "pali": "“Catucakkaṁ navadvāraṁ, puṇṇaṁ lobhena saṁyutaṁ; Paṅkajātaṁ mahāvīra, kathaṁ yātrā bhavissatī”ti.",
+      "sujato": "“Four are its wheels, and nine its doors; it’s stuffed full, bound with greed, and born from a bog. Great hero, how will I keep going?”"
+    },
+    {
+      "from": "sn1.29:2.1",
+      "to": "sn1.29:2.4",
+      "en": "> \"Cut the strap and the harness,  \n> cut evil desire and greed,  \n> and pull out craving, root and all.  \n> That's how there will be a way out.\"",
+      "pali": "“Chetvā naddhiṁ varattañca, icchā lobhañca pāpakaṁ; Samūlaṁ taṇhamabbuyha, evaṁ yātrā bhavissatī”ti.",
+      "sujato": "“Having cut the strap and harness— the wicked desire and greed— and having plucked out craving, root and all: that’s how you will keep going.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.29:1.1",
+        "problem": "\"How will it ever get away?\" makes the body the one that escapes and adds \"ever\", while the Pāli asks impersonally how there will be a going out; the note's \"the two below\" is also too coy to be clear.",
+        "pali": "kathaṁ yātrā bhavissatī; navadvāraṁ",
+        "before": "> \"It has four wheels and nine doors.  \n> It's full, and tied up with greed.  \n> It was born from mud.  \n> Great hero, how will it ever get away?\"\n\n*(The riddle is about the body. The four wheels are usually explained as walking, standing, sitting, and lying down. The nine doors are its openings: eyes, ears, nostrils, mouth, and the two below.)*"
+      },
+      {
+        "from": "sn1.29:2.1",
+        "problem": "The last line has the same fault as the question it answers: it says the body will get away, and it must match the corrected wording of the question.",
+        "pali": "evaṁ yātrā bhavissatī",
+        "before": "> \"Cut the strap and the harness,  \n> cut evil desire and greed,  \n> and pull out craving, root and all.  \n> That's how it will get away.\""
+      }
+    ],
+    "open_questions": [
+      "yātrā (1.4, 2.4) can mean 'setting out, getting away' or 'keeping going, getting by'. The commentary takes it as escape (niggamana), which suits the answer about cutting straps, so I used 'get away'. Sujato has 'keep going'.",
+      "The Pāli gives no subject for yātrā. I used 'it', the vehicle of the riddle. Sujato supplies 'I' in the question and 'you' in the answer.",
+      "puṇṇaṁ (1.2) stands alone in the Pāli. The commentary says the body is full of impure things. Another reading is 'full of greed, and tied up'. I kept 'full' without saying of what.",
+      "naddhi and varatta (2.1): the commentary reads the strap as hostility (upanāha) and the harness as the remaining defilements. Sujato takes them as the desire and greed of the next line. My wording lists them side by side and does not settle it.",
+      "The segments name no speakers. In this collection the questioner is normally a god and the one who answers is the Buddha. The subtitle names the Buddha on that basis, and the verses are left without speaker labels.",
+      "The note explaining the riddle comes from the traditional commentary, not from the verses. Remove it if the talk should stand without a key.",
+      "yātrā literally means a journey or going on, and can also mean keeping oneself going. The commentary takes it here as getting out of, or free from, the body, which the corrected text follows. Sujato has \"keep going\". Which should we print?",
+      "Are the strap and harness (naddhi, varatta) separate things to cut, as in the draft, or images for the desire and greed in the next line, as Sujato takes them? The commentary reads naddhi as hostility and varatta as other corruptions of the mind.",
+      "The Pāli of this talk does not name the speakers. The setting of this chapter makes the questioner a god and the one who answers the Buddha. Should the subtitle say that a god asks the riddle?"
+    ]
+  }
+}

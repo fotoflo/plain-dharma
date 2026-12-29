@@ -1,0 +1,54 @@
+{
+  "uid": "ja9",
+  "status": "AI draft, not reviewed",
+  "title": "Gray Hairs",
+  "subtitle": "A four-line poem about finding signs of age on your own head, from the story of Maghadeva, one of the Buddha's past lives. Told in plain modern English.",
+  "pali_name": "9. Maghadevajātaka",
+  "category": "Life and death",
+  "tags": [
+    "aging",
+    "impermanence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:28:53.210Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0643,
+    "output_tokens": 1657
+  },
+  "passages": [
+    {
+      "from": "ja9:1.1",
+      "to": "ja9:1.4",
+      "en": "> \"Here on my head they've grown,  \n> these thieves that steal my years.  \n> The gods' messengers have appeared.  \n> It's time for me to leave home and become a monk.\"",
+      "pali": "“Uttamaṅgaruhā mayhaṁ, ime jātā vayoharā; Pātubhūtā devadūtā, pabbajjāsamayo mamā”ti.",
+      "sujato": "Growing on top of my head, these thieves of life have sprouted. Messengers of the gods have appeared— it is time for me to go forth."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja9:2.1",
+      "pali": "Maghadevajātakaṁ navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The verse never says 'gray hairs'. The Pāli has only 'growing on my head' (uttamaṅgaruhā, a poetic word for hair) and 'thieves of life' (vayoharā). The gray hair comes from the traditional prose story, in which King Maghadeva is shown his first one. The title uses it so readers can follow the poem, but the verse itself leaves it unsaid. Is that acceptable, or should the title be more neutral?",
+      "vayoharā: vayo can mean age, youth or one's span of life. 'Steal my years' was chosen to cover these. 'Steal my youth' is also possible.",
+      "devadūtā is translated literally as 'the gods' messengers'. In the tradition these are signs such as old age, sickness and death, and the commentary also offers other explanations of the compound. No note was added. Would an italic note help?",
+      "pabbajjā is translated as 'leave home and become a monk'. The story is set long before the Buddha's own monastic order, so 'leave home for a holy life' may be better if 'monk' suggests a Buddhist monk.",
+      "The speaker is not named in the segments given. The subtitle connects the verse to Maghadeva from the Pāli title, and to a past life of the Buddha from the Jātaka tradition.",
+      "ja9:1.4 pabbajjāsamayo: the draft has \"leave home and become a monk\", which matches how our published talks handle going forth. But the speaker is King Maghadeva, long before the Buddha's order existed, and the Pāli word only means leaving home for the religious life. Should this be \"leave home for the holy life\" so readers don't picture a Buddhist monk?",
+      "ja9:1.1 uttamaṅgaruhā literally means \"what grows on the head\", that is, hairs. The verse never says \"gray\", and the draft leaves the hairs to the title. Is the title enough, or should the first line name the hairs?"
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "uid": "sn2.14",
+  "status": "AI draft, not reviewed",
+  "title": "Who Do the Gods Honor?",
+  "subtitle": "A young god named Nandana asks the Buddha, in verse, what kind of person is good, wise, and beyond suffering. Told in plain modern English.",
+  "pali_name": "Nandanasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "wisdom",
+    "gods",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:53:23.961Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.094,
+    "output_tokens": 2392
+  },
+  "passages": [
+    {
+      "from": "sn2.14:1.1",
+      "to": "sn2.14:1.1",
+      "en": "Standing to one side, a young god named Nandana spoke to the Buddha in verse:",
+      "pali": "Ekamantaṁ ṭhito kho nandano devaputto bhagavantaṁ gāthāya ajjhabhāsi:",
+      "sujato": "Standing to one side, the godling Nandana addressed the Buddha in verse:"
+    },
+    {
+      "from": "sn2.14:2.1",
+      "to": "sn2.14:2.6",
+      "en": "> \"Gotama, your wisdom is wide,  \n> and nothing blocks what you know and see. So I ask you:  \n> What kind of person do they call good?  \n> What kind of person do they call wise?  \n> What kind of person lives beyond suffering?  \n> What kind of person do the gods honor?\"",
+      "pali": "“Pucchāmi taṁ gotama bhūripañña, Anāvaṭaṁ bhagavato ñāṇadassanaṁ; Kathaṁvidhaṁ sīlavantaṁ vadanti, Kathaṁvidhaṁ paññavantaṁ vadanti; Kathaṁvidho dukkhamaticca iriyati, Kathaṁvidhaṁ devatā pūjayantī”ti.",
+      "sujato": "“I ask you, Gotama, whose wisdom is vast, the Blessed One <j>of unhindered knowledge and vision. What sort do they call ethical? What sort do they call wise? What sort lives on after transcending suffering? What sort is worshiped by the deities?”"
+    },
+    {
+      "from": "sn2.14:3.1",
+      "to": "sn2.14:3.4",
+      "en": "The Buddha answered:\n\n> \"Someone good and wise, who has trained themselves well,  \n> whose mind is still, who loves deep meditation, who is mindful,  \n> whose sorrows are all gone, all given up,  \n> in whom everything that poisons the mind has ended, and who is living in their last body:",
+      "pali": "“Yo sīlavā paññavā bhāvitatto, Samāhito jhānarato satīmā; Sabbassa sokā vigatā pahīnā, Khīṇāsavo antimadehadhārī.",
+      "sujato": "“Someone who is ethical, wise, evolved, becomes serene, loving absorption, mindful, who’s gotten rid of and given up all sorrows, with defilements ended, they bear their final body."
+    },
+    {
+      "from": "sn2.14:4.1",
+      "to": "sn2.14:4.4",
+      "en": "> \"That's the kind of person they call good.  \n> That's the kind of person they call wise.  \n> That's the kind of person who lives beyond suffering.  \n> That's the kind of person the gods honor.\"",
+      "pali": "Tathāvidhaṁ sīlavantaṁ vadanti, Tathāvidhaṁ paññavantaṁ vadanti; Tathāvidho dukkhamaticca iriyati, Tathāvidhaṁ devatā pūjayantī”ti.",
+      "sujato": "That sort they call ethical. That sort they call wise. That sort lives on after transcending suffering. That sort is worshiped by the deities.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn2.14:2.1",
+        "problem": "The first line, \"I ask you, Gotama, whose wisdom is wide,\" follows Sujato's \"I ask you, Gotama, whose wisdom is vast\" almost word for word, and the stacked \"whose... who...\" clauses are stiff.",
+        "pali": "Pucchāmi taṁ gotama bhūripañña, / Anāvaṭaṁ bhagavato ñāṇadassanaṁ",
+        "before": "> \"I ask you, Gotama, whose wisdom is wide,  \n> who knows and sees with nothing in the way:  \n> What kind of person do they call good?  \n> What kind of person do they call wise?  \n> What kind of person lives beyond suffering?  \n> What kind of person do the gods honor?\""
+      },
+      {
+        "from": "sn2.14:3.1",
+        "problem": "\"Inner corruptions\" for āsava is scholarly, churchy wording that a new reader would not follow, much like the banned \"defilement\".",
+        "pali": "Khīṇāsavo antimadehadhārī",
+        "before": "The Buddha answered:\n\n> \"Someone good and wise, who has trained themselves well,  \n> whose mind is still, who loves deep meditation, who is mindful,  \n> whose sorrows are all gone, all given up,  \n> whose inner corruptions have ended, and who is living in their last body:"
+      }
+    ],
+    "open_questions": [
+      "3.1 bhāvitatto: literally 'one whose self is developed'. Rendered 'who has trained themselves well'; it could also be taken as 'whose mind is developed'.",
+      "3.2 jhānarato: 'loves deep meditation' stands for delight in jhāna, the specific states of deep stillness. The house words give no fixed term for jhāna.",
+      "3.4 khīṇāsavo: āsava has no house word. 'Inner corruptions' is used here to avoid 'defilements'; please check it against other talks.",
+      "2.3 and 4.1 sīlavantaṁ: 'good' here means good in conduct (ethical). It is plain, but broader than the Pāli.",
+      "3.1: 'The Buddha answered' is added to mark the change of speaker, which the Pāli shows only by closing and opening the quotation.",
+      "Khīṇāsavo (3.4): the house list has no plain wording for āsava. \"Everything that poisons the mind\" is offered here; an editor should settle on one rendering for all the talks.",
+      "Bhāvitatto (3.1) literally means \"whose self (or mind) has been developed\". Is \"has trained themselves well\" full enough, or should it say that the mind has been developed?"
+    ]
+  }
+}

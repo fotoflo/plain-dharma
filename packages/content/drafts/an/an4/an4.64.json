@@ -1,0 +1,91 @@
+{
+  "uid": "an4.64",
+  "status": "AI draft, not reviewed",
+  "title": "Four Things That Lead to Hell",
+  "subtitle": "A very short talk on four things that land a person in hell. Told in plain modern English.",
+  "pali_name": "Nirayasutta",
+  "category": "Life and death",
+  "tags": [
+    "heaven and hell",
+    "karma",
+    "honesty",
+    "sex",
+    "violence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:04:40.036Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.08,
+    "output_tokens": 2110
+  },
+  "passages": [
+    {
+      "from": "an4.64:1.1",
+      "to": "an4.64:1.2",
+      "en": "\"Monks, a person who does four things ends up in hell, as surely as if they'd been carried there and put down. Which four?",
+      "pali": "“Catūhi, bhikkhave, dhammehi samannāgato yathābhataṁ nikkhitto evaṁ niraye. Katamehi catūhi?",
+      "sujato": "“Mendicants, someone with four qualities is placed in hell as if delivered there. What four?"
+    },
+    {
+      "from": "an4.64:1.3",
+      "to": "an4.64:1.3",
+      "en": "1. They kill living beings.\n2. They steal.\n3. They do wrong when it comes to sex.\n4. They lie.",
+      "pali": "Pāṇātipātī hoti, adinnādāyī hoti, kāmesumicchācārī hoti, musāvādī hoti—",
+      "sujato": "They kill living creatures, steal, commit sexual misconduct, and lie."
+    },
+    {
+      "from": "an4.64:1.4",
+      "to": "an4.64:1.4",
+      "en": "\"A person who does these four things ends up in hell, as surely as if they'd been carried there and put down.",
+      "pali": "imehi kho, bhikkhave, catūhi dhammehi samannāgato yathābhataṁ nikkhitto evaṁ nirayeti.",
+      "sujato": "Someone with these four qualities is placed in hell as if delivered there."
+    },
+    {
+      "from": "an4.64:2.1",
+      "to": "an4.64:2.4",
+      "en": "> \"Killing and stealing,  \n> and what is called lying,  \n> and going to other men's wives:  \n> the wise don't praise these things.\"",
+      "pali": "Pāṇātipāto adinnādānaṁ, Musāvādo ca vuccati; Paradāragamanañcāpi, Nappasaṁsanti paṇḍitā”ti.",
+      "sujato": "Killing, stealing, telling lies, and visiting others’ wives: astute people don’t praise these things.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.64:2.5",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.64:1.3",
+        "problem": "\"Commit sexual misconduct\" is Sujato's exact phrase and is stiff, formal English rather than plain wording.",
+        "pali": "kāmesumicchācārī hoti",
+        "before": "1. They kill living beings.\n2. They steal.\n3. They commit sexual misconduct.\n4. They lie."
+      },
+      {
+        "from": "an4.64:2.1",
+        "problem": "\"Telling lies, as they're called\" is awkward and hard to follow, and seems to say that the lies are only so-called; the Pāli just names lying as the next item.",
+        "pali": "Musāvādo ca vuccati",
+        "before": "> \"Killing and stealing,  \n> telling lies, as they're called,  \n> and going to other men's wives:  \n> the wise don't praise these things.\""
+      }
+    ],
+    "open_questions": [
+      "yathābhataṁ nikkhitto (1.1, 1.4): the idiom is literally 'put down as if carried [there]'. I took it to mean that the result is certain, and kept the image of being carried and put down. 'As surely as' spells out that sense.",
+      "dhammehi samannāgato (1.1, 1.4): literally 'having four qualities'. Since all four are habitual actions, I used 'does four things'.",
+      "kāmesumicchācārī (1.3) is broader than paradāragamana, 'going to others' wives' (2.3). I kept the general term in the list and the specific one in the verse, as the Pāli does.",
+      "vuccati (2.2): literally 'is called' or 'is said'. I kept it as 'as they're called'; it may be little more than verse filler, and Sujato leaves it out.",
+      "The source segments name no speaker or setting. I added no opening line such as 'The Buddha said to the monks', which the published short talks have. The editor may want one.",
+      "In the verse, is \"vuccati\" (\"is called\", \"is said\") worth translating, or is it only filling out the line, so that plain \"and lying\" would be better?",
+      "\"Kāmesumicchācārī\" in the list is broader than \"paradāragamana\" (going to other men's wives) in the verse. Is \"do wrong when it comes to sex\" the best plain house wording for the list item?"
+    ]
+  }
+}

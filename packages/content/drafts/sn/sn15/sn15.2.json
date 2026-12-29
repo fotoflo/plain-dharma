@@ -1,0 +1,89 @@
+{
+  "uid": "sn15.2",
+  "status": "AI draft, not reviewed",
+  "title": "Clay Balls the Size of Fruit Stones",
+  "subtitle": "The Buddha uses the whole earth to show how long we've been dying and being reborn. Told in plain modern English.",
+  "pali_name": "Pathavīsutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "death",
+    "suffering",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:53:31.771Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1019,
+    "output_tokens": 2666
+  },
+  "passages": [
+    {
+      "from": "sn15.2:1.1",
+      "to": "sn15.2:1.3",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, this wandering from life to life has no beginning that anyone can know. Living beings are blocked by ignorance and chained by craving, and they run on and wander on from one life to the next. No first point can be found.",
+      "pali": "Sāvatthiyaṁ viharati. “Anamataggoyaṁ, bhikkhave, saṁsāro. Pubbā koṭi na paññāyati avijjānīvaraṇānaṁ sattānaṁ taṇhāsaṁyojanānaṁ sandhāvataṁ saṁsarataṁ.",
+      "sujato": "At Sāvatthī. “Mendicants, this transmigration has no known beginning. No first point is found of sentient beings roaming and transmigrating, shrouded by ignorance and fettered by craving."
+    },
+    {
+      "from": "sn15.2:1.4",
+      "to": "sn15.2:1.5",
+      "en": "\"Imagine a man who rolled this great earth into little balls of clay, each the size of a jujube stone, and put them down one at a time, saying, 'This is my father. This is my father's father.' The whole earth would be used up, and gone, before he came to the end of his father's fathers.",
+      "pali": "Seyyathāpi, bhikkhave, puriso imaṁ mahāpathaviṁ kolaṭṭhimattaṁ kolaṭṭhimattaṁ mattikāguḷikaṁ karitvā nikkhipeyya: ‘ayaṁ me pitā, tassa me pitu ayaṁ pitā’ti, apariyādinnāva bhikkhave, tassa purisassa pitupitaro assu, athāyaṁ mahāpathavī parikkhayaṁ pariyādānaṁ gaccheyya.",
+      "sujato": "Suppose a person was to make the whole earth into clay balls the size of jujube seeds. They’d lay them down, saying: ‘This is my father, this is my grandfather.’ The whole earth would run out before that person’s fathers and grandfathers."
+    },
+    {
+      "from": "sn15.2:1.6",
+      "to": "sn15.2:1.8",
+      "en": "\"Why is that? Because this wandering has no beginning that anyone can know. Living beings are blocked by ignorance and chained by craving, and they run on and wander on. No first point can be found.",
+      "pali": "Taṁ kissa hetu? Anamataggoyaṁ, bhikkhave, saṁsāro. Pubbā koṭi na paññāyati avijjānīvaraṇānaṁ sattānaṁ taṇhāsaṁyojanānaṁ sandhāvataṁ saṁsarataṁ.",
+      "sujato": "Why is that? This transmigration has no known beginning. No first point is found of sentient beings roaming and transmigrating, shrouded by ignorance and fettered by craving."
+    },
+    {
+      "from": "sn15.2:1.9",
+      "to": "sn15.2:1.10",
+      "en": "\"For all that long time, monks, you've felt suffering, you've felt agony, you've felt disaster, and you've filled the cemeteries. That's reason enough to grow weary of everything that's made by causes, reason enough to lose your desire for it, and reason enough to be free of it.\"",
+      "pali": "Evaṁ dīgharattaṁ vo, bhikkhave, dukkhaṁ paccanubhūtaṁ tibbaṁ paccanubhūtaṁ byasanaṁ paccanubhūtaṁ, kaṭasī vaḍḍhitā. Yāvañcidaṁ, bhikkhave, alameva sabbasaṅkhāresu nibbindituṁ, alaṁ virajjituṁ, alaṁ vimuccitun”ti.",
+      "sujato": "For such a long time you have undergone suffering, agony, and disaster, swelling the cemeteries. This is quite enough for you to become disillusioned, dispassionate, and freed regarding all conditions.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn15.2:1.11",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn15.2:1.4",
+        "problem": "\"And so on back\" is not in the Pāli, which gives only the two spoken lines, and the tense slips from \"rolled\" to \"puts\".",
+        "pali": "nikkhipeyya: 'ayaṁ me pitā, tassa me pitu ayaṁ pitā'ti",
+        "before": "\"Imagine a man who rolled this great earth into little balls of clay, each the size of a jujube stone. He puts them down one at a time, saying, 'This is my father. This is my father's father,' and so on back. The whole earth would be used up, and gone, before he came to the end of his father's fathers."
+      },
+      {
+        "from": "sn15.2:1.9",
+        "problem": "\"Enough to make you free of it\" says the long suffering itself brings about weariness and freedom, but alaṁ with an infinitive says it is reason enough to become weary, lose desire, and be freed.",
+        "pali": "alameva sabbasaṅkhāresu nibbindituṁ, alaṁ virajjituṁ, alaṁ vimuccituṁ",
+        "before": "\"For all that long time, monks, you've felt suffering, you've felt agony, you've felt disaster, and you've filled the cemeteries. That's enough to make you weary of everything that's made by causes. It's enough to make you lose your desire for it, and enough to make you free of it.\""
+      }
+    ],
+    "open_questions": [
+      "anamatagga (1.2, 1.7): the derivation is disputed. It may mean 'with unknown beginning' or 'without beginning or end'. I followed the usual reading, 'no beginning that anyone can know', which fits the next line about no first point being found.",
+      "kolaṭṭhi (1.4): the stone of the jujube, a small date-like fruit. I kept 'jujube stone' in the text and used 'fruit stones' in the title for readers who don't know the word.",
+      "sabbasaṅkhāresu (1.10): here I took saṅkhārā in the broad sense, all conditioned things, so I wrote 'everything that's made by causes' and not the house word 'impulses', which is for the khandha.",
+      "kaṭasī vaḍḍhitā (1.9): literally 'the cemetery has been enlarged'. I took it to mean by your own repeated deaths, and wrote 'you've filled the cemeteries'.",
+      "Anamatagga is of disputed derivation: it may mean \"with no known beginning\" or \"with no beginning or end that can be conceived\". The draft's \"no beginning that anyone can know\" follows the first reading, which the next line (pubbā koṭi na paññāyati) supports.",
+      "Sabbasaṅkhāresu is rendered \"everything that's made by causes\". The house word \"impulses\" is for the khandha and does not fit here, but a reader of Pāli should confirm the wording, so it can be used the same way across SN 15."
+    ]
+  }
+}

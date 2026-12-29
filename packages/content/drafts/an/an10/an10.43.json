@@ -1,0 +1,74 @@
+{
+  "uid": "an10.43",
+  "status": "AI draft, not reviewed",
+  "title": "Ten Roots of Arguments Among Monks",
+  "subtitle": "Upāli asks the Buddha what lies at the root of arguments, and he lists ten ways monks get the rules wrong. Told in plain modern English.",
+  "pali_name": "Dutiyavivādamūlasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "conflict",
+    "community"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:48:06.389Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0868,
+    "output_tokens": 2211
+  },
+  "passages": [
+    {
+      "from": "an10.43:1.1",
+      "to": "an10.43:1.1",
+      "en": "Upāli asked the Buddha, \"Sir, how many roots of arguments are there?\"",
+      "pali": "“Kati nu kho, bhante, vivādamūlānī”ti?",
+      "sujato": "“Sir, how many roots of dispute are there?”"
+    },
+    {
+      "from": "an10.43:1.2",
+      "to": "an10.43:1.3",
+      "en": "\"There are ten roots of arguments, Upāli. Which ten?",
+      "pali": "“Dasa kho, upāli, vivādamūlāni. Katamāni dasa?",
+      "sujato": "“Upāli, there are ten roots of disputes. What ten?"
+    },
+    {
+      "from": "an10.43:1.4",
+      "to": "an10.43:1.4",
+      "en": "1. \"Monks say that something is an offense when it isn't.\n2. \"They say that something isn't an offense when it is.\n3. \"They say that a light offense is a heavy one.\n4. \"They say that a heavy offense is a light one.\n5. \"They say that a grave offense isn't grave.\n6. \"They say that an offense is grave when it isn't.\n7. \"They say that an offense that leaves someone still a monk is one that doesn't.\n8. \"They say that an offense that ends someone's life as a monk is one that doesn't.\n9. \"They say that an offense that can be put right is one that can't.\n10. \"They say that an offense that can't be put right is one that can.\n\n*(An offense here means breaking one of the monks' rules.)*",
+      "pali": "Idhupāli, bhikkhū anāpattiṁ āpattīti dīpenti, āpattiṁ anāpattīti dīpenti, lahukaṁ āpattiṁ garukāpattīti dīpenti, garukaṁ āpattiṁ lahukāpattīti dīpenti, duṭṭhullaṁ āpattiṁ aduṭṭhullāpattīti dīpenti, aduṭṭhullaṁ āpattiṁ duṭṭhullāpattīti dīpenti, sāvasesaṁ āpattiṁ anavasesāpattīti dīpenti, anavasesaṁ āpattiṁ sāvasesāpattīti dīpenti, sappaṭikammaṁ āpattiṁ appaṭikammāpattīti dīpenti, appaṭikammaṁ āpattiṁ sappaṭikammāpattīti dīpenti.",
+      "sujato": "It’s when a mendicant explains what is not an offense as an offense, and what is an offense as not an offense. They explain a light offense as a heavy offense, and a heavy offense as a light offense. They explain a grave offense as a minor offense, and a minor offense as a grave offense. They explain a curable offense as an incurable offense, and an incurable offense as a curable offense. They explain an offense requiring amends as an offense not requiring amends, and an offense not requiring amends as an offense requiring amends."
+    },
+    {
+      "from": "an10.43:1.5",
+      "to": "an10.43:1.5",
+      "en": "\"Those are the ten roots of arguments, Upāli.\"",
+      "pali": "Imāni kho, upāli, dasa vivādamūlānī”ti.",
+      "sujato": "These are the ten roots of dispute.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.43:1.6",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Items 7 and 8: sāvasesa / anavasesa literally mean 'with remainder' / 'without remainder'. I followed the usual monastic-law reading: an offense 'without remainder' is one that ends a person's life as a monk (pārājika), while one 'with remainder' leaves him still a monk. Sujato has 'curable' / 'incurable'. The plain wording spells out what the Pāli only implies.",
+      "Items 9 and 10: sappaṭikamma / appaṭikamma are read as offenses that can or can't be put right (made amends for). Sujato has 'requiring amends' / 'not requiring amends', which could suggest that the second kind is trivial. The Pāli more likely means that no remedy is possible.",
+      "Items 5 and 6: duṭṭhulla (coarse, gross) is translated as 'grave', to keep it apart from garuka, 'heavy', in items 3 and 4. In monastic law it usually refers to the two most serious classes of offense. Aduṭṭhulla is kept as the plain opposite, 'not grave'.",
+      "The Pāli gives no setting and does not name the Buddha as the speaker. 'Upāli asked the Buddha' is supplied from the forms of address (bhante, upāli) and the surrounding talks.",
+      "Items 7 and 8: sāvasesa / anavasesa literally mean 'with remainder' / 'without remainder'. The draft follows the usual Vinaya explanation (an offense without remainder ends a person's life as a monk; one with remainder doesn't). Is it right to put that explanation in the text itself, or should the wording stay closer to the literal sense?",
+      "Items 5 and 6: duṭṭhulla is translated 'grave', which sits very close to 'heavy' (garuka) in items 3 and 4. In the Vinaya tradition duṭṭhulla refers to the two most serious classes of offense. Would a word such as 'gross' or 'very serious' keep the two pairs more clearly apart?"
+    ]
+  }
+}

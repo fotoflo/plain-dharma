@@ -1,0 +1,67 @@
+{
+  "uid": "sn2.4",
+  "status": "AI draft, not reviewed",
+  "title": "Four Lights in the World",
+  "subtitle": "A young god asks the Buddha how many lights shine in the world. Told in plain modern English.",
+  "pali_name": "Māgadhasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "gods"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:51:54.361Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0837,
+    "output_tokens": 2119
+  },
+  "passages": [
+    {
+      "from": "sn2.4:1.1",
+      "to": "sn2.4:1.2",
+      "en": "The Buddha was staying at Sāvatthī. A young god named Māgadha stood to one side and spoke to him in verse:",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ ṭhito kho māgadho devaputto bhagavantaṁ gāthāya ajjhabhāsi:",
+      "sujato": "At Sāvatthī. Standing to one side, the godling Maghada addressed the Buddha in verse:"
+    },
+    {
+      "from": "sn2.4:2.1",
+      "to": "sn2.4:2.4",
+      "en": "> \"How many lights does the world have,  \n> lights that make it bright?  \n> We've come here, sir, to ask you this.  \n> How can we understand it?\"",
+      "pali": "“Kati lokasmiṁ pajjotā, yehi loko pakāsati; Bhavantaṁ puṭṭhumāgamma, kathaṁ jānemu taṁ mayan”ti.",
+      "sujato": "“How many lamps are there that light up the world? We’ve come to ask the Buddha; how are we to understand this?”"
+    },
+    {
+      "from": "sn2.4:3.1",
+      "to": "sn2.4:4.4",
+      "en": "The Buddha answered:\n\n> \"The world has four lights.  \n> You won't find a fifth.  \n> The sun shines in the day.  \n> The moon glows in the night.  \n>\n> \"Fire gives light by day and by night,  \n> in one place and another.  \n> And of all that shines, a Buddha is the best.  \n> No other light is as great as this.\"",
+      "pali": "“Cattāro loke pajjotā, pañcamettha na vijjati; Divā tapati ādicco, rattimābhāti candimā. Atha aggi divārattiṁ, tattha tattha pakāsati; Sambuddho tapataṁ seṭṭho, esā ābhā anuttarā”ti.",
+      "sujato": "“There are four lamps in the world, a fifth is not found. The sun blazes by day, the moon radiates at night, while a fire illuminates both by day and by night. But a Buddha is the best of blazes: this is the supreme radiance.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn2.4:3.1",
+        "problem": "\"But a Buddha is the best of all that blaze\" follows Sujato's \"But a Buddha is the best of blazes\" too closely and is stiff, and the added \"But\" (not in the Pāli) sets the Buddha apart from the list when he is the fourth light in it.",
+        "pali": "Sambuddho tapataṁ seṭṭho, esā ābhā anuttarā",
+        "before": "The Buddha answered:\n\n> \"The world has four lights.  \n> You won't find a fifth.  \n> The sun blazes in the day.  \n> The moon glows in the night.  \n>\n> \"Fire shines by day and by night,  \n> in one place and another.  \n> But a Buddha is the best of all that blaze.  \n> No light surpasses this one.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli has \"māgadho devaputto\", which could be a name or could mean \"the young god from Magadha\". This draft takes it as a name, as Sujato does, but keeps the Pāli spelling Māgadha where he has Maghada.",
+      "\"Tattha tattha\" (4.2) is translated \"in one place and another\": fire gives light here and there, wherever it is burning. Sujato's English leaves this out.",
+      "\"Devaputta\" is literally \"son of a god\". This draft uses \"young god\"; the same wording should be used across the other talks in this collection.",
+      "1.2: \"māgadho devaputto\" is taken as a god named Māgadha. It could also be read as \"the god from Magadha\". Is the name the better reading here?",
+      "4.3: \"Sambuddho\" has no article in Pāli. Should it be \"a Buddha\" (any Buddha) or \"the Buddha\" (the speaker himself)?"
+    ]
+  }
+}

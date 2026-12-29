@@ -1,0 +1,72 @@
+{
+  "uid": "sn13.4",
+  "status": "AI draft, not reviewed",
+  "title": "Two or Three Drops Left from Five Rivers",
+  "subtitle": "The Buddha uses the water of five great rivers to show how much suffering is already over for someone who has seen the truth. Told in plain modern English.",
+  "pali_name": "Dutiyasambhejjaudakasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "freedom",
+    "wisdom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:46:14.972Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0927,
+    "output_tokens": 2276
+  },
+  "passages": [
+    {
+      "from": "sn13.4:1.1",
+      "to": "sn13.4:1.5",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, think of a place where the great rivers flow together and meet: the Ganges, the Yamunā, the Aciravatī, the Sarabhū, and the Mahī. Suppose all that water dried up and was gone, except for two or three drops.\n\n\"What do you think, monks? Which is more: the water that dried up and is gone, or the two or three drops that are left?\"",
+      "pali": "Sāvatthiyaṁ viharati. “Seyyathāpi, bhikkhave, yatthimā mahānadiyo saṁsandanti samenti, seyyathidaṁ— gaṅgā yamunā aciravatī sarabhū mahī, taṁ udakaṁ parikkhayaṁ pariyādānaṁ gaccheyya ṭhapetvā dve vā tīṇi vā udakaphusitāni. Taṁ kiṁ maññatha, bhikkhave, katamaṁ nu kho bahutaraṁ, yaṁ vā sambhejjaudakaṁ parikkhīṇaṁ pariyādiṇṇaṁ yāni vā dve vā tīṇi vā udakaphusitāni avasiṭṭhānī”ti?",
+      "sujato": "At Sāvatthī. “Mendicants, there are places where the great rivers—the Ganges, Yamunā, Aciravatī, Sarabhū, and Mahī—join together and converge. Suppose that water dried up and evaporated except two or three drops. What do you think, mendicants? Which is more: the water in the confluence that has dried up and evaporated, or the two or three drops left?”"
+    },
+    {
+      "from": "sn13.4:2.1",
+      "to": "sn13.4:2.3",
+      "en": "\"The water that dried up and is gone is far more, sir. The two or three drops that are left are tiny. Next to all the water that's gone, they don't come to a hundredth of it, or a thousandth, or even a hundred-thousandth.\"",
+      "pali": "“Etadeva, bhante, bahutaraṁ sambhejjaudakaṁ yadidaṁ parikkhīṇaṁ pariyādiṇṇaṁ; appamattakāni dve vā tīṇi vā udakaphusitāni avasiṭṭhāni. Neva satimaṁ kalaṁ upenti na sahassimaṁ kalaṁ upenti na satasahassimaṁ kalaṁ upenti sambhejjaudakaṁ parikkhīṇaṁ pariyādiṇṇaṁ upanidhāya dve vā tīṇi vā udakaphusitāni avasiṭṭhānī”ti.",
+      "sujato": "“Sir, the water in the confluence that has dried up and evaporated is certainly more. The two or three drops left are tiny. Compared to the water in the confluence that has dried up and evaporated, it’s not nearly a hundredth, a thousandth, or a hundred thousandth part.”"
+    },
+    {
+      "from": "sn13.4:2.4",
+      "to": "sn13.4:2.4",
+      "en": "\"It's the same, monks, for a noble disciple, someone who sees clearly and has understood the truth. The suffering that's over and gone is far more. What's left is tiny. Next to all the suffering that's gone, it doesn't come to a hundredth of it, or a thousandth, or even a hundred-thousandth. At the very most, there are seven more lives to go.\n\n\"That's how much good it does to understand the teaching, monks. That's how much good it does to gain the eye that sees it.\"",
+      "pali": "“Evameva kho, bhikkhave …pe…",
+      "sujato": "“In the same way, for a noble disciple, the suffering that’s over and done with is more …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn13.4:2.5",
+      "pali": "dhammacakkhupaṭilābho”ti."
+    },
+    {
+      "id": "sn13.4:2.6",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Segment 2.4 is cut short in the Pāli (…pe…). The ending here, including 'seven more lives' (sattakkhattuṁparamatā) and the two closing lines on the good of understanding the teaching (dhammābhisamaya) and gaining the eye that sees it (dhammacakkhupaṭilābha), is filled in from memory of the full wording in the first talk of this chapter, SN 13.1. Please check it against that text.",
+      "The setting line gives only 'He was staying at Sāvatthī'. 'The Buddha' and 'he said to the monks' are supplied from context.",
+      "The Pāli says 'where these great rivers flow together and meet' (yatthimā mahānadiyo saṁsandanti samenti). It could mean one meeting place or several. Sujato has 'places'; this version uses 'a place', since the simile treats the water as a single body.",
+      "At 2.4 the Pāli given here is only \"Evameva kho, bhikkhave …pe…\". The draft fills in the ending from the full wording in the first talk of this chapter (SN 13.1: diṭṭhisampannassa puggalassa abhisametāvino … sattakkhattuṁparamatā … dhammābhisamayo … dhammacakkhupaṭilābho). I checked that from memory, not from a supplied text, so a Pāli reader should confirm it.",
+      "In that restored ending, \"yadidaṁ sattakkhattuṁparamatā\" names what is left as \"at most seven times\". The draft takes this as seven more lives, which is the standard reading, but the word \"lives\" is not stated in the Pāli."
+    ]
+  }
+}

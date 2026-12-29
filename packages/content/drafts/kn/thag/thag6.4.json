@@ -1,0 +1,118 @@
+{
+  "uid": "thag6.4",
+  "status": "AI draft, not reviewed",
+  "title": "Kulla Looks at a Dead Body",
+  "subtitle": "A monk's poem about finding a woman's body among the dead, and what he saw in it. Told in plain modern English.",
+  "pali_name": "Kullattheragāthā",
+  "category": "Meditation",
+  "tags": [
+    "body",
+    "death",
+    "meditation",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:18:37.907Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1365,
+    "output_tokens": 4261
+  },
+  "passages": [
+    {
+      "from": "thag6.4:1.1",
+      "to": "thag6.4:1.4",
+      "en": "> I, Kulla, went to a place where the dead are left,  \n> and I saw a woman's body that had been abandoned,  \n> thrown away in the graveyard,  \n> crawling with worms that were eating her.",
+      "pali": "“Kullo sivathikaṁ gantvā, addasa itthimujjhitaṁ; Apaviddhaṁ susānasmiṁ, khajjantiṁ kimihī phuṭaṁ.",
+      "sujato": "I, Kulla, went to a charnel ground and saw a woman’s body abandoned there, dumped in a cemetery, full of worms that devoured."
+    },
+    {
+      "from": "thag6.4:2.1",
+      "to": "thag6.4:2.4",
+      "en": "> \"Look at this body, Kulla:  \n> sick, dirty, and rotting,  \n> oozing and dripping.  \n> This is what fools take delight in.\"",
+      "pali": "Āturaṁ asuciṁ pūtiṁ, passa kulla samussayaṁ; Uggharantaṁ paggharantaṁ, bālānaṁ abhinanditaṁ.",
+      "sujato": "“See this bag of bones, Kulla— diseased, filthy, rotten, oozing and trickling, a fool’s delight.”"
+    },
+    {
+      "from": "thag6.4:3.1",
+      "to": "thag6.4:3.4",
+      "en": "> I picked up the teaching as a mirror,  \n> so that I could know and see.  \n> I looked closely at this body:  \n> empty, inside and outside.",
+      "pali": "Dhammādāsaṁ gahetvāna, ñāṇadassanapattiyā; Paccavekkhiṁ imaṁ kāyaṁ, tucchaṁ santarabāhiraṁ.",
+      "sujato": "Taking the teaching as a mirror for realizing knowledge and vision, I examined this body, hollow, inside and out."
+    },
+    {
+      "from": "thag6.4:4.1",
+      "to": "thag6.4:4.4",
+      "en": "> This one is like that one,  \n> and that one is like this one.  \n> It's the same below as it is above,  \n> and the same above as it is below.",
+      "pali": "Yathā idaṁ tathā etaṁ, yathā etaṁ tathā idaṁ; Yathā adho tathā uddhaṁ, yathā uddhaṁ tathā adho.",
+      "sujato": "As this is, so is that; as that is, so is this. As below, so above; as above, so below."
+    },
+    {
+      "from": "thag6.4:5.1",
+      "to": "thag6.4:5.4",
+      "en": "> It's the same by day as it is by night,  \n> and the same by night as it is by day.  \n> It's the same before as it is after,  \n> and the same after as it is before.",
+      "pali": "Yathā divā tathā rattiṁ, yathā rattiṁ tathā divā; Yathā pure tathā pacchā, yathā pacchā tathā pure.",
+      "sujato": "As by day, so by night; as by night, so by day. As before, so behind; as behind, so before."
+    },
+    {
+      "from": "thag6.4:6.1",
+      "to": "thag6.4:6.4",
+      "en": "> Music played on five kinds of instruments  \n> doesn't bring as much joy  \n> as you feel when your mind is gathered on one thing  \n> and you see rightly how things are.",
+      "pali": "Pañcaṅgikena turiyena, Na ratī hoti tādisī; Yathā ekaggacittassa, Sammā dhammaṁ vipassato”ti.",
+      "sujato": "Even the music of a five-piece band can never give such pleasure as when, with unified mind, you rightly discern the Dhamma."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag6.4:6.5",
+      "pali": "… Kullo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag6.4:1.1",
+        "problem": "\"Lying there\" drops the word for abandoned, and \"among the corpses\" adds other bodies where the Pāli only names the place.",
+        "pali": "itthimujjhitaṁ; apaviddhaṁ susānasmiṁ",
+        "before": "> I, Kulla, went to a place where the dead are left,  \n> and I saw a woman's body lying there,  \n> thrown away among the corpses,  \n> crawling with worms that were eating her."
+      },
+      {
+        "from": "thag6.4:3.1",
+        "problem": "\"Of mine\" is added: the Pāli says only \"this body\", and the poem goes on to compare \"this\" with \"that\".",
+        "pali": "paccavekkhiṁ imaṁ kāyaṁ",
+        "before": "> I picked up the teaching as a mirror,  \n> so that I could know and see.  \n> I looked closely at this body of mine:  \n> empty, inside and outside."
+      },
+      {
+        "from": "thag6.4:4.1",
+        "problem": "The Pāli compares how things are (\"as... so...\"), but the draft makes them identical, as if below and above were one thing.",
+        "pali": "yathā idaṁ tathā etaṁ; yathā adho tathā uddhaṁ",
+        "before": "> This is the same as that,  \n> and that is the same as this.  \n> Below is the same as above,  \n> and above is the same as below."
+      },
+      {
+        "from": "thag6.4:5.1",
+        "problem": "\"Day is the same as night\" is a wrong meaning: the Pāli says that as it is by day, so it is by night.",
+        "pali": "yathā divā tathā rattiṁ; yathā pure tathā pacchā",
+        "before": "> Day is the same as night,  \n> and night is the same as day.  \n> Before is the same as after,  \n> and after is the same as before."
+      }
+    ],
+    "open_questions": [
+      "2.1-2.4: The Pāli doesn't say who speaks to Kulla here. It could be the Buddha, or Kulla talking to himself. The verse is in quotation marks with no speaker named.",
+      "3.3: \"Imaṁ kāyaṁ\" is just \"this body.\" I read it as Kulla's own body, seen in the mirror of the teaching, and wrote \"this body of mine.\" It could also mean the corpse, or the body in general.",
+      "4.1-4.2: \"This\" and \"that\" have no stated noun. They most likely mean the living body and the dead one, but the translation leaves them open, as the Pāli does.",
+      "5.3-5.4: \"Pure\" and \"pacchā\" can mean before and after in time, or in front and behind in space. I chose time because the lines follow day and night. Sujato chooses \"before\" and \"behind.\"",
+      "6.4: \"Dhammaṁ\" could mean the teaching or the way things are. I chose \"how things are\" because it is the object of seeing with insight (vipassato).",
+      "thag6.4:5.3-5.4: pure and pacchā can mean before and after in time, or in front and behind in space (Sujato has \"before... behind\"). The draft's reading in time follows on from day and night. Should it stay?",
+      "thag6.4:4.1-4.2: idaṁ and etaṁ are not named in the Pāli. They are probably the living body and the corpse. Is \"this one\" and \"that one\" clear enough without a note?",
+      "thag6.4:2.1-2.4: the verse speaks to Kulla by name, but the Pāli does not say who is speaking. It could be the Buddha, or Kulla talking to himself. The draft leaves this open.",
+      "thag6.4:6.4: dhammaṁ is taken as \"how things are\". It could also be \"the teaching\", as in the mirror verse (3.1). Which is better here?"
+    ]
+  }
+}

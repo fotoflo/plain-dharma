@@ -1,0 +1,77 @@
+{
+  "uid": "thag2.32",
+  "status": "AI draft, not reviewed",
+  "title": "I've Seen You, House-Builder",
+  "subtitle": "A short poem by the monk Sivaka, who has finally found the one who kept building his houses. Told in plain modern English.",
+  "pali_name": "Sivakattheragāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "rebirth",
+    "freedom",
+    "impermanence",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:15:01.821Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0929,
+    "output_tokens": 2794
+  },
+  "passages": [
+    {
+      "from": "thag2.32:1.1",
+      "to": "thag2.32:1.4",
+      "en": "> \"Houses don't last,  \n> one here, one there, again and again.  \n> I was looking for the house-builder.  \n> Being born again and again is suffering.",
+      "pali": "“Aniccāni gahakāni, tattha tattha punappunaṁ; Gahakāraṁ gavesanto, dukkhā jāti punappunaṁ.",
+      "sujato": "Houses are impermanent— on and on, life after life. I’ve been searching for the house-builder— painful is birth again and again."
+    },
+    {
+      "from": "thag2.32:2.1",
+      "to": "thag2.32:2.6",
+      "en": "> \"House-builder, you've been seen!  \n> You'll never make another house.  \n> All your rafters are broken,  \n> and your post is split apart.  \n> My mind has been set free of limits.  \n> Right here, in this life, it will scatter and be gone.\"",
+      "pali": "Gahakāraka diṭṭhosi, puna gehaṁ na kāhasi; Sabbā te phāsukā bhaggā, thūṇikā ca vidālitā; Vimariyādikataṁ cittaṁ, idheva vidhamissatī”ti.",
+      "sujato": "I’ve seen you, house-builder! You won’t build a house again. Your rafters are all broken, your ridgepole is shattered. My mind is without boundaries: in this very life it will dissipate."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.32:2.7",
+      "pali": "… Sivako thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.32:1.1",
+        "problem": "\"Houses don't last, here or there, again and again\" does not make sense in English and hides the picture of one house after another in place after place; the last line also softens dukkha to \"it hurts\" instead of the house word \"suffering\".",
+        "pali": "tattha tattha punappunaṁ; dukkhā jāti punappunaṁ",
+        "before": "> \"Houses don't last,  \n> here or there, again and again.  \n> I was looking for the house-builder.  \n> It hurts to be born again and again."
+      },
+      {
+        "from": "thag2.32:2.1",
+        "problem": "\"You won't build a house again\" and \"Your rafters are all broken\" are word for word Sujato's lines, and \"main\" in \"main post\" is not in the Pāli.",
+        "pali": "puna gehaṁ na kāhasi; Sabbā te phāsukā bhaggā, thūṇikā ca vidālitā",
+        "before": "> \"House-builder, I've seen you!  \n> You won't build a house again.  \n> Your rafters are all broken,  \n> and your main post is split apart.  \n> My mind has been set free of limits.  \n> Right here, in this life, it will scatter and be gone.\""
+      }
+    ],
+    "open_questions": [
+      "thūṇikā (2.4): the word looks like a form of thūṇā, 'post' or 'pillar', so I have 'main post'. Sujato has 'ridgepole', which matches the parallel verse at Dhammapada 154 (gahakūṭa, the roof peak). The reading may vary between editions.",
+      "vimariyādikataṁ (2.5): literally 'made without boundaries'. I read this as the mind being freed from limits. It could also be read more plainly as 'made boundless'.",
+      "vidhamissati (2.6): I take the mind as the subject, as Sujato does: it will scatter or disperse in this very life. This probably points to the mind ending at the final death of an awakened person, with no rebirth. The verse does not say so, and I have left the line as strange as it is in the Pāli.",
+      "The verse does not say what the house and the house-builder stand for. The usual explanation, from the closely related Dhammapada 153-154 and its commentary, is that the house is the body in each life and the builder is craving. I left this out of the text. An italic note could be added if readers need it.",
+      "Title: \"I've Seen You, House-Builder\" is the same wording as Sujato's line for 2.1. Should it change, for example to \"The House-Builder\"? It can't be fixed through a passage correction.",
+      "2.4 thūṇikā: the plain sense is a post or pillar, but Sujato has \"ridgepole\", which matches the parallel verse at Dhammapada 154 (gahakūṭa). Should this be \"post\", \"posts\" or \"ridgepole\"? The form could be singular or plural.",
+      "2.3 phāsukā literally means ribs, used here for the frame of the house. Is \"rafters\" the best choice?",
+      "2.6 vidhamissati: the subject is taken to be the mind (cittaṁ), which will scatter or be blown away in this very life. Please confirm that reading, and that \"scatter and be gone\" won't be mistaken for a distracted mind."
+    ]
+  }
+}

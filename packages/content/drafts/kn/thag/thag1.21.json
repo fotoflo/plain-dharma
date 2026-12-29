@@ -1,0 +1,62 @@
+{
+  "uid": "thag1.21",
+  "status": "AI draft, not reviewed",
+  "title": "Not Afraid of Fear",
+  "subtitle": "A short poem by Nigrodha, one of the early monks, about a path where fear can't last. Told in plain modern English.",
+  "pali_name": "Nigrodhattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "fear",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:09:08.249Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0667,
+    "output_tokens": 1756
+  },
+  "passages": [
+    {
+      "from": "thag1.21:1.1",
+      "to": "thag1.21:1.4",
+      "en": "> \"Fear doesn't frighten me.  \n> Our teacher knows well what is free from death.  \n> Where fear doesn't stay,  \n> that's the path the monks travel.\"",
+      "pali": "“Nāhaṁ bhayassa bhāyāmi, Satthā no amatassa kovido; Yattha bhayaṁ nāvatiṭṭhati, Tena maggena vajanti bhikkhavo”ti.",
+      "sujato": "I’m not afraid of fear, for our teacher is expert in freedom from death. Mendicants advance by the path where no fear remains."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.21:1.5",
+      "pali": "… Nigrodho thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.21:1.1",
+        "problem": "\"The deathless\" is scholarly shorthand that a newcomer won't follow, \"can't stay\" turns a plain statement (fear does not stay) into an impossibility, and the first line is word for word the same as Sujato's.",
+        "pali": "Nāhaṁ bhayassa bhāyāmi; amatassa kovido; bhayaṁ nāvatiṭṭhati",
+        "before": "> \"I'm not afraid of fear.  \n> Our teacher knows the deathless well.  \n> Where fear can't stay,  \n> that's the path the monks travel.\""
+      }
+    ],
+    "open_questions": [
+      "\"Bhayassa bhāyāmi\": bhaya can mean fear itself or something frightening, a danger. I kept \"afraid of fear\" because it holds the Pāli wordplay, but \"I'm not afraid of what's frightening\" is also possible.",
+      "\"Amata\" is translated as \"the deathless\", a name for nirvana. It could also be put as \"freedom from death\". A short italic note could be added if readers find \"the deathless\" unclear.",
+      "\"Yattha ... tena maggena\": I took this as the path on which fear does not remain. It could also be read as the path to the place where fear does not remain, meaning nirvana.",
+      "The Pāli simply sets the first two lines side by side. Sujato links them with \"for\"; I left the link unstated.",
+      "Bhaya can mean both \"fear\" and \"danger\". Should line 1 be \"I'm not afraid of danger\", and line 3 \"where danger doesn't stay\"? The correction keeps \"fear\" in both lines so the repeated word is still heard.",
+      "Amata (\"the deathless\") is a name for nirvana. Is \"what is free from death\" clear enough, or should an italic note give the traditional term?",
+      "The subtitle says \"where fear can't last\", but nāvatiṭṭhati only says that fear does not stay. If the correction is accepted, consider changing the subtitle to \"where fear doesn't stay\".",
+      "The title \"Not Afraid of Fear\" is close to Sujato's first line, though it is also the literal sense of the Pāli. Should it stay?"
+    ]
+  }
+}

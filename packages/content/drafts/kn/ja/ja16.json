@@ -1,0 +1,56 @@
+{
+  "uid": "ja16",
+  "status": "AI draft, not reviewed",
+  "title": "The Deer with Six Tricks",
+  "subtitle": "A short verse about a clever young deer, from the stories of the Buddha's past lives. Told in plain modern English.",
+  "pali_name": "6. Tipallatthamigajātaka",
+  "category": "The Buddha and his students",
+  "tags": [
+    "wisdom",
+    "nature"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:29:21.782Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0878,
+    "output_tokens": 2782
+  },
+  "passages": [
+    {
+      "from": "ja16:1.1",
+      "to": "ja16:1.4",
+      "en": "> \"This deer can lie three ways. He has many tricks.  \n> He has eight hooves, and he drinks at midnight.  \n> He breathes against the ground through one nostril.  \n> With his six tricks, my nephew wins.\"",
+      "pali": "“Migaṁ tipallatthamanekamāyaṁ, Aṭṭhakkhuraṁ aḍḍharattāpapāyiṁ; Ekena sotena chamāssasanto, Chahi kalāhitibhoti bhāgineyyo”ti.",
+      "sujato": "“About that deer—triply collapsed with many illusions, eight-hooved, a midnight drinker— he’s breathing on the ground through one nostril! Excelling with these six tricks, he deserves a chance.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja16:2.1",
+      "pali": "Tipallatthamigajātakaṁ chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Bhāgineyyo (1.4): I read this in its ordinary sense, 'nephew' (a sister's son). This fits the traditional story, where an older deer tells his sister about her son, whom he has trained. Sujato has 'he deserves a chance' and no nephew. 'My' is supplied for natural English.",
+      "Atibhoti (1.4): I read kalāhitibhoti as kalāhi atibhoti, 'overcomes with tricks'. The verse doesn't say who is beaten. The traditional commentary says it is the hunter, so I used 'wins' and left the hunter out.",
+      "Tipallattha (1.1): the commentary explains this as lying in three ways: on either side, and upright like a cow. Sujato has 'triply collapsed'. I followed the commentary.",
+      "Migaṁ and the words that describe it (1.1-1.2) are in the accusative with no clear verb. The commentary supplies one, roughly 'I have trained the deer'. I made these lines plain statements about the deer and did not add the training.",
+      "Aṭṭhakkhura (1.2), 'eight-hooved': the commentary takes this as two hoof-halves on each of four feet. I kept the literal wording, which may puzzle readers.",
+      "The verse doesn't name its speaker or tell the story around it; both come from the commentary. Should the published page add a short italic note giving that background?",
+      "Lines 1 and 2 are in the accusative (\"migaṁ tipallatthamanekamāyaṁ, aṭṭhakkhuraṁ aḍḍharattāpapāyiṁ\") with no verb to govern them. The draft makes them plain statements about the deer. They may instead depend on an unspoken verb, such as \"I have taught the deer...\", with the uncle speaking. Should the English show this?",
+      "\"Tipallattha\" is read here as lying in three ways (on either side, or straight). Sujato has \"triply collapsed\". Is the three-postures reading the one to keep?",
+      "\"Atibhoti\" means to overcome or surpass, but the verse names no object. The draft's \"wins\" leaves this open. Should it be \"outwits the hunter\", which comes from the story and is not in the verse? Sujato's \"deserves a chance\" seems hard to get from the word."
+    ]
+  }
+}

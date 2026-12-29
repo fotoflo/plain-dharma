@@ -1,0 +1,73 @@
+{
+  "uid": "sn48.16",
+  "status": "AI draft, not reviewed",
+  "title": "Five Strengths, Ten Kinds of People",
+  "subtitle": "The Buddha explains how the strength of five inner qualities decides how far a person gets. Told in plain modern English.",
+  "pali_name": "Dutiyavitthārasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "faith",
+    "effort",
+    "wisdom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:54:06.376Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0931,
+    "output_tokens": 2450
+  },
+  "passages": [
+    {
+      "from": "sn48.16:1.1",
+      "to": "sn48.16:1.4",
+      "en": "The Buddha said to the monks:\n\n\"There are five inner strengths. Which five?\n\n1. Faith\n2. Energy\n3. Mindfulness\n4. Deep focus\n5. Wisdom\n\n\"Those are the five strengths.\n\n*(These are often called the Five Spiritual Faculties.)*",
+      "pali": "“Pañcimāni, bhikkhave, indriyāni. Katamāni pañca? Saddhindriyaṁ …pe… paññindriyaṁ— imāni kho, bhikkhave, pañcindriyāni.",
+      "sujato": "“Mendicants, there are these five faculties. What five? The faculties of faith, energy, mindfulness, immersion, and wisdom. These are the five faculties."
+    },
+    {
+      "from": "sn48.16:1.5",
+      "to": "sn48.16:1.5",
+      "en": "\"Someone who has these five complete and in full is fully awakened. When the five are weaker, a person is one of these instead, each with weaker strengths than the one before:\n\n1. Someone who reaches final nirvana between one life and the next.\n2. Someone who reaches final nirvana upon landing in the next life.\n3. Someone who reaches final nirvana without having to push for it.\n4. Someone who reaches final nirvana by pushing for it.\n5. Someone who goes upstream, all the way to the Akaniṭṭha heaven.\n6. Someone who will come back to this world just once.\n7. Someone who has entered the stream.\n8. Someone who follows by way of the teaching.\n9. Someone who follows by way of faith.\n\n*(The first five never come back to this world. \"The stream\" is the path that leads to nirvana, and someone who has entered it is certain to wake up.)*",
+      "pali": "Imesaṁ kho, bhikkhave, pañcannaṁ indriyānaṁ samattā paripūrattā arahaṁ hoti, tato mudutarehi antarāparinibbāyī hoti, tato mudutarehi upahaccaparinibbāyī hoti, tato mudutarehi asaṅkhāraparinibbāyī hoti, tato mudutarehi sasaṅkhāraparinibbāyī hoti, tato mudutarehi uddhaṁsoto hoti akaniṭṭhagāmī, tato mudutarehi sakadāgāmī hoti, tato mudutarehi sotāpanno hoti, tato mudutarehi dhammānusārī hoti, tato mudutarehi saddhānusārī hoti.",
+      "sujato": "Someone who has completed and fulfilled these five faculties is a perfected one. If they are weaker than that, they’re one who is extinguished between one life and the next … one who is extinguished upon landing … one who is extinguished without extra effort … one who is extinguished with extra effort … one who heads upstream, going to the Akaniṭṭha realm … a once-returner … a stream-enterer … a follower of teachings … a follower by faith."
+    },
+    {
+      "from": "sn48.16:1.6",
+      "to": "sn48.16:1.6",
+      "en": "\"So, monks, when the strengths differ, the results differ. And when the results differ, the people differ.\"",
+      "pali": "Iti kho, bhikkhave, indriyavemattatā phalavemattatā hoti, phalavemattatā puggalavemattatā hotī”ti.",
+      "sujato": "So from a disparity of faculties there’s a disparity of fruits. And from a disparity of fruits there’s a disparity of individuals.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn48.16:1.7",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Indriya is given as 'inner strengths' because 'faculties' is not everyday English. This could blur the difference from the five powers (bala), so the house may want a fixed word for each.",
+      "Antarāparinibbāyī: read as reaching final nirvana between one life and the next, which fits the plain sense of antarā and Sujato's reading. The Theravāda commentaries instead take it as happening within the first half of the next life.",
+      "Upahaccaparinibbāyī: read as 'upon landing' in the next life, following the likely sense of upahacca and the spark similes in AN 7.55. The commentaries take it as happening in the second half of that life.",
+      "Asaṅkhāra and sasaṅkhāra are read as 'without' and 'with' deliberate effort. AN 4.169 explains the pair differently, by whether the person's practice is pleasant or relies on hard contemplations such as the unattractiveness of the body.",
+      "Phalavemattatā puggalavemattatā: the Pāli gives a chain from strengths to results to people, and the translation follows it. Some parallel suttas in this chapter may word the last step differently, so the wording should be checked against them for consistency.",
+      "The source gives no setting or speaker. 'The Buddha said to the monks' is supplied from the address 'bhikkhave', as in the published talks.",
+      "upahaccaparinibbāyī (1.5): the draft has 'upon landing in the next life', which follows the reading 'on landing' (as in the simile of the sparks in AN 7.55). The commentaries take it as reaching nirvana after the midpoint of the next life, close to its end. Is 'upon landing' the reading to keep?",
+      "asaṅkhāraparinibbāyī and sasaṅkhāraparinibbāyī (1.5): the draft reads these as 'without having to push for it' and 'by pushing for it'. This is the usual reading, but AN 4.169 explains the difference by the kind of practice used (the pleasant absorptions, or meditations such as the unattractiveness of the body). Is the plain wording close enough?",
+      "indriya (1.1): the draft uses 'strengths', which is also the natural word for the five bala, a separate list with the same five items. If the site later publishes talks on the bala, should indriya have a different house word?"
+    ]
+  }
+}

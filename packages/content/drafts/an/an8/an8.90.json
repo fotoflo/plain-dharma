@@ -1,0 +1,91 @@
+{
+  "uid": "an8.90",
+  "status": "AI draft, not reviewed",
+  "title": "Eight Rules for a Monk Guilty of Serious Misconduct",
+  "subtitle": "The Buddha lists eight limits on a monk who has been formally judged for serious misconduct. Told in plain modern English.",
+  "pali_name": "Sammāvattanasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:37:48.294Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1009,
+    "output_tokens": 3083
+  },
+  "passages": [
+    {
+      "from": "an8.90:1.1",
+      "to": "an8.90:1.1",
+      "en": "The Buddha said to the monks:\n\n\"When the community has formally judged a monk guilty of serious misconduct, he must behave properly in eight ways.\n\n*(This judgment has its own name in the monks' rules. It was used for a monk who was questioned about a serious offense and kept dodging, changing his story, or lying.)*",
+      "pali": "“Tassapāpiyasikakammakatena, bhikkhave, bhikkhunā aṭṭhasu dhammesu sammā vattitabbaṁ—",
+      "sujato": "“Mendicants, a mendicant who has been convicted of aggravated misconduct must behave themselves properly in eight respects."
+    },
+    {
+      "from": "an8.90:1.2",
+      "to": "an8.90:1.2",
+      "en": "1. \"He must not ordain anyone.\n2. \"He must not take on a newer monk to live under his guidance.\n3. \"He must not have a novice to look after him.\n4. \"He must not agree to be appointed as a teacher of the nuns.\n5. \"Even if he has been appointed, he must not teach the nuns.\n6. \"He must not agree to be appointed by the community to any role at all.\n7. \"He must not be put in any position of authority.\n8. \"He must not clear anyone else of an offense that has the same root as his.",
+      "pali": "na upasampādetabbo, na nissayo dātabbo, na sāmaṇero upaṭṭhāpetabbo, na bhikkhunovādakasammuti sāditabbā, sammatenapi bhikkhuniyo na ovaditabbā, na kāci saṅghasammuti sāditabbā, na kismiñci paccekaṭṭhāne ṭhapetabbo, na ca tena mūlena vuṭṭhāpetabbo.",
+      "sujato": "They must not perform an ordination, give dependence, or be attended by a novice. They must not consent to being appointed as adviser for nuns, and if they are appointed they should not give such advice. They must not consent to any Saṅgha appointment. They must not be put in a position of seniority. They must not resolve others from any offense similar to that which they have transgressed."
+    },
+    {
+      "from": "an8.90:1.3",
+      "to": "an8.90:1.3",
+      "en": "\"When the community has formally judged a monk guilty of serious misconduct, he must behave properly in these eight ways.\"",
+      "pali": "Tassapāpiyasikakammakatena, bhikkhave, bhikkhunā imesu aṭṭhasu dhammesu sammā vattitabban”ti.",
+      "sujato": "A mendicant who has been convicted of aggravated misconduct must behave themselves properly in these eight respects.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an8.90:1.4",
+      "pali": "Dasamaṁ."
+    },
+    {
+      "id": "an8.90:1.5",
+      "pali": "Sativaggo catuttho."
+    },
+    {
+      "id": "an8.90:2.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "an8.90:2.1",
+      "pali": "Satipuṇṇiyamūlena,"
+    },
+    {
+      "id": "an8.90:2.2",
+      "pali": "Corasamaṇena pañcamaṁ;"
+    },
+    {
+      "id": "an8.90:2.3",
+      "pali": "Yaso pattappasādena,"
+    },
+    {
+      "id": "an8.90:2.4",
+      "pali": "Paṭisāraṇīyañca vattananti."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Item 8, 'na ca tena mūlena vuṭṭhāpetabbo' (literally 'and not to be raised up by that root'), is terse. I read it, with Sujato, as a ban on clearing others of an offense with the same root. It could also be read as saying that the monk himself must not be cleared or reinstated on that basis.",
+      "Item 7, 'paccekaṭṭhāne', literally means 'a separate or individual position'. I follow the usual reading of it as a senior or leading position.",
+      "'Tassapāpiyasikakamma' is a technical legal act with no plain English equivalent. I described it as being formally judged guilty of serious misconduct. The italic note about dodging and lying comes from how the procedure is described elsewhere (such as MN 104), not from this sutta. Please check that you want to keep it.",
+      "The Pāli has no opening narration. I added 'The Buddha said to the monks:' to match the published talks, since the text addresses the monks directly ('bhikkhave').",
+      "Item 8, \"na ca tena mūlena vuṭṭhāpetabbo\": the draft, like Sujato, takes it as the monk not clearing others of an offense with the same root. The grammar could also mean that he himself is not to be cleared on that ground, and the commentary seems to explain it as not carrying out a rehabilitation (abbhāna) with that as its root. A Pāli reader should confirm the reading.",
+      "Item 7, \"paccekaṭṭhāne\": literally a separate or individual position. The draft's \"position of authority\" follows the usual reading of it as a senior or leading position. Is that the best plain wording?",
+      "The italic note about the monk who dodged, changed his story or lied comes from the monastic rules (the Vinaya account of tassapāpiyasika), not from this sutta. An editor should decide whether to keep it, and whether to give the Pāli name, since the note says the judgment has its own name but doesn't say what it is."
+    ]
+  }
+}

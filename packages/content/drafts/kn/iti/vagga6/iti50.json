@@ -1,0 +1,89 @@
+{
+  "uid": "iti50",
+  "status": "AI draft, not reviewed",
+  "title": "Three Roots of Harm",
+  "subtitle": "The Buddha names the three things that all harm grows from, and compares them to a plant killed by its own fruit. Told in plain modern English.",
+  "pali_name": "Mūlasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "greed",
+    "anger"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:27:09.632Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0918,
+    "output_tokens": 2512
+  },
+  "passages": [
+    {
+      "from": "iti50:1.1",
+      "to": "iti50:1.1",
+      "en": "This was said by the Buddha, the fully awakened one. This is how I heard it:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti50:2.1",
+      "to": "iti50:2.4",
+      "en": "\"Monks, there are three roots of what's harmful. Which three?\n\n1. Greed\n2. Hatred\n3. Confusion\n\n\"Those are the three roots of what's harmful.\"",
+      "pali": "“Tīṇimāni, bhikkhave, akusalamūlāni. Katamāni tīṇi? Lobho akusalamūlaṁ, doso akusalamūlaṁ, moho akusalamūlaṁ— imāni kho, bhikkhave, tīṇi akusalamūlānī”ti.",
+      "sujato": "“Mendicants, there are these three unskillful roots. What three? Greed, hate, and delusion. These are the three unskillful roots.”"
+    },
+    {
+      "from": "iti50:2.5",
+      "to": "iti50:2.6",
+      "en": "That's what the Buddha said. And about this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti50:3.1",
+      "to": "iti50:3.4",
+      "en": "> \"Greed, hatred, and confusion,  \n> which come from inside a person,  \n> harm that same person, whose mind is bad,  \n> as its own fruit harms a bamboo.\"\n\n*(Most bamboos flower and bear fruit once, and then die.)*",
+      "pali": "“Lobho doso ca moho ca, purisaṁ pāpacetasaṁ; Hiṁsanti attasambhūtā, tacasāraṁva samphalan”ti.",
+      "sujato": "“When greed, hate, and delusion, have arisen inside oneself, they harm a person of wicked heart, as a bamboo is destroyed by its own fruit.”"
+    },
+    {
+      "from": "iti50:4.1",
+      "to": "iti50:4.1",
+      "en": "This too was said by the Buddha. This is how I heard it.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti50:4.2",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti50:3.1",
+        "problem": "Splitting the verse into two sentences, with \"a person\" and then \"the one whose mind is bad\", reads as if two different people could be meant, and loses the point that these three harm the very person they arise in.",
+        "pali": "purisaṁ pāpacetasaṁ; hiṁsanti attasambhūtā, tacasāraṁva samphalaṁ",
+        "before": "> \"Greed, hatred, and confusion  \n> are born inside a person.  \n> They harm the one whose mind is bad,  \n> as a bamboo is harmed by its own fruit.\"\n\n*(Most bamboos flower and bear fruit once, and then die.)*"
+      }
+    ],
+    "open_questions": [
+      "Tacasāra (3.4) literally means 'having bark as its hardwood', a plant whose strength is on the outside. It is taken here as bamboo, as Sujato does, but it could cover reeds and similar plants. The Pāli does not name bamboo directly.",
+      "Samphala (3.4) is read as the plant's own fruit, which destroys it. The verb hiṁsanti ('harm') is supplied from the line before, so the translation says 'harmed' where Sujato has 'destroyed'.",
+      "The italic note about bamboo dying after it fruits is not in the Pāli. It is there so the simile makes sense to a modern reader, and can be cut.",
+      "Arahatā (1.1) is given as 'the fully awakened one'. 'The Perfected One' or 'the Worthy One' are the usual renderings.",
+      "The subtitle says these are the things \"all harm\" grows from. The Pāli only says there are three akusalamūlāni, roots of what is harmful. Should \"all\" be dropped?",
+      "Hiṁsanti is given as \"harm\", which is its plain sense, but the bamboo dies after fruiting. Would \"destroy\" serve the simile better?",
+      "The note about bamboos is not in the Pāli. It is marked off as a note and the simile is hard to follow without it, but an editor should confirm it is wanted."
+    ]
+  }
+}

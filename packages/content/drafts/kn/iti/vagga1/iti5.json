@@ -1,0 +1,89 @@
+{
+  "uid": "iti5",
+  "status": "AI draft, not reviewed",
+  "title": "Give Up Contempt",
+  "subtitle": "The Buddha names one thing to give up, and guarantees what will follow. Told in plain modern English.",
+  "pali_name": "Makkhasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "pride",
+    "rebirth",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:21:08.508Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0954,
+    "output_tokens": 2594
+  },
+  "passages": [
+    {
+      "from": "iti5:1.1",
+      "to": "iti5:1.1",
+      "en": "I heard that the Buddha, the fully awakened one, said this:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti5:2.1",
+      "to": "iti5:2.5",
+      "en": "\"Monks, give up one thing, and I guarantee you'll be non-returners. Which one thing? Contempt. Give up that one thing, monks, and I guarantee you'll be non-returners.\"\n\n*(A non-returner is someone who will never be born in this world again.)*",
+      "pali": "“Ekadhammaṁ, bhikkhave, pajahatha; ahaṁ vo pāṭibhogo anāgāmitāya. Katamaṁ ekadhammaṁ? Makkhaṁ, bhikkhave, ekadhammaṁ pajahatha; ahaṁ vo pāṭibhogo anāgāmitāyā”ti.",
+      "sujato": "“Mendicants, give up one thing and I guarantee you non-return. What one thing? Disdain is the one thing. Give it up, and I guarantee you non-return.”"
+    },
+    {
+      "from": "iti5:2.6",
+      "to": "iti5:2.7",
+      "en": "That's what the Buddha said. And about this, there's a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti5:3.1",
+      "to": "iti5:3.6",
+      "en": "> \"Stained by contempt,  \n> beings are reborn in a bad place.  \n> Those who see clearly  \n> understand that contempt rightly, and give it up.  \n> And after giving it up,  \n> they never come back to this world.\"",
+      "pali": "“Yena makkhena makkhāse, sattā gacchanti duggatiṁ; Taṁ makkhaṁ sammadaññāya, pajahanti vipassino; Pahāya na punāyanti, imaṁ lokaṁ kudācanan”ti.",
+      "sujato": "“When overcome by disdain beings go to a bad place. Having rightly understood that disdain, the discerning give it up. Once they’ve given it up, they never return to this world.”"
+    },
+    {
+      "from": "iti5:4.1",
+      "to": "iti5:4.1",
+      "en": "This too was said by the Buddha. That's what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti5:4.2",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti5:3.1",
+        "problem": "\"Fully\" mistranslates sammā, which means \"rightly\", and \"Once they've given it up\" repeats Sujato's line word for word.",
+        "pali": "Taṁ makkhaṁ sammadaññāya, pajahanti vipassino; Pahāya na punāyanti",
+        "before": "> \"Stained by contempt,  \n> beings are reborn in a bad place.  \n> Those who see clearly  \n> understand that contempt fully, and give it up.  \n> Once they've given it up,  \n> they never come back to this world.\""
+      }
+    ],
+    "open_questions": [
+      "Makkha (2.4, 3.1, 3.3): literally 'smearing', and traditionally explained as smearing over or belittling other people's good qualities. I chose 'contempt' as the plainest single word. 'Belittling others' is closer to that explanation, but it sounds like speech only, and the word also covers the attitude.",
+      "Makkhāse (3.1): a verse form I read as a past participle, 'smeared' or 'stained', playing on makkha. 'Stained by contempt' keeps the image. Sujato has the sense of being overcome by it.",
+      "Duggati (3.2): literally 'a bad destination'. I wrote 'reborn in a bad place' because the word refers to rebirth, though the Pāli verb is simply 'go'.",
+      "Arahatā (1.1): rendered 'the fully awakened one', in line with how the published talks describe an arahant. 'The perfected one' is the common alternative.",
+      "Makkha is explained in the commentaries as smearing or wiping out other people's good qualities, so it may be closer to \"running others down\" than to a general feeling of contempt. Is \"contempt\" the best plain word?",
+      "Makkhāse is read here as \"smeared\" or \"stained\" (the commentary glosses it as makkhitā), a play on makkha. Sujato has \"overcome\". Is \"stained\" the right choice?"
+    ]
+  }
+}

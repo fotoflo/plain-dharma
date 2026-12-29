@@ -1,0 +1,69 @@
+{
+  "uid": "an10.136",
+  "status": "AI draft, not reviewed",
+  "title": "What's Harmful and What's Helpful",
+  "subtitle": "Ten things done the wrong way, and the same ten done right. Told in plain modern English.",
+  "pali_name": "Akusalasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:55:14.451Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.075,
+    "output_tokens": 1751
+  },
+  "passages": [
+    {
+      "from": "an10.136:1.1",
+      "to": "an10.136:1.2",
+      "en": "\"Monks, I'll teach you what's harmful and what's helpful,\" said the Buddha. \"Listen and pay close attention, and I'll speak.\"\n\n\"Yes, sir,\" they answered.",
+      "pali": "“Akusalañca vo, bhikkhave, desessāmi kusalañca. Taṁ suṇātha …pe…",
+      "sujato": "“I will teach you the skillful and the unskillful …"
+    },
+    {
+      "from": "an10.136:1.3",
+      "to": "an10.136:1.5",
+      "en": "The Buddha said:\n\n\"What is harmful, monks?\n\n1. Seeing things wrongly\n2. Living with the wrong intention\n3. Speaking wrongly\n4. Acting wrongly\n5. Earning a living the wrong way\n6. Making the wrong kind of effort\n7. Being mindful in the wrong way\n8. Focusing in the wrong way\n9. Wrong knowledge\n10. Wrong freedom\n\n\"That's what is called harmful.",
+      "pali": "katamañca, bhikkhave, akusalaṁ? Micchādiṭṭhi …pe… micchāvimutti— idaṁ vuccati, bhikkhave, akusalaṁ.",
+      "sujato": "And what is the unskillful? Wrong view, wrong purpose, wrong speech, wrong action, wrong livelihood, wrong effort, wrong mindfulness, wrong immersion, wrong knowledge, and wrong freedom. This is called the unskillful."
+    },
+    {
+      "from": "an10.136:1.6",
+      "to": "an10.136:1.8",
+      "en": "\"And what is helpful, monks?\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n9. Right knowledge\n10. Right freedom\n\n\"That's what is called helpful.\"\n\n*(The first eight are often called the Noble Eightfold Path. In the Pāli, each of the ten is called \"wrong\" in the first list and \"right\" in the second.)*",
+      "pali": "Katamañca, bhikkhave, kusalaṁ? Sammādiṭṭhi …pe… sammāvimutti— idaṁ vuccati, bhikkhave, kusalan”ti.",
+      "sujato": "And what is the skillful? Right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, right immersion, right knowledge, and right freedom. This is called the skillful.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.136:1.9",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Segment 1.2 is abbreviated in the Pāli (Taṁ suṇātha …pe…). I filled it out with the standard opening: 'Listen and pay close attention, and I'll speak,' and the monks' reply. Sujato leaves it out.",
+      "Segments 1.4 and 1.7 name only the first and last items. The eight between them are supplied from the standard list of ten, as Sujato also does.",
+      "Akusala and kusala are translated 'harmful' and 'helpful'. 'Bad' and 'good' would also fit the house words, but the neighbouring talks in this chapter may need 'good' for sādhu.",
+      "The house words for the eightfold path don't contain the word 'right', so the exact wrong/right pairing (micchā/sammā) is less visible in items 1 to 8. The closing note points it out.",
+      "The talk doesn't explain 'wrong knowledge' and 'wrong freedom' (micchāñāṇa, micchāvimutti), so they are left unexplained.",
+      "The Pāli abbreviates at 1.2 (Taṁ suṇātha …pe…). The draft fills it with the standard formula, including the monks' reply \"Yes, sir\". Is that expansion wanted here, or should it stop at \"Listen\"?",
+      "The Pāli calls the ten items micchā- and sammā- throughout. The draft uses the house words for the first eight right factors but \"Right knowledge\" and \"Right freedom\" for the last two (sammāñāṇa, sammāvimutti). Is that mix acceptable, given the note that explains it?"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "uid": "sn47.42",
+  "status": "AI draft, not reviewed",
+  "title": "Where the Four Things to Watch Come From",
+  "subtitle": "The Buddha says what makes the body, feelings, the mind, and the contents of experience arise, and what makes them end. Told in plain modern English.",
+  "pali_name": "Samudayasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "cause and effect",
+    "mindfulness",
+    "impermanence",
+    "body"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:50:02.940Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0856,
+    "output_tokens": 2187
+  },
+  "passages": [
+    {
+      "from": "sn47.42:1.1",
+      "to": "sn47.42:1.2",
+      "en": "\"Monks, I'll teach you how the four things we watch to stay mindful arise, and how they end. Listen.\n\n*(These are often called the Four Foundations of Mindfulness: the body, feelings, the mind, and the contents of experience.)*",
+      "pali": "“Catunnaṁ, bhikkhave, satipaṭṭhānānaṁ samudayañca atthaṅgamañca desessāmi. Taṁ suṇātha.",
+      "sujato": "“Mendicants, I will teach you the origin and disappearance of the four kinds of mindfulness meditation. Listen …"
+    },
+    {
+      "from": "sn47.42:1.3",
+      "to": "sn47.42:1.5",
+      "en": "\"How does the **body** arise? When there's food, the body arises. When food ends, the body ends.",
+      "pali": "Ko ca, bhikkhave, kāyassa samudayo? Āhārasamudayā kāyassa samudayo; āhāranirodhā kāyassa atthaṅgamo.",
+      "sujato": "What is the origin of the body? The body originates from fuel. When fuel ceases, the body disappears."
+    },
+    {
+      "from": "sn47.42:1.6",
+      "to": "sn47.42:1.7",
+      "en": "\"When there's contact, **feelings** arise. When contact ends, feelings end.",
+      "pali": "Phassasamudayā vedanānaṁ samudayo; phassanirodhā vedanānaṁ atthaṅgamo.",
+      "sujato": "Feelings originate from contact. When contact ceases, feelings disappear."
+    },
+    {
+      "from": "sn47.42:1.8",
+      "to": "sn47.42:1.9",
+      "en": "\"When there's a mind and body, the **mind** arises. When mind and body end, the mind ends.\n\n*(In \"mind and body,\" the original says \"name and form\": the body, and the things that go with awareness, such as feeling and perception. \"The mind\" that arises from them is a different word, citta.)*",
+      "pali": "Nāmarūpasamudayā cittassa samudayo; nāmarūpanirodhā cittassa atthaṅgamo.",
+      "sujato": "The mind originates from name and form. When name and form cease, the mind disappears."
+    },
+    {
+      "from": "sn47.42:1.10",
+      "to": "sn47.42:1.11",
+      "en": "\"When there's attention, the **contents of experience** arise. When attention ends, the contents of experience end.\"",
+      "pali": "Manasikārasamudayā dhammānaṁ samudayo; manasikāranirodhā dhammānaṁ atthaṅgamo”ti.",
+      "sujato": "Principles originate from application of mind. When application of mind disappears, principles disappear.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn47.42:1.12",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "satipaṭṭhāna (1.1): the word can mean the practice of mindfulness or the things mindfulness is set on. The talk goes on to explain the arising of the body, feelings, mind and dhammas themselves, so I took it as the things watched. Sujato has 'four kinds of mindfulness meditation'.",
+      "āhāra (1.4-1.5): translated as 'food'. It can also mean 'fuel' or 'nutriment' more broadly (Sujato has 'fuel'). For the body, ordinary food is the most direct sense.",
+      "nāmarūpa and citta (1.8-1.9): the house wording 'mind and body' for nāmarūpa makes the line sound circular beside 'the mind' for citta. I kept the house wording and added a note. 'Name and form' in the text itself would be the alternative.",
+      "dhammā (1.10-1.11): translated as 'the contents of experience', to match the published mindfulness talk. Sujato has 'principles', and others take it as the teachings or mental qualities being contemplated.",
+      "samudaya (throughout): the Pāli says each thing arises 'from the arising of' its condition. I put this as 'when there's X, Y arises', which is plainer but slightly less literal.",
+      "1.4-1.5: āhāra is translated as \"food\". It can also mean the four kinds of nutriment (food, contact, intention, consciousness), which is why Sujato has \"fuel\". Food fits the body best, but a Pāli reader should confirm.",
+      "1.1: satipaṭṭhāna is taken here as the four things that mindfulness watches, not the practice itself, because the talk goes on to explain how the body, feelings, mind and dhammas arise. Is that the best reading?",
+      "1.4-1.10: āhārasamudayā, phassasamudayā and so on literally mean \"from the arising of food, of contact\". The draft says \"when there's food\", \"when there's contact\". The sense is close, but should the arising of the cause be stated outright?",
+      "1.10-1.11: dhammā is translated as \"contents of experience\", matching the published mindfulness talk. Some read it as \"principles\" or \"teachings\" here. Which is best supported when dhammā are said to arise from attention?"
+    ]
+  }
+}

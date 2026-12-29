@@ -1,0 +1,67 @@
+{
+  "uid": "an6.107",
+  "status": "AI draft, not reviewed",
+  "title": "Wanting, Hatred, and Confusion",
+  "subtitle": "Three things to let go of, and what to practice to let go of each one. Told in plain modern English.",
+  "pali_name": "Rāgasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "anger",
+    "kindness",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:49:59.172Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0724,
+    "output_tokens": 1722
+  },
+  "passages": [
+    {
+      "from": "an6.107:1.1",
+      "to": "an6.107:1.4",
+      "en": "The Buddha said to the monks:\n\n\"There are three things. Which three?\n\n1. Wanting\n2. Hatred\n3. Confusion\n\n\"Those are the three things.",
+      "pali": "“Tayome, bhikkhave, dhammā. Katame tayo? Rāgo, doso, moho. Ime kho, bhikkhave, tayo dhammā.",
+      "sujato": "“Mendicants, there are these three things. What three? Greed, hate, and delusion. These are the three things."
+    },
+    {
+      "from": "an6.107:1.5",
+      "to": "an6.107:1.8",
+      "en": "\"To let go of these three things, there are three things to develop. Which three?\n\n1. To let go of wanting, develop an eye for what's ugly.\n2. To let go of hatred, develop loving-kindness.\n3. To let go of confusion, develop wisdom.\n\n\"Those are the three things to develop, to let go of the other three.\"\n\n*(The original just says \"ugliness.\" In other talks, this means looking at the body as full of unclean things, or at how a dead body decays.)*",
+      "pali": "Imesaṁ kho, bhikkhave, tiṇṇaṁ dhammānaṁ pahānāya tayo dhammā bhāvetabbā. Katame tayo? Rāgassa pahānāya asubhā bhāvetabbā, dosassa pahānāya mettā bhāvetabbā, mohassa pahānāya paññā bhāvetabbā. Imesaṁ kho, bhikkhave, tiṇṇaṁ dhammānaṁ pahānāya ime tayo dhammā bhāvetabbā”ti.",
+      "sujato": "To give up these three things you should develop three things. What three? You should develop the perception of ugliness to give up greed, love to give up hate, and wisdom to give up delusion. These are the three things you should develop to give up those three things.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.107:1.9",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an6.107:1.5",
+        "problem": "Item 1 adds \"in the body\", which the Pāli doesn't say, and swaps \"develop\" for \"learn to see\" although the same verb is used for all three; the note also softens the unclean parts of the body to \"aren't attractive\".",
+        "pali": "Rāgassa pahānāya asubhā bhāvetabbā, dosassa pahānāya mettā bhāvetabbā, mohassa pahānāya paññā bhāvetabbā.",
+        "before": "\"To let go of these three things, there are three things to develop. Which three?\n\n1. To let go of wanting, learn to see what's ugly in the body.\n2. To let go of hatred, develop loving-kindness.\n3. To let go of confusion, develop wisdom.\n\n\"Those are the three things to develop, to let go of the other three.\"\n\n*(The original just says \"ugliness.\" In other talks, this means looking at the parts of the body that aren't attractive, or at how a dead body decays.)*"
+      }
+    ],
+    "open_questions": [
+      "asubhā (1.7): the Pāli says only 'the ugly' or 'ugliness' is to be developed, without naming an object. I took it as the standard meditation on the unattractive side of the body, living or dead, so 'in the body' is supplied from other suttas and flagged in the note. Sujato supplies 'perception of' instead.",
+      "rāga (1.3): rendered 'wanting' to match the published talks. Here it is paired with asubhā, which suggests lust or physical desire in particular, so 'desire' or 'lust' would be a narrower alternative.",
+      "The opening line 'The Buddha said to the monks' is not in the supplied Pāli, which starts directly with the speech. It is added to identify the speaker, as in the published short talks.",
+      "asubhā (1.7) stands alone, with no noun such as saññā (perception) or nimitta (sign). Is \"an eye for what's ugly\" the best plain wording, with the link to the body kept in the note?"
+    ]
+  }
+}

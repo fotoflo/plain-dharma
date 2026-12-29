@@ -1,0 +1,62 @@
+{
+  "uid": "thag1.2",
+  "status": "AI draft, not reviewed",
+  "title": "Like Wind Through a Tree",
+  "subtitle": "A short verse by the senior monk Mahākoṭṭhika on shaking off what's bad. Told in plain modern English.",
+  "pali_name": "Mahākoṭṭhikattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "peace",
+    "speech"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:07:48.403Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0667,
+    "output_tokens": 1662
+  },
+  "passages": [
+    {
+      "from": "thag1.2:1.1",
+      "to": "thag1.2:1.4",
+      "en": "> \"Peaceful and quiet,  \n> he speaks wisely and isn't restless.  \n> He shakes off what's bad in him  \n> the way the wind shakes leaves from a tree.\"",
+      "pali": "“Upasanto uparato, mantabhāṇī anuddhato; Dhunāti pāpake dhamme, dumapattaṁva māluto”ti.",
+      "sujato": "Calm and still, thoughtful in counsel, not restless— he shakes off bad qualities as the gale shakes leaves off a tree."
+    },
+    {
+      "from": "thag1.2:1.5",
+      "to": "thag1.2:1.5",
+      "en": "That's the verse spoken by the senior monk Mahākoṭṭhika.",
+      "pali": "Itthaṁ sudaṁ āyasmā mahākoṭṭhiko thero gāthaṁ abhāsitthāti.",
+      "sujato": "That is how this verse was recited by the senior venerable Mahākoṭṭhita."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.2:1.1",
+        "problem": "The line \"he shakes off bad qualities\" is Sujato's wording word for word, and \"bad qualities\" is a little stiff; the meaning of the verse is otherwise right.",
+        "pali": "Dhunāti pāpake dhamme",
+        "before": "> \"Peaceful and quiet,  \n> wise in what he says, and not restless,  \n> he shakes off bad qualities  \n> the way the wind shakes leaves from a tree.\""
+      }
+    ],
+    "open_questions": [
+      "mantabhāṇī (1.2): taken as speaking with wisdom or careful thought (mantā). It can also be read as speaking in moderation (matta-), or as reciting sacred texts (manta). 'Wise in what he says' follows the first reading.",
+      "uparato (1.1): literally 'stopped' or 'desisted'. It may mean quiet and still, or someone who has given up doing wrong. 'Quiet' follows the first sense.",
+      "The monk's name: the Pāli given here has Mahākoṭṭhika, while Sujato uses the variant Mahākoṭṭhita. The Pāli spelling is kept; the site may want one spelling across all talks.",
+      "uparato (1.1) literally means \"stopped\" or \"having refrained\". It can be read as quiet or still, or as having given up doing wrong. \"Quiet\" is kept here; should the sense of having stopped be brought out?",
+      "mantabhāṇī (1.2) can be read as speaking wisely or as speaking in moderation. \"Speaks wisely\" is used here; is that the preferred reading?",
+      "The Pāli given here has the name as Mahākoṭṭhika, while Sujato has Mahākoṭṭhita. The draft follows the Pāli; the site should choose one spelling and use it in every talk where he appears."
+    ]
+  }
+}

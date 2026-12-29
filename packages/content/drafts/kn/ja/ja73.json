@@ -1,0 +1,52 @@
+{
+  "uid": "ja73",
+  "status": "AI draft, not reviewed",
+  "title": "Better to Save a Log",
+  "subtitle": "A short verse from the stories of the Buddha's past lives, comparing a log in the water with a certain kind of man. Told in plain modern English.",
+  "pali_name": "3. Saccaṅkirajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "gratitude",
+    "friendship"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:31:46.857Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0652,
+    "output_tokens": 1713
+  },
+  "passages": [
+    {
+      "from": "ja73:1.1",
+      "to": "ja73:1.4",
+      "en": "> \"It's true, it seems, what some people here have said:  \n> you're better off pulling a log from the water  \n> than a certain kind of man.\"",
+      "pali": "“Saccaṁ kirevamāhaṁsu, narā ekacciyā idha; Kaṭṭhaṁ niplavitaṁ seyyo, na tvevekacciyo naro”ti.",
+      "sujato": "The truth, it seems, was spoken by certain people here— better a floating log than a certain person."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja73:2.1",
+      "pali": "Saccaṅkirajātakaṁ tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "niplavitaṁ (1.3): the word can mean simply 'floating' (Sujato: 'a floating log') or, as the traditional commentary is generally understood, 'pulled out of the water'. I chose the second because it fits the story, in which a man rescued from a flood turns on his rescuer. I worked from memory of the commentary, so please check this against its text. If you prefer the literal sense, use 'a floating log is better / than a certain kind of man'.",
+      "ekacciyo naro (1.4): literally 'a certain man' or 'some man'. The verse doesn't say what is wrong with him. The commentary's story makes him an ungrateful prince who betrays the person who saved him. I left this out of the verse because the Pāli given here doesn't say it.",
+      "The source given is only the verse, which is hard to follow without the prose story. Consider whether to publish it with a short editor's note telling the background.",
+      "ja73:1.3 niplavitaṁ: the draft takes it as a log pulled out of the water, which is how the traditional commentary explains it as I recall (not checked here). Sujato takes it as a floating log. Should the draft's reading stand?",
+      "ja73:1.4 ekacciyo naro is literally just 'a certain person'. The verse doesn't say what is wrong with him; the background story is about an ungrateful prince rescued from a river. Is 'a certain kind of man' acceptable, and should a short italic note give the story? The tags 'gratitude' and 'friendship' also rest on that story, not on the verse's own words."
+    ]
+  }
+}

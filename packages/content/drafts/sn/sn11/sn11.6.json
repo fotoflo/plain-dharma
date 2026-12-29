@@ -1,0 +1,86 @@
+{
+  "uid": "sn11.6",
+  "status": "AI draft, not reviewed",
+  "title": "The Bird Nests",
+  "subtitle": "Losing a war and running for his life, the lord of the gods turns back to spare some baby birds. Told in plain modern English.",
+  "pali_name": "Kulāvakasutta",
+  "category": "Everyday life",
+  "tags": [
+    "compassion",
+    "kindness",
+    "gods",
+    "conflict"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:26:24.652Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1053,
+    "output_tokens": 2747
+  },
+  "passages": [
+    {
+      "from": "sn11.6:1.1",
+      "to": "sn11.6:1.4",
+      "en": "The Buddha was at Sāvatthī, and he said to the monks:\n\n\"Once, long ago, the gods and the asuras went to war.\"\n\n*(The asuras are powerful beings who are the gods' old enemies.)*\n\n\"In that battle the asuras won and the gods lost. The beaten gods fled north, and the asuras came after them.",
+      "pali": "Sāvatthiyaṁ. “Bhūtapubbaṁ, bhikkhave, devāsurasaṅgāmo samupabyūḷho ahosi. Tasmiṁ kho pana, bhikkhave, saṅgāme asurā jiniṁsu, devā parājiniṁsu. Parājitā ca kho, bhikkhave, devā apāyaṁsveva uttarenamukhā, abhiyaṁsveva ne asurā.",
+      "sujato": "At Sāvatthī. “Once upon a time, mendicants, a battle was fought between the gods and the titans. In that battle the titans won and the gods lost. Defeated, the gods fled north with the titans in pursuit."
+    },
+    {
+      "from": "sn11.6:1.5",
+      "to": "sn11.6:2.4",
+      "en": "\"Then Sakka, the lord of the gods, spoke to his chariot driver, Mātali, in verse:\n\n> 'There are nests in the silk-cotton trees, Mātali.  \n> Keep the chariot pole away from them.  \n> Better that we lose our lives to the asuras  \n> than that these birds lose their nests.'",
+      "pali": "Atha kho, bhikkhave, sakko devānamindo mātali saṅgāhakaṁ gāthāya ajjhabhāsi: ‘Kulāvakā mātali simbalismiṁ, Īsāmukhena parivajjayassu; Kāmaṁ cajāma asuresu pāṇaṁ, Māyime dijā vikulāvakā ahesun’ti.",
+      "sujato": "Then Sakka, lord of gods, addressed his chariot handler Mātali in verse: ‘Mātali, don’t ram the bird nests in the Red Silk-Cotton Woods with your draft-pole. I’d rather give up our lives to the titans than deprive these birds of their nests.’"
+    },
+    {
+      "from": "sn11.6:3.1",
+      "to": "sn11.6:3.1",
+      "en": "\"'Yes, sir,' said Mātali, and he turned the chariot around, with its thousand thoroughbred horses.",
+      "pali": "‘Evaṁ, bhaddantavā’ti kho, bhikkhave, mātali saṅgāhako sakkassa devānamindassa paṭissutvā sahassayuttaṁ ājaññarathaṁ paccudāvattesi.",
+      "sujato": "‘Yes, lord,’ replied Mātali. And he turned the chariot back around, with its team of a thousand thoroughbreds."
+    },
+    {
+      "from": "sn11.6:3.2",
+      "to": "sn11.6:3.4",
+      "en": "\"Then the asuras thought, 'Now Sakka's chariot has turned back, with its thousand thoroughbreds. The gods are going to fight us a second time!' They were so frightened that they went straight into their own city.",
+      "pali": "Atha kho, bhikkhave, asurānaṁ etadahosi: ‘paccudāvatto kho dāni sakkassa devānamindassa sahassayutto ājaññaratho. Dutiyampi kho devā asurehi saṅgāmessantī’ti bhītā asurapurameva pāvisiṁsu.",
+      "sujato": "Then the titans thought, ‘Now Sakka’s chariot has turned back. The titans will have to fight the gods a second time!’ Terrified, they retreated right away to the citadel of the titans."
+    },
+    {
+      "from": "sn11.6:3.5",
+      "to": "sn11.6:3.5",
+      "en": "\"And that, monks, is how Sakka won by doing what was right.\"",
+      "pali": "Iti kho, bhikkhave, sakkassa devānamindassa dhammena jayo ahosī”ti.",
+      "sujato": "And that’s how Sakka came to win victory by principle.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn11.6:1.5",
+        "problem": "\"Let's give up our lives to the asuras before we rob these birds\" can be read as a sequence of events (first die, then rob them), which hides the choice Sakka is making: better to lose their own lives than let the birds lose their nests.",
+        "pali": "Kāmaṁ cajāma asuresu pāṇaṁ, Māyime dijā vikulāvakā ahesuṁ",
+        "before": "\"Then Sakka, the lord of the gods, spoke to his chariot driver, Mātali, in verse:\n\n> 'There are nests in the silk-cotton trees, Mātali.  \n> Keep the chariot pole away from them.  \n> Let's give up our lives to the asuras  \n> before we rob these birds of their nests.'"
+      }
+    ],
+    "open_questions": [
+      "sn11.6:2.1: kulāvakā can mean nests or the young birds in them. The translation uses 'nests', matching vikulāvakā ('without nests') in 2.4. The subtitle's 'baby birds' follows the other sense and could be changed to 'birds' nests' for consistency.",
+      "sn11.6:3.4: The Pāli has the gods (devā) as subject, fighting 'with the asuras' (asurehi). The translation follows this and puts it as 'fight us', since the asuras are the ones thinking. Sujato makes the titans the subject, with the same basic meaning.",
+      "sn11.6:3.5: dhammena jayo could be 'victory by principle', 'by righteousness' or 'by the Dhamma'. The translation takes it as Sakka's right conduct in sparing the birds.",
+      "Asura is kept in Pāli with a short note, since 'titans' and 'demons' both bring in outside associations. The house list has no set word for it.",
+      "The subtitle says \"baby birds\", but the Pāli has only kulāvakā (nests) and dijā (birds). Should it be changed to something like \"turns back to spare some birds' nests\"? \"Baby birds\" would fit only if kulāvakā is taken to mean nestlings, as the commentarial tradition may do for this verse.",
+      "The subtitle says \"Losing a war\", but the Pāli describes one lost battle (saṅgāma), which Sakka ends up winning. Would \"Losing a battle\" be more exact?",
+      "Does dhammena jayo in 3.5 mean that Sakka won by doing what was right, as the draft has it, or more broadly that his victory was a just one, won by the Dhamma?"
+    ]
+  }
+}

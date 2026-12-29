@@ -1,0 +1,61 @@
+{
+  "uid": "ja63",
+  "status": "AI draft, not reviewed",
+  "title": "A Warning to a Monk About Women",
+  "subtitle": "A single verse from the stories of the Buddha's past lives, telling a monk to keep to the holy life. Told in plain modern English.",
+  "pali_name": "3. Takkapaṇḍitajātaka",
+  "category": "Monks and nuns",
+  "tags": [
+    "women",
+    "anger",
+    "happiness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:31:20.234Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0766,
+    "output_tokens": 2274
+  },
+  "passages": [
+    {
+      "from": "ja63:1.1",
+      "to": "ja63:1.4",
+      "en": "> \"Women are hot-tempered and ungrateful.  \n> They spread slander and break up friendships.  \n> Live the holy life, monk,  \n> and you won't lose your happiness.\"",
+      "pali": "“Kodhanā akataññū ca, pisuṇā mittabhedikā; Brahmacariyaṁ cara bhikkhu, so sukhaṁ na vihāhasīti.",
+      "sujato": "Hateful ingrates! Slanderous traitors! Live the spiritual life, mendicant, you will not be bereft of happiness."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja63:2.1",
+      "pali": "Takkapaṇḍitajātakaṁ tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja63:1.1",
+        "problem": "\"Women get angry\" softens the Pāli: kodhanā describes a lasting trait (hot-tempered, prone to anger), not something that happens now and then.",
+        "pali": "Kodhanā akataññū ca",
+        "before": "> \"Women get angry, and they're ungrateful.  \n> They spread slander and break up friendships.  \n> Live the holy life, monk,  \n> and you won't lose your happiness.\""
+      }
+    ],
+    "open_questions": [
+      "The verse has no separate word for \"women\". I supplied it because mittabhedikā (\"breakers of friendships\") is a feminine form and the verse belongs to the chapter called \"Women\" (Itthivagga). Sujato leaves the subject unstated. Should the subject stay explicit?",
+      "The Pāli title, Takkapaṇḍita, is ambiguous. Takka can mean \"reasoning\", which gives Sujato's \"The Philosopher\", or \"buttermilk\", which gives \"the buttermilk wise man\". The verse doesn't settle it, so I used a title based on what the verse says.",
+      "The segments contain only the verse, not the prose story, which is in the commentary. They don't say who is speaking, so I haven't named a speaker. Do you want a short note giving the background story?",
+      "Brahmacariya is translated as \"the holy life\", to match the published talks. Here it particularly implies celibacy, which the plain wording doesn't spell out.",
+      "The verse has no word for \"women\". The subject is inferred from the feminine form mittabhedikā and from the traditional prose story that goes with the verse. Should \"Women\" stay in the verse and title without comment, or should a short italic note say that it is supplied?",
+      "The adjectives could be read as singular (\"she is hot-tempered...\", about the woman in the story) or plural (women in general). The draft takes the plural, general reading. Please confirm."
+    ]
+  }
+}

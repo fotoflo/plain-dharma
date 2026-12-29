@@ -1,0 +1,92 @@
+{
+  "uid": "sn11.23",
+  "status": "AI draft, not reviewed",
+  "title": "The Secret of Sambara's Magic",
+  "subtitle": "A sick enemy asks the king of the gods to heal him, and the king of the gods asks for a magic spell in return. Told in plain modern English.",
+  "pali_name": "Sambarimāyāsutta",
+  "category": "Life and death",
+  "tags": [
+    "gods",
+    "heaven and hell",
+    "karma",
+    "sickness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:29:39.760Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1326,
+    "output_tokens": 3997
+  },
+  "passages": [
+    {
+      "from": "sn11.23:1.1",
+      "to": "sn11.23:1.3",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, and he said to the monks:\n\n\"Once, monks, Vepacitti, the lord of the asuras, was sick. He was in pain and gravely ill.\"\n\n*(The asuras are powerful beings who were often at war with the gods.)*",
+      "pali": "Sāvatthiyaṁ …pe… bhagavā etadavoca: “bhūtapubbaṁ, bhikkhave, vepacitti asurindo ābādhiko ahosi dukkhito bāḷhagilāno.",
+      "sujato": "At Sāvatthī. The Buddha said this: “Once upon a time, mendicants, Vepacitti, lord of titans, was sick, suffering, gravely ill."
+    },
+    {
+      "from": "sn11.23:1.4",
+      "to": "sn11.23:1.9",
+      "en": "\"Sakka, the lord of the gods, went to see him and ask how he was. Vepacitti saw Sakka coming in the distance, and said to him, 'Heal me, lord of the gods!'\n\n\"'Teach me Sambara's magic, Vepacitti,' said Sakka.\n\n\"'I won't teach it to you, friend, until I've asked the asuras.'",
+      "pali": "Atha kho, bhikkhave, sakko devānamindo yena vepacitti asurindo tenupasaṅkami gilānapucchako. Addasā kho, bhikkhave, vepacitti asurindo sakkaṁ devānamindaṁ dūratova āgacchantaṁ. Disvāna sakkaṁ devānamindaṁ etadavoca: ‘tikiccha maṁ, devānamindā’ti. ‘Vācehi maṁ, vepacitti, sambarimāyan’ti. ‘Na tāvāhaṁ vācemi, yāvāhaṁ, mārisa, asure paṭipucchāmī’ti.",
+      "sujato": "So Sakka went to see him to ask after his illness. Vepacitti saw Sakka coming off in the distance, and said to him, ‘Heal me, lord of gods!’ ‘Teach me, Vepacitti, the Sambari sorcery.’ ‘I can’t do that, good fellow, until I have consulted with the titans.’"
+    },
+    {
+      "from": "sn11.23:1.10",
+      "to": "sn11.23:1.12",
+      "en": "\"So Vepacitti asked the asuras, 'Friends, may I teach Sambara's magic to Sakka, the lord of the gods?'\n\n\"'No, friend! Don't teach Sambara's magic to Sakka!'",
+      "pali": "Atha kho, bhikkhave, vepacitti asurindo asure paṭipucchi: ‘vācemahaṁ, mārisā, sakkaṁ devānamindaṁ sambarimāyan’ti? ‘Mā kho tvaṁ, mārisa, vācesi sakkaṁ devānamindaṁ sambarimāyan’ti.",
+      "sujato": "Then Vepacitti, lord of titans, asked the titans, ‘Good fellows, may I teach the Sambari sorcery to Sakka, lord of gods?’ ‘Do not, good fellow, teach the Sambari sorcery to Sakka!’"
+    },
+    {
+      "from": "sn11.23:1.13",
+      "to": "sn11.23:2.4",
+      "en": "\"Then Vepacitti spoke to Sakka in verse:\n\n> 'Maghavā, Sakka,  \n> king of the gods, husband of Sujā:  \n> one who works magic goes to a terrible hell,  \n> like Sambara, for a hundred years.'\"\n\n*(Maghavā is another name for Sakka. Sambara was a lord of the asuras, and the magic is named after him.)*",
+      "pali": "Atha kho, bhikkhave, vepacitti asurindo sakkaṁ devānamindaṁ gāthāya ajjhabhāsi: ‘Māyāvī maghavā sakka, devarāja sujampati; Upeti nirayaṁ ghoraṁ, sambarova sataṁ saman’”ti.",
+      "sujato": "So Vepacitti addressed Sakka in verse: ‘O Maghavā, O Sakka, king of gods, Sujā’s husband: a sorceror like Sambara falls into the terrible hell for a full century.’”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn11.23:1.4",
+        "problem": "The closing double quote ends the Buddha's speech although he is still telling the story, and the line asking for the magic doesn't say who is speaking.",
+        "pali": "‘Vācehi maṁ, vepacitti, sambarimāyan’ti. ‘Na tāvāhaṁ vācemi, yāvāhaṁ, mārisa, asure paṭipucchāmī’ti.",
+        "before": "\"Sakka, the lord of the gods, went to see him and ask how he was. Vepacitti saw Sakka coming in the distance, and said to him, 'Heal me, lord of the gods!'\n\n\"'Teach me Sambara's magic, Vepacitti.'\n\n\"'I won't teach it to you, friend, until I've asked the asuras.'"
+      },
+      {
+        "from": "sn11.23:1.10",
+        "problem": "The closing double quote ends the Buddha's speech although it runs on into the verse.",
+        "pali": "‘Mā kho tvaṁ, mārisa, vācesi sakkaṁ devānamindaṁ sambarimāyan’ti. Atha kho, bhikkhave, vepacitti asurindo",
+        "before": "\"So Vepacitti asked the asuras, 'Friends, may I teach Sambara's magic to Sakka, the lord of the gods?'\n\n\"'No, friend! Don't teach Sambara's magic to Sakka!'"
+      },
+      {
+        "from": "sn11.23:1.13",
+        "problem": "The note states as fact that Sambara was an \"earlier\" lord of the asuras, which the Pāli does not say and which is uncertain.",
+        "pali": "sambarova sataṁ saman",
+        "before": "\"Then Vepacitti spoke to Sakka in verse:\n\n> 'Maghavā, Sakka,  \n> king of the gods, husband of Sujā:  \n> one who works magic goes to a terrible hell,  \n> like Sambara, for a hundred years.'\"\n\n*(Maghavā is another name for Sakka. Sambara was an earlier lord of the asuras, and the magic is named after him.)*"
+      }
+    ],
+    "open_questions": [
+      "2.1-2.4: The grammar of the verse is loose. I read māyāvī ('one who works magic') as the subject of upeti ('goes to'), with Maghavā, Sakka, devarāja and Sujampati as forms of address, as Sujato does. Māyāvī could also be read with the names, making Sakka himself the magician.",
+      "2.4: 'Sataṁ samaṁ' is taken as 'for a hundred years', describing the time in hell. It could apply to Sambara's stay, to any magician's, or to both. The English leaves this open.",
+      "1.8: 'Sambarimāyā' is translated 'Sambara's magic', linking it to the Sambara named in the verse. The note calling him an earlier lord of the asuras rests on wider tradition, not on this text. Please check it, since some sources treat Sambara as another name for Vepacitti.",
+      "1.3: 'Asura' is kept in Pāli with a short note, where Sujato has 'titan'. Please check this against the house choice for other talks.",
+      "1.1: The Pāli abbreviates the setting to 'At Sāvatthī …pe…'. Jeta's Grove and the monks as audience are filled in from the standard opening.",
+      "Is Sambara a different asura lord from Vepacitti? The verse reads most naturally that way, but the commentary on SN 11.10 seems to treat them as the same figure. The corrected note leaves this open.",
+      "In the verse, māyāvī is taken as the subject (\"one who works magic goes to hell\"), with Maghavā, Sakka and the other names as forms of address. The words could also be read as calling Sakka himself the magician. Is the general reading right?",
+      "The title \"The Secret of Sambara's Magic\" promises a secret that the talk never reveals, and the subtitle's \"magic spell\" is narrower than māyā (magic). Would \"Sakka Asks for Sambara's Magic\" and \"asks to be taught magic in return\" be better?"
+    ]
+  }
+}

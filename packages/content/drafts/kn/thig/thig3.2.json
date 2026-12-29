@@ -1,0 +1,78 @@
+{
+  "uid": "thig3.2",
+  "status": "AI draft, not reviewed",
+  "title": "Uttamā: Seven Days Without Moving",
+  "subtitle": "A nun who couldn't find peace tells how another nun's teaching set her free. Told in plain modern English.",
+  "pali_name": "Uttamātherīgāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "peace",
+    "meditation",
+    "women",
+    "teachers",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:04:22.994Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0911,
+    "output_tokens": 2457
+  },
+  "passages": [
+    {
+      "from": "thig3.2:1.1",
+      "to": "thig3.2:1.4",
+      "en": "> \"Four times, five times,  \n> I walked out of the place where I lived.  \n> I'd found no peace of heart.  \n> I couldn't control my mind.",
+      "pali": "“Catukkhattuṁ pañcakkhattuṁ, vihārā upanikkhamiṁ; Aladdhā cetaso santiṁ, citte avasavattinī.",
+      "sujato": "Four or five times I left my dwelling. I had failed to find peace of heart, or any control over my mind."
+    },
+    {
+      "from": "thig3.2:2.1",
+      "to": "thig3.2:2.4",
+      "en": "> \"I went to a nun,  \n> one I trusted.  \n> She taught me the teaching:  \n> the parts that make up a person, the senses and what they sense, and the elements.\n\n*(The parts are body, feelings, perceptions, impulses, and awareness, often called the Five Aggregates. The elements here are usually counted as eighteen: the six senses, what they sense, and the awareness that comes with each.)*",
+      "pali": "Sā bhikkhuniṁ upagacchiṁ, yā me saddhāyikā ahu; Sā me dhammamadesesi, khandhāyatanadhātuyo.",
+      "sujato": "I approached a nun in whom I had faith. She taught me the Dhamma: the aggregates, sense fields, and elements."
+    },
+    {
+      "from": "thig3.2:3.1",
+      "to": "thig3.2:3.6",
+      "en": "> \"I listened to her teaching,  \n> and I did just as she told me.  \n> For seven days I sat cross-legged, without once changing position,  \n> filled with joy and happiness.  \n> On the eighth day I stretched my feet out.  \n> I had broken the mass of darkness apart.\"",
+      "pali": "Tassā dhammaṁ suṇitvāna, Yathā maṁ anusāsi sā; Sattāhaṁ ekapallaṅkena, Nisīdiṁ pītisukhasamappitā; Aṭṭhamiyā pāde pasāresiṁ, Tamokhandhaṁ padāliyā”ti.",
+      "sujato": "When I had heard her teaching, in accordance with her instructions, I sat cross-legged for seven days without moving, given over to rapture and bliss. On the eighth day I stretched out my feet, having shattered the mass of darkness."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig3.2:4.1",
+      "pali": "… Uttamā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig3.2:3.1",
+        "problem": "\"Great\" is not in the Pāli, which says only \"mass of darkness\", and the last two lines stay very close to Sujato's wording.",
+        "pali": "Aṭṭhamiyā pāde pasāresiṁ, Tamokhandhaṁ padāliyā",
+        "before": "> \"I listened to her teaching,  \n> and I did just as she told me.  \n> For seven days I sat cross-legged, without once changing position,  \n> filled with joy and happiness.  \n> On the eighth day I stretched out my feet.  \n> I had shattered the great mass of darkness.\""
+      }
+    ],
+    "open_questions": [
+      "3.2 \"Yathā maṁ anusāsi sā\" (\"just as she instructed me\") can go with hearing the teaching or with the sitting that follows. I took it with the practice, as Sujato does, and wrote \"I did just as she told me\"; the verb \"did\" is supplied.",
+      "2.4 \"dhātuyo\" (elements) isn't specified in the verse. Next to khandha and āyatana it most naturally means the eighteen elements, and the note says so, but it could also be read as the four or six physical elements.",
+      "1.1 \"Catukkhattuṁ pañcakkhattuṁ\" is literally \"four times, five times\". It may be an idiom for \"again and again\" rather than a count. I kept the numbers.",
+      "3.6 \"padāliyā\" is an absolutive (\"having shattered\"), so the darkness is broken before or as she stretches out her feet. I used \"I had shattered\" to keep that order.",
+      "The title names Uttamā, but the verses never name the speaker or the nun who taught her. The title's \"Seven Days Without Moving\" comes from 3.3, \"ekapallaṅkena\", literally \"in a single cross-legged sitting\".",
+      "The title's \"Seven Days Without Moving\" echoes Sujato's \"for seven days without moving\". The Pāli (sattāhaṁ ekapallaṅkena) says seven days in a single cross-legged sitting. Would \"Uttamā: Seven Days in One Sitting\" be better?",
+      "The verse does not say which elements are meant by dhātuyo. The note gives the usual eighteen, but the word can also mean the four or six physical elements. Is \"usually counted as eighteen\" the right level of certainty?"
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "uid": "an5.42",
+  "status": "AI draft, not reviewed",
+  "title": "Like Rain on the Crops",
+  "subtitle": "When a good person is born into a family, many people are better off. Told in plain modern English.",
+  "pali_name": "Sappurisasutta",
+  "category": "Everyday life",
+  "tags": [
+    "family",
+    "generosity",
+    "kindness",
+    "money"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:27:38.154Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1222,
+    "output_tokens": 3307
+  },
+  "passages": [
+    {
+      "from": "an5.42:1.1",
+      "to": "an5.42:1.6",
+      "en": "The Buddha said to the monks:\n\n\"When a good person is born into a family, it's for the good, the welfare, and the happiness of many people. It's for the good, the welfare, and the happiness of:\n\n1. their mother and father\n2. their wife and children\n3. their slaves, workers, and servants\n4. their friends and companions\n5. holy men and brahmins",
+      "pali": "“Sappuriso, bhikkhave, kule jāyamāno bahuno janassa atthāya hitāya sukhāya hoti; mātāpitūnaṁ atthāya hitāya sukhāya hoti; puttadārassa atthāya hitāya sukhāya hoti; dāsakammakaraporisassa atthāya hitāya sukhāya hoti; mittāmaccānaṁ atthāya hitāya sukhāya hoti; samaṇabrāhmaṇānaṁ atthāya hitāya sukhāya hoti.",
+      "sujato": "“Mendicants, a true person is born in a family for the benefit, welfare, and happiness of the people. For the benefit, welfare, and happiness of mother and father; children and partners; bondservants, workers, and staff; friends and colleagues; and ascetics and brahmins."
+    },
+    {
+      "from": "an5.42:2.1",
+      "to": "an5.42:2.7",
+      "en": "\"It's like a great rain cloud that brings all the crops to ripeness, for the good, the welfare, and the happiness of many people. In the same way, when a good person is born into a family, it's for the good, the welfare, and the happiness of many people: their mother and father, their wife and children, their slaves, workers, and servants, their friends and companions, and holy men and brahmins.",
+      "pali": "Seyyathāpi, bhikkhave, mahāmegho sabbasassāni sampādento bahuno janassa atthāya hitāya sukhāya hoti; evamevaṁ kho, bhikkhave, sappuriso kule jāyamāno bahuno janassa atthāya hitāya sukhāya hoti; mātāpitūnaṁ atthāya hitāya sukhāya hoti; puttadārassa atthāya hitāya sukhāya hoti; dāsakammakaraporisassa atthāya hitāya sukhāya hoti; mittāmaccānaṁ atthāya hitāya sukhāya hoti; samaṇabrāhmaṇānaṁ atthāya hitāya sukhāya hotīti.",
+      "sujato": "It’s like a great rain cloud, which nourishes all the crops for the benefit, welfare, and happiness of the people. In the same way, a true person is born in a family for the benefit, welfare, and happiness of the people. …"
+    },
+    {
+      "from": "an5.42:3.1",
+      "to": "an5.42:3.4",
+      "en": "> \"Someone who uses their wealth for the good of many  \n> is guarded by the teaching, and the gods protect them.  \n> They've learned much, they keep their vows and live decently,  \n> they stand firm in the teaching, and their good name never leaves them.",
+      "pali": "Hito bahunnaṁ paṭipajja bhoge, Taṁ devatā rakkhati dhammaguttaṁ; Bahussutaṁ sīlavatūpapannaṁ, Dhamme ṭhitaṁ na vijahati kitti.",
+      "sujato": "The gods protect one who is guarded by principle, who uses their wealth for the welfare of the many. One who is learned, <j>with precepts and observances intact, and steady in principle, doesn’t lose their reputation."
+    },
+    {
+      "from": "an5.42:4.1",
+      "to": "an5.42:4.6",
+      "en": "> \"Standing firm in the teaching, living decently,  \n> telling the truth, ashamed to do wrong,  \n> they're like a coin of the finest gold.  \n> Who has the right to find fault with them?  \n> Even the gods praise them.  \n> Brahmā praises them too.\"\n\n*(Brahmā is a high god. The finest gold here is \"Jambonada\" gold, named after the Jambu River.)*",
+      "pali": "Dhammaṭṭhaṁ sīlasampannaṁ, saccavādiṁ hirīmanaṁ; Nekkhaṁ jambonadasseva, ko taṁ ninditumarahati; Devāpi naṁ pasaṁsanti, brahmunāpi pasaṁsito”ti.",
+      "sujato": "Firm in principle, accomplished in ethical conduct, truthful, conscientious; like a pendant of Black Plum River gold, who is worthy to criticize them? Even the gods praise them, and by the Divinity, too, they’re praised.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.42:4.7",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.42:2.1",
+        "problem": "The passage closes the quotation, but the Buddha is still speaking and his words run on through the verses, so the closing quote mark should only come at the very end.",
+        "pali": "samaṇabrāhmaṇānaṁ atthāya hitāya sukhāya hotīti. … brahmunāpi pasaṁsito”ti.",
+        "before": "\"It's like a great rain cloud that brings all the crops to ripeness, for the good, the welfare, and the happiness of many people. In the same way, when a good person is born into a family, it's for the good, the welfare, and the happiness of many people: their mother and father, their wife and children, their slaves, workers, and servants, their friends and companions, and holy men and brahmins.\""
+      },
+      {
+        "from": "an5.42:4.1",
+        "problem": "\"Who could find fault with them?\" asks whether anyone is able to, but arahati asks who is fit or has the right to.",
+        "pali": "ko taṁ ninditumarahati",
+        "before": "> \"Standing firm in the teaching, living decently,  \n> telling the truth, ashamed to do wrong,  \n> they're like a coin of the finest gold.  \n> Who could find fault with them?  \n> Even the gods praise them.  \n> Brahmā praises them too.\"\n\n*(Brahmā is a high god. The finest gold here is \"Jambonada\" gold, named after the Jambu River.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli gives no setting or speaker. 'The Buddha said to the monks' is added from the address 'bhikkhave', following the published talks.",
+      "3.1: 'Hito bahunnaṁ paṭipajja bhoge' is compressed and its grammar is difficult. I read it as someone who, having come into or managed wealth, uses it for the good of many, which agrees with Sujato.",
+      "3.2, 3.4 and 4.1: 'dhamma' could mean the Buddha's teaching, or what is right more generally (Sujato: 'principle'). I used the house word 'the teaching'; 'what is right' is also possible.",
+      "3.3: 'sīlavatūpapannaṁ' can be read as having both good conduct (sīla) and vows or observances (vata). I kept both.",
+      "4.3: 'nekkha' can be a gold coin, a weight of gold, or a gold ornament (Sujato: 'pendant'). I chose 'coin'.",
+      "1.3: 'puttadāra' is literally 'children and wife', so I kept 'wife' where Sujato has 'partners'.",
+      "1.4: 'dāsa' is translated as 'slaves', where Sujato has 'bondservants'.",
+      "3.1 \"Hito bahunnaṁ paṭipajja bhoge\": the syntax is compressed. The draft takes it as using wealth for the good of many; it could also mean that someone who has come into wealth is a benefit to many. Is the draft's reading right?",
+      "3.2, 3.4 and 4.1: does dhamma in dhammagutta, dhamme ṭhita and dhammaṭṭha mean the Buddha's teaching, as in the draft, or more broadly what is right?",
+      "4.3 \"nekkha\": this can be a gold coin or a gold ornament. The draft chooses \"coin\". Is that the better reading here?"
+    ]
+  }
+}

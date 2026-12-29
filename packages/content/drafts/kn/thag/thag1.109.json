@@ -1,0 +1,61 @@
+{
+  "uid": "thag1.109",
+  "status": "AI draft, not reviewed",
+  "title": "Like a Young Deer in the Woods",
+  "subtitle": "A short poem by the monk Saṅgharakkhita about a monk who goes off alone but ignores what he was taught. Told in plain modern English.",
+  "pali_name": "Saṅgharakkhitattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "solitude",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:13:05.102Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0834,
+    "output_tokens": 2561
+  },
+  "passages": [
+    {
+      "from": "thag1.109:1.1",
+      "to": "thag1.109:1.4",
+      "en": "> \"He's gone off to be alone, but it seems he isn't thinking over  \n> what he was taught by the one who cares about our highest good.  \n> Look how he lives, with his senses running loose,  \n> like some young doe in the forest.\"",
+      "pali": "“Na nūnāyaṁ paramahitānukampino, Rahogato anuvigaṇeti sāsanaṁ; Tathāhayaṁ viharati pākatindriyo, Migī yathā taruṇajātikā vane”ti.",
+      "sujato": "Even on retreat he doesn’t heed the counsel of the one with supreme compassion for his welfare. He lives with unrestrained faculties, like a young deer in the woods."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.109:1.5",
+      "pali": "… Saṅgharakkhito thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.109:1.1",
+        "problem": "\"Surely he isn't thinking over\" can be read as disbelief or hope, when nūna marks an inference drawn from how the monk behaves; the last line also nearly repeats Sujato's \"like a young deer in the woods\".",
+        "pali": "Na nūnāyaṁ ... anuvigaṇeti sāsanaṁ; Tathāhayaṁ viharati pākatindriyo, Migī yathā taruṇajātikā vane",
+        "before": "> \"He's gone off to be alone, but surely he isn't thinking over  \n> what he was taught by the one who cares about our highest good.  \n> Look how he lives, with his senses running loose,  \n> like a young doe in the woods.\""
+      }
+    ],
+    "open_questions": [
+      "Line 4, taruṇajātikā: taken as 'young', describing the doe (migī is feminine). From memory, and not checked here, the commentary's background story involves a doe with a newborn fawn, which could point to 'a doe with young' instead.",
+      "Line 2, anuvigaṇeti: a rare verb, translated as 'think over'. Sujato has 'heed'. The Pāli could support either 'reflect on' or 'pay regard to'.",
+      "Line 1, paramahitānukampino: read as 'the one who cares about the highest good' of others, meaning the Buddha, though the verse doesn't name him. 'Our' is supplied for natural English. Sujato has 'his welfare'.",
+      "The verse says only 'this one' (ayaṁ) and doesn't say who is meant. The subtitle takes him to be a monk, based on the setting of the collection and the mention of going into seclusion.",
+      "The title, \"Like a Young Deer in the Woods\", is word for word Sujato's last line. Consider changing it, for example to \"Alone, but Not Practicing\" or \"A Young Doe in the Forest\".",
+      "taruṇajātikā most simply means \"young\", describing the doe. As I recall, the commentary's background story involves a doe with a newborn fawn, which could suggest \"a doe with young\". Someone who reads Pāli should check the commentary and confirm that \"young doe\" is the better reading.",
+      "paramahitānukampino does not say whose highest good is meant. The draft has \"our\" and Sujato has \"his\". Is \"our\" acceptable, or should it be left open?"
+    ]
+  }
+}

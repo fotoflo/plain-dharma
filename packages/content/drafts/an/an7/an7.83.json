@@ -1,0 +1,89 @@
+{
+  "uid": "an7.83",
+  "status": "AI draft, not reviewed",
+  "title": "How to Tell What the Buddha Taught",
+  "subtitle": "A monk named Upāli asks for a short teaching, and the Buddha gives him a test for what is and isn't his teaching. Told in plain modern English.",
+  "pali_name": "Satthusāsanasutta",
+  "category": "Questions and debates",
+  "tags": [
+    "belief",
+    "teachers",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:57:02.526Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1011,
+    "output_tokens": 2710
+  },
+  "passages": [
+    {
+      "from": "an7.83:1.1",
+      "to": "an7.83:1.1",
+      "en": "A monk named Upāli went to see the Buddha. He bowed, sat down respectfully to one side, and said:",
+      "pali": "Atha kho āyasmā upāli yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho āyasmā upāli bhagavantaṁ etadavoca:",
+      "sujato": "Then Venerable Upāli went up to the Buddha, bowed, sat down to one side, and said to him:"
+    },
+    {
+      "from": "an7.83:2.1",
+      "to": "an7.83:2.1",
+      "en": "\"Sir, please give me a short teaching. Once I've heard it, I'll live alone, away from others, and practice with care, energy, and determination.\"",
+      "pali": "“Sādhu me, bhante, bhagavā saṅkhittena dhammaṁ desetu, yamahaṁ bhagavato dhammaṁ sutvā eko vūpakaṭṭho appamatto ātāpī pahitatto vihareyyan”ti.",
+      "sujato": "“Sir, may the Buddha please teach me Dhamma in brief. When I’ve heard it, I’ll live alone, withdrawn, diligent, keen, and resolute.”"
+    },
+    {
+      "from": "an7.83:2.2",
+      "to": "an7.83:2.5",
+      "en": "\"Upāli, when you know of any things, 'These don't lead completely to disenchantment, to wanting fading away, to ending, to peace, to direct knowledge, to awakening, and to nirvana,' then remember this for certain: 'This is not the teaching. This is not the training. This is not what the Teacher taught.'",
+      "pali": "“Ye kho tvaṁ, upāli, dhamme jāneyyāsi: ‘ime dhammā na ekantanibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṁvattantī’ti; ekaṁsena, upāli, dhāreyyāsi: ‘neso dhammo neso vinayo netaṁ satthusāsanan’ti.",
+      "sujato": "“Upāli, you might know that certain things don’t lead solely to disillusionment, dispassion, cessation, peace, insight, awakening, and extinguishment. Categorically, you should remember these things as not the teaching, not the training, and not the Teacher’s instructions."
+    },
+    {
+      "from": "an7.83:2.6",
+      "to": "an7.83:2.9",
+      "en": "\"But when you know of any things, 'These do lead completely to disenchantment, to wanting fading away, to ending, to peace, to direct knowledge, to awakening, and to nirvana,' then remember this for certain: 'This is the teaching. This is the training. This is what the Teacher taught.'\"\n\n*(\"The Teacher\" is the Buddha himself.)*",
+      "pali": "Ye ca kho tvaṁ, upāli, dhamme jāneyyāsi: ‘ime dhammā ekantanibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṁvattantī’ti; ekaṁsena, upāli, dhāreyyāsi: ‘eso dhammo eso vinayo etaṁ satthusāsanan’”ti.",
+      "sujato": "You might know that certain things do lead solely to disillusionment, dispassion, cessation, peace, insight, awakening, and extinguishment. Categorically, you should remember these things as the teaching, the training, and the Teacher’s instructions.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.83:2.10",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an7.83:2.2",
+        "problem": "\"In the world\" is added, \"there may be things you know about like this\" is stiff and turns a general rule into a mere possibility, and \"You can be certain\" loses the instruction to remember.",
+        "pali": "Ye kho tvaṁ, upāli, dhamme jāneyyāsi: ‘ime dhammā na ekantanibbidāya …’; ekaṁsena, upāli, dhāreyyāsi",
+        "before": "\"Upāli, there may be things you know about like this: 'These things don't lead completely to losing interest in the world, to wanting fading away, to ending, to peace, to direct knowledge, to awakening, and to nirvana.' You can be certain about those things: 'This is not the teaching. This is not the training. This is not what the Teacher taught.'"
+      },
+      {
+        "from": "an7.83:2.6",
+        "problem": "It has the same faults as the passage before it: \"in the world\" is added, the general rule becomes a mere possibility in stiff wording, and the instruction to remember is lost.",
+        "pali": "Ye ca kho tvaṁ, upāli, dhamme jāneyyāsi: ‘ime dhammā ekantanibbidāya …’; ekaṁsena, upāli, dhāreyyāsi",
+        "before": "\"And there may be things you know about like this: 'These things do lead completely to losing interest in the world, to wanting fading away, to ending, to peace, to direct knowledge, to awakening, and to nirvana.' You can be certain about those things: 'This is the teaching. This is the training. This is what the Teacher taught.'\"\n\n*(\"The Teacher\" is the Buddha himself.)*"
+      }
+    ],
+    "open_questions": [
+      "ekantanibbidāya: 'ekanta' (completely, solely) is compounded with nibbidā only, but it is taken here, as Sujato does, as applying to the whole list. It could be read more narrowly as 'complete disillusionment'.",
+      "nibbidā is given as 'losing interest in the world'. The Pāli has no object, so 'in the world' is supplied for clarity. Other options are 'disillusionment' or 'turning away'.",
+      "virāga is given as 'wanting fading away'. It can mean both dispassion and fading away, and the Pāli does not name what fades. nirodha is left as a bare 'ending' because the Pāli does not say what ends.",
+      "vinaya is given as 'the training'. It can also mean the monks' code of rules, and this sutta sits in the Vinayavagga, but here the pair dhamma and vinaya seems to mean the Buddha's teaching and training as a whole.",
+      "The Pāli does not say which Upāli this is. He is probably the monk known as the expert on the monastic rules, but the text does not confirm it, so the translation only calls him a monk.",
+      "Nibbidā is given as \"disenchantment\", with no object because the Pāli names none. Is there a plainer house word that adds nothing?",
+      "Does ekanta in ekantanibbidāya apply only to nibbidā (\"complete disenchantment\") or to the whole list (\"lead completely to\")? The draft and the corrections apply it to the whole list."
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "uid": "sn17.6",
+  "status": "AI draft, not reviewed",
+  "title": "Struck by Lightning",
+  "subtitle": "A short, harsh warning about what gifts, honor, and fame can do to someone still in training. Told in plain modern English.",
+  "pali_name": "Asanisutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "desire",
+    "pride",
+    "greed"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:41:42.323Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1051,
+    "output_tokens": 3396
+  },
+  "passages": [
+    {
+      "from": "sn17.6:1.1",
+      "to": "sn17.6:1.2",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Gifts, honor, and fame are brutal, monks. They're bitter and harsh, and they get in the way of reaching the highest safety, which is freedom from everything that ties us down.",
+      "pali": "Sāvatthiyaṁ viharati. “Dāruṇo, bhikkhave, lābhasakkārasiloko …pe… adhigamāya.",
+      "sujato": "At Sāvatthī. “Possessions, honor, and popularity are grim …"
+    },
+    {
+      "from": "sn17.6:1.3",
+      "to": "sn17.6:1.3",
+      "en": "\"Who should be struck by a bolt of lightning, monks? Let gifts, honor, and fame come to someone who's still in training and hasn't reached the goal yet.",
+      "pali": "Kaṁ, bhikkhave, asanivicakkaṁ āgacchatu, sekhaṁ appattamānasaṁ lābhasakkārasiloko anupāpuṇātu.",
+      "sujato": "Let forked lightning fall on whom? Let possessions, honor, and popularity come to a trainee who has not achieved their heart’s desire."
+    },
+    {
+      "from": "sn17.6:2.1",
+      "to": "sn17.6:2.2",
+      "en": "\"'A bolt of lightning' is a name for gifts, honor, and fame. That's how brutal they are, how bitter and harsh, and how much they get in the way of reaching the highest safety.\n\n\"So train yourselves like this: 'When gifts, honor, and fame come to us, we'll let them go. We won't let them take over our minds.' That's how you should train.\"",
+      "pali": "Asanivicakkanti kho, bhikkhave, lābhasakkārasilokassetaṁ adhivacanaṁ. Evaṁ dāruṇo kho, bhikkhave, lābhasakkārasiloko …pe…",
+      "sujato": "‘Forked lightning’ is a term for possessions, honor, and popularity. So grim are possessions, honor, and popularity. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn17.6:2.3",
+      "pali": "evañhi vo, bhikkhave, sikkhitabban”ti."
+    },
+    {
+      "id": "sn17.6:2.4",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.3: The Pāli has two imperatives side by side (āgacchatu, 'let it come', and anupāpuṇātu, 'let them reach'), which can sound like a wish for harm. I kept the imperatives. The line can also be read as one question and answer: 'Who gets struck by lightning? A trainee whom gifts, honor, and fame reach.' Should a note say that this is a warning, not a curse?",
+      "1.3: Asanivicakka is a rare compound. Asani is a thunderbolt or lightning, but the sense of vicakka is uncertain. Sujato has 'forked lightning'; I used the plainer 'a bolt of lightning'.",
+      "1.3: Appattamānasa is literally 'whose mind's aim is not reached'. I took it as not yet having reached the goal of the training, full awakening. Sujato has 'heart's desire'.",
+      "1.2 and 2.2: The Pāli abbreviates here (…pe…). I filled in the standard opening and closing from the first talk in this chapter, SN 17.1, from memory. Please check the wording against that text.",
+      "1.2: Yogakkhema is literally 'safety from the yokes'. I spelled it out as 'safety, which is freedom from everything that ties us down'.",
+      "sn17.6:1.3: the two imperatives (āgacchatu, anupāpuṇātu) can sound as if the Buddha wishes this on the trainee. The draft keeps the literal form, 'Let gifts, honor, and fame come to...'. Should it stay, or be worded so that it is clearly a warning, such as 'Who gets struck by lightning? Someone still in training who meets with gifts, honor, and fame'?",
+      "sn17.6:1.2: the Pāli here is abbreviated, and the full formula has anuttarassa yogakkhemassa. The draft gives this as 'the highest safety, which is freedom from everything that ties us down'. Is the second half acceptable as a rendering of yoga (yoke, bond), or is it too much of an explanation?",
+      "sn17.6:2.2: the closing training passage is filled in from the standard ending of this chapter (uppannaṁ lābhasakkārasilokaṁ pajahissāma, na ca no uppanno lābhasakkārasiloko cittaṁ pariyādāya ṭhassati), because the source text only has …pe…. Please confirm that the abbreviation stands for that full ending."
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "uid": "sn13.9",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Pebbles and the Himalayas",
+  "subtitle": "The Buddha uses a mountain range and seven tiny stones to show how much suffering is already over for someone who has seen the truth. Told in plain modern English.",
+  "pali_name": "Pabbatasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "freedom",
+    "wisdom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:47:09.698Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0953,
+    "output_tokens": 2594
+  },
+  "passages": [
+    {
+      "from": "sn13.9:1.1",
+      "to": "sn13.9:1.4",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, imagine someone put seven pebbles, each the size of a mustard seed, down beside the Himalayas, the king of mountains. What do you think? Which is more: the seven tiny pebbles, or the Himalayas, the king of mountains?\"",
+      "pali": "Sāvatthiyaṁ viharati. “Seyyathāpi, bhikkhave, puriso himavato pabbatarājassa satta sāsapamattiyo pāsāṇasakkharā upanikkhipeyya. Taṁ kiṁ maññatha, bhikkhave, katamaṁ nu kho bahutaraṁ, yā vā satta sāsapamattiyo pāsāṇasakkharā upanikkhittā yo vā himavā pabbatarājā”ti?",
+      "sujato": "At Sāvatthī. “Mendicants, suppose a person was to place seven pebbles the size of mustard seeds on the Himalayas, the king of mountains. What do you think, mendicants? Which is more: the seven pebbles the size of mustard seeds, or the Himalayas, the king of mountains?”"
+    },
+    {
+      "from": "sn13.9:2.1",
+      "to": "sn13.9:2.3",
+      "en": "\"The Himalayas are far more, sir. Seven pebbles the size of mustard seeds are hardly anything. Next to the Himalayas, the king of mountains, they don't come to a hundredth part, or a thousandth, or even a hundred-thousandth.\"",
+      "pali": "“Etadeva, bhante, bahutaraṁ yadidaṁ himavā pabbatarājā; appamattikā satta sāsapamattiyo pāsāṇasakkharā upanikkhittā. Neva satimaṁ kalaṁ upenti na sahassimaṁ kalaṁ upenti na satasahassimaṁ kalaṁ upenti himavantaṁ pabbatarājānaṁ upanidhāya satta sāsapamattiyo pāsāṇasakkharā upanikkhittā”ti.",
+      "sujato": "“Sir, the Himalayas, the king of mountains, is certainly more. The seven pebbles the size of mustard seeds are tiny. Compared to the Himalayas, it’s not nearly a hundredth, a thousandth, or a hundred thousandth part.”"
+    },
+    {
+      "from": "sn13.9:2.4",
+      "to": "sn13.9:2.4",
+      "en": "\"It's the same, monks, for a noble disciple, someone who sees clearly and has understood the truth. The suffering that's finished and used up is far more. What's left is hardly anything. Next to the mass of suffering that's already finished, it doesn't come to a hundredth part, or a thousandth, or even a hundred-thousandth: at most, seven more lives.\n\n\"That's how much good it does, monks, to understand the teaching. That's how much good it does to gain the eye that sees it.\"",
+      "pali": "“Evameva kho …pe…",
+      "sujato": "“In the same way, for a noble disciple, the suffering that’s over and done with is more …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn13.9:2.5",
+      "pali": "dhammacakkhupaṭilābho”ti."
+    },
+    {
+      "id": "sn13.9:2.6",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "2.4: The Pāli here is only \"Evameva kho …pe…\". The rest is filled in from the full wording of the first talk in this chapter (SN 13.1), including \"at most, seven more lives\" (sattakkhattuparamatā) and the closing lines on understanding the teaching (dhammābhisamaya) and gaining the eye that sees it (dhammacakkhupaṭilābha). That wording was supplied from memory, so please check it against SN 13.1.",
+      "1.2: \"upanikkhipeyya\" with \"himavato pabbatarājassa\" can mean putting the pebbles down beside the Himalayas or on them. Sujato has \"on\". I chose \"beside\" because the prefix upa- suggests nearness and the point is to compare the two.",
+      "At 2.4 the Pāli given here is only \"Evameva kho …pe…\". The draft fills it in with the full closing formula from the first talk in this chapter (SN 13.1: diṭṭhisampannassa puggalassa abhisametāvino … sattakkhattuṁparamatā … dhammābhisamayo … dhammacakkhupaṭilābho), recalled here from memory and not included in the segments supplied. Please confirm the wording against SN 13.1.",
+      "\"Noble disciple\" (ariyasāvaka) is explained in the draft as \"someone who sees clearly and has understood the truth\", which stands for diṭṭhisampanna and abhisametāvī. Should \"noble disciple\" stay, or be replaced with something plainer across all the talks in this chapter?"
+    ]
+  }
+}

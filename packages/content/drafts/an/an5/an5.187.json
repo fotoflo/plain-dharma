@@ -1,0 +1,61 @@
+{
+  "uid": "an5.187",
+  "status": "AI draft, not reviewed",
+  "title": "Five Reasons to Sleep Wherever You're Put",
+  "subtitle": "Five kinds of monks who take whatever sleeping place they're given, and which one is best. Told in plain modern English.",
+  "pali_name": "Yathāsanthatikasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "simple living",
+    "solitude"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:37:12.624Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.106,
+    "output_tokens": 3705
+  },
+  "passages": [
+    {
+      "from": "an5.187:1.1",
+      "to": "an5.187:1.1",
+      "en": "The Buddha said to the monks:\n\n\"There are five kinds of monks who sleep in whatever place they're given. Which five?\n\n1. \"One does it because he's foolish and confused.\n2. \"One does it because he has bad desires and is ruled by what he wants.\n3. \"One does it because he's mad and his mind is disturbed.\n4. \"One does it because he thinks, 'The Buddhas and their followers praise this.'\n5. \"One does it for the sake of having few wants, being content, wearing away his faults, living apart, and making do with just this.\n\n\"Those are the five kinds of monks who sleep in whatever place they're given. Of these five, the one who does it for the sake of having few wants, being content, wearing away his faults, living apart, and making do with just this is the top one, the best, the leader, the highest, and the finest.\n\n\"From a cow comes milk, from milk come curds, from curds comes butter, from butter comes ghee, and from ghee comes the cream of the ghee. And the cream of the ghee is said to be the best of them all. In the same way, of these five, the one who does it for the sake of having few wants, being content, wearing away his faults, living apart, and making do with just this is the top one, the best, the leader, the highest, and the finest.\"",
+      "pali": "“Pañcime, bhikkhave, yathāsanthatikā …pe….",
+      "sujato": "“These five sleep wherever they lay their mat. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.187:1.2",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.187:1.1",
+        "problem": "Calling the fifth monk on a numbered list \"the first\" misleads the reader, since aggo here means top in quality; also \"needing only this much\" is unclear, and \"comes curds\" is ungrammatical.",
+        "pali": "…pe… (filled in from AN 5.181: idamatthitaṁyeva nissāya … aggo ca seṭṭho ca mokkho ca uttamo ca pavaro ca; khīramhā dadhi)",
+        "before": "The Buddha said to the monks:\n\n\"There are five kinds of monks who sleep in whatever place they're given. Which five?\n\n1. \"One does it because he's foolish and confused.\n2. \"One does it because he has bad desires and is ruled by what he wants.\n3. \"One does it because he's mad and his mind is disturbed.\n4. \"One does it because he thinks, 'The Buddhas and their followers praise this.'\n5. \"One does it for the sake of having few wants, being content, wearing away his faults, living apart, and needing only this much.\n\n\"Those are the five kinds of monks who sleep in whatever place they're given. Of these five, the one who does it for the sake of having few wants, being content, wearing away his faults, living apart, and needing only this much is the first, the best, the leader, the highest, and the finest.\n\n\"From a cow comes milk, from milk comes curds, from curds comes butter, from butter comes ghee, and from ghee comes the cream of the ghee. And the cream of the ghee is said to be the best of them all. In the same way, of these five, the one who does it for the sake of having few wants, being content, wearing away his faults, living apart, and needing only this much is the first, the best, the leader, the highest, and the finest.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is only one abbreviated line (\"Pañcime, bhikkhave, yathāsanthatikā …pe…\"). The five reasons, the ranking, and the cow's milk simile are filled in from the full pattern in the first talk of this chapter, AN 5.181, on monks who live in the wilderness. That text was not supplied, so I worked from memory of it. Please check the filled-in part against the Pāli of AN 5.181, and decide whether you want the full expansion or a shorter version.",
+      "yathāsanthatika: literally \"as spread out.\" I followed the traditional explanation, a monk who accepts whatever sleeping place he is assigned. Sujato takes it as sleeping wherever one lays one's mat.",
+      "idamatthitā (in the filled-in fifth reason) is a difficult word. I read it as \"needing only this much.\" It can also be taken as doing the practice for the sake of just this goal.",
+      "\"The Buddha said to the monks\" is supplied. The line itself only has the address \"bhikkhave\" (monks).",
+      "The Pāli given here is only the opening line plus …pe…. The rest of the draft is filled in from the pattern of AN 5.181 (the monks who live in the forest), which I checked from memory because it was not supplied. Please compare it with the full text of AN 5.181.",
+      "idamatthitā is a rare term. It is read here as being satisfied with just this much, but some take it as doing the practice for the sake of this very goal. Which reading should the site use across AN 5.181–190?",
+      "yathāsanthatika is read here as accepting whatever sleeping place one is given, as the commentaries explain it. Sujato takes it as sleeping wherever one lays one's mat. Please confirm the choice."
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "uid": "an3.17",
+  "status": "AI draft, not reviewed",
+  "title": "Three Things That Hurt You and Others",
+  "subtitle": "Three things that do harm, and three that don't. Told in plain modern English.",
+  "pali_name": "Attabyābādhasutta",
+  "category": "Everyday life",
+  "tags": [
+    "karma",
+    "speech"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T21:04:17.894Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0739,
+    "output_tokens": 1633
+  },
+  "passages": [
+    {
+      "from": "an3.17:1.1",
+      "to": "an3.17:1.4",
+      "en": "The Buddha said to the monks:\n\n\"There are three things that bring harm to you, to others, and to both. Which three?\n\n1. Doing bad things with your body\n2. Saying bad things\n3. Thinking bad things\n\n\"Those are the three things that bring harm to you, to others, and to both.",
+      "pali": "“Tayome, bhikkhave, dhammā attabyābādhāyapi saṁvattanti, parabyābādhāyapi saṁvattanti, ubhayabyābādhāyapi saṁvattanti. Katame tayo? Kāyaduccaritaṁ, vacīduccaritaṁ, manoduccaritaṁ. Ime kho, bhikkhave, tayo dhammā attabyābādhāyapi saṁvattanti, parabyābādhāyapi saṁvattanti, ubhayabyābādhāyapi saṁvattanti.",
+      "sujato": "“These three things, mendicants, lead to hurting yourself, hurting others, and hurting both. What three? Bad conduct by way of body, speech, and mind. These are three things that lead to hurting yourself, hurting others, and hurting both."
+    },
+    {
+      "from": "an3.17:2.1",
+      "to": "an3.17:2.4",
+      "en": "\"And there are three things that don't bring harm to you, to others, or to both. Which three?\n\n1. Doing good things with your body\n2. Saying good things\n3. Thinking good things\n\n\"Those are the three things that don't bring harm to you, to others, or to both.\"",
+      "pali": "Tayome, bhikkhave, dhammā nevattabyābādhāyapi saṁvattanti, na parabyābādhāyapi saṁvattanti, na ubhayabyābādhāyapi saṁvattanti. Katame tayo? Kāyasucaritaṁ, vacīsucaritaṁ, manosucaritaṁ. Ime kho, bhikkhave, tayo dhammā nevattabyābādhāyapi saṁvattanti, na parabyābādhāyapi saṁvattanti, na ubhayabyābādhāyapi saṁvattantī”ti.",
+      "sujato": "These three things, mendicants, don’t lead to hurting yourself, hurting others, or hurting both. What three? Good conduct by way of body, speech, and mind. These are three things that don’t lead to hurting yourself, hurting others, or hurting both.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.17:2.5",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an3.17:1.1",
+        "problem": "The key sentence, used twice, copies Sujato's wording exactly (\"lead to hurting yourself, hurting others, and hurting both\").",
+        "pali": "attabyābādhāyapi saṁvattanti, parabyābādhāyapi saṁvattanti, ubhayabyābādhāyapi saṁvattanti",
+        "before": "The Buddha said to the monks:\n\n\"There are three things that lead to hurting yourself, hurting others, and hurting both. Which three?\n\n1. Doing bad things with your body\n2. Saying bad things\n3. Thinking bad things\n\n\"Those are the three things that lead to hurting yourself, hurting others, and hurting both."
+      },
+      {
+        "from": "an3.17:2.1",
+        "problem": "The key sentence, used twice, copies Sujato's wording exactly (\"don't lead to hurting yourself, hurting others, or hurting both\"), and it has to match the corrected first half.",
+        "pali": "nevattabyābādhāyapi saṁvattanti, na parabyābādhāyapi saṁvattanti, na ubhayabyābādhāyapi saṁvattanti",
+        "before": "\"And there are three things that don't lead to hurting yourself, hurting others, or hurting both. Which three?\n\n1. Doing good things with your body\n2. Saying good things\n3. Thinking good things\n\n\"Those are the three things that don't lead to hurting yourself, hurting others, or hurting both.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli given here starts directly with the speech and names no speaker. \"The Buddha said to the monks\" was added to match the published talks; the monks are addressed in the text (bhikkhave), and the Buddha is the understood speaker in this collection."
+    ]
+  }
+}

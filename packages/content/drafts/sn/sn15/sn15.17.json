@@ -1,0 +1,68 @@
+{
+  "uid": "sn15.17",
+  "status": "AI draft, not reviewed",
+  "title": "Everyone Has Been Your Sister",
+  "subtitle": "A very short talk on how long we've been going from life to life. Told in plain modern English.",
+  "pali_name": "Bhaginisutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "suffering",
+    "family",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:37:02.688Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0824,
+    "output_tokens": 2477
+  },
+  "passages": [
+    {
+      "from": "sn15.17:1.1",
+      "to": "sn15.17:1.2",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, it's hard to find a living being who hasn't been your sister at some time in this long, long past.\n\n\"Why is that? Because this wandering from life to life has no beginning that anyone can find. No first point can be seen, when living beings, blocked by not understanding and chained by craving, began to wander and travel on.\n\n\"For all that time you've been through suffering, agony, and disaster, and you've kept filling the graveyards.",
+      "pali": "Sāvatthiyaṁ viharati …pe… “na so, bhikkhave, satto sulabharūpo yo nabhaginibhūtapubbo …pe…",
+      "sujato": "At Sāvatthī. “It’s not easy to find a sentient being who in all this long time has not previously been your sister. …"
+    },
+    {
+      "from": "sn15.17:1.3",
+      "to": "sn15.17:1.3",
+      "en": "\"That's enough, monks, to make you weary of everything that's made by causes. It's enough to make you lose your desire for it, and enough to make you free of it.\"",
+      "pali": "alaṁ vimuccitun”ti.",
+      "sujato": "This is quite enough for you to become disillusioned, dispassionate, and freed regarding all conditions.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn15.17:1.4",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn15.17:1.3",
+        "problem": "The draft adds \"let go\" to the last of the three steps, but the Pāli has only \"be freed\", so the list of three reads like four.",
+        "pali": "alaṁ vimuccitun”ti (in full: alameva sabbasaṅkhāresu nibbindituṁ alaṁ virajjituṁ alaṁ vimuccituṁ)",
+        "before": "\"That's enough, monks, to make you weary of everything that's made by causes. It's enough to make you lose your desire for it, and enough to make you let go and be free.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is heavily abbreviated (…pe…). The missing words are filled in from the standard text of this chapter, as in the talk on mothers (SN 15.14) and the opening talk (SN 15.1), recalled from memory rather than supplied with the segments. Please check them against the full Pāli.",
+      "\"Anamatagga\" (in the filled-in part) is debated: it may mean 'without a knowable beginning' or 'without beginning or end'. I followed the line that comes after it, which says no first point can be seen.",
+      "\"Kaṭasī vaḍḍhitā\" (in the filled-in part) literally means 'the cemetery has been increased'. I took it to mean that by dying again and again, you have kept filling the graveyards.",
+      "\"Sabbasaṅkhāresu\" (in the filled-in part) is given as 'everything that's made by causes'. The house word 'impulses' is for saṅkhārā as one of the five khandhas, and the meaning here is wider.",
+      "The Pāli here is heavily abbreviated (…pe…). The draft fills it in from the full wording of the parallel talk on mothers (SN 15.14) and the standard formula of this chapter. Is it right to print that wording in full here?"
+    ]
+  }
+}

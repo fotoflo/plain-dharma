@@ -1,0 +1,68 @@
+{
+  "uid": "thig2.5",
+  "status": "AI draft, not reviewed",
+  "title": "Cittā Climbs the Mountain",
+  "subtitle": "A sick and weak nun walks up a mountain with a stick, and breaks through the dark. Told in plain modern English.",
+  "pali_name": "Cittātherīgāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "sickness",
+    "effort",
+    "freedom",
+    "women"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:03:53.929Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0727,
+    "output_tokens": 1886
+  },
+  "passages": [
+    {
+      "from": "thig2.5:1.1",
+      "to": "thig2.5:1.4",
+      "en": "> \"I'm thin, I'm sick,  \n> and I'm terribly weak,  \n> but still I walk, leaning on my stick,  \n> and I've climbed the mountain.",
+      "pali": "“Kiñcāpi khomhi kisikā, gilānā bāḷhadubbalā; Daṇḍamolubbha gacchāmi, pabbataṁ abhirūhiya.",
+      "sujato": "Even though I’m skinny, sick, and very feeble, I climb the mountain, leaning on a staff."
+    },
+    {
+      "from": "thig2.5:2.1",
+      "to": "thig2.5:2.4",
+      "en": "> \"I put down my outer robe  \n> and turned my bowl upside down.  \n> I held myself up against a rock  \n> and broke the mass of darkness apart.\"",
+      "pali": "Saṅghāṭiṁ nikkhipitvāna, pattakañca nikujjiya; Sele khambhesimattānaṁ, tamokhandhaṁ padāliyā”ti.",
+      "sujato": "Having laid down my outer robe, and overturned my bowl, propping myself against a rock, I shattered the mass of darkness."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig2.5:3.1",
+      "pali": "… Cittā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig2.5:2.1",
+        "problem": "\"Great\" is added, since the Pāli says only \"mass of darkness\", and \"propped myself against a rock\" repeats Sujato's wording almost exactly.",
+        "pali": "Sele khambhesimattānaṁ, tamokhandhaṁ padāliyā",
+        "before": "> \"I put down my outer robe  \n> and turned my bowl upside down.  \n> I propped myself against a rock  \n> and broke open the great mass of darkness.\""
+      }
+    ],
+    "open_questions": [
+      "1.3-1.4: \"gacchāmi\" is present tense (\"I walk\") and \"abhirūhiya\" is an absolutive (\"having climbed\"). I took it as walking with a stick and having climbed the mountain. Sujato merges the two into \"I climb the mountain, leaning on a staff.\"",
+      "2.3: \"khambhesiṁ attānaṁ\" is read literally, as propping her body against the rock. The verb can also mean to make firm or hold steady, so it could suggest that she steadied herself inwardly as well.",
+      "2.4: \"padāliyā\" is an absolutive in form (\"having broken open\"), so the verse could also mean she propped herself up after breaking the darkness. I followed the usual reading, with the breakthrough as the final event. The verse doesn't say what the darkness is. It is traditionally taken as ignorance, and I left that unexplained in the text.",
+      "In 2.3-2.4 the finite verb is khambhesiṁ (\"I propped\") and padāliya looks like an absolutive (\"having broken\"), which would strictly put breaking the darkness before, or together with, propping herself on the rock. The draft and Sujato both make breaking the darkness the climax. Should that order stand?",
+      "Does khambhesim attānaṁ mean only that she physically propped herself on the rock, or also that she steadied or held herself firm? The translation keeps the physical sense."
+    ]
+  }
+}

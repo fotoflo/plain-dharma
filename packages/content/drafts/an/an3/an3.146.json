@@ -1,0 +1,59 @@
+{
+  "uid": "an3.146",
+  "status": "AI draft, not reviewed",
+  "title": "Three Things That Lead to Hell or Heaven",
+  "subtitle": "What you do, say, and think, and where it takes you after death. Told in plain modern English.",
+  "pali_name": "Akusalasutta",
+  "category": "Life and death",
+  "tags": [
+    "heaven and hell",
+    "karma",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:49:31.181Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0606,
+    "output_tokens": 1081
+  },
+  "passages": [
+    {
+      "from": "an3.146:1.1",
+      "to": "an3.146:1.4",
+      "en": "The Buddha said to the monks:\n\n\"Anyone with three things ends up in hell, as surely as if they'd been carried there and put down. Which three?\n\n1. Doing bad things\n2. Saying bad things\n3. Thinking bad things\n\n\"Anyone with these three things ends up in hell, as surely as if they'd been carried there and put down.",
+      "pali": "“Tīhi, bhikkhave, dhammehi samannāgato yathābhataṁ nikkhitto evaṁ niraye. Katamehi tīhi? Akusalena kāyakammena, akusalena vacīkammena, akusalena manokammena— Imehi kho, bhikkhave, tīhi dhammehi samannāgato yathābhataṁ nikkhitto evaṁ niraye.",
+      "sujato": "“Someone with three qualities is placed in hell as if delivered there. What three? Unskillful deeds by way of body, speech, and mind. Someone with these three qualities is placed in hell as if delivered there."
+    },
+    {
+      "from": "an3.146:2.1",
+      "to": "an3.146:2.4",
+      "en": "\"Anyone with three things ends up in heaven, as surely as if they'd been carried there and put down. Which three?\n\n1. Doing good things\n2. Saying good things\n3. Thinking good things\n\n\"Anyone with these three things ends up in heaven, as surely as if they'd been carried there and put down.\"",
+      "pali": "Tīhi, bhikkhave, dhammehi samannāgato yathābhataṁ nikkhitto evaṁ sagge. Katamehi tīhi? Kusalena kāyakammena, kusalena vacīkammena, kusalena manokammena— Imehi kho, bhikkhave, tīhi dhammehi samannāgato yathābhataṁ nikkhitto evaṁ sagge”ti.",
+      "sujato": "Someone with three qualities is placed in heaven as if delivered there. What three? Skillful deeds by way of body, speech, and mind. Someone with these three qualities is placed in heaven as if delivered there.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.146:2.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "yathābhataṁ nikkhitto is a compressed idiom, literally 'put down as if carried [there]'. I read it as an image of certainty and spelled that out with 'as surely as'. The Pāli gives the image without stating the certainty.",
+      "The Pāli has no opening narration, only the address 'bhikkhave' (monks). I added 'The Buddha said to the monks:' to show who is speaking, as in the published talks.",
+      "The subtitle says 'after death'. The Pāli doesn't say this here, but it is the usual sense of niraya and sagga as places of rebirth.",
+      "\"Yathābhataṁ nikkhitto\" literally means \"put down as if carried there\". The draft reads this as an image of certainty (\"as surely as if\"). Is \"as surely as\" acceptable, or should it be the barer \"as if they'd been carried there and put down\"?"
+    ]
+  }
+}

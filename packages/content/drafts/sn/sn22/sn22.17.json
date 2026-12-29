@@ -1,0 +1,87 @@
+{
+  "uid": "sn22.17",
+  "status": "AI draft, not reviewed",
+  "title": "What Isn't Your Self",
+  "subtitle": "A very short talk on five things we take to be ourselves, and how to see them as they are. Told in plain modern English.",
+  "pali_name": "Yadanattāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "not-self",
+    "freedom",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:58:12.573Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0949,
+    "output_tokens": 2689
+  },
+  "passages": [
+    {
+      "from": "sn22.17:1.1",
+      "to": "sn22.17:1.3",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, the body is not self. And when something is not self, see it wisely, as it really is: 'This isn't mine. This isn't what I am. This isn't my self.'",
+      "pali": "Sāvatthinidānaṁ. “Rūpaṁ, bhikkhave, anattā. Yadanattā taṁ ‘netaṁ mama, nesohamasmi, na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ.",
+      "sujato": "At Sāvatthī. “Mendicants, form is not-self. And what’s not-self should be truly seen with right understanding like this: ‘This is not mine, I am not this, this is not my self.’"
+    },
+    {
+      "from": "sn22.17:1.4",
+      "to": "sn22.17:1.8",
+      "en": "\"Feelings are not self. Perceptions are not self. Impulses are not self. Awareness is not self. And when something is not self, see it wisely, as it really is: 'This isn't mine. This isn't what I am. This isn't my self.'",
+      "pali": "Vedanā anattā … saññā anattā … saṅkhārā anattā … viññāṇaṁ anattā. Yadanattā taṁ ‘netaṁ mama, nesohamasmi, na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ.",
+      "sujato": "Feeling is not-self … Perception is not-self … Choices are not-self … Consciousness is not-self. And what’s not-self should be truly seen with right understanding like this: ‘This is not mine, I am not this, this is not my self.’"
+    },
+    {
+      "from": "sn22.17:1.9",
+      "to": "sn22.17:1.10",
+      "en": "\"Monks, when a noble student who has learned the teaching well sees things this way, they grow weary of the body, of feelings, of perceptions, of impulses, and of awareness. Growing weary, they stop wanting. When the wanting fades away, they're free. And when they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "Evaṁ passaṁ, bhikkhave …pe… nāparaṁ itthattāyā’ti pajānātī”ti.",
+      "sujato": "Seeing this … They understand: ‘… there is nothing further for this place.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn22.17:1.11",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn22.17:1.1",
+        "problem": "The closing quote mark ends the Buddha's speech although he keeps talking through the next passages, and \"with right understanding\" is Sujato's phrase and stiff.",
+        "pali": "evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ",
+        "before": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, the body is not self. And when something is not self, see it with right understanding, as it really is: 'This isn't mine. This isn't what I am. This isn't my self.'"
+      },
+      {
+        "from": "sn22.17:1.4",
+        "problem": "The closing quote mark again ends the speech too early, and \"with right understanding\" repeats Sujato's stiff phrase.",
+        "pali": "evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ",
+        "before": "\"Feelings are not self. Perceptions are not self. Impulses are not self. Awareness is not self. And when something is not self, see it with right understanding, as it really is: 'This isn't mine. This isn't what I am. This isn't my self.'"
+      },
+      {
+        "from": "sn22.17:1.9",
+        "problem": "\"Grows disenchanted\", \"being disenchanted\" and \"student of the noble ones\" are scholarly wording that a new reader would stumble on, and \"sees this\" loses the sense of seeing in this way.",
+        "pali": "Evaṁ passaṁ, bhikkhave …pe… (in full: sutavā ariyasāvako rūpasmimpi nibbindati … nibbindaṁ virajjati; virāgā vimuccati)",
+        "before": "\"A well-taught student of the noble ones who sees this grows disenchanted with the body, with feelings, with perceptions, with impulses, and with awareness. Being disenchanted, they stop wanting. When the wanting fades away, they're free. And when they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\""
+      }
+    ],
+    "open_questions": [
+      "Segments 1.9-1.10 are abbreviated in the Pāli (…pe…). The missing steps (disenchantment, fading of desire, freedom, knowing one is free) are filled in from the standard passage found in full in nearby talks such as SN 22.12 and SN 22.59. Please check that the expansion is acceptable.",
+      "The Pāli 'nāparaṁ itthattāya' is literally 'nothing further for this state of being'. The house wording from the published talks, 'there is no more becoming', is used here for consistency.",
+      "'Anattā' is given as 'not self' rather than 'isn't you' (as in the published Second Talk), to stay closer to the Pāli and to keep it distinct from 'This isn't what I am'.",
+      "The source says only 'Sāvatthinidānaṁ' (set at Sāvatthī). 'The Buddha was staying at' and 'he said to the monks' spell out that shorthand, the second drawing on the address 'bhikkhave'.",
+      "The Pāli abbreviates 1.9 with …pe…. The ending is filled in from the standard passage (sutavā ariyasāvako … nibbindati … virajjati … vimuccati), as found in full elsewhere in this collection. Is that the intended expansion here?",
+      "Is \"grow weary of\" the best plain wording for nibbindati, or would \"lose interest in\" or \"stop delighting in\" be closer? The published talks do not settle on one."
+    ]
+  }
+}

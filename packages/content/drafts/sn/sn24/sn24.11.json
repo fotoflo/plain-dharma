@@ -1,0 +1,58 @@
+{
+  "uid": "sn24.11",
+  "status": "AI draft, not reviewed",
+  "title": "The View That the World Is Finite",
+  "subtitle": "The Buddha asks his monks what lies behind the belief that the world is finite. Told in plain modern English.",
+  "pali_name": "Antavāsutta",
+  "category": "Questions and debates",
+  "tags": [
+    "belief",
+    "not-self"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:25:40.715Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0782,
+    "output_tokens": 2315
+  },
+  "passages": [
+    {
+      "from": "sn24.11:1.1",
+      "to": "sn24.11:1.3",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, what has to be there for someone to come to the view, 'The world is finite'? What are they holding on to? What are they insisting on?\"\n\n*(The text stops at the question here. The first talk in this chapter gives the answer in full: the five things we take ourselves to be, which are body, feelings, perceptions, impulses, and awareness.)*",
+      "pali": "Sāvatthinidānaṁ. “Kismiṁ nu kho, bhikkhave, sati, kiṁ upādāya, kiṁ abhinivissa evaṁ diṭṭhi uppajjati: ‘antavā loko’”ti?",
+      "sujato": "At Sāvatthī. “Mendicants, when what exists, because of grasping what and insisting on what, does the view arise: ‘The cosmos is finite’?” …"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn24.11:1.4",
+      "pali": "“Bhagavaṁmūlakā no, bhante, dhammā …pe…"
+    },
+    {
+      "id": "sn24.11:1.5",
+      "pali": "niyato sambodhiparāyano”ti."
+    },
+    {
+      "id": "sn24.11:1.6",
+      "pali": "Ekādasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The supplied Pāli ends at the question, with no …pe… mark, while Sujato's English ends with an ellipsis. The answer and the rest of the talk seem to be abbreviated from the pattern set in SN 24.1. I did not write them into the talk, but summed up the answer in an italic note, from my knowledge of SN 24.1 and not from the supplied text. Please check the note against SN 24.1, and decide whether to keep it or to restore the full pattern.",
+      "'Loko' is translated 'the world'; Sujato has 'the cosmos'. 'Antavā' (having an end or limit) is translated 'finite', since 'the world has an end' could be misread as being only about time.",
+      "The Pāli given here breaks off after the question, and Sujato marks the gap with an ellipsis. The draft supplies the answer only in an italic note, based on the first talk of the chapter (SN 24.1). Should the note stay, or should the answer be written out in the Buddha's own voice: when there is body, feelings, perceptions, impulses and awareness, by holding on to them and insisting on them, this view arises?"
+    ]
+  }
+}

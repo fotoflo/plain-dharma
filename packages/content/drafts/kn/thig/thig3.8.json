@@ -1,0 +1,81 @@
+{
+  "uid": "thig3.8",
+  "status": "AI draft, not reviewed",
+  "title": "Somā Answers Māra",
+  "subtitle": "A nun is told that women can't wake up, and she answers in verse. Told in plain modern English.",
+  "pali_name": "Somātherīgāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "women",
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:04:40.320Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0883,
+    "output_tokens": 2439
+  },
+  "passages": [
+    {
+      "from": "thig3.8:1.1",
+      "to": "thig3.8:1.4",
+      "en": "> \"There's a place that sages reach,  \n> and it's very hard to get to.  \n> A woman can't get there,  \n> not with her two-inch wisdom.\"\n\n*(The speaker is Māra, the tempter in these talks, the one who tries to keep people from waking up. Somā, a nun, answers him.)*",
+      "pali": "“Yaṁ taṁ isīhi pattabbaṁ, ṭhānaṁ durabhisambhavaṁ; Na taṁ dvaṅgulapaññāya, sakkā pappotumitthiyā”.",
+      "sujato": "“That state’s very challenging; it’s for the sages to attain. With her two-inch wisdom, it’s not possible for a woman.”"
+    },
+    {
+      "from": "thig3.8:2.1",
+      "to": "thig3.8:2.4",
+      "en": "> \"What does it matter to us that we're women,  \n> when the mind is completely still,  \n> when understanding is there,  \n> and you see the teaching rightly and clearly?",
+      "pali": "“Itthibhāvo no kiṁ kayirā, cittamhi susamāhite; Ñāṇamhi vattamānamhi, sammā dhammaṁ vipassato.",
+      "sujato": "“What difference does womanhood make when the mind is serene, and knowledge is present as you rightly discern the Dhamma."
+    },
+    {
+      "from": "thig3.8:3.1",
+      "to": "thig3.8:3.4",
+      "en": "> \"Delight in things is destroyed everywhere.  \n> The mass of darkness is torn apart.  \n> Know this, Evil One:  \n> you are beaten, Death.\"",
+      "pali": "Sabbattha vihatā nandī, Tamokhandho padālito; Evaṁ jānāhi pāpima, Nihato tvamasi antakā”ti.",
+      "sujato": "Relishing is banished in every respect, and the mass of darkness is shattered. So know this, Wicked One: you’re beaten, terminator!”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig3.8:4.1",
+      "pali": "… Somā therī …."
+    },
+    {
+      "id": "thig3.8:5.1",
+      "pali": "Tikanipāto niṭṭhito."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig3.8:2.1",
+        "problem": "The first line drops \"no\" (to us), so Somā's answer no longer speaks for herself and other women, and what is left closely follows Sujato's \"What difference does womanhood make\".",
+        "pali": "Itthibhāvo no kiṁ kayirā",
+        "before": "> \"What difference does being a woman make  \n> when the mind is completely still,  \n> when understanding is there,  \n> and you see the teaching rightly and clearly?"
+      }
+    ],
+    "open_questions": [
+      "1.1-1.4: The verse does not name its speakers. 'Pāpima' and 'antaka' in verse 3 identify the one addressed as Māra, and the parallel at SN 5.2 names both Māra and Somā. The italic note supplies this.",
+      "1.3: 'Dvaṅgulapaññā' (two-inch, literally two-finger, wisdom) is obscure. The commentaries link it to women testing whether rice is cooked by pressing it between two fingers; another explanation involves cutting thread held between the fingers. I kept the literal insult and did not explain it.",
+      "2.3: 'Ñāṇamhi vattamānamhi' could mean that knowledge is present or that it is continuing. I chose 'when understanding is there'.",
+      "2.4: 'Dhammaṁ' could mean the teaching, the truth, or how things are. I used the house word 'the teaching'.",
+      "3.1: 'Sabbattha' (everywhere) could mean toward all things, in every respect, or in every realm of existence. I kept 'everywhere'. The Pāli has no 'my', so none was added, though Somā is implicitly speaking of herself.",
+      "3.4: 'Antaka' literally means 'ender' or 'end-maker', a name for Māra as Death. I used 'Death'.",
+      "2.4 dhammaṁ vipassato: is dhamma here \"the teaching\" (or the truth), as the draft has it, or the way things are, seen with insight? The singular fits the draft, but \"seeing the truth\" is also possible.",
+      "3.4 antaka literally means \"end-maker\". The draft's \"Death\" is a well-supported name for Māra, but the italic note only calls him the tempter, so a reader may not see that \"Death\" is the same person. Should the note say so?"
+    ]
+  }
+}

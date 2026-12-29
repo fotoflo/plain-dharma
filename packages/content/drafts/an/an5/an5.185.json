@@ -1,0 +1,62 @@
+{
+  "uid": "an5.185",
+  "status": "AI draft, not reviewed",
+  "title": "Five Reasons to Live in the Open Air",
+  "subtitle": "Five kinds of monks who live without a roof, and which of them is best. Told in plain modern English.",
+  "pali_name": "Abbhokāsikasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "simple living",
+    "solitude"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:37:00.093Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1021,
+    "output_tokens": 3538
+  },
+  "passages": [
+    {
+      "from": "an5.185:1.1",
+      "to": "an5.185:1.1",
+      "en": "The Buddha said to the monks:\n\n\"There are five kinds of people who live in the open air. Which five?\n\n1. \"Some live in the open air because they're foolish and confused.\n2. \"Some do it because they have bad desires and are ruled by what they want.\n3. \"Some do it because they're mad and their minds are disturbed.\n4. \"Some do it because Buddhas and their followers have praised it.\n5. \"And some do it just because they want little, they're content, they want to wear away what's bad in them, they want to be alone, and this simple life is all they need.\n\n\"Those are the five kinds of people who live in the open air. The ones who do it just because they want little, are content, want to wear away what's bad in them, want to be alone, and need only this simple life are the first and best of the five, the leading, the highest, and the finest.\n\n\"From a cow comes milk, from milk come curds, from curds comes butter, from butter comes ghee, and from ghee comes the cream of the ghee. And the cream of the ghee is said to be the best of them all. In the same way, of the five kinds of people who live in the open air, the ones who do it just because they want little, are content, and the rest, are the first and best, the leading, the highest, and the finest.\"",
+      "pali": "“Pañcime, bhikkhave, abbhokāsikā …pe….",
+      "sujato": "“These five dwell in the open air. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.185:1.2",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.185:1.1",
+        "problem": "After the simile, \"these are the first and best\" no longer says which kind is meant, though the full Pāli names the fifth kind again there; \"from milk comes curds\" is also ungrammatical.",
+        "pali": "abbhokāsikā …pe… (filled in from the pattern in AN 5.181: evamevaṁ kho … yvāyaṁ … appicchataṁyeva nissāya … idamatthitaṁyeva nissāya … ayaṁ imesaṁ pañcannaṁ … aggo ca seṭṭho ca mokkho ca uttamo ca pavaro ca; khīramhā dadhi, dadhimhā navanītaṁ)",
+        "before": "The Buddha said to the monks:\n\n\"There are five kinds of people who live in the open air. Which five?\n\n1. \"Some live in the open air because they're foolish and confused.\n2. \"Some do it because they have bad desires and are ruled by what they want.\n3. \"Some do it because they're mad and their mind is disturbed.\n4. \"Some do it because Buddhas and their followers have praised it.\n5. \"And some do it just because they want little, they're content, they want to wear away what's bad in them, they want to be alone, and this simple life is all they need.\n\n\"Those are the five kinds of people who live in the open air. The ones who do it because they want little, are content, want to wear away what's bad in them, want to be alone, and need only this simple life are the first and best of the five, the leading, the highest, and the finest.\n\n\"From a cow comes milk, from milk comes curds, from curds comes butter, from butter comes ghee, and from ghee comes the cream of the ghee. And the cream of the ghee is said to be the best of them all. In the same way, of the five kinds of people who live in the open air, these are the first and best, the leading, the highest, and the finest.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is only one abbreviated line (\"Pañcime, bhikkhave, abbhokāsikā …pe…\"). The five reasons, the ranking and the ghee simile are filled in from the full pattern in the first talk of this chapter, AN 5.181 (on wilderness dwellers), with \"open air\" in place of \"wilderness\". That text was not supplied, so I worked from memory of it. Please check the expansion against AN 5.181.",
+      "\"The Buddha said to the monks\" is added as a frame. The Pāli has only the address \"bhikkhave\" (monks).",
+      "In the fifth reason, idamatthitā is read as \"needing only this\", so \"this simple life is all they need\". It can also be read as doing the practice for the sake of its true purpose.",
+      "Sallekha (literally \"scraping away\", often \"self-effacement\") is given as \"wear away what's bad in them\". The object, \"what's bad in them\", is implied and not stated.",
+      "Mokkha in the ranking is read as \"leading\" (as pāmokkha), not as \"freedom\".",
+      "The source given here is only \"Pañcime, bhikkhave, abbhokāsikā …pe…\". Everything after the first line is filled in from the pattern of AN 5.181 (forest dwellers), quoted here from memory. Please check it against that text.",
+      "\"Idamatthitaṁyeva nissāya\" is rendered \"this simple life is all they need\". The term is debated: it can mean being satisfied with just this much, or doing it for the sake of this very good purpose. Is the chosen reading right?",
+      "The title says \"Five Reasons to Live in the Open Air\", which could sound like a recommendation of all five, while the Pāli counts five kinds of open-air dwellers. Would \"Five Kinds of People Who Live in the Open Air\" be better? The subtitle also says \"monks\" where the passage says \"people\"."
+    ]
+  }
+}

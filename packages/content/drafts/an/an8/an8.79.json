@@ -1,0 +1,94 @@
+{
+  "uid": "an8.79",
+  "status": "AI draft, not reviewed",
+  "title": "Eight Ways to Slip Back",
+  "subtitle": "Eight things that make a monk in training lose ground, and eight that keep him from losing it. Told in plain modern English.",
+  "pali_name": "Parihānasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "effort",
+    "solitude",
+    "community",
+    "speech",
+    "food"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:36:52.781Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1019,
+    "output_tokens": 2894
+  },
+  "passages": [
+    {
+      "from": "an8.79:1.1",
+      "to": "an8.79:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Eight things make a monk who is still in training slip back. Which eight?\n\n*(\"Still in training\" means he's on the path, but not yet fully awakened.)*",
+      "pali": "“Aṭṭhime, bhikkhave, dhammā sekhassa bhikkhuno parihānāya saṁvattanti. Katame aṭṭha?",
+      "sujato": "“These eight things lead to the decline of a mendicant trainee. What eight?"
+    },
+    {
+      "from": "an8.79:1.3",
+      "to": "an8.79:1.4",
+      "en": "1. \"He loves being busy with work.\n2. \"He loves talking.\n3. \"He loves sleeping.\n4. \"He loves being in a crowd.\n5. \"He doesn't guard his senses.\n6. \"He doesn't know when he's eaten enough.\n7. \"He loves mixing closely with people.\n8. \"He loves letting his thoughts spin on and on.\n\n\"Those are the eight things that make a monk who is still in training slip back.",
+      "pali": "Kammārāmatā, bhassārāmatā, niddārāmatā, saṅgaṇikārāmatā, indriyesu aguttadvāratā, bhojane amattaññutā, saṁsaggārāmatā, papañcārāmatā— ime kho, bhikkhave, aṭṭha dhammā sekhassa bhikkhuno parihānāya saṁvattanti.",
+      "sujato": "They relish work, talk, sleep, and company. They don’t guard the sense doors and they eat too much. They relish closeness and proliferation. These eight things lead to the decline of a mendicant trainee."
+    },
+    {
+      "from": "an8.79:2.1",
+      "to": "an8.79:2.2",
+      "heading": "Eight Ways Not to Slip Back",
+      "en": "\"And eight things keep a monk who is still in training from slipping back. Which eight?",
+      "pali": "Aṭṭhime, bhikkhave, dhammā sekhassa bhikkhuno aparihānāya saṁvattanti. Katame aṭṭha?",
+      "sujato": "These eight things don’t lead to the decline of a mendicant trainee. What eight?"
+    },
+    {
+      "from": "an8.79:2.3",
+      "to": "an8.79:2.4",
+      "en": "1. \"He doesn't love being busy with work.\n2. \"He doesn't love talking.\n3. \"He doesn't love sleeping.\n4. \"He doesn't love being in a crowd.\n5. \"He guards his senses.\n6. \"He knows when he's eaten enough.\n7. \"He loves not mixing closely with people.\n8. \"He loves being free of thoughts that spin on and on.\n\n\"Those are the eight things that keep a monk who is still in training from slipping back.\"",
+      "pali": "Na kammārāmatā, na bhassārāmatā, na niddārāmatā, na saṅgaṇikārāmatā, indriyesu guttadvāratā, bhojane mattaññutā, asaṁsaggārāmatā, nippapañcārāmatā— ime kho, bhikkhave, aṭṭha dhammā sekhassa bhikkhuno aparihānāya saṁvattantī”ti.",
+      "sujato": "They don’t relish work, talk, sleep and company. They guard the sense doors, and they don’t eat too much. They don’t relish closeness and proliferation. These eight things don’t lead to the decline of a mendicant trainee.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an8.79:2.5",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an8.79:1.1",
+        "problem": "The note says the monk is \"well along the path\", which \"sekha\" does not say, since it covers anyone training on the path who is not yet fully awakened; the talk also opens without saying who is speaking, unlike the published talks.",
+        "pali": "Aṭṭhime, bhikkhave, dhammā sekhassa bhikkhuno parihānāya saṁvattanti.",
+        "before": "\"Monks, eight things make a monk who is still in training slip back. Which eight?\n\n*(\"Still in training\" means he's well along the path, but not yet fully awakened.)*"
+      },
+      {
+        "from": "an8.79:2.3",
+        "problem": "Items 7 and 8 are flattened into \"doesn't love\", but the Pāli drops the \"na\" of items 1 to 4 here and names what he does love: not mixing, and freedom from spinning thoughts.",
+        "pali": "asaṁsaggārāmatā, nippapañcārāmatā",
+        "before": "1. \"He doesn't love being busy with work.\n2. \"He doesn't love talking.\n3. \"He doesn't love sleeping.\n4. \"He doesn't love being in a crowd.\n5. \"He guards his senses.\n6. \"He knows when he's eaten enough.\n7. \"He doesn't love mixing closely with people.\n8. \"He doesn't love letting his thoughts spin on and on.\n\n\"Those are the eight things that keep a monk who is still in training from slipping back.\""
+      }
+    ],
+    "open_questions": [
+      "papañca (1.3, 2.3): scholars disagree on its exact sense (mental proliferation, elaboration, or what holds one back). I took it as the mind spinning thoughts on and on, close to Sujato's 'proliferation'.",
+      "nippapañcārāmatā (2.3): the compound can be read as 'not loving papañca' or as 'loving freedom from papañca'. asaṁsaggārāmatā has the same ambiguity ('loving not mixing'). I followed the plain negative, which mirrors the first list and agrees with Sujato.",
+      "saṅgaṇikā and saṁsagga (1.3) overlap in meaning. I separated them as being in a crowd and mixing closely with people.",
+      "sekha (1.1): strictly, someone who has reached at least the first stage of awakening but is not yet an arahant, though it can be used more loosely for a monk in training. The italic note says 'well along the path, but not yet fully awakened'; please check that you are happy with it.",
+      "aparihānāya saṁvattanti (2.1, 2.4): literally 'lead to non-decline'. I wrote 'keep from slipping back', which is slightly more active than Sujato's 'don't lead to the decline'.",
+      "The source segments name no speaker or setting, so I added no 'The Buddha said to the monks' opening. The published AN 8.80 has one; add it if you want the two to match.",
+      "asaṁsaggārāmatā and nippapañcārāmatā can be read as \"loving non-mixing / non-proliferation\" or as plain negations (\"not loving mixing / proliferation\", as Sujato has it). The positive reading is preferred here because the wording shifts away from \"na\", and because AN 8.30 uses nippapañcārāma in a positive sense. Please confirm.",
+      "papañca is debated: \"letting his thoughts spin on and on\" takes it as mental proliferation, but it can also cover the craving, conceit and views that drive it. Is the plain wording enough?",
+      "sekha strictly means someone on the path who is not yet an arahant, but it is sometimes used more loosely for any monk in training. Should the note keep the strict sense?"
+    ]
+  }
+}

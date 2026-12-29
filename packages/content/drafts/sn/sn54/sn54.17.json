@@ -1,0 +1,63 @@
+{
+  "uid": "sn54.17",
+  "status": "AI draft, not reviewed",
+  "title": "Mindful Breathing Breaks the Chains",
+  "subtitle": "A very short talk on what focusing deeply on the breath leads to. Told in plain modern English.",
+  "pali_name": "Saṁyojanappahānasutta",
+  "category": "Meditation",
+  "tags": [
+    "breath",
+    "meditation",
+    "mindfulness",
+    "focus",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:20:25.942Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0889,
+    "output_tokens": 2879
+  },
+  "passages": [
+    {
+      "from": "sn54.17:1.1",
+      "to": "sn54.17:1.1",
+      "en": "The Buddha said to the monks:\n\n\"When you stay mindful of your breathing and focus deeply, and you develop this and do it often, it leads to getting rid of the chains.\n\n\"And how do you develop it so that it leads there? A monk goes to a forest, the foot of a tree, or an empty hut. He sits down cross-legged, keeps his body straight, and brings his attention to what's in front of him. Mindful, he breathes in. Mindful, he breathes out. He trains step by step, all the way to the last step: 'I'll breathe in while I watch things being let go. I'll breathe out while I watch things being let go.' When it's developed like this and done often, it leads to getting rid of the chains.\"\n\n*(The chains are often called the fetters: the things that tie us to being born again and again.)*",
+      "pali": "“Ānāpānassatisamādhi, bhikkhave, bhāvito bahulīkato saṁyojanappahānāya saṁvattati …pe….",
+      "sujato": "“Mendicants, when immersion due to mindfulness of breathing is developed and cultivated it leads to giving up the fetters …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn54.17:1.2",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn54.17:1.1",
+        "problem": "\"Letting go\" was used both for giving up the chains (pahāna) and for the last step of the breathing practice (paṭinissagga), which merges two different terms and makes an odd image, and \"watching letting go\" and \"sets up mindfulness in front of him\" are stiff English.",
+        "pali": "saṁyojanappahānāya saṁvattati (the abbreviated …pe… ends, in the full version of the practice, with paṭinissaggānupassī)",
+        "before": "The Buddha said to the monks:\n\n\"When you stay mindful of your breathing and focus deeply, and you develop this and do it often, it leads to letting go of the chains.\n\n\"And how do you develop it so that it leads there? A monk goes to a forest, the foot of a tree, or an empty hut. He sits down cross-legged, with his body straight, and sets up mindfulness in front of him. Mindful, he breathes in. Mindful, he breathes out. He trains step by step, until he trains like this: 'I'll breathe in, watching letting go. I'll breathe out, watching letting go.' Developed like this and done often, it leads to letting go of the chains.\"\n\n*(The chains are often called the fetters: the things that tie us to being born again and again.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli breaks off with …pe… after the first sentence. The second paragraph fills this in from the standard breathing passage used throughout this collection (SN 54), and shortens its sixteen steps to the opening and the last step. Should the page give all sixteen steps, or only the one sentence the Pāli has here?",
+      "The segment doesn't name the speaker. 'The Buddha said to the monks' is supplied from the address 'bhikkhave' and the usual setting of these talks.",
+      "Saṁyojana is translated as 'chains', to match 'you've broken the chains' in How to Stop Bad Thoughts. The usual word 'fetters' is given once in the note.",
+      "The Pāli given here is one sentence ending in …pe…. The second paragraph is filled in from the standard breathing passage used elsewhere in this chapter (SN 54). Should the talk spell this out, or stay as a single sentence?",
+      "The filled-in passage skips from the opening of the practice to its last step. Should the steps in between be listed, or is it enough that they appear in full in other talks of this chapter?",
+      "Paṭinissaggānupassī is read here as watching things being let go. Should it be taken instead as watching one's own act of giving things up?"
+    ]
+  }
+}

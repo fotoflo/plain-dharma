@@ -1,0 +1,72 @@
+{
+  "uid": "sn45.35",
+  "status": "AI draft, not reviewed",
+  "title": "The Life of a Monk and Its Fruits",
+  "subtitle": "What the life of a monk is, and the four results it leads to. Told in plain modern English.",
+  "pali_name": "Paṭhamasāmaññasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:19:25.620Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0775,
+    "output_tokens": 1771
+  },
+  "passages": [
+    {
+      "from": "sn45.35:1.1",
+      "to": "sn45.35:1.3",
+      "en": "The Buddha was at Sāvatthī, and he said to the monks:\n\n\"Monks, I'll teach you what the life of a monk is, and what its fruits are. Listen.",
+      "pali": "Sāvatthinidānaṁ. “Sāmaññañca vo, bhikkhave, desessāmi, sāmaññaphalāni ca. Taṁ suṇātha.",
+      "sujato": "At Sāvatthī. “Mendicants, I will teach you the ascetic life and the fruits of the ascetic life. Listen …"
+    },
+    {
+      "from": "sn45.35:1.4",
+      "to": "sn45.35:1.7",
+      "en": "\"What is the life of a monk? It's just this noble eightfold path:\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n\n\"That's what is called the life of a monk.",
+      "pali": "Katamañca, bhikkhave, sāmaññaṁ? Ayameva ariyo aṭṭhaṅgiko maggo, seyyathidaṁ— sammādiṭṭhi …pe… sammāsamādhi. Idaṁ vuccati, bhikkhave, sāmaññaṁ.",
+      "sujato": "And what is the ascetic life? It is simply this noble eightfold path, that is: right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion. This is called the ascetic life."
+    },
+    {
+      "from": "sn45.35:1.8",
+      "to": "sn45.35:1.10",
+      "en": "\"And what are the fruits of the life of a monk?\n\n1. The fruit of entering the stream\n2. The fruit of returning once\n3. The fruit of not returning\n4. The fruit of full awakening\n\n\"These are called the fruits of the life of a monk.\"\n\n*(These are the four stages of awakening. Someone who has entered the stream is sure to wake up. Someone who returns once will be born in this world one more time at most. Someone who doesn't return won't be born in this world again. Someone fully awakened won't be born again anywhere.)*",
+      "pali": "Katamāni ca, bhikkhave, sāmaññaphalāni? Sotāpattiphalaṁ, sakadāgāmiphalaṁ, anāgāmiphalaṁ, arahattaphalaṁ— imāni vuccanti, bhikkhave, sāmaññaphalānī”ti.",
+      "sujato": "And what are the fruits of the ascetic life? The fruits of stream-entry, once-return, non-return, and perfection. These are called the fruits of the ascetic life.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn45.35:1.11",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn45.35:1.4",
+        "problem": "The draft drops the emphatic \"eva\", which says the life of a monk is just this path and nothing else.",
+        "pali": "Ayameva ariyo aṭṭhaṅgiko maggo",
+        "before": "\"What is the life of a monk? It's this noble eightfold path:\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n\n\"That's what is called the life of a monk."
+      }
+    ],
+    "open_questions": [
+      "Sāmañña literally means the state of being a samaṇa, a person who has left home for the spiritual life, and is not limited to Buddhist monks. 'The life of a monk' is used because the house style avoids 'ascetic' and 'renunciate', and because the talk is addressed to monks. Is that narrowing acceptable?",
+      "The Pāli only names the four fruits. The closing italic note explaining them is background from other suttas, not part of this one. Keep it, or let the names stand alone?",
+      "Arahattaphala is given as 'the fruit of full awakening', following 'fully awakened' in the published talks. It literally means the fruit of being an arahant, a 'worthy one'.",
+      "Sāmañña is the state or life of a samaṇa, a word used for wandering holy people of any tradition, and it can include nuns. Is \"the life of a monk\" the best plain wording here, or is it too narrow?"
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "uid": "an6.91",
+  "status": "AI draft, not reviewed",
+  "title": "Six Things That Can't Come Up Again",
+  "subtitle": "Six things that can no longer arise in someone who sees clearly. Told in plain modern English.",
+  "pali_name": "Abhabbasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "not-self",
+    "doubt",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:49:08.986Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0855,
+    "output_tokens": 2473
+  },
+  "passages": [
+    {
+      "from": "an6.91:1.1",
+      "to": "an6.91:1.2",
+      "en": "\"Monks, there are six things that can't arise in a person who has come to see clearly. Which six?",
+      "pali": "“Cha, bhikkhave, dhamme abhabbo diṭṭhisampanno puggalo uppādetuṁ. Katame cha?",
+      "sujato": "“Mendicants, an individual accomplished in view can’t give rise to six things. What six?"
+    },
+    {
+      "from": "an6.91:1.3",
+      "to": "an6.91:1.3",
+      "en": "1. The view that there's a self in body, feelings, perceptions, impulses, or awareness\n2. Doubt\n3. Clinging to rules and rituals\n4. The kind of wanting that leads to rebirth in a lower world\n5. The kind of hatred that leads to rebirth in a lower world\n6. The kind of confusion that leads to rebirth in a lower world\n\n*(The lower worlds are the bad places to be reborn, such as the hells, the animal world, and the world of ghosts.)*",
+      "pali": "Sakkāyadiṭṭhiṁ, vicikicchaṁ, sīlabbataparāmāsaṁ, apāyagamanīyaṁ rāgaṁ, apāyagamanīyaṁ dosaṁ, apāyagamanīyaṁ mohaṁ.",
+      "sujato": "Substantialist view, doubt, misapprehension of precepts and observances, and forms of greed, hate, and delusion that lead to rebirth in places of loss."
+    },
+    {
+      "from": "an6.91:1.4",
+      "to": "an6.91:1.4",
+      "en": "\"These are the six things that can't arise in a person who has come to see clearly.\"",
+      "pali": "Ime kho, bhikkhave, cha dhamme abhabbo diṭṭhisampanno puggalo uppādetun”ti.",
+      "sujato": "An individual accomplished in view can’t give rise to these six things.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.91:1.5",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an6.91:1.3",
+        "problem": "\"Strong enough to lead to\" adds a measure of strength that the Pāli doesn't state; it only names the wanting, hatred, and confusion that lead to the lower worlds.",
+        "pali": "apāyagamanīyaṁ rāgaṁ, apāyagamanīyaṁ dosaṁ, apāyagamanīyaṁ mohaṁ",
+        "before": "1. The view that there's a self in body, feelings, perceptions, impulses, or awareness\n2. Doubt\n3. Clinging to rules and rituals\n4. Wanting strong enough to lead to rebirth in a lower world\n5. Hatred strong enough to lead to rebirth in a lower world\n6. Confusion strong enough to lead to rebirth in a lower world\n\n*(The lower worlds are the bad places to be reborn, such as the hells, the animal world, and the world of ghosts.)*"
+      }
+    ],
+    "open_questions": [
+      "diṭṭhisampanno ('accomplished in view') is a technical term for someone who has reached at least stream-entry. 'A person who has come to see clearly' follows the house wording for right view, but may sound less definite than the Pāli. Should a note explain it?",
+      "'Again' in the title is an inference: the preceding sutta (AN 6.90) says these six have been given up, but this one says only that they can't arise. 'Six Things That Can't Arise' would be the stricter title.",
+      "sakkāyadiṭṭhi is spelled out using the five khandhas, following the standard explanation elsewhere in the suttas (e.g. MN 44). The Pāli here has only the bare term. Sujato has 'substantialist view'; others have 'identity view' or 'personality view'.",
+      "apāyagamanīya literally means 'leading to apāya' (loss, a state of misery). 'Strong enough to' is interpretive: it marks that only the kinds of wanting, hatred and confusion that lead there are ruled out, not every kind. 'Of the kind that leads to' would be more literal.",
+      "sīlabbataparāmāsa: parāmāsa can mean grasping or misapprehending. 'Clinging to rules and rituals' takes the first sense; Sujato takes the second. It should not be read as saying that ethical rules are themselves bad.",
+      "The Pāli names no speaker or setting, so none was added. The address 'bhikkhave' implies the Buddha speaking to the monks.",
+      "sakkāyadiṭṭhi: the draft spells this out as a view of a self in the five khandhas, which the Pāli here doesn't list. Elsewhere (e.g. MN 44) the view takes four forms for each khandha: it is the self, the self has it, it is in the self, or the self is in it. Is \"a self in body, feelings...\" broad enough to cover all four?",
+      "diṭṭhisampanno puggalo: this usually means someone who has reached at least stream-entry, not just anyone who sees things clearly. Is \"a person who has come to see clearly\" enough, or does it need a short note?"
+    ]
+  }
+}

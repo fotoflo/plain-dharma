@@ -1,0 +1,88 @@
+{
+  "uid": "an5.4",
+  "status": "AI draft, not reviewed",
+  "title": "Carried to Hell, Carried to Heaven",
+  "subtitle": "Five qualities that land a monk in hell, and five that land him in heaven. Told in plain modern English.",
+  "pali_name": "Yathābhatasutta",
+  "category": "Life and death",
+  "tags": [
+    "heaven and hell",
+    "karma",
+    "faith",
+    "laziness",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:25:10.944Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0752,
+    "output_tokens": 1624
+  },
+  "passages": [
+    {
+      "from": "an5.4:1.1",
+      "to": "an5.4:1.2",
+      "en": "\"Monks, a monk with five qualities ends up in hell, as surely as if he'd been carried there and put down. Which five?",
+      "pali": "“Pañcahi, bhikkhave, dhammehi samannāgato bhikkhu yathābhataṁ nikkhitto evaṁ niraye. Katamehi pañcahi?",
+      "sujato": "“Mendicants, a mendicant with five qualities is placed in hell as if delivered there. What five?"
+    },
+    {
+      "from": "an5.4:1.3",
+      "to": "an5.4:1.3",
+      "en": "1. He has no faith.\n2. He has no sense of shame.\n3. He isn't afraid of doing wrong.\n4. He's lazy.\n5. He has no wisdom.",
+      "pali": "Idha, bhikkhave, bhikkhu assaddho hoti, ahiriko hoti, anottappī hoti, kusīto hoti, duppañño hoti.",
+      "sujato": "It’s when a mendicant is faithless, shameless, imprudent, lazy, and witless."
+    },
+    {
+      "from": "an5.4:1.4",
+      "to": "an5.4:1.4",
+      "en": "\"A monk with these five qualities ends up in hell, as surely as if he'd been carried there and put down.",
+      "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgato bhikkhu yathābhataṁ nikkhitto evaṁ niraye.",
+      "sujato": "A mendicant with these five qualities is placed in hell as if delivered there."
+    },
+    {
+      "from": "an5.4:2.1",
+      "to": "an5.4:2.2",
+      "en": "\"A monk with five qualities ends up in heaven, as surely as if he'd been carried there and put down. Which five?",
+      "pali": "Pañcahi, bhikkhave, dhammehi samannāgato bhikkhu yathābhataṁ nikkhitto evaṁ sagge. Katamehi pañcahi?",
+      "sujato": "A mendicant with five qualities is placed in heaven as if delivered there. What five?"
+    },
+    {
+      "from": "an5.4:2.3",
+      "to": "an5.4:2.3",
+      "en": "1. He has faith.\n2. He has a sense of shame.\n3. He's afraid of doing wrong.\n4. He's energetic.\n5. He's wise.",
+      "pali": "Idha, bhikkhave, bhikkhu saddho hoti, hirīmā hoti, ottappī hoti, āraddhavīriyo hoti, paññavā hoti.",
+      "sujato": "It’s when a mendicant is faithful, conscientious, prudent, energetic, and wise."
+    },
+    {
+      "from": "an5.4:2.4",
+      "to": "an5.4:2.4",
+      "en": "\"A monk with these five qualities ends up in heaven, as surely as if he'd been carried there and put down.\"",
+      "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgato bhikkhu yathābhataṁ nikkhitto evaṁ sagge”ti.",
+      "sujato": "A mendicant with these five qualities is placed in heaven as if delivered there.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.4:2.5",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "yathābhataṁ nikkhitto: read as 'put down as if carried there', with 'as surely as' added to bring out the force of the idiom. Some translators take it as 'as if brought there and dropped', and Sujato's title is 'Cast Down', but the same phrase is used for heaven, so a neutral 'put down' fits both halves.",
+      "hirī and ottappa: rendered as a sense of shame and being afraid of doing wrong. Ottappa is often explained as fear of the consequences or of blame; the Pāli here does not spell this out.",
+      "\"yathābhataṁ nikkhitto\" (1.1, 1.4, 2.1, 2.4) is an idiom, literally \"put down as if carried there\". The draft reads it as stressing certainty (\"as surely as if\"). This is well supported, but \"surely\" is not a separate word in the Pāli. Is that reading fine to keep?"
+    ]
+  }
+}

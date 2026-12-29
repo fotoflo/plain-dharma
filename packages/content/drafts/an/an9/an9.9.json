@@ -1,0 +1,73 @@
+{
+  "uid": "an9.9",
+  "status": "AI draft, not reviewed",
+  "title": "Nine Kinds of People",
+  "subtitle": "The Buddha lists nine kinds of people, from the fully awakened to the ordinary. Told in plain modern English.",
+  "pali_name": "Puggalasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:38:39.620Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0747,
+    "output_tokens": 1878
+  },
+  "passages": [
+    {
+      "from": "an9.9:1.1",
+      "to": "an9.9:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are nine kinds of people in the world. Which nine?",
+      "pali": "“Navayime, bhikkhave, puggalā santo saṁvijjamānā lokasmiṁ. Katame nava?",
+      "sujato": "“Mendicants, these nine individuals are found in the world. What nine?"
+    },
+    {
+      "from": "an9.9:1.3",
+      "to": "an9.9:1.3",
+      "en": "1. \"Someone who is fully awakened\n2. \"Someone practicing to become fully awakened\n3. \"A non-returner\n4. \"Someone practicing to become a non-returner\n5. \"A once-returner\n6. \"Someone practicing to become a once-returner\n7. \"A stream-enterer\n8. \"Someone practicing to become a stream-enterer\n9. \"An ordinary person\n\n*(There are four stages of awakening, listed here from the top down. For each one, there's the person who has reached it and the person practicing to reach it. A stream-enterer is sure to wake up, within seven more lives at most. A once-returner will come back to this world only once. A non-returner won't come back to this world at all. Someone fully awakened, an arahant, won't be born again anywhere.)*",
+      "pali": "Arahā, arahattāya paṭipanno, anāgāmī, anāgāmiphalasacchikiriyāya paṭipanno, sakadāgāmī, sakadāgāmiphalasacchikiriyāya paṭipanno, sotāpanno, sotāpattiphalasacchikiriyāya paṭipanno, puthujjano—",
+      "sujato": "The perfected one and the one practicing for perfection. The non-returner and the one practicing to realize the fruit of non-return. The once-returner and the one practicing to realize the fruit of once-return. The stream-enterer and the one practicing to realize the fruit of stream-entry. And the ordinary person."
+    },
+    {
+      "from": "an9.9:1.4",
+      "to": "an9.9:1.4",
+      "en": "\"These are the nine kinds of people in the world.\"",
+      "pali": "ime kho, bhikkhave, nava puggalā santo saṁvijjamānā lokasmin”ti.",
+      "sujato": "These are the nine individuals found in the world.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an9.9:1.5",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an9.9:1.3",
+        "problem": "The note says all eight are \"at\" the four stages, but the Pāli separates those who have reached a stage from those still practicing to reach it.",
+        "pali": "sotāpanno, sotāpattiphalasacchikiriyāya paṭipanno",
+        "before": "1. \"Someone who is fully awakened\n2. \"Someone practicing to become fully awakened\n3. \"A non-returner\n4. \"Someone practicing to become a non-returner\n5. \"A once-returner\n6. \"Someone practicing to become a once-returner\n7. \"A stream-enterer\n8. \"Someone practicing to become a stream-enterer\n9. \"An ordinary person\n\n*(The first eight are at the four stages of awakening, listed here from the top down. A stream-enterer is sure to wake up, within seven more lives at most. A once-returner will come back to this world only once. A non-returner won't come back to this world at all. Someone fully awakened, an arahant, won't be born again anywhere.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli opens directly with the Buddha's words and names no speaker. \"The Buddha said to the monks\" was added to match the published talks, based on the address \"bhikkhave\".",
+      "The note explaining the four stages is not in this sutta. It draws on standard definitions found elsewhere in the canon, because the names alone would mean little to a new reader. Should it stay?",
+      "\"Phalasacchikiriyāya paṭipanno\" is literally \"practicing to realize the fruit of\" each stage. It is given here as \"practicing to become\" one, which drops the image of the fruit.",
+      "\"Arahā\" is given as \"someone who is fully awakened\", following the published talks, with \"arahant\" only in the note. Is that the preferred house wording?",
+      "Paṭipanno is translated as \"practicing to become\", meaning someone working toward the stage over time. The later commentarial tradition ties this person to the brief path moment just before the fruit. Is the plain reading the one to keep?"
+    ]
+  }
+}

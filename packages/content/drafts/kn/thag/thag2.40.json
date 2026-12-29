@@ -1,0 +1,109 @@
+{
+  "uid": "thag2.40",
+  "status": "AI draft, not reviewed",
+  "title": "Rag-Rice, Wake Up!",
+  "subtitle": "A short, sharp scolding for a monk who nods off among the other monks. Told in plain modern English.",
+  "pali_name": "Kappaṭakurattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "laziness",
+    "meditation",
+    "community"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:15:36.994Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1148,
+    "output_tokens": 3875
+  },
+  "passages": [
+    {
+      "from": "thag2.40:1.1",
+      "to": "thag2.40:1.4",
+      "en": "*(These verses are kept under the name of the monk Kappaṭakura. His name means \"Rag-Rice.\" \"The deathless\" is another name for nirvana.)*\n\n> \"This one's a rag, this Rag-Rice!  \n> The clear pot of the deathless is full to overflowing,  \n> and in it is a full measure of the teaching.  \n> The path is made for gathering states of deep stillness.",
+      "pali": "“Ayamiti kappaṭo kappaṭakuro, Acchāya atibharitāya; Amataghaṭikāyaṁ dhammakaṭamatto, Katapadaṁ jhānāni ocetuṁ.",
+      "sujato": "This chap, “Rag-rice”, he sure is a rag! Into the vase of freedom from death, <j>polished and overflowing, sufficient teaching has been poured; the path to build up absorptions has been laid out."
+    },
+    {
+      "from": "thag2.40:2.1",
+      "to": "thag2.40:2.4",
+      "en": "> \"No nodding off, Rag!  \n> Don't make me smack you on the ear!  \n> You don't know when enough is enough, Rag,  \n> nodding off in the middle of the community of monks!\"",
+      "pali": "Mā kho tvaṁ kappaṭa pacālesi, Mā tvaṁ upakaṇṇamhi tāḷessaṁ; Na hi tvaṁ kappaṭa mattamaññāsi, Saṅghamajjhamhi pacalāyamāno”ti.",
+      "sujato": "Don’t nod off, Rag— I’ll smack your ear! You know no limit, nodding off in the midst of the Saṅgha!"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.40:2.5",
+      "pali": "… Kappaṭakuro thero …"
+    },
+    {
+      "id": "thag2.40:2.6",
+      "pali": "vaggo catuttho."
+    },
+    {
+      "id": "thag2.40:3.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "thag2.40:3.1",
+      "pali": "Migasiro sivako ca,"
+    },
+    {
+      "id": "thag2.40:3.2",
+      "pali": "upavāṇo ca paṇḍito;"
+    },
+    {
+      "id": "thag2.40:3.3",
+      "pali": "Isidinno ca kaccāno,"
+    },
+    {
+      "id": "thag2.40:3.4",
+      "pali": "nitako ca mahāvasī;"
+    },
+    {
+      "id": "thag2.40:3.5",
+      "pali": "Poṭiriyaputto nisabho,"
+    },
+    {
+      "id": "thag2.40:3.6",
+      "pali": "usabho kappaṭakuroti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.40:1.1",
+        "problem": "\"Has been poured into it\" is Sujato's wording and not in the Pāli, \"full to the brim\" undersells \"overfull\", the plural jhānas are flattened into one stillness, and \"the deathless\" is left unexplained.",
+        "pali": "Acchāya atibharitāya; Amataghaṭikāyaṁ dhammakaṭamatto; jhānāni ocetuṁ",
+        "before": "*(These verses are kept under the name of the monk Kappaṭakura. His name means \"Rag-Rice.\")*\n\n> \"This one's a rag, this Rag-Rice!  \n> The clear pot of the deathless is full to the brim.  \n> A full measure of the teaching has been poured into it.  \n> The path has been made for building up deep stillness."
+      },
+      {
+        "from": "thag2.40:2.1",
+        "problem": "The first line repeats Sujato word for word, and the second loses the Pāli's own \"don't\" (literally \"don't let me hit you by the ear\").",
+        "pali": "Mā kho tvaṁ kappaṭa pacālesi, Mā tvaṁ upakaṇṇamhi tāḷessaṁ",
+        "before": "> \"Don't nod off, Rag,  \n> or I'll smack you on the ear!  \n> You don't know when enough is enough, Rag,  \n> nodding off in the middle of the community of monks!\""
+      }
+    ],
+    "open_questions": [
+      "1.1: \"Ayamiti kappaṭo kappaṭakuro\" is obscure. The commentary takes it as the monk's attachment to his old rags (\"this is my rag\"). I read it as a scolding pun on his name, as Sujato does.",
+      "1.2-1.3: The grammar is difficult and the text may be corrupt. \"Acchāya\" is taken as \"clear\" (Sujato: \"polished\"), describing the pot along with \"atibharitāya\", \"overfull\". \"Dhammakaṭamatto\" is taken as a measure of the teaching poured into the pot; the verb \"poured\" is supplied, since the Pāli has none.",
+      "1.4: \"Katapadaṁ jhānāni ocetuṁ\" is taken as \"a path made for building up the jhānas\". \"Deep stillness\" stands for jhāna, matching the published talks.",
+      "2.2: The Pāli literally says \"don't let me smack you near the ear\". It is given as a threat, \"or I'll smack you on the ear\".",
+      "Speaker: the verses don't say who is talking. The commentary says it is the Buddha, scolding Kappaṭakura for dozing in the assembly. The translation leaves the speaker unnamed; decide whether to add this in a note.",
+      "1.1: \"Ayamiti kappaṭo kappaṭakuro\" is obscure. It may be the speaker mocking the monk (as here and in Sujato), or it may report the monk's own thought about his rag, \"this is my rag\", as the commentary is understood to take it. Which should we follow?",
+      "1.3: \"dhammakaṭamatto\" is difficult and the reading may be uncertain. Is \"a full measure of the teaching\" right, and how does it relate to the pot, which is in the locative?",
+      "1.2-1.3: \"amata\" can mean the deathless (nirvana) or the nectar of the gods. Should the image of a pot of nectar be brought out?",
+      "The verses do not name their speaker. The commentary is understood to give them to the Buddha, scolding Kappaṭakura for dozing during a talk. Should a note say so?"
+    ]
+  }
+}

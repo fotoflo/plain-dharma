@@ -1,0 +1,82 @@
+{
+  "uid": "an10.186",
+  "status": "AI draft, not reviewed",
+  "title": "What Builds Up and What Winds Down",
+  "subtitle": "The Buddha lists ten things that lead to building up, and ten that lead to winding down. Told in plain modern English.",
+  "pali_name": "Ācayagāmisutta",
+  "category": "Everyday life",
+  "tags": [
+    "karma",
+    "speech",
+    "honesty",
+    "violence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:57:31.882Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.115,
+    "output_tokens": 3709
+  },
+  "passages": [
+    {
+      "from": "an10.186:1.1",
+      "to": "an10.186:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Monks, I'll teach you what leads to building up, and what leads to winding down. Listen and pay close attention, and I'll speak.\"\n\n\"Yes, sir,\" they answered.\n\nThe Buddha said:",
+      "pali": "“Ācayagāmiñca vo, bhikkhave, dhammaṁ desessāmi apacayagāmiñca. Taṁ suṇātha …pe…",
+      "sujato": "“I will teach you the principle that leads to accumulation and that which leads to dispersal. …"
+    },
+    {
+      "from": "an10.186:1.3",
+      "to": "an10.186:1.6",
+      "en": "\"What leads to building up?\n\n1. Killing living beings\n2. Stealing\n3. Sexual misconduct\n4. Lying\n5. Saying things that divide people\n6. Speaking harshly\n7. Talking nonsense\n8. Wanting what belongs to others\n9. Ill will\n10. Seeing things wrongly\n\n\"That, monks, is what leads to building up.\n\n*(The talk doesn't say what builds up. It's traditionally understood as the round of birth and death, one life after another.)*",
+      "pali": "katamo ca, bhikkhave, ācayagāmī dhammo? Pāṇātipāto …pe… micchādiṭṭhi— ayaṁ vuccati, bhikkhave, ācayagāmī dhammo.",
+      "sujato": "And what is the principle that leads to accumulation? Killing living creatures … wrong view. This is called the principle that leads to accumulation."
+    },
+    {
+      "from": "an10.186:2.1",
+      "to": "an10.186:2.4",
+      "en": "\"And what leads to winding down?\n\n1. Not killing living beings\n2. Not stealing\n3. Not committing sexual misconduct\n4. Not lying\n5. Not saying things that divide people\n6. Not speaking harshly\n7. Not talking nonsense\n8. Not wanting what belongs to others\n9. Having no ill will\n10. Seeing clearly\n\n\"That, monks, is what leads to winding down.\"\n\n*(Seeing clearly is often called Right View, the first step of the Noble Eightfold Path.)*",
+      "pali": "Katamo ca, bhikkhave, apacayagāmī dhammo? Pāṇātipātā veramaṇī …pe… sammādiṭṭhi— ayaṁ vuccati, bhikkhave, apacayagāmī dhammo”ti.",
+      "sujato": "And what is the principle that leads to dispersal? Not killing living creatures … right view. This is called the principle that leads to dispersal.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.186:2.5",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.186:1.3",
+        "problem": "The closing line \"This is called what leads to building up\" is stiff and hard to follow when read aloud.",
+        "pali": "ayaṁ vuccati, bhikkhave, ācayagāmī dhammo",
+        "before": "\"What leads to building up?\n\n1. Killing living beings\n2. Stealing\n3. Sexual misconduct\n4. Lying\n5. Saying things that divide people\n6. Speaking harshly\n7. Talking nonsense\n8. Wanting what belongs to others\n9. Ill will\n10. Seeing things wrongly\n\n\"This is called what leads to building up.\n\n*(The talk doesn't say what builds up. It's traditionally understood as the round of birth and death, one life after another.)*"
+      },
+      {
+        "from": "an10.186:2.1",
+        "problem": "The closing line \"This is called what leads to winding down\" is stiff and hard to follow when read aloud.",
+        "pali": "ayaṁ vuccati, bhikkhave, apacayagāmī dhammo",
+        "before": "\"And what leads to winding down?\n\n1. Not killing living beings\n2. Not stealing\n3. Not committing sexual misconduct\n4. Not lying\n5. Not saying things that divide people\n6. Not speaking harshly\n7. Not talking nonsense\n8. Not wanting what belongs to others\n9. Having no ill will\n10. Seeing clearly\n\n\"This is called what leads to winding down.\"\n\n*(Seeing clearly is often called Right View, the first step of the Noble Eightfold Path.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli never says what is built up (ācaya) or wound down (apacaya). I kept the wording open and put the usual explanation, the round of rebirth, in an italic note. That explanation is from my general knowledge of the tradition, and I haven't checked it against the commentary. Please confirm it or cut the note.",
+      "The Pāli shortens both lists to the first and last items (…pe…). I filled in the middle eight from the standard ten courses of action, which the surrounding talks in this part of AN 10 use.",
+      "The opening 'Listen …pe…' is also shortened. I completed it with the stock formula, including the monks' reply. 'The Buddha said to the monks' is added to identify the speaker, as in the published talks.",
+      "Micchādiṭṭhi is given as 'seeing things wrongly' to pair with the house wording 'seeing clearly' for sammādiṭṭhi. 'Wrong view' would show more plainly that this means holding mistaken beliefs.",
+      "Is \"winding down\" the right opposite of \"building up\" for apacaya (decrease, dismantling)? It can sound like relaxing. \"Wearing away\" or \"taking apart\" may be closer, and the title and subtitle would need to change with it.",
+      "The Pāli doesn't say what is accumulated (ācaya). The note gives the traditional reading, the round of birth and death. Should it also mention the build-up of kamma and defilements, or be left out?"
+    ]
+  }
+}

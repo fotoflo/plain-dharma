@@ -1,0 +1,75 @@
+{
+  "uid": "sn35.67",
+  "status": "AI draft, not reviewed",
+  "title": "Where There Is Suffering",
+  "subtitle": "A monk named Samiddhi asks the Buddha what has to be there before we can speak of suffering. Told in plain modern English.",
+  "pali_name": "Samiddhidukkhapañhāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "cause and effect"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:54:07.615Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1016,
+    "output_tokens": 3415
+  },
+  "passages": [
+    {
+      "from": "sn35.67:1.1",
+      "to": "sn35.67:1.1",
+      "en": "Samiddhi asked the Buddha:\n\n\"Sir, people talk about 'suffering.'",
+      "pali": "“‘Dukkhaṁ, dukkhan’ti, bhante, vuccati.",
+      "sujato": "“Sir, they speak of this thing called ‘suffering’."
+    },
+    {
+      "from": "sn35.67:1.2",
+      "to": "sn35.67:1.2",
+      "en": "\"What has to be there, sir, for there to be suffering, or anything called suffering?\"\n\n\"Samiddhi, where there is the eye, where there are sights, where there is the awareness that comes with seeing, and where there are things for that awareness to know, there is suffering, or something called suffering.\n\n\"It's the same with the ear and sounds, the nose and smells, the tongue and tastes, the body and touches, and the mind and thoughts. Where these are there, along with the awareness that comes with them and things for that awareness to know, there is suffering, or something called suffering.\n\n\"But where there is no eye, where there are no sights, no awareness that comes with seeing, and nothing for that awareness to know, there is no suffering, and nothing called suffering.\n\n\"It's the same with the ear and sounds, the nose and smells, the tongue and tastes, the body and touches, and the mind and thoughts. Where these aren't there, and there's no awareness that comes with them and nothing for that awareness to know, there is no suffering, and nothing called suffering.\"",
+      "pali": "Kittāvatā nu kho, bhante, dukkhaṁ vā assa dukkhapaññatti vā”ti …pe….",
+      "sujato": "How do we define suffering or what is known as suffering?” …"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn35.67:1.3",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn35.67:1.1",
+        "problem": "The closing double quote ends Samiddhi's speech here, but he is still speaking in the next passage, so the question looks as if it comes from a new speaker.",
+        "pali": "“‘Dukkhaṁ, dukkhan’ti, bhante, vuccati. Kittāvatā nu kho, bhante … (one continuous speech, closed only after dukkhapaññatti vā”ti)",
+        "before": "Samiddhi asked the Buddha:\n\n\"Sir, people talk about 'suffering.'"
+      },
+      {
+        "from": "sn35.67:1.2",
+        "problem": "\"Eye awareness\" and \"things to be known by eye awareness\" are stiff, literal renderings that a first-time reader would stumble over; the meaning is right but the wording is not plain.",
+        "pali": "…pe…, filled in from the parallel talk SN 35.65: atthi cakkhu, atthi rūpā, atthi cakkhuviññāṇaṁ, atthi cakkhuviññāṇaviññātabbā dhammā",
+        "before": "\"What has to be there, sir, for there to be suffering, or anything called suffering?\"\n\n\"Samiddhi, where there is the eye, where there are sights, eye awareness, and things to be known by eye awareness, there is suffering, or something called suffering.\n\n\"It's the same with the ear and sounds, the nose and smells, the tongue and tastes, the body and touches, and the mind and thoughts. Where these are there, along with the awareness that goes with them and the things to be known by that awareness, there is suffering, or something called suffering.\n\n\"But where there is no eye, no sights, no eye awareness, and nothing to be known by eye awareness, there is no suffering, and nothing called suffering.\n\n\"It's the same with the ear, the nose, the tongue, the body, and the mind. Where they aren't there, and what they sense isn't there, and there's no awareness that goes with them and nothing to be known by it, there is no suffering, and nothing called suffering.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli gives only the question and then '…pe…'. The Buddha's answer is filled in from the full pattern in SN 35.65, where Samiddhi asks the same question about Māra, with 'suffering' put in Māra's place. Please check it against that talk, and decide whether you want the answer written out here.",
+      "The segments don't name the speakers. Samiddhi comes from the title, and the Buddha as the one answering comes from SN 35.65. I left out that talk's setting (the Bamboo Grove near Rājagaha) because it isn't in this text.",
+      "'Dukkhapaññatti' could mean a description, definition or concept of suffering. I took it as 'anything called suffering'. Sujato has 'what is known as suffering'.",
+      "'Kittāvatā' literally means 'to what extent' or 'in what way'. Sujato takes the question as asking for a definition. I used 'What has to be there' because the answer in the parallel talk says where suffering is and isn't found.",
+      "'Viññāṇa' is 'awareness' here, following the house word for the five khandhas. The published Kaccāna and Kassapa talks use 'consciousness', so you may want to choose one for the talks on the senses.",
+      "'Dhammā' as the objects of the mind is given as 'thoughts', to match the Fire Sermon. The Pāli word is broader and covers anything the mind can know.",
+      "The Pāli given here has only the question and then …pe…. The speaker's name and the whole answer are filled in from the parallel talk SN 35.65 (Samiddhi's question about Māra), with suffering in place of Māra. Please confirm that this expansion is right for SN 35.67.",
+      "Paññatti in dukkhapaññatti is taken as 'something called suffering'. It could also mean the concept or description of suffering. Is the plain wording close enough?"
+    ]
+  }
+}

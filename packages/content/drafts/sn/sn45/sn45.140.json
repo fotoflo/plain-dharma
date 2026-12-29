@@ -1,0 +1,95 @@
+{
+  "uid": "sn45.140",
+  "status": "AI draft, not reviewed",
+  "title": "The Elephant's Footprint",
+  "subtitle": "The Buddha compares being careful to the biggest footprint of all. Told in plain modern English.",
+  "pali_name": "Padasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:25:54.245Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1114,
+    "output_tokens": 3120
+  },
+  "passages": [
+    {
+      "from": "sn45.140:1.1",
+      "to": "sn45.140:1.2",
+      "en": "\"Monks, take the footprints of all the animals that walk the land. Every one of them fits inside an elephant's footprint. The elephant's footprint is called the greatest of them all, because of its size.",
+      "pali": "“Seyyathāpi, bhikkhave, yāni kānici jaṅgalānaṁ pāṇānaṁ padajātāni, sabbāni tāni hatthipade samodhānaṁ gacchanti; hatthipadaṁ tesaṁ aggamakkhāyati, yadidaṁ—mahantattena;",
+      "sujato": "“The footprints of all creatures that walk can fit inside an elephant’s footprint. So an elephant’s footprint is said to be the biggest of them all."
+    },
+    {
+      "from": "sn45.140:1.3",
+      "to": "sn45.140:1.3",
+      "en": "\"It's the same with good qualities, monks. All of them are rooted in being careful, and all of them come together in being careful. Of all those qualities, being careful is called the greatest.\n\n*(The Pāli word is appamāda, often translated as \"diligence\" or \"heedfulness.\")*",
+      "pali": "evameva kho, bhikkhave, ye keci kusalā dhammā, sabbe te appamādamūlakā appamādasamosaraṇā; appamādo tesaṁ dhammānaṁ aggamakkhāyati.",
+      "sujato": "In the same way, all skillful qualities are rooted in diligence and meet at diligence, and diligence is said to be the best of them."
+    },
+    {
+      "from": "sn45.140:1.4",
+      "to": "sn45.140:1.4",
+      "en": "\"When a monk is careful, you can expect that he'll develop the noble eightfold path and keep practicing it.",
+      "pali": "Appamattassetaṁ, bhikkhave, bhikkhuno pāṭikaṅkhaṁ—ariyaṁ aṭṭhaṅgikaṁ maggaṁ bhāvessati ariyaṁ aṭṭhaṅgikaṁ maggaṁ bahulīkarissati.",
+      "sujato": "A mendicant who is diligent can expect to develop and cultivate the noble eightfold path."
+    },
+    {
+      "from": "sn45.140:1.5",
+      "to": "sn45.140:1.6",
+      "en": "\"And how does a careful monk develop the noble eightfold path and keep practicing it?\n\n\"He develops these eight things:\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n\n\"He develops each of them in a way that rests on seclusion, on wanting fading away, and on things coming to an end, and that leads to letting go.",
+      "pali": "Kathañca, bhikkhave, bhikkhu appamatto ariyaṁ aṭṭhaṅgikaṁ maggaṁ bhāveti ariyaṁ aṭṭhaṅgikaṁ maggaṁ bahulīkaroti? Idha, bhikkhave, bhikkhu sammādiṭṭhiṁ bhāveti vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ …pe… sammāsamādhiṁ bhāveti vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ …",
+      "sujato": "And how does a mendicant who is diligent develop and cultivate the noble eightfold path? It’s when a mendicant develops right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion, which rely on seclusion, fading away, and cessation, and ripen as letting go. …"
+    },
+    {
+      "from": "sn45.140:1.7",
+      "to": "sn45.140:1.7",
+      "en": "\"That, monks, is how a careful monk develops the noble eightfold path and keeps practicing it.\"",
+      "pali": "evaṁ kho, bhikkhave, bhikkhu appamatto ariyaṁ aṭṭhaṅgikaṁ maggaṁ bhāveti ariyaṁ aṭṭhaṅgikaṁ maggaṁ bahulīkarotī”ti.",
+      "sujato": "That’s how a mendicant who is diligent develops and cultivates the noble eightfold path.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn45.140:1.8",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn45.140:1.1",
+        "problem": "\"That's why\" adds a link the Pāli doesn't have and gives a second reason alongside \"because of its size\", which is the only reason the Pāli states.",
+        "pali": "hatthipadaṁ tesaṁ aggamakkhāyati, yadidaṁ—mahantattena",
+        "before": "\"Monks, take the footprints of all the animals that walk the land. Every one of them fits inside an elephant's footprint. That's why the elephant's footprint is called the greatest of them all: because of its size."
+      },
+      {
+        "from": "sn45.140:1.5",
+        "problem": "\"Stepping back\" is wrong for viveka (seclusion, being apart) and suggests pausing to get perspective, and the bare \"on ending\" makes the sentence hard to follow.",
+        "pali": "vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ",
+        "before": "\"And how does a careful monk develop the noble eightfold path and keep practicing it?\n\n\"He develops these eight things:\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n\n\"He develops each of them in a way that depends on stepping back, on wanting fading away, and on ending, and that leads to letting go."
+      }
+    ],
+    "open_questions": [
+      "appamāda (1.3 onward): rendered 'being careful', matching 'with care' in the published talks. It also carries the sense of diligence or not being negligent, so an italic note gives the common translations. The house list has no fixed word for it.",
+      "viveka, virāga, nirodha, vossagga (1.6): rendered 'stepping back', 'wanting fading away', 'ending' and 'letting go'. The Pāli does not say what one is secluded from or what ends. Virāga can mean either fading away or dispassion, and 'wanting' is supplied to bring out the second sense.",
+      "The source abbreviates the middle six path factors with …pe… (1.6). They are filled in from the standard list, and the phrase about stepping back, fading, ending and letting go is stated once for all eight.",
+      "The source does not name the speaker or give a setting in these segments, so none has been added to the text. The subtitle names the Buddha as the speaker.",
+      "Viveka, virāga and nirodha have no stated object here. Is \"seclusion, wanting fading away, and things coming to an end\" the best plain wording, or should nirodha be tied to craving or suffering? The same choice should be used wherever this formula appears.",
+      "The ellipsis at the end of 1.6 may stand for the alternative endings used elsewhere in this chapter (such as the removal of greed, hatred and delusion). Should the talk mention them, or is the seclusion version enough?",
+      "Is \"being careful\" strong enough for appamāda, which also carries the sense of diligence and not being negligent? The note helps, but the term is the point of the talk."
+    ]
+  }
+}

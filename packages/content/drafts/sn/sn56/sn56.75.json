@@ -1,0 +1,59 @@
+{
+  "uid": "sn56.75",
+  "status": "AI draft, not reviewed",
+  "title": "Few People Give Up Backbiting",
+  "subtitle": "The Buddha compares a bit of dust on his fingernail with the whole earth to show how few give up divisive talk. Told in plain modern English.",
+  "pali_name": "Pesuññasutta",
+  "category": "Everyday life",
+  "tags": [
+    "speech",
+    "conflict",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:45:06.906Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0899,
+    "output_tokens": 2900
+  },
+  "passages": [
+    {
+      "from": "sn56.75:1.1",
+      "to": "sn56.75:1.1",
+      "en": "The Buddha picked up a little dust on the tip of his fingernail and asked the monks, \"What do you think? Which is more: this little bit of dust on my fingernail, or the great earth?\"\n\n\"The great earth is far more, sir. The dust on your fingernail is tiny. Next to the earth, it doesn't even count as a fraction.\"\n\n\"In the same way, monks, few beings give up talk that turns people against each other. Far more beings don't give it up.\n\n\"Why is that? Because they haven't seen the four noble truths: suffering, where it comes from, how it ends, and the way there.\n\n\"So, monks, make an effort to understand: 'This is suffering. This is where it comes from. This is how it ends. This is the way there.'\"",
+      "pali": "… “Evameva kho, bhikkhave, appakā te sattā ye pisuṇāya vācāya paṭiviratā; atha kho eteva bahutarā sattā ye pisuṇāya vācāya appaṭiviratā …pe….",
+      "sujato": "“… the sentient beings who refrain from backbiting are few, while those who don’t refrain are many. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.75:1.2",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn56.75:1.1",
+        "problem": "\"Backbiting\" is Sujato's word and is not quite the meaning (pisuṇā vācā is talk that divides people, not just talk behind someone's back), and the draft then had to add a definition the Pāli doesn't have.",
+        "pali": "appakā te sattā ye pisuṇāya vācāya paṭiviratā; atha kho eteva bahutarā sattā ye pisuṇāya vācāya appaṭiviratā",
+        "before": "The Buddha picked up a little dust on the tip of his fingernail and asked the monks, \"What do you think? Which is more: this little bit of dust on my fingernail, or the great earth?\"\n\n\"The great earth is far more, sir. The dust on your fingernail is tiny. Next to the earth, it doesn't even count as a fraction.\"\n\n\"In the same way, monks, few beings give up backbiting, talk that turns people against each other. Far more beings don't give it up.\n\n\"Why is that? Because they haven't seen the four noble truths: suffering, where it comes from, how it ends, and the way there.\n\n\"So, monks, make an effort to understand: 'This is suffering. This is where it comes from. This is how it ends. This is the way there.'\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli given here is only the middle of the talk, with an ellipsis on each side. The opening (the dust on the fingernail and the great earth) and the ending (the four noble truths) are filled in from the standard pattern of this series, as set out in full at SN 56.61. That was done from memory, not from supplied text, so please check it against that sutta. If you want only the words printed in this segment, keep just the paragraph beginning \"In the same way, monks\".",
+      "Pisuṇā vācā is translated as \"backbiting, talk that turns people against each other\". The short explanation is added because the Pāli term means divisive speech, carrying tales to split people up, which is narrower than ordinary gossip.",
+      "The title also uses \"Backbiting\", and says \"People\" where the Pāli has beings (sattā). To match the corrected passage, consider \"Few Give Up Talk That Divides People\".",
+      "The source segment gives only the central sentence, with \"…\" before it and \"…pe…\" after it. The fingernail opening and the four truths ending are filled in from the full pattern earlier in this chapter (SN 56.61). Please confirm that wording against the full Pāli there, since it was not supplied for this check."
+    ]
+  }
+}

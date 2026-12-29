@@ -1,0 +1,90 @@
+{
+  "uid": "thag1.1",
+  "status": "AI draft, not reviewed",
+  "title": "Let It Rain",
+  "subtitle": "The opening of the Verses of the Senior Monks, and its first poem, by a monk named Subhūti. Told in plain modern English.",
+  "pali_name": "Subhūtittheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "peace",
+    "freedom",
+    "simple living",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:07:40.809Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1234,
+    "output_tokens": 3699
+  },
+  "passages": [
+    {
+      "from": "thag1.1:1.0.1",
+      "to": "thag1.1:1.0.2",
+      "heading": "How the Verses Came About",
+      "en": "Homage to the Buddha, the worthy one, who woke up fully by himself.",
+      "pali": "Nidānagāthā Namo tassa Bhagavato Arahato Sammāsambuddhassa.",
+      "sujato": "Background Homage to him, the blessed one, the perfected one, the fully awakened Buddha!"
+    },
+    {
+      "from": "thag1.1:1.1",
+      "to": "thag1.1:1.4",
+      "en": "> Like the roar of lions,  \n> sharp-toothed, in a mountain cave,  \n> hear the verses of those who trained their minds,  \n> verses that tell of themselves.",
+      "pali": "Sīhānaṁva nadantānaṁ, dāṭhīnaṁ girigabbhare; Suṇātha bhāvitattānaṁ, gāthā atthūpanāyikā.",
+      "sujato": "Like the lions of mighty fang who roar in mountain caves— hear now from those who’ve practiced well their own verses about themselves."
+    },
+    {
+      "from": "thag1.1:2.1",
+      "to": "thag1.1:2.4",
+      "en": "> They had their names, they had their clans,  \n> and they lived by the teaching.  \n> Each with their own firm commitment, and wise,  \n> they lived without growing lazy.",
+      "pali": "Yathānāmā yathāgottā, yathādhammavihārino; Yathādhimuttā sappaññā, vihariṁsu atanditā.",
+      "sujato": "What their name, and what their clan, and how they lived by the teaching; how dedicated were those wise ones, as they meditated tirelessly."
+    },
+    {
+      "from": "thag1.1:3.1",
+      "to": "thag1.1:3.4",
+      "en": "> They saw clearly, in one thing after another,  \n> and reached the place that never passes away.  \n> Looking back on the work they had finished,  \n> they spoke of it like this.",
+      "pali": "Tattha tattha vipassitvā, phusitvā accutaṁ padaṁ; Katantaṁ paccavekkhantā, imamatthamabhāsisuṁ.",
+      "sujato": "Clearly discerning in every case, they reached the state that does not pass. Reviewing their completed task, they spoke about it in these words."
+    },
+    {
+      "from": "thag1.1:4.0",
+      "to": "thag1.1:4.4",
+      "heading": "Subhūti",
+      "en": "> \"My little hut is roofed and pleasant, and the wind can't get in.  \n> So rain, sky, as much as you like!  \n> My mind is perfectly still, and it's free.  \n> I keep up my effort. So rain, sky!\"",
+      "pali": "Subhūtittheragāthā “Channā me kuṭikā sukhā nivātā, Vassa deva yathāsukhaṁ; Cittaṁ me susamāhitaṁ vimuttaṁ, Ātāpī viharāmi vassa devā”ti.",
+      "sujato": "Subhūti My hut is roofed and pleasant, sheltered from the wind: so rain, heavens, as you please! My mind is serene and freed, I practice wholeheartedly: so rain, heavens!"
+    },
+    {
+      "from": "thag1.1:4.5",
+      "to": "thag1.1:4.5",
+      "en": "That is the verse spoken by the senior monk Subhūti.",
+      "pali": "Itthaṁ sudaṁ āyasmā subhūtitthero gāthaṁ abhāsitthāti.",
+      "sujato": "That is how this verse was recited by the senior venerable Subhūti."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.4 atthūpanāyikā: could mean verses 'about themselves' (reading attūpanāyikā, as Sujato does) or verses 'that lead to the goal' or 'to what is meaningful' (attha, as the text here is spelled). I followed 'about themselves', which fits the next verse on their names and clans, but the spelling supports the other reading.",
+      "2.3 yathādhimuttā: 'according to what they were committed to'. It may refer to each monk's particular commitment or way of being freed, or to how dedicated they were. I chose 'each with their own firm commitment'.",
+      "3.1 tattha tattha vipassitvā: 'seeing clearly here and there' could mean in each thing they examined, or in the various places they lived. I chose the first.",
+      "4.2 and 4.4 deva: the word means both 'god' and 'rain cloud' or 'sky'. I used 'sky', so the sense that a rain god is being spoken to is less visible. 'Rain, god' is the alternative.",
+      "Heading at 1.0.1: \"How the Verses Came About\" doesn't fit. Nidānagāthā means \"introductory verses\", and these stanzas introduce the monks without telling how the poems came about. The heading is outside the passage text, so it can't be fixed in a correction. Suggested replacement: \"Opening Verses\".",
+      "1.4 atthūpanāyikā: the printed Pāli has atth-, which can be read as \"leading to the goal\" or \"about what matters\". The draft's \"verses that tell of themselves\" (like Sujato's) follows the reading attūpanāyikā, \"about themselves\". Which should we follow?",
+      "2.1 yathānāmā yathāgottā: yathā means \"as\" or \"according to\" (whatever each one's name and clan was). Is \"They had their names, they had their clans\" clear enough, or would \"Each with his own name, each with his own clan\" be better?",
+      "4.2 and 4.4 deva: this can mean the sky or rain cloud, or the god who sends rain. The draft has \"sky\". Should the god be kept, for example \"rain, god of the sky\"?",
+      "1.0.2 sammāsambuddhassa: \"by himself\" follows the traditional explanation of sam- as \"by oneself\". The bare word can also be read simply as \"fully and rightly awakened\". Keep \"by himself\"?"
+    ]
+  }
+}

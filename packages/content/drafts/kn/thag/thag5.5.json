@@ -1,0 +1,90 @@
+{
+  "uid": "thag5.5",
+  "status": "AI draft, not reviewed",
+  "title": "Vaḍḍha Thanks His Mother",
+  "subtitle": "A monk named Vaḍḍha tells how his mother's words spurred him on until he woke up. Told in plain modern English.",
+  "pali_name": "Vaḍḍhattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "family",
+    "effort",
+    "freedom",
+    "gratitude"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:17:50.920Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1245,
+    "output_tokens": 3760
+  },
+  "passages": [
+    {
+      "from": "thag5.5:1.1",
+      "to": "thag5.5:1.6",
+      "en": "> \"How good it was that my mother  \n> showed me the prod!  \n> I heard what she said,  \n> and with her advice  \n> I worked hard, with my mind made up,  \n> and reached the highest awakening.",
+      "pali": "“Sādhū hi kira me mātā, Patodaṁ upadaṁsayi; Yassāhaṁ vacanaṁ sutvā, Anusiṭṭho janettiyā; Āraddhavīriyo pahitatto, Patto sambodhimuttamaṁ.",
+      "sujato": "Oh so well was the goad shown to me by my mother, on hearing whose words, advised by my mother, energetic and resolute, I realized supreme awakening."
+    },
+    {
+      "from": "thag5.5:2.1",
+      "to": "thag5.5:2.4",
+      "en": "> \"I'm fully awakened, worthy of gifts.  \n> I have the three knowledges,  \n> and I've seen what is free from death.  \n> I've beaten Namuci's army,  \n> and I live with nothing tainting my mind.\n\n*(The three knowledges are remembering past lives, seeing how beings die and are reborn, and knowing that the mind's taints have ended. Namuci is another name for Māra, the tempter.)*",
+      "pali": "Arahā dakkhiṇeyyomhi, tevijjo amataddaso; Jetvā namucino senaṁ, viharāmi anāsavo.",
+      "sujato": "I’m perfected, worthy of offerings, master of the three knowledges, <j>seer of freedom from death. I’ve conquered the army of Namuci, and live without defilements."
+    },
+    {
+      "from": "thag5.5:3.1",
+      "to": "thag5.5:3.4",
+      "en": "> \"The taints that were in me,  \n> inside and outside,  \n> are all cut off, with none left over,  \n> and they won't come up again.",
+      "pali": "Ajjhattañca bahiddhā ca, ye me vijjiṁsu āsavā; Sabbe asesā ucchinnā, na ca uppajjare puna.",
+      "sujato": "Those defilements that were found in me, internally and externally, are all cut off without remainder, and will not arise again."
+    },
+    {
+      "from": "thag5.5:4.1",
+      "to": "thag5.5:4.4",
+      "en": "> \"The sister, sure of herself,  \n> told me this:  \n> 'Surely there's no longing in me either,  \n> and no tangle of craving in you.'\n\n*(\"Sister\" is a way of speaking of a nun. Here it most likely means his mother, who was a nun herself.)*",
+      "pali": "Visāradā kho bhaginī, etamatthaṁ abhāsayi; ‘Apihā nūna mayipi, vanatho te na vijjati’.",
+      "sujato": "My self-assured sister said this to me: ‘Now neither you nor I have any snarls.’"
+    },
+    {
+      "from": "thag5.5:5.1",
+      "to": "thag5.5:5.4",
+      "en": "> \"Suffering has been brought to its end.  \n> This body is the last  \n> in the round of birth and death.  \n> Now there are no more lives to come.\"",
+      "pali": "Pariyantakataṁ dukkhaṁ, antimoyaṁ samussayo; Jātimaraṇasaṁsāro, natthi dāni punabbhavo”ti.",
+      "sujato": "Suffering is at an end; this bag of bones is my last in the transmigration through births and deaths; now there’ll be no more future lives.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag5.5:5.5",
+      "pali": "… Vaḍḍho thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag5.5:4.1",
+        "problem": "\"My sister\" adds a \"my\" the Pāli lacks and makes readers think of a sibling, when \"sister\" is how a nun is spoken of and most likely means his mother; the quoted line also turns \"nūna\" (surely) into \"now\" and drops \"pi\" (too, either).",
+        "pali": "Visāradā kho bhaginī ... Apihā nūna mayipi",
+        "before": "> \"My sister, sure of herself,  \n> told me this:  \n> 'There's no longing in me now,  \n> and no tangle of craving in you.'"
+      }
+    ],
+    "open_questions": [
+      "4.1: 'Sister' (bhaginī) may mean Vaḍḍha's mother, who was a nun, addressed or described as a sister in the monastic community. The verse doesn't say so, so the translation keeps 'my sister' without explaining it.",
+      "4.1-4.4: The grammar and the speaker are uncertain. We follow the quotation marks in the Pāli edition, so the sister speaks both lines: no longing in her, no craving in him. 'Mayipi' could instead mean 'even for me', giving 'You have no longing, even for me, and no craving is found in you.' A similar verse in the nuns' collection (Thig 9) has Vaḍḍha saying the last line to his mother.",
+      "2.4 and 3.2: Āsava has no house word. We used 'taints' and 'nothing tainting my mind'. Please check this against other talks.",
+      "3.1: 'Inside and outside' (ajjhattañca bahiddhā ca) is kept literally. It may mean taints concerning oneself and taints concerning other people or outside things.",
+      "Who is the \"sister\" (bhaginī) in 4.1? The matching poem of Vaḍḍha's mother (Thig 9.1) has very similar lines addressed to her as his mother, which suggests she is meant here, but the word alone could mean a sibling or another nun. Please confirm the note.",
+      "In 4.3, \"apihā nūna mayipi\" is read as \"surely there's no longing in me either\", with the sister speaking of herself and then of Vaḍḍha. Is this the best division of the line, and is \"apihā\" rightly taken as absence of longing?"
+    ]
+  }
+}

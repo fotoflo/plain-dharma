@@ -1,0 +1,73 @@
+{
+  "uid": "sn22.13",
+  "status": "AI draft, not reviewed",
+  "title": "Five Things That Are Suffering",
+  "subtitle": "A very short talk on body and mind, and how seeing them clearly sets you free. Told in plain modern English.",
+  "pali_name": "Dukkhasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:57:23.918Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0731,
+    "output_tokens": 1948
+  },
+  "passages": [
+    {
+      "from": "sn22.13:1.1",
+      "to": "sn22.13:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthinidānaṁ.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn22.13:1.2",
+      "to": "sn22.13:1.2",
+      "en": "\"Monks, the body is suffering. Feelings are suffering. Perceptions are suffering. Impulses are suffering. Awareness is suffering.",
+      "pali": "“Rūpaṁ, bhikkhave, dukkhaṁ, vedanā dukkhā, saññā dukkhā, saṅkhārā dukkhā, viññāṇaṁ dukkhaṁ.",
+      "sujato": "“Mendicants, form, feeling, perception, choices, and consciousness are suffering."
+    },
+    {
+      "from": "sn22.13:1.3",
+      "to": "sn22.13:1.4",
+      "en": "\"When a well-taught student of the noble ones sees this, they grow weary of the body, of feelings, of perceptions, of impulses, and of awareness. As they grow weary of them, their desire fades away. When it fades, they're free. When they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "Evaṁ passaṁ …pe… nāparaṁ itthattāyāti pajānātī”ti.",
+      "sujato": "Seeing this … They understand: ‘… there is nothing further for this place.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn22.13:1.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn22.13:1.3",
+        "problem": "\"Grow disenchanted\" and \"Being disenchanted, their desire fades away\" are stiff, scholarly English, and the second is a dangling phrase; the meaning is right but needs plainer words.",
+        "pali": "Evaṁ passaṁ …pe… (in full in the parallel talks: rūpasmimpi nibbindati … nibbindaṁ virajjati; virāgā vimuccati)",
+        "before": "\"When a well-taught student of the noble ones sees this, they grow disenchanted with the body, with feelings, with perceptions, with impulses, and with awareness. Being disenchanted, their desire fades away. When it fades, they're free. When they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli abbreviates after \"Evaṁ passaṁ\" (…pe…). The missing steps (the well-taught student of the noble ones, disenchantment, fading of desire, freedom, knowing one is free) are filled in from the standard passage, as in the neighbouring talk SN 22.12.",
+      "\"Nāparaṁ itthattāya\" is literally \"nothing further for this state of being\". It is given here as \"there is no more becoming\" to match the published talks.",
+      "The source says only \"Sāvatthinidānaṁ\" (set at Sāvatthī). That the Buddha is the speaker, addressing the monks, is taken from the standard opening and from \"bhikkhave\".",
+      "The Pāli shortens the middle of the talk with …pe…. The passage is filled in from the standard formula in the neighbouring talks (sutavā ariyasāvako … nibbindati … virajjati … vimuccati). Is that the full wording intended here?",
+      "Is \"grow weary of\" the best plain wording for nibbindati, or would something like \"lose their fascination with\" be better across the whole series?"
+    ]
+  }
+}

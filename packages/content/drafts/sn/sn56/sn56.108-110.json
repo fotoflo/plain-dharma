@@ -1,0 +1,60 @@
+{
+  "uid": "sn56.108-110",
+  "status": "AI draft, not reviewed",
+  "title": "When Gods Die",
+  "subtitle": "Three very short talks on where most gods are reborn. Told in plain modern English.",
+  "pali_name": "Devacutinirayādisutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "gods",
+    "heaven and hell",
+    "death"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:48:55.142Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0926,
+    "output_tokens": 3025
+  },
+  "passages": [
+    {
+      "from": "sn56.108-110:1.1",
+      "to": "sn56.108-110:1.1",
+      "en": "\"In the same way, monks, few beings who die as gods are reborn as gods. Far more beings who die as gods are reborn in hell.\n\n\"Few who die as gods are reborn as gods. Far more are reborn as animals.\n\n\"Few who die as gods are reborn as gods. Far more are reborn as ghosts.\"\n\n*(These are three talks, one for each kind of rebirth, and the original shortens them. \"In the same way\" points back to a comparison made earlier in the series: a little dust on the Buddha's fingernail next to the whole earth. The full version also gives the reason: these beings haven't seen the four noble truths, which are suffering, where it comes from, how it ends, and the way there.)*",
+      "pali": "… “Evameva kho, bhikkhave, appakā te sattā ye devā cutā devesu paccājāyanti; atha kho eteva bahutarā sattā ye devā cutā niraye paccājāyanti …pe… tiracchānayoniyā paccājāyanti …pe… pettivisaye paccājāyanti …pe….",
+      "sujato": "“… the sentient beings who die as gods and are reborn as gods are few, while those who die as gods and are reborn in hell, or the animal realm, or the ghost realm are many.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.108-110:1.2",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn56.108-110:1.1",
+        "problem": "\"Far more of them die as gods\" is confusing because \"them\" seems to point back to the few, when the Pāli compares two groups of beings who die as gods; the closing …pe… also hides the reason for this, which the draft never tells the reader.",
+        "pali": "appakā te sattā ye devā cutā devesu paccājāyanti; atha kho eteva bahutarā sattā ye devā cutā niraye paccājāyanti …pe… pettivisaye paccājāyanti …pe….",
+        "before": "\"In the same way, monks, only a few beings who die as gods are reborn as gods. Far more of them die as gods and are reborn in hell.\n\n\"Far more of them die as gods and are reborn as animals.\n\n\"And far more of them die as gods and are reborn as ghosts.\"\n\n*(These are three talks, one for each kind of rebirth, and the original shortens them. \"In the same way\" points back to a comparison made earlier in the series: a little dust on the Buddha's fingernail next to the whole earth.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli opens with an ellipsis, then \"Evameva kho\" (\"in the same way\"), so the comparison itself isn't in this segment. I supplied the fingernail-of-dust image in an italic note, from memory of the earlier talks in this series. Please check it against the opening of the series, and decide whether you want the note or the full scene.",
+      "The closing …pe… probably stands for the series' usual ending: this happens because beings haven't seen the four noble truths, so the monks should make an effort to understand them. Those words aren't in the supplied text, so I left them out. Should each abbreviated talk spell them out?",
+      "The range covers three suttas (108, 109 and 110), which differ only in the place of rebirth: hell, the animal realm, the ghost realm. I gave each its own paragraph and stated the shared line about the few reborn as gods only once. Sujato merges all three into one sentence.",
+      "The segment starts with an ellipsis and ends with …pe…. The fingernail comparison and the reason (not having seen the four noble truths) come from the fuller talks earlier in the series, which were not supplied here. Please check both against SN 56.102 and decide whether they belong in the note or should be written out in the talk itself."
+    ]
+  }
+}

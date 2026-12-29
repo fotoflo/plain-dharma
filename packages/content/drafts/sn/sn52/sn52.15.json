@@ -1,0 +1,61 @@
+{
+  "uid": "sn52.15",
+  "status": "AI draft, not reviewed",
+  "title": "Knowing What's Possible",
+  "subtitle": "A monk says what he gained by practicing the four kinds of mindfulness. Told in plain modern English.",
+  "pali_name": "Ṭhānasutta",
+  "category": "Meditation",
+  "tags": [
+    "mindfulness",
+    "wisdom",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:14:37.744Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0647,
+    "output_tokens": 1686
+  },
+  "passages": [
+    {
+      "from": "sn52.15:1.1",
+      "to": "sn52.15:1.1",
+      "en": "\"And, friends, because I've developed these four ways of staying mindful, and practiced them again and again, I know this as it really is: what can happen can happen, and what can't happen can't.\"\n\n*(The four are watching the body, feelings, the mind, and the contents of experience. They're often called the Four Foundations of Mindfulness.)*",
+      "pali": "“Imesañca panāhaṁ, āvuso, catunnaṁ satipaṭṭhānānaṁ bhāvitattā bahulīkatattā ṭhānañca ṭhānato aṭṭhānañca aṭṭhānato yathābhūtaṁ pajānāmī”ti.",
+      "sujato": "“… And it’s because of developing and cultivating these four kinds of mindfulness meditation that I truly understand the possible as possible and the impossible as impossible.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn52.15:1.2",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn52.15:1.1",
+        "problem": "\"I truly know what's possible as possible, and what's impossible as impossible\" is stiff English that follows Sujato's wording almost word for word, and \"truly\" blurs yathābhūtaṁ, which means knowing it as it really is.",
+        "pali": "ṭhānañca ṭhānato aṭṭhānañca aṭṭhānato yathābhūtaṁ pajānāmī",
+        "before": "\"And, friends, because I've developed these four ways of staying mindful, and practiced them again and again, I truly know what's possible as possible, and what's impossible as impossible.\"\n\n*(The four are watching the body, feelings, the mind, and the contents of experience. They're often called the Four Foundations of Mindfulness.)*"
+      }
+    ],
+    "open_questions": [
+      "The segment names no speaker. This group of talks (SN 52) belongs to Anuruddha, and \"āvuso\" shows a monk speaking to fellow monks, not the Buddha. The subtitle says only \"a monk\"; consider naming Anuruddha there.",
+      "\"Āvuso\" can be singular or plural. I read it as plural, \"friends\", since Anuruddha is usually answering a group of monks in this series. Sujato leaves the word out here.",
+      "\"Ṭhānañca ṭhānato aṭṭhānañca aṭṭhānato\" is read as possible and impossible, as Sujato does. The words can also mean grounds or causes and what are not grounds or causes.",
+      "The Pāli gives only the closing statement, and Sujato marks the missing opening with an ellipsis. I did not supply a setting. The note listing the four kinds of mindfulness is added from the standard list, not from this segment.",
+      "The segment never names the speaker. The collection it belongs to (SN 52, the Anuruddha Saṁyutta) makes him Anuruddha. Should the subtitle say \"Anuruddha, one of the Buddha's leading students\" instead of \"A monk\"?",
+      "Ṭhāna and aṭṭhāna are read here as \"possible\" and \"impossible\", the usual sense in the list of a Buddha's ten powers. Some explain ṭhāna as \"cause\" or \"basis\", so that the knowledge is of what is and isn't a real cause of a result. Is \"what can happen\" and \"what can't happen\" the best plain wording?"
+    ]
+  }
+}

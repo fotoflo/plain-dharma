@@ -1,0 +1,79 @@
+{
+  "uid": "sn35.138",
+  "status": "AI draft, not reviewed",
+  "title": "Give Up What Isn't Yours",
+  "subtitle": "The Buddha points to the grass and sticks lying in a park to show what isn't ours. Told in plain modern English.",
+  "pali_name": "Paṭhamanatumhākasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "not-self",
+    "happiness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:37:44.643Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0875,
+    "output_tokens": 1606
+  },
+  "passages": [
+    {
+      "from": "sn35.138:1.1",
+      "to": "sn35.138:1.3",
+      "en": "The Buddha said to the monks:\n\n\"Give up what isn't yours. Giving it up will be good for you and make you happy.\n\n\"And what isn't yours?",
+      "pali": "“Yaṁ, bhikkhave, na tumhākaṁ taṁ pajahatha. Taṁ vo pahīnaṁ hitāya sukhāya bhavissati. Kiñca, bhikkhave, na tumhākaṁ?",
+      "sujato": "“Mendicants, give up what’s not yours. Giving it up will be for your welfare and happiness. And what isn’t yours?"
+    },
+    {
+      "from": "sn35.138:1.4",
+      "to": "sn35.138:1.9",
+      "en": "\"The eye isn't yours. Give it up. Giving it up will be good for you and make you happy.\n\n\"The ear isn't yours. The nose isn't yours. The tongue isn't yours. The body isn't yours. Give them up. Giving them up will be good for you and make you happy.\n\n\"The mind isn't yours. Give it up. Giving it up will be good for you and make you happy.",
+      "pali": "Cakkhu, bhikkhave, na tumhākaṁ; taṁ pajahatha. Taṁ vo pahīnaṁ hitāya sukhāya bhavissati …pe… jivhā na tumhākaṁ; taṁ pajahatha. Sā vo pahīnā hitāya sukhāya bhavissati …pe… mano na tumhākaṁ; taṁ pajahatha. So vo pahīno hitāya sukhāya bhavissati.",
+      "sujato": "The eye isn’t yours: give it up. Giving it up will be for your welfare and happiness. The ear … nose … tongue … body … mind isn’t yours: give it up. Giving it up will be for your welfare and happiness."
+    },
+    {
+      "from": "sn35.138:1.10",
+      "to": "sn35.138:1.11",
+      "en": "\"Suppose someone carried off the grass, sticks, branches, and leaves here in Jeta's Grove, or burned them, or did whatever they liked with them. Would you think, 'They're carrying us off, or burning us, or doing whatever they like with us'?\"",
+      "pali": "Seyyathāpi, bhikkhave, yaṁ imasmiṁ jetavane tiṇakaṭṭhasākhāpalāsaṁ taṁ jano hareyya vā ḍaheyya vā yathāpaccayaṁ vā kareyya, api nu tumhākaṁ evamassa: ‘amhe jano harati vā ḍahati vā yathāpaccayaṁ vā karotī’”ti?",
+      "sujato": "Suppose a person was to carry off the grass, sticks, branches, and leaves in this Jeta’s Grove, or burn them, or do what they want with them. Would you think: ‘This person is carrying us off, burning us, or doing what they want with us’?”"
+    },
+    {
+      "from": "sn35.138:1.12",
+      "to": "sn35.138:1.14",
+      "en": "\"No, sir.\"\n\n\"Why not?\"\n\n\"Because those things aren't our self, sir, and they don't belong to our self.\"",
+      "pali": "“No hetaṁ, bhante”. “Taṁ kissa hetu”? “Na hi no etaṁ, bhante, attā vā attaniyaṁ vā”ti.",
+      "sujato": "“No, sir. Why is that? Because  to us that’s neither self nor belonging to self.”"
+    },
+    {
+      "from": "sn35.138:1.15",
+      "to": "sn35.138:1.20",
+      "en": "\"In the same way, monks, the eye isn't yours. Give it up. Giving it up will be good for you and make you happy.\n\n\"The ear, the nose, the tongue, and the body aren't yours. Give them up. Giving them up will be good for you and make you happy.\n\n\"The mind isn't yours. Give it up. Giving it up will be good for you and make you happy.\"",
+      "pali": "“Evameva kho, bhikkhave, cakkhu na tumhākaṁ; taṁ pajahatha. Taṁ vo pahīnaṁ hitāya sukhāya bhavissati …pe… jivhā na tumhākaṁ; taṁ pajahatha. Sā vo pahīnā hitāya sukhāya bhavissati …pe… mano na tumhākaṁ; taṁ pajahatha. So vo pahīno hitāya sukhāya bhavissatī”ti.",
+      "sujato": "“In the same way, the eye isn’t yours: give it up. Giving it up will be for your welfare and happiness. The ear … nose … tongue … body … mind isn’t yours: give it up. Giving it up will be for your welfare and happiness.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn35.138:1.21",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The source starts directly with the Buddha's words. I added \"The Buddha said to the monks:\" to show who is speaking, based on the address \"bhikkhave\" and the style of the published talks.",
+      "1.13 \"Taṁ kissa hetu?\" is punctuated in the Pāli as the Buddha's question, which I followed. Sujato makes it part of the monks' own reply.",
+      "The Pāli names only the eye, tongue, and mind, with …pe… between them. I filled in the ear, nose, and body from the standard list of six senses, as Sujato does.",
+      "1.10 \"yathāpaccayaṁ vā kareyya\" literally means \"or do with it according to conditions\". I followed the usual reading, \"do whatever they liked\", which Sujato shares."
+    ]
+  }
+}

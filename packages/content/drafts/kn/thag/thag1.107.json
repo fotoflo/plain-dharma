@@ -1,0 +1,50 @@
+{
+  "uid": "thag1.107",
+  "status": "AI draft, not reviewed",
+  "title": "Dhammasava Thinks It Over",
+  "subtitle": "A short poem by a monk named Dhammasava, who weighed his choice before leaving home. Told in plain modern English.",
+  "pali_name": "Dhammasavattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "freedom",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:12:48.673Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0547,
+    "output_tokens": 1136
+  },
+  "passages": [
+    {
+      "from": "thag1.107:1.1",
+      "to": "thag1.107:1.4",
+      "en": "> \"I weighed it up, and then I left home  \n> for the homeless life of a monk.  \n> I've gained the three knowledges.  \n> I've done what the Buddha taught.\"\n\n*(The three knowledges are remembering your past lives, seeing how beings die and are reborn according to what they've done, and knowing that everything that clouds the mind has ended.)*",
+      "pali": "“Pabbajiṁ tulayitvāna, agārasmānagāriyaṁ; Tisso vijjā anuppattā, kataṁ buddhassa sāsanan”ti.",
+      "sujato": "After investigating, I went forth from the lay life to homelessness. I’ve attained the three knowledges and fulfilled the Buddha’s instructions."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.107:1.5",
+      "pali": "… Dhammasavo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "\"Tulayitvāna\" literally means \"having weighed\" and has no stated object. I took it as weighing up the decision to leave home, and kept it as open as \"it\" allows. Sujato has \"investigating\".",
+      "The Pāli names \"the three knowledges\" without listing them. The italic note gives the standard list from elsewhere in the canon. Should it stay?",
+      "The verse itself doesn't name its speaker. The name Dhammasava in the title and subtitle comes from the poem's Pāli title line."
+    ]
+  }
+}

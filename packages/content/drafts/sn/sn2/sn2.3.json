@@ -1,0 +1,64 @@
+{
+  "uid": "sn2.3",
+  "status": "AI draft, not reviewed",
+  "title": "What Is It Good to Kill?",
+  "subtitle": "A god named Māgha asks the Buddha if there is any killing he approves of. Told in plain modern English.",
+  "pali_name": "Māghasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "anger",
+    "peace",
+    "grief"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:52:00.555Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0994,
+    "output_tokens": 2729
+  },
+  "passages": [
+    {
+      "from": "sn2.3:1.1",
+      "to": "sn2.3:1.3",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove. Late one night, a young god named Māgha came to see him. Māgha was dazzlingly beautiful, and his light filled the whole grove. He bowed, stood respectfully to one side, and spoke to the Buddha in verse:",
+      "pali": "Sāvatthinidānaṁ. Atha kho māgho devaputto abhikkantāya rattiyā abhikkantavaṇṇo kevalakappaṁ jetavanaṁ obhāsetvā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ aṭṭhāsi. Ekamantaṁ ṭhito kho māgho devaputto bhagavantaṁ gāthāya ajjhabhāsi:",
+      "sujato": "At Sāvatthī. Then, late at night, the glorious godling Māgha, lighting up the entire Jeta’s Grove, went up to the Buddha, bowed, stood to one side, and addressed the Buddha in verse:"
+    },
+    {
+      "from": "sn2.3:2.1",
+      "to": "sn2.3:2.4",
+      "en": "> \"What do you kill to sleep in peace?  \n> What do you kill to grieve no more?  \n> What is the one thing, Gotama,  \n> that you are glad to see killed?\"",
+      "pali": "“Kiṁsu chetvā sukhaṁ seti, kiṁsu chetvā na socati; Kissassu ekadhammassa, vadhaṁ rocesi gotamā”ti.",
+      "sujato": "“When what is slain do you sleep at ease? When what is slain is there no sorrow? What is the one thing whose killing you approve?”"
+    },
+    {
+      "from": "sn2.3:3.1",
+      "to": "sn2.3:3.6",
+      "en": "The Buddha answered:\n\n> \"Kill anger, and you sleep in peace.  \n> Kill anger, and you grieve no more.  \n> Anger has a poisoned root  \n> and a honeyed tip, Slayer of Vatra.  \n> The noble ones praise killing it,  \n> for once it's killed, you grieve no more.\"\n\n*(\"Slayer of Vatra\" is a title of Sakka, the king of the gods, who defeated a demon called Vatra. Māgha is another of his names. \"The noble ones\" are people who have reached a stage of awakening.)*",
+      "pali": "“Kodhaṁ chetvā sukhaṁ seti, kodhaṁ chetvā na socati; Kodhassa visamūlassa, madhuraggassa vatrabhū; Vadhaṁ ariyā pasaṁsanti, tañhi chetvā na socatī”ti.",
+      "sujato": "“When anger’s slain you sleep at ease. When anger’s slain there is no sorrow. Anger has a poisonous root and a sweet tip, O Smiter of the Constrictor. The noble ones praise its killing, for when it’s slain there is no sorrow.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Vatrabhū (3.4): read as 'slayer of Vatra' (Sanskrit Vṛtra), a title of Sakka/Indra, following the commentary's account of a demon named Vatra. Sujato translates the name itself, as 'Smiter of the Constrictor'. The text calls Māgha only a devaputta; identifying him with Sakka rests on this title and on Sakka's names elsewhere.",
+      "Chetvā (2.1-3.6) literally means 'having cut'. Some editions read jhatvā or ghatvā, 'having killed' or 'having burned'. I used 'kill' throughout because vadha, 'killing', in 2.4 and 3.5 makes that sense clear.",
+      "Visamūla and madhuragga (3.3-3.4): the poem does not explain the poisoned root and honeyed tip. The commentary takes them as the painful result of anger and the satisfaction of hitting or insulting back. I left this unexplained.",
+      "The Pāli of 1.1 says only 'Sāvatthinidānaṁ'. Jeta's Grove is taken from 1.2, and 'The Buddha answered' is added to mark the change of speaker.",
+      "3.4 vatrabhū: the draft takes it as 'Slayer of Vatra', a title of Sakka. The commentary, as I recall it, also offers another explanation, that he rose above others through his religious observances (vatta). Is the Vatra reading the one to print, and is the note right to state it without qualification?",
+      "1.2 māgho devaputto: the note says Māgha is another name of Sakka. This rests on the commentary and on the title vatrabhū in 3.4. The sutta itself only calls him a devaputta. Should the note say 'traditionally' or 'probably'?",
+      "2.4 vadhaṁ rocesi: the verb can mean 'approve of' or 'like, take pleasure in'. The draft has 'glad to see killed', while its subtitle says 'approves of'. Is the warmer sense right in the verse, or should both say 'approve'?"
+    ]
+  }
+}

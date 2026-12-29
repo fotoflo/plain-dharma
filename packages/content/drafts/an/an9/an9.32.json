@@ -1,0 +1,67 @@
+{
+  "uid": "an9.32",
+  "status": "AI draft, not reviewed",
+  "title": "Nine Stages of Meditation",
+  "subtitle": "A short list of nine states of meditation, each one following the last. Told in plain modern English.",
+  "pali_name": "Anupubbavihārasutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:40:23.591Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0649,
+    "output_tokens": 1446
+  },
+  "passages": [
+    {
+      "from": "an9.32:1.1",
+      "to": "an9.32:1.2",
+      "en": "\"Monks, there are nine states to live in, reached step by step, one after another. Which nine?",
+      "pali": "“Navayime, bhikkhave, anupubbavihārā. Katame nava?",
+      "sujato": "“Mendicants, there are these nine progressive meditations. What nine?"
+    },
+    {
+      "from": "an9.32:1.3",
+      "to": "an9.32:1.3",
+      "en": "1. The first deep stillness\n2. The second deep stillness\n3. The third deep stillness\n4. The fourth deep stillness\n5. The state of endless space\n6. The state of endless awareness\n7. The state of nothingness\n8. The state of neither perceiving nor not perceiving\n9. The ending of perceiving and feeling\n\n*(The first four are often called the four jhānas.)*",
+      "pali": "Paṭhamaṁ jhānaṁ, dutiyaṁ jhānaṁ, tatiyaṁ jhānaṁ, catutthaṁ jhānaṁ, ākāsānañcāyatanaṁ, viññāṇañcāyatanaṁ, ākiñcaññāyatanaṁ, nevasaññānāsaññāyatanaṁ, saññāvedayitanirodho—",
+      "sujato": "The first absorption, the second absorption, the third absorption, the fourth absorption, the dimension of infinite space, the dimension of infinite consciousness, the dimension of nothingness, the dimension of neither perception nor non-perception, and the cessation of perception and feeling."
+    },
+    {
+      "from": "an9.32:1.4",
+      "to": "an9.32:1.4",
+      "en": "\"Those, monks, are the nine states, reached step by step.\"",
+      "pali": "ime kho, bhikkhave, nava anupubbavihārā”ti.",
+      "sujato": "These are the nine progressive meditations.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an9.32:1.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Anupubbavihāra literally means 'successive dwelling' or 'gradual abiding'. The text uses 'states to live in, reached step by step', which keeps the sense of vihāra. Sujato has 'progressive meditations'. The title uses 'Stages of Meditation' because it is clearer on its own.",
+      "Jhāna is given as 'deep stillness', following the wording in 'Two Kinds of Thought'. Should this be the house term across all the talks?",
+      "Viññāṇa in viññāṇañcāyatana is given as 'awareness', the house word for the fifth khandha. The published talks on dependent arising use 'consciousness' instead, so the choice should be checked for consistency.",
+      "The Pāli here names no speaker or setting. The talk is left as direct speech to the monks, without adding 'The Buddha said'. An editor may want to add that line to match other short talks.",
+      "Vihāra in anupubbavihārā is rendered 'states to live in' in the opening and just 'states' in the closing line. Is that the best plain wording for a meditative 'dwelling' or 'abiding', and should the closing line repeat it in full?",
+      "Viññāṇañcāyatana is rendered 'the state of endless awareness', following the house word for viññāṇa as one of the five khandhas. Some published talks use 'consciousness' for viññāṇa in the chain of causes, so the choice should be kept the same across all talks that list these states."
+    ]
+  }
+}

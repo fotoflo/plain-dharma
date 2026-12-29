@@ -1,0 +1,81 @@
+{
+  "uid": "sn56.30",
+  "status": "AI draft, not reviewed",
+  "title": "See One Truth, See All Four",
+  "subtitle": "Some senior monks wonder if seeing suffering means seeing the other three truths too, and Gavampati tells them what he heard from the Buddha. Told in plain modern English.",
+  "pali_name": "Gavampatisutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:38:54.618Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0775,
+    "output_tokens": 1420
+  },
+  "passages": [
+    {
+      "from": "sn56.30:1.1",
+      "to": "sn56.30:1.3",
+      "en": "Several senior monks were once staying at Sahajāti, in the land of the Cetī people. After they'd collected their food and eaten, they were sitting together in the pavilion when this question came up:\n\n\"Friends, if someone sees suffering, do they also see where it comes from, how it ends, and the way there?\"",
+      "pali": "Ekaṁ samayaṁ sambahulā therā bhikkhū cetesu viharanti sahañcanike. Tena kho pana samayena sambahulānaṁ therānaṁ bhikkhūnaṁ pacchābhattaṁ piṇḍapātapaṭikkantānaṁ maṇḍalamāḷe sannisinnānaṁ sannipatitānaṁ ayamantarākathā udapādi: “yo nu kho, āvuso, dukkhaṁ passati dukkhasamudayampi so passati, dukkhanirodhampi passati, dukkhanirodhagāminiṁ paṭipadampi passatī”ti.",
+      "sujato": "At one time several mendicants were staying in the land of the Cetīs at Sahajāti. Now at that time, after the meal, on return from almsround, several senior mendicants sat together in the pavilion and this discussion came up among them: “Reverends, does someone who sees suffering also see the origin of suffering, the cessation of suffering, and the practice that leads to the cessation of suffering?”"
+    },
+    {
+      "from": "sn56.30:2.1",
+      "to": "sn56.30:2.6",
+      "en": "A senior monk named Gavampati said to them:\n\n\"Friends, I heard this from the Buddha himself, and I learned it from him face to face:\n\n\"'Monks, someone who sees suffering also sees where suffering comes from, how it ends, and the way to its end.\n\n\"'Someone who sees where suffering comes from also sees suffering, how it ends, and the way to its end.\n\n\"'Someone who sees how suffering ends also sees suffering, where it comes from, and the way to its end.\n\n\"'And someone who sees the way to the end of suffering also sees suffering, where it comes from, and how it ends.'\"\n\n*(These four are often called the Four Noble Truths.)*",
+      "pali": "Evaṁ vutte, āyasmā gavampati thero bhikkhū etadavoca: “sammukhā metaṁ, āvuso, bhagavato sutaṁ, sammukhā paṭiggahitaṁ: ‘yo, bhikkhave, dukkhaṁ passati dukkhasamudayampi so passati, dukkhanirodhampi passati, dukkhanirodhagāminiṁ paṭipadampi passati. Yo dukkhasamudayaṁ passati dukkhampi so passati, dukkhanirodhampi passati, dukkhanirodhagāminiṁ paṭipadampi passati. Yo dukkhanirodhaṁ passati dukkhampi so passati, dukkhasamudayampi passati, dukkhanirodhagāminiṁ paṭipadampi passati. Yo dukkhanirodhagāminiṁ paṭipadaṁ passati dukkhampi so passati, dukkhasamudayampi passati, dukkhanirodhampi passatī’”ti.",
+      "sujato": "When they said this, Venerable Gavampati said to those senior mendicants: “Reverends, I have heard and learned this in the presence of the Buddha: ‘Someone who sees suffering also sees the origin of suffering, the cessation of suffering, and the practice that leads to the cessation of suffering. Someone who sees the origin of suffering also sees suffering, the cessation of suffering, and the practice that leads to the cessation of suffering. Someone who sees the cessation of suffering also sees suffering, the origin of suffering, and the practice that leads to the cessation of suffering. Someone who sees the practice that leads to the cessation of suffering also sees suffering, the origin of suffering, and the cessation of suffering.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.30:2.7",
+      "pali": "Dasamaṁ."
+    },
+    {
+      "id": "sn56.30:2.8",
+      "pali": "Koṭigāmavaggo tatiyo."
+    },
+    {
+      "id": "sn56.30:3.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "sn56.30:3.1",
+      "pali": "Dve vajjī sammāsambuddho,"
+    },
+    {
+      "id": "sn56.30:3.2",
+      "pali": "arahaṁ āsavakkhayo;"
+    },
+    {
+      "id": "sn56.30:3.3",
+      "pali": "Mittaṁ tathā ca loko ca,"
+    },
+    {
+      "id": "sn56.30:3.4",
+      "pali": "pariññeyyaṁ gavampatīti."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.1: The Pāli here reads \"sahañcanike\", and the place name varies between editions. I followed the identification with Sahajāti, a town of the Cetīs, as Sujato does.",
+      "1.3: The Pāli has no explicit question word beyond \"yo nu kho\", so the line could be read as a tentative statement rather than a question. I took it as a question, since Gavampati's reply settles it.",
+      "The place name in 1.1 is \"sahañcanike\" in this Pāli text, but the draft follows Sujato's \"Sahajāti\". Should the English use the better-known form of the name, or the spelling given here?"
+    ]
+  }
+}

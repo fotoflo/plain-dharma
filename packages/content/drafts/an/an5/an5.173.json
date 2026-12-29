@@ -1,0 +1,78 @@
+{
+  "uid": "an5.173",
+  "status": "AI draft, not reviewed",
+  "title": "Five Things That Lead to Hell or Heaven",
+  "subtitle": "The Buddha names five things that take a follower to hell, and says that giving them up leads to heaven. Told in plain modern English.",
+  "pali_name": "Nirayasutta",
+  "category": "Life and death",
+  "tags": [
+    "heaven and hell",
+    "karma",
+    "rebirth",
+    "alcohol",
+    "violence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:35:51.530Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0891,
+    "output_tokens": 2323
+  },
+  "passages": [
+    {
+      "from": "an5.173:1.1",
+      "to": "an5.173:1.2",
+      "en": "The Buddha said to the monks:\n\n\"A lay follower who does five things ends up in hell, as surely as if they'd been carried off and put there. Which five?\"\n\n*(A lay follower is someone who follows the Buddha's teaching but hasn't become a monk or nun.)*",
+      "pali": "“Pañcahi, bhikkhave, dhammehi samannāgato upāsako yathābhataṁ nikkhitto evaṁ niraye. Katamehi pañcahi?",
+      "sujato": "“Mendicants, a lay follower with five qualities is placed in hell as if delivered there. What five?"
+    },
+    {
+      "from": "an5.173:1.3",
+      "to": "an5.173:1.4",
+      "en": "1. \"They kill living beings.\n2. \"They steal.\n3. \"They commit sexual misconduct.\n4. \"They lie.\n5. \"They drink alcohol, which makes people careless.\n\n\"A lay follower who does these five things ends up in hell, as surely as if they'd been carried off and put there.",
+      "pali": "Pāṇātipātī hoti …pe… surāmerayamajjapamādaṭṭhāyī hoti. Imehi kho, bhikkhave, pañcahi dhammehi samannāgato upāsako yathābhataṁ nikkhitto evaṁ niraye.",
+      "sujato": "They kill living creatures, steal, commit sexual misconduct, lie, and consume intoxicants of beer, wine, and liquor. A lay follower with these five qualities is placed in hell as if delivered there."
+    },
+    {
+      "from": "an5.173:2.1",
+      "to": "an5.173:2.2",
+      "en": "\"A lay follower who does five other things ends up in heaven, as surely as if they'd been carried off and put there. Which five?",
+      "pali": "Pañcahi, bhikkhave, dhammehi samannāgato upāsako yathābhataṁ nikkhitto evaṁ sagge. Katamehi pañcahi?",
+      "sujato": "A lay follower with five qualities is placed in heaven as if delivered there. What five?"
+    },
+    {
+      "from": "an5.173:2.3",
+      "to": "an5.173:2.4",
+      "en": "1. \"They don't kill living beings.\n2. \"They don't steal.\n3. \"They don't commit sexual misconduct.\n4. \"They don't lie.\n5. \"They don't drink alcohol, which makes people careless.\n\n\"A lay follower who does these five things ends up in heaven, as surely as if they'd been carried off and put there.\"",
+      "pali": "Pāṇātipātā paṭivirato hoti …pe… surāmerayamajjapamādaṭṭhānā paṭivirato hoti. Imehi kho, bhikkhave, pañcahi dhammehi samannāgato upāsako yathābhataṁ nikkhitto evaṁ sagge”ti.",
+      "sujato": "They don’t kill living creatures, steal, commit sexual misconduct, lie, or consume intoxicants of beer, wine, and liquor. A lay follower with these five qualities is placed in heaven as if delivered there.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.173:2.5",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "yathābhataṁ nikkhitto: read as 'put there as if carried and set down', an idiom for certainty. 'As surely as' spells out that sense; the Pāli has only 'as if brought'.",
+      "surāmerayamajjapamādaṭṭhāna: the compound can mean alcohol that is a basis for carelessness, or carelessness caused by alcohol. We took the first. It names fermented and distilled drinks (surā, meraya, majja), given here simply as 'alcohol'; Sujato has 'intoxicants of beer, wine, and liquor'.",
+      "The Pāli abbreviates the middle three items with …pe…. They are filled in from the standard list of five precepts: stealing, sexual misconduct, and lying.",
+      "The Pāli says 'five qualities' (dhammā). Since all five are things done or avoided, the draft says 'does five things'. In the second half these are things the person refrains from.",
+      "The opening line 'The Buddha said to the monks' is not in the segments. It is supplied from the address 'bhikkhave', following the published talks.",
+      "yathābhataṁ nikkhitto literally means 'put there as if brought'. The draft's 'as surely as if they'd been carried off and put there' takes this as an image of certainty. Is that the best reading, and does 'carried off' sound too much like being taken by force in the heaven half?",
+      "The Pāli abbreviates the middle precepts (…pe…). The draft fills in stealing, sexual misconduct and lying from the standard list. 'Sexual misconduct' (kāmesumicchācāra) is the usual phrase but not very plain. Should the site settle on one plainer wording for every talk?"
+    ]
+  }
+}

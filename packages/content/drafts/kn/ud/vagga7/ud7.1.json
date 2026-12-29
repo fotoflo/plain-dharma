@@ -1,0 +1,89 @@
+{
+  "uid": "ud7.1",
+  "status": "AI draft, not reviewed",
+  "title": "Bhaddiya the Dwarf Is Freed",
+  "subtitle": "Sāriputta teaches a monk named Bhaddiya, and the Buddha sees his mind become free. Told in plain modern English.",
+  "pali_name": "Paṭhamalakuṇḍakabhaddiyasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "not-self",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:17:31.054Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0893,
+    "output_tokens": 2074
+  },
+  "passages": [
+    {
+      "from": "ud7.1:1.1",
+      "to": "ud7.1:1.3",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery given by Anāthapiṇḍika.\n\nSāriputta was giving a talk on the teaching to a monk known as Bhaddiya the Dwarf. In many different ways, he showed him the teaching, urged him to take it up, stirred him to action, and filled him with joy.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena āyasmā sāriputto āyasmantaṁ lakuṇḍakabhaddiyaṁ anekapariyāyena dhammiyā kathāya sandasseti samādapeti samuttejeti sampahaṁseti.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Now at that time Venerable Sāriputta was educating, encouraging, firing up, and inspiring Venerable Bhaddiya the Dwarf in many ways with a Dhamma talk."
+    },
+    {
+      "from": "ud7.1:2.1",
+      "to": "ud7.1:2.1",
+      "en": "As Sāriputta taught him like this, Bhaddiya stopped holding on, and his mind was freed from everything that had polluted it.",
+      "pali": "Atha kho āyasmato lakuṇḍakabhaddiyassa āyasmatā sāriputtena anekapariyāyena dhammiyā kathāya sandassiyamānassa samādapiyamānassa samuttejiyamānassa sampahaṁsiyamānassa anupādāya āsavehi cittaṁ vimucci.",
+      "sujato": "Then after being taught like this Bhaddiya’s mind was freed from defilements by not grasping."
+    },
+    {
+      "from": "ud7.1:3.1",
+      "to": "ud7.1:3.1",
+      "en": "The Buddha saw that Bhaddiya's mind had been freed in this way while Sāriputta was teaching him.",
+      "pali": "Addasā kho bhagavā āyasmantaṁ lakuṇḍakabhaddiyaṁ āyasmatā sāriputtena anekapariyāyena dhammiyā kathāya sandassiyamānaṁ samādapiyamānaṁ samuttejiyamānaṁ sampahaṁsiyamānaṁ anupādāya āsavehi cittaṁ vimuttaṁ.",
+      "sujato": "The Buddha saw what had happened."
+    },
+    {
+      "from": "ud7.1:4.1",
+      "to": "ud7.1:4.1",
+      "en": "Understanding what this meant, the Buddha was moved to say:",
+      "pali": "Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi:",
+      "sujato": "Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment:"
+    },
+    {
+      "from": "ud7.1:5.1",
+      "to": "ud7.1:5.4",
+      "en": "> \"Free above, below, and everywhere,  \n> he doesn't look at anything and think, 'I am this.'  \n> Set free in this way, he's made it across the flood  \n> he had never crossed before, never to be born again.\"",
+      "pali": "“Uddhaṁ adho sabbadhi vippamutto, Ayaṁhamasmīti anānupassī; Evaṁ vimutto udatāri oghaṁ, Atiṇṇapubbaṁ apunabbhavāyā”ti.",
+      "sujato": "“Above, below, everywhere free, not contemplating ‘I am this’. Freed like this, he has crossed the flood not crossed before, so as to not be reborn.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud7.1:5.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ud7.1:5.1",
+        "problem": "The third line, \"Freed like this, he has crossed the flood,\" repeats Sujato's line word for word; the meaning is right but the wording needs to be our own.",
+        "pali": "Evaṁ vimutto udatāri oghaṁ",
+        "before": "> \"Free above, below, and everywhere,  \n> he doesn't look at anything and think, 'I am this.'  \n> Freed like this, he has crossed the flood  \n> he had never crossed before, never to be born again.\""
+      }
+    ],
+    "open_questions": [
+      "5.1: 'Uddhaṁ adho' (above, below) isn't explained in the text. The commentary takes it as higher and lower realms of existence, among other readings. I kept the literal words.",
+      "5.2: 'Ayaṁhamasmīti anānupassī' is literally 'not seeing \"I am this\"'. I added 'at anything' to make it readable; the Pāli names no object.",
+      "2.1: 'Āsavehi' (often 'defilements' or 'taints') has no house word. I used 'everything that had polluted it'. Is there a preferred plain rendering?",
+      "1.3: 'Lakuṇḍaka' means dwarf or very short, and is part of the name he was known by. I kept 'the Dwarf' rather than softening it.",
+      "1.2: The Pāli says only 'Anāthapiṇḍika's monastery'. 'Given by' rests on the well-known story that he donated it.",
+      "In 5.1, \"uddhaṁ adho sabbadhi\" (above, below, everywhere) is left literal. It could refer to higher and lower realms of existence, or to every part of experience. Should the talk carry a short note, or leave it open as the Pāli does?"
+    ]
+  }
+}

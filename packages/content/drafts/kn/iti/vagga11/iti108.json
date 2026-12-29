@@ -1,0 +1,98 @@
+{
+  "uid": "iti108",
+  "status": "AI draft, not reviewed",
+  "title": "Monks Who Are Fakes",
+  "subtitle": "The Buddha says which monks are really his, and which aren't. Told in plain modern English.",
+  "pali_name": "Kuhasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "honesty",
+    "pride",
+    "focus",
+    "community"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:37:57.940Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1001,
+    "output_tokens": 2400
+  },
+  "passages": [
+    {
+      "from": "iti108:1.1",
+      "to": "iti108:1.1",
+      "en": "This was said by the Buddha, the perfected one. I heard it like this:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti108:2.1",
+      "to": "iti108:2.2",
+      "en": "\"Monks, some monks are fakes. They're stubborn, they sweet-talk people, they put on a show, they're full of themselves, and their minds are all over the place. Those monks are no monks of mine. They've left this teaching and training behind, and they don't grow, develop, or flourish in it.",
+      "pali": "“Ye keci, bhikkhave, bhikkhū kuhā thaddhā lapā siṅgī unnaḷā asamāhitā, na me te, bhikkhave, bhikkhū māmakā. Apagatā ca te, bhikkhave, bhikkhū imasmā dhammavinayā; na ca te imasmiṁ dhammavinaye vuddhiṁ virūḷhiṁ vepullaṁ āpajjanti.",
+      "sujato": "“Mendicants, those mendicants who are deceivers and flatterers, pompous and fake, insolent and scattered: those mendicants are no followers of mine. They’ve left this teaching and training, and they don’t achieve growth, improvement, or maturity in this teaching and training."
+    },
+    {
+      "from": "iti108:2.3",
+      "to": "iti108:2.4",
+      "en": "\"But other monks aren't fakes, and they don't sweet-talk people. They're wise, they're not stubborn, and their minds are steady and still. Those monks are my monks. They haven't left this teaching and training behind, and they do grow, develop, and flourish in it.\"",
+      "pali": "Ye ca kho, bhikkhave, bhikkhū nikkuhā nillapā dhīrā atthaddhā susamāhitā, te kho me, bhikkhave, bhikkhū māmakā. Anapagatā ca te, bhikkhave, bhikkhū imasmā dhammavinayā; te ca imasmiṁ dhammavinaye vuddhiṁ virūḷhiṁ vepullaṁ āpajjantī”ti.",
+      "sujato": "But those mendicants who are genuine, not flatterers, attentive, amenable, and serene: those mendicants are followers of mine. They haven’t left this teaching and training, and they achieve growth, improvement, or maturity in this teaching and training.”"
+    },
+    {
+      "from": "iti108:2.5",
+      "to": "iti108:2.6",
+      "en": "That's what the Buddha said. And about this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti108:3.1",
+      "to": "iti108:3.4",
+      "en": "> \"Fakes, stubborn, sweet-talking, putting on a show,  \n> full of themselves, their minds all over the place:  \n> they don't grow in the teaching  \n> that the fully awakened Buddha taught.",
+      "pali": "“Kuhā thaddhā lapā siṅgī, unnaḷā asamāhitā; Na te dhamme virūhanti, sammāsambuddhadesite.",
+      "sujato": "“Those who are deceivers and flatterers, <j>pompous and fake, insolent and scattered: these don’t grow in the teaching that was taught by the perfected Buddha."
+    },
+    {
+      "from": "iti108:4.1",
+      "to": "iti108:4.4",
+      "en": "> \"Not fakes, not sweet-talkers, but wise,  \n> not stubborn, their minds steady and still:  \n> they do grow in the teaching  \n> that the fully awakened Buddha taught.\"",
+      "pali": "Nikkuhā nillapā dhīrā, atthaddhā susamāhitā; Te ve dhamme virūhanti, sammāsambuddhadesite”ti.",
+      "sujato": "But those who are genuine, not flatterers, attentive, amenable, and serene: these do grow in the teaching that was taught by the perfected Buddha.”"
+    },
+    {
+      "from": "iti108:5.1",
+      "to": "iti108:5.1",
+      "en": "This too was said by the Buddha. That's what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti108:5.2",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "siṅgī (2.1, 3.1): literally 'horned'. It can be read as showy or affected, as crafty or fraudulent, or, following the commentary, as having prominent defilements that stick up like horns. I chose 'put on a show'. Sujato has 'fake'.",
+      "dhīrā (2.3, 4.1): can mean 'wise' or 'steadfast'. I chose 'wise', the more common sense. Sujato has 'attentive'.",
+      "thaddhā / atthaddhā (2.1, 2.3): literally 'stiff' and 'not stiff'. This covers both stubbornness and pride. I chose 'stubborn', since pride is already covered by unnaḷā ('full of themselves'). Sujato has 'pompous' and 'amenable'.",
+      "lapā (2.1): literally 'talkers'. I took it as smooth talk or flattery used to win support from lay people, close to Sujato's 'flatterers', rather than as simple chatter.",
+      "siṅgī (2.1, 3.1) is an obscure word, literally 'horned'. It is variously taken as showy, fraudulent or insolent. The draft's 'put on a show' is a reasonable choice, but a Pāli reader should confirm it.",
+      "dhīrā (2.3, 4.1) can mean 'wise' or 'steadfast'. The draft has 'wise'; Sujato has 'attentive'. Is 'wise' the best fit here?",
+      "arahatā (1.1) is rendered 'the perfected one', which is also Sujato's term. This opening formula recurs throughout the Itivuttaka, so a house wording should be settled once for all of these talks. It should stay distinct from 'fully awakened', used here for sammāsambuddha."
+    ]
+  }
+}

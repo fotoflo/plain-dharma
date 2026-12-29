@@ -1,0 +1,98 @@
+{
+  "uid": "snp5.12",
+  "status": "AI draft, not reviewed",
+  "title": "Jatukaṇṇī Asks About Peace",
+  "subtitle": "A student asks the Buddha how to leave birth and old age behind, and gets a short answer in verse. Told in plain modern English.",
+  "pali_name": "Jatukaṇṇimāṇavapucchā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "peace",
+    "freedom",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:04:42.587Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1399,
+    "output_tokens": 4338
+  },
+  "passages": [
+    {
+      "from": "snp5.12:1.1",
+      "to": "snp5.12:1.5",
+      "en": "Jatukaṇṇī said:\n\n> \"I heard of a hero who doesn't long for pleasure,  \n> who has crossed the flood.  \n> He is free of desire, and I've come to ask him a question.  \n> You were born with the eye that sees. Tell me about the place of peace.  \n> Sir, tell me how it really is.",
+      "pali": "“Sutvānahaṁ vīramakāmakāmiṁ, (iccāyasmā jatukaṇṇi) Oghātigaṁ puṭṭhumakāmamāgamaṁ; Santipadaṁ brūhi sahajanetta, Yathātacchaṁ bhagavā brūhi metaṁ.",
+      "sujato": "“Hearing of the hero <j>with no desire for sensual pleasures,” said Venerable Jatukaṇṇī, “who has passed over the flood, I’ve come <j>with a question for that desireless one. Tell me the state of peace, O natural visionary. Tell me this, Blessed One, as it really is."
+    },
+    {
+      "from": "snp5.12:2.1",
+      "to": "snp5.12:2.5",
+      "en": "> \"For you have overcome desire for pleasure, and you go on your way  \n> like the sun, all fire, overcoming the earth with its heat.  \n> My wisdom is small, and yours is vast.  \n> Teach me, so I can understand  \n> how to leave birth and old age behind, right here.\"",
+      "pali": "Bhagavā hi kāme abhibhuyya iriyati, Ādiccova pathaviṁ tejī tejasā; Parittapaññassa me bhūripañña, Ācikkha dhammaṁ yamahaṁ vijaññaṁ; Jātijarāya idha vippahānaṁ”.",
+      "sujato": "For, having mastered sensual desires, <j>the Blessed One proceeds, as the blazing sun shines on the earth. May you of vast wisdom explain the teaching to me of little wisdom so that I may understand the giving up of rebirth and old age here.”"
+    },
+    {
+      "from": "snp5.12:3.1",
+      "to": "snp5.12:3.5",
+      "en": "The Buddha said to Jatukaṇṇī:\n\n> \"Clear away your greed for pleasure.  \n> See that letting it go is safety.  \n> Let there be nothing at all in you  \n> that you've taken up or pushed away.",
+      "pali": "“Kāmesu vinaya gedhaṁ, (jatukaṇṇīti bhagavā) Nekkhammaṁ daṭṭhu khemato; Uggahītaṁ nirattaṁ vā, Mā te vijjittha kiñcanaṁ.",
+      "sujato": "“With desire for sensual pleasures dispelled,” replied the Buddha, “seeing renunciation as sanctuary, don’t be taking up or putting down anything at all."
+    },
+    {
+      "from": "snp5.12:4.1",
+      "to": "snp5.12:4.4",
+      "en": "> \"Dry up whatever was there before.  \n> Let there be nothing for you afterward.  \n> If you don't grab hold of what's in between,  \n> you'll go through life calm.",
+      "pali": "Yaṁ pubbe taṁ visosehi, pacchā te māhu kiñcanaṁ; Majjhe ce no gahessasi, upasanto carissasi.",
+      "sujato": "What came before, let wither away, and after, let there be nothing. If you don’t grasp at the middle, you will live at peace."
+    },
+    {
+      "from": "snp5.12:5.1",
+      "to": "snp5.12:5.4",
+      "en": "> \"Brahmin, when someone has no greed left  \n> for anything of mind or body,  \n> the poisons of the mind aren't found in them,  \n> the ones that would put them in Death's power.\"",
+      "pali": "Sabbaso nāmarūpasmiṁ, Vītagedhassa brāhmaṇa; Āsavāssa na vijjanti, Yehi maccuvasaṁ vaje”ti.",
+      "sujato": "One rid of greed, brahmin, for the whole realm of name and form, has no defilements by which they might fall under the sway of Death.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "snp5.12:5.5",
+      "pali": "Jatukaṇṇimāṇavapucchā ekādasamā."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "snp5.12:2.1",
+        "problem": "\"You live with desire for pleasure overcome\" is stiff, it drops \"hi\" (\"for\"), which gives the reason he is asking, and \"as the blazing sun\" repeats Sujato's wording.",
+        "pali": "Bhagavā hi kāme abhibhuyya iriyati, Ādiccova pathaviṁ tejī tejasā",
+        "before": "> \"You live with desire for pleasure overcome,  \n> as the blazing sun overcomes the earth with its heat.  \n> My wisdom is small, and yours is vast.  \n> Teach me, so I can understand  \n> how to leave birth and old age behind, right here.\""
+      },
+      {
+        "from": "snp5.12:4.1",
+        "problem": "The first and last lines follow Sujato's wording almost exactly (\"What came before, let...\", \"you will live at peace\"), the first also turns a direct command into something that just happens, and the second line is clumsy.",
+        "pali": "Yaṁ pubbe taṁ visosehi, pacchā te māhu kiñcanaṁ ... upasanto carissasi",
+        "before": "> \"What came before, let it dry up.  \n> What comes after, let there be nothing there for you.  \n> If you don't grab hold of what's in between,  \n> you'll live at peace."
+      }
+    ],
+    "open_questions": [
+      "1.4 sahajanetta: literally something like 'one whose eye is born together with him'. The commentary takes it as the all-knowing eye that arose together with the Buddha's awakening, not at his physical birth. 'You were born with the eye that sees' follows the more literal sense, as Sujato's 'natural visionary' does. Is that the right choice?",
+      "2.2 tejī tejasā: the verse has no separate verb for the sun. I carried over 'overcome' (abhibhuyya) from the line before, so the sun overcomes the earth with its heat. Sujato has the sun shining on the earth.",
+      "2.5 idha ('here') could go with leaving birth and old age behind (in this life), or with birth and old age themselves (in this world). I took it with leaving them behind.",
+      "3.3 daṭṭhu: read as an absolutive ('having seen'), as is usual. I turned it into a direct instruction, 'See that...', to keep the sentences short. Nekkhamma is given as 'letting it go', meaning letting go of pleasure. It can also suggest leaving home life.",
+      "4.1-4.3 'before', 'after' and 'in between': the commentary reads these as past, future and present. I kept the Pāli's own wording and did not add that explanation. Would a short note help?",
+      "5.3 āsavā: there is no house word for this term. I used 'the poisons of the mind'. Please confirm or choose a standard wording for the site.",
+      "1.4 sahajanetta: the draft takes it as an eye the Buddha was born with. The old commentary (Niddesa) explains it as the all-knowing eye that arose together with his awakening. Should the line say \"born with\", or something like \"the eye that came with your awakening\"?",
+      "4.1-4.3 pubbe, pacchā, majjhe: the commentary takes these as past, future and present. The corrected passage keeps the literal \"before\", \"afterward\" and \"in between\". Is that clear enough, or should a short italic note give the commentary's reading?"
+    ]
+  }
+}

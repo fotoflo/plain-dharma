@@ -1,0 +1,53 @@
+{
+  "uid": "ja46",
+  "status": "AI draft, not reviewed",
+  "title": "The Monkey Who Looked After the Park",
+  "subtitle": "A short verse on what happens when someone tries to help but doesn't know how. Told in plain modern English.",
+  "pali_name": "6. Ārāmadūsakajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "wisdom",
+    "work"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:30:37.709Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0707,
+    "output_tokens": 1952
+  },
+  "passages": [
+    {
+      "from": "ja46:1.1",
+      "to": "ja46:1.4",
+      "en": "> When someone doesn't know what helps,  \n> their help won't bring you happiness.  \n> A fool ruins the good,  \n> like the monkey who looked after the park.\n\n*(The verse is all there is in the original. The old commentary tells the story behind it: a park keeper asked some monkeys to water his young trees, and they pulled each one up to see how much water its roots needed.)*",
+      "pali": "“Na ve anatthakusalena, atthacariyā sukhāvahā; Hāpeti atthaṁ dummedho, kapi ārāmiko yathā”ti.",
+      "sujato": "Surely not with one who misunderstands the meaning does good conduct lead to happiness. The simpleton destroys the good, like the monkey groundskeeper."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja46:2.1",
+      "pali": "Ārāmadūsakajātakaṁ chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Atthacariyā (1.2) is read here as 'acting for someone's good', that is, helping, which fits the vagga title Atthakāma ('wanting to help') and the story. Sujato has 'good conduct'. In the same way, anatthakusala (1.1) is read as 'not skilled in what is beneficial', where Sujato has 'one who misunderstands the meaning'.",
+      "The Pāli doesn't say whose happiness is meant. 'Won't bring you happiness' uses a general 'you'. It could also mean happiness for the helper, or for anyone at all.",
+      "The closing note summarises the story from the Jātaka commentary, which is not in the source segments. I added it from general knowledge because the monkey line is hard to follow without it. Please check it against the commentary, or cut it if you want only the verse.",
+      "anatthakusalena can be read as 'someone not skilled in what helps' (the draft's reading, which fits the story) or 'someone skilled in what doesn't help'. Is the first reading the right one to keep?",
+      "sukhāvahā ('brings happiness') doesn't say whose happiness. The draft has 'won't bring you happiness', which points to the person being helped. Is that acceptable, or should it stay open: 'their help won't bring happiness'?",
+      "The closing note tells the monkey story from the commentary, not from the verse itself. It is clearly labelled as such, but should verse-only Jātakas carry a note like this as a general policy?"
+    ]
+  }
+}

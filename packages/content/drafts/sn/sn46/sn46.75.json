@@ -1,0 +1,62 @@
+{
+  "uid": "sn46.75",
+  "status": "AI draft, not reviewed",
+  "title": "Noticing Desire Fade",
+  "subtitle": "A very short talk on why it's worth training yourself to perceive the fading of desire. Told in plain modern English.",
+  "pali_name": "Virāgasutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "desire",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:42:03.756Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1106,
+    "output_tokens": 4014
+  },
+  "passages": [
+    {
+      "from": "sn46.75:1.1",
+      "to": "sn46.75:1.1",
+      "en": "The Buddha said to the monks:\n\n\"When you develop the perception of desire fading away, and practice it often, it bears great fruit and does great good.\n\n\"How do you develop it so that it does? Along with this perception, a monk develops each of the seven things that lead to awakening:\n\n1. Mindfulness\n2. Looking into the teaching\n3. Energy\n4. Joy\n5. Calm\n6. Stillness\n7. Balance\n\n\"He develops each one in a way that rests on being secluded, on desire fading, and on things ending, and that ripens into letting go. That's how this perception bears great fruit and does great good.\n\n\"When you develop it and practice it often, you can expect one of two results: full awakening in this very life or, if there's still some clinging left, never coming back to this world.\n\n\"And it leads to great benefit, to great safety, to a great sense of urgency, and to living in great ease.\"",
+      "pali": "“Virāgasaññā, bhikkhave …pe…”",
+      "sujato": "“Mendicants, when the perception of dispassion is developed and cultivated it’s very fruitful and beneficial. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn46.75:1.2",
+      "pali": "navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn46.75:1.1",
+        "problem": "The draft adds a command (\"learn to perceive\") where the Pāli makes a statement, stops the …pe… after the first of its sections and so drops the two results and the four further benefits, and uses stiff wording (\"with the support of seclusion\", \"cessation\").",
+        "pali": "Virāgasaññā, bhikkhave …pe… (pattern set out in full in SN 46.57 and SN 46.76: bhāvitā bahulīkatā mahapphalā hoti mahānisaṁsā … satisambojjhaṅgaṁ bhāveti … vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ … dvinnaṁ phalānaṁ aññataraṁ phalaṁ pāṭikaṅkhaṁ, diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā … mahato atthāya … yogakkhemāya … saṁvegāya … phāsuvihārāya saṁvattati)",
+        "before": "The Buddha said to the monks:\n\n\"Monks, learn to perceive the fading of desire. When you develop this and practice it often, it bears great fruit and does great good.\n\n\"How do you develop it so that it does? You join it to each of the seven things that lead to awakening:\n\n1. Mindfulness\n2. Looking into the teaching\n3. Energy\n4. Joy\n5. Calm\n6. Stillness\n7. Balance\n\n\"You develop each one with the support of seclusion, the fading of desire, and cessation, and each one ripens into letting go. That's how perceiving the fading of desire bears great fruit and does great good.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is only 'Virāgasaññā, bhikkhave …pe…' ('The perception of dispassion, monks …'). The rest is filled in from the pattern of the neighbouring talks in this series (such as SN 46.57 and SN 46.76). Sujato fills in only the first sentence. Should this version stop there too?",
+      "In the fuller pattern, further sections follow: one of two results can be expected (full awakening in this life, or non-return if some clinging is left), and the practice leads to great good, safety from what binds us, a sense of urgency, and living at ease. These are left out here because the Pāli gives only the opening words. Should they be added?",
+      "Virāga can mean 'dispassion' or 'fading away'. 'The fading of desire' was chosen as the plainest wording that keeps both senses, but it could also refer more broadly to things fading away.",
+      "The speaker line 'The Buddha said to the monks' is not in this segment. It is supplied from the address 'bhikkhave' and the setting of the series.",
+      "The source segment is only \"Virāgasaññā, bhikkhave …pe…\". The correction fills it in from memory of the full pattern in SN 46.57 and SN 46.76, including the two results and the four further benefits. Please check that wording against those suttas, and decide whether this talk should carry the whole pattern or be published together with its neighbours.",
+      "Virāgasaññā: AN 10.60 explains it as reflecting that the fading away of craving, nirvana, is peaceful and sublime. The title \"Noticing Desire Fade\" suggests watching desire fade in the moment. Would \"The Perception of Desire Fading Away\" be safer?",
+      "\"Sati vā upādisese\" is read here as \"if there's still some clinging left\". Some take upādisesa simply as \"a remainder\". Which should the house style use?"
+    ]
+  }
+}

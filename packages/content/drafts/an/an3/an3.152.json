@@ -1,0 +1,75 @@
+{
+  "uid": "an3.152",
+  "status": "AI draft, not reviewed",
+  "title": "Crooked and Straight",
+  "subtitle": "Three things that leave a person damaged, and three that keep a person whole. Told in plain modern English.",
+  "pali_name": "Tatiyakhatasutta",
+  "category": "Everyday life",
+  "tags": [
+    "karma",
+    "speech",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:50:18.685Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1021,
+    "output_tokens": 3357
+  },
+  "passages": [
+    {
+      "from": "an3.152:1.1",
+      "to": "an3.152:1.2",
+      "en": "The Buddha said to the monks:\n\n\"A bad person, foolish and unskilled, who has three things keeps themselves hurt and damaged. They're at fault, wise people criticize them, and they make a lot of bad karma. Which three?\n\n1. Crooked actions\n2. Crooked words\n3. Crooked thoughts\n\n\"A bad person, foolish and unskilled, who has these three things keeps themselves hurt and damaged. They're at fault, wise people criticize them, and they make a lot of bad karma.",
+      "pali": "“Tīhi, bhikkhave …pe… visamena kāyakammena, visamena vacīkammena, visamena manokammena …pe….",
+      "sujato": "“When a foolish, incompetent untrue person has three qualities they keep themselves broken and damaged. … Unethical deeds by way of body, speech, and mind. …"
+    },
+    {
+      "from": "an3.152:2.1",
+      "to": "an3.152:2.2",
+      "en": "\"A good person, wise and skilled, who has three things keeps themselves unhurt and undamaged. They're not at fault, wise people don't criticize them, and they make a lot of good karma. Which three?\n\n1. Straight actions\n2. Straight words\n3. Straight thoughts\n\n\"A good person, wise and skilled, who has these three things keeps themselves unhurt and undamaged. They're not at fault, wise people don't criticize them, and they make a lot of good karma.\"",
+      "pali": "Tīhi, bhikkhave …pe… samena kāyakammena, samena vacīkammena, samena manokammena …pe….",
+      "sujato": "When an astute, competent true person has three qualities they keep themselves intact and unscathed. … Ethical deeds by way of body, speech, and mind. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.152:2.3",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an3.152:1.1",
+        "problem": "\"Do themselves a lot of harm for the future\" blurs the doctrine of making bad karma, and \"goes around broken\" loses the point that the person does this to themselves.",
+        "pali": "Abbreviated by …pe… here; the full formula in this group of suttas reads: khataṃ upahataṃ attānaṃ pariharati … bahuñca apuññaṃ pasavati",
+        "before": "The Buddha said to the monks:\n\n\"Monks, a bad person, foolish and unskilled, who has three things goes around broken and damaged. They're at fault, wise people criticize them, and they do themselves a lot of harm for the future. Which three?\n\n1. Crooked actions\n2. Crooked words\n3. Crooked thoughts\n\n\"A bad person, foolish and unskilled, who has these three things goes around broken and damaged. They're at fault, wise people criticize them, and they do themselves a lot of harm for the future."
+      },
+      {
+        "from": "an3.152:2.1",
+        "problem": "\"Do themselves a lot of good for the future\" blurs the doctrine of making good karma, and \"goes around unbroken\" loses the point that the person does this for themselves.",
+        "pali": "Abbreviated by …pe… here; the full formula in this group of suttas reads: akkhataṃ anupahataṃ attānaṃ pariharati … bahuñca puññaṃ pasavati",
+        "before": "\"Monks, a good person, wise and skilled, who has three things goes around unbroken and undamaged. They're not at fault, wise people don't criticize them, and they do themselves a lot of good for the future. Which three?\n\n1. Straight actions\n2. Straight words\n3. Straight thoughts\n\n\"A good person, wise and skilled, who has these three things goes around unbroken and undamaged. They're not at fault, wise people don't criticize them, and they do themselves a lot of good for the future.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is heavily abbreviated (…pe…). I filled it in from the standard formula used in the parallel 'Broken' talks (khataṁ upahataṁ attānaṁ pariharati, sāvajjo ca hoti sānuvajjo viññūnaṁ, bahuñca apuññaṁ pasavati, and its opposite). That wording was recalled, not supplied with the segments, so please check it against the full text of the first talk in this set.",
+      "Visama and sama literally mean 'uneven' and 'even'. I used 'crooked' and 'straight' to keep the image and the exact pair. Sujato takes them as 'unethical' and 'ethical'.",
+      "In the filled-in formula, apuñña and puñña (demerit and merit) are given as doing yourself 'a lot of harm' or 'a lot of good for the future'. 'For the future' spells out the idea of karmic results, which the Pāli words imply but don't state.",
+      "The opening line 'The Buddha said to the monks' is not in the supplied segments. It follows the published talks, and the address 'bhikkhave' supports it.",
+      "visama / sama literally mean \"uneven\" / \"even\", and by extension \"unjust\" / \"just\". Is \"crooked\" / \"straight\" the best plain pair, given that Pāli has separate words for crooked (vaṅka, jimha) and straight (uju)?",
+      "The source text given here abbreviates the opening formula with …pe…. The expansion, including the lines on blame and on puñña / apuñña, was supplied from memory of the parallel suttas in this group and should be checked against the full Pāli there.",
+      "Should puñña / apuñña be \"good karma\" / \"bad karma\" throughout the site? The house word list does not cover them."
+    ]
+  }
+}

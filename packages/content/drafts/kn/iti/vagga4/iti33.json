@@ -1,0 +1,86 @@
+{
+  "uid": "iti33",
+  "status": "AI draft, not reviewed",
+  "title": "Two Things That Lead to Heaven",
+  "subtitle": "The Buddha names two good qualities that take a person to heaven. Told in plain modern English.",
+  "pali_name": "Dutiyasīlasutta",
+  "category": "Life and death",
+  "tags": [
+    "heaven and hell",
+    "rebirth",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:24:45.979Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0829,
+    "output_tokens": 1957
+  },
+  "passages": [
+    {
+      "from": "iti33:1.1",
+      "to": "iti33:1.1",
+      "en": "The Buddha, the perfected one, said this. This is how I heard it:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti33:2.1",
+      "to": "iti33:2.4",
+      "en": "\"Monks, a person with two qualities will land in heaven, as surely as if they'd been carried there and set down. Which two?\n\n1. Good conduct\n2. A good way of seeing things\n\n\"A person with these two qualities will land in heaven, as surely as if they'd been carried there and set down.\"",
+      "pali": "“Dvīhi, bhikkhave, dhammehi samannāgato puggalo yathābhataṁ nikkhitto evaṁ sagge. Katamehi dvīhi? Bhaddakena ca sīlena, bhaddikāya ca diṭṭhiyā. Imehi kho, bhikkhave, dvīhi dhammehi samannāgato puggalo yathābhataṁ nikkhitto evaṁ sagge”ti.",
+      "sujato": "“Mendicants, an individual with two qualities is placed in heaven as if delivered there. What two? Excellent conduct and excellent view. An individual with these two qualities is placed in heaven as if delivered there.”"
+    },
+    {
+      "from": "iti33:2.5",
+      "to": "iti33:2.6",
+      "en": "That's what the Buddha said. And about this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti33:3.1",
+      "to": "iti33:3.6",
+      "en": "> \"Good in how they act,  \n> and good in how they see:  \n> when someone has  \n> these two qualities,  \n> then when their body breaks apart,  \n> that wise person is reborn in heaven.\"",
+      "pali": "“Bhaddakena ca sīlena, bhaddikāya ca diṭṭhiyā; Etehi dvīhi dhammehi, yo samannāgato naro; Kāyassa bhedā sappañño, saggaṁ so upapajjatī”ti.",
+      "sujato": "“If a person possesses these two qualities— excellent conduct and excellent views— when their body breaks up, that wise person is reborn in heaven.”"
+    },
+    {
+      "from": "iti33:4.1",
+      "to": "iti33:4.1",
+      "en": "This too was said by the Buddha. That is how I heard it.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti33:4.2",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti33:2.1",
+        "problem": "\"Good views\" turns a singular noun into a plural, and on its own in a list it can be misread as scenery or a set of opinions, when the Pāli means one good way of seeing things.",
+        "pali": "bhaddikāya ca diṭṭhiyā",
+        "before": "\"Monks, a person with two qualities will land in heaven, as surely as if they'd been carried there and set down. Which two?\n\n1. Good conduct\n2. Good views\n\n\"A person with these two qualities will land in heaven, as surely as if they'd been carried there and set down.\""
+      }
+    ],
+    "open_questions": [
+      "\"Yathābhataṁ nikkhitto evaṁ sagge\" is a terse idiom, literally \"placed in heaven just as if carried [there]\". I read it as a comparison stressing certainty, and made that explicit with \"as surely as\". Some translators take \"yathābhataṁ\" differently, for example as \"as he deserves\" or \"in accordance with what he has brought\" (his deeds).",
+      "\"Bhaddikā diṭṭhi\" is translated \"good views\". It is close in sense to right view (sammādiṭṭhi, \"seeing clearly\" in the house words), but the Pāli uses a different word, so I kept the plainer phrase and did not add a note linking the two.",
+      "Should bhaddikā diṭṭhi (\"good view\") be linked to the house term \"seeing clearly\" (sammādiṭṭhi)? The Pāli here says only \"good\", not \"right\", so the correction keeps it general."
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "uid": "thig3.4",
+  "status": "AI draft, not reviewed",
+  "title": "Dantikā and the Elephant",
+  "subtitle": "A nun watches a man climb onto a tamed elephant, and her own mind grows still. Told in plain modern English.",
+  "pali_name": "Dantikātherīgāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "meditation",
+    "focus",
+    "women",
+    "nature",
+    "solitude"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:04:29.698Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0814,
+    "output_tokens": 2085
+  },
+  "passages": [
+    {
+      "from": "thig3.4:1.1",
+      "to": "thig3.4:1.4",
+      "en": "> \"I came out from my day's meditation  \n> on Vulture's Peak Mountain,  \n> and on the bank of the river I saw an elephant  \n> that had gone into the water and come back out.",
+      "pali": "“Divāvihārā nikkhamma, gijjhakūṭamhi pabbate; Nāgaṁ ogāhamuttiṇṇaṁ, nadītīramhi addasaṁ.",
+      "sujato": "Leaving my day’s meditation on Vulture’s Peak Mountain, I saw an elephant on the riverbank having just come up from his bath."
+    },
+    {
+      "from": "thig3.4:2.1",
+      "to": "thig3.4:2.4",
+      "en": "> \"A man picked up a hooked stick  \n> and asked him, 'Give me your foot.'  \n> The elephant stretched out his foot,  \n> and the man climbed up on him.",
+      "pali": "Puriso aṅkusamādāya, ‘dehi pādan’ti yācati; Nāgo pasārayī pādaṁ, puriso nāgamāruhi.",
+      "sujato": "A man, taking a pole with a hook, asked the elephant, “Give me your foot.” The elephant presented his foot, and the man mounted him."
+    },
+    {
+      "from": "thig3.4:3.1",
+      "to": "thig3.4:3.4",
+      "en": "> \"I saw how the untamed one had been tamed  \n> and brought under human control.  \n> Then I brought my mind to stillness.  \n> That's the very reason I'd gone to the forest.\"",
+      "pali": "Disvā adantaṁ damitaṁ, manussānaṁ vasaṁ gataṁ; Tato cittaṁ samādhesiṁ, khalu tāya vanaṁ gatā”ti.",
+      "sujato": "Seeing a wild beast so tamed, submitting to human control, my mind became serene: <em>that</em> is why I’ve gone to the forest!"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig3.4:4.1",
+      "pali": "… Dantikā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig3.4:3.1",
+        "problem": "\"From that, I brought my mind to stillness\" is stiff, unidiomatic English for a simple \"then\" or \"after that\".",
+        "pali": "Tato cittaṁ samādhesiṁ",
+        "before": "> \"I saw how the untamed one had been tamed  \n> and brought under human control.  \n> From that, I brought my mind to stillness.  \n> That's the very reason I'd gone to the forest.\""
+      }
+    ],
+    "open_questions": [
+      "3.4 'khalu tāya vanaṁ gatā': 'tāya' is unclear. It is read here as 'for that purpose' (stilling the mind), the reason she went to the forest. It could also mean 'because of that', referring to seeing the elephant tamed.",
+      "3.3 'samādhesiṁ' is a first person active verb, so it is translated 'I brought my mind to stillness'. Sujato has 'my mind became serene'.",
+      "3.3 'tato' could mean 'from that' (because of what she saw) or simply 'then'. The causal sense is used here.",
+      "The verses do not name the speaker. The title and subtitle take the name Dantikā, and that she is a nun, from the Pāli title lines.",
+      "thig3.4:3.4 \"khalu tāya vanaṁ gatā\": what does \"tāya\" refer to? The draft takes it as purpose (stilling the mind is why she went to the forest). It can also be read as cause: because of what she saw the elephant do, she went to the forest and stilled her mind. The purpose reading is kept here.",
+      "thig3.4:3.3 \"tato\" can mean \"then\" (after seeing this) or \"because of that\". The correction uses \"then\", which leaves the link to the elephant implied by the order of events."
+    ]
+  }
+}

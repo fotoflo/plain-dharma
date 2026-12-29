@@ -1,0 +1,130 @@
+{
+  "uid": "thag3.16",
+  "status": "AI draft, not reviewed",
+  "title": "Choose Your Friends Well",
+  "subtitle": "A short poem by a monk named Vimala, on who to stay away from and who to live with. Told in plain modern English.",
+  "pali_name": "Vimalattheragāthā",
+  "category": "Everyday life",
+  "tags": [
+    "friendship",
+    "laziness",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:16:41.892Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0766,
+    "output_tokens": 1755
+  },
+  "passages": [
+    {
+      "from": "thag3.16:1.1",
+      "to": "thag3.16:1.4",
+      "en": "> Stay away from bad friends.  \n> Spend your time with the best of people.  \n> Keep to the advice they give you,  \n> if you long for a happiness that can't be shaken.",
+      "pali": "“Pāpamitte vivajjetvā, bhajeyyuttamapuggalaṁ; Ovāde cassa tiṭṭheyya, patthento acalaṁ sukhaṁ.",
+      "sujato": "Shunning bad friends, associate with the supreme individual. Stick to the advice he gave you, aspiring to unshakable happiness."
+    },
+    {
+      "from": "thag3.16:2.1",
+      "to": "thag3.16:2.6",
+      "en": "> Climb onto a little piece of wood  \n> in the middle of a great ocean, and you'll sink.  \n> In the same way, even someone who lives well  \n> will sink if they lean on someone lazy.  \n> So keep well away from anyone like that,  \n> lazy and short on energy.",
+      "pali": "Parittaṁ dārumāruyha, yathā sīde mahaṇṇave; Evaṁ kusītamāgamma, sādhujīvīpi sīdati; Tasmā taṁ parivajjeyya, kusītaṁ hīnavīriyaṁ.",
+      "sujato": "If you’re lost in the middle of a great sea, and you clamber up on a little log, you’ll sink. So too, a person who lives well sinks by relying on a lazy person. Hence you should avoid such a lazy person who lacks energy."
+    },
+    {
+      "from": "thag3.16:3.1",
+      "to": "thag3.16:3.4",
+      "en": "> Live with the wise, the noble ones  \n> who keep away from the crowd,  \n> who are determined, who meditate deeply,  \n> and whose energy never lets up.",
+      "pali": "Pavivittehi ariyehi, pahitattehi jhāyibhi; Niccaṁ āraddhavīriyehi, paṇḍitehi sahāvase”ti.",
+      "sujato": "Dwell with the noble ones who are secluded and determined and always energetic; the astute who practice absorption."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag3.16:3.5",
+      "pali": "… Vimalo thero …"
+    },
+    {
+      "id": "thag3.16:3.6",
+      "pali": "Tikanipāto niṭṭhito."
+    },
+    {
+      "id": "thag3.16:4.0",
+      "pali": "Tatruddānaṁ"
+    },
+    {
+      "id": "thag3.16:4.1",
+      "pali": "Aṅgaṇiko bhāradvājo,"
+    },
+    {
+      "id": "thag3.16:4.2",
+      "pali": "paccayo bākulo isi;"
+    },
+    {
+      "id": "thag3.16:4.3",
+      "pali": "Dhaniyo mātaṅgaputto,"
+    },
+    {
+      "id": "thag3.16:4.4",
+      "pali": "sobhito vāraṇo isi."
+    },
+    {
+      "id": "thag3.16:5.1",
+      "pali": "Vassiko ca yasojo ca,"
+    },
+    {
+      "id": "thag3.16:5.2",
+      "pali": "sāṭimattiyupāli ca;"
+    },
+    {
+      "id": "thag3.16:5.3",
+      "pali": "Uttarapālo abhibhūto,"
+    },
+    {
+      "id": "thag3.16:5.4",
+      "pali": "gotamo hāritopi ca."
+    },
+    {
+      "id": "thag3.16:6.1",
+      "pali": "Thero tikanipātamhi,"
+    },
+    {
+      "id": "thag3.16:6.2",
+      "pali": "nibbāne vimalo kato;"
+    },
+    {
+      "id": "thag3.16:6.3",
+      "pali": "Aṭṭhatālīsa gāthāyo,"
+    },
+    {
+      "id": "thag3.16:6.4",
+      "pali": "therā soḷasa kittitāti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag3.16:2.1",
+        "problem": "The line \"sinks by relying on a lazy person\" repeats Sujato's wording exactly, so it needs its own phrasing.",
+        "pali": "Evaṁ kusītamāgamma, sādhujīvīpi sīdati",
+        "before": "> Climb onto a little piece of wood  \n> in the middle of a great ocean, and you'll sink.  \n> In the same way, even someone who lives well  \n> sinks by relying on a lazy person.  \n> So keep well away from anyone like that,  \n> lazy and short on energy."
+      }
+    ],
+    "open_questions": [
+      "uttamapuggalaṁ (1.2) is singular, 'the highest person'. It could mean the Buddha, as Sujato's 'supreme individual' and 'the advice he gave you' suggest, or any excellent person as the opposite of bad friends. I took it as general and used the plural 'the best of people', with 'they' for assa in 1.3.",
+      "jhāyibhi (3.2) means people who practice jhāna, or meditators more generally. I used 'who meditate deeply' to cover both.",
+      "pavivittehi (3.1) means secluded, which can be physical or mental. 'Who keep away from the crowd' leans toward the physical sense.",
+      "The verses do not name their speaker. The subtitle's 'Vimala' comes from the title line, Vimalattheragāthā, where Sujato marks him as the second monk of that name.",
+      "In 1.2–1.3, uttamapuggalaṁ and assa are singular: \"the best person\" and \"his advice\". The draft reads this as any excellent person (\"the best of people\", \"they\"), while Sujato's \"the supreme individual\" and \"the advice he gave you\" may point to the Buddha or one particular teacher. Is the general reading right?"
+    ]
+  }
+}

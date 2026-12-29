@@ -1,0 +1,52 @@
+{
+  "uid": "ja42",
+  "status": "AI draft, not reviewed",
+  "title": "The Pigeon's Advice",
+  "subtitle": "A short verse from a story of the Buddha's past lives, about ignoring a friend's good advice. Told in plain modern English.",
+  "pali_name": "2. Kapotajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "friendship"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:30:28.336Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0706,
+    "output_tokens": 1959
+  },
+  "passages": [
+    {
+      "from": "ja42:1.1",
+      "to": "ja42:1.4",
+      "en": "> \"Someone who wants the best for you, and cares about you,  \n> gives you advice, and you don't take it.  \n> Then, like the one who didn't do what the pigeon said,  \n> you end up lying in the hands of your enemies.\"",
+      "pali": "“Yo atthakāmassa hitānukampino, Ovajjamāno na karoti sāsanaṁ; Kapotakassa vacanaṁ akatvā, Amittahatthatthagatova setī”ti.",
+      "sujato": "One who does not follow advice when instructed by an ally who wants to help, not following the pigeon’s counsel, ends up in the hands of their foes."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja42:2.1",
+      "pali": "Kapotajātakaṁ dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The verse doesn't say who ignored the pigeon. In the traditional commentary's story it is a greedy crow, caught by a cook while trying to steal food from a kitchen. The source given here is only the verse, so the story is left out. Should the page carry a short italic note about it?",
+      "Line 3 (kapotakassa vacanaṁ akatvā, 'not having done what the pigeon said') has no word for 'like'. I read it as pointing to the one in the story as an example of the general rule, and added 'like the one who' to make that clear. Sujato keeps it closer to the bare grammar.",
+      "The Pāli is in the third person ('whoever...'). I used 'you' because it is a general rule.",
+      "The verse has no speaker named in the segments given, so none is named in the translation.",
+      "In \"amittahatthatthagatova\", the final \"va\" can be read as \"eva\" (you really do lie in your enemies' hands) or \"iva\" (you lie like someone who has fallen into their hands). The draft states it as fact. Should the last line be a comparison instead?",
+      "\"Kapotakassa vacanaṁ akatvā\" has no word for \"like\" and no separate subject. The draft adds \"like the one who\" to point to the character in the background story who ignored the pigeon. This makes sense of the line, but a Pāli reader should confirm that supplying the comparison is acceptable."
+    ]
+  }
+}

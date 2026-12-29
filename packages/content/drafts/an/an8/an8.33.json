@@ -1,0 +1,71 @@
+{
+  "uid": "an8.33",
+  "status": "AI draft, not reviewed",
+  "title": "Eight Reasons People Give",
+  "subtitle": "The Buddha lists eight reasons people give, from fear to training the mind. Told in plain modern English.",
+  "pali_name": "Dānavatthusutta",
+  "category": "Everyday life",
+  "tags": [
+    "generosity",
+    "heaven and hell",
+    "happiness",
+    "family"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T01:00:53.079Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0783,
+    "output_tokens": 1849
+  },
+  "passages": [
+    {
+      "from": "an8.33:1.1",
+      "to": "an8.33:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are eight reasons for giving. Which eight?",
+      "pali": "“Aṭṭhimāni, bhikkhave, dānavatthūni. Katamāni aṭṭha?",
+      "sujato": "“Mendicants, there are these eight grounds for giving. What eight?"
+    },
+    {
+      "from": "an8.33:1.3",
+      "to": "an8.33:1.3",
+      "en": "1. \"Someone gives because they're playing favorites.\n2. \"Someone gives out of hatred.\n3. \"Someone gives out of confusion.\n4. \"Someone gives out of fear.\n5. \"Someone gives because they think, 'My father and my grandfathers gave gifts and did this before me. It wouldn't be right for me to let this old family tradition die out.'\n6. \"Someone gives because they think, 'By giving this gift, when my body breaks up, after death, I'll be reborn in a good place, in heaven.'\n7. \"Someone gives because they think, 'When I give this gift, my mind grows clear and confident, and I feel glad and happy.'\n8. \"Someone gives to make their mind beautiful and to equip it.",
+      "pali": "Chandā dānaṁ deti, dosā dānaṁ deti, mohā dānaṁ deti, bhayā dānaṁ deti, ‘dinnapubbaṁ katapubbaṁ pitupitāmahehi, nārahāmi porāṇaṁ kulavaṁsaṁ hāpetun’ti dānaṁ deti, ‘imāhaṁ dānaṁ datvā kāyassa bhedā paraṁ maraṇā sugatiṁ saggaṁ lokaṁ upapajjissāmī’ti dānaṁ deti, ‘imaṁ me dānaṁ dadato cittaṁ pasīdati, attamanatā somanassaṁ upajāyatī’ti dānaṁ deti, cittālaṅkāracittaparikkhāratthaṁ dānaṁ deti.",
+      "sujato": "Someone might give a gift out of favoritism or hostility or stupidity or cowardice. Or they give thinking, ‘Giving was practiced by my father and my father’s father. It would not be right for me to abandon this traditional family custom.’ Or they give thinking, ‘After I’ve given this gift, when my body breaks up, after death, I’ll be reborn in a good place, a heavenly realm.’ Or they give thinking, ‘When giving this gift my mind becomes clear, and I become happy and joyful.’ Or they give a gift thinking, ‘This is an adornment and requisite for the mind.’"
+    },
+    {
+      "from": "an8.33:1.4",
+      "to": "an8.33:1.4",
+      "en": "\"Those are the eight reasons for giving.\"",
+      "pali": "Imāni kho, bhikkhave, aṭṭha dānavatthūnī”ti.",
+      "sujato": "These are the eight grounds for giving.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an8.33:1.5",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Chandā (item 1) literally means 'out of desire'. In the set chanda, dosa, moha, bhaya it is the standard term for bias or favoritism, so I followed that reading. The other possibility is giving out of desire or liking.",
+      "Dosā (item 2) is rendered 'out of hatred'. The Pāli doesn't explain how someone gives from hatred; it could also mean giving in anger or irritation.",
+      "Pitupitāmahehi (item 5) can mean 'father and grandfather' or, more loosely, 'forefathers'. I kept the literal family terms.",
+      "Cittaṁ pasīdati (item 7) covers both clarity and confidence or trust. I used 'clear and confident' to keep both senses.",
+      "Cittālaṅkāracittaparikkhāratthaṁ (item 8) is very compressed: 'for the sake of an adornment of the mind and equipment of the mind'. I understand this as giving that supports training the mind, but the text doesn't say so outright. The Pāli has no quoted thought here, unlike Sujato's version. The subtitle's 'training the mind' relies on this reading.",
+      "The source has no opening narration. 'The Buddha said to the monks' was added to identify the speaker, as in the published talk on AN 8.80.",
+      "Item 1, chandā: the draft reads it as favoritism, because chanda, dosa, moha and bhaya are the standard four ways of going wrong (agati). It could also be read more simply as giving out of fondness or desire. Is 'playing favorites' the best choice here?",
+      "Item 8, cittālaṅkāracittaparikkhāratthaṁ: the draft takes this as giving in order to beautify and equip the mind. The commentary links it to supporting calm and insight meditation. Is the literal wording enough, or does it need a short note?"
+    ]
+  }
+}

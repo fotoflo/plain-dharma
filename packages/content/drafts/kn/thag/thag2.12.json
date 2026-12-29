@@ -1,0 +1,66 @@
+{
+  "uid": "thag2.12",
+  "status": "AI draft, not reviewed",
+  "title": "What You Do Comes Back to You",
+  "subtitle": "A short poem by Jotidāsa, one of the early monks, on what happens to cruel people. Told in plain modern English.",
+  "pali_name": "Jotidāsattheragāthā",
+  "category": "Life and death",
+  "tags": [
+    "karma",
+    "violence",
+    "cause and effect"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:14:06.360Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0849,
+    "output_tokens": 2412
+  },
+  "passages": [
+    {
+      "from": "thag2.12:1.1",
+      "to": "thag2.12:1.6",
+      "en": "> \"There are violent people  \n> who torment others,  \n> tying them up with ropes  \n> and doing all sorts of other things to them.  \n> The same is done to them in turn,  \n> because what you do doesn't disappear.",
+      "pali": "“Ye kho te veṭhamissena, nānattena ca kammunā; Manusse uparundhanti, pharusūpakkamā janā; Tepi tattheva kīranti, na hi kammaṁ panassati.",
+      "sujato": "People who act harshly— attacking people, binding them with rope, hurting them in all kinds of ways— they’re treated in the same way; their deeds don’t vanish."
+    },
+    {
+      "from": "thag2.12:2.1",
+      "to": "thag2.12:2.4",
+      "en": "> \"Whatever a person does,  \n> whether it's good or bad,  \n> they inherit it,  \n> each and every thing they do.\"",
+      "pali": "Yaṁ karoti naro kammaṁ, Kalyāṇaṁ yadi pāpakaṁ; Tassa tasseva dāyādo, Yaṁ yaṁ kammaṁ pakubbatī”ti.",
+      "sujato": "Whatever deeds a person does, whether good or bad, they are the heir to each and every deed they do."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.12:2.5",
+      "pali": "… Jotidāso thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.12:1.1",
+        "problem": "\"Hurting them in all sorts of ways\" is almost word for word Sujato's \"hurting them in all kinds of ways\", and it blurs the Pāli, which names various acts as a second means of tormenting people alongside the binding.",
+        "pali": "veṭhamissena, nānattena ca kammunā; manusse uparundhanti",
+        "before": "> \"There are violent people  \n> who torment others,  \n> tying them up with ropes  \n> and hurting them in all sorts of ways.  \n> The same is done to them in turn,  \n> because what you do doesn't disappear."
+      }
+    ],
+    "open_questions": [
+      "1.1 veṭhamissena is a rare word and its reading is uncertain (veghamissena is also found). I took it as binding or wrapping with ropes or straps, which fits veṭha ('wrap') and agrees with Sujato. The traditional explanation, as I recall it, is more specific: straps tightened around the head as torture. This should be checked against the commentary.",
+      "1.5 tattheva kīranti is terse: literally something like 'they too are scattered (or treated) right there'. I followed the reading that they are treated the same way they treated others. The Pāli doesn't say when this happens or who does it, so the English leaves that open.",
+      "veṭhamissena (1.1) is a rare and uncertain word. It is built on a root meaning to wrap or twist, so it could mean tying people up or a torture in which straps are tightened around the head or body. The translation keeps \"tying them up with ropes\". Should it be more specific?",
+      "tattheva kīranti (1.5) is difficult. It is read here as \"they are treated in the same way\", but tattheva is literally \"right there\", and kīranti could also be taken as \"are scattered\" or \"are thrown down\". Please confirm the reading."
+    ]
+  }
+}

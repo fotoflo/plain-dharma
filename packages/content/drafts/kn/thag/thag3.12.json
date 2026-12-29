@@ -1,0 +1,74 @@
+{
+  "uid": "thag3.12",
+  "status": "AI draft, not reviewed",
+  "title": "Uttarapāla: Out of the Trap",
+  "subtitle": "A monk named Uttarapāla tells how pleasure brought him down, and how he got free. Told in plain modern English.",
+  "pali_name": "Uttarapālattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "freedom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:16:26.868Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.089,
+    "output_tokens": 2442
+  },
+  "passages": [
+    {
+      "from": "thag3.12:1.1",
+      "to": "thag3.12:1.4",
+      "en": "> I was a wise man, no doubt about it,  \n> well able to think about what matters.  \n> But the world's five kinds of pleasure  \n> confused me and brought me down.",
+      "pali": "“Paṇḍitaṁ vata maṁ santaṁ, alamatthavicintakaṁ; Pañca kāmaguṇā loke, sammohā pātayiṁsu maṁ.",
+      "sujato": "I was, indeed, an astute scholar, competent to think on the meaning. The five kinds of sensual stimulation in the world, so delusory, were my downfall."
+    },
+    {
+      "from": "thag3.12:2.1",
+      "to": "thag3.12:2.4",
+      "en": "> I had plunged into Māra's country,  \n> and a hard arrow was lodged in me.  \n> Yet I was able to get free  \n> from the snare of the King of Death.\n\n*(Māra is the tempter, the one who tries to keep people from waking up. The five kinds of pleasure are sights, sounds, smells, tastes, and touches.)*",
+      "pali": "Pakkhando māravisaye, daḷhasallasamappito; Asakkhiṁ maccurājassa, ahaṁ pāsā pamuccituṁ.",
+      "sujato": "Leaping into Māra’s domain, I was struck by a powerful dart. But I was able to free myself from the trap laid by the King of Death."
+    },
+    {
+      "from": "thag3.12:3.1",
+      "to": "thag3.12:3.4",
+      "en": "> I've given up every pleasure of the senses.  \n> Every kind of existence is torn apart.  \n> The round of birth after birth is finished.  \n> Now I won't be born again.",
+      "pali": "Sabbe kāmā pahīnā me, bhavā sabbe padālitā; Vikkhīṇo jātisaṁsāro, natthi dāni punabbhavo”ti.",
+      "sujato": "I have given up all sensual pleasures; all rebirths are shattered; transmigration through births is finished; now there’ll be no more future lives."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag3.12:3.5",
+      "pali": "… Uttarapālo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag3.12:3.1",
+        "problem": "\"No more becoming\" hides the plain statement that he will not be reborn, and \"state of existence\" is stiff, scholarly English.",
+        "pali": "natthi dāni punabbhavo; bhavā sabbe padālitā",
+        "before": "> I've given up every pleasure of the senses.  \n> Every state of existence is torn apart.  \n> The round of birth after birth is finished.  \n> Now there is no more becoming."
+      }
+    ],
+    "open_questions": [
+      "1.2 alamatthavicintakaṁ: 'attha' can mean the meaning (of the teaching), the goal, or what is beneficial. Sujato has 'the meaning'. I chose 'what matters' to stay close to all three.",
+      "1.4 sammohā: read here as describing the pleasures as causing confusion, as Sujato does. It could also be an ablative, 'because of confusion' they brought me down. 'Confused me and brought me down' is close to both.",
+      "2.2 daḷhasallasamappito: 'daḷha' (firm, strong) could describe the arrow itself or how firmly it is lodged. I used 'a hard arrow was lodged in me'.",
+      "3.2 bhavā sabbe: 'bhava' means existence or becoming, in every realm. Sujato has 'all rebirths'. I used 'every state of existence' to keep it distinct from birth (jāti) in 3.3, and 'no more becoming' for punabbhavo in 3.4 to match the published talks, though 'no more future lives' would be plainer.",
+      "1.4 sammohā: is it a plural adjective describing the pleasures (\"deluding\"), or an ablative (\"because of my confusion\")? The draft's \"confused me and brought me down\" follows the first reading. The second would put the confusion in him rather than in the pleasures."
+    ]
+  }
+}

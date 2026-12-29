@@ -1,0 +1,114 @@
+{
+  "uid": "iti63",
+  "status": "AI draft, not reviewed",
+  "title": "Past, Future, and Present",
+  "subtitle": "The Buddha names the three times, then speaks a short poem about words and what they can't reach. Told in plain modern English.",
+  "pali_name": "Addhāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "wisdom",
+    "peace"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:29:03.044Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1074,
+    "output_tokens": 2949
+  },
+  "passages": [
+    {
+      "from": "iti63:1.1",
+      "to": "iti63:1.1",
+      "en": "This was said by the Buddha, the perfected one. That's what I heard.",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti63:2.1",
+      "to": "iti63:2.4",
+      "en": "\"Monks, there are these three times. Which three? The past, the future, and the present. Those are the three times.\"",
+      "pali": "“Tayome, bhikkhave, addhā. Katame tayo? Atīto addhā, anāgato addhā, paccuppanno addhā— ime kho, bhikkhave, tayo addhā”ti.",
+      "sujato": "“Mendicants, there are these three periods. What three? Past, future, and present. These are the three periods.”"
+    },
+    {
+      "from": "iti63:2.5",
+      "to": "iti63:2.6",
+      "en": "That's what the Buddha said. And about this, there is a poem:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti63:3.1",
+      "to": "iti63:3.4",
+      "en": "> \"Living beings perceive what can be put into words,  \n> and that is where they take their stand.  \n> Not fully understanding what can be put into words,  \n> they come under the yoke of Death.",
+      "pali": "“Akkheyyasaññino sattā, akkheyyasmiṁ patiṭṭhitā; Akkheyyaṁ apariññāya, yogamāyanti maccuno.",
+      "sujato": "“Sentient beings who perceive the communicable, become established in the communicable. Not understanding the communicable, they fall under the yoke of Death."
+    },
+    {
+      "from": "iti63:4.1",
+      "to": "iti63:4.4",
+      "en": "> \"But someone who fully understands what can be put into words  \n> doesn't imagine that there is a speaker.  \n> With their mind they have touched freedom,  \n> the state of peace that nothing surpasses.",
+      "pali": "Akkheyyañca pariññāya, akkhātāraṁ na maññati; Phuṭṭho vimokkho manasā, santipadamanuttaraṁ.",
+      "sujato": "But having fully understood the communicable, they don’t conceive a communicator, as they’ve touched liberation with their mind, the supreme state of peace."
+    },
+    {
+      "from": "iti63:5.1",
+      "to": "iti63:5.4",
+      "en": "> \"They have mastered what can be put into words.  \n> They are peaceful, and they delight in the state of peace.  \n> They reflect before they use things, and they stand firm in the teaching.  \n> They know the highest knowledge, and no label can define them.\"",
+      "pali": "Sa ve akkheyyasampanno, santo santipade rato; Saṅkhāya sevī dhammaṭṭho, saṅkhyaṁ nopeti vedagū”ti.",
+      "sujato": "Accomplished in the communicable, peaceful, in love with the state of peace; one who makes use after appraisal, firm in principle, a knowledge master cannot be reckoned.”"
+    },
+    {
+      "from": "iti63:6.1",
+      "to": "iti63:6.1",
+      "en": "This too was said by the Buddha. That's what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti63:6.2",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti63:3.1",
+        "problem": "\"See\" is the wrong verb for saññino, which is about perceiving, and it blurs the contrast with \"fully understanding\" two lines later.",
+        "pali": "Akkheyyasaññino sattā",
+        "before": "> \"Living beings see what can be put into words,  \n> and that is where they take their stand.  \n> Not fully understanding what can be put into words,  \n> they come under the yoke of Death."
+      },
+      {
+        "from": "iti63:4.1",
+        "problem": "\"Behind them\" is not in the Pāli, and \"them\" has no clear noun to refer to; the line only says that the person doesn't imagine a speaker.",
+        "pali": "akkhātāraṁ na maññati",
+        "before": "> \"But someone who fully understands what can be put into words  \n> doesn't imagine a speaker behind them.  \n> With their mind they have touched freedom,  \n> the state of peace that nothing surpasses."
+      }
+    ],
+    "open_questions": [
+      "akkheyya (3.1-5.1) literally means 'what can be told or expressed'. The commentary takes it as the five khandhas, as the things that talk about past, future and present refers to. I kept the literal sense, 'what can be put into words', and did not name the khandhas.",
+      "akkhātāraṁ na maññati (4.2) is read as 'doesn't imagine a speaker', meaning no self or person behind the words. 'Behind them' is added to make the line clear. It could also mean not conceiving of oneself as the one who speaks.",
+      "akkheyyasampanno (5.1) is 'accomplished in what can be expressed', given here as 'mastered'. Some editions and the parallel verses may read differently, which should be checked.",
+      "saṅkhāya sevī (5.3) has no stated object. I followed the common reading, reflecting before using things such as food and robes. It could mean more broadly that they do what they do after reflection.",
+      "dhammaṭṭho (5.3) is read as 'standing firm in the teaching'. Dhamma here could also mean principle or what is right.",
+      "saṅkhyaṁ nopeti (5.4) is literally 'does not come to reckoning', meaning they can't be counted or classed as anything. I used 'no label can define them'. vedagū, a brahmin term for a master of the Vedas or of knowledge, is given as 'they know the highest knowledge'.",
+      "Akkheyya (3.1 to 5.1) is translated literally as \"what can be put into words\". The commentary takes it as the five khandhas, the things we talk about as a person or a self. Should a short italic note say so, since the verse is hard to follow without it?",
+      "Akkhātāraṁ na maññati (4.2) could mean not imagining a self who speaks, or not imagining a someone who is spoken about. The draft follows the first, literal sense of \"speaker\". Is that the better choice?",
+      "Akkheyyasampanno (5.1) is read as \"mastered what can be put into words\". Is \"mastered\" right for sampanno here, or should it be closer to \"complete in\" or \"accomplished in\"?",
+      "Saṅkhāya sevī (5.3) has no stated object. \"Reflect before they use things\" follows the common reading of using things after reflection, but it could also mean living or practicing with reflection. Which should stand?",
+      "Saṅkhyaṁ nopeti (5.4) is literally \"does not come into reckoning\". Is \"no label can define them\" close enough, or would \"they can't be counted as this or that\" be safer?"
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "uid": "sn22.15",
+  "status": "AI draft, not reviewed",
+  "title": "What Doesn't Last Isn't You",
+  "subtitle": "The Buddha goes from \"it doesn't last\" to \"it isn't me\" in a few short steps. Told in plain modern English.",
+  "pali_name": "Yadaniccasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "not-self",
+    "impermanence",
+    "suffering",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:57:44.929Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0943,
+    "output_tokens": 2214
+  },
+  "passages": [
+    {
+      "from": "sn22.15:1.1",
+      "to": "sn22.15:1.5",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"The body doesn't last. What doesn't last is suffering. What is suffering is not self. And what is not self should be seen with right understanding, as it really is: 'This isn't mine. This isn't what I am. This isn't my self.'",
+      "pali": "Sāvatthinidānaṁ. “Rūpaṁ, bhikkhave, aniccaṁ. Yadaniccaṁ taṁ dukkhaṁ; yaṁ dukkhaṁ tadanattā; yadanattā taṁ ‘netaṁ mama, nesohamasmi, na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ.",
+      "sujato": "At Sāvatthī. “Mendicants, form is impermanent. What’s impermanent is suffering. What’s suffering is not-self. And what’s not-self should be truly seen with right understanding like this: ‘This is not mine, I am not this, this is not my self.’"
+    },
+    {
+      "from": "sn22.15:1.6",
+      "to": "sn22.15:1.9",
+      "en": "\"Feelings don't last. What doesn't last is suffering. What is suffering is not self. And what is not self should be seen the same way, as it really is: 'This isn't mine. This isn't what I am. This isn't my self.'",
+      "pali": "Vedanā aniccā. Yadaniccaṁ taṁ dukkhaṁ; yaṁ dukkhaṁ tadanattā; yadanattā taṁ ‘netaṁ mama, nesohamasmi, na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ.",
+      "sujato": "Feeling is impermanent …"
+    },
+    {
+      "from": "sn22.15:1.10",
+      "to": "sn22.15:1.11",
+      "en": "\"Perceptions don't last, and it's the same with them. Impulses don't last, and it's the same with them.",
+      "pali": "Saññā aniccā …pe… saṅkhārā aniccā …",
+      "sujato": "Perception is impermanent … Choices are impermanent …"
+    },
+    {
+      "from": "sn22.15:1.12",
+      "to": "sn22.15:1.15",
+      "en": "\"Awareness doesn't last. What doesn't last is suffering. What is suffering is not self. And what is not self should be seen with right understanding, as it really is: 'This isn't mine. This isn't what I am. This isn't my self.'\n\n*(These five, from the body to awareness, are often called the Five Aggregates.)*",
+      "pali": "viññāṇaṁ aniccaṁ. Yadaniccaṁ taṁ dukkhaṁ; yaṁ dukkhaṁ tadanattā; yadanattā taṁ ‘netaṁ mama, nesohamasmi, na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ.",
+      "sujato": "Consciousness is impermanent. What’s impermanent is suffering. What’s suffering is not-self. And what’s not-self should be truly seen with right understanding like this: ‘This is not mine, I am not this, this is not my self.’"
+    },
+    {
+      "from": "sn22.15:1.16",
+      "to": "sn22.15:1.17",
+      "en": "\"A well-taught follower who sees this turns away from the body, from feelings, from perceptions, from impulses, and from awareness. Turning away, their wanting fades. When wanting fades, they're free. And when they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "Evaṁ passaṁ …pe… nāparaṁ itthattāyā’ti pajānātī”ti.",
+      "sujato": "Seeing this … They understand: ‘… there is nothing further for this place.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn22.15:1.18",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.16: The Pāli abbreviates after 'Evaṁ passaṁ'. I filled it in from the stock passage found in nearby talks (sutavā ariyasāvako … nibbindati … virajjati … vimuccati … vimuttamiti ñāṇaṁ hoti). Please check the wording against the full version in SN 22.12 or SN 22.59.",
+      "1.16: 'Ariyasāvaka' (noble disciple) in the filled-in passage is given simply as 'follower', which leaves out 'noble'.",
+      "1.16: 'Nibbindati' is translated 'turns away from'. Others prefer 'grows disillusioned with' or 'is repelled by'.",
+      "1.17: 'Nāparaṁ itthattāya' is translated with the house line 'there is no more becoming'. More literally it is 'there is nothing further for this state of existence'.",
+      "1.3: 'Yadaniccaṁ taṁ dukkhaṁ' is translated 'What doesn't last is suffering', using the house word. Some readers take dukkha here as 'unsatisfactory' rather than as felt pain.",
+      "1.16: The Pāli here is only 'Evaṁ passaṁ …pe…'. The draft fills it in from the stock passage (sutavā ariyasāvako rūpasmimpi nibbindati … nibbindaṁ virajjati; virāgā vimuccati; vimuttasmiṁ vimuttamiti ñāṇaṁ hoti). That is the expected expansion, but 'a well-taught follower' leaves 'ariya' (noble) unspoken. Should it be shown?",
+      "1.16: 'Turns away from' stands for nibbindati in the filled-in passage, which can also be read as growing disenchanted with or tired of something. Is 'turns away' the wording to keep across the talks?"
+    ]
+  }
+}

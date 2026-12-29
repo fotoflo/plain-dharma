@@ -1,0 +1,68 @@
+{
+  "uid": "sn15.15",
+  "status": "AI draft, not reviewed",
+  "title": "Everyone Has Been Your Father",
+  "subtitle": "The Buddha on how long we've been going from life to life. Told in plain modern English.",
+  "pali_name": "Pitusutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "family",
+    "suffering",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:36:34.313Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.2444,
+    "output_tokens": 1868
+  },
+  "passages": [
+    {
+      "from": "sn15.15:1.1",
+      "to": "sn15.15:1.2",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, this wandering from birth to death to birth again has no beginning that anyone can find. No first point can be seen, from which living beings set out, blinded by not understanding and tied down by craving, to wander from one life to the next.",
+      "pali": "Sāvatthiyaṁ viharati. “Anamataggoyaṁ, bhikkhave, saṁsāro …pe…",
+      "sujato": "At Sāvatthī. “Mendicants, this transmigration has no known beginning. …"
+    },
+    {
+      "from": "sn15.15:1.3",
+      "to": "sn15.15:1.3",
+      "en": "\"In all this long time, it's not easy to find a living being who hasn't been your father at some point.\n\n\"Why is that? Because this wandering has no beginning that anyone can find. No first point can be seen, from which living beings set out, blinded by not understanding and tied down by craving. For that long you've been going through suffering, agony, and disaster, and filling the cemeteries.",
+      "pali": "na so, bhikkhave, satto sulabharūpo yo napitābhūtapubbo …pe…",
+      "sujato": "It’s not easy to find a sentient being who in all this long time has not previously been your father. …"
+    },
+    {
+      "from": "sn15.15:1.4",
+      "to": "sn15.15:1.4",
+      "en": "\"That's enough, monks, to make you weary of everything that's made by causes. It's enough to let your wanting for it fade, and enough to be free of it.\"",
+      "pali": "alaṁ vimuccitun”ti.",
+      "sujato": "This is quite enough for you to become disillusioned, dispassionate, and freed regarding all conditions.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn15.15:1.5",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli abbreviates heavily here (…pe…). The missing words (the 'no first point' line, the 'why is that?' passage with suffering, agony, disaster and cemeteries, and the first parts of the closing line) are filled in from the standard wording of the other talks in this chapter (SN 15), such as SN 15.1 and SN 15.14. Should they be kept in full, or trimmed to match the abbreviated text?",
+      "Anamatagga is of disputed derivation. It is read here as 'with no beginning that can be found', which fits the line that follows it (no first point can be seen). Others take it as simply 'without beginning or end'.",
+      "Saṅkhārā in the closing line is taken as all conditioned things ('everything that's made by causes'), not the house word 'impulses', which is for the khandha.",
+      "The Pāli here is heavily abbreviated (…pe…). The draft fills it in with the stock passage used in the neighbouring talks of this chapter (no first point, suffering, agony and disaster, filling the cemeteries, weary of all conditioned things). Please confirm that this is the expansion you want, and that it matches the wording used for the sister talks (mother, brother, sister, son, daughter).",
+      "In the filled-in passage, avijjānīvaraṇānaṁ literally means 'hindered' or 'blocked' by not understanding. The draft says 'blinded by not understanding'. Is that image acceptable, or would 'held back by not understanding' be better across the chapter?"
+    ]
+  }
+}

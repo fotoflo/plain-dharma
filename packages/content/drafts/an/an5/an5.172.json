@@ -1,0 +1,76 @@
+{
+  "uid": "an5.172",
+  "status": "AI draft, not reviewed",
+  "title": "Living at Home with Confidence",
+  "subtitle": "Five things that take away a lay follower's confidence, and the same five given up. Told in plain modern English.",
+  "pali_name": "Visāradasutta",
+  "category": "Everyday life",
+  "tags": [
+    "honesty",
+    "alcohol",
+    "sex",
+    "violence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:35:49.695Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0956,
+    "output_tokens": 2747
+  },
+  "passages": [
+    {
+      "from": "an5.172:1.1",
+      "to": "an5.172:1.4",
+      "en": "The Buddha said to the monks:\n\n\"When five things are true of a follower, they live at home without confidence. Which five?\n\n1. They kill living beings.\n2. They steal.\n3. They have sex with people they shouldn't.\n4. They lie.\n5. They drink alcohol, which makes people careless.\n\n\"When these five things are true of a follower, they live at home without confidence.",
+      "pali": "“Pañcahi, bhikkhave, dhammehi samannāgato upāsako avisārado agāraṁ ajjhāvasati. Katamehi pañcahi? Pāṇātipātī hoti …pe… surāmerayamajjapamādaṭṭhāyī hoti. Imehi kho, bhikkhave, pañcahi dhammehi samannāgato upāsako avisārado agāraṁ ajjhāvasati.",
+      "sujato": "“A lay follower living at home with five qualities is not self-assured. What five? They kill living creatures, steal, commit sexual misconduct, lie, and consume intoxicants of beer, wine, and liquor. A lay follower living at home with these five qualities is not self-assured."
+    },
+    {
+      "from": "an5.172:2.1",
+      "to": "an5.172:2.4",
+      "en": "\"When five things are true of a follower, they live at home with confidence. Which five?\n\n1. They stay away from killing living beings.\n2. They stay away from stealing.\n3. They stay away from sex with people they shouldn't have sex with.\n4. They stay away from lying.\n5. They stay away from alcohol, which makes people careless.\n\n\"When these five things are true of a follower, they live at home with confidence.\"\n\n*(These five are often called the Five Precepts. The followers here are ordinary people living at home, not monks or nuns.)*",
+      "pali": "Pañcahi, bhikkhave, dhammehi samannāgato upāsako visārado agāraṁ ajjhāvasati. Katamehi pañcahi? Pāṇātipātā paṭivirato hoti …pe… surāmerayamajjapamādaṭṭhānā paṭivirato hoti. Imehi kho, bhikkhave, pañcahi dhammehi samannāgato upāsako visārado agāraṁ ajjhāvasatī”ti.",
+      "sujato": "A lay follower living at home with these five qualities is self-assured. What five? They don’t kill living creatures, steal, commit sexual misconduct, lie, or consume intoxicants of beer, wine, and liquor. A lay follower living at home with these five qualities is self-assured.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.172:2.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.172:1.1",
+        "problem": "\"Commit sexual misconduct\" is Sujato's wording and stiff English, and \"does five things\" turns qualities a person has into actions, which breaks down in the matching second half.",
+        "pali": "Pañcahi, bhikkhave, dhammehi samannāgato ... Pāṇātipātī hoti …pe… surāmerayamajjapamādaṭṭhāyī hoti",
+        "before": "The Buddha said to the monks:\n\n\"A follower who does five things lives at home without confidence. Which five?\n\n1. They kill living beings.\n2. They steal.\n3. They commit sexual misconduct.\n4. They lie.\n5. They drink alcohol, which makes people careless.\n\n\"A follower who does these five things lives at home without confidence."
+      },
+      {
+        "from": "an5.172:2.1",
+        "problem": "\"A follower who does five things\" introduces a list of things the follower does not do, which confuses the reader; the Pāli speaks of having five qualities, each one a staying away from something, and \"commit sexual misconduct\" is again Sujato's wording.",
+        "pali": "Pañcahi, bhikkhave, dhammehi samannāgato upāsako visārado ... Pāṇātipātā paṭivirato hoti …pe… surāmerayamajjapamādaṭṭhānā paṭivirato hoti",
+        "before": "\"A follower who does five things lives at home with confidence. Which five?\n\n1. They don't kill living beings.\n2. They don't steal.\n3. They don't commit sexual misconduct.\n4. They don't lie.\n5. They don't drink alcohol, which makes people careless.\n\n\"A follower who does these five things lives at home with confidence.\"\n\n*(These five are often called the Five Precepts. The followers here are ordinary people living at home, not monks or nuns.)*"
+      }
+    ],
+    "open_questions": [
+      "\"Visārada\" can mean confident, self-assured or free of fear. I used \"with confidence\" and \"without confidence\". The Pāli here doesn't say what the confidence is about.",
+      "The Pāli abbreviates the middle three items (…pe…). I filled them in from the standard list of five: stealing, sexual misconduct and lying.",
+      "\"Surāmerayamajjapamādaṭṭhāna\" can be read as alcoholic drinks that are a basis for carelessness, or as carelessness caused by drink. I took the first reading. \"Alcohol\" covers surā, meraya and majja together; some readers extend majja to other intoxicants.",
+      "The opening line \"The Buddha said to the monks\" is not in the segments given. It is supplied from the address \"bhikkhave\", to match the published talks.",
+      "\"Upāsaka\" is grammatically masculine (a male lay follower). I used \"they\", since the rule is general.",
+      "The Pāli shortens items 2 to 4 with …pe…. The third, kāmesumicchācāra in the standard list, is given here as sex with people they shouldn't have sex with, following the usual explanation elsewhere in the canon (people who are married, protected by family, and so on). Is that the best plain wording, and should it match the other talks that list the five precepts?",
+      "Surāmerayamajjapamādaṭṭhāna can be read as alcohol that is a basis for carelessness, or as carelessness caused by alcohol. The draft's reading, alcohol which makes people careless, is kept. Should \"and drugs\" be added, as Trades does for majja?"
+    ]
+  }
+}

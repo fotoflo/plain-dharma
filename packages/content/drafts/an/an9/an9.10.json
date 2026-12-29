@@ -1,0 +1,98 @@
+{
+  "uid": "an9.10",
+  "status": "AI draft, not reviewed",
+  "title": "Nine People Worth Giving To",
+  "subtitle": "The Buddha lists nine kinds of people who deserve gifts and respect, from the fully awakened to those just reaching the path. Told in plain modern English.",
+  "pali_name": "Āhuneyyasutta",
+  "category": "Everyday life",
+  "tags": [
+    "generosity",
+    "freedom",
+    "community"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:38:53.545Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0917,
+    "output_tokens": 2543
+  },
+  "passages": [
+    {
+      "from": "an9.10:1.1",
+      "to": "an9.10:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Monks, there are nine kinds of people who deserve offerings, a guest's welcome, religious gifts, and a greeting with palms pressed together. For the world, they are the best field there is for planting good deeds. Which nine?",
+      "pali": "“Navayime, bhikkhave, puggalā āhuneyyā pāhuneyyā dakkhiṇeyyā añjalikaraṇīyā anuttaraṁ puññakkhettaṁ lokassa. Katame nava?",
+      "sujato": "“Mendicants, these nine individuals are worthy of offerings dedicated to the gods, worthy of hospitality, worthy of a religious donation, worthy of greeting with cupped palms, and are the supreme field of merit for the world. What nine?"
+    },
+    {
+      "from": "an9.10:1.3",
+      "to": "an9.10:1.3",
+      "en": "1. Someone who is fully awakened\n2. Someone practicing to become fully awakened\n3. A non-returner\n4. Someone practicing to become a non-returner\n5. A once-returner\n6. Someone practicing to become a once-returner\n7. A stream-enterer\n8. Someone practicing to become a stream-enterer\n9. Someone on the verge of joining the noble ones\n\n*(These are stages of awakening. A stream-enterer is sure to wake up, within seven more lives at most. A once-returner will come back to this world only once. A non-returner won't come back to this world at all. \"The noble ones\" are the first eight people on this list.)*",
+      "pali": "Arahā, arahattāya paṭipanno, anāgāmī, anāgāmiphalasacchikiriyāya paṭipanno, sakadāgāmī, sakadāgāmiphalasacchikiriyāya paṭipanno, sotāpanno, sotāpattiphalasacchikiriyāya paṭipanno, gotrabhū—",
+      "sujato": "The perfected one and the one practicing for perfection. The non-returner and the one practicing to realize the fruit of non-return. The once-returner and the one practicing to realize the fruit of once-return. The stream-enterer and the one practicing to realize the fruit of stream-entry. And a lamb of the flock."
+    },
+    {
+      "from": "an9.10:1.4",
+      "to": "an9.10:1.4",
+      "en": "\"Those are the nine kinds of people who deserve offerings, a guest's welcome, religious gifts, and a greeting with palms pressed together. For the world, they are the best field there is for planting good deeds.\"",
+      "pali": "ime kho, bhikkhave, nava puggalā āhuneyyā …pe… anuttaraṁ puññakkhettaṁ lokassā”ti.",
+      "sujato": "These are the nine individuals who are worthy of offerings dedicated to the gods, worthy of hospitality, worthy of a religious donation, worthy of greeting with cupped palms, and are the supreme field of merit for the world.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an9.10:1.5",
+      "pali": "Dasamaṁ."
+    },
+    {
+      "id": "an9.10:1.6",
+      "pali": "Sambodhivaggo paṭhamo."
+    },
+    {
+      "id": "an9.10:2.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "an9.10:2.1",
+      "pali": "Sambodhi nissayo ceva,"
+    },
+    {
+      "id": "an9.10:2.2",
+      "pali": "Meghiya nandakaṁ balaṁ;"
+    },
+    {
+      "id": "an9.10:2.3",
+      "pali": "Sevanā sutavā sajjho,"
+    },
+    {
+      "id": "an9.10:2.4",
+      "pali": "Puggalo āhuneyyena cāti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an9.10:1.3",
+        "problem": "\"Joining the awakened ones\" makes the ninth person sound close to full awakening (item 1), but gotrabhū is the lowest of the nine, someone about to enter the noble lineage; the stray opening quote marks on each short list item also go, to match the published \"Trades\" list.",
+        "pali": "sotāpattiphalasacchikiriyāya paṭipanno, gotrabhū",
+        "before": "1. \"Someone who is fully awakened\n2. \"Someone practicing to become fully awakened\n3. \"A non-returner\n4. \"Someone practicing to become a non-returner\n5. \"A once-returner\n6. \"Someone practicing to become a once-returner\n7. \"A stream-enterer\n8. \"Someone practicing to become a stream-enterer\n9. \"Someone on the verge of joining the awakened ones\n\n*(These are stages of awakening. A stream-enterer is sure to wake up, within seven more lives at most. A once-returner will come back to this world only once. A non-returner won't come back to this world at all.)*"
+      }
+    ],
+    "open_questions": [
+      "Gotrabhū (1.3) is rare in the early texts and its meaning is debated. The draft follows the commentarial sense: someone on the point of leaving the ordinary lineage for that of the noble ones. It may instead mean a member of the (spiritual) clan, which seems to be behind Sujato's 'lamb of the flock'.",
+      "Āhuneyya (1.1, 1.4) is rendered simply as deserving 'offerings'. Sujato takes it specifically as offerings dedicated to the gods, from its background in Brahmanical sacrifice. Should that be made explicit?",
+      "The Pāli has no opening narration. 'The Buddha said to the monks' was added to identify the speaker, as in the published talks. Is that acceptable here?",
+      "The italic note explaining the stages is not in this sutta. It draws on standard definitions found elsewhere in the canon.",
+      "gotrabhū (1.3) is rare and its sense is debated. The commentaries take it as someone whose insight is just about to reach the path of stream-entry; others read it more loosely as a member of the (noble or spiritual) clan, and Sujato has \"a lamb of the flock\". The correction follows the commentarial sense, \"on the verge of joining the noble ones\". Is that the reading to print?"
+    ]
+  }
+}

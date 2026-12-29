@@ -1,0 +1,98 @@
+{
+  "uid": "cp13",
+  "status": "AI draft, not reviewed",
+  "title": "The Serpent and the Snake Charmer",
+  "subtitle": "The Buddha remembers a past life as a powerful serpent who let himself be caught and wouldn't fight back. Told in plain modern English.",
+  "pali_name": "Campeyyanāgacariya",
+  "category": "The Buddha and his students",
+  "tags": [
+    "patience",
+    "anger",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:26:29.218Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1163,
+    "output_tokens": 3244
+  },
+  "passages": [
+    {
+      "from": "cp13:1.1",
+      "to": "cp13:1.4",
+      "en": "> \"Another time, I was Campeyyaka,  \n> a serpent with great psychic powers.  \n> Then too I lived by what is right,  \n> and I kept my precepts and vows.\n\n*(The Buddha is talking about one of his own past lives. The serpent is a nāga, a snake-like being with magical powers, sometimes translated as \"dragon.\")*",
+      "pali": "“Punāparaṁ yadā homi, campeyyako mahiddhiko; Tadāpi dhammiko āsiṁ, sīlabbatasamappito.",
+      "sujato": "“Then again when I was Campeyyaka, a dragon of great psychic power, I was just, furnished with precepts and vows."
+    },
+    {
+      "from": "cp13:2.1",
+      "to": "cp13:2.4",
+      "en": "> \"I was living rightly then,  \n> and keeping the holy day,  \n> when a snake charmer caught me  \n> and made me perform at the king's gate.",
+      "pali": "Tadāpi maṁ dhammacāriṁ, upavutthaṁ uposathaṁ; Ahituṇḍiko gahetvāna, rājadvāramhi kīḷati.",
+      "sujato": "Then the snake-charmer who caught me lived righteously, observing the Sabbath, and he made me perform at the royal gate."
+    },
+    {
+      "from": "cp13:3.1",
+      "to": "cp13:3.4",
+      "en": "> \"Whatever color he thought of,  \n> blue, yellow, or red,  \n> I followed what was in his mind  \n> and became what he had pictured.",
+      "pali": "Yaṁ yaṁ so vaṇṇaṁ cintayi, nīlaṁva pītalohitaṁ; Tassa cittānuvattanto, homi cintitasannibho.",
+      "sujato": "Whatever color he thought of— blue, yellow, or red— I conformed to his wish, taking the appearance of his thought."
+    },
+    {
+      "from": "cp13:4.1",
+      "to": "cp13:4.4",
+      "en": "> \"I could have turned dry land into water,  \n> and water into dry land.  \n> If I'd got angry with him,  \n> I could have turned him to ash in an instant.",
+      "pali": "Thalaṁ kareyyamudakaṁ, udakampi thalaṁ kare; Yadihaṁ tassa pakuppeyyaṁ, khaṇena chārikaṁ kare.",
+      "sujato": "I could turn dry land to water, and water to dry land. If I were upset with him I could reduce him to ash in an instant."
+    },
+    {
+      "from": "cp13:5.1",
+      "to": "cp13:5.4",
+      "en": "> \"But if I'd let my mind control me,  \n> I would have fallen away from my precepts.  \n> And someone who falls away from their precepts  \n> doesn't reach the highest goal.",
+      "pali": "Yadi cittavasī hessaṁ, parihāyissāmi sīlato; Sīlena parihīnassa, uttamattho na sijjhati.",
+      "sujato": "If I was under the sway of my thoughts, I would have fallen from my ethics. But one who has fallen from their ethics does not succeed at the highest goal."
+    },
+    {
+      "from": "cp13:6.1",
+      "to": "cp13:6.4",
+      "en": "> \"This body can break, if it must,  \n> and be strewn around right here.  \n> I still wouldn't break my precepts,  \n> even as it was scattered like chaff.\"",
+      "pali": "Kāmaṁ bhijjatuyaṁ kāyo, idheva vikirīyatu; Neva sīlaṁ pabhindeyyaṁ, vikirante bhusaṁ viyā”ti.",
+      "sujato": "Gladly, let this body be broken! Let it be scattered in this very place! Not even for that would I break my ethics, if it were being scattered like hay.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "cp13:7.1",
+      "pali": "Campeyyanāgacariyaṁ tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "cp13:6.1",
+        "problem": "The first two lines nearly repeat Sujato's wording (\"let this body be broken! Let it be scattered in this very place!\"), and they lose the concessive sense of kāmaṁ, \"by all means, if it must\", which sets up the refusal in the next line.",
+        "pali": "Kāmaṁ bhijjatuyaṁ kāyo, idheva vikirīyatu; Neva sīlaṁ pabhindeyyaṁ",
+        "before": "> \"Let this body be broken!  \n> Let it be scattered right here!  \n> I would never break my precepts,  \n> even as it was scattered like chaff.\""
+      }
+    ],
+    "open_questions": [
+      "2.1-2.2: Sujato's English can be read as saying the snake charmer lived rightly and kept the holy day. In the Pāli, dhammacāriṁ and upavutthaṁ are accusative and agree with maṁ ('me'), so this version gives them to the serpent.",
+      "1.2: Campeyyaka may be a name or a description ('the one from Campā'). It is treated as a name here, as Sujato does. The nāga is called a 'serpent' rather than a 'dragon' because a snake charmer catches him.",
+      "5.1: cittavasī could in form mean 'master of the mind', but the next line (falling away from the precepts) needs the sense 'under the mind's control'. This version follows that reading, as Sujato does.",
+      "5.4: uttamattha is left as 'the highest goal'. In this collection it probably means becoming a Buddha, but the verse doesn't say so.",
+      "6.4: bhusa is translated as 'chaff', where Sujato has 'hay'.",
+      "Subtitle: \"let himself be caught\" goes further than the verses, which only say the snake charmer caught him (gahetvāna) while he was keeping the holy day. That he allowed it comes from the wider story. Consider \"who was caught by a snake charmer and wouldn't fight back\".",
+      "cp13:1.2: campeyyako is treated as a personal name, but it can also mean \"the one from Campā\" (the river or region). The verse itself doesn't use the word nāga or serpent; that comes from the wider story and the snake charmer in 2.3. Is \"I was Campeyyaka, a serpent\" the best way to put it?",
+      "cp13:5.1: cittavasī is read here as \"under the control of my mind\", which fits the next line about falling away from the precepts. The compound could also suggest \"having mastery over the mind\". Please confirm the reading."
+    ]
+  }
+}

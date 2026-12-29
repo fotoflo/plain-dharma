@@ -1,0 +1,71 @@
+{
+  "uid": "an7.60",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Qualities That Lead to Freedom",
+  "subtitle": "The Buddha lists seven qualities that can soon bring a monk to full freedom. Told in plain modern English.",
+  "pali_name": "Sattadhammasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "freedom",
+    "wisdom",
+    "faith",
+    "mindfulness",
+    "solitude"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:54:57.512Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.082,
+    "output_tokens": 2182
+  },
+  "passages": [
+    {
+      "from": "an7.60:1.1",
+      "to": "an7.60:1.2",
+      "en": "The Buddha said to the monks:\n\n\"A monk with seven qualities could soon put an end to the poisons in his mind. In this very life, he could reach the freedom of heart and the freedom through wisdom that have none of those poisons in them. He'd know that freedom directly, for himself, and live in it. Which seven?",
+      "pali": "“Sattahi, bhikkhave, dhammehi samannāgato bhikkhu nacirasseva āsavānaṁ khayā …pe… sacchikatvā upasampajja vihareyya. Katamehi sattahi?",
+      "sujato": "“Mendicants, a mendicant with seven qualities soon realizes the supreme culmination of the spiritual path in this very life. They live having achieved with their own insight the goal for which gentlemen rightly go forth from the lay life to homelessness. What seven?"
+    },
+    {
+      "from": "an7.60:1.3",
+      "to": "an7.60:1.3",
+      "en": "1. He has faith.\n2. He behaves well.\n3. He has learned a lot.\n4. He spends time alone, away from distractions.\n5. He's energetic.\n6. He's mindful.\n7. He's wise.",
+      "pali": "Idha, bhikkhave, bhikkhu saddho hoti, sīlavā hoti, bahussuto hoti, paṭisallīno hoti, āraddhavīriyo hoti, satimā hoti, paññavā hoti.",
+      "sujato": "It’s when a mendicant is faithful, ethical, learned, secluded, energetic, mindful, and wise."
+    },
+    {
+      "from": "an7.60:1.4",
+      "to": "an7.60:1.4",
+      "en": "\"A monk with these seven qualities could soon put an end to the poisons in his mind. In this very life, he could reach that freedom of heart and freedom through wisdom, know it directly, for himself, and live in it.\"",
+      "pali": "Imehi kho, bhikkhave, sattahi dhammehi samannāgato bhikkhu nacirasseva āsavānaṁ khayā …pe… sacchikatvā upasampajja vihareyyā”ti.",
+      "sujato": "A mendicant with these seven qualities soon realizes the supreme culmination of the spiritual path in this very life. They live having achieved with their own insight the goal for which gentlemen rightly go forth from the lay life to homelessness.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.60:1.5",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli shortens the main sentence (āsavānaṁ khayā …pe… sacchikatvā upasampajja vihareyya). I filled it in with the standard formula: anāsavaṁ cetovimuttiṁ paññāvimuttiṁ diṭṭheva dhamme sayaṁ abhiññā. Sujato's English instead gives the formula about the goal for which people leave home, which doesn't match the words āsavānaṁ khayā printed here.",
+      "Āsava has no settled plain equivalent and no house word. I used 'the poisons in his mind'. Other translations include 'defilements', 'taints' and 'effluents'. Please check that this matches other talks.",
+      "Paṭisallīna can mean living in seclusion or withdrawing to meditate. I used 'spends time alone, away from distractions', which leaves room for both.",
+      "The source has no opening line naming the speaker. I added 'The Buddha said to the monks:' to match the published talks, based on the address 'bhikkhave'.",
+      "The Pāli abbreviates with …pe… after 'āsavānaṁ khayā'. The draft fills this with the stock passage 'anāsavaṁ cetovimuttiṁ paññāvimuttiṁ diṭṭheva dhamme sayaṁ abhiññā', while Sujato's English uses the different stock passage about the goal for which people go forth. The opening words support the draft, but a Pāli reader may want to confirm.",
+      "'Paṭisallīno' can mean physically secluded or inwardly withdrawn in meditation. The draft's 'spends time alone, away from distractions' leans toward physical seclusion. Is that the best reading here?",
+      "'Āsavā' is rendered 'the poisons in his mind'. Check that this matches the house wording used in other talks."
+    ]
+  }
+}

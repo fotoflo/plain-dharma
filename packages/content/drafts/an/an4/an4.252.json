@@ -1,0 +1,79 @@
+{
+  "uid": "an4.252",
+  "status": "AI draft, not reviewed",
+  "title": "Four Ways to Deny What You Know",
+  "subtitle": "The Buddha lists four dishonest ways of speaking: saying you didn't when you did. Told in plain modern English.",
+  "pali_name": "Tatiyavohārasutta",
+  "category": "Everyday life",
+  "tags": [
+    "honesty",
+    "speech"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:23:50.768Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0609,
+    "output_tokens": 1387
+  },
+  "passages": [
+    {
+      "from": "an4.252:1.1",
+      "to": "an4.252:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are four dishonorable ways of speaking. Which four?",
+      "pali": "“Cattārome, bhikkhave, anariyavohārā. Katame cattāro?",
+      "sujato": "“Mendicants, there are these four ignoble expressions. What four?"
+    },
+    {
+      "from": "an4.252:1.3",
+      "to": "an4.252:1.3",
+      "en": "1. Saying you haven't seen something when you have\n2. Saying you haven't heard something when you have\n3. Saying you haven't sensed something when you have\n4. Saying you haven't known something when you have",
+      "pali": "Diṭṭhe adiṭṭhavāditā, sute asutavāditā, mute amutavāditā, viññāte aviññātavāditā—",
+      "sujato": "Saying you haven’t seen, heard, thought, or known something, and you have."
+    },
+    {
+      "from": "an4.252:1.4",
+      "to": "an4.252:1.4",
+      "en": "\"Those are the four dishonorable ways of speaking.\"",
+      "pali": "Ime kho, bhikkhave, cattāro anariyavohārā”ti.",
+      "sujato": "These are the four ignoble expressions.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.252:1.5",
+      "pali": "Dasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.252:1.1",
+        "problem": "\"Ignoble\" is stiff, scholarly English and is Sujato's own word for this term; a plain everyday word is needed.",
+        "pali": "cattārome, bhikkhave, anariyavohārā",
+        "before": "The Buddha said to the monks:\n\n\"There are four ignoble ways of speaking. Which four?"
+      },
+      {
+        "from": "an4.252:1.4",
+        "problem": "\"Ignoble\" is stiff and Sujato's word, and the closing line must match the corrected opening.",
+        "pali": "cattāro anariyavohārā",
+        "before": "\"Those are the four ignoble ways of speaking.\""
+      }
+    ],
+    "open_questions": [
+      "Muta (1.3): translated as 'sensed', following the traditional explanation that it covers smell, taste and touch, alongside seeing, hearing and knowing with the mind. Sujato takes it as 'thought'.",
+      "Anariya (1.1): translated as 'ignoble'. 'Dishonest' would be plainer, but it narrows the word and explains it instead of translating it.",
+      "The opening line 'The Buddha said to the monks' is not in the segments given. It is supplied from the address 'bhikkhave', as in the published talks.",
+      "Muta is taken as 'sensed' (smelled, tasted or touched), the usual commentarial reading, where Sujato has 'thought'. Is 'sensed' the best plain word here?",
+      "Anariya is literally 'not noble'. Is 'dishonorable' close enough, or should the link with 'noble' (ariya) be kept visible?"
+    ]
+  }
+}

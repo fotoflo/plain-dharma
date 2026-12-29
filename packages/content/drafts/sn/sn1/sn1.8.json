@@ -1,0 +1,70 @@
+{
+  "uid": "sn1.8",
+  "status": "AI draft, not reviewed",
+  "title": "Muddled About the Teaching",
+  "subtitle": "A god and the Buddha trade verses about who is asleep and who is awake. Told in plain modern English.",
+  "pali_name": "Susammuṭṭhasutta",
+  "category": "Questions and debates",
+  "tags": [
+    "belief",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:40:23.802Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0927,
+    "output_tokens": 2713
+  },
+  "passages": [
+    {
+      "from": "sn1.8:1.1",
+      "to": "sn1.8:1.2",
+      "en": "The Buddha was staying near Sāvatthī. Standing to one side, a god spoke this verse to him:",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ ṭhitā kho sā devatā bhagavato santike imaṁ gāthaṁ abhāsi:",
+      "sujato": "At Sāvatthī. Standing to one side, that deity spoke this verse in the Buddha’s presence:"
+    },
+    {
+      "from": "sn1.8:2.1",
+      "to": "sn1.8:2.4",
+      "en": "> \"People who are badly muddled about the teaching  \n> get led off into other people's beliefs.  \n> They're asleep, and they don't wake up.  \n> It's time they did.\"",
+      "pali": "“Yesaṁ dhammā susammuṭṭhā, paravādesu nīyare; Suttā te nappabujjhanti, kālo tesaṁ pabujjhitun”ti.",
+      "sujato": "“Those who are very confused about the teachings may be led astray by the doctrines of others. Asleep, they have not woken up: it is time for them to wake!”"
+    },
+    {
+      "from": "sn1.8:3.1",
+      "to": "sn1.8:3.4",
+      "en": "The Buddha answered:\n\n> \"People who aren't muddled about the teaching  \n> don't get led off into other people's beliefs.  \n> They're awake, and they know things rightly.  \n> They walk evenly over uneven ground.\"",
+      "pali": "“Yesaṁ dhammā asammuṭṭhā, paravādesu na nīyare; Te sambuddhā sammadaññā, caranti visame saman”ti.",
+      "sujato": "“Those who are unconfused about the teachings, won’t be led astray by the doctrines of others. They have woken up, they rightly know, smoothly they walk in the rough.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.8:2.1",
+        "problem": "The last two lines nearly repeat Sujato's wording (\"they have not woken up: it is time for them to wake\"), and \"haven't woken up\" follows his perfect tense where the Pāli verb is present.",
+        "pali": "Suttā te nappabujjhanti, kālo tesaṁ pabujjhituṁ",
+        "before": "> \"People who are badly muddled about the teaching  \n> get led off into other people's beliefs.  \n> They're asleep. They haven't woken up.  \n> It's time for them to wake.\""
+      }
+    ],
+    "open_questions": [
+      "2.1 and 3.1, susammuṭṭhā / asammuṭṭhā: the word can mean 'forgotten' or 'lost' as well as 'confused'. The commentary explains it as teachings lost because they were never truly understood. I chose 'muddled', which is close to Sujato's 'confused'.",
+      "3.1: the Pāli doesn't name the speaker of the second verse. The quotation marks show a change of speaker, and the pattern of the neighbouring talks points to the Buddha, so I added 'The Buddha answered'.",
+      "2.1 and 3.1, dhammā is plural: 'teachings' or possibly 'things' or 'truths'. I used 'the teaching' because the next line contrasts it with other people's beliefs.",
+      "2.2, nīyare is a plain present, 'are led', and paravādesu is locative, so I wrote 'get led off into' where Sujato has 'may be led astray by'.",
+      "1.2: the Pāli says 'that god' (sā devatā), carrying on from the standard opening that is abbreviated here. I wrote 'a god' because this talk stands alone. The word is grammatically feminine but doesn't settle the god's sex.",
+      "susammuṭṭhā / asammuṭṭhā (2.1, 3.1): the draft and Sujato take this as 'muddled' or 'confused', but the word can also mean 'forgotten' or 'lost', and the commentary, as I recall it, explains it as 'entirely lost' because the teachings were never penetrated with wisdom. Should the lines read 'People who have lost hold of the teaching' and 'People who haven't lost hold of the teaching'? If so, the title needs to change too.",
+      "The Pāli does not name the speaker of the second verse. The draft's 'The Buddha answered' follows the usual pattern of these exchanges and the change of quotation. Is it fine to state this without a note?"
+    ]
+  }
+}

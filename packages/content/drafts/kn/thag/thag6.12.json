@@ -1,0 +1,110 @@
+{
+  "uid": "thag6.12",
+  "status": "AI draft, not reviewed",
+  "title": "Don't Get Angry Back",
+  "subtitle": "A senior monk named Brahmadatta on what to do about anger, craving, and a mind that runs off. Told in plain modern English.",
+  "pali_name": "Brahmadattattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "anger",
+    "conflict",
+    "patience",
+    "craving",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:19:08.109Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1163,
+    "output_tokens": 3227
+  },
+  "passages": [
+    {
+      "from": "thag6.12:1.1",
+      "to": "thag6.12:1.4",
+      "en": "> Where would anger come from  \n> in someone who has no anger,  \n> who is tamed and lives rightly,  \n> set free by true understanding,  \n> at peace and steady?",
+      "pali": "“Akkodhassa kuto kodho, dantassa samajīvino; Sammadaññāvimuttassa, upasantassa tādino.",
+      "sujato": "Whence anger for one free of anger, tamed, living justly, freed by right knowledge, peaceful and unaffected?"
+    },
+    {
+      "from": "thag6.12:2.1",
+      "to": "thag6.12:2.4",
+      "en": "> If you get angry back at an angry person,  \n> you're the one who ends up worse off.  \n> If you don't get angry back,  \n> you win a battle that's hard to win.",
+      "pali": "Tasseva tena pāpiyo, yo kuddhaṁ paṭikujjhati; Kuddhaṁ appaṭikujjhanto, saṅgāmaṁ jeti dujjayaṁ.",
+      "sujato": "When you get angry at an angry person you just make things worse for yourself. When you don’t get angry at an angry person you win a battle hard to win."
+    },
+    {
+      "from": "thag6.12:3.1",
+      "to": "thag6.12:3.4",
+      "en": "> When you know the other person is angry,  \n> and you stay mindful and calm,  \n> you're doing what's good for you both,  \n> yourself and the other person.",
+      "pali": "Ubhinnamatthaṁ carati, attano ca parassa ca; Paraṁ saṅkupitaṁ ñatvā, yo sato upasammati.",
+      "sujato": "When you know that the other is angry, you act for the good of both yourself and the other if you’re mindful and stay calm."
+    },
+    {
+      "from": "thag6.12:4.1",
+      "to": "thag6.12:4.4",
+      "en": "> You're healing both of you,  \n> yourself and the other person,  \n> but people who don't understand the teaching  \n> think you're a fool.",
+      "pali": "Ubhinnaṁ tikicchantaṁ taṁ, attano ca parassa ca; Janā maññanti bāloti, ye dhammassa akovidā.",
+      "sujato": "People inexpert in the teaching consider one who heals both oneself and the other to be a fool."
+    },
+    {
+      "from": "thag6.12:5.1",
+      "to": "thag6.12:5.4",
+      "en": "> If anger comes up in you,  \n> think of the story of the saw.  \n> If craving for tastes comes up,  \n> remember the story of the child's flesh.\n\n*(These are two comparisons the Buddha used. In the first, even if bandits were cutting you apart with a saw, you shouldn't hate them. In the second, a couple starving in the desert eat the flesh of their only child, just to get across. He said to look at food that way.)*",
+      "pali": "Uppajje te sace kodho, āvajja kakacūpamaṁ; Uppajje ce rase taṇhā, puttamaṁsūpamaṁ sara.",
+      "sujato": "If anger arises in you, reflect on the simile of the saw; if craving for flavors arises in you, remember the simile of the child’s flesh."
+    },
+    {
+      "from": "thag6.12:6.1",
+      "to": "thag6.12:6.4",
+      "en": "> If your mind runs off  \n> after pleasures and more lives to come,  \n> be quick to hold it back with mindfulness,  \n> the way you'd hold back a bad cow that's eating the crops.",
+      "pali": "Sace dhāvati cittaṁ te, kāmesu ca bhavesu ca; Khippaṁ niggaṇha satiyā, kiṭṭhādaṁ viya duppasun”ti.",
+      "sujato": "If your mind runs off to sensual pleasures and future lives, quickly curb it with mindfulness, as one would curb a greedy cow eating grain."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag6.12:6.5",
+      "pali": "… Brahmadatto thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag6.12:2.1",
+        "problem": "The second line is almost word for word Sujato's (\"you just make things worse for yourself\"), and it loses the stress on the person who gets angry back being the one who is worse off.",
+        "pali": "Tasseva tena pāpiyo, yo kuddhaṁ paṭikujjhati",
+        "before": "> If you get angry back at an angry person,  \n> you only make things worse for yourself.  \n> If you don't get angry back,  \n> you win a battle that's hard to win."
+      },
+      {
+        "from": "thag6.12:4.1",
+        "problem": "\"You're healing you both\" is clumsy English that trips the reader.",
+        "pali": "Ubhinnaṁ tikicchantaṁ taṁ, attano ca parassa ca",
+        "before": "> You're healing you both,  \n> yourself and the other person,  \n> but people who don't understand the teaching  \n> think you're a fool."
+      },
+      {
+        "from": "thag6.12:6.1",
+        "problem": "The last line dangles, so it can read as if you should act like a bad cow, when it is the mind that is to be held back like one.",
+        "pali": "Khippaṁ niggaṇha satiyā, kiṭṭhādaṁ viya duppasuṁ",
+        "before": "> If your mind runs off  \n> after pleasures and more lives to come,  \n> be quick to hold it back with mindfulness,  \n> like a bad cow that's eating the crops."
+      }
+    ],
+    "open_questions": [
+      "1.2 samajīvino: taken as 'lives rightly'. Sama can also mean 'even' or 'balanced', so 'lives an even life' is possible.",
+      "2.1-2.2 tasseva tena pāpiyo: 'worse for that very person' is taken to mean the one who gets angry back, as Sujato does. It could also be read as saying that he is the worse of the two people.",
+      "6.2 bhavesu: literally 'states of existence'. Rendered as 'more lives to come', meaning the wish to go on existing in one life after another.",
+      "5.2 and 5.4: the verse only names the two similes. The explanatory note is drawn from MN 21 (the saw) and SN 12.63 (the child's flesh). Please confirm that you want this note, since it adds background that isn't in the verse.",
+      "In 1.4, tādino is a hard word to pin down (\"such\", steady, unaffected by good or bad fortune). Is \"steady\" enough?",
+      "In 6.2, bhavesu could mean future lives or states of existence more generally. The draft's \"more lives to come\" follows the first reading."
+    ]
+  }
+}

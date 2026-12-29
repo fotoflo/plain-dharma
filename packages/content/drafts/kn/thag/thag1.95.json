@@ -1,0 +1,58 @@
+{
+  "uid": "thag1.95",
+  "status": "AI draft, not reviewed",
+  "title": "Blind on a Hard Road",
+  "subtitle": "A short poem by Cakkhupāla, a blind monk who won't travel with a bad companion. Told in plain modern English.",
+  "pali_name": "Cakkhupālattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "effort",
+    "friendship"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:12:23.511Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0671,
+    "output_tokens": 1777
+  },
+  "passages": [
+    {
+      "from": "thag1.95:1.1",
+      "to": "thag1.95:1.4",
+      "en": "> \"I'm blind. My eyes are destroyed.  \n> I've set out on a long road through the wilds.  \n> I'll go on, even crawling on the ground,  \n> but not with a bad companion.\"",
+      "pali": "“Andhohaṁ hatanettosmi, kantāraddhānapakkhando; Sayamānopi gacchissaṁ, na sahāyena pāpenā”ti.",
+      "sujato": "I’m blind, my eyes are ruined, I’m traveling a desolate road. Even if I have to crawl I’ll keep going— though not with wicked companions."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.95:1.5",
+      "pali": "… Cakkhupālo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.95:1.1",
+        "problem": "The meaning is right, but lines 1 and 3 repeat Sujato's wording almost exactly (\"I'm blind, my eyes are ruined\" and \"Even if I have to crawl I'll keep going\").",
+        "pali": "Andhohaṁ hatanettosmi; Sayamānopi gacchissaṁ",
+        "before": "> \"I'm blind. My eyes are ruined.  \n> I've set out on a long road through the wilds.  \n> I'll keep going, even if I have to crawl,  \n> but not with a bad companion.\""
+      }
+    ],
+    "open_questions": [
+      "Sayamānopi (1.3) literally means 'even lying down'. Since he is still moving forward, I read it as dragging himself along the ground, so 'even if I have to crawl'. Sujato reads it the same way.",
+      "Sahāyena pāpena (1.4) is singular, so I have 'a bad companion' where Sujato has the plural 'wicked companions'. The Pāli could also be meant generally, as any bad company.",
+      "The verse doesn't say who the bad companion is. The traditional background story tells of a particular travelling companion who did wrong on the road. I left this out because it isn't in the verse. Would you like a short note about it?",
+      "Sayamānopi literally means \"even lying down\". The draft and the correction both take it as crawling or dragging himself along, which fits \"I'll go\" (gacchissaṁ). Should the more literal sense show in the English?"
+    ]
+  }
+}

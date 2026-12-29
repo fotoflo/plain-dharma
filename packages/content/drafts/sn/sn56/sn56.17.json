@@ -1,0 +1,72 @@
+{
+  "uid": "sn56.17",
+  "status": "AI draft, not reviewed",
+  "title": "What Is Ignorance?",
+  "subtitle": "A monk asks the Buddha what ignorance is, and the answer is four things a person doesn't know. Told in plain modern English.",
+  "pali_name": "Avijjāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:37:21.886Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0736,
+    "output_tokens": 1645
+  },
+  "passages": [
+    {
+      "from": "sn56.17:1.1",
+      "to": "sn56.17:1.4",
+      "en": "A monk sat down to one side and said to the Buddha:\n\n\"Sir, people talk about 'ignorance.' What is ignorance? And what makes someone ignorant?\"",
+      "pali": "Ekamantaṁ nisinno kho so bhikkhu bhagavantaṁ etadavoca: “‘avijjā, avijjā’ti, bhante, vuccati. Katamā nu kho, bhante, avijjā; kittāvatā ca avijjāgato hotī”ti?",
+      "sujato": "Seated to one side, that mendicant said to the Buddha: “Sir, they speak of this thing called ‘ignorance’. What is ignorance? And how is an ignoramus defined?”"
+    },
+    {
+      "from": "sn56.17:1.5",
+      "to": "sn56.17:1.7",
+      "en": "\"Not knowing suffering, not knowing where it comes from, not knowing how it ends, and not knowing the way to its end. That's called ignorance, monk. And that's what makes someone ignorant.\"\n\n*(These four things are often called the Four Noble Truths.)*",
+      "pali": "“Yaṁ kho, bhikkhu, dukkhe aññāṇaṁ, dukkhasamudaye aññāṇaṁ, dukkhanirodhe aññāṇaṁ, dukkhanirodhagāminiyā paṭipadāya aññāṇaṁ— ayaṁ vuccati, bhikkhu, avijjā; ettāvatā ca avijjāgato hotīti.",
+      "sujato": "“Not knowing about suffering, the origin of suffering, the cessation of suffering, and the practice that leads to the cessation of suffering. This is called ignorance. And this is how an ignoramus is defined."
+    },
+    {
+      "from": "sn56.17:2.1",
+      "to": "sn56.17:2.1",
+      "en": "\"So, monk, work at seeing this: 'This is suffering.' Work at seeing this: 'This is where suffering comes from.' Work at seeing this: 'This is how suffering ends.' And work at seeing this: 'This is the way to the end of suffering.'\"",
+      "pali": "Tasmātiha, bhikkhu, ‘idaṁ dukkhan’ti yogo karaṇīyo …pe… ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti yogo karaṇīyo”ti.",
+      "sujato": "That’s why you should practice meditation …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.17:2.2",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn56.17:1.5",
+        "problem": "The meaning is right, but the Buddha's speech has no closing quote mark before the italic note, so the editor's note reads as part of what he says; the published talks close the quote before a note and reopen it after.",
+        "pali": "ettāvatā ca avijjāgato hotīti.",
+        "before": "\"Not knowing suffering, not knowing where it comes from, not knowing how it ends, and not knowing the way to its end. That's called ignorance, monk. And that's what makes someone ignorant.\n\n*(These four things are often called the Four Noble Truths.)*"
+      }
+    ],
+    "open_questions": [
+      "2.1 'yogo karaṇīyo': yoga here means effort or application. Sujato takes it as practicing meditation. This draft uses 'work at seeing this', where 'seeing' is supplied to make the quoted truths readable in English.",
+      "2.1 is abbreviated in the Pāli (…pe…). The second and third truths have been filled in from the standard formula and the list in 1.5.",
+      "1.4 and 1.7 'avijjāgato' literally means 'gone to ignorance' or 'in a state of ignorance'. It is translated as 'ignorant', without the insulting tone of 'ignoramus'.",
+      "In 2.1, 'yogo karaṇīyo' literally means 'effort should be made' and doesn't say what kind. The draft has 'work at seeing this', while Sujato takes it as practicing meditation. Is 'work at seeing' the best plain wording, and is it used the same way across the other talks in SN 56?"
+    ]
+  }
+}

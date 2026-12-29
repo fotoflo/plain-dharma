@@ -1,0 +1,105 @@
+{
+  "uid": "sn1.10",
+  "status": "AI draft, not reviewed",
+  "title": "Why Forest Monks Look So Bright",
+  "subtitle": "A god asks the Buddha how people who live in the forest on one meal a day can look so well. Told in plain modern English.",
+  "pali_name": "Araññasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "worry",
+    "peace",
+    "simple living",
+    "grief"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:40:32.470Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0728,
+    "output_tokens": 1563
+  },
+  "passages": [
+    {
+      "from": "sn1.10:1.1",
+      "to": "sn1.10:1.2",
+      "en": "The Buddha was staying at Sāvatthī. A god stood to one side and spoke to him in verse:",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ ṭhitā kho sā devatā bhagavantaṁ gāthāya ajjhabhāsi:",
+      "sujato": "At Sāvatthī. Standing to one side, that deity addressed the Buddha in verse:"
+    },
+    {
+      "from": "sn1.10:2.1",
+      "to": "sn1.10:2.4",
+      "en": "> \"They make the forest their home,  \n> peaceful people living the holy life.  \n> They eat only one meal a day.  \n> Why do their faces look so bright?\"",
+      "pali": "“Araññe viharantānaṁ, santānaṁ brahmacārinaṁ; Ekabhattaṁ bhuñjamānānaṁ, kena vaṇṇo pasīdatī”ti.",
+      "sujato": "“Living in the wilderness, peaceful spiritual practitioners eat just one meal a day: so why is their complexion so clear?”"
+    },
+    {
+      "from": "sn1.10:3.1",
+      "to": "sn1.10:3.4",
+      "en": "The Buddha answered:\n\n> \"They don't grieve over the past.  \n> They don't long for the future.  \n> They live on what the present brings.  \n> That's why their faces look so bright.",
+      "pali": "“Atītaṁ nānusocanti, nappajappanti nāgataṁ; Paccuppannena yāpenti, tena vaṇṇo pasīdati.",
+      "sujato": "“They don’t grieve for the past, nor do they pray for the future; they feed on whatever comes that day, that’s why their complexion’s so clear."
+    },
+    {
+      "from": "sn1.10:4.1",
+      "to": "sn1.10:4.4",
+      "en": "> \"Longing for the future,  \n> grieving over the past:  \n> that's how fools dry up,  \n> like a green reed that's been cut down.\"",
+      "pali": "Anāgatappajappāya, atītassānusocanā; Etena bālā sussanti, naḷova harito luto”ti.",
+      "sujato": "Because they pray for the future, and grieve for the past, fools wither away, like a green reed mowed down.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn1.10:4.5",
+      "pali": "Naḷavaggo paṭhamo."
+    },
+    {
+      "id": "sn1.10:5.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "sn1.10:5.1",
+      "pali": "Oghaṁ nimokkhaṁ upaneyyaṁ,"
+    },
+    {
+      "id": "sn1.10:5.2",
+      "pali": "Accenti katichindi ca;"
+    },
+    {
+      "id": "sn1.10:5.3",
+      "pali": "Jāgaraṁ appaṭividitā,"
+    },
+    {
+      "id": "sn1.10:5.4",
+      "pali": "Susammuṭṭhā mānakāminā;"
+    },
+    {
+      "id": "sn1.10:5.5",
+      "pali": "Araññe dasamo vutto,"
+    },
+    {
+      "id": "sn1.10:5.6",
+      "pali": "Vaggo tena pavuccati."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "nappajappanti / pajappā (3.2, 4.1): the verb can mean to mutter or pray for, or to yearn for. I chose 'long for', which pairs naturally with grieving over the past; Sujato has 'pray for'.",
+      "paccuppannena yāpenti (3.3): literally 'they keep going with what is present'. It may mean living on whatever food or requisites turn up that day (Sujato's reading) or living in the present more broadly. 'Live on what the present brings' leaves room for both.",
+      "vaṇṇo pasīdati (2.4, 3.4): literally 'complexion is clear or bright'. I used 'faces look so bright', though vaṇṇa can cover the skin and general appearance, not only the face.",
+      "The title says 'monks', but the verse says only santānaṁ brahmacārinaṁ, 'peaceful ones living the holy life'. The body text keeps the wider wording.",
+      "The Pāli has no line naming the Buddha as the second speaker. 'The Buddha answered' was added because the change of speaker is marked only by the closing and opening of quotations.",
+      "The god's gender: devatā is grammatically feminine but is used for gods of either sex, so 'a god' is used without a pronoun.",
+      "nappajappanti / anāgatappajappā (3.2, 4.1): the draft reads this as longing for the future, while Sujato has 'pray for'. The verb can suggest muttering or yearning after something. Longing seems the better-supported sense, but a Pāli reader may want to confirm it."
+    ]
+  }
+}

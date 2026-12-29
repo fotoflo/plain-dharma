@@ -1,0 +1,82 @@
+{
+  "uid": "ud6.9",
+  "status": "AI draft, not reviewed",
+  "title": "Like Moths to a Flame",
+  "subtitle": "The Buddha watches moths fly into burning lamps, and speaks a short verse about people. Told in plain modern English.",
+  "pali_name": "Upātidhāvantisutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "belief",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:17:06.849Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0895,
+    "output_tokens": 2277
+  },
+  "passages": [
+    {
+      "from": "ud6.9:1.1",
+      "to": "ud6.9:1.3",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery given by Anāthapiṇḍika. One night, in the thick darkness, he was sitting out in the open while oil lamps burned.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena bhagavā rattandhakāratimisāyaṁ abbhokāse nisinno hoti telappadīpesu jhāyamānesu.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Now at that time the Buddha was meditating in the open during the dark of night, while oil lamps were burning."
+    },
+    {
+      "from": "ud6.9:2.1",
+      "to": "ud6.9:2.2",
+      "en": "Many moths kept flying and falling into the lamps, and they were being hurt and destroyed. The Buddha saw this happening to them.",
+      "pali": "Tena kho pana samayena sambahulā adhipātakā tesu telappadīpesu āpātaparipātaṁ anayaṁ āpajjanti, byasanaṁ āpajjanti, anayabyasanaṁ āpajjanti. Addasā kho bhagavā te sambahule adhipātake tesu telappadīpesu āpātaparipātaṁ anayaṁ āpajjante, byasanaṁ āpajjante, anayabyasanaṁ āpajjante.",
+      "sujato": "And many moths were falling down and crashing down into the lamps, coming to grief and ruin. The Buddha saw the moths coming to grief."
+    },
+    {
+      "from": "ud6.9:3.1",
+      "to": "ud6.9:3.1",
+      "en": "He understood what it meant, and he was moved to say this verse:",
+      "pali": "Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi:",
+      "sujato": "Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment:"
+    },
+    {
+      "from": "ud6.9:4.1",
+      "to": "ud6.9:4.4",
+      "en": "> \"They rush right past and miss what matters.  \n> They keep growing one new chain after another.  \n> Like moths, some of them fall into the flame,  \n> stuck on what they've seen or heard.\"",
+      "pali": "“Upātidhāvanti na sāramenti, Navaṁ navaṁ bandhanaṁ brūhayanti; Patanti pajjotamivādhipātakā, Diṭṭhe sute itiheke niviṭṭhā”ti.",
+      "sujato": "“Hastening by, they miss the essence, sprouting ever more new bonds. Like moths falling in the flame, some have become fixed in what is seen or heard.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud6.9:4.5",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ud6.9:4.1",
+        "problem": "The meaning is right, but \"new chains, and newer ones\" and the stranded \"some of them, stuck on\" are stiff and hard to follow on a first reading; the subject \"some\" belongs with the verb \"fall\".",
+        "pali": "Navaṁ navaṁ bandhanaṁ brūhayanti; Patanti pajjotamivādhipātakā, Diṭṭhe sute itiheke niviṭṭhā",
+        "before": "> \"They rush right past and miss what matters.  \n> They keep on growing new chains, and newer ones.  \n> Like moths, they fall into the flame,  \n> some of them, stuck on what they've seen or heard.\""
+      }
+    ],
+    "open_questions": [
+      "4.1 sāra (\"essence, core\"): the verse doesn't say what it is. I used \"what matters\" and left it unexplained.",
+      "4.4 itiheke: read as iti ha eke, \"thus indeed some\", so \"some\" are the ones stuck on what is seen or heard. I took these to be the same people who rush past in the first line, though the Pāli could mean only some of them.",
+      "4.4 diṭṭhe sute: literally \"in the seen, in the heard\". It can mean sense experience in general, or views and teachings picked up from others. I kept the literal wording so both stay possible.",
+      "1.3 nisinno hoti: the Pāli says only that the Buddha was sitting. Sujato has \"meditating\", but jhāyamānesu here describes the lamps burning, so I kept \"sitting\".",
+      "4.4 diṭṭhe sute: this can mean plain sights and sounds, or views and received teachings that people settle on as true (niviṭṭha is often used of fixed views). \"What they've seen or heard\" leaves both open. Should it lean toward beliefs?",
+      "4.1 upātidhāvanti: taken here as rushing up to something and overshooting it, so missing the core (sāra). A Pāli reader may want to confirm that sense of the compound verb."
+    ]
+  }
+}

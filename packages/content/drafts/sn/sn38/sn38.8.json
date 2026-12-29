@@ -1,0 +1,89 @@
+{
+  "uid": "sn38.8",
+  "status": "AI draft, not reviewed",
+  "title": "Three Stains on the Mind",
+  "subtitle": "A wanderer asks Sāriputta what stains the mind, and whether there's a way to let those stains go. Told in plain modern English.",
+  "pali_name": "Āsavapañhāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "craving",
+    "desire",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:59:35.783Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1123,
+    "output_tokens": 3289
+  },
+  "passages": [
+    {
+      "from": "sn38.8:1.1",
+      "to": "sn38.8:1.2",
+      "en": "A wanderer named Jambukhādaka asked Sāriputta, one of the Buddha's leading monks:\n\n\"Sāriputta, my friend, people talk about 'stains.' What is a stain?\"",
+      "pali": "“‘Āsavo, āsavo’ti, āvuso sāriputta, vuccati. Katamo nu kho, āvuso, āsavo”ti?",
+      "sujato": "“Reverend Sāriputta, they speak of this thing called ‘defilement’. What is defilement?”"
+    },
+    {
+      "from": "sn38.8:1.3",
+      "to": "sn38.8:1.5",
+      "en": "\"There are three stains, my friend:\n\n1. The stain of wanting pleasure\n2. The stain of wanting to go on existing\n3. The stain of not understanding\n\n\"Those are the three stains.\"\n\n*(The Pāli word is āsava, something that flows or seeps. Here it means what stains the mind.)*",
+      "pali": "“Tayo me, āvuso, āsavā. Kāmāsavo, bhavāsavo, avijjāsavo— ime kho, āvuso, tayo āsavā”ti.",
+      "sujato": "“Reverend, there are three defilements. The defilements of sensuality, desire to be reborn, and ignorance. These are the three defilements.”"
+    },
+    {
+      "from": "sn38.8:1.6",
+      "to": "sn38.8:1.7",
+      "en": "\"But is there a path, my friend, a way to practice, for letting go of these stains?\"\n\n\"There is, my friend. There is a path, a way to practice, for letting go of them.\"",
+      "pali": "“Atthi panāvuso, maggo atthi paṭipadā etesaṁ āsavānaṁ pahānāyā”ti? “Atthi kho, āvuso, maggo atthi paṭipadā etesaṁ āsavānaṁ pahānāyā”ti.",
+      "sujato": "“But, reverend, is there a path and a practice for completely understanding these three defilements?” “There is.” …"
+    },
+    {
+      "from": "sn38.8:1.8",
+      "to": "sn38.8:1.11",
+      "en": "\"Then what is that path, my friend? What is that way to practice?\"\n\n\"It's this noble path with eight parts, my friend:\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n\n\"That is the path, my friend. That is the way to practice for letting go of these stains.\"\n\n*(This is often called the Noble Eightfold Path.)*",
+      "pali": "“Katamo panāvuso, maggo katamā paṭipadā etesaṁ āsavānaṁ pahānāyā”ti? “Ayameva kho, āvuso, ariyo aṭṭhaṅgiko maggo etesaṁ āsavānaṁ pahānāya, seyyathidaṁ— sammādiṭṭhi …pe… sammāsamādhi. Ayaṁ kho, āvuso, maggo ayaṁ paṭipadā, etesaṁ āsavānaṁ pahānāyā”ti.",
+      "sujato": ""
+    },
+    {
+      "from": "sn38.8:1.12",
+      "to": "sn38.8:1.12",
+      "en": "\"It's a good path, my friend, a good way to practice, for letting go of these stains.\"",
+      "pali": "“Bhaddako, āvuso, maggo bhaddikā paṭipadā, etesaṁ āsavānaṁ pahānāya.",
+      "sujato": ""
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn38.8:1.13",
+      "pali": "Alañca panāvuso sāriputta, appamādāyā”ti."
+    },
+    {
+      "id": "sn38.8:1.14",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The supplied text seems to stop one line early. Talks in this chapter normally end with Jambukhādaka adding 'Alañca panāvuso sāriputta, appamādāya' (roughly, 'and it's well worth being diligent, Sāriputta'). That line was not among the segments, so it is not translated. Please check whether a segment 1.13 is missing.",
+      "Āsava has no exact plain equivalent. Its root sense is a flow, seepage or discharge, and it is often translated 'taint', 'defilement' or 'effluent'. I chose 'stain' and explained the word in a note. The choice should be kept consistent across talks.",
+      "Bhavāsava is literally just the stain of 'existence' or 'becoming'. I read it as wanting to go on existing. Sujato has 'desire to be reborn'. Likewise kāmāsava is literally the stain of 'kāma', rendered here as wanting pleasure.",
+      "Sujato's English at 1.6 has 'completely understanding' the three, but the Pāli is pahānāya, 'for giving up' or 'letting go'. I followed the Pāli.",
+      "The segments name only Sāriputta. The questioner's name comes from the chapter title (Jambukhādakavagga), and his being a wanderer comes from the first talk of the chapter, SN 38.1. The opening line identifying both men is added for the reader.",
+      "The supplied Pāli stops at 1.12 without a closing quote mark. Other talks in this set (such as SN 38.1) end with one more line from the wanderer, \"Alañca panāvuso sāriputta, appamādāya\" (roughly, \"and that's reason enough to be diligent\"). Check whether a segment 1.13 is missing from the source here; if so, the last passage needs that line.",
+      "Āsava is rendered \"stain\". The word literally suggests something flowing in or out, and scholars differ on the image. Is \"stain\" the house choice for āsava across all the talks?",
+      "Bhavāsava is rendered \"the stain of wanting to go on existing\". Bhava can also mean existence or becoming itself, with rebirth in view, and the Pāli compound does not spell out \"wanting\". Is this reading preferred?"
+    ]
+  }
+}

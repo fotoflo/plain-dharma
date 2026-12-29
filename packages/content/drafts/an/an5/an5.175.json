@@ -1,0 +1,108 @@
+{
+  "uid": "an5.175",
+  "status": "AI draft, not reviewed",
+  "title": "The Outcaste and the Jewel",
+  "subtitle": "Five things that make someone the worst kind of lay follower, and five that make them the best. Told in plain modern English.",
+  "pali_name": "Caṇḍālasutta",
+  "category": "Everyday life",
+  "tags": [
+    "faith",
+    "karma",
+    "generosity",
+    "belief",
+    "community"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:36:10.111Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.118,
+    "output_tokens": 3331
+  },
+  "passages": [
+    {
+      "from": "an5.175:1.1",
+      "to": "an5.175:1.2",
+      "en": "The Buddha said to the monks:\n\n\"A lay follower with five qualities is the outcaste of lay followers, the stain, the reject. Which five?\n\n*(A lay follower is someone who follows the Buddha's teaching without becoming a monk or nun. An outcaste, in Pāli a caṇḍāla, was someone born into one of the most despised groups in the society of the time.)*",
+      "pali": "“Pañcahi, bhikkhave, dhammehi samannāgato upāsako upāsakacaṇḍālo ca hoti upāsakamalañca upāsakapatikuṭṭho ca. Katamehi pañcahi?",
+      "sujato": "“Mendicants, a lay follower with five qualities is a corpse-worker, a stain, and a reject among lay followers. What five?"
+    },
+    {
+      "from": "an5.175:1.3",
+      "to": "an5.175:1.7",
+      "en": "1. \"They have no faith.\n2. \"They behave badly.\n3. \"They get excited about lucky signs and rituals. They trust in lucky signs, not in what people do.\n4. \"They look outside this community for people who deserve offerings.\n5. \"They give there first.",
+      "pali": "Assaddho hoti; dussīlo hoti; kotūhalamaṅgaliko hoti, maṅgalaṁ pacceti no kammaṁ; ito ca bahiddhā dakkhiṇeyyaṁ gavesati; tattha ca pubbakāraṁ karoti.",
+      "sujato": "They’re faithless. They’re unethical. They follow boisterous, superstitious rites, believing in omens rather than deeds. They seek outside of the Buddhist community for those worthy of religious donations. And they make offerings there first."
+    },
+    {
+      "from": "an5.175:1.8",
+      "to": "an5.175:1.8",
+      "en": "\"A lay follower with these five qualities is the outcaste of lay followers, the stain, the reject.",
+      "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgato upāsako upāsakacaṇḍālo ca hoti upāsakamalañca upāsakapatikuṭṭho ca.",
+      "sujato": "A lay follower with these five qualities is a corpse-worker, a stain, and a reject among lay followers."
+    },
+    {
+      "from": "an5.175:2.1",
+      "to": "an5.175:2.2",
+      "heading": "The Jewel",
+      "en": "\"A lay follower with five qualities is the jewel of lay followers, the pink lotus, the white lotus. Which five?",
+      "pali": "Pañcahi, bhikkhave, dhammehi samannāgato upāsako upāsakaratanañca hoti upāsakapadumañca upāsakapuṇḍarīkañca. Katamehi pañcahi?",
+      "sujato": "A lay follower with five qualities is a gem, a pink lotus, and a white lotus among lay followers. What five?"
+    },
+    {
+      "from": "an5.175:2.3",
+      "to": "an5.175:2.7",
+      "en": "1. \"They have faith.\n2. \"They behave well.\n3. \"They don't get excited about lucky signs and rituals. They trust in what people do, not in lucky signs.\n4. \"They don't look outside this community for people who deserve offerings.\n5. \"They give here first.",
+      "pali": "Saddho hoti; sīlavā hoti; akotūhalamaṅgaliko hoti, kammaṁ pacceti no maṅgalaṁ; na ito bahiddhā dakkhiṇeyyaṁ gavesati; idha ca pubbakāraṁ karoti.",
+      "sujato": "They’re faithful. They’re ethical. They don’t practice boisterous, superstitious rites, and believe in deeds rather than omens. They don’t seek outside of the Buddhist community for those worthy of religious donations. And they don’t make offerings there first."
+    },
+    {
+      "from": "an5.175:2.8",
+      "to": "an5.175:2.8",
+      "en": "\"A lay follower with these five qualities is the jewel of lay followers, the pink lotus, the white lotus.\"",
+      "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgato upāsako upāsakaratanañca hoti upāsakapadumañca upāsakapuṇḍarīkañcā”ti.",
+      "sujato": "A lay follower with these five qualities is a gem, a pink lotus, and a white lotus among lay followers.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.175:2.9",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.175:1.3",
+        "problem": "\"Trust in luck\" suggests blind chance, but maṅgala here means the lucky signs themselves, which the person relies on instead of deeds.",
+        "pali": "kotūhalamaṅgaliko hoti, maṅgalaṁ pacceti no kammaṁ",
+        "before": "1. \"They have no faith.\n2. \"They behave badly.\n3. \"They get excited about lucky signs and rituals. They trust in luck, not in what people do.\n4. \"They look outside this community for people who deserve offerings.\n5. \"They give there first."
+      },
+      {
+        "from": "an5.175:2.3",
+        "problem": "\"Not in luck\" has the same fault as the matching item in the first list: maṅgala means lucky signs, not chance.",
+        "pali": "akotūhalamaṅgaliko hoti, kammaṁ pacceti no maṅgalaṁ",
+        "before": "1. \"They have faith.\n2. \"They behave well.\n3. \"They don't get excited about lucky signs and rituals. They trust in what people do, not in luck.\n4. \"They don't look outside this community for people who deserve offerings.\n5. \"They give here first."
+      }
+    ],
+    "open_questions": [
+      "caṇḍāla (1.1): Sujato has \"corpse-worker\", after one job linked with the group. I used \"outcaste\", because the word names a despised group by birth and the insult depends on that status. The harshness is kept, with a short note. Please check that you're happy with the word here and in the title.",
+      "idha ca pubbakāraṁ karoti (2.7): the Pāli is positive, \"and they give here first\". Sujato has \"they don't make offerings there first\". I followed the Pāli, which keeps the there/here contrast with 1.7.",
+      "pubbakāra (1.7, 2.7): literally \"doing before\". I read it as giving offerings there or here first, as Sujato does. It could also mean giving that community priority in service or honor more generally.",
+      "kotūhalamaṅgalika (1.5, 2.5): kotūhala suggests excitement or commotion, and maṅgala covers lucky signs, omens and ceremonies for good luck. I used \"get excited about lucky signs and rituals\". The exact sense of the compound is uncertain.",
+      "The source segments start directly with the Buddha's words. I added \"The Buddha said to the monks:\" to match the published short talks. The Pāli supports the audience (bhikkhave, \"monks\"), but the line itself isn't in the segments.",
+      "upāsaka is grammatically masculine. I used \"they\" because the qualities read as a general description of lay followers.",
+      "Pubbakāraṁ karoti (1.7, 2.7): the draft takes it as giving there or here first. It could also mean doing services or showing honour first, which is wider than giving. Is \"give\" too narrow?",
+      "At 2.7 the Pāli has idha (\"here\"), so the draft's \"They give here first\" follows the Pāli, while Sujato has \"they don't make offerings there first\". Please confirm that the draft's reading should stand.",
+      "Kotūhalamaṅgalika (1.5, 2.5): should this cover both omens and rituals, as in the draft, or only omens and lucky signs?"
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "uid": "thag5.4",
+  "status": "AI draft, not reviewed",
+  "title": "Sumana Thanks His Teacher",
+  "subtitle": "A monk named Sumana tells the teacher who trained him that the work is done. Told in plain modern English.",
+  "pali_name": "Sumanattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "teachers",
+    "gratitude",
+    "freedom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:17:41.751Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1128,
+    "output_tokens": 3253
+  },
+  "passages": [
+    {
+      "from": "thag5.4:1.1",
+      "to": "thag5.4:1.4",
+      "en": "> \"When my teacher helped me,  \n> he had a hope for me in the teachings.  \n> I longed for what is free of death,  \n> and what I had to do, I've done.",
+      "pali": "“Yaṁ patthayāno dhammesu, upajjhāyo anuggahi; Amataṁ abhikaṅkhantaṁ, kataṁ kattabbakaṁ mayā.",
+      "sujato": "My mentor helped me to learn, hoping I would practice those teachings. Aspiring to freedom from death, I’ve done what had to be done."
+    },
+    {
+      "from": "thag5.4:2.1",
+      "to": "thag5.4:2.4",
+      "en": "> \"I've reached the truth and seen it for myself.  \n> It isn't something I was told.  \n> My knowledge is pure, and I have no doubts.  \n> I declare it here, in front of you.",
+      "pali": "Anuppatto sacchikato, sayaṁ dhammo anītiho; Visuddhañāṇo nikkaṅkho, byākaromi tavantike.",
+      "sujato": "I’ve realized the Dhamma, witnessing it for myself, not based on legends. With purified knowledge, free of doubt, I declare it in your presence."
+    },
+    {
+      "from": "thag5.4:3.1",
+      "to": "thag5.4:3.4",
+      "en": "> \"I know my past lives.  \n> My divine eye has been made pure.  \n> I've reached my own true goal,  \n> and done what the Buddha taught.\n\n*(The \"divine eye\" is the power to see beings die and be born again.)*",
+      "pali": "Pubbenivāsaṁ jānāmi, dibbacakkhu visodhitaṁ; Sadattho me anuppatto, kataṁ buddhassa sāsanaṁ.",
+      "sujato": "I know my past lives, my clairvoyance is purified, I’ve realized my heart’s goal, and fulfilled the Buddha’s instructions."
+    },
+    {
+      "from": "thag5.4:4.1",
+      "to": "thag5.4:4.4",
+      "en": "> \"I was careful in my training,  \n> and I learned it well, under your teaching.  \n> All the poisons in my mind are gone.  \n> Now I won't be born again.",
+      "pali": "Appamattassa me sikkhā, sussutā tava sāsane; Sabbe me āsavā khīṇā, natthi dāni punabbhavo.",
+      "sujato": "Being diligent in the training, I learned your teachings well. All my defilements are ended; now there’ll be no more future lives."
+    },
+    {
+      "from": "thag5.4:5.1",
+      "to": "thag5.4:5.4",
+      "en": "> \"You taught me the noble way to practice.  \n> You cared about me, and you helped me.  \n> Your advice wasn't wasted.  \n> I'm your student, and I'm fully trained.\"",
+      "pali": "Anusāsi maṁ ariyavatā, Anukampi anuggahi; Amogho tuyhamovādo, Antevāsimhi sikkhito”ti.",
+      "sujato": "You advised me in noble observances; sympathetic, you helped teach me. Your instruction was not in vain— I, your pupil, am fully trained."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag5.4:5.5",
+      "pali": "… Sumano thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag5.4:1.1",
+        "problem": "The draft adds \"find\", which isn't in the Pāli, and it runs the teacher's hope and the finished task into one tangled sentence (\"What he hoped I'd find... I've done\") that is hard to follow on a first reading.",
+        "pali": "Yaṁ patthayāno dhammesu, upajjhāyo anuggahi; Amataṁ abhikaṅkhantaṁ, kataṁ kattabbakaṁ mayā",
+        "before": "> \"I longed for what is free of death,  \n> and my teacher helped me.  \n> What he hoped I'd find in the teachings,  \n> what I had to do, I've done."
+      },
+      {
+        "from": "thag5.4:3.1",
+        "problem": "The draft puts an explanation into Sumana's own mouth (\"the power to see what others can't\") that the Pāli doesn't have, and it is vague about what the power is, so it belongs in a short note outside the verse.",
+        "pali": "dibbacakkhu visodhitaṁ",
+        "before": "> \"I know my past lives.  \n> My divine eye, the power to see what others can't, is pure.  \n> I've reached my own true goal,  \n> and done what the Buddha taught."
+      }
+    ],
+    "open_questions": [
+      "1.1-1.4: The syntax is compressed. I read 'yaṁ' with 'kataṁ kattabbakaṁ' (what the teacher hoped for is what has now been done), and 'abhikaṅkhantaṁ' as the student who longs for the deathless and is helped by the teacher. Sujato instead takes the first lines as the mentor hoping he would practice the teachings.",
+      "Who is addressed: the verses say 'you' without a name. I take it as Sumana's own teacher (upajjhāya), because of 'antevāsimhi' (pupil) in 5.4 and because 3.4 mentions the Buddha separately. The teacher is spoken of as 'he' in verse 1 and as 'you' from verse 2, as in the Pāli. The title and subtitle rest on this reading.",
+      "4.1-4.2: 'sikkhā' and 'sussutā' can be read together as 'the trainings were well learned by me, being careful, under your teaching.' Sujato has 'I learned your teachings well.'",
+      "4.3: 'āsavā' is rendered 'the poisons in my mind.' There is no house word for it, so this should be checked for consistency with other talks.",
+      "5.1: 'ariyavatā' could mean noble practices or observances, or could describe the teacher as one of noble conduct. I followed the first reading, as Sujato does.",
+      "3.2: The phrase 'the power to see what others can't' is a short gloss on 'divine eye' (dibbacakkhu), and is not in the Pāli.",
+      "1.1-1.4: The syntax is loose. Does \"yaṁ\" (what the teacher hoped for) refer to the task now done (\"kataṁ kattabbakaṁ\"), or only to his hope that Sumana would practice or succeed in the teachings? The corrected verse leaves the hope unspecified.",
+      "5.1: Is \"ariyavatā\" the noble practices that Sumana was taught, or the noble way in which the teacher taught him? The draft takes the first reading, as Sujato does."
+    ]
+  }
+}

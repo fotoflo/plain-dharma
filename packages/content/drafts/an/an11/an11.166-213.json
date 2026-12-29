@@ -1,0 +1,65 @@
+{
+  "uid": "an11.166-213",
+  "status": "AI draft, not reviewed",
+  "title": "Eleven Faults and the Six Kinds of Contact",
+  "subtitle": "A very short piece of a long series, on what a monk with eleven faults can't see about contact through the senses. Told in plain modern English.",
+  "pali_name": "~",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "not-self",
+    "suffering",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:02:26.833Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1022,
+    "output_tokens": 3383
+  },
+  "passages": [
+    {
+      "from": "an11.166-213:1.1",
+      "to": "an11.166-213:1.1",
+      "en": "*(The original gives only a list here. The rest of the wording comes from the start of the series, where the Buddha compares a monk with eleven faults to a cowherd with eleven faults, who can't look after his herd or make it grow.)*\n\n\"In the same way, a monk with eleven faults can't keep watching contact and seeing that it doesn't last. He can't keep seeing that it's suffering, that it's not self, that it wears out, that it vanishes, that it fades away, or that it ends. And he can't keep watching the letting go of it. This is true of each kind of contact:",
+      "pali": "…",
+      "sujato": "…"
+    },
+    {
+      "from": "an11.166-213:1.2",
+      "to": "an11.166-213:1.7",
+      "en": "1. \"Contact through the eye\n2. \"Contact through the ear\n3. \"Contact through the nose\n4. \"Contact through the tongue\n5. \"Contact through the body\n6. \"Contact through the mind.\"",
+      "pali": "Cakkhusamphasse… sotasamphasse… ghānasamphasse… jivhāsamphasse… kāyasamphasse… manosamphasse…",
+      "sujato": "“… eye contact … ear contact … nose contact … tongue contact … body contact … mind contact. …”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "an11.166-213:1.1",
+        "problem": "The last of the eight ways of watching was turned into two acts (\"watching it and letting go\"), when letting go is itself what the monk watches; \"these eleven faults\" also points to a list the reader never sees, and the note leaves out half of what the cowherd can't do.",
+        "pali": "Here the Pāli has only \"…\"; the wording it stands for, quoted from memory from the start of the series (AN 11.22 onward), is \"abhabbo gogaṇaṁ pariharituṁ phātiṁ kātuṁ\" and \"ekādasahi dhammehi samannāgato bhikkhu abhabbo … paṭinissaggānupassī viharituṁ\".",
+        "before": "*(The original gives only a list here. The rest of the wording comes from the start of the series, where the Buddha compares a monk with eleven faults to a cowherd with eleven faults, who can't look after his herd.)*\n\n\"In the same way, a monk with these eleven faults can't keep watching contact and seeing that it doesn't last. He can't keep seeing that it's suffering, that it's not self, that it wears out, that it vanishes, that it fades away, or that it ends. And he can't keep watching it and letting go. This is true of each kind of contact:"
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is only '…' followed by six items in the locative ('in eye contact…' and so on). I filled in the frame from memory of the start of the series (AN 11.22-29), which was not in the supplied text. Please check it against that Pāli.",
+      "The count supports the filled-in frame: 48 discourses (166-213) equals six kinds of contact times eight ways of watching: impermanence, suffering, not-self, wearing out, vanishing, fading away, ending, and letting go.",
+      "I read this as part of the 'can't' (abhabbo) half of the series, with the 'can' half coming later. The supplied segments don't say which half this is.",
+      "The eleven faults are not listed here because this passage doesn't name them. Should the published page link to the cowherd talk, or join this piece to the rest of the series?",
+      "The title is mine. The source has only Sujato's editorial title, 'Untitled Discourses on Eye Contact, Etc.', and no Pāli title.",
+      "The Pāli of this piece is only the six kinds of contact. The monk, the eleven faults and the eight ways of watching are supplied from the start of the series (AN 11.22 onward), which was not among the segments given. Please check the supplied wording against that text, and decide whether to print it here as the Buddha's words or only in the note.",
+      "Paṭinissaggānupassī is taken here as watching the letting go of contact. Some read it as watching in a way that itself lets go. Which should the site use across the whole series?"
+    ]
+  }
+}

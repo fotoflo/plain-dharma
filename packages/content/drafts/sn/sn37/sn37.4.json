@@ -1,0 +1,86 @@
+{
+  "uid": "sn37.4",
+  "status": "AI draft, not reviewed",
+  "title": "Three Things That Lead a Woman to Hell",
+  "subtitle": "A very short talk on stinginess in the morning, jealousy at midday, and lust in the evening. Told in plain modern English.",
+  "pali_name": "Tīhidhammehisutta",
+  "category": "Life and death",
+  "tags": [
+    "women",
+    "heaven and hell",
+    "envy",
+    "greed",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:55:11.933Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0802,
+    "output_tokens": 1982
+  },
+  "passages": [
+    {
+      "from": "sn37.4:1.1",
+      "to": "sn37.4:1.2",
+      "en": "The Buddha said to the monks:\n\n\"When a woman has three qualities, then after death, when her body breaks up, she is usually reborn in a state of misery, in a bad world, in a lower world, in hell. Which three?",
+      "pali": "“Tīhi, bhikkhave, dhammehi samannāgato mātugāmo yebhuyyena kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjati. Katamehi tīhi?",
+      "sujato": "“Mendicants, when ladies have three qualities, when their body breaks up, after death, they are mostly reborn in a place of loss, a bad place, the underworld, hell. What three?"
+    },
+    {
+      "from": "sn37.4:1.3",
+      "to": "sn37.4:1.5",
+      "en": "1. \"In the morning, she lives at home with her mind overcome by the stain of stinginess.\n2. \"In the middle of the day, she lives at home with her mind overcome by jealousy.\n3. \"In the evening, she lives at home with her mind overcome by lust.",
+      "pali": "Idha, bhikkhave, mātugāmo pubbaṇhasamayaṁ maccheramalapariyuṭṭhitena cetasā agāraṁ ajjhāvasati. Majjhanhikasamayaṁ issāpariyuṭṭhitena cetasā agāraṁ ajjhāvasati. Sāyanhasamayaṁ kāmarāgapariyuṭṭhitena cetasā agāraṁ ajjhāvasati.",
+      "sujato": "A lady lives at home with heart full of the stain of stinginess in the morning, jealousy in the afternoon, and sexual desire in the evening."
+    },
+    {
+      "from": "sn37.4:1.6",
+      "to": "sn37.4:1.6",
+      "en": "\"When a woman has these three qualities, then after death, when her body breaks up, she is usually reborn in a state of misery, in a bad world, in a lower world, in hell.\"",
+      "pali": "Imehi kho, bhikkhave, tīhi dhammehi samannāgato mātugāmo yebhuyyena kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjatī”ti.",
+      "sujato": "When ladies possess these three qualities, when their body breaks up, after death, they are mostly reborn in a place of loss, a bad place, the underworld, hell.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn37.4:1.7",
+      "pali": "Catutthaṁ."
+    },
+    {
+      "id": "sn37.4:1.8",
+      "pali": "(…)"
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn37.4:1.1",
+        "problem": "\"A place of loss, a bad place\" repeats Sujato's wording exactly, and \"a place of loss\" is unclear to a new reader.",
+        "pali": "apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjati",
+        "before": "The Buddha said to the monks:\n\n\"When a woman has three qualities, then after death, when her body breaks up, she is usually reborn in a place of loss, a bad place, a lower world, hell. Which three?"
+      },
+      {
+        "from": "sn37.4:1.6",
+        "problem": "The closing line repeats Sujato's \"a place of loss, a bad place\" and must match the corrected opening line.",
+        "pali": "apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjatī",
+        "before": "\"When a woman has these three qualities, then after death, when her body breaks up, she is usually reborn in a place of loss, a bad place, a lower world, hell.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli given has no opening line naming the speaker. 'The Buddha said to the monks' is supplied from the address 'bhikkhave' and the setting of the collection, following the published talks.",
+      "'Yebhuyyena' could mean that such a woman is usually reborn in hell, or that women with these qualities mostly are. The translation uses 'usually', which fits the singular 'mātugāmo'.",
+      "'Kāmarāga' is translated as 'lust', in line with Sujato's 'sexual desire'. It can also mean desire for pleasures of the senses more broadly.",
+      "'Majjhanhikasamayaṁ' is translated as 'in the middle of the day', its literal sense, where Sujato has 'in the afternoon'.",
+      "Does yebhuyyena (\"mostly, usually\") go with the rebirth (\"she is usually reborn in hell\"), as the draft and Sujato take it, or with having the three qualities (\"women, who mostly have three qualities, are reborn in hell\")? The draft's reading is kept here."
+    ]
+  }
+}

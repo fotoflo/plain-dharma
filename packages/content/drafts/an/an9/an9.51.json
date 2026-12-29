@@ -1,0 +1,106 @@
+{
+  "uid": "an9.51",
+  "status": "AI draft, not reviewed",
+  "title": "Nirvana in This Life",
+  "subtitle": "One monk asks another what the Buddha meant by nirvana in this very life. Told in plain modern English.",
+  "pali_name": "Diṭṭhadhammanibbānasutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "focus",
+    "freedom",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:42:25.864Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1024,
+    "output_tokens": 3003
+  },
+  "passages": [
+    {
+      "from": "an9.51:1.1",
+      "to": "an9.51:1.2",
+      "en": "\"Friend, people talk about 'nirvana in this life.' What did the Buddha mean by it?\"",
+      "pali": "“‘Diṭṭhadhammanibbānaṁ diṭṭhadhammanibbānan’ti, āvuso, vuccati. Kittāvatā nu kho, āvuso, diṭṭhadhammanibbānaṁ vuttaṁ bhagavatā”ti?",
+      "sujato": "“Reverend, they speak of ‘extinguishment in this life’. In what way did the Buddha speak of extinguishment in this life?”"
+    },
+    {
+      "from": "an9.51:2.1",
+      "to": "an9.51:2.2",
+      "en": "\"Take a monk who has stepped back from the pleasures of the senses and from everything harmful in the mind. He enters the first stage of deep stillness and stays there. He's still thinking and exploring, and he feels the joy and happiness that come from stepping back. The Buddha called this nirvana in this life, but only in a limited sense.\n\n\"The same goes for each stage after that: the second, third, and fourth stages of deep stillness, then infinite space, infinite awareness, nothingness, and the state that is neither perceiving nor not perceiving. The Buddha called each of these nirvana in this life, but only in a limited sense.",
+      "pali": "“Idhāvuso, bhikkhu vivicceva kāmehi …pe… paṭhamaṁ jhānaṁ upasampajja viharati. Ettāvatāpi kho, āvuso, diṭṭhadhammanibbānaṁ vuttaṁ bhagavatā pariyāyena …pe….",
+      "sujato": "“First, take a mendicant who, quite secluded from sensual pleasures … enters and remains in the first absorption. To this extent the Buddha spoke of extinguishment in this life in a qualified sense. …"
+    },
+    {
+      "from": "an9.51:3.1",
+      "to": "an9.51:3.2",
+      "en": "\"Then take a monk who goes completely beyond the state that is neither perceiving nor not perceiving. He enters the state where perceiving and feeling stop, and he stays there. And because he has seen with wisdom, everything that poisons his mind comes to an end. The Buddha called this nirvana in this life in the full sense.\"",
+      "pali": "Puna caparaṁ, āvuso, bhikkhu sabbaso nevasaññānāsaññāyatanaṁ samatikkamma saññāvedayitanirodhaṁ upasampajja viharati, paññāya cassa disvā āsavā parikkhīṇā honti. Ettāvatāpi kho, āvuso, diṭṭhadhammanibbānaṁ vuttaṁ bhagavatā nippariyāyenā”ti.",
+      "sujato": "Furthermore, take a mendicant who, going totally beyond the dimension of neither perception nor non-perception, enters and remains in the cessation of perception and feeling. And, having seen with wisdom, their defilements come to an end. To this extent the Buddha spoke of extinguishment in this life in a definitive sense.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an9.51:3.3",
+      "pali": "Dasamaṁ."
+    },
+    {
+      "id": "an9.51:3.4",
+      "pali": "Sāmaññavaggo pañcamo."
+    },
+    {
+      "id": "an9.51:4.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "an9.51:4.1",
+      "pali": "Sambādho kāyasakkhī paññā,"
+    },
+    {
+      "id": "an9.51:4.2",
+      "pali": "Ubhatobhāgo sandiṭṭhikā dve;"
+    },
+    {
+      "id": "an9.51:4.3",
+      "pali": "Nibbānaṁ parinibbānaṁ,"
+    },
+    {
+      "id": "an9.51:4.4",
+      "pali": "Tadaṅgadiṭṭhadhammikena cāti."
+    },
+    {
+      "id": "an9.51:4.5",
+      "pali": "Paṭhamo paṇṇāsako samatto."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an9.51:3.1",
+        "problem": "\"With no limits on it\" is padding on the single word nippariyāyena and could be misread as describing nirvana itself as limitless, and \"This the Buddha called\" is stiff word order.",
+        "pali": "diṭṭhadhammanibbānaṁ vuttaṁ bhagavatā nippariyāyena",
+        "before": "\"Then take a monk who goes completely beyond the state that is neither perceiving nor not perceiving. He enters the state where perceiving and feeling stop, and he stays there. And because he has seen with wisdom, everything that poisons his mind comes to an end. This the Buddha called nirvana in this life in the full sense, with no limits on it.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli doesn't name the speakers here. Earlier talks in this series (from AN 9.42) are between Udāyī and Ānanda, so this is probably Udāyī asking and Ānanda answering. I left them unnamed in the talk; the subtitle calls them monks, which rests on that context and on the address 'āvuso' (friend).",
+      "The Pāli abbreviates the first jhāna and skips the stages between it and the last. I filled these in from the standard formula and the usual sequence of nine stages. Please check that you want them spelled out.",
+      "'Pariyāyena' and 'nippariyāyena' are translated 'in a limited sense' and 'in the full sense, with no limits on it.' They could also be read as 'in a manner of speaking' and 'literally, without qualification.'",
+      "'Āsavā' is translated 'everything that poisons his mind.' There is no house word for it yet, so you may want to settle on one.",
+      "'Paññāya cassa disvā' is taken as 'because he has seen with wisdom.' The Pāli only says 'having seen with wisdom,' so the causal link is an interpretation, though a widely accepted one.",
+      "Kittāvatā (1.2) asks 'to what extent' or 'in what way', and is answered by ettāvatā in each round. The draft's 'What did the Buddha mean by it?' reads naturally but loses that link. Is it close enough?",
+      "The speakers are not named in this text. The subtitle's 'one monk asks another' rests on the address āvuso. Earlier talks in the same chapter (from AN 9.42) name Udāyī and Ānanda; should they be named here?",
+      "The …pe… at 2.2 is filled in with the second jhāna through the state of neither perceiving nor not perceiving, following the standard sequence of nine stages. Please confirm that this is the intended expansion."
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "uid": "ud3.1",
+  "status": "AI draft, not reviewed",
+  "title": "Sitting with Pain",
+  "subtitle": "The Buddha sees a monk sitting calmly through terrible pain, and speaks a short verse. Told in plain modern English.",
+  "pali_name": "Kammavipākajasutta",
+  "category": "Life and death",
+  "tags": [
+    "pain",
+    "karma",
+    "patience",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:09:02.788Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0821,
+    "output_tokens": 1833
+  },
+  "passages": [
+    {
+      "from": "ud3.1:1.1",
+      "to": "ud3.1:1.3",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery that Anāthapiṇḍika had given.\n\nA monk was sitting not far from him, with his legs crossed and his back straight. He was in pain that came from things he had done in the past. It was sharp, harsh, and bitter. He bore it mindfully, with a clear mind, and didn't let it trouble him.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena aññataro bhikkhu bhagavato avidūre nisinno hoti pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya purāṇakammavipākajaṁ dukkhaṁ tibbaṁ kharaṁ kaṭukaṁ vedanaṁ adhivāsento sato sampajāno avihaññamāno.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Now, at that time a certain mendicant was sitting not far from the Buddha, cross-legged, with his body straight. As a result of past deeds, he suffered painful, sharp, severe, and acute feelings, which he endured unbothered, with mindfulness and awareness."
+    },
+    {
+      "from": "ud3.1:2.1",
+      "to": "ud3.1:2.1",
+      "en": "The Buddha saw the monk sitting there, bearing that pain mindfully, with a clear mind, untroubled.",
+      "pali": "Addasā kho bhagavā taṁ bhikkhuṁ avidūre nisinnaṁ pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya purāṇakammavipākajaṁ dukkhaṁ tibbaṁ kharaṁ kaṭukaṁ vedanaṁ adhivāsentaṁ sataṁ sampajānaṁ avihaññamānaṁ.",
+      "sujato": "The Buddha saw him meditating and enduring that pain."
+    },
+    {
+      "from": "ud3.1:3.1",
+      "to": "ud3.1:3.1",
+      "en": "He understood what this meant, and he was moved to say this verse:",
+      "pali": "Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi:",
+      "sujato": "Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment:"
+    },
+    {
+      "from": "ud3.1:4.1",
+      "to": "ud3.1:4.4",
+      "en": "> \"A monk who has left all karma behind,  \n> shaking off the dust of what he did before,  \n> with no thought of 'mine,' steady, unshaken,  \n> has no need to talk to people about it.\"",
+      "pali": "“Sabbakammajahassa bhikkhuno, Dhunamānassa pure kataṁ rajaṁ; Amamassa ṭhitassa tādino, Attho natthi janaṁ lapetave”ti.",
+      "sujato": "“A mendicant who has left all deeds behind, shaking off the dust of past deeds, unselfish, steady, unaffected, has no need to complain.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud3.1:4.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "4.4 \"janaṁ lapetave\": literally \"to talk to people\". Sujato takes it as complaining. The commentary explains it as having no need to ask people for medicine or relief. I kept the literal sense and added \"about it\", which points to the pain and is not in the Pāli.",
+      "4.1 \"sabbakammajahassa\": \"who has left all kamma behind\". I used \"karma\" because \"left all deeds behind\" could sound like doing nothing at all. \"Karma\" is not on the house word list, so please confirm it is acceptable.",
+      "4.3 \"tādino\": literally \"such\", a term for an awakened person who stays the same whatever happens. I used \"unshaken\".",
+      "1.2 \"anāthapiṇḍikassa ārāme\": literally \"Anāthapiṇḍika's monastery\". \"Had given\" rests on the well-known story of his donation, not on the wording here.",
+      "ud3.1:4.4 \"Attho natthi janaṁ lapetave\" literally says only \"there is no need to talk to people.\" The draft adds \"about it,\" which ties the line to the monk's pain. That fits the story and the traditional explanation (he has no need to ask people for medicine or relief), but the line could also mean he has no need to talk to people at all, or to win them over with talk. Should \"about it\" stay?",
+      "ud3.1:4.1 \"Sabbakammajahassa\" is translated \"has left all karma behind.\" The story uses the same word, kamma, for the monk's past deeds (\"things he had done in the past\"). Is \"karma\" the best word in the verse, or should it match the story with something like \"has left all deeds behind\"?"
+    ]
+  }
+}

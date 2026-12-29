@@ -1,0 +1,54 @@
+{
+  "uid": "thag1.74",
+  "status": "AI draft, not reviewed",
+  "title": "Five Things Not Found in a Monk",
+  "subtitle": "A short verse by the monk Suyāmana on five states of mind that are completely gone. Told in plain modern English.",
+  "pali_name": "Suyāmanattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "anger",
+    "laziness",
+    "doubt",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:11:36.064Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0649,
+    "output_tokens": 1662
+  },
+  "passages": [
+    {
+      "from": "thag1.74:1.1",
+      "to": "thag1.74:1.4",
+      "en": "> \"Wanting pleasure, and ill will,  \n> dullness and drowsiness,  \n> restlessness, and doubt:  \n> in a monk, there are none of these at all.\"\n\n*(These are often called the Five Hindrances. Dullness and drowsiness count as one.)*",
+      "pali": "“Kāmacchando ca byāpādo, Thinamiddhañca bhikkhuno; Uddhaccaṁ vicikicchā ca, Sabbasova na vijjatī”ti.",
+      "sujato": "Sensual desire, ill will, dullness and drowsiness, restlessness, and doubt are not found in a monk at all."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.74:1.5",
+      "pali": "… Suyāmano thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "\"Bhikkhuno\" (in or for a monk) doesn't say which monk. It could be Suyāmana speaking indirectly about his own awakening, or a statement about any monk who has finished the training. The translation leaves this open, as the Pāli does.",
+      "The usual list of the five hindrances pairs restlessness with worry (uddhacca-kukkucca). This verse names only restlessness (uddhacca), probably to fit the meter, so worry has not been added.",
+      "\"Bhikkhuno\" doesn't say which monk is meant. It could be a monk whose mind is free, perhaps Suyāmana speaking of himself, or it could describe what a true monk is like. The draft's \"in a monk\" leaves this open, but a reader may take it to mean every monk. Should a short note clarify it?",
+      "The verse names only \"uddhaccaṁ\" (restlessness), while the usual list of the five hindrances pairs it with \"kukkucca\" (worry or regret). The draft rightly keeps to the verse. Should the note mention the difference?"
+    ]
+  }
+}

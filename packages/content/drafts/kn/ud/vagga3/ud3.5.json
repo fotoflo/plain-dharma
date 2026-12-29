@@ -1,0 +1,68 @@
+{
+  "uid": "ud3.5",
+  "status": "AI draft, not reviewed",
+  "title": "Moggallāna Sits in Meditation",
+  "subtitle": "The Buddha sees Moggallāna meditating nearby and speaks a short verse about staying mindful of the body. Told in plain modern English.",
+  "pali_name": "Mahāmoggallānasutta",
+  "category": "Meditation",
+  "tags": [
+    "mindfulness",
+    "body",
+    "meditation",
+    "focus",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:09:50.345Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0718,
+    "output_tokens": 1428
+  },
+  "passages": [
+    {
+      "from": "ud3.5:1.1",
+      "to": "ud3.5:1.4",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery given by Anāthapiṇḍika.\n\nMahāmoggallāna, one of his two chief students, was sitting not far from him. His legs were crossed, his back was straight, and his mindfulness of the body was firmly settled within him. The Buddha saw him sitting there like that.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena āyasmā mahāmoggallāno bhagavato avidūre nisinno hoti pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya kāyagatāya satiyā ajjhattaṁ sūpaṭṭhitāya. Addasā kho bhagavā āyasmantaṁ mahāmoggallānaṁ avidūre nisinnaṁ pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya kāyagatāya satiyā ajjhattaṁ sūpaṭṭhitāya.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Now at that time Venerable Mahāmoggallāna was sitting not far from the Buddha, cross-legged, with his body straight and mindfulness of the body well-established in himself. The Buddha saw him meditating there."
+    },
+    {
+      "from": "ud3.5:2.1",
+      "to": "ud3.5:2.1",
+      "en": "Understanding what this meant, the Buddha was moved to speak this verse:",
+      "pali": "Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi:",
+      "sujato": "Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment:"
+    },
+    {
+      "from": "ud3.5:3.1",
+      "to": "ud3.5:3.4",
+      "en": "> \"With mindfulness of the body firmly settled,  \n> guarded in the six places where contact happens,  \n> a monk whose mind is always focused and still  \n> can know nirvana for himself.\"\n\n*(The six places are the senses: sight, hearing, smell, taste, touch, and the mind.)*",
+      "pali": "“Sati kāyagatā upaṭṭhitā, Chasu phassāyatanesu saṁvuto; Satataṁ bhikkhu samāhito, Jaññā nibbānamattano”ti.",
+      "sujato": "“With mindfulness of the body established, restrained in the six fields of contact, a mendicant always immersed in samādhi would know extinguishment in themselves.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud3.5:3.5",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "3.4 \"Jaññā nibbānamattano\": \"attano\" can be read as \"for himself\" (he knows nirvana personally) or \"his own nirvana\" (the ending of his own craving and suffering). I chose \"for himself\"; the two are close in meaning.",
+      "3.4 \"Jaññā\" is an optative: \"would know\", \"can know\" or \"should know\". I used \"can know\", taking the verse as saying what this practice makes possible.",
+      "1.3 \"One of his two chief students\" is not in the Pāli here. It is added as a brief identification, well attested elsewhere in the canon.",
+      "ud3.5:3.4: `jaññā nibbānamattano` can be read as knowing nirvana \"for himself\" (the draft's reading) or as knowing \"his own nirvana\". `jaññā` is optative, so it could be \"can know\", \"would know\" or \"should know\". The draft's \"can know nirvana for himself\" is well supported, but a Pāli reader may want to confirm it."
+    ]
+  }
+}

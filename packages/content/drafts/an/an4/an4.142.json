@@ -1,0 +1,70 @@
+{
+  "uid": "an4.142",
+  "status": "AI draft, not reviewed",
+  "title": "Four Kinds of Radiance",
+  "subtitle": "Four things that shine, and which one is best. Told in plain modern English.",
+  "pali_name": "Pabhāsutta",
+  "category": "Working with your mind",
+  "tags": [
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:16:07.931Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0654,
+    "output_tokens": 1584
+  },
+  "passages": [
+    {
+      "from": "an4.142:1.1",
+      "to": "an4.142:1.4",
+      "en": "The Buddha said to the monks:\n\n\"There are four kinds of brightness. Which four?\n\n1. The brightness of the moon\n2. The brightness of the sun\n3. The brightness of fire\n4. The brightness of wisdom\n\n\"Those are the four kinds of brightness.",
+      "pali": "“Catasso imā, bhikkhave, pabhā. Katamā catasso? Candappabhā, sūriyappabhā, aggippabhā, paññāpabhā— imā kho, bhikkhave, catasso pabhā.",
+      "sujato": "“Mendicants, there are these four kinds of radiance. What four? The radiance of the moon, sun, fire, and wisdom. These are the four kinds of radiance."
+    },
+    {
+      "from": "an4.142:1.5",
+      "to": "an4.142:1.5",
+      "en": "\"And out of these four, the brightness of wisdom comes first.\"",
+      "pali": "Etadaggaṁ, bhikkhave, imāsaṁ catunnaṁ pabhānaṁ yadidaṁ paññāpabhā”ti.",
+      "sujato": "The best of these four kinds of radiance is the radiance of wisdom.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.142:1.6",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.142:1.1",
+        "problem": "\"Radiance\" is Sujato's word choice, repeated throughout, and it is not an everyday word; \"brightness\" says the same thing plainly.",
+        "pali": "Catasso imā, bhikkhave, pabhā ... Candappabhā, sūriyappabhā, aggippabhā, paññāpabhā",
+        "before": "The Buddha said to the monks:\n\n\"There are four kinds of radiance. Which four?\n\n1. The radiance of the moon\n2. The radiance of the sun\n3. The radiance of fire\n4. The radiance of wisdom\n\n\"Those are the four kinds of radiance."
+      },
+      {
+        "from": "an4.142:1.5",
+        "problem": "The line closely follows Sujato's \"The best of these four ... is the radiance of wisdom\" and needs to match the plainer word used in the list.",
+        "pali": "Etadaggaṁ, bhikkhave, imāsaṁ catunnaṁ pabhānaṁ yadidaṁ paññāpabhā",
+        "before": "\"And of these four, the best is the radiance of wisdom.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli gives only the speech, with no opening line. \"The Buddha said to the monks\" is supplied from the address \"bhikkhave\" and follows the published talks \"Trades\" and \"Eight Excuses to Lie Down\".",
+      "The neighbouring talks in this chapter (AN 4.141-145) use near-synonyms for light: ābhā, pabhā, āloka, obhāsa, pajjota. \"Radiance\" is used here for pabhā, the same word Sujato uses, so the other talks will each need a different word if they are published as a set.",
+      "The title \"Four Kinds of Radiance\" should change to match the corrected passages, for example \"Four Kinds of Brightness\".",
+      "AN 4.141 to 4.145 are near-identical talks that differ mainly in the word for light (ābhā, pabhā, āloka, obhāsa, pajjota). Is \"brightness\" the right word for pabhā across the set, so that each talk keeps its own word?"
+    ]
+  }
+}

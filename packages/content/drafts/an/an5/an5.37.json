@@ -1,0 +1,89 @@
+{
+  "uid": "an5.37",
+  "status": "AI draft, not reviewed",
+  "title": "What You Give When You Give Food",
+  "subtitle": "Five things that come with every gift of food, and how they come back to the giver. Told in plain modern English.",
+  "pali_name": "Bhojanasutta",
+  "category": "Everyday life",
+  "tags": [
+    "generosity",
+    "food",
+    "karma",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:27:08.432Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0966,
+    "output_tokens": 2383
+  },
+  "passages": [
+    {
+      "from": "an5.37:1.1",
+      "to": "an5.37:1.3",
+      "en": "The Buddha said to the monks:\n\n\"When you give someone food, you give them five things. Which five?\n\n1. Long life\n2. Beauty\n3. Happiness\n4. Strength\n5. A quick mind for speaking",
+      "pali": "“Bhojanaṁ, bhikkhave, dadamāno dāyako paṭiggāhakānaṁ pañca ṭhānāni deti. Katamāni pañca? Āyuṁ deti, vaṇṇaṁ deti, sukhaṁ deti, balaṁ deti, paṭibhānaṁ deti.",
+      "sujato": "“Mendicants, when a giver gives food, they give the recipients five things. What five? Long life, beauty, happiness, strength, and eloquence."
+    },
+    {
+      "from": "an5.37:1.4",
+      "to": "an5.37:1.9",
+      "en": "\"When you give long life, you get a share of long life yourself, either a god's or a human's. When you give beauty, you get a share of beauty, either a god's or a human's. It's the same when you give happiness, strength, or a quick mind for speaking: you get a share of each one yourself, either a god's or a human's.\n\n\"Those are the five things you give someone when you give them food.",
+      "pali": "Āyuṁ kho pana datvā āyussa bhāgī hoti dibbassa vā mānusassa vā; vaṇṇaṁ datvā vaṇṇassa bhāgī hoti dibbassa vā mānusassa vā; sukhaṁ datvā sukhassa bhāgī hoti dibbassa vā mānusassa vā; balaṁ datvā balassa bhāgī hoti dibbassa vā mānusassa vā; paṭibhānaṁ datvā paṭibhānassa bhāgī hoti dibbassa vā mānusassa vā. Bhojanaṁ, bhikkhave, dadamāno dāyako paṭiggāhakānaṁ imāni pañca ṭhānāni detīti.",
+      "sujato": "Giving long life, they have long life as a god or human. Giving beauty, they have beauty as a god or human. Giving happiness, they have happiness as a god or human. Giving strength, they have strength as a god or human. Giving eloquence, they are eloquent as a god or human. When a giver gives food, they give the recipients five things."
+    },
+    {
+      "from": "an5.37:2.1",
+      "to": "an5.37:2.4",
+      "en": "> \"The wise give life and strength,  \n> beauty and a quick mind for speaking.  \n> A thoughtful person who gives happiness  \n> comes to happiness too.",
+      "pali": "Āyudo balado dhīro, vaṇṇado paṭibhānado; Sukhassa dātā medhāvī, sukhaṁ so adhigacchati.",
+      "sujato": "Being attentive, one is a giver of life, strength, beauty, and eloquence. An intelligent giver of happiness gains happiness in return."
+    },
+    {
+      "from": "an5.37:3.1",
+      "to": "an5.37:3.4",
+      "en": "> \"Whoever gives life, strength, and beauty,  \n> happiness, and a quick mind for speaking,  \n> has a long life and is widely honored  \n> wherever they are reborn.\"",
+      "pali": "Āyuṁ datvā balaṁ vaṇṇaṁ, sukhañca paṭibhānakaṁ; Dīghāyu yasavā hoti, yattha yatthūpapajjatī”ti.",
+      "sujato": "Giving life, strength, beauty, happiness, and eloquence, they’re long-lived and famous wherever they’re reborn.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.37:3.5",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.37:1.4",
+        "problem": "\"As a god or as a human\" follows Sujato's phrasing and describes the giver, while in the Pāli \"divine or human\" describes the long life, beauty and so on that the giver gets.",
+        "pali": "āyussa bhāgī hoti dibbassa vā mānusassa vā",
+        "before": "\"When you give long life, you get a share of long life yourself, as a god or as a human. When you give beauty, you get a share of beauty, as a god or as a human. It's the same when you give happiness, strength, or a quick mind for speaking: you get a share of each one yourself, as a god or as a human.\n\n\"Those are the five things you give someone when you give them food."
+      },
+      {
+        "from": "an5.37:2.1",
+        "problem": "\"Happiness in return\" is Sujato's wording, and the Pāli has no word for \"in return\"; it only says that this person comes to happiness.",
+        "pali": "sukhaṁ so adhigacchati",
+        "before": "> \"The wise give life and strength,  \n> beauty and a quick mind for speaking.  \n> A thoughtful person who gives happiness  \n> finds happiness in return."
+      }
+    ],
+    "open_questions": [
+      "paṭibhāna (1.3, 1.8, 2.2, 3.2): Sujato has 'eloquence'. The word covers readiness of mind as well as readiness of speech, so I used 'a quick mind for speaking'. 'Quick wits' would be shorter but loses the link with speech.",
+      "dhīra (2.1): Sujato has 'attentive'. I took it in its common sense of 'wise', which also pairs with medhāvī in 2.3.",
+      "yasavā (3.3): this can mean famous, honored, or having a following. I used 'widely honored'; Sujato has 'famous'.",
+      "The source text has no opening line naming the speaker. 'The Buddha said to the monks' is supplied from the address 'bhikkhave', as in the published talks.",
+      "Paṭibhāna is translated as \"a quick mind for speaking\". It can mean ready speech, eloquence or quick inspiration. Is this the best plain wording, and does it read well enough in the verses?",
+      "Yasavā in 3.3 is translated as \"widely honored\". It could also mean \"famous\" or \"having a large following\". Which sense fits best here?"
+    ]
+  }
+}

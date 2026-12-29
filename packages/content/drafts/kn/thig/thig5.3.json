@@ -1,0 +1,104 @@
+{
+  "uid": "thig5.3",
+  "status": "AI draft, not reviewed",
+  "title": "Sīhā and the Rope",
+  "subtitle": "After seven years of misery, a nun named Sīhā takes a rope into the forest to end her life, and her mind is freed. Told in plain modern English.",
+  "pali_name": "Sīhātherīgāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "desire",
+    "suffering",
+    "freedom",
+    "women"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:04:56.692Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1046,
+    "output_tokens": 2860
+  },
+  "passages": [
+    {
+      "from": "thig5.3:1.1",
+      "to": "thig5.3:1.4",
+      "en": "> \"Because I didn't use my mind wisely,  \n> desire for pleasure tormented me.  \n> I was restless in those days,  \n> with no control over my mind.",
+      "pali": "“Ayoniso manasikārā, kāmarāgena aṭṭitā; Ahosiṁ uddhatā pubbe, citte avasavattinī.",
+      "sujato": "Due to irrational application of mind, I was racked by desire for pleasures of the senses. I was restless in the past, lacking control over my mind."
+    },
+    {
+      "from": "thig5.3:2.1",
+      "to": "thig5.3:2.4",
+      "en": "> \"Harmful states of mind overwhelmed me.  \n> I went after whatever looked beautiful.  \n> I found no peace of mind,  \n> ruled by a mind full of lust.",
+      "pali": "Pariyuṭṭhitā klesehi, subhasaññānuvattinī; Samaṁ cittassa na labhiṁ, rāgacittavasānugā.",
+      "sujato": "Overcome by corruptions, pursuing perceptions of the beautiful, I gained no peace of mind. Under the sway of lustful thoughts,"
+    },
+    {
+      "from": "thig5.3:3.1",
+      "to": "thig5.3:3.4",
+      "en": "> \"Thin and pale, my color gone,  \n> I wandered for seven years.  \n> By day or by night, I found no happiness.  \n> I suffered terribly.",
+      "pali": "Kisā paṇḍu vivaṇṇā ca, satta vassāni cārihaṁ; Nāhaṁ divā vā rattiṁ vā, sukhaṁ vindiṁ sudukkhitā.",
+      "sujato": "thin, pale, and wan, for seven years I wandered, full of pain, finding no happiness by day or night."
+    },
+    {
+      "from": "thig5.3:4.1",
+      "to": "thig5.3:4.4",
+      "en": "> \"So I took a rope  \n> and went deep into the forest.  \n> 'Better to hang myself here  \n> than go back to a lower life.'",
+      "pali": "Tato rajjuṁ gahetvāna, pāvisiṁ vanamantaraṁ; Varaṁ me idha ubbandhaṁ, yañca hīnaṁ punācare.",
+      "sujato": "Taking a rope I entered deep into the forest, thinking: “It’s better that I hang myself than I return to a lesser life.”"
+    },
+    {
+      "from": "thig5.3:5.1",
+      "to": "thig5.3:5.4",
+      "en": "> \"I knotted a strong noose  \n> and fastened it to a tree branch.  \n> I put the noose around my neck,  \n> and then my mind was freed.\"",
+      "pali": "Daḷhapāsaṁ karitvāna, rukkhasākhāya bandhiya; Pakkhipiṁ pāsaṁ gīvāyaṁ, atha cittaṁ vimucci me”ti.",
+      "sujato": "I made a strong noose and tied it to the branch of a tree. Casting it round my neck, my mind was freed."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig5.3:6.1",
+      "pali": "… Sīhā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig5.3:1.1",
+        "problem": "The Pāli gives unwise attention as the cause of her torment, but the draft joins the two with a plain \"and\", which loses the cause.",
+        "pali": "Ayoniso manasikārā, kāmarāgena aṭṭitā (manasikārā is ablative: \"because of\")",
+        "before": "> \"I didn't use my mind wisely,  \n> and desire for pleasure tormented me.  \n> I was restless in those days,  \n> with no control over my mind."
+      },
+      {
+        "from": "thig5.3:3.1",
+        "problem": "\"Sickly\" brings in illness, while the Pāli word says only that she had lost her color.",
+        "pali": "Kisā paṇḍu vivaṇṇā ca",
+        "before": "> \"Thin, pale, and sickly,  \n> I wandered for seven years.  \n> By day or by night, I found no happiness.  \n> I suffered terribly."
+      },
+      {
+        "from": "thig5.3:5.1",
+        "problem": "The first two lines repeat Sujato's English word for word.",
+        "pali": "Daḷhapāsaṁ karitvāna, rukkhasākhāya bandhiya",
+        "before": "> \"I made a strong noose  \n> and tied it to the branch of a tree.  \n> I put the noose around my neck,  \n> and then my mind was freed.\""
+      }
+    ],
+    "open_questions": [
+      "4.4 'hīnaṁ punācare': literally 'go back to what is low'. This is the usual idiom for giving up monastic life and returning to lay life. I kept the literal 'a lower life'. An italic note could spell out that it means leaving the nuns, if readers may miss it.",
+      "2.4 'rāgacittavasānugā': I read it with 2.3, as the Pāli verse division has it. Sujato joins it to the next verse. The meaning is barely affected.",
+      "2.1 'klesehi' is translated 'harmful states of mind', since there is no house word for kilesa. Please confirm or choose a standard wording.",
+      "3.1 'vivaṇṇā' literally means having lost one's colour. Next to 'paṇḍu' (pale), I used 'sickly' to keep three distinct words.",
+      "5.4 The Pāli does not say how or why her mind was freed at that moment, or what happened next, so the translation does not either. 'Freed' here is normally understood as full awakening.",
+      "The poem describes a suicide attempt and names the method. Nothing has been softened or added, but the editors may want to consider a content note or a link to support outside the translation itself.",
+      "4.4 hīnaṁ punācare: \"a lower life\" most likely means leaving the nuns and going back to life at home. Should the text or a short italic note say so, since a new reader may not guess it?",
+      "3.2 cārihaṁ: this can mean that she literally wandered, or that she lived and practiced as a nun in this state for seven years. The draft's \"wandered\" is kept; is that the better reading?"
+    ]
+  }
+}

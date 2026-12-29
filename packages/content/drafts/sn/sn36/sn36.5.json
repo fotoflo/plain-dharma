@@ -1,0 +1,105 @@
+{
+  "uid": "sn36.5",
+  "status": "AI draft, not reviewed",
+  "title": "How to See Your Feelings",
+  "subtitle": "Three kinds of feeling, and the right way to look at each one. Told in plain modern English.",
+  "pali_name": "Daṭṭhabbasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "impermanence",
+    "pain",
+    "craving",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:50:24.761Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1136,
+    "output_tokens": 3175
+  },
+  "passages": [
+    {
+      "from": "sn36.5:1.1",
+      "to": "sn36.5:1.3",
+      "en": "\"Monks, there are three kinds of feeling. Which three?\n\n1. Pleasant feelings\n2. Painful feelings\n3. Feelings that are neither painful nor pleasant",
+      "pali": "“Tisso imā, bhikkhave, vedanā. Katamā tisso? Sukhā vedanā, dukkhā vedanā, adukkhamasukhā vedanā.",
+      "sujato": "“Mendicants, there are these three feelings. What three? Pleasant, painful, and neutral feeling."
+    },
+    {
+      "from": "sn36.5:1.4",
+      "to": "sn36.5:1.4",
+      "en": "\"See a pleasant feeling as suffering. See a painful feeling as an arrow. See a feeling that's neither as something that doesn't last.",
+      "pali": "Sukhā, bhikkhave, vedanā dukkhato daṭṭhabbā, dukkhā vedanā sallato daṭṭhabbā, adukkhamasukhā vedanā aniccato daṭṭhabbā.",
+      "sujato": "Pleasant feeling should be seen as suffering. Painful feeling should be seen as a dart. Neutral feeling should be seen as impermanent."
+    },
+    {
+      "from": "sn36.5:1.5",
+      "to": "sn36.5:1.6",
+      "en": "\"When a monk has seen pleasant feelings as suffering, painful feelings as an arrow, and feelings that are neither as something that doesn't last, this is what he's called: 'a monk who sees clearly. He has cut off craving and thrown off his chains. By fully seeing through pride, he has put an end to suffering.'",
+      "pali": "Yato kho, bhikkhave, bhikkhuno sukhā vedanā dukkhato diṭṭhā hoti, dukkhā vedanā sallato diṭṭhā hoti, adukkhamasukhā vedanā aniccato diṭṭhā hoti— ayaṁ vuccati, bhikkhave, ‘bhikkhu sammaddaso acchecchi taṇhaṁ, vivattayi saṁyojanaṁ, sammā mānābhisamayā antamakāsi dukkhassā’ti.",
+      "sujato": "When a mendicant has seen these three feelings in this way, they’re called a mendicant who sees rightly, has cut off craving, cast off the fetters, and by rightly comprehending conceit has made an end of suffering."
+    },
+    {
+      "from": "sn36.5:2.1",
+      "to": "sn36.5:2.4",
+      "en": "> \"He has seen pleasure as suffering,  \n> and he has seen pain as an arrow.  \n> The peaceful feeling that's neither one,  \n> he has seen as something that doesn't last.",
+      "pali": "Yo sukhaṁ dukkhato adda, dukkhamaddakkhi sallato; Adukkhamasukhaṁ santaṁ, addakkhi naṁ aniccato.",
+      "sujato": "A mendicant who sees pleasure as pain, and suffering as a dart, and that peaceful, neutral feeling as impermanent"
+    },
+    {
+      "from": "sn36.5:3.1",
+      "to": "sn36.5:3.6",
+      "en": "> \"That monk sees clearly.  \n> He fully understands feelings.  \n> And because he fully understands them,  \n> he's free of all that stains the mind, in this very life.  \n> He stands firm in the teaching. He has the highest knowledge.  \n> When his body breaks up, no label can describe him.\"",
+      "pali": "Sa ve sammaddaso bhikkhu, parijānāti vedanā; So vedanā pariññāya, diṭṭhe dhamme anāsavo; Kāyassa bhedā dhammaṭṭho, saṅkhyaṁ nopeti vedagū”ti.",
+      "sujato": "sees rightly; they completely understand feelings. Completely understanding feelings, they’re without defilements in this very life. That knowledge master is firm in principle; when their body breaks up, they can’t be reckoned.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn36.5:3.7",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn36.5:1.4",
+        "problem": "\"Stuck in you\" is an explanation the Pāli does not give; it only says to see painful feeling as an arrow, and the draft drops the extra words when the same phrase returns in 1.5.",
+        "pali": "dukkhā vedanā sallato daṭṭhabbā",
+        "before": "\"See a pleasant feeling as suffering. See a painful feeling as an arrow stuck in you. See a feeling that's neither as something that doesn't last."
+      },
+      {
+        "from": "sn36.5:1.5",
+        "problem": "\"Sees rightly\" is Sujato's wording and stiff beside the house phrase \"sees clearly\", and the draft loses the link that it is by fully seeing through pride that the monk ends suffering.",
+        "pali": "sammaddaso ... sammā mānābhisamayā antamakāsi dukkhassa",
+        "before": "\"When a monk has seen pleasant feelings as suffering, painful feelings as an arrow, and feelings that are neither as something that doesn't last, this is what he's called: 'a monk who sees rightly. He has cut off craving and thrown off his chains. He has fully seen through pride, and he has put an end to suffering.'"
+      },
+      {
+        "from": "sn36.5:3.1",
+        "problem": "\"Sees rightly\" repeats Sujato's wording, and it should match the plain house phrase used for the same word in 1.6.",
+        "pali": "Sa ve sammaddaso bhikkhu",
+        "before": "> \"That monk sees rightly.  \n> He fully understands feelings.  \n> And because he fully understands them,  \n> he's free of all that stains the mind, in this very life.  \n> He stands firm in the teaching. He has the highest knowledge.  \n> When his body breaks up, no label can describe him.\""
+      }
+    ],
+    "open_questions": [
+      "1.4 sallato: salla can be an arrow, a dart, or a spike lodged in the body. I used 'an arrow stuck in you'; 'stuck in you' spells out what the word implies.",
+      "1.6 sammā mānābhisamayā: I read this as fully seeing through pride (māna), in line with 'you've seen through pride' in the MN 20 talk. Māna is broader than everyday pride: it includes any measuring of 'me' against others, and the sense 'I am'.",
+      "3.4 anāsavo: there is no house word for āsava. I used 'free of all that stains the mind'; the literal image is of something that flows in or out, or festers.",
+      "3.5 dhammaṭṭho: this could mean standing firm in the teaching, in what is right, or in the truth of things. I chose 'the teaching'. The line's syntax also allows 'when his body breaks up' to go with it, but I took that phrase with the final line, as Sujato does.",
+      "3.6 saṅkhyaṁ nopeti: literally 'does not come to reckoning', meaning he can't be counted, classed, or defined as anything after death. I used 'no label can describe him'. Vedagū, originally a master of the Vedas, is rendered as 'has the highest knowledge'.",
+      "3.6 saṅkhyaṁ nopeti: \"no label can describe him\" takes saṅkhya as a term or definition. It can also mean counting or reckoning (\"he can't be counted as anything\"). Is \"label\" the best plain choice?",
+      "3.5 dhammaṭṭho: the draft takes dhamma as the teaching (\"stands firm in the teaching\"). It could also mean firm in what is right or in principle. Which is better here?",
+      "1.6 mānābhisamayā: this is read as fully seeing through pride. Māna here also covers the basic sense \"I am\", so should a note say so, or is \"pride\" enough?"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "uid": "an7.81",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Qualities of a Monk Who Shines in the Rules",
+  "subtitle": "The Buddha lists what makes an expert in the monks' rules shine. Told in plain modern English.",
+  "pali_name": "Tatiyavinayadharasobhanasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "wisdom",
+    "meditation",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:56:56.714Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0871,
+    "output_tokens": 2295
+  },
+  "passages": [
+    {
+      "from": "an7.81:1.1",
+      "to": "an7.81:1.2",
+      "en": "The Buddha said to the monks:\n\n\"An expert in the monks' rules shines when he has seven qualities. Which seven?",
+      "pali": "“Sattahi, bhikkhave, dhammehi samannāgato vinayadharo sobhati. Katamehi sattahi?",
+      "sujato": "“Mendicants, a mendicant with seven qualities shines as an expert in the monastic law. What seven?"
+    },
+    {
+      "from": "an7.81:1.3",
+      "to": "an7.81:1.9",
+      "en": "1. \"He knows what breaks a rule.\n2. \"He knows what doesn't break a rule.\n3. \"He knows when breaking a rule is a minor matter.\n4. \"He knows when breaking a rule is a serious matter.\n5. \"He stands firm in the rules, and nothing can shake him.\n6. \"He can enter the four stages of deep stillness whenever he wants, easily and without strain. They belong to the higher mind, and they are a happy way to live in this very life.\n7. \"He has put an end to the mind's deep flaws. So in this very life his mind is free, and he is free through wisdom, with none of those flaws left. He has seen this for himself and experienced it, and he lives in it.",
+      "pali": "Āpattiṁ jānāti, anāpattiṁ jānāti, lahukaṁ āpattiṁ jānāti, garukaṁ āpattiṁ jānāti, vinaye kho pana ṭhito hoti asaṁhīro, catunnaṁ jhānānaṁ …pe… akasiralābhī, āsavānaṁ khayā …pe… sacchikatvā upasampajja viharati.",
+      "sujato": "They know what is an offense. They know what is not an offense. They know what is a light offense. They know what is a serious offense. They’re firm and unfaltering in the training. They get the four absorptions—blissful meditations in the present life that belong to the higher mind—when they want, without trouble or difficulty. They realize the undefiled freedom of heart and freedom by wisdom, and live having realized it with their own insight in this very life due to the ending of defilements."
+    },
+    {
+      "from": "an7.81:1.10",
+      "to": "an7.81:1.10",
+      "en": "\"An expert in the monks' rules shines when he has these seven qualities.\"",
+      "pali": "Imehi kho, bhikkhave, sattahi dhammehi samannāgato vinayadharo sobhatī”ti.",
+      "sujato": "A mendicant with these seven qualities shines as an expert in the monastic law.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.81:1.11",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an7.81:1.3",
+        "problem": "Items 3, 4 and 6 follow Sujato's wording almost word for word (\"what is a light offense\", \"what is a serious offense\", \"trouble or difficulty\") and read stiffly, and item 7 adds an explanation of the flaws (\"that keep the mind from being free\") that the Pāli does not give.",
+        "pali": "lahukaṁ āpattiṁ jānāti, garukaṁ āpattiṁ jānāti … akasiralābhī, āsavānaṁ khayā …pe… sacchikatvā upasampajja viharati",
+        "before": "1. \"He knows what breaks a rule.\n2. \"He knows what doesn't break a rule.\n3. \"He knows what is a light offense.\n4. \"He knows what is a serious offense.\n5. \"He stands firm in the rules, and nothing can shake him.\n6. \"He can enter the four stages of deep stillness whenever he wants, with no trouble or difficulty. They belong to the higher mind, and they are a happy way to live in this very life.\n7. \"He has ended the deep flaws that keep the mind from being free. So in this very life his mind is free, and he is free through wisdom, with none of those flaws left. He has seen this for himself and experienced it, and he lives in it."
+      }
+    ],
+    "open_questions": [
+      "Segments 1.8 and 1.9 are abbreviated in the Pāli (…pe…). I filled them in from the standard full formulas for the four jhānas and the ending of the āsavas. Please check them against the full wording earlier in this chapter.",
+      "Āsava (Sujato: 'defilements') has no house word. I used 'the deep flaws that keep the mind from being free', which is partly a gloss. Is there a preferred term?",
+      "Vinaye ṭhito: I took vinaya as the monks' rules, in line with vinayadhara. Sujato has 'the training', which is broader.",
+      "The source gives no speaker or setting. I added 'The Buddha said to the monks:' as in the published talks, based on the address 'bhikkhave'. The second 'bhikkhave', in 1.10, is left out.",
+      "In 1.7, does vinaye mean the monks' rules specifically (as in vinayadharo) or the training more broadly, as Sujato takes it? The draft's \"the rules\" is kept.",
+      "In 1.9, is \"the mind's deep flaws\" the best plain wording for āsava, and does it match the wording used in the other talks?"
+    ]
+  }
+}

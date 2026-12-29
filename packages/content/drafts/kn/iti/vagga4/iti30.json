@@ -1,0 +1,116 @@
+{
+  "uid": "iti30",
+  "status": "AI draft, not reviewed",
+  "title": "Two Things That Burn You Up",
+  "subtitle": "A short talk on the pain of looking back at the good you didn't do and the bad you did. Told in plain modern English.",
+  "pali_name": "Tapanīyasutta",
+  "category": "Life and death",
+  "tags": [
+    "karma",
+    "heaven and hell",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:24:29.604Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1179,
+    "output_tokens": 3469
+  },
+  "passages": [
+    {
+      "from": "iti30:1.1",
+      "to": "iti30:1.1",
+      "en": "I heard that this was said by the Buddha, the fully awakened one:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti30:2.1",
+      "to": "iti30:2.2",
+      "en": "\"Monks, two things burn you up with regret. Which two?",
+      "pali": "“Dveme, bhikkhave, dhammā tapanīyā. Katame dve?",
+      "sujato": "“These two things, mendicants, are mortifying. What two?"
+    },
+    {
+      "from": "iti30:2.3",
+      "to": "iti30:2.3",
+      "en": "\"Take someone who hasn't done what's good, hasn't done what's helpful, and hasn't given any shelter to the frightened. They've done bad things, cruel things, and wrong things.",
+      "pali": "Idha, bhikkhave, ekacco akatakalyāṇo hoti, akatakusalo, akatabhīruttāṇo, katapāpo, kataluddo, katakibbiso.",
+      "sujato": "It’s when someone hasn’t done good and skillful things that keep them safe, but has done bad things, violence and sin."
+    },
+    {
+      "from": "iti30:2.4",
+      "to": "iti30:2.4",
+      "en": "\"They think, 'I haven't done good,' and they burn with regret. They think, 'I've done bad things,' and they burn with regret.",
+      "pali": "So ‘akataṁ me kalyāṇan’tipi tappati, ‘kataṁ me pāpan’tipi tappati.",
+      "sujato": "Thinking, ‘I haven’t done good things’, they’re mortified. Thinking, ‘I have done bad things’, they’re mortified."
+    },
+    {
+      "from": "iti30:2.5",
+      "to": "iti30:2.5",
+      "en": "\"Those are the two things that burn you up with regret.\"",
+      "pali": "Ime kho, bhikkhave, dve dhammā tapanīyā”ti.",
+      "sujato": "These are the two things that are mortifying.”"
+    },
+    {
+      "from": "iti30:2.6",
+      "to": "iti30:2.7",
+      "en": "That's what the Buddha said. And about this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti30:3.1",
+      "to": "iti30:4.4",
+      "en": "> \"Someone has done wrong with the body,  \n> done wrong in what they say,  \n> done wrong in what they think,  \n> and done anything else that's tainted.  \n>\n> They haven't done good deeds,  \n> and they've done a lot of bad.  \n> When the body falls apart, that fool  \n> is reborn in hell.\"",
+      "pali": "“Kāyaduccaritaṁ katvā, vacīduccaritāni ca; Manoduccaritaṁ katvā, yañcaññaṁ dosasañhitaṁ. Akatvā kusalaṁ kammaṁ, katvānākusalaṁ bahuṁ; Kāyassa bhedā duppañño, nirayaṁ sopapajjatī”ti.",
+      "sujato": "“Having done bad things by way of body, speech, and mind, and whatever else is corrupt; not having done good deeds, and having done many bad, when their body breaks up, that witless person is reborn in hell.”"
+    },
+    {
+      "from": "iti30:5.1",
+      "to": "iti30:5.1",
+      "en": "This too was said by the Buddha. That's what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti30:5.2",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti30:2.3",
+        "problem": "\"Kind\" is too narrow for kalyāṇa, and it hides the link to the next line, where the same word is translated \"good\" in the person's regret.",
+        "pali": "akatakalyāṇo hoti, akatakusalo ... ‘akataṁ me kalyāṇan’tipi tappati",
+        "before": "\"Take someone who hasn't done what's kind, hasn't done what's good, and hasn't given any shelter to the frightened. They've done bad things, cruel things, and wrong things."
+      },
+      {
+        "from": "iti30:3.1",
+        "problem": "\"Whatever else is corrupt\" and the closing lines \"When their body breaks up, that ... person is reborn in hell\" follow Sujato's wording almost word for word, and the present tense loses the Pāli's \"having done\".",
+        "pali": "Kāyaduccaritaṁ katvā ... yañcaññaṁ dosasañhitaṁ ... Kāyassa bhedā duppañño, nirayaṁ sopapajjati",
+        "before": "> \"Someone does wrong with the body,  \n> does wrong in what they say,  \n> does wrong in what they think,  \n> and does whatever else is corrupt.  \n>\n> They haven't done good deeds,  \n> and they've done a lot of bad.  \n> When their body breaks up, that foolish person  \n> is reborn in hell.\""
+      }
+    ],
+    "open_questions": [
+      "2.3 akatabhīruttāṇo: the compound is literally 'has not made a shelter/protection for the fearful'. I read it as failing to protect frightened people, which follows the usual commentarial sense. Sujato takes it as not having done the good things that keep oneself safe.",
+      "2.1 tapanīyā / 2.4 tappati: literally 'causing burning' and 'is burned, tormented'. 'With regret' is added to make the sense of the metaphor clear, since the Pāli gives the person's remorseful thoughts. Is that acceptable, or should it be only 'burn'?",
+      "1.1 arahatā: rendered 'the fully awakened one', following the use of 'fully awakened' for arahant in the published talks. Please confirm this for the standard Itivuttaka opening.",
+      "3.4 dosasañhitaṁ: dosa can mean 'fault, corruption' or 'hatred'. I chose 'corrupt', as Sujato does, because the line sums up all other wrongdoing.",
+      "2.3 akatabhīruttāṇo: does it mean not giving shelter to others who are frightened (the draft's reading, kept here), or not making a shelter for oneself against fear, by doing good (the way Sujato takes it)? The compound allows both.",
+      "3.4 dosasañhitaṁ: is dosa here \"fault, corruption\" (the reading used) or \"hatred\"? The Pāli word can mean either."
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "uid": "sn51.8",
+  "status": "AI draft, not reviewed",
+  "title": "Why He Is Called the Buddha",
+  "subtitle": "The four foundations of psychic power, and what the Buddha became by developing them. Told in plain modern English.",
+  "pali_name": "Buddhasutta",
+  "category": "Meditation",
+  "tags": [
+    "focus",
+    "effort",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:07:03.551Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0791,
+    "output_tokens": 1968
+  },
+  "passages": [
+    {
+      "from": "sn51.8:1.1",
+      "to": "sn51.8:1.2",
+      "en": "\"Monks, there are four foundations of psychic power. Which four?",
+      "pali": "“Cattārome, bhikkhave, iddhipādā. Katame cattāro?",
+      "sujato": "“Mendicants, there are these four bases of psychic power. What four?"
+    },
+    {
+      "from": "sn51.8:1.3",
+      "to": "sn51.8:1.6",
+      "en": "1. \"A monk develops the foundation of psychic power that has deep focus built on **desire to practice**, together with determined effort.\n2. \"He develops the one that has deep focus built on **energy**, together with determined effort.\n3. \"He develops the one that has deep focus built on **mind**, together with determined effort.\n4. \"He develops the one that has deep focus built on **investigation**, together with determined effort.",
+      "pali": "Idha, bhikkhave, bhikkhu chandasamādhippadhānasaṅkhārasamannāgataṁ iddhipādaṁ bhāveti, vīriyasamādhi …pe… cittasamādhi …pe… vīmaṁsāsamādhippadhānasaṅkhārasamannāgataṁ iddhipādaṁ bhāveti.",
+      "sujato": "It’s when a mendicant develops the basis of psychic power that has immersion due to enthusiasm … energy … mental development … inquiry, and active effort."
+    },
+    {
+      "from": "sn51.8:1.7",
+      "to": "sn51.8:1.8",
+      "en": "\"Those are the four foundations of psychic power. It's because the Tathāgata has developed these four, and practiced them again and again, that he is called 'perfected, rightly and fully awakened.'\"\n\n*(\"The Tathāgata\" is the Buddha's name for himself and for every Buddha: someone who finds the way when no one else knows it, and teaches it.)*",
+      "pali": "Ime kho, bhikkhave, cattāro iddhipādā. Imesaṁ kho, bhikkhave, catunnaṁ iddhipādānaṁ bhāvitattā bahulīkatattā tathāgato ‘arahaṁ sammāsambuddho’ti vuccatī”ti.",
+      "sujato": "These are the four bases of psychic power. It is because he has developed and cultivated these four bases of psychic power that the Realized One is called ‘the perfected one, the fully awakened Buddha’.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn51.8:1.9",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn51.8:1.7",
+        "problem": "The closing title, 'the perfected one, the fully awakened Buddha,' is Sujato's wording copied word for word, and it leaves out the 'rightly' in sammā.",
+        "pali": "tathāgato ‘arahaṁ sammāsambuddho’ti vuccati",
+        "before": "\"Those are the four foundations of psychic power. It's because he has developed these four, and practiced them again and again, that the Tathāgata is called 'the perfected one, the fully awakened Buddha.'\"\n\n*(\"The Tathāgata\" is the Buddha's name for himself and for every Buddha: someone who finds the way when no one else knows it, and teaches it.)*"
+      }
+    ],
+    "open_questions": [
+      "Chanda is given as \"desire to practice\". The Pāli says only \"desire\" or \"enthusiasm\"; \"to practice\" was added so it isn't confused with craving (taṇhā). Is that addition acceptable?",
+      "Citta is given literally as \"mind\". Sujato has \"mental development\", and others take it as intentness or a mind set on the goal. The text doesn't explain it here.",
+      "Padhānasaṅkhāra is given as \"determined effort\". The compound is read variously as \"active effort\", \"volitional formations of striving\" and \"forces of exertion\".",
+      "The Pāli names no speaker or setting. The talk therefore opens directly with the speech, and no \"The Buddha said\" was added.",
+      "Chanda (1.3) is given as 'desire to practice.' The Pāli has only 'chanda' (desire, eagerness, enthusiasm), so 'to practice' is an interpretation that keeps it apart from craving. Is that acceptable, or would 'eagerness' be better?",
+      "Citta (1.5) is given as plain 'mind,' while Sujato has 'mental development.' The word itself just means 'mind,' but its exact sense as a basis for deep focus is debated. Should it stay as 'mind'?",
+      "Padhānasaṅkhāra (1.3, 1.6) is given as 'determined effort.' The compound can also be read as 'the forces, or impulses, of striving.' Is the simpler reading the one to keep?"
+    ]
+  }
+}

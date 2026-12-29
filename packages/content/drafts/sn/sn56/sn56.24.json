@@ -1,0 +1,74 @@
+{
+  "uid": "sn56.24",
+  "status": "AI draft, not reviewed",
+  "title": "What Every Buddha Wakes Up To",
+  "subtitle": "The Buddha says that all Buddhas, past, future, and present, wake up to the same four truths. Told in plain modern English.",
+  "pali_name": "Arahantasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "wisdom",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:38:18.021Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0986,
+    "output_tokens": 2526
+  },
+  "passages": [
+    {
+      "from": "sn56.24:1.1",
+      "to": "sn56.24:1.4",
+      "en": "The Buddha was staying near Sāvatthī, and he said to the monks:\n\n\"Monks, whatever Buddhas there were in the past, worthy and fully awakened, who woke up to things as they really are, all of them woke up to the four noble truths, just as they really are.\n\n\"Whatever Buddhas there will be in the future, worthy and fully awakened, who will wake up to things as they really are, all of them will wake up to the four noble truths, just as they really are.\n\n\"And whatever Buddhas there are now, worthy and fully awakened, who wake up to things as they really are, all of them wake up to the four noble truths, just as they really are.",
+      "pali": "Sāvatthinidānaṁ. “Ye hi keci, bhikkhave, atītamaddhānaṁ arahanto sammāsambuddhā yathābhūtaṁ abhisambujjhiṁsu, sabbe te cattāri ariyasaccāni yathābhūtaṁ abhisambujjhiṁsu. Ye hi keci, bhikkhave, anāgatamaddhānaṁ arahanto sammāsambuddhā yathābhūtaṁ abhisambujjhissanti, sabbe te cattāri ariyasaccāni yathābhūtaṁ abhisambujjhissanti. Ye hi keci, bhikkhave, etarahi arahanto sammāsambuddhā yathābhūtaṁ abhisambujjhanti, sabbe te cattāri ariyasaccāni yathābhūtaṁ abhisambujjhanti.",
+      "sujato": "At Sāvatthī. “Mendicants, whatever perfected ones, fully awakened Buddhas truly awaken—in the past, future, or present—all of them truly awaken to the four noble truths."
+    },
+    {
+      "from": "sn56.24:2.1",
+      "to": "sn56.24:2.5",
+      "en": "\"Which four?\n\n1. The noble truth of **suffering**\n2. The noble truth of **where suffering comes from**\n3. The noble truth of **how suffering ends**\n4. The noble truth of **the way that leads to the end of suffering**\n\n\"All the fully awakened Buddhas, past, future, and present, wake up to these four noble truths, just as they really are.",
+      "pali": "Katamāni cattāri? Dukkhaṁ ariyasaccaṁ, dukkhasamudayaṁ ariyasaccaṁ, dukkhanirodhaṁ ariyasaccaṁ, dukkhanirodhagāminī paṭipadā ariyasaccaṁ. Ye hi, keci, bhikkhave, atītamaddhānaṁ arahanto sammāsambuddhā yathābhūtaṁ abhisambujjhiṁsu …pe… abhisambujjhissanti … abhisambujjhanti, sabbe te imāni cattāri ariyasaccāni yathābhūtaṁ abhisambujjhanti.",
+      "sujato": "What four? The noble truths of suffering, the origin of suffering, the cessation of suffering, and the practice that leads to the cessation of suffering. Whatever perfected ones, fully awakened Buddhas truly awaken—in the past, future, or present—all of them truly awaken to the four noble truths."
+    },
+    {
+      "from": "sn56.24:3.1",
+      "to": "sn56.24:3.1",
+      "en": "\"So, monks, make an effort to see: 'This is suffering.' Make an effort to see: 'This is where suffering comes from.' Make an effort to see: 'This is how suffering ends.' And make an effort to see: 'This is the way that leads to the end of suffering.'\"",
+      "pali": "Tasmātiha, bhikkhave, ‘idaṁ dukkhan’ti yogo karaṇīyo …pe… ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti yogo karaṇīyo”ti.",
+      "sujato": "That’s why you should practice meditation …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.24:3.2",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn56.24:1.1",
+        "problem": "The long nested sentences are hard to follow, \"how things really are now are waking up\" wrongly reads as if \"now\" describes the things rather than the Buddhas, and \"perfected ones, fully awakened Buddhas\" is Sujato's phrase.",
+        "pali": "Ye hi keci, bhikkhave, etarahi arahanto sammāsambuddhā yathābhūtaṁ abhisambujjhanti, sabbe te cattāri ariyasaccāni yathābhūtaṁ abhisambujjhanti.",
+        "before": "The Buddha was staying near Sāvatthī, and he said to the monks:\n\n\"Monks, all the perfected ones, the fully awakened Buddhas, who woke up to how things really are in the past woke up to the four noble truths, just as they really are.\n\n\"All the perfected ones, the fully awakened Buddhas, who will wake up to how things really are in the future will wake up to the four noble truths, just as they really are.\n\n\"And all the perfected ones, the fully awakened Buddhas, who are waking up to how things really are now are waking up to the four noble truths, just as they really are."
+      }
+    ],
+    "open_questions": [
+      "3.1 'yogo karaṇīyo': yoga here can mean effort or exertion, or more specifically meditation (Sujato: 'practice meditation'). I chose 'make an effort', the broader sense, and added 'to see' because the Pāli only gives the quoted statement ('this is suffering') as the object of the effort.",
+      "1.1 'Sāvatthinidānaṁ' is only a tag meaning 'set at Sāvatthī'. I expanded it into the usual opening, with the Buddha speaking to the monks. The Pāli here does not name Jeta's Grove, so I left it out.",
+      "1.2-1.4 'arahanto sammāsambuddhā': I took both words as describing the same people, the Buddhas, and not as two groups (arahants and Buddhas). The title, Arahantasutta, mentions only the first word.",
+      "In 3.1, 'idaṁ dukkhan'ti yogo karaṇīyo says only that effort (yoga) should be made regarding \"This is suffering\". The draft supplies \"to see\", which fits the context, while Sujato takes yoga as meditation practice. Is \"make an effort to see\" the best plain reading?",
+      "How should arahanto be put in plain English when it describes Buddhas? The correction uses \"worthy\"; a consistent house wording should be settled."
+    ]
+  }
+}

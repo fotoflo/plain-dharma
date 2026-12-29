@@ -1,0 +1,84 @@
+{
+  "uid": "sn38.14",
+  "status": "AI draft, not reviewed",
+  "title": "Three Kinds of Suffering",
+  "subtitle": "A wanderer named Jambukhādaka asks the monk Sāriputta what suffering is. Told in plain modern English.",
+  "pali_name": "Dukkhapañhāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "eightfold path"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:00:22.226Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0957,
+    "output_tokens": 2443
+  },
+  "passages": [
+    {
+      "from": "sn38.14:1.1",
+      "to": "sn38.14:1.2",
+      "en": "\"Sāriputta, my friend,\" said the wanderer Jambukhādaka, \"people talk about 'suffering, suffering.' What is suffering?\"",
+      "pali": "“‘Dukkhaṁ, dukkhan’ti, āvuso sāriputta, vuccati. Katamaṁ nu kho, āvuso, dukkhan”ti?",
+      "sujato": "“Reverend Sāriputta, they speak of this thing called ‘suffering’. What is suffering?”"
+    },
+    {
+      "from": "sn38.14:1.3",
+      "to": "sn38.14:1.5",
+      "en": "\"There are three kinds of suffering, my friend,\" said Sāriputta.\n\n1. \"The suffering of pain.\n2. \"The suffering of things that depend on causes.\n3. \"The suffering of change.\n\n\"Those are the three kinds of suffering.\"",
+      "pali": "“Tisso imā, āvuso, dukkhatā. Dukkhadukkhatā, saṅkhāradukkhatā, vipariṇāmadukkhatā— imā kho, āvuso, tisso dukkhatā”ti.",
+      "sujato": "“Reverend, there are these three forms of suffering. The suffering inherent in painful feeling; the suffering inherent in conditions; and the suffering inherent in perishing. These are the three forms of suffering.”"
+    },
+    {
+      "from": "sn38.14:1.6",
+      "to": "sn38.14:1.7",
+      "en": "\"But is there a path, my friend, a way to practice, that leads to fully understanding these kinds of suffering?\"\n\n\"There is, my friend.\"",
+      "pali": "“Atthi panāvuso maggo atthi paṭipadā, etāsaṁ dukkhatānaṁ pariññāyā”ti? “Atthi kho, āvuso, maggo atthi paṭipadā, etāsaṁ dukkhatānaṁ pariññāyā”ti.",
+      "sujato": "“But, reverend, is there a path and a practice for completely understanding these forms of suffering?” “There is.” …"
+    },
+    {
+      "from": "sn38.14:1.8",
+      "to": "sn38.14:1.11",
+      "en": "\"Then what is that path? What is the way to practice?\"\n\n\"It's the noble eightfold path, my friend: seeing clearly, living with intention, speaking honestly, acting decently, earning a living that does no harm, making steady effort, staying mindful, and focusing deeply. That's the path, and that's the way to practice, to fully understand these kinds of suffering.\"",
+      "pali": "“Katamo panāvuso, maggo katamā paṭipadā, etāsaṁ dukkhatānaṁ pariññāyā”ti? “Ayameva kho, āvuso, ariyo aṭṭhaṅgiko maggo, etāsaṁ dukkhatānaṁ pariññāya, seyyathidaṁ— sammādiṭṭhi …pe… sammāsamādhi. Ayaṁ kho, āvuso, maggo ayaṁ paṭipadā, etāsaṁ dukkhatānaṁ pariññāyā”ti.",
+      "sujato": ""
+    },
+    {
+      "from": "sn38.14:1.12",
+      "to": "sn38.14:1.12",
+      "en": "\"It's a good path, my friend, and a good way to practice, to fully understand these kinds of suffering.\"",
+      "pali": "“Bhaddako, āvuso, maggo bhaddikā paṭipadā, etāsaṁ dukkhatānaṁ pariññāya.",
+      "sujato": ""
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn38.14:1.13",
+      "pali": "Alañca panāvuso sāriputta, appamādāyā”ti."
+    },
+    {
+      "id": "sn38.14:1.14",
+      "pali": "Cuddasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli of this talk names only Sāriputta. The questioner's name comes from the chapter title (Jambukhādakavagga), and calling him a wanderer comes from the opening of the chapter's first talk, SN 38.1. Both were added so the reader knows who is speaking.",
+      "The supplied text ends at 1.12. Other talks in this chapter close with a further line, 'Alañca panāvuso sāriputta appamādāya' (roughly, 'and that's reason enough to be careful, Sāriputta'). It was not in the segments, so it has not been added. Please check whether a final segment is missing.",
+      "The Pāli does not explain the three terms. Saṅkhāradukkhatā is read here as the suffering of things that depend on causes (conditioned things), and vipariṇāmadukkhatā as the suffering of change. Sujato has 'perishing' for the second; vipariṇāma means change or alteration, often for the worse, so 'change' was preferred.",
+      "The source supplied stops at 1.12 with no closing quotation mark. The parallel talks in this collection end with one more line from the wanderer, 'Alañca panāvuso sāriputta, appamādāyā'ti' (roughly, 'and it's well worth being diligent about'). Please check whether a segment 1.13 is missing; if so, the draft needs that line added at the end.",
+      "saṅkhāradukkhatā (1.4) is translated as 'the suffering of things that depend on causes'. The Pāli gives no explanation of the term, and saṅkhāra could also be read more actively, as the impulses or activities that shape things. The draft's reading is well supported, but a Pāli reader may want to confirm it."
+    ]
+  }
+}

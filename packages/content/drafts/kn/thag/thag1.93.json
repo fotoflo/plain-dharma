@@ -1,0 +1,53 @@
+{
+  "uid": "thag1.93",
+  "status": "AI draft, not reviewed",
+  "title": "Eraka: Wanting Pleasure Is Wanting Suffering",
+  "subtitle": "A very short poem to a monk named Eraka about the pleasures of the senses. Told in plain modern English.",
+  "pali_name": "Erakattheragāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "desire",
+    "suffering",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:12:13.216Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0561,
+    "output_tokens": 1113
+  },
+  "passages": [
+    {
+      "from": "thag1.93:1.1",
+      "to": "thag1.93:1.6",
+      "en": "> \"The pleasures of the senses are suffering, Eraka.  \n> They are not happiness, Eraka.  \n> If you want those pleasures,  \n> you want suffering, Eraka.  \n> If you don't want those pleasures,  \n> you don't want suffering, Eraka.\"",
+      "pali": "“Dukkhā kāmā eraka, Na sukhā kāmā eraka; Yo kāme kāmayati, Dukkhaṁ so kāmayati eraka; Yo kāme na kāmayati, Dukkhaṁ so na kāmayati erakā”ti.",
+      "sujato": "Sensual pleasures are suffering, Eraka! Sensual pleasures aren’t happiness, Eraka! One who enjoys sensual pleasures enjoys suffering, Eraka! One who doesn’t enjoy sensual pleasures doesn’t enjoy suffering, Eraka!"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.93:1.7",
+      "pali": "… Erako thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The verb kāmayati can mean 'wants, desires' or 'enjoys, loves'. Sujato has 'enjoys'. I chose 'want' because the verb is built from the same root as kāma and its basic sense is desiring.",
+      "The Pāli verse doesn't say who is speaking to Eraka. It could be the Buddha addressing him, or Eraka addressing himself. The translation leaves this open, and the subtitle says only that the poem is addressed to him.",
+      "Kāmā can mean the desires themselves or the things desired. I took it as the pleasures of the senses, which fits 'they are not happiness' and agrees with Sujato.",
+      "The verse doesn't say who is speaking. It is collected as Eraka's own verse, but it addresses him by name, so it could be the Buddha speaking to him or Eraka talking to himself. The subtitle says 'to a monk named Eraka', which leaves the speaker open. Is that enough, or should the page say something about it?",
+      "In 1.1 and 1.2, dukkhā and sukhā agree with kāmā and can be read as adjectives ('painful', 'not pleasant') or as 'suffering' and 'not happiness'. The draft's choice matches the noun dukkhaṁ in 1.4 and 1.6. Is that the preferred reading?"
+    ]
+  }
+}

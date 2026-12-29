@@ -1,0 +1,103 @@
+{
+  "uid": "iti86",
+  "status": "AI draft, not reviewed",
+  "title": "Living in Line with the Teaching",
+  "subtitle": "The Buddha explains how a monk who truly follows the teaching speaks, thinks, and lives. Told in plain modern English.",
+  "pali_name": "Dhammānudhammapaṭipannasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "mindfulness",
+    "speech",
+    "peace",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:33:35.271Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1059,
+    "output_tokens": 2923
+  },
+  "passages": [
+    {
+      "from": "iti86:1.1",
+      "to": "iti86:1.1",
+      "en": "I heard that the Buddha, who was fully awakened, said this:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti86:2.1",
+      "to": "iti86:2.2",
+      "en": "\"Say a monk practices in line with the teaching. This is the right way to explain what 'he practices in line with the teaching' means.\n\n\"When he speaks, he speaks only what fits the teaching, never what goes against it.\n\n\"When he thinks, he thinks only thoughts that fit the teaching, never thoughts that go against it.\n\n\"Or he sets aside both speaking and thinking, and stays balanced, mindful, and clearly aware.\"",
+      "pali": "“Dhammānudhammapaṭipannassa bhikkhuno ayamanudhammo hoti veyyākaraṇāya— dhammānudhammapaṭipannoyanti bhāsamāno dhammaññeva bhāsati no adhammaṁ, vitakkayamāno vā dhammavitakkaññeva vitakketi no adhammavitakkaṁ, tadubhayaṁ vā pana abhinivejjetvā upekkhako viharati sato sampajāno”ti.",
+      "sujato": "“Regarding a mendicant practicing in line with the teaching, it is in line with the teaching to declare that this is what it means to practice in line with the teaching. When speaking, they speak on the teaching, not against it. When thinking, they think on the teaching, not against it. And rejecting both, they meditate staying equanimous, mindful and aware.”"
+    },
+    {
+      "from": "iti86:2.3",
+      "to": "iti86:2.4",
+      "en": "That's what the Buddha said. And about this, it is said:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti86:3.1",
+      "to": "iti86:3.4",
+      "en": "> \"The teaching is his joy and his delight.  \n> He thinks it over.  \n> A monk who keeps the teaching in mind  \n> won't lose his hold on what is true and good in it.",
+      "pali": "“Dhammārāmo dhammarato, dhammaṁ anuvicintayaṁ; Dhammaṁ anussaraṁ bhikkhu, saddhammā na parihāyati.",
+      "sujato": "“Delighting in the teaching, enjoying the teaching, contemplating the teaching, a mendicant who recollects the teaching doesn’t fall away from the true teaching."
+    },
+    {
+      "from": "iti86:4.1",
+      "to": "iti86:4.4",
+      "en": "> \"Walking or standing,  \n> sitting or lying down,  \n> he settles his mind within,  \n> and peace is what he reaches.\"",
+      "pali": "Caraṁ vā yadi vā tiṭṭhaṁ, nisinno uda vā sayaṁ; Ajjhattaṁ samayaṁ cittaṁ, santimevādhigacchatī”ti.",
+      "sujato": "Whether walking or standing, sitting or lying down, with mind collected inside, they attain only peace.”"
+    },
+    {
+      "from": "iti86:5.1",
+      "to": "iti86:5.1",
+      "en": "This too was said by the Buddha. That's what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti86:5.2",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti86:1.1",
+        "problem": "The line repeats Sujato's wording almost word for word, and \"the Perfected One\" is a churchy title that a new reader won't understand.",
+        "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ",
+        "before": "This was said by the Buddha, the Perfected One. That's what I heard:"
+      },
+      {
+        "from": "iti86:3.1",
+        "problem": "The last line, \"doesn't fall away from the true teaching\", is Sujato's phrasing word for word.",
+        "pali": "saddhammā na parihāyati",
+        "before": "> \"The teaching is his joy and his delight.  \n> He thinks it over.  \n> A monk who keeps the teaching in mind  \n> doesn't fall away from the true teaching."
+      }
+    ],
+    "open_questions": [
+      "2.1: The syntax of 'ayamanudhammo hoti veyyākaraṇāya' is compressed. I read it as 'this is the fitting way to explain (the description) \"he practices in line with the teaching\"', with the speaking, thinking and balance that follow as the explanation. Sujato's wording is close to this, but his sentence break is different.",
+      "2.2: 'tadubhayaṁ' (both of these) could mean speaking and thinking, or the teaching and what goes against it. I took it as speaking and thinking, the two activities just described, and named them in the translation so the line is clear.",
+      "4.3: 'samayaṁ' is read as a present participle, 'calming' or 'settling' the mind, where Sujato has 'collected'.",
+      "4.4: 'santimeva' can be read as 'only peace' (Sujato) or 'peace itself'. 'Peace is what he reaches' keeps the emphasis without deciding between them.",
+      "iti86:2.2: does tadubhayaṁ abhinivejjetvā mean setting aside both speaking and thinking (the draft's reading, which fits the move to equanimity), or rejecting some other pair, such as what fits the teaching and what goes against it?",
+      "iti86:3.4: saddhammā is the \"true\" or \"good\" teaching. A Pāli reader should confirm the best plain wording for na parihāyati (does not decline or fall away from it)."
+    ]
+  }
+}

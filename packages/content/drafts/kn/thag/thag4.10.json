@@ -1,0 +1,94 @@
+{
+  "uid": "thag4.10",
+  "status": "AI draft, not reviewed",
+  "title": "The Teaching Protects You",
+  "subtitle": "Four verses from the monk Dhammika, on where the teaching leads and what it's like to be free. Told in plain modern English.",
+  "pali_name": "Dhammikattheragāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "karma",
+    "rebirth",
+    "heaven and hell",
+    "freedom",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:17:26.934Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1336,
+    "output_tokens": 4355
+  },
+  "passages": [
+    {
+      "from": "thag4.10:1.1",
+      "to": "thag4.10:1.4",
+      "en": "> \"The teaching truly protects those who live by it.  \n> Practiced well, it brings happiness.  \n> This is the good of practicing it well:  \n> if you live by the teaching, you aren't reborn in a bad place.",
+      "pali": "“Dhammo have rakkhati dhammacāriṁ, Dhammo suciṇṇo sukhamāvahati; Esānisaṁso dhamme suciṇṇe, Na duggatiṁ gacchati dhammacārī.",
+      "sujato": "“Dhamma surely protects <j>one who practices Dhamma. The teaching brings happiness when practiced well. This is the benefit of practicing Dhamma: one doesn’t go to a bad destination."
+    },
+    {
+      "from": "thag4.10:2.1",
+      "to": "thag4.10:2.4",
+      "en": "> \"The teaching and what goes against it  \n> don't lead to the same results.  \n> What goes against the teaching leads to hell.  \n> The teaching takes you to a good rebirth.",
+      "pali": "Na hi dhammo adhammo ca, ubho samavipākino; Adhammo nirayaṁ neti, dhammo pāpeti suggatiṁ.",
+      "sujato": "It’s not the case that Dhamma <j>and what is not Dhamma lead to the same results. What is not Dhamma leads to hell, while Dhamma takes you to a good place."
+    },
+    {
+      "from": "thag4.10:3.1",
+      "to": "thag4.10:3.4",
+      "en": "> \"So be eager for the teachings,  \n> and glad in this way, thanks to the Buddha, who is always steady.  \n> The followers of the great Buddha stand firm in the teaching.  \n> They are wise, and they are led on, heading for the very best refuge.\"",
+      "pali": "Tasmā hi dhammesu kareyya chandaṁ, Iti modamāno sugatena tādinā; Dhamme ṭhitā sugatavarassa sāvakā, Nīyanti dhīrā saraṇavaraggagāmino”.",
+      "sujato": "So you should rouse up enthusiasm for the teachings; such rejoicing is owing to the Holy One, <j>the unaffected. The disciples of the excellent Holy One <j>are firm in the teaching; those attentive ones are led on, <j>headed to the very best of refuges.”"
+    },
+    {
+      "from": "thag4.10:4.1",
+      "to": "thag4.10:4.4",
+      "en": "> \"The root of the boil has been burst.  \n> The net of craving is torn out.  \n> His round of rebirths is over, and he has nothing at all,  \n> like the moon on a clear full-moon night.\"",
+      "pali": "“Vipphoṭito gaṇḍamūlo, Taṇhājālo samūhato; So khīṇasaṁsāro na catthi kiñcanaṁ, Cando yathā dosinā puṇṇamāsiyan”ti.",
+      "sujato": "“The boil has been burst from its root, the net of craving is eradicated. He has ended transmigration, he has nothing, he’s like the full moon on a bright night.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag4.10:4.5",
+      "pali": "… Dhammiko thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag4.10:3.1",
+        "problem": "\"The finest of guides\" adds the idea of a guide, which the Pāli does not have (it only calls the Buddha excellent), and the long broken-up sentence is hard to follow on first reading.",
+        "pali": "Iti modamāno sugatena tādinā; Dhamme ṭhitā sugatavarassa sāvakā, Nīyanti dhīrā saraṇavaraggagāmino",
+        "before": "> \"So be eager for the teachings,  \n> glad like this because of the Buddha, who is always steady.  \n> Standing firm in the teaching, the followers of the Buddha, the finest of guides,  \n> are wise, and they are led on to the very best refuge.\""
+      },
+      {
+        "from": "thag4.10:4.1",
+        "problem": "The Pāli says the root of the boil has been burst, not that the boil burst down to its root, and it compares him to the moon on a clear full-moon night.",
+        "pali": "Vipphoṭito gaṇḍamūlo; Cando yathā dosinā puṇṇamāsiyan",
+        "before": "> \"The boil has burst, right down to its root.  \n> The net of craving is torn out.  \n> His round of rebirths is over, and he has nothing at all,  \n> like the full moon on a clear night.\""
+      }
+    ],
+    "open_questions": [
+      "Speaker: the verses don't name who is speaking. The traditional commentary says the Buddha spoke the first three to Dhammika, and Dhammika spoke the last after awakening. The quotation marks in the source fit this. I kept the two separate quotations but added no speaker names. A short note could be added if wanted.",
+      "1.1-3.3, dhamma: this can mean the Buddha's teaching or right conduct more generally, and adhamma its opposite. I used 'the teaching' and 'what goes against it' throughout to keep the pair clear.",
+      "3.2, 'iti modamāno sugatena tādinā': the grammar is loose. It could mean being glad because of the Buddha, or rejoicing in him or along with him. I read it as 'because of', as Sujato does, and joined it to the person being encouraged in 3.1.",
+      "3.2, tādi: literally 'such', a word for an awakened person whom nothing sways. I used 'always steady'.",
+      "3.3, sugatavara: literally 'the excellent Sugata' (Sugata, 'one who has gone well', is a title of the Buddha). 'The finest of guides' is a loose rendering of that praise, since the Pāli has no separate word for 'guide'.",
+      "4.3, 'na catthi kiñcanaṁ': literally 'he has nothing'. It may mean owning nothing, or having no greed, hatred, or confusion left. I kept the literal sense.",
+      "Who speaks? The source closes the quotation after verse 3 and opens a new one for verse 4, which suggests two speakers or occasions. From memory, the commentary gives the first three verses to the Buddha, teaching Dhammika, and only the last to Dhammika himself. Please check this; if it is right, the subtitle's \"Four verses from the monk Dhammika\" needs changing.",
+      "4.3 \"na catthi kiñcanaṁ\": \"he has nothing at all\" is literal, but kiñcana often means the greed, hatred and confusion that still hold a person, not possessions. Should the wording, or a short italic note, make that clear?",
+      "3.2 \"iti modamāno sugatena tādinā\": is the instrumental \"glad because of the Buddha\" (as here) or \"rejoicing in the Buddha\"? And is \"always steady\" the best plain wording for tādin?",
+      "3.4 \"dhīrā\" can mean \"wise\" or \"steadfast\". \"Wise\" is kept here."
+    ]
+  }
+}

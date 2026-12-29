@@ -1,0 +1,116 @@
+{
+  "uid": "cp7",
+  "status": "AI draft, not reviewed",
+  "title": "Prince Canda Escapes and Gives",
+  "subtitle": "The Buddha remembers a past life as a prince who was nearly sacrificed, and who never stopped giving after that. Told in plain modern English.",
+  "pali_name": "Candakumāracariya",
+  "category": "The Buddha and his students",
+  "tags": [
+    "generosity",
+    "karma",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:26:00.320Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1359,
+    "output_tokens": 4261
+  },
+  "passages": [
+    {
+      "from": "cp7:1.1",
+      "to": "cp7:1.4",
+      "en": "> \"Another time, I was a prince,  \n> King Ekarāja's own son,  \n> in the city of Pupphavatī,  \n> and my name was Canda.",
+      "pali": "“Punāparaṁ yadā homi, ekarājassa atrajo; Nagare pupphavatiyā, kumāro candasavhayo.",
+      "sujato": "“Then again when I was the true-born son of the One King in the city of flowers, Pupphavatī, I was called Prince Canda, the Moon."
+    },
+    {
+      "from": "cp7:2.1",
+      "to": "cp7:2.4",
+      "en": "> \"I was set free from being sacrificed,  \n> and I left the place of sacrifice.  \n> Shaken to the core,  \n> I began to give on a great scale.",
+      "pali": "Tadāhaṁ yajanā mutto, nikkhanto yaññavāṭato; Saṁvegaṁ janayitvāna, mahādānaṁ pavattayiṁ.",
+      "sujato": "Then, released from being sacrificed, I fled the sacrificial enclosure. Giving rise to a sense of urgency, I performed a great offering."
+    },
+    {
+      "from": "cp7:3.1",
+      "to": "cp7:3.4",
+      "en": "> \"I didn't drink, I didn't take a bite,  \n> and I didn't eat a meal,  \n> even for five or six nights,  \n> if I hadn't first given to someone worthy of a gift.",
+      "pali": "Nāhaṁ pivāmi khādāmi, napi bhuñjāmi bhojanaṁ; Dakkhiṇeyye adatvāna, api chappañcarattiyo.",
+      "sujato": "I did not drink, I did not eat, I did not enjoy any food for five or six days without offering to a worthy recipient."
+    },
+    {
+      "from": "cp7:4.1",
+      "to": "cp7:4.4",
+      "en": "> \"Think of a merchant  \n> who has built up a stock of goods.  \n> Wherever the profit is big,  \n> that's where he takes them.",
+      "pali": "Yathāpi vāṇijo nāma, Katvāna bhaṇḍasañcayaṁ; Yattha lābho mahā hoti, Tattha taṁ harati bhaṇḍakaṁ.",
+      "sujato": "Suppose there was a merchant who had made a store of goods. They would take those goods to where they could make a large profit."
+    },
+    {
+      "from": "cp7:5.1",
+      "to": "cp7:5.4",
+      "en": "> \"It's the same with what you have.  \n> What you give to others brings a great reward,  \n> more than what you use yourself.  \n> So give to others. It will come back a hundredfold.",
+      "pali": "Tatheva sakabhuttāpi, pare dinnaṁ mahapphalaṁ; Tasmā parassa dātabbaṁ, satabhāgo bhavissati.",
+      "sujato": "So too, even giving what one has used oneself to others is very fruitful. That is why what is to be given to others multiplies a hundredfold."
+    },
+    {
+      "from": "cp7:6.1",
+      "to": "cp7:6.4",
+      "en": "> \"I knew this was the reason to give,  \n> so I kept giving, one life after another.  \n> I never turned back from giving,  \n> so that I could reach full awakening.\"",
+      "pali": "Etamatthavasaṁ ñatvā, demi dānaṁ bhavābhave; Na paṭikkamāmi dānato, sambodhimanupattiyā”ti.",
+      "sujato": "Knowing the reason for this, I gave gifts in life after life. Aiming for awakening, I never backtracked from giving.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "cp7:7.1",
+      "pali": "Candakumāracariyaṁ sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "cp7:1.1",
+        "problem": "\"Canda, the Moon\" repeats Sujato's wording and adds a gloss, where the Pāli only says the prince was called Canda.",
+        "pali": "kumāro candasavhayo",
+        "before": "> \"Another time, I was a prince,  \n> King Ekarāja's own son,  \n> in the city of Pupphavatī.  \n> My name was Canda, the Moon."
+      },
+      {
+        "from": "cp7:2.1",
+        "problem": "\"By what had happened\" is an added explanation, and \"into action\" is also extra: the Pāli says only that he was deeply stirred, without saying by what.",
+        "pali": "Saṁvegaṁ janayitvāna",
+        "before": "> \"I was set free from being sacrificed,  \n> and I left the place of sacrifice.  \n> Shaken into action by what had happened,  \n> I began to give on a great scale."
+      },
+      {
+        "from": "cp7:3.1",
+        "problem": "\"Snack\" is a wrong, modern sense for khādāmi, which means to chew or eat solid food; he is saying he took nothing at all.",
+        "pali": "Nāhaṁ pivāmi khādāmi, napi bhuñjāmi bhojanaṁ",
+        "before": "> \"I didn't drink, I didn't snack,  \n> and I didn't eat a meal,  \n> even for five or six nights,  \n> if I hadn't first given to someone worthy of a gift."
+      },
+      {
+        "from": "cp7:6.1",
+        "problem": "\"I gave gifts in life after life\" is word for word Sujato's line, so it needs its own wording.",
+        "pali": "demi dānaṁ bhavābhave",
+        "before": "> \"I knew this was the reason to give,  \n> so I gave gifts in life after life.  \n> I never turned back from giving,  \n> so that I could reach full awakening.\""
+      }
+    ],
+    "open_questions": [
+      "1.2 ekarājassa: taken as the king's personal name, Ekarāja, as in the related Jātaka story of Prince Canda. Sujato reads it as a title, 'the One King' (sole ruler).",
+      "2.3 saṁvegaṁ janayitvāna: saṁvega is a shock that moves someone to act. 'Shaken into action by what had happened' links it to the escape, which the verse implies by its order but does not state outright.",
+      "3.3-3.4 adatvāna, api chappañcarattiyo: read as 'without first giving, I would not eat, even for five or six nights'. The Pāli could also be describing one actual stretch of five or six nights.",
+      "5.1 sakabhuttāpi: read as a comparison ('more than what you use yourself'), which fits the merchant taking goods to where the profit is bigger. Sujato takes it as giving away even what one has used oneself.",
+      "5.4 satabhāgo bhavissati: literally 'it will be a hundredfold' or 'a hundred shares'. 'Come back' is supplied to make clear that the return on the gift is meant.",
+      "cp7:1.2 ekarājassa: the draft takes Ekarāja as the king's name, as in the Jātaka story of the same prince; Sujato reads it as a title, \"the One King\". Please confirm the name.",
+      "cp7:5.1 sakabhuttāpi: the draft reads it as a comparison (a gift to others bears more fruit than what you use yourself), which suits the merchant simile; Sujato reads it as giving away what you have already used. Please confirm the comparison.",
+      "cp7:2.3 saṁvegaṁ: the Pāli does not say what stirred him. Is \"shaken to the core\" right, or should the sense of urgency be brought out more?"
+    ]
+  }
+}

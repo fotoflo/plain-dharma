@@ -1,0 +1,81 @@
+{
+  "uid": "an5.222",
+  "status": "AI draft, not reviewed",
+  "title": "Too Much Wandering",
+  "subtitle": "Five problems with always being on the road, and five good things about traveling in moderation. Told in plain modern English.",
+  "pali_name": "Dutiyadīghacārikasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "friendship",
+    "sickness",
+    "simple living"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:39:15.691Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0768,
+    "output_tokens": 1719
+  },
+  "passages": [
+    {
+      "from": "an5.222:1.1",
+      "to": "an5.222:1.2",
+      "en": "\"Monks, there are five problems with spending your life on long wanderings, with no settled plan. Which five?",
+      "pali": "“Pañcime, bhikkhave, ādīnavā dīghacārikaṁ anavatthacārikaṁ anuyuttassa viharato. Katame pañca?",
+      "sujato": "“Mendicants, there are these five drawbacks for someone who likes long and aimless wandering. What five?"
+    },
+    {
+      "from": "an5.222:1.3",
+      "to": "an5.222:1.4",
+      "en": "1. \"You don't reach what you haven't reached yet.\n2. \"You lose what you have reached.\n3. \"You're unsure of yourself in some of what you have reached.\n4. \"You get seriously ill.\n5. \"You have no friends.\n\n\"Those are the five problems with spending your life on long wanderings, with no settled plan.",
+      "pali": "Anadhigataṁ nādhigacchati, adhigatā parihāyati, adhigatenekaccena avisārado hoti, gāḷhaṁ rogātaṅkaṁ phusati, na ca mittavā hoti. Ime kho, bhikkhave, pañca ādīnavā dīghacārikaṁ anavatthacārikaṁ anuyuttassa viharato.",
+      "sujato": "You don’t achieve the unachieved. What you have achieved falls away. You lose confidence in some things you’ve achieved. You contract a severe illness. You don’t have any friends. These are the five drawbacks for someone who likes long and aimless wandering."
+    },
+    {
+      "from": "an5.222:2.1",
+      "to": "an5.222:2.2",
+      "en": "\"And there are five good things about wandering in moderation. Which five?",
+      "pali": "Pañcime, bhikkhave, ānisaṁsā samavatthacāre. Katame pañca?",
+      "sujato": "There are these five benefits of a reasonable amount of wandering. What five?"
+    },
+    {
+      "from": "an5.222:2.3",
+      "to": "an5.222:2.4",
+      "en": "1. \"You reach what you haven't reached yet.\n2. \"You don't lose what you have reached.\n3. \"You're sure of yourself in some of what you have reached.\n4. \"You don't get seriously ill.\n5. \"You have friends.\n\n\"Those are the five good things about wandering in moderation.\"",
+      "pali": "Anadhigataṁ adhigacchati, adhigatā na parihāyati, adhigatenekaccena visārado hoti, na gāḷhaṁ rogātaṅkaṁ phusati, mittavā ca hoti. Ime kho, bhikkhave, pañca ānisaṁsā samavatthacāre”ti.",
+      "sujato": "You achieve the unachieved. What you have achieved doesn’t fall away. You’re confident in some things you’ve achieved. You don’t contract severe illness. You have friends. These are the five benefits of a reasonable amount of wandering.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.222:2.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.222:1.3",
+        "problem": "\"Even\" in item 3 adds an emphasis the Pāli doesn't have, and it breaks the exact match with the opposite item in the second list.",
+        "pali": "adhigatenekaccena avisārado hoti",
+        "before": "1. \"You don't reach what you haven't reached yet.\n2. \"You lose what you have reached.\n3. \"You're unsure of yourself even in some of what you have reached.\n4. \"You get seriously ill.\n5. \"You have no friends.\n\n\"Those are the five problems with spending your life on long wanderings, with no settled plan."
+      }
+    ],
+    "open_questions": [
+      "anavatthacārika: literally wandering that is 'unsettled' or 'without a fixed arrangement'. I took it as 'with no settled plan'; Sujato has 'aimless'. It could also mean wandering without ever staying put.",
+      "samavatthacāra: the opposite term, read here as wandering that is balanced or measured ('in moderation'), close to Sujato's 'reasonable amount'. It could also mean wandering that is properly settled or planned.",
+      "adhigatenekaccena (a)visārado: read as being unsure, or sure, about 'some of' what has been reached. The Pāli keeps ekacca ('some') in the positive list too, so the translation keeps it there. The word 'even' in the negative item is only for readability and can be cut.",
+      "The source segments don't name a speaker or setting. The talk opens directly with the address to the monks, so no 'The Buddha said' line was added.",
+      "anavatthacārikaṁ and samavatthacāre look like a deliberate pair (unsettled against settled or balanced wandering). The draft has \"with no settled plan\" against \"in moderation\", which gives the sense but loses the echo. Should samavatthacāre be read as a moderate amount of wandering, or as steady, well-ordered wandering? If the second, the passage at 2.1, the passage at 2.3 and the subtitle would all need to change."
+    ]
+  }
+}

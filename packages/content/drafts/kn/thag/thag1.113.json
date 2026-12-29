@@ -1,0 +1,52 @@
+{
+  "uid": "thag1.113",
+  "status": "AI draft, not reviewed",
+  "title": "The Rocks That Make Me Happy",
+  "subtitle": "A short poem by a monk named Vanavaccha about the wild, rocky place he loves. Told in plain modern English.",
+  "pali_name": "Vanavacchattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "nature",
+    "happiness",
+    "solitude"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:13:01.879Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0592,
+    "output_tokens": 1395
+  },
+  "passages": [
+    {
+      "from": "thag1.113:1.1",
+      "to": "thag1.113:1.4",
+      "en": "> \"Clear water and wide slabs of stone,  \n> full of monkeys and deer,  \n> covered in water and moss:  \n> these rocky hills make me happy.\"",
+      "pali": "“Acchodikā puthusilā, gonaṅgulamigāyutā; Ambusevālasañchannā, te selā ramayanti man”ti.",
+      "sujato": "The water’s clear and the rocks are broad, monkeys and deer are all around; festooned with dewy moss, these rocky crags delight me!"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.113:1.5",
+      "pali": "… Vanavaccho thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.2 gonaṅgulamigāyutā: gonaṅgula (\"cow-tailed\") is a particular kind of monkey, probably a langur. I read the compound as \"monkeys and deer\" and used plain \"monkeys\". Miga can also mean wild animals in general, so \"monkeys and other wild animals\" is possible.",
+      "1.3 ambusevālasañchannā: ambu (water) and sevāla (moss, algae or water plants) can be read as two things, \"water and moss\", or as one, \"water-moss\" or wet moss. I chose the first; Sujato's \"dewy moss\" follows the second.",
+      "The collection has more than one poem under the name Vanavaccha, and Sujato marks this one \"(2nd)\". The same verse also appears in poems credited to other monks, so the site may want a note to tell them apart.",
+      "In 1.3, 'ambusevālasañchannā' can be read as 'covered in water and moss' (as the draft has it) or as 'covered in wet moss / water-moss'. The draft's reading is defensible, but a Pāli reader should confirm which is better."
+    ]
+  }
+}

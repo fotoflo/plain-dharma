@@ -1,0 +1,76 @@
+{
+  "uid": "an3.136",
+  "status": "AI draft, not reviewed",
+  "title": "Three Things That Are Always True",
+  "subtitle": "Three facts about the world that hold whether or not there's a Buddha to point them out. Told in plain modern English.",
+  "pali_name": "Uppādāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "not-self",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:48:19.932Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0935,
+    "output_tokens": 2077
+  },
+  "passages": [
+    {
+      "from": "an3.136:1.1",
+      "to": "an3.136:1.2",
+      "en": "\"Monks, whether Buddhas appear in the world or not, this fact still stands. It's how things are, and it's a fixed law: everything that's made from causes is impermanent.\"\n\n*(The original says \"Tathāgatas,\" the Buddha's name for himself and for every Buddha: someone who finds the way when no one else knows it, and teaches it.)*",
+      "pali": "“Uppādā vā, bhikkhave, tathāgatānaṁ anuppādā vā tathāgatānaṁ, ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā. Sabbe saṅkhārā aniccā.",
+      "sujato": "“Mendicants, whether Realized Ones arise or not, this law of nature persists, this regularity of natural principles, this surety of natural principles: all conditions are impermanent."
+    },
+    {
+      "from": "an3.136:1.3",
+      "to": "an3.136:1.5",
+      "en": "\"A Buddha wakes up to this and fully understands it. Then he tells people about it and teaches it. He sets it out and establishes it. He opens it up, breaks it down, and makes it plain: 'Everything that's made from causes is impermanent.'",
+      "pali": "Taṁ tathāgato abhisambujjhati abhisameti. Abhisambujjhitvā abhisametvā ācikkhati deseti paññāpeti paṭṭhapeti vivarati vibhajati uttānīkaroti: ‘sabbe saṅkhārā aniccā’ti.",
+      "sujato": "A Realized One awakens to this and comprehends it, then he explains, teaches, asserts, establishes, clarifies, analyzes, and discloses it: ‘All conditions are impermanent.’"
+    },
+    {
+      "from": "an3.136:1.6",
+      "to": "an3.136:1.10",
+      "en": "\"Whether Buddhas appear in the world or not, this fact still stands. It's how things are, and it's a fixed law: everything that's made from causes is suffering. A Buddha wakes up to this and fully understands it. Then he teaches it and makes it plain: 'Everything that's made from causes is suffering.'",
+      "pali": "Uppādā vā, bhikkhave, tathāgatānaṁ anuppādā vā tathāgatānaṁ ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā. Sabbe saṅkhārā dukkhā. Taṁ tathāgato abhisambujjhati abhisameti. Abhisambujjhitvā abhisametvā ācikkhati deseti paññāpeti paṭṭhapeti vivarati vibhajati uttānīkaroti: ‘sabbe saṅkhārā dukkhā’ti.",
+      "sujato": "Whether Realized Ones arise or not, this law of nature persists, this regularity of natural principles, this surety of natural principles: all conditions are suffering. A Realized One awakens to this and comprehends it, then he explains, teaches, asserts, establishes, clarifies, analyzes, and discloses it: ‘All conditions are suffering.’"
+    },
+    {
+      "from": "an3.136:1.11",
+      "to": "an3.136:1.15",
+      "en": "\"Whether Buddhas appear in the world or not, this fact still stands. It's how things are, and it's a fixed law: all things are not self. A Buddha wakes up to this and fully understands it. Then he teaches it and makes it plain: 'All things are not self.'\"",
+      "pali": "Uppādā vā, bhikkhave, tathāgatānaṁ anuppādā vā tathāgatānaṁ ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā. Sabbe dhammā anattā. Taṁ tathāgato abhisambujjhati abhisameti. Abhisambujjhitvā abhisametvā ācikkhati deseti paññāpeti paṭṭhapeti vivarati vibhajati uttānīkaroti: ‘sabbe dhammā anattā’”ti.",
+      "sujato": "Whether Realized Ones arise or not, this law of nature persists, this regularity of natural principles, this surety of natural principles: all things are not-self. A Realized One awakens to this and comprehends it, then he explains, teaches, asserts, establishes, clarifies, analyzes, and discloses it: ‘All things are not-self.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.136:1.16",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "saṅkhārā (1.2, 1.7): here this means all conditioned things, not only the mental 'impulses' of the five khandhas, so the house word 'impulses' was not used. 'Everything that's made from causes' is the plain rendering chosen.",
+      "The third statement changes from saṅkhārā to dhammā (1.12). 'All things' keeps that wider scope, which is traditionally taken to include nirvana. The talk itself doesn't explain the change, so no note was added.",
+      "dhātu, dhammaṭṭhitatā and dhammaniyāmatā (1.1) are near-synonyms whose exact sense is debated. They are rendered as 'this fact still stands', 'how things are' and 'a fixed law'. Some read dhammaṭṭhitatā and dhammaniyāmatā as referring specifically to causal order.",
+      "dukkhā (1.7) is an adjective here: 'suffering' follows the house word, but 'unsatisfactory' or 'painful' is also a possible reading.",
+      "1.2, 1.7: \"everything that's made from causes\" takes saṅkhārā in the passive sense (conditioned things). This is the best-supported reading here, but the word can also mean the impulses or activities that do the making. Is the passive sense right for the site?",
+      "1.12: the Pāli changes from saṅkhārā to dhammā, which tradition takes as wider, including nirvana. The draft keeps the change (\"everything that's made from causes\" / \"all things\") without comment. Should a short italic note point it out?",
+      "1.1: sā dhātu dhammaṭṭhitatā dhammaniyāmatā is rendered \"this fact still stands. It's how things are, and it's a fixed law.\" Dhammaṭṭhitatā could also be read more narrowly as the stability or regularity of phenomena. Is \"how things are\" close enough?"
+    ]
+  }
+}

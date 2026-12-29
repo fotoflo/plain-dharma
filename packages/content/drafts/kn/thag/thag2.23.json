@@ -1,0 +1,60 @@
+{
+  "uid": "thag2.23",
+  "status": "AI draft, not reviewed",
+  "title": "Five Hundred Ages in One Night",
+  "subtitle": "A short poem by the monk Sobhita, about a night when he remembered the distant past. Told in plain modern English.",
+  "pali_name": "Sobhitattheragāthā",
+  "category": "Meditation",
+  "tags": [
+    "mindfulness",
+    "meditation",
+    "rebirth",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:14:25.551Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.067,
+    "output_tokens": 1544
+  },
+  "passages": [
+    {
+      "from": "thag2.23:1.1",
+      "to": "thag2.23:1.4",
+      "en": "> \"A monk, mindful and wise,  \n> with all my strength and energy roused,  \n> I remembered five hundred ages of the world  \n> in a single night.",
+      "pali": "“Satimā paññavā bhikkhu, āraddhabalavīriyo; Pañca kappasatānāhaṁ, ekarattiṁ anussariṁ.",
+      "sujato": "As a monk, mindful and wise, empowered and full of energy, I recollected five hundred eons in a single night."
+    },
+    {
+      "from": "thag2.23:2.1",
+      "to": "thag2.23:2.4",
+      "en": "> \"Developing the four kinds of mindfulness,  \n> the seven, and the eight,  \n> I remembered five hundred ages of the world  \n> in a single night.\"\n\n*(The four are mindfulness of the body, feelings, the mind, and the contents of experience. The seven are the qualities that lead to awakening: mindfulness, investigation, energy, joy, calm, stillness, and balance. The eight are the steps of the Noble Eightfold Path.)*",
+      "pali": "Cattāro satipaṭṭhāne, satta aṭṭha ca bhāvayaṁ; Pañca kappasatānāhaṁ, ekarattiṁ anussarin”ti.",
+      "sujato": "Developing the four mindfulness meditations, the seven factors of awakening, <j>and the eightfold path, I recollected five hundred eons in a single night."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.23:2.5",
+      "pali": "… Sobhito thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli in 2.2 says only \"the seven and the eight\" (satta aṭṭha ca). I kept the bare numbers in the verse and explained them in a note as the seven factors of awakening and the eightfold path, which is the standard reading and also Sujato's.",
+      "\"Kappa\" (eon) is given as \"ages of the world\". The verse doesn't say outright that he was remembering past lives, though that is the natural meaning of anussariṁ here, so the translation leaves it unstated.",
+      "The Pāli verse does not name its speaker. Sobhita's name comes from the title line, so it appears only in the subtitle.",
+      "The Pāli of 2.2 says only \"satta aṭṭha ca\" (\"the seven and the eight\"). The draft keeps this bare in the verse and identifies them in the note as the seven factors of awakening and the eightfold path. This is the standard reading, but the verse itself does not say so. Should the note say that it is an interpretation?"
+    ]
+  }
+}

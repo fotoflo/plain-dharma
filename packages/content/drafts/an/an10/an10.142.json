@@ -1,0 +1,81 @@
+{
+  "uid": "an10.142",
+  "status": "AI draft, not reviewed",
+  "title": "What Builds Up and What Wears Down",
+  "subtitle": "Ten wrong things that keep building up, and ten right things that take it apart. Told in plain modern English.",
+  "pali_name": "Ācayagāmisutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:55:38.493Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0929,
+    "output_tokens": 2614
+  },
+  "passages": [
+    {
+      "from": "an10.142:1.1",
+      "to": "an10.142:1.2",
+      "en": "The Buddha said to the monks:\n\n\"I'll teach you what leads to building up, and what leads to wearing down. Listen closely, and I'll tell you.",
+      "pali": "“Ācayagāmiñca vo, bhikkhave, dhammaṁ desessāmi apacayagāmiñca. Taṁ suṇātha …pe…",
+      "sujato": "“I will teach you the principle that leads to accumulation and that which leads to dispersal. …"
+    },
+    {
+      "from": "an10.142:1.3",
+      "to": "an10.142:1.5",
+      "en": "\"What leads to building up?\n\n1. Seeing wrongly\n2. Living with the wrong intention\n3. Speaking wrongly\n4. Acting wrongly\n5. Earning a living the wrong way\n6. Making the wrong kind of effort\n7. Being mindful in the wrong way\n8. Focusing in the wrong way\n9. Wrong knowledge\n10. Wrong freedom\n\n\"That's what leads to building up.",
+      "pali": "katamo ca, bhikkhave, ācayagāmī dhammo? Micchādiṭṭhi …pe… micchāvimutti— ayaṁ vuccati, bhikkhave, ācayagāmī dhammo.",
+      "sujato": "And what is the principle that leads to accumulation? Wrong view, wrong purpose, wrong speech, wrong action, wrong livelihood, wrong effort, wrong mindfulness, wrong immersion, wrong knowledge, and wrong freedom. This is called the principle that leads to accumulation."
+    },
+    {
+      "from": "an10.142:1.6",
+      "to": "an10.142:1.8",
+      "en": "\"And what leads to wearing down?\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n9. Right knowledge\n10. Right freedom\n\n\"That's what leads to wearing down.\"\n\n*(The first eight are often called the Noble Eightfold Path.)*",
+      "pali": "Katamo ca, bhikkhave, apacayagāmī dhammo? Sammādiṭṭhi …pe… sammāvimutti— ayaṁ vuccati, bhikkhave, apacayagāmī dhammo”ti.",
+      "sujato": "And what is the principle that leads to dispersal? Right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, right immersion, right knowledge, and right freedom. This is called the principle that leads to dispersal.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.142:1.9",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.142:1.1",
+        "problem": "The closing quote mark ends the Buddha's speech here, but he goes on speaking without a break until the final \"ti\" in 1.8.",
+        "pali": "Taṁ suṇātha …pe… katamo ca, bhikkhave, ācayagāmī dhammo?",
+        "before": "The Buddha said to the monks:\n\n\"I'll teach you what leads to building up, and what leads to wearing down. Listen closely, and I'll tell you.\""
+      },
+      {
+        "from": "an10.142:1.3",
+        "problem": "Items 3, 4, 6 and 7 repeat Sujato's stock terms (\"wrong speech\", \"wrong action\", \"wrong effort\", \"wrong mindfulness\"), and the noun labels hide the item-by-item contrast with the plain wording of the right path in the next passage.",
+        "pali": "Micchādiṭṭhi …pe… micchāvimutti— (set against Sammādiṭṭhi …pe… sammāvimutti)",
+        "before": "\"What leads to building up?\n\n1. Seeing wrongly\n2. Living with wrong intention\n3. Wrong speech\n4. Wrong action\n5. Earning a living the wrong way\n6. Wrong effort\n7. Wrong mindfulness\n8. Wrong focus\n9. Wrong knowledge\n10. Wrong freedom\n\n\"That's what leads to building up."
+      }
+    ],
+    "open_questions": [
+      "The Pāli doesn't say what is built up (ācaya) or worn down (apacaya). It is usually understood as the build-up of karma and rebirth. The translation leaves this unstated; a short note could be added if readers need it.",
+      "The opening 'The Buddha said to the monks' is not in the segments given. It is supplied from the address 'bhikkhave' and the style of the published talks.",
+      "The Pāli abbreviates both lists (…pe…). They are filled in with the standard ten wrong and ten right factors, as Sujato does. The abbreviated 'Taṁ suṇātha …pe…' is finished from the stock phrase asking the monks to listen closely.",
+      "'Sammāvimutti' and 'micchāvimutti' are given as 'right freedom' and 'wrong freedom'. Wrong freedom probably means taking oneself to be free when one is not, but the text does not explain it.",
+      "The Pāli does not say what is built up or worn down (ācaya / apacaya). It is usually understood as the piling up of karma and further rebirth, or its undoing. Should a short italic note say so, or should the text stay as bare as the Pāli?",
+      "The subtitle says the ten wrong things \"keep building up\", but the Pāli says they lead to building up (ācayagāmī). Consider: \"Ten wrong things that lead to building up, and ten right things that lead to wearing down. Told in plain modern English.\"",
+      "Is \"wearing down\" the best plain opposite of \"building up\" for apacaya? It could sound like exhaustion in English. \"Taking apart\" is an alternative, and the title would have to change with it."
+    ]
+  }
+}

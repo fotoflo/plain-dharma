@@ -1,0 +1,53 @@
+{
+  "uid": "thag1.114",
+  "status": "AI draft, not reviewed",
+  "title": "Too Fond of Comfort",
+  "subtitle": "A short verse by a monk named Adhimutta, on loving comfort while life runs out. Told in plain modern English.",
+  "pali_name": "Adhimuttattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "laziness",
+    "body",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:13:10.156Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0697,
+    "output_tokens": 1920
+  },
+  "passages": [
+    {
+      "from": "thag1.114:1.1",
+      "to": "thag1.114:1.4",
+      "en": "> When your body is heavy and sluggish,  \n> and your life is running out,  \n> and you're greedy for the body's pleasures,  \n> how can you be a good monk?",
+      "pali": "“Kāyaduṭṭhullagaruno, hiyyamānamhi jīvite; Sarīrasukhagiddhassa, kuto samaṇasādhutā”ti.",
+      "sujato": "Your body is uncomfortably heavy, and life is running out; greedy for physical pleasure, how can you find happiness as an ascetic?"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.114:1.5",
+      "pali": "… Adhimutto thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.1 kāyaduṭṭhullagaruno: duṭṭhulla can mean bodily heaviness or sluggishness, or coarse, bad conduct. The compound could also mean someone who gives weight to such things. I chose physical heaviness, which agrees with Sujato and fits the line about bodily pleasure.",
+      "1.4 samaṇasādhutā: Sujato takes this as finding happiness as an ascetic. The word literally means 'goodness as a samaṇa', so I translated it as being a good monk. 'Monk' stands in for the broader word samaṇa, someone who has left home for the spiritual life.",
+      "The Pāli has no word for 'you'. It describes a person of this kind in the singular, and the verse doesn't say who that is. I used the general 'you', so it could be read as aimed at others or at Adhimutta himself.",
+      "1.1 kāyaduṭṭhullagaruno: the draft takes duṭṭhulla as bodily sluggishness or inertia ('heavy and sluggish'). The compound could also mean someone who gives weight to (garu) the body's coarseness, or is weighed down by bodily misconduct, since duṭṭhulla elsewhere means coarse or lewd. Is sluggishness the right choice here?",
+      "1.4 samaṇasādhutā: the draft takes this as being good as a monk ('how can you be a good monk?'), while Sujato takes it as finding happiness as an ascetic. The draft's reading fits sādhutā (goodness) well, but a Pāli reader may want to confirm it."
+    ]
+  }
+}

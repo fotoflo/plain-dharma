@@ -1,0 +1,86 @@
+{
+  "uid": "iti65",
+  "status": "AI draft, not reviewed",
+  "title": "Three Ways to Act Well",
+  "subtitle": "A very short talk on acting well in body, speech, and mind, and where it leads after death. Told in plain modern English.",
+  "pali_name": "Sucaritasutta",
+  "category": "Everyday life",
+  "tags": [
+    "karma",
+    "heaven and hell",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:29:15.954Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0847,
+    "output_tokens": 2007
+  },
+  "passages": [
+    {
+      "from": "iti65:1.1",
+      "to": "iti65:1.1",
+      "en": "This was said by the Buddha, the perfected one. I heard it.",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti65:2.1",
+      "to": "iti65:2.4",
+      "en": "\"Monks, there are three ways to act well. Which three?\n\n1. Acting well with your body\n2. Acting well in what you say\n3. Acting well in your mind\n\n\"Those are the three ways to act well.\"",
+      "pali": "“Tīṇimāni, bhikkhave, sucaritāni. Katamāni tīṇi? Kāyasucaritaṁ, vacīsucaritaṁ, manosucaritaṁ— imāni kho, bhikkhave, tīṇi sucaritānī”ti.",
+      "sujato": "“Mendicants, there are these kinds of good conduct. What three? Good conduct by way of body, speech, and mind. These are the three kinds of good conduct.”"
+    },
+    {
+      "from": "iti65:2.5",
+      "to": "iti65:2.6",
+      "en": "That's what the Buddha said. About this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti65:3.1",
+      "to": "iti65:4.4",
+      "en": "> \"They've given up acting badly with the body,  \n> and acting badly in what they say.  \n> They've given up acting badly in the mind,  \n> and anything else that has fault in it.\n>\n> They've done nothing bad,  \n> and they've done a lot of good.  \n> When the body breaks apart, that wise person  \n> is reborn in heaven.\"",
+      "pali": "“Kāyaduccaritaṁ hitvā, vacīduccaritāni ca; Manoduccaritaṁ hitvā, yañcaññaṁ dosasaṁhitaṁ. Akatvākusalaṁ kammaṁ, katvāna kusalaṁ bahuṁ; Kāyassa bhedā sappañño, saggaṁ so upapajjatī”ti.",
+      "sujato": "“Having given up bad conduct by way of body, speech, and mind, and whatever else is corrupt; not having done bad deeds, and having done many good, when their body breaks up, that wise person is reborn in heaven.”"
+    },
+    {
+      "from": "iti65:5.1",
+      "to": "iti65:5.1",
+      "en": "This too was said by the Buddha. I heard it.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti65:5.2",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti65:3.1",
+        "problem": "\"Tied up with hatred\" narrows dosa to one emotion, but in this line, which sums up everything else to give up after bad conduct of body, speech and mind, it more likely means fault or corruption in general.",
+        "pali": "yañcaññaṁ dosasaṁhitaṁ",
+        "before": "> \"They've given up acting badly with the body,  \n> and acting badly in what they say.  \n> They've given up acting badly in the mind,  \n> and anything else tied up with hatred.\n>\n> They've done nothing bad,  \n> and they've done a lot of good.  \n> When the body breaks apart, that wise person  \n> is reborn in heaven.\""
+      }
+    ],
+    "open_questions": [
+      "3.4 dosasaṁhitaṁ: Pāli dosa can mean 'hatred' (Sanskrit dveṣa) or 'fault, corruption' (Sanskrit doṣa). I chose 'tied up with hatred', the usual sense of dosa in the suttas. Sujato takes the other sense ('corrupt'). If you prefer that, the line could read 'and anything else that's tainted'.",
+      "4.1 akatvākusalaṁ: the sandhi could in principle be split as akatvā + kusalaṁ ('not having done good') or akatvā + akusalaṁ ('not having done bad'). The context, with 'having done much good' in the next line, clearly requires 'bad', and Sujato reads it the same way.",
+      "iti65:3.4 dosasaṁhitaṁ: dosa can mean 'fault, corruption' (Sanskrit doṣa) or 'hatred' (Sanskrit dveṣa). The correction takes it as 'fault', which fits the catch-all sense of the line and agrees with Sujato's 'corrupt'. A Pāli reader should confirm this, and use the same wording in the parallel verse on bad conduct (iti64)."
+    ]
+  }
+}

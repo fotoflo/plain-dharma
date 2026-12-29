@@ -1,0 +1,75 @@
+{
+  "uid": "sn23.8",
+  "status": "AI draft, not reviewed",
+  "title": "Someone Who Is Fully Awakened",
+  "subtitle": "The Buddha tells a monk named Rādha what makes someone fully awakened. Told in plain modern English.",
+  "pali_name": "Arahantasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "craving",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:20:57.514Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0829,
+    "output_tokens": 2049
+  },
+  "passages": [
+    {
+      "from": "sn23.8:1.1",
+      "to": "sn23.8:1.2",
+      "en": "The Buddha was at Sāvatthī. A monk named Rādha was sitting respectfully to one side, and the Buddha said to him:",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinnaṁ kho āyasmantaṁ rādhaṁ bhagavā etadavoca:",
+      "sujato": "At Sāvatthī. When Venerable Rādha was seated to one side, the Buddha said to him:"
+    },
+    {
+      "from": "sn23.8:1.3",
+      "to": "sn23.8:1.5",
+      "en": "\"Rādha, there are five things that people cling to. Which five?\n\n1. The body\n2. Feelings\n3. Perceptions\n4. Impulses\n5. Awareness\n\n*(These are often called the Five Aggregates of Clinging.)*",
+      "pali": "“pañcime, rādha, upādānakkhandhā. Katame pañca? Rūpupādānakkhandho …pe… viññāṇupādānakkhandho.",
+      "sujato": "“Rādha, there are these five grasping aggregates. What five? The grasping aggregates of form, feeling, perception, choices, and consciousness."
+    },
+    {
+      "from": "sn23.8:1.6",
+      "to": "sn23.8:1.7",
+      "en": "\"Take a monk who truly understands these five things: how they arise, how they pass away, what's enjoyable about them, what's wrong with them, and how to be free of them. Once he knows this, he's freed by not clinging.\n\n\"That monk, Rādha, is called fully awakened. Everything that clouded his mind has ended. He has lived the holy life and done what had to be done. He has put down the burden and reached his own true goal. He has completely ended what chained him to existence. He is free, because he has understood rightly.\"\n\n*(The word for someone like this is \"arahant.\")*",
+      "pali": "Yato kho, rādha, bhikkhu imesaṁ pañcannaṁ upādānakkhandhānaṁ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṁ viditvā anupādāvimutto hoti— ayaṁ vuccati, rādha, bhikkhu arahaṁ khīṇāsavo vusitavā katakaraṇīyo ohitabhāro anuppattasadattho parikkhīṇabhavasaṁyojano sammadaññāvimutto”ti.",
+      "sujato": "A mendicant comes to be freed by not grasping after truly understanding these five grasping aggregates’ origin, disappearance, gratification, drawback, and escape. Such a mendicant is called a perfected one, with defilements ended, who has completed the spiritual journey, done what had to be done, laid down the burden, achieved their heart’s goal, utterly ended the fetter of continued existence, and is rightly freed through enlightenment.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn23.8:1.8",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn23.8:1.6",
+        "problem": "\"He understands rightly, and he is free\" splits one idea into two and loses that he is freed through right understanding; \"being born again\" also narrows bhava (existence) to rebirth.",
+        "pali": "parikkhīṇabhavasaṁyojano sammadaññāvimutto",
+        "before": "\"Take a monk who truly understands these five things: how they arise, how they pass away, what's enjoyable about them, what's wrong with them, and how to be free of them. Once he knows this, he's freed by not clinging.\n\n\"That monk, Rādha, is called fully awakened. Everything that clouded his mind has ended. He has lived the holy life and done what had to be done. He has put down the burden and reached his own true goal. He has completely ended what chained him to being born again. He understands rightly, and he is free.\"\n\n*(The word for someone like this is \"arahant.\")*"
+      }
+    ],
+    "open_questions": [
+      "1.3: 'upādānakkhandhā' can mean the aggregates that are clung to, that arise from clinging, or that involve clinging. 'Five things that people cling to' picks the first and most accessible sense.",
+      "1.7: 'khīṇāsavo' (āsavas ended) is given as 'everything that clouded his mind has ended'. The āsavas are literally 'inflows' or 'outflows', and no house word is set for them.",
+      "1.7: 'sadattha' is read as 'one's own goal' (sa + attha, with a linking d). It can also be read as 'the true goal' (sat + attha). 'His own true goal' covers both.",
+      "1.7: 'bhavasaṁyojana' is literally 'the fetter of existence'. 'What chained him to being born again' makes the link to rebirth explicit.",
+      "khīṇāsavo: \"everything that clouded his mind has ended\" is a loose rendering of the ending of the āsavas (literally \"inflows\" or \"outflows\"). Is this the wording to use across the site?",
+      "upādānakkhandhā: \"five things that people cling to\" takes the compound as the objects of clinging. It can also mean the khandhas that are bound up with clinging or fuel it. Is the plain reading acceptable here?"
+    ]
+  }
+}

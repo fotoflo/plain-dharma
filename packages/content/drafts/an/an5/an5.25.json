@@ -1,0 +1,69 @@
+{
+  "uid": "an5.25",
+  "status": "AI draft, not reviewed",
+  "title": "Five Things That Help You See Clearly",
+  "subtitle": "The Buddha lists five supports for seeing clearly, and says what it leads to. Told in plain modern English.",
+  "pali_name": "Anuggahitasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "eightfold path",
+    "freedom",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:26:15.384Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0699,
+    "output_tokens": 1575
+  },
+  "passages": [
+    {
+      "from": "an5.25:1.1",
+      "to": "an5.25:1.1",
+      "en": "The Buddha said to the monks:\n\n\"When seeing clearly is supported by five things, it leads to freedom of heart, and that is its reward. It leads to freedom through wisdom, and that is its reward.\n\n*(Seeing clearly is often called Right View, the first step of the Noble Eightfold Path.)*",
+      "pali": "“Pañcahi, bhikkhave, aṅgehi anuggahitā sammādiṭṭhi cetovimuttiphalā ca hoti cetovimuttiphalānisaṁsā ca, paññāvimuttiphalā ca hoti paññāvimuttiphalānisaṁsā ca.",
+      "sujato": "“Mendicants, when right view is supported by five factors it has freedom of heart and freedom by wisdom as its fruit and benefit."
+    },
+    {
+      "from": "an5.25:2.1",
+      "to": "an5.25:2.2",
+      "en": "\"Which five? Seeing clearly is supported by:\n\n1. Living ethically\n2. Learning the teaching\n3. Talking it over with others\n4. Calming the mind\n5. Looking deeply into how things are",
+      "pali": "Katamehi pañcahi? Idha, bhikkhave, sammādiṭṭhi sīlānuggahitā ca hoti, sutānuggahitā ca hoti, sākacchānuggahitā ca hoti, samathānuggahitā ca hoti, vipassanānuggahitā ca hoti.",
+      "sujato": "What five? It’s when right view is supported by ethics, learning, discussion, serenity, and discernment."
+    },
+    {
+      "from": "an5.25:2.3",
+      "to": "an5.25:2.3",
+      "en": "\"When seeing clearly is supported by these five things, it leads to freedom of heart, and that is its reward. It leads to freedom through wisdom, and that is its reward.\"",
+      "pali": "Imehi kho, bhikkhave, pañcahi aṅgehi anuggahitā sammādiṭṭhi cetovimuttiphalā ca hoti cetovimuttiphalānisaṁsā ca, paññāvimuttiphalā ca hoti paññāvimuttiphalānisaṁsā cā”ti.",
+      "sujato": "When right view is supported by these five factors it has freedom of heart and freedom by wisdom as its fruit and benefit.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.25:2.4",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli gives no setting or named speaker. 'The Buddha said to the monks' is supplied from the address 'bhikkhave' and the house style.",
+      "'Phala' (fruit) and 'ānisaṁsa' (benefit) are near-synonyms. They are rendered as 'leads to' and 'reward' to keep both ideas without the farming image.",
+      "'Ceto' in 'cetovimutti' can mean heart or mind. 'Freedom of heart' is used here, but 'freedom of mind' is equally possible.",
+      "The five supports are single words in the Pāli: sīla, suta, sākacchā, samatha, vipassanā. 'The teaching', 'with others' and 'into how things are' are small additions to make them clear. Suta is literally 'what has been heard', and vipassanā is often translated 'insight'.",
+      "cetovimutti (1.1, 2.3): the draft says \"freedom of heart\", which is also Sujato's term. \"Freedom of mind\" is equally supported by the Pāli (ceto). Which should be the house wording across all talks?",
+      "sutānuggahitā (2.2): suta is literally \"what has been heard\". The draft's \"Learning the teaching\" supplies \"the teaching\", which the Pāli leaves unstated. Is that acceptable, or should it be just \"Learning\"?"
+    ]
+  }
+}

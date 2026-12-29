@@ -1,0 +1,69 @@
+{
+  "uid": "thag3.6",
+  "status": "AI draft, not reviewed",
+  "title": "Khujjasobhita at the Door",
+  "subtitle": "Three short verses about an old monk standing at a door, and how happiness is won. Told in plain modern English.",
+  "pali_name": "Khujjasobhitattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "happiness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:16:12.186Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0962,
+    "output_tokens": 2800
+  },
+  "passages": [
+    {
+      "from": "thag3.6:1.1",
+      "to": "thag3.6:1.4",
+      "en": "> \"There are monks who live in Pāṭaliputta,  \n> brilliant speakers who have learned a great deal.  \n> One of them, an old man, is standing at the door:  \n> Khujjasobhita.\"",
+      "pali": "“Ye cittakathī bahussutā, Samaṇā pāṭaliputtavāsino; Tesaññataroyamāyuvā, Dvāre tiṭṭhati khujjasobhito”.",
+      "sujato": "“One of those monks who live in Pāṭaliputta— such brilliant speakers, and very learned— stands at the door: the old man, Khujjasobhita."
+    },
+    {
+      "from": "thag3.6:2.1",
+      "to": "thag3.6:2.4",
+      "en": "> \"There are monks who live in Pāṭaliputta,  \n> brilliant speakers who have learned a great deal.  \n> One of them, an old man, is standing at the door,  \n> blown by the wind.\"",
+      "pali": "“Ye cittakathī bahussutā, Samaṇā pāṭaliputtavāsino; Tesaññataroyamāyuvā, Dvāre tiṭṭhati māluterito”.",
+      "sujato": "One of those monks who live in Pāṭaliputta— such brilliant speakers, and very learned— stands at the door: an old man, shivering in the gale.”"
+    },
+    {
+      "from": "thag3.6:3.1",
+      "to": "thag3.6:3.4",
+      "en": "> \"By a war fought well, by a sacrifice made well,  \n> by victory in battle,  \n> by living the holy life:  \n> that's how this man thrives in happiness.\"",
+      "pali": "“Suyuddhena suyiṭṭhena, saṅgāmavijayena ca; Brahmacariyānuciṇṇena, evāyaṁ sukhamedhatī”ti.",
+      "sujato": "“By war well fought, by sacrifice well made, by victory in battle; by leading the spiritual life: that’s how one prospers in happiness.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag3.6:3.5",
+      "pali": "… Khujjasobhito thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.3 and 2.3, āyuvā: this is a rare form. I read it as 'aged, old', as Sujato does. The word should be checked against the commentary and variant readings.",
+      "2.4, māluterito: literally 'moved or driven by the wind'. Sujato takes it as an old man shivering in a gale. It can also be read as the monk arriving on the wind by psychic power, which I recall as the traditional explanation but have not checked. 'Blown by the wind' stays close to the Pāli and leaves both readings open.",
+      "3.4, ayaṁ: literally 'this one'. I read it as the monk at the door ('this man'). Sujato reads it as a general statement ('one prospers').",
+      "Speakers: the Pāli does not name who speaks any of the three verses, so the translation does not either. The third may be a reply by Khujjasobhita or a comment about him.",
+      "3.1-3.2: the war, sacrifice and victory are probably images for the inner struggle of a monk's life, but the verse does not say so. They are left as they stand, without a note.",
+      "2.4 māluterito literally means 'driven or moved by the wind'. The draft's 'blown by the wind' keeps this open. Should it be read as an old man buffeted by the weather (as Sujato does), or as someone carried there through the air by psychic power, as the traditional explanation is usually understood?",
+      "1.3 and 2.3 āyuvā: the draft takes it as 'old man', as Sujato does. The word is unusual, so a Pāli reader should confirm 'old' or 'long-lived' against the commentary and variant readings.",
+      "The Pāli puts each verse in its own quotation marks but names no speakers. The verses may be an exchange, with someone announcing Khujjasobhita at the door and the last verse spoken by him or about him. Should a note say so, or should it stay unstated as in the draft?",
+      "3.1-3.4: are the war, sacrifice and victory in battle images for the holy life, or separate ways of winning happiness listed beside it? The draft keeps the bare list, as the Pāli does. Also, ayaṁ in 3.4 is read as 'this man' (Khujjasobhita), where Sujato has a general 'one'."
+    ]
+  }
+}

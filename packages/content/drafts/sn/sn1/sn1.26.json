@@ -1,0 +1,75 @@
+{
+  "uid": "sn1.26",
+  "status": "AI draft, not reviewed",
+  "title": "Four Lamps",
+  "subtitle": "A short exchange in verse about what lights up the world. Told in plain modern English.",
+  "pali_name": "Pajjotasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "teachers",
+    "faith"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:43:06.312Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0776,
+    "output_tokens": 1956
+  },
+  "passages": [
+    {
+      "from": "sn1.26:1.1",
+      "to": "sn1.26:1.4",
+      "en": "> \"How many lamps are there in the world  \n> that make the world shine?  \n> We've come to ask you, sir.  \n> How are we to know this?\"",
+      "pali": "“Kati lokasmiṁ pajjotā, Tehi loko pakāsati; Bhagavantaṁ puṭṭhumāgamma, Kathaṁ jānemu taṁ mayan”ti.",
+      "sujato": "“How many lamps are there that light up the world? We’ve come to ask the worthy sir: how are we to understand this?”"
+    },
+    {
+      "from": "sn1.26:2.1",
+      "to": "sn1.26:2.4",
+      "en": "> \"There are four lamps in the world.  \n> You won't find a fifth.  \n> The sun burns bright by day,  \n> and the moon glows at night.",
+      "pali": "“Cattāro loke pajjotā, pañcamettha na vijjati; Divā tapati ādicco, rattimābhāti candimā.",
+      "sujato": "“There are four lamps in the world, a fifth is not found. The sun blazes by day, the moon radiates at night,"
+    },
+    {
+      "from": "sn1.26:3.1",
+      "to": "sn1.26:3.4",
+      "en": "> \"Fire gives its light by day and by night,  \n> in one place and another.  \n> Of all that burns bright, a Buddha is the best.  \n> His is the light nothing can surpass.\"",
+      "pali": "Atha aggi divārattiṁ, tattha tattha pakāsati; Sambuddho tapataṁ seṭṭho, esā ābhā anuttarā”ti.",
+      "sujato": "while a fire illuminates both by day and by night. But a Buddha is the best of blazes: this is the supreme radiance.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.26:2.1",
+        "problem": "\"The sun blazes by day\" is word for word Sujato's line, so it needs its own wording, which should also set up the echo of the same verb in the last verse.",
+        "pali": "Divā tapati ādicco",
+        "before": "> \"There are four lamps in the world.  \n> You won't find a fifth.  \n> The sun blazes by day,  \n> and the moon glows at night."
+      },
+      {
+        "from": "sn1.26:3.1",
+        "problem": "\"But a Buddha is the best of all that blazes\" closely follows Sujato's \"But a Buddha is the best of blazes\", including a \"But\" that has no word behind it in the Pāli.",
+        "pali": "Sambuddho tapataṁ seṭṭho",
+        "before": "> \"Fire gives its light by day and by night,  \n> in one place and another.  \n> But a Buddha is the best of all that blazes.  \n> That is the light nothing can surpass.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli given here never names the speakers. In this part of the collection the questioner is usually a god and the one who answers is the Buddha. The translation leaves this unstated. Should a short note say so?",
+      "\"Tattha tattha\" (3.2) literally means \"there and there\". It is translated as \"in one place and another\", meaning that fire lights up wherever it happens to be. Sujato's English does not show this phrase.",
+      "\"Sambuddho\" (3.3) is singular with no article, so it could mean \"a Buddha\" or \"the Buddha\". \"A Buddha\" was chosen because the verse lists kinds of light.",
+      "\"Bhagavantaṁ\" (1.3) is a respectful third-person form used to address the Buddha directly. It is translated as \"you, sir\".",
+      "The first verse has \"tehi\" (\"by them\") where the sense seems to want the relative \"yehi\" (\"by which\"). The draft translates it as a relative, \"that make the world shine\". Should a Pāli reader check the variant readings?",
+      "The verses do not name their speakers. The setting in this part of the Saṁyutta suggests a god asks and the Buddha answers. Should a short note say so, given that these segments do not?"
+    ]
+  }
+}

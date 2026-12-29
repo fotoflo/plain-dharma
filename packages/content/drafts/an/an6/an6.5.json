@@ -1,0 +1,76 @@
+{
+  "uid": "an6.5",
+  "status": "AI draft, not reviewed",
+  "title": "The King's Horse",
+  "subtitle": "Six things that make a horse fit for a king, and six that make a monk worthy of gifts. Told in plain modern English.",
+  "pali_name": "Paṭhamaājānīyasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "patience",
+    "generosity",
+    "kings"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:41:53.718Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0897,
+    "output_tokens": 2044
+  },
+  "passages": [
+    {
+      "from": "an6.5:1.1",
+      "to": "an6.5:1.1",
+      "en": "\"Monks, when a king's fine thoroughbred horse has six things, it's worthy of a king and fit to serve him, and it counts as part of what makes him a king.",
+      "pali": "“Chahi, bhikkhave, aṅgehi samannāgato rañño bhadro assājānīyo rājāraho hoti rājabhoggo, rañño aṅgantveva saṅkhaṁ gacchati.",
+      "sujato": "“Mendicants, a fine royal thoroughbred with six factors is worthy of a king, fit to serve a king, and is reckoned a factor of kingship."
+    },
+    {
+      "from": "an6.5:2.1",
+      "to": "an6.5:2.3",
+      "en": "\"Which six?\n\n1. \"It can put up with sights.\n2. \"It can put up with sounds.\n3. \"It can put up with smells.\n4. \"It can put up with tastes.\n5. \"It can put up with touches.\n6. \"And it's beautiful.\n\n\"With these six things, a king's fine thoroughbred is worthy of a king and fit to serve him, and it counts as part of what makes him a king.",
+      "pali": "Katamehi chahi? Idha, bhikkhave, rañño bhadro assājānīyo khamo hoti rūpānaṁ, khamo saddānaṁ, khamo gandhānaṁ, khamo rasānaṁ, khamo phoṭṭhabbānaṁ, vaṇṇasampanno ca hoti. Imehi kho, bhikkhave, chahi aṅgehi samannāgato rañño bhadro assājānīyo rājāraho hoti rājabhoggo, rañño aṅgantveva saṅkhaṁ gacchati.",
+      "sujato": "What six? It’s when a fine royal thoroughbred can endure sights, sounds, smells, tastes, and touches. And it’s beautiful. A fine royal thoroughbred with these six factors is worthy of a king, fit to serve a king, and is reckoned a factor of kingship."
+    },
+    {
+      "from": "an6.5:3.1",
+      "to": "an6.5:3.1",
+      "en": "\"In the same way, when a monk has six qualities, he's worthy of offerings, worthy of being welcomed as a guest, worthy of gifts, and worthy of being greeted with joined palms. He's the best field there is for the world to plant good deeds in.",
+      "pali": "Evamevaṁ kho, bhikkhave, chahi dhammehi samannāgato bhikkhu āhuneyyo hoti …pe… anuttaraṁ puññakkhettaṁ lokassa.",
+      "sujato": "In the same way, a mendicant with six qualities is worthy of offerings dedicated to the gods, worthy of hospitality, worthy of a religious donation, worthy of veneration with cupped palms, and is the supreme field of merit for the world."
+    },
+    {
+      "from": "an6.5:3.2",
+      "to": "an6.5:3.4",
+      "en": "\"Which six?\n\n1. \"He can put up with sights.\n2. \"He can put up with sounds.\n3. \"He can put up with smells.\n4. \"He can put up with tastes.\n5. \"He can put up with touches.\n6. \"And he can put up with thoughts.\n\n\"With these six qualities, a monk is worthy of offerings, worthy of being welcomed as a guest, worthy of gifts, and worthy of being greeted with joined palms. He's the best field there is for the world to plant good deeds in.\"",
+      "pali": "Katamehi chahi? Idha, bhikkhave, bhikkhu khamo hoti rūpānaṁ, khamo saddānaṁ, khamo gandhānaṁ, khamo rasānaṁ, khamo phoṭṭhabbānaṁ, khamo dhammānaṁ. Imehi kho, bhikkhave, chahi dhammehi samannāgato bhikkhu āhuneyyo hoti …pe… anuttaraṁ puññakkhettaṁ lokassā”ti.",
+      "sujato": "What six? It’s when a mendicant can endure sights, sounds, smells, tastes, touches, and ideas. A mendicant with these six qualities is worthy of offerings dedicated to the gods, worthy of hospitality, worthy of a religious donation, worthy of veneration with cupped palms, and is the supreme field of merit for the world.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.5:3.5",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "\"Rañño aṅga\" (1.1, 2.3) is literally \"a limb\" or \"factor\" of the king. I took it as one of the things that make up kingship, as Sujato does. It could also mean simply that the horse counts as part of the king himself, like a limb.",
+      "\"Khamo\" (2.2, 3.3) can mean \"able to endure\" or \"patient with\". \"Can put up with\" fits both horse and monk, but the Pāli doesn't say whether the sights, sounds and so on are pleasant, unpleasant or both, so I left that open.",
+      "\"Dhammānaṁ\" (3.3), the objects of the mind, is given as \"thoughts\", following the house wording for the six senses. It is wider than thoughts alone and covers anything the mind can be aware of.",
+      "The Pāli abbreviates the list of what the monk is worthy of (…pe…) in 3.1 and 3.4. I filled in the standard formula: āhuneyyo, pāhuneyyo, dakkhiṇeyyo, añjalikaraṇīyo. Sujato takes āhuneyyo as \"offerings dedicated to the gods\". The word itself means only worthy of offerings, so I left the gods out.",
+      "\"Puññakkhetta\" (3.1, 3.4), \"field of merit\", is given as a field to plant good deeds in. The planting is implied by the image of a field and is not stated in the Pāli. The idea that such deeds bring good results to the giver is also only implied.",
+      "an6.5:1.1 and 2.3: \"rañño aṅgantveva saṅkhaṁ gacchati\" literally says the horse is counted as a \"limb\" or \"factor\" of the king. The draft reads this as \"part of what makes him a king\" (an attribute of kingship). It could also mean something closer to \"part of the king himself\", like one of his own limbs. Is the draft's reading the one to keep?",
+      "an6.5:3.3: \"dhammānaṁ\" as the sixth sense object is given as \"thoughts\". It covers anything the mind takes as its object, so \"whatever comes to mind\" would be broader. Is \"thoughts\" close enough here?"
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "uid": "sn38.11",
+  "status": "AI draft, not reviewed",
+  "title": "Four Floods",
+  "subtitle": "A wanderer named Jambukhādaka asks Sāriputta what \"the flood\" is, and how to leave it behind. Told in plain modern English.",
+  "pali_name": "Oghapañhāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "craving",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:00:02.320Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1086,
+    "output_tokens": 3149
+  },
+  "passages": [
+    {
+      "from": "sn38.11:1.1",
+      "to": "sn38.11:1.2",
+      "en": "\"Sāriputta, my friend,\" said Jambukhādaka, \"people talk about 'the flood.' What is the flood?\"",
+      "pali": "“‘Ogho, ogho’ti, āvuso sāriputta, vuccati. Katamo nu kho, āvuso, ogho”ti?",
+      "sujato": "“Reverend Sāriputta, they speak of this thing called ‘a flood’. What is a flood?”"
+    },
+    {
+      "from": "sn38.11:1.3",
+      "to": "sn38.11:1.5",
+      "en": "\"There are four floods, my friend,\" said Sāriputta.\n\n1. The flood of pleasure\n2. The flood of existence\n3. The flood of views\n4. The flood of not understanding\n\n\"Those are the four floods.\"",
+      "pali": "“Cattārome, āvuso, oghā. Kāmogho, bhavogho, diṭṭhogho, avijjogho— ime kho, āvuso, cattāro oghā”ti.",
+      "sujato": "“Reverend, there are these four floods. The floods of sensuality, desire to be reborn, views, and ignorance. These are the four floods.”"
+    },
+    {
+      "from": "sn38.11:1.6",
+      "to": "sn38.11:1.7",
+      "en": "\"Is there a path, my friend, a way to practice, for giving up these floods?\"\n\n\"There is, my friend. There is a path, a way to practice, for giving them up.\"",
+      "pali": "“Atthi panāvuso, maggo atthi paṭipadā, etesaṁ oghānaṁ pahānāyā”ti? “Atthi kho, āvuso, maggo atthi paṭipadā, etesaṁ oghānaṁ pahānāyā”ti.",
+      "sujato": "“But, reverend, is there a path and a practice for completely understanding these floods?” “There is.” …"
+    },
+    {
+      "from": "sn38.11:1.8",
+      "to": "sn38.11:1.11",
+      "en": "\"What is that path, my friend? What is that way to practice?\"\n\n\"It's this noble path, with its eight parts: seeing clearly, living with intention, speaking honestly, acting decently, earning a living that does no harm, making steady effort, staying mindful, and focusing deeply. This is the path, my friend. This is the way to practice for giving up these floods.\"\n\n*(This is often called the Noble Eightfold Path.)*",
+      "pali": "“Katamo panāvuso, maggo katamā paṭipadā, etesaṁ oghānaṁ pahānāyā”ti? “Ayameva kho, āvuso, ariyo aṭṭhaṅgiko maggo, etesaṁ oghānaṁ pahānāya, seyyathidaṁ— sammādiṭṭhi …pe… sammāsamādhi. Ayaṁ kho, āvuso, maggo ayaṁ paṭipadā, etesaṁ oghānaṁ pahānāyā”ti.",
+      "sujato": ""
+    },
+    {
+      "from": "sn38.11:1.12",
+      "to": "sn38.11:1.12",
+      "en": "\"It's a good path, my friend,\" said Jambukhādaka, \"and a good way to practice, for giving up these floods.\"",
+      "pali": "“Bhaddako, āvuso, maggo bhaddikā paṭipadā, etesaṁ oghānaṁ pahānāya.",
+      "sujato": ""
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn38.11:1.13",
+      "pali": "Alañca panāvuso sāriputta, appamādāyā”ti."
+    },
+    {
+      "id": "sn38.11:1.14",
+      "pali": "Ekādasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn38.11:1.12",
+        "problem": "The speaker changes back to Jambukhādaka here, but the draft doesn't say so, and coming after Sāriputta's answer and an italic note the line reads as Sāriputta praising his own answer.",
+        "pali": "“Bhaddako, āvuso, maggo bhaddikā paṭipadā",
+        "before": "\"It's a good path, my friend, and a good way to practice, for giving up these floods.\""
+      }
+    ],
+    "open_questions": [
+      "The segments supplied stop at 1.12. Other talks in this chapter end the same speech with a line like \"And that's reason enough to be careful, Sāriputta\" (alañca panāvuso sāriputta, appamādāya). Please check whether a segment 1.13 is missing. I have translated only what was given and closed the quotation there.",
+      "The Pāli of this talk names only Sāriputta. I took the questioner, Jambukhādaka, from the chapter title, and \"wanderer\" from the opening of the chapter's first talk (SN 38.1). The speaker tags are added for clarity.",
+      "Sujato has \"completely understanding these floods\" in 1.6, but the Pāli given is pahānāya, \"for giving up\" or \"abandoning\", not pariññāya, \"for completely understanding\". I followed the Pāli.",
+      "Bhavogho is literally \"the flood of existence\" (or \"becoming\"). Sujato reads it as \"desire to be reborn\". I kept the literal sense and did not add the idea of desire.",
+      "Kāmogho can mean pleasures of the senses, the desire for them, or both. I used \"pleasure\", as in the published talk Two Kinds of Thought.",
+      "The Pāli supplied for 1.12 opens a quotation and never closes it. Other talks in this series end with a further line, \"Alañca panāvuso sāriputta, appamādāyā\"ti (roughly, \"and it's well worth being diligent about, Sāriputta\"). Was a final segment left out of the source given here? If so, it needs translating.",
+      "\"The flood of existence\" for bhavogho is literal but may be opaque to a new reader. Should it be spelled out as wanting to go on existing or be reborn, as Sujato does, or left literal because the Pāli says only \"bhava\"?"
+    ]
+  }
+}

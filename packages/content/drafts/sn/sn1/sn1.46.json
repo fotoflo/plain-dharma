@@ -1,0 +1,88 @@
+{
+  "uid": "sn1.46",
+  "status": "AI draft, not reviewed",
+  "title": "The Chariot to Nirvana",
+  "subtitle": "A god asks how to get past a haunted grove, and the Buddha describes a road and a chariot. Told in plain modern English.",
+  "pali_name": "Accharāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "freedom",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:47:06.067Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1052,
+    "output_tokens": 3069
+  },
+  "passages": [
+    {
+      "from": "sn1.46:1.1",
+      "to": "sn1.46:1.4",
+      "en": "> \"It rings with the sound of crowds of nymphs,  \n> and crowds of demons haunt it.  \n> This grove is called Confusion.  \n> How will I ever make the journey?\"",
+      "pali": "“Accharāgaṇasaṅghuṭṭhaṁ, pisācagaṇasevitaṁ; Vanantaṁ mohanaṁ nāma, kathaṁ yātrā bhavissatī”ti.",
+      "sujato": "“It’s resounding with a group of nymphs, but haunted by a gang of goblins! This grove is called ‘Deluding’. How will I keep going?”"
+    },
+    {
+      "from": "sn1.46:2.1",
+      "to": "sn1.46:2.4",
+      "en": "> \"The road is called Straight,  \n> and the place it leads to is called Without Fear.  \n> The chariot is called Never Creaks,  \n> and its wheels are the teaching.",
+      "pali": "“Ujuko nāma so maggo, abhayā nāma sā disā; Ratho akūjano nāma, dhammacakkehi saṁyuto.",
+      "sujato": "“That path is called ‘the direct way’, and it’s headed for the place called ‘fearless’. The chariot is called ‘unswerving’, fitted with wheels of the teaching."
+    },
+    {
+      "from": "sn1.46:3.1",
+      "to": "sn1.46:3.4",
+      "en": "> \"A sense of shame is the board you lean on,  \n> and mindfulness is the covering all around.  \n> The teaching, I say, is the driver,  \n> and seeing clearly runs ahead.",
+      "pali": "Hirī tassa apālambo, satyassa parivāraṇaṁ; Dhammāhaṁ sārathiṁ brūmi, sammādiṭṭhipurejavaṁ.",
+      "sujato": "Conscience is its bench-back, mindfulness its upholstery. I say the teaching is the driver, with right view running out in front."
+    },
+    {
+      "from": "sn1.46:4.1",
+      "to": "sn1.46:4.4",
+      "en": "> \"Anyone who has a chariot like this,  \n> whether a woman or a man,  \n> is truly, with this chariot,  \n> close to nirvana.\"\n\n*(Seeing clearly is often called Right View, the first step of the Noble Eightfold Path.)*",
+      "pali": "Yassa etādisaṁ yānaṁ, itthiyā purisassa vā; Sa ve etena yānena, nibbānasseva santike”ti.",
+      "sujato": "Any woman or man who has such a vehicle, by means of this vehicle has drawn near to extinguishment.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.46:2.1",
+        "problem": "\"The place it leads is called\" is missing its \"to\", so the line trips the reader.",
+        "pali": "abhayā nāma sā disā",
+        "before": "> \"The road is called Straight,  \n> and the place it leads is called Without Fear.  \n> The chariot is called Never Creaks,  \n> and its wheels are the teaching."
+      },
+      {
+        "from": "sn1.46:4.1",
+        "problem": "\"By means of this chariot\" is stiff and repeats Sujato's \"by means of this vehicle\", and it splits the closing sentence awkwardly.",
+        "pali": "Sa ve etena yānena, nibbānasseva santike",
+        "before": "> \"Anyone who has a chariot like this,  \n> whether a woman or a man,  \n> has truly, by means of this chariot,  \n> come close to nirvana.\"\n\n*(Seeing clearly is often called Right View, the first step of the Noble Eightfold Path.)*"
+      }
+    ],
+    "open_questions": [
+      "Speakers: the Pāli names no one. The subtitle follows the setting of this collection, where a god speaks and the Buddha replies. The commentary says the god was a monk who had died and been reborn among nymphs. That story is left out of the translation.",
+      "1.3 mohana: 'Confusion' is literally 'deluding'. It is probably a play on Nandana, the gods' 'Garden of Delight', but the text does not say so.",
+      "1.4 yātrā: this could mean making the journey, getting out of the grove, or simply keeping going. I chose the journey because the reply describes a road and a chariot.",
+      "2.3 akūjana: I read this as 'not creaking', from kūjati (to make a sound), as the commentary does. Sujato has 'unswerving', which takes it as 'not crooked'.",
+      "2.4 dhammacakkehi: I read this as wheels that are the teaching. The commentary explains them as physical and mental energy, and 'wheels of good qualities' is also possible.",
+      "3.1-3.2 apālamba and parivāraṇa: the exact chariot parts are uncertain. I used a leaning board and a covering all around. Sujato has a bench-back and upholstery.",
+      "4.4 nibbānasseva santike: this literally means 'in the presence of' or 'near' nirvana. I kept 'close to' and did not say that the person has arrived.",
+      "The verses do not name the speakers. The subtitle's \"a god\" and \"the Buddha\" rest on the talk's place in the collection of talks with gods (Devatāsaṁyutta). Is that enough, or should the subtitle be more cautious?",
+      "1.4 yātrā can mean the journey itself, getting out of the grove, or keeping going (Sujato). The draft's \"make the journey\" fits the road and chariot in the reply. Is that the best reading?",
+      "2.3 akūjano is taken literally as \"not creaking\", where Sujato has \"unswerving\". The literal sense looks better supported; please confirm.",
+      "3.1-3.2 apālambo and parivāraṇaṁ are rare chariot terms. The draft takes them as a board to lean on and a covering around the chariot. Are these the best identifications?"
+    ]
+  }
+}

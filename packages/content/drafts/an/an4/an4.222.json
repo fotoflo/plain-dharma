@@ -1,0 +1,81 @@
+{
+  "uid": "an4.222",
+  "status": "AI draft, not reviewed",
+  "title": "Four Ways to Damage Yourself",
+  "subtitle": "Four things that leave a foolish person damaged, and four that keep a wise person whole. Told in plain modern English.",
+  "pali_name": "Diṭṭhisutta",
+  "category": "Everyday life",
+  "tags": [
+    "karma",
+    "wisdom",
+    "speech"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:22:08.831Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0881,
+    "output_tokens": 2030
+  },
+  "passages": [
+    {
+      "from": "an4.222:1.1",
+      "to": "an4.222:1.2",
+      "en": "The Buddha said to the monks:\n\n\"A foolish, incapable, bad person with four things goes through life damaged and hurt. They're at fault, wise people criticize them, and they create a lot of bad karma. Which four?",
+      "pali": "“Catūhi, bhikkhave, dhammehi samannāgato bālo abyatto asappuriso khataṁ upahataṁ attānaṁ pariharati, sāvajjo ca hoti sānuvajjo viññūnaṁ; bahuñca apuññaṁ pasavati. Katamehi catūhi?",
+      "sujato": "“When a foolish, incompetent untrue person has four qualities they keep themselves broken and damaged. They deserve to be blamed and criticized by sensible people, and they brim with much wickedness. What four?"
+    },
+    {
+      "from": "an4.222:1.3",
+      "to": "an4.222:1.4",
+      "en": "1. Acting badly\n2. Speaking badly\n3. Thinking badly\n4. Seeing things wrongly\n\n\"With these four things, a foolish, incapable, bad person goes through life damaged and hurt. They're at fault, wise people criticize them, and they create a lot of bad karma.",
+      "pali": "Kāyaduccaritena, vacīduccaritena, manoduccaritena, micchādiṭṭhiyā— imehi kho, bhikkhave, catūhi dhammehi samannāgato bālo abyatto asappuriso khataṁ upahataṁ attānaṁ pariharati, sāvajjo ca hoti sānuvajjo viññūnaṁ, bahuñca apuññaṁ pasavati.",
+      "sujato": "Bad conduct by way of body, speech, and mind, and wrong view. When a foolish, incompetent untrue person possesses these four qualities they keep themselves broken and damaged. They deserve to be blamed and criticized by sensible people, and they brim with much wickedness."
+    },
+    {
+      "from": "an4.222:2.1",
+      "to": "an4.222:2.2",
+      "en": "\"A wise, capable, good person with four things goes through life undamaged and unhurt. They're not at fault, wise people don't criticize them, and they create a lot of good karma. Which four?",
+      "pali": "Catūhi, bhikkhave, dhammehi samannāgato paṇḍito viyatto sappuriso akkhataṁ anupahataṁ attānaṁ pariharati, anavajjo ca hoti ananuvajjo viññūnaṁ, bahuñca puññaṁ pasavati. Katamehi catūhi?",
+      "sujato": "When an astute, competent true person has four qualities they keep themselves healthy and whole. They don’t deserve to be blamed and criticized by sensible people, and they brim with much merit. What four?"
+    },
+    {
+      "from": "an4.222:2.3",
+      "to": "an4.222:2.4",
+      "en": "1. Acting well\n2. Speaking well\n3. Thinking well\n4. Seeing clearly\n\n\"With these four things, a wise, capable, good person goes through life undamaged and unhurt. They're not at fault, wise people don't criticize them, and they create a lot of good karma.\"\n\n*(Seeing clearly is often called Right View, the first step of the Noble Eightfold Path. Its opposite is called Wrong View.)*",
+      "pali": "Kāyasucaritena, vacīsucaritena, manosucaritena, sammādiṭṭhiyā— imehi kho, bhikkhave, catūhi dhammehi samannāgato paṇḍito viyatto sappuriso akkhataṁ anupahataṁ attānaṁ pariharati, anavajjo ca hoti ananuvajjo viññūnaṁ; bahuñca puññaṁ pasavatī”ti.",
+      "sujato": "Good conduct by way of body, speech, and mind, and right view. When an astute, competent true person possesses these four qualities they keep themselves healthy and whole. They don’t deserve to be blamed and criticized by sensible people, and they brim with much merit.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.222:2.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.222:1.1",
+        "problem": "\"By their own doing\" is an added explanation: the Pāli only says the person carries themselves about damaged and hurt, and the same phrase is translated without it in 1.4.",
+        "pali": "khataṁ upahataṁ attānaṁ pariharati",
+        "before": "The Buddha said to the monks:\n\n\"A foolish, incapable, bad person with four things goes through life damaged and hurt by their own doing. They're at fault, wise people criticize them, and they create a lot of bad karma. Which four?"
+      }
+    ],
+    "open_questions": [
+      "\"khataṁ upahataṁ attānaṁ pariharati\" is literally \"carries himself about dug up/wounded and injured\". I read it as going through life damaged and hurt. In 1.1, \"by their own doing\" makes explicit the reflexive sense of attānaṁ pariharati (they keep themselves that way); cut it if you want a stricter rendering.",
+      "\"apuñña\" and \"puñña\" (demerit and merit) are given as \"bad karma\" and \"good karma\". The Pāli does not use the word kamma here. Is this the house wording you want?",
+      "The Pāli has no opening narration, only the address \"bhikkhave\" (monks). I moved that address into \"The Buddha said to the monks:\", as in the published talks \"Trades\" and \"Eight Excuses to Lie Down\".",
+      "attānaṁ pariharati: \"goes through life\" takes it as carrying oneself about. It could also mean \"keeps themselves\" damaged or whole, which would make the person's own part in it more explicit. The title, \"Four Ways to Damage Yourself\", leans toward that second sense.",
+      "puñña and apuñña are translated as \"good karma\" and \"bad karma\". Should the site keep this as its house wording for merit and its opposite?"
+    ]
+  }
+}

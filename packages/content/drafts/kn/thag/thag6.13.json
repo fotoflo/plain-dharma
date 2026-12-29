@@ -1,0 +1,105 @@
+{
+  "uid": "thag6.13",
+  "status": "AI draft, not reviewed",
+  "title": "Your Last Night Is Getting Closer",
+  "subtitle": "A poem by the monk Sirimaṇḍa about old age, sickness, and death, and why there's no time to waste. Told in plain modern English.",
+  "pali_name": "Sirimaṇḍattheragāthā",
+  "category": "Life and death",
+  "tags": [
+    "death",
+    "aging",
+    "sickness",
+    "effort",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:19:05.783Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1099,
+    "output_tokens": 2960
+  },
+  "passages": [
+    {
+      "from": "thag6.13:1.1",
+      "to": "thag6.13:1.4",
+      "en": "> Rain soaks what's covered up.  \n> It doesn't soak what's open.  \n> So open up what's covered,  \n> and the rain won't soak it.",
+      "pali": "“Channamativassati, vivaṭaṁ nātivassati; Tasmā channaṁ vivaretha, evaṁ taṁ nātivassati.",
+      "sujato": "The rain saturates things that are covered up; it doesn’t saturate things that are open. Therefore you should open up a covered thing, so the rain will not saturate it."
+    },
+    {
+      "from": "thag6.13:2.1",
+      "to": "thag6.13:2.4",
+      "en": "> The world is struck down by death  \n> and surrounded by old age.  \n> The arrow of craving has gone into it,  \n> and it's always smoldering with desire.",
+      "pali": "Maccunābbhahato loko, jarāya parivārito; Taṇhāsallena otiṇṇo, icchādhūpāyito sadā.",
+      "sujato": "The world is beaten down by death and surrounded by old age. The dart of craving has struck it down, and it’s always fuming with desire."
+    },
+    {
+      "from": "thag6.13:3.1",
+      "to": "thag6.13:3.4",
+      "en": "> The world is struck down by death  \n> and hemmed in by old age.  \n> It's beaten all the time, with nowhere to shelter,  \n> like a thief taking his punishment.",
+      "pali": "Maccunābbhahato loko, parikkhitto jarāya ca; Haññati niccamattāṇo, pattadaṇḍova takkaro.",
+      "sujato": "The world is beaten down by death, caged by old age, beaten constantly without respite, like a criminal being flogged."
+    },
+    {
+      "from": "thag6.13:4.1",
+      "to": "thag6.13:4.4",
+      "en": "> They're coming like huge, blazing fires,  \n> these three: death, sickness, and old age.  \n> No one is strong enough to face them.  \n> No one is fast enough to run away.",
+      "pali": "Āgacchantaggikhandhāva, maccu byādhi jarā tayo; Paccuggantuṁ balaṁ natthi, javo natthi palāyituṁ.",
+      "sujato": "Three things are coming, like a wall of flame: death, disease, and old age. No power can stand before them, and no speed’s enough to flee."
+    },
+    {
+      "from": "thag6.13:5.1",
+      "to": "thag6.13:5.4",
+      "en": "> Don't let the day be wasted.  \n> Do something with it, a little or a lot.  \n> With every night you leave behind,  \n> your life is shorter by that much.",
+      "pali": "Amoghaṁ divasaṁ kayirā, appena bahukena vā; Yaṁ yaṁ vijahate rattiṁ, tadūnaṁ tassa jīvitaṁ.",
+      "sujato": "Don’t waste your day, a little or a lot. Every night that passes shortens your life by that much."
+    },
+    {
+      "from": "thag6.13:6.1",
+      "to": "thag6.13:6.4",
+      "en": "> Whether you're walking or standing,  \n> sitting or lying down,  \n> your last night is getting closer.  \n> This is no time for you to be careless.",
+      "pali": "Carato tiṭṭhato vāpi, āsīnasayanassa vā; Upeti carimā ratti, na te kālo pamajjitun”ti.",
+      "sujato": "Walking or standing, sitting or lying down: your final night draws near; you have no time to be careless."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag6.13:6.5",
+      "pali": "… Sirimaṇḍo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag6.13:4.1",
+        "problem": "\"Great walls of fire\" follows Sujato's \"wall of flame\"; the Pāli says masses of fire, not walls.",
+        "pali": "Āgacchantaggikhandhāva",
+        "before": "> They're coming like great walls of fire,  \n> these three: death, sickness, and old age.  \n> No one is strong enough to face them.  \n> No one is fast enough to run away."
+      },
+      {
+        "from": "thag6.13:6.1",
+        "problem": "The last line repeats Sujato's \"you have no time to be careless\" word for word; the Pāli says this is not the time for you to be careless.",
+        "pali": "na te kālo pamajjituṁ",
+        "before": "> Whether you're walking or standing,  \n> sitting or lying down,  \n> your last night is getting closer.  \n> You have no time to be careless."
+      }
+    ],
+    "open_questions": [
+      "1.1-1.4: The verse doesn't say what is 'covered'. It also appears in Udāna 5.5, where the setting is a monk hiding his wrongdoing, so it is usually read as being about hiding faults versus admitting them. I kept the image unexplained, as the Pāli does. Would a short italic note help readers?",
+      "3.3: 'attāṇo' is read as 'without shelter or protection' (a + tāṇa), giving 'with nowhere to shelter'. Sujato has 'without respite'.",
+      "3.4: 'takkaro' is read as 'thief' (Sanskrit taskara). Sujato has the broader 'criminal'. 'Pattadaṇḍo' is literally 'who has received the rod or punishment', so the punishment may specifically be a beating.",
+      "4.1: 'aggikhandhā' is literally 'masses of fire'. 'Great walls of fire' is chosen for the sense of something advancing, and is close to Sujato's 'wall of flame'. 'Great masses of fire' would be more literal.",
+      "5.2: 'appena bahukena vā' ('by a little or by a lot') has no stated verb of its own. I take it as how the day is kept from being wasted, and supplied 'Do something with it' to make that clear.",
+      "Verse 1 (channaṁ / vivaṭaṁ) also appears in Udāna 5.5, where the setting is the monks' recitation of the rules, and it is traditionally read as being about hiding or admitting one's faults. The draft leaves the image unexplained, as the Pāli does. Should a short italic note say this?",
+      "In 2.4, icchādhūpāyito can be taken as smoking or smoldering with desire, or as being burned or fumigated by it. The draft's \"smoldering with desire\" is a reasonable choice, but a Pāli reader may want to confirm it."
+    ]
+  }
+}

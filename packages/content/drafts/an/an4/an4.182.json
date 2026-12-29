@@ -1,0 +1,70 @@
+{
+  "uid": "an4.182",
+  "status": "AI draft, not reviewed",
+  "title": "Four Things No One Can Promise You",
+  "subtitle": "The Buddha lists four things that nobody can guarantee, not even a god. Told in plain modern English.",
+  "pali_name": "Pāṭibhogasutta",
+  "category": "Life and death",
+  "tags": [
+    "aging",
+    "sickness",
+    "death",
+    "karma",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:18:50.986Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0856,
+    "output_tokens": 1815
+  },
+  "passages": [
+    {
+      "from": "an4.182:1.1",
+      "to": "an4.182:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are four things that no one can guarantee: no holy man, no brahmin, no god, no Māra, no Brahmā, no one in the world.\n\n*(Brahmins were the priests of the time. Māra is the tempter in these talks, the one who tries to keep people from waking up. Brahmā is one of the highest gods.)*",
+      "pali": "“Catunnaṁ, bhikkhave, dhammānaṁ natthi koci pāṭibhogo— samaṇo vā brāhmaṇo vā devo vā māro vā brahmā vā koci vā lokasmiṁ.",
+      "sujato": "“There are four things that no one can guarantee— not an ascetic, a brahmin, a god, a Māra, a divinity, or anyone in the world."
+    },
+    {
+      "from": "an4.182:2.1",
+      "to": "an4.182:2.9",
+      "en": "\"Which four?\n\n1. \"No one can guarantee that what is bound to grow old won't grow old: no holy man, no brahmin, no god, no Māra, no Brahmā, no one in the world.\n2. \"No one can guarantee that what is bound to get sick won't get sick.\n3. \"No one can guarantee that what is bound to die won't die.\n4. \"And think of the bad things you yourself did in the past. They stain you, they lead to another life, they bring distress, they end in suffering, and they lead to birth, old age, and death in the future. No one can guarantee that they won't have their result: no holy man, no brahmin, no god, no Māra, no Brahmā, no one in the world.",
+      "pali": "Katamesaṁ catunnaṁ? ‘Jarādhammaṁ mā jīrī’ti natthi koci pāṭibhogo— samaṇo vā brāhmaṇo vā devo vā māro vā brahmā vā koci vā lokasmiṁ; ‘byādhidhammaṁ mā byādhiyī’ti natthi koci pāṭibhogo— samaṇo vā brāhmaṇo vā devo vā māro vā brahmā vā koci vā lokasmiṁ; ‘maraṇadhammaṁ mā mīyī’ti natthi koci pāṭibhogo— samaṇo vā brāhmaṇo vā devo vā māro vā brahmā vā koci vā lokasmiṁ; ‘yāni kho pana tāni pubbe attanā katāni pāpakāni kammāni saṅkilesikāni ponobhavikāni sadarāni dukkhavipākāni āyatiṁ jātijarāmaraṇikāni, tesaṁ vipāko mā nibbattī’ti natthi koci pāṭibhogo— samaṇo vā brāhmaṇo vā devo vā māro vā brahmā vā koci vā lokasmiṁ.",
+      "sujato": "What four? No one can guarantee that someone liable to old age will not grow old. No one can guarantee that someone liable to sickness will not get sick. No one can guarantee that someone liable to death will not die. No one can guarantee that the bad deeds done in past lives—corrupting, leading to future lives, hurtful, resulting in suffering and future rebirth, old age, and death—will not produce their result."
+    },
+    {
+      "from": "an4.182:3.1",
+      "to": "an4.182:3.2",
+      "en": "\"Those are the four things that no one can guarantee: no holy man, no brahmin, no god, no Māra, no Brahmā, no one in the world.\"",
+      "pali": "Imesaṁ kho, bhikkhave, catunnaṁ dhammānaṁ natthi koci pāṭibhogo— samaṇo vā brāhmaṇo vā devo vā māro vā brahmā vā koci vā lokasmin”ti.",
+      "sujato": "These are the four things that no one can guarantee— not an ascetic, a brahmin, a god, a Māra, a divinity, or anyone in the world.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.182:3.3",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "2.8: 'pubbe attanā katāni' literally means 'done by oneself in the past'. Sujato has 'done in past lives'. The Pāli doesn't limit it to past lives, so this version says 'the bad things you yourself did in the past'.",
+      "2.2, 2.4, 2.6: 'jarādhammaṁ' and its parallels can be read as 'someone liable to old age' (Sujato) or 'what is liable to old age'. This version uses 'what is bound to', which covers both.",
+      "2.2, 2.4, 2.6, 2.8: the quoted wishes ('mā jīrī', 'may it not grow old') are folded into 'guarantee that it won't'. This follows the sense of pāṭibhogo, a guarantor or someone who stands surety.",
+      "1.1: the source opens directly with the Buddha's speech to the monks. 'The Buddha said to the monks' is supplied from 'bhikkhave' and from the style of the published talks.",
+      "In 2.8, 'pubbe attanā katāni' literally means 'done by oneself before'. Sujato takes it as deeds done in past lives; the draft's 'in the past' leaves it open, which stays closer to the Pāli. Should it stay open?",
+      "In 2.2, 2.4 and 2.6, 'jarādhammaṁ', 'byādhidhammaṁ' and 'maraṇadhammaṁ' can be read as 'what is' or 'someone who is' subject to aging, sickness and death. The draft uses 'what is'; Sujato uses 'someone'. Is the impersonal reading preferred?"
+    ]
+  }
+}

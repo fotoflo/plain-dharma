@@ -1,0 +1,79 @@
+{
+  "uid": "an9.16",
+  "status": "AI draft, not reviewed",
+  "title": "Nine Things to Keep Seeing",
+  "subtitle": "A short list of nine ways of seeing that lead to the deathless. Told in plain modern English.",
+  "pali_name": "Saññāsutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "impermanence",
+    "death",
+    "not-self",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:39:08.491Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0833,
+    "output_tokens": 2265
+  },
+  "passages": [
+    {
+      "from": "an9.16:1.1",
+      "to": "an9.16:1.2",
+      "en": "\"Monks, there are nine perceptions, nine ways of seeing things, that bring great results and great benefits when you develop them and practice them often. They lead into the deathless, and the deathless is where they end. Which nine?",
+      "pali": "“Navayimā, bhikkhave, saññā bhāvitā bahulīkatā mahapphalā honti mahānisaṁsā amatogadhā amatapariyosānā. Katamā nava?",
+      "sujato": "“Mendicants, these nine perceptions, when developed and cultivated, are very fruitful and beneficial. Their objective and culmination is freedom from death. What nine?"
+    },
+    {
+      "from": "an9.16:1.3",
+      "to": "an9.16:1.3",
+      "en": "1. Seeing that the body is ugly\n2. Keeping death in mind\n3. Seeing that food is repulsive\n4. Seeing nothing in the whole world to delight in\n5. Seeing that things don't last\n6. Seeing the suffering in what doesn't last\n7. Seeing that what is suffering is not self\n8. Keeping your mind on letting go\n9. Keeping your mind on the fading away of desire",
+      "pali": "Asubhasaññā, maraṇasaññā, āhāre paṭikūlasaññā, sabbaloke anabhiratasaññā, aniccasaññā, anicce dukkhasaññā, dukkhe anattasaññā, pahānasaññā, virāgasaññā—",
+      "sujato": "The perceptions of ugliness, death, repulsiveness of food, dissatisfaction with the whole world, impermanence, suffering in impermanence, not-self in suffering, giving up, and fading away."
+    },
+    {
+      "from": "an9.16:1.4",
+      "to": "an9.16:1.4",
+      "en": "\"When you develop these nine perceptions and practice them often, they bring great results and great benefits. They lead into the deathless, and the deathless is where they end.\"\n\n*(\"The deathless\" is another name for nirvana.)*",
+      "pali": "imā kho, bhikkhave, nava saññā, bhāvitā bahulīkatā mahapphalā honti mahānisaṁsā amatogadhā amatapariyosānā”ti.",
+      "sujato": "These nine perceptions, when developed and cultivated, are very fruitful and beneficial. Their objective and culmination is freedom from death.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an9.16:1.5",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an9.16:1.3",
+        "problem": "\"Seeing death\", \"Seeing the giving up\" and \"Seeing the fading away\" are stiff and unclear: the first sounds like watching someone die, and the last doesn't say what fades, so it reads like a repeat of \"things don't last\" when virāga means the fading of desire.",
+        "pali": "maraṇasaññā … pahānasaññā, virāgasaññā",
+        "before": "1. Seeing that the body is ugly\n2. Seeing death\n3. Seeing that food is repulsive\n4. Seeing nothing in the whole world to delight in\n5. Seeing that things don't last\n6. Seeing the suffering in what doesn't last\n7. Seeing that what is suffering is not self\n8. Seeing the giving up\n9. Seeing the fading away"
+      }
+    ],
+    "open_questions": [
+      "amatogadha: ogadha can mean 'plunging into, grounded in' or, as Sujato takes it, 'having as objective'. I chose 'lead into the deathless'.",
+      "amata: Sujato has 'freedom from death'. I kept the more literal 'the deathless' and explained it in a note as a name for nirvana.",
+      "asubhasaññā: the Pāli says only 'perception of ugliness'. I supplied 'the body', following the explanation of this perception in AN 10.60. Remove it if you want only what this text states.",
+      "pahānasaññā and virāgasaññā: the Pāli doesn't say here what is given up or what fades away. AN 10.60 explains them as giving up harmful thoughts and as the fading away of craving that is nirvana. I left both open, so items 8 and 9 read a little bare.",
+      "The Pāli names no speaker or place. I added no 'The Buddha said to the monks' opening, though the published short talks have one.",
+      "Virāgasaññā: the Pāli has only virāga, which can mean \"fading away\" or \"dispassion\". The correction says \"the fading away of desire\" so it isn't confused with impermanence. Is naming desire acceptable here?",
+      "Asubhasaññā: the Pāli says only \"ugly\" or \"unattractive\" and does not name the body. The draft supplies \"the body\", following the explanation of asubhasaññā in AN 10.60. Is that acceptable in the list itself?",
+      "Amatogadhā: the draft reads it as \"lead into the deathless\". It can also be taken as \"grounded in the deathless\". Which should be used?"
+    ]
+  }
+}

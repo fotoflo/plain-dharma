@@ -1,0 +1,53 @@
+{
+  "uid": "ja36",
+  "status": "AI draft, not reviewed",
+  "title": "The Tree Is on Fire",
+  "subtitle": "A four-line verse from the stories of the Buddha's past lives, warning birds to leave their tree. Told in plain modern English.",
+  "pali_name": "6. Sakuṇajātaka",
+  "category": "The Buddha and his students",
+  "tags": [
+    "fear",
+    "nature"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:30:13.630Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0623,
+    "output_tokens": 1537
+  },
+  "passages": [
+    {
+      "from": "ja36:1.1",
+      "to": "ja36:1.4",
+      "en": "> \"Birds, the tree you've made your home  \n> is giving off fire!  \n> Fly away, birds, in every direction!  \n> The danger comes from the very place you went for safety.\"",
+      "pali": "“Yaṁ nissitā jagatiruhaṁ vihaṅgamā, Svāyaṁ aggiṁ pamuñcati; Disā bhajatha vakkaṅgā, Jātaṁ saraṇato bhayan”ti.",
+      "sujato": "You sky-flyers staying near the great evergreen, this fire is emerging! Geese! Flee to the quarters! The threat is born from the refuge!"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja36:2.1",
+      "pali": "Sakuṇajātakaṁ chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "In 1.2, 'svāyaṁ' (so ayaṁ, 'this very one') is read as pointing back to the tree in 1.1, so the tree itself gives off fire. Sujato takes it with the fire: 'this fire is emerging'.",
+      "In 1.3, 'vakkaṅgā' can mean geese, as Sujato has it, or birds in general. I chose 'birds' because it matches 'vihaṅgamā' in 1.1 and the title, Sakuṇajātaka ('Bird').",
+      "In 1.1, 'jagatiruha' literally means 'grown from the earth', a poetic word for a tree. Sujato has 'great evergreen'; I kept the plain 'tree'.",
+      "The source given is only the verse. It doesn't name the speaker or tell the story, which comes from the commentary, so neither is added here. Should the published page include a short note giving that background?",
+      "ja36:1.3 vakkaṅgā: the draft takes it as a general poetic word for birds (literally 'crooked-winged' or similar), matching vihaṅgamā in 1.1. Sujato takes it as 'geese'. Is the general sense right here?",
+      "ja36:1.1 vihaṅgamā can be read as a vocative ('Birds, the tree you live in') or as a nominative ('the tree that birds live in'). The draft takes it as a vocative, in line with the plural command bhajatha in 1.3. Is that the preferred reading?"
+    ]
+  }
+}

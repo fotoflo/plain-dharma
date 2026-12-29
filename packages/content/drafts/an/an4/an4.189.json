@@ -1,0 +1,92 @@
+{
+  "uid": "an4.189",
+  "status": "AI draft, not reviewed",
+  "title": "Four Things to Know for Yourself",
+  "subtitle": "Four things to experience directly, and what you experience each one with. Told in plain modern English.",
+  "pali_name": "Sacchikaraṇīyasutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "wisdom",
+    "rebirth",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:19:23.689Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0976,
+    "output_tokens": 2517
+  },
+  "passages": [
+    {
+      "from": "an4.189:1.1",
+      "to": "an4.189:1.6",
+      "en": "The Buddha said to the monks:\n\n\"There are four kinds of things to experience for yourself. Which four?\n\n1. Things to experience with the **body**\n2. Things to experience with **memory**\n3. Things to experience with the **eye**\n4. Things to experience with **wisdom**",
+      "pali": "“Cattārome, bhikkhave, sacchikaraṇīyā dhammā. Katame cattāro? Atthi, bhikkhave, dhammā kāyena sacchikaraṇīyā; atthi, bhikkhave, dhammā satiyā sacchikaraṇīyā; atthi, bhikkhave, dhammā cakkhunā sacchikaraṇīyā; atthi, bhikkhave, dhammā paññāya sacchikaraṇīyā.",
+      "sujato": "“Mendicants, these four things should be realized. What four? There are things to be realized with direct meditative experience. There are things to be realized with recollection. There are things to be realized with vision. There are things to be realized with wisdom."
+    },
+    {
+      "from": "an4.189:1.7",
+      "to": "an4.189:1.8",
+      "en": "\"What do you experience for yourself with the body? The eight liberations.\n\n*(These are eight stages of deep stillness, each one freeing the mind further.)*",
+      "pali": "Katame ca, bhikkhave, dhammā kāyena sacchikaraṇīyā? Aṭṭha vimokkhā, bhikkhave, kāyena sacchikaraṇīyā.",
+      "sujato": "What things are to be realized with direct meditative experience? The eight liberations."
+    },
+    {
+      "from": "an4.189:2.1",
+      "to": "an4.189:2.2",
+      "en": "\"What do you experience for yourself with memory? Your past lives.",
+      "pali": "Katame ca, bhikkhave, dhammā satiyā sacchikaraṇīyā? Pubbenivāso, bhikkhave, satiyā sacchikaraṇīyo.",
+      "sujato": "What things are to be realized with recollection? Past lives."
+    },
+    {
+      "from": "an4.189:3.1",
+      "to": "an4.189:3.2",
+      "en": "\"What do you experience for yourself with the eye? How living beings die and are reborn.\n\n*(This is often called the divine eye, a psychic power, not ordinary eyesight.)*",
+      "pali": "Katame ca, bhikkhave, dhammā cakkhunā sacchikaraṇīyā? Sattānaṁ cutūpapāto, bhikkhave, cakkhunā sacchikaraṇīyo.",
+      "sujato": "What things are to be realized with vision? The passing away and rebirth of sentient beings."
+    },
+    {
+      "from": "an4.189:4.1",
+      "to": "an4.189:4.3",
+      "en": "\"What do you experience for yourself with wisdom? The end of what taints the mind.\n\n*(The original word is āsavas: wanting pleasure, wanting to go on existing, and not understanding how things are. They are what keep us being reborn.)*\n\n\"Those are the four kinds of things to experience for yourself.\"",
+      "pali": "Katame ca, bhikkhave, dhammā paññāya sacchikaraṇīyā? Āsavānaṁ khayo, bhikkhave, paññāya sacchikaraṇīyo. Ime kho, bhikkhave, cattāro sacchikaraṇīyā dhammā”ti.",
+      "sujato": "What things are to be realized with wisdom? The ending of defilements. These are the four things to be realized.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.189:4.4",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.189:4.1",
+        "problem": "The answer leaves the key word \"āsavas\" untranslated in the main text, so a reader with no background can't follow the sentence without the note.",
+        "pali": "Āsavānaṁ khayo, bhikkhave, paññāya sacchikaraṇīyo.",
+        "before": "\"What do you experience for yourself with wisdom? The end of the āsavas.\n\n*(The āsavas are the deep tendencies that keep us being reborn: wanting pleasure, wanting to go on existing, and not understanding.)*\n\n\"Those are the four kinds of things to experience for yourself.\""
+      }
+    ],
+    "open_questions": [
+      "kāyena (1.3, 1.7): literally 'with the body'. Sujato takes it as direct meditative experience. I kept the literal word, which preserves the set of four (body, memory, eye, wisdom), but a reader may take it as purely physical.",
+      "satiyā (1.4, 2.1): sati is usually 'mindfulness', but here its object is past lives, so I used 'memory'.",
+      "cakkhunā (1.5, 3.1): the Pāli says only 'with the eye'. The note identifies it as the divine eye (dibbacakkhu), based on the standard description of this knowledge elsewhere.",
+      "āsavānaṁ khayo (4.2): there is no house word for āsava, so I kept the Pāli and explained it in a note using the common list of three (kāma, bhava, avijjā). Is there a preferred plain term?",
+      "The Pāli has no opening narration. 'The Buddha said to the monks' is supplied from the address 'bhikkhave', as in the published AN talks.",
+      "1.3 and 1.8: kāyena is translated literally as \"with the body\". Sujato takes it as an idiom for direct personal experience in meditation, and the commentary explains it as the \"mental body\" (nāmakāya). Should the literal wording stand without a note?",
+      "1.8: The note calls the eight liberations \"stages of deep stillness, each one freeing the mind further\". The Pāli here doesn't explain them. Is that a fair short description of all eight, including the first three, which are about seeing forms and beauty?",
+      "4.2: āsava has no agreed house word. \"What taints the mind\" is used here; a reader of Pāli should confirm it and keep it the same across talks."
+    ]
+  }
+}

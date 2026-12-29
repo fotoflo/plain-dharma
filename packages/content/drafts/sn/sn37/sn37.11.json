@@ -1,0 +1,55 @@
+{
+  "uid": "sn37.11",
+  "status": "AI draft, not reviewed",
+  "title": "Five Things That Lead a Woman to Hell: Learning Little",
+  "subtitle": "The Buddha tells the monk Anuruddha five things that lead a woman to be reborn in hell, including having learned little. Told in plain modern English.",
+  "pali_name": "Appassutasutta",
+  "category": "Life and death",
+  "tags": [
+    "heaven and hell",
+    "women",
+    "rebirth",
+    "wisdom",
+    "faith"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:55:59.207Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0706,
+    "output_tokens": 1826
+  },
+  "passages": [
+    {
+      "from": "sn37.11:1.1",
+      "to": "sn37.11:1.4",
+      "en": "The Buddha said to the monk Anuruddha:\n\n\"Anuruddha, when a woman has five qualities, then after she dies and her body breaks up, she's reborn in a bad place, a place of misery: in hell. Which five?\n\n1. \"She has no faith.\n2. \"She has no shame about doing wrong.\n3. \"She isn't afraid of doing wrong.\n4. \"She has learned little.\n5. \"She has no wisdom.\n\n\"When a woman has these five qualities, Anuruddha, then after she dies and her body breaks up, she's reborn in a bad place, a place of misery: in hell.\"",
+      "pali": "“Pañcahi, anuruddha, dhammehi samannāgato mātugāmo …pe… nirayaṁ upapajjati. Katamehi pañcahi? Assaddho ca hoti, ahiriko ca hoti, anottappī ca hoti, appassuto ca hoti, duppañño ca hoti— imehi kho, anuruddha, pañcahi dhammehi samannāgato mātugāmo …pe… nirayaṁ upapajjatī”ti.",
+      "sujato": "“… They’re faithless, shameless, imprudent, unlearned, and witless. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn37.11:1.5",
+      "pali": "Ekādasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli abbreviates the rebirth formula (…pe…). It is filled in here from the standard wording, as in SN 37.5: 'kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjati'. The three near-synonyms before 'hell' (apāya, duggati, vinipāta) are condensed to 'a bad place, a place of misery'. Is that enough, or should all three be kept separate?",
+      "These segments don't name the speaker. The opening line 'The Buddha said to the monk Anuruddha' is supplied from the setting of this series and from the address 'anuruddha'.",
+      "Sujato translates mātugāmo with 'they', which hides that the talk is about women. The Pāli says 'a woman', so this version keeps it.",
+      "Ahirika and anottappī are a close pair. They are taken here as having no shame about doing wrong and no fear of doing wrong. Sujato has 'shameless' and 'imprudent'.",
+      "Appassuto literally means 'having heard little', which in this setting means having learned little of the teaching. The translation stays with 'learned little' because the Pāli doesn't say of what."
+    ]
+  }
+}

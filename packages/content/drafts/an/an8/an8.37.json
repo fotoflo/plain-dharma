@@ -1,0 +1,91 @@
+{
+  "uid": "an8.37",
+  "status": "AI draft, not reviewed",
+  "title": "Eight Ways a Good Person Gives",
+  "subtitle": "The Buddha lists eight things that make a gift a good one, then says it again in verse. Told in plain modern English.",
+  "pali_name": "Sappurisadānasutta",
+  "category": "Everyday life",
+  "tags": [
+    "generosity",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T01:01:10.535Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1014,
+    "output_tokens": 2745
+  },
+  "passages": [
+    {
+      "from": "an8.37:1.1",
+      "to": "an8.37:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are eight ways a good person gives. Which eight?",
+      "pali": "“Aṭṭhimāni, bhikkhave, sappurisadānāni. Katamāni aṭṭha?",
+      "sujato": "“Mendicants, there are these eight gifts of a true person. What eight?"
+    },
+    {
+      "from": "an8.37:1.3",
+      "to": "an8.37:1.4",
+      "en": "1. \"They give what's clean.\n2. \"They give what's fine.\n3. \"They give at the right time.\n4. \"They give what's proper to give.\n5. \"They give with careful thought.\n6. \"They give often.\n7. \"While they're giving, their heart is clear and trusting.\n8. \"After they've given, they're glad.\n\n\"Those are the eight ways a good person gives.",
+      "pali": "Suciṁ deti, paṇītaṁ deti, kālena deti, kappiyaṁ deti, viceyya deti, abhiṇhaṁ deti, dadaṁ cittaṁ pasādeti, datvā attamano hoti. Imāni kho, bhikkhave, aṭṭha sappurisadānānīti.",
+      "sujato": "Their gift is pure, good quality, timely, appropriate, intelligent, and regular. While giving their heart is confident, and afterwards they’re uplifted. These are the eight gifts of a true person."
+    },
+    {
+      "from": "an8.37:2.1",
+      "to": "an8.37:2.4",
+      "en": "> \"Clean and fine, at the right time,  \n> food and drink that are proper to give:  \n> they give these gifts again and again  \n> to those who live the holy life, who are like good fields.",
+      "pali": "Suciṁ paṇītaṁ kālena, kappiyaṁ pānabhojanaṁ; Abhiṇhaṁ dadāti dānaṁ, sukhettesu brahmacārisu.",
+      "sujato": "He gives pure, good quality, and timely gifts of appropriate food and drinks regularly to spiritual practitioners who are fertile fields of merit."
+    },
+    {
+      "from": "an8.37:3.1",
+      "to": "an8.37:3.4",
+      "en": "> \"They have no regrets  \n> after giving up many worldly things.  \n> Gifts given in this way  \n> are praised by those who see clearly.",
+      "pali": "Neva vippaṭisārissa, cajitvā āmisaṁ bahuṁ; Evaṁ dinnāni dānāni, vaṇṇayanti vipassino.",
+      "sujato": "They never regret giving away many things of the flesh. Discerning people praise giving such gifts."
+    },
+    {
+      "from": "an8.37:4.1",
+      "to": "an8.37:4.4",
+      "en": "> \"When someone wise makes an offering like this,  \n> with faith, and a mind that holds nothing back,  \n> that wise person is reborn  \n> in a happy world, free from harm.\"",
+      "pali": "Evaṁ yajitvā medhāvī, saddho muttena cetasā; Abyābajjhaṁ sukhaṁ lokaṁ, paṇḍito upapajjatī”ti.",
+      "sujato": "An intelligent person sacrifices like this, faithful, with a mind of letting go. Such an astute person is reborn in a happy, pleasing world.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an8.37:4.5",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an8.37:4.1",
+        "problem": "\"Is reborn, in their wisdom, in a happy world\" is awkward and can be misread, since paṇḍito simply names the person who is reborn, and \"a mind that lets go\" stays very close to Sujato's \"a mind of letting go\".",
+        "pali": "saddho muttena cetasā … paṇḍito upapajjati",
+        "before": "> \"A wise person who makes an offering like this,  \n> with faith, and with a mind that lets go,  \n> is reborn, in their wisdom,  \n> in a happy world, free from harm.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli names no speaker or setting. \"The Buddha said to the monks\" is supplied from the address \"bhikkhave\", as in the published talk Eight Excuses to Lie Down.",
+      "viceyya deti (1.3) means giving after investigating or choosing. It could mean choosing the gift, choosing who receives it, or both. \"With careful thought\" leaves this open.",
+      "kappiya (1.3, 2.2) means proper or allowable, probably what monks are allowed to accept. The Pāli doesn't spell this out, so the translation says only \"proper to give\".",
+      "cittaṁ pasādeti (1.3) covers both clearing or brightening the mind and making it confident. \"Clear and trusting\" keeps both senses.",
+      "sukhettesu (2.4) is literally \"in good fields\". Sujato adds \"of merit\", which is the usual meaning of the image but isn't in the Pāli, so it is left out. \"Like\" was added to make the metaphor easier to follow.",
+      "muttena cetasā (4.2) is literally \"with a freed mind\". In a verse about giving it is read as open-handed, a mind that lets go, and not as full liberation, since the person is reborn.",
+      "abyābajjhaṁ (4.3) can mean free from harm, ill will or affliction. \"Free from harm\" is used here, where Sujato has \"pleasing\".",
+      "1.3 viceyya deti: the word means giving after sorting or choosing. It may refer to choosing the gift, choosing who receives it, or both. The draft's \"with careful thought\" leaves this open. Should it say \"They choose carefully\"?",
+      "4.3 abyābajjhaṁ: \"free from harm\" could also be \"free from pain\" or \"free from ill will\". Which fits best for the world of rebirth here?"
+    ]
+  }
+}

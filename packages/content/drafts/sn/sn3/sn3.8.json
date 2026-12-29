@@ -1,0 +1,78 @@
+{
+  "uid": "sn3.8",
+  "status": "AI draft, not reviewed",
+  "title": "Who Do You Love Most?",
+  "subtitle": "A king and queen admit that they each love themselves most, and the king tells the Buddha. Told in plain modern English.",
+  "pali_name": "Mallikāsutta",
+  "category": "Everyday life",
+  "tags": [
+    "kindness",
+    "compassion",
+    "violence",
+    "marriage",
+    "kings"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:58:08.268Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0942,
+    "output_tokens": 1905
+  },
+  "passages": [
+    {
+      "from": "sn3.8:1.1",
+      "to": "sn3.8:1.3",
+      "en": "This happened at Sāvatthī. King Pasenadi of Kosala was on the upper floor of his palace with Queen Mallikā, and he asked her:",
+      "pali": "Sāvatthinidānaṁ. Tena kho pana samayena rājā pasenadi kosalo mallikāya deviyā saddhiṁ uparipāsādavaragato hoti. Atha kho rājā pasenadi kosalo mallikaṁ deviṁ etadavoca:",
+      "sujato": "At Sāvatthī. Now at that time King Pasenadi of Kosala was upstairs in the royal longhouse together with Queen Mallikā. Then the king said to the queen,"
+    },
+    {
+      "from": "sn3.8:1.4",
+      "to": "sn3.8:1.7",
+      "en": "\"Mallikā, is there anyone you love more than yourself?\"\n\n\"No, great king, there's no one I love more than myself. What about you? Is there anyone you love more than yourself?\"\n\n\"No, Mallikā. There's no one I love more than myself, either.\"",
+      "pali": "“atthi nu kho te, mallike, kocañño attanā piyataro”ti? “Natthi kho me, mahārāja, kocañño attanā piyataro. Tuyhaṁ pana, mahārāja, atthañño koci attanā piyataro”ti? “Mayhampi kho, mallike, natthañño koci attanā piyataro”ti.",
+      "sujato": "“Mallikā, is there anyone more dear to you than yourself?” “No, Great King, there isn’t. But is there anyone more dear to you than yourself?” “For me also, Mallikā, there’s no one.”"
+    },
+    {
+      "from": "sn3.8:2.1",
+      "to": "sn3.8:2.8",
+      "en": "Then the king came down from the palace and went to see the Buddha. He bowed, sat down to one side, and said:\n\n\"Sir, I was on the upper floor of the palace with Queen Mallikā, and I asked her if there was anyone she loved more than herself. She said there wasn't, and she asked me the same thing. I told her there's no one I love more than myself, either.\"",
+      "pali": "Atha kho rājā pasenadi kosalo pāsādā orohitvā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho rājā pasenadi kosalo bhagavantaṁ etadavoca: “idhāhaṁ, bhante, mallikāya deviyā saddhiṁ uparipāsādavaragato mallikaṁ deviṁ etadavocaṁ: ‘atthi nu kho te, mallike, kocañño attanā piyataro’ti? Evaṁ vutte, bhante, mallikā devī maṁ etadavoca: ‘natthi kho me, mahārāja, kocañño attanā piyataro. Tuyhaṁ pana, mahārāja, atthañño koci attanā piyataro’ti? Evaṁ vuttāhaṁ, bhante, mallikaṁ deviṁ etadavocaṁ: ‘mayhampi kho, mallike, natthañño koci attanā piyataro’”ti.",
+      "sujato": "Then King Pasenadi of Kosala came downstairs from the stilt longhouse, went to the Buddha, bowed, sat down to one side, and told him what had happened."
+    },
+    {
+      "from": "sn3.8:3.1",
+      "to": "sn3.8:3.1",
+      "en": "The Buddha understood what this meant, and he spoke this verse:",
+      "pali": "Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ gāthaṁ abhāsi:",
+      "sujato": "Then, understanding this matter, on that occasion the Buddha spoke this verse:"
+    },
+    {
+      "from": "sn3.8:4.1",
+      "to": "sn3.8:4.4",
+      "en": "> \"Search in every direction with your mind,  \n> and you won't find anyone you love more than yourself.  \n> Others, each of them, love themselves the same way.  \n> So if you care about yourself, don't hurt anyone else.\"",
+      "pali": "“Sabbā disā anuparigamma cetasā, Nevajjhagā piyataramattanā kvaci; Evaṁ piyo puthu attā paresaṁ, Tasmā na hiṁse paramattakāmo”ti.",
+      "sujato": "“Having explored every quarter with the mind, one finds no one dearer than oneself. Likewise for others, each holds themselves dear; so one who desires self-knowledge <j>would harm no other.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "4.4 paramattakāmo: the Pāli can be divided as param attakāmo, 'one who cares about himself should not harm another', or read as paramatthakāmo/paramattakāmo, 'one who desires the highest good' or 'the highest self'. I followed the first, with param as the object of hiṁse, because it fits the verse's argument from self-love. Sujato has 'one who desires self-knowledge', which reads more into attakāmo than the context requires.",
+      "1.4 piyataro: literally 'dearer'. I used 'love more than' as the plain wording. 'Dear' is slightly broader than 'love', so please check that this feels right, including in the title.",
+      "1.2 uparipāsādavaragato: I used 'on the upper floor of his palace'. Sujato takes pāsāda as a stilt longhouse. The Pāli makes clear only that it is a fine royal building with an upper level.",
+      "sn3.8:4.4 attakāmo: the draft takes it as 'one who cares about themselves' (na hiṁse param attakāmo), which follows directly from piyo attā in the line before. Sujato reads it as 'one who desires self-knowledge'. The draft's reading seems better supported, but a Pāli reader should confirm it.",
+      "sn3.8:1.4 and 4.2 piyataro attanā: this literally means 'dearer than oneself', and the draft uses 'love more than yourself' throughout. The sense is the same, but a Pāli reader may want to decide whether 'dear' (piya) should be kept distinct from 'love'."
+    ]
+  }
+}

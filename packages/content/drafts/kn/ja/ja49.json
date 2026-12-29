@@ -1,0 +1,58 @@
+{
+  "uid": "ja49",
+  "status": "AI draft, not reviewed",
+  "title": "Waiting for the Stars",
+  "subtitle": "A short verse, from a story of a past life, about a fool who waits for lucky stars. Told in plain modern English.",
+  "pali_name": "9. Nakkhattajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "belief",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:30:40.122Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0595,
+    "output_tokens": 1423
+  },
+  "passages": [
+    {
+      "from": "ja49:1.1",
+      "to": "ja49:1.4",
+      "en": "> While a fool waits for lucky stars,  \n> the good he could have had goes by.  \n> The good is its own lucky star.  \n> What can the stars do?",
+      "pali": "Nakkhattaṁ paṭimānentaṁ, attho bālaṁ upaccagā; Attho atthassa nakkhattaṁ, kiṁ karissanti tārakā”ti.",
+      "sujato": "Waiting for a constellation, a fool lets the good pass them by. The good is the constellation of the good; for what do the stars matter?"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja49:2.1",
+      "pali": "Nakkhattajātakaṁ navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja49:1.1",
+        "problem": "The last line adds \"in the sky\", which is not in the Pāli, and \"What will the stars do?\" reads like a literal question when the Pāli is asking what the stars could possibly achieve.",
+        "pali": "kiṁ karissanti tārakā",
+        "before": "> While a fool waits for lucky stars,  \n> the good he could have had goes by.  \n> The good itself is its own lucky star.  \n> What will the stars in the sky do?"
+      }
+    ],
+    "open_questions": [
+      "Attha can mean good, benefit, goal or profit. I used 'the good' in both places so the repetition in the Pāli still shows. In the commentary's story the 'good' that is lost is a marriage arrangement, but the verse doesn't say so, so I left that out.",
+      "Nakkhatta means a constellation, and by extension the lucky time fixed by it. 'Lucky stars' makes the astrology clear to a modern reader; 'lucky' is implied, not stated. 'In the sky' is also added, to separate tārakā (stars) from nakkhatta.",
+      "The source gives only the verse, which ends with a closing quote mark (ti) but names no speaker. In the commentary's story a wise man says it. Should the page have a short note giving that background?",
+      "\"Attho\" can mean the good, a benefit, or the goal or business at hand. The draft's \"the good\" is kept in both places, but a Pāli reader may prefer \"what he was after\" for \"attho\" in line 2 and \"getting it is its own lucky star\" for \"attho atthassa nakkhattaṁ\" in line 3."
+    ]
+  }
+}

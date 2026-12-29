@@ -1,0 +1,70 @@
+{
+  "uid": "sn17.22",
+  "status": "AI draft, not reviewed",
+  "title": "The Most Beautiful Woman in the Land",
+  "subtitle": "The Buddha warns his monks that fame can grip a man's mind when even the most beautiful woman can't. Told in plain modern English.",
+  "pali_name": "Kalyāṇīsutta",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "greed"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:43:07.188Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0824,
+    "output_tokens": 2346
+  },
+  "passages": [
+    {
+      "from": "sn17.22:1.1",
+      "to": "sn17.22:1.2",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, getting things, being honored, and being famous are brutal. They're bitter and harsh, and they get in the way of reaching the highest safety there is.",
+      "pali": "Sāvatthiyaṁ viharati. “Dāruṇo, bhikkhave, lābhasakkārasiloko …pe…",
+      "sujato": "At Sāvatthī. “Possessions, honor, and popularity are grim …"
+    },
+    {
+      "from": "sn17.22:1.3",
+      "to": "sn17.22:1.3",
+      "en": "\"The most beautiful woman in the land, alone with a man, may not take over his mind. But getting things, being honored, and being famous can still take over that same man's mind.",
+      "pali": "na tassa, bhikkhave, janapadakalyāṇī ekā ekassa cittaṁ pariyādāya tiṭṭhati yassa lābhasakkārasiloko cittaṁ pariyādāya tiṭṭhati.",
+      "sujato": "Even if you’re alone with the finest lady in the land she might not occupy your mind, but possessions, honor and popularity would still occupy your mind."
+    },
+    {
+      "from": "sn17.22:1.4",
+      "to": "sn17.22:1.4",
+      "en": "\"That's how brutal they are. They're bitter and harsh, and they get in the way of reaching the highest safety there is. So train yourselves like this: 'When we get things, or honor, or fame, we'll let go of them. We won't let them take over our minds.'\"",
+      "pali": "Evaṁ dāruṇo kho, bhikkhave, lābhasakkārasiloko …pe…",
+      "sujato": "So grim are possessions, honor, and popularity. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn17.22:1.5",
+      "pali": "evañhi vo, bhikkhave, sikkhitabban”ti."
+    },
+    {
+      "id": "sn17.22:1.6",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli abbreviates (…pe…) in 1.2 and 1.4. I filled these in from the standard formula at the start of this collection (SN 17.1): bitter, harsh, an obstacle to the unsurpassed safety (yogakkhema), and the closing training. Please check the wording matches the other SN 17 talks.",
+      "In 1.3 the Pāli says literally that the woman does not take over the mind of the one whose mind is taken over by gain, honor, and fame. I read this, as Sujato does, as a comparison: he may resist her and still be gripped by fame. It could also mean that a man already gripped by fame has no room left for her.",
+      "Janapadakalyāṇī (\"the beauty of the land\") is translated as \"the most beautiful woman in the land\". Sujato has \"the finest lady in the land\". The Pāli ekā ekassa (\"one woman with one man\") is taken to mean the two are alone together.",
+      "In 1.3, \"na tassa … cittaṁ pariyādāya tiṭṭhati yassa lābhasakkārasiloko cittaṁ pariyādāya tiṭṭhati\" is a plain statement about one man: she does not take over the mind of the man whose mind is taken over by gain, honor and fame. The draft, like Sujato, reads it as a comparison of strength (\"may not\" / \"can still\"). Should it be put more flatly, as \"doesn't\" / \"does\"?",
+      "The …pe… in 1.2 and 1.4 is filled out from the standard formula of this collection (kaṭuko pharuso antarāyiko anuttarassa yogakkhemassa adhigamāya, and in 1.4 also the closing training instruction). Please confirm against the full wording in SN 17.1."
+    ]
+  }
+}

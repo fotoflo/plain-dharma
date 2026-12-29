@@ -1,0 +1,76 @@
+{
+  "uid": "an7.77",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Marks of an Expert in the Monks' Rules",
+  "subtitle": "The Buddha lists seven things that make a monk an expert in the rules monks live by. Told in plain modern English.",
+  "pali_name": "Tatiyavinayadharasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "wisdom",
+    "meditation",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:56:36.882Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0906,
+    "output_tokens": 2381
+  },
+  "passages": [
+    {
+      "from": "an7.77:1.1",
+      "to": "an7.77:1.2",
+      "en": "\"Monks, a monk with seven qualities is an expert in the monks' rules. Which seven?",
+      "pali": "“Sattahi, bhikkhave, dhammehi samannāgato bhikkhu vinayadharo hoti. Katamehi sattahi?",
+      "sujato": "“Mendicants, a mendicant with seven qualities is an expert in the monastic law. What seven?"
+    },
+    {
+      "from": "an7.77:1.3",
+      "to": "an7.77:1.9",
+      "en": "1. \"He knows what breaks the rules.\n2. \"He knows what doesn't break the rules.\n3. \"He knows which offenses are light.\n4. \"He knows which offenses are serious.\n5. \"He stands firm in the rules, and nothing can shake him.\n6. \"He can enter the four stages of deep stillness whenever he wants, with no trouble or difficulty. They belong to the higher mind, and they're a pleasant way to live in this very life.\n7. \"The corruptions of his mind have ended. So, in this very life, he has reached freedom of mind and freedom through wisdom, with no corruption left. He knows this for himself, he has experienced it, and he lives in it.\n\n*(The four stages of deep stillness are the four jhānas, states of deep meditation.)*",
+      "pali": "Āpattiṁ jānāti, anāpattiṁ jānāti, lahukaṁ āpattiṁ jānāti, garukaṁ āpattiṁ jānāti, vinaye kho pana ṭhito hoti asaṁhīro, catunnaṁ jhānānaṁ ābhicetasikānaṁ diṭṭhadhammasukhavihārānaṁ nikāmalābhī hoti akicchalābhī akasiralābhī, āsavānaṁ khayā anāsavaṁ cetovimuttiṁ paññāvimuttiṁ diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharati.",
+      "sujato": "They know what is an offense. They know what is not an offense. They know what is a light offense. They know what is a heavy offense. They’re firm and unfaltering in the training. They get the four absorptions—blissful meditations in this life that belong to the higher mind—when they want, without trouble or difficulty. They realize the undefiled freedom of heart and freedom by wisdom, and live having realized it with their own insight in this very life due to the ending of defilements."
+    },
+    {
+      "from": "an7.77:1.10",
+      "to": "an7.77:1.10",
+      "en": "\"A monk with these seven qualities is an expert in the monks' rules.\"",
+      "pali": "Imehi kho, bhikkhave, sattahi dhammehi samannāgato bhikkhu vinayadharo hotī”ti.",
+      "sujato": "A mendicant with these seven qualities is an expert in the monastic law.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.77:1.11",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an7.77:1.3",
+        "problem": "In item 7, \"deep\" is not in the Pāli, and \"have no corruption in them\" and \"through his own direct knowledge\" are stiff, scholarly English; the other items are unchanged.",
+        "pali": "āsavānaṁ khayā anāsavaṁ cetovimuttiṁ paññāvimuttiṁ diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharati",
+        "before": "1. \"He knows what breaks the rules.\n2. \"He knows what doesn't break the rules.\n3. \"He knows which offenses are light.\n4. \"He knows which offenses are serious.\n5. \"He stands firm in the rules, and nothing can shake him.\n6. \"He can enter the four stages of deep stillness whenever he wants, with no trouble or difficulty. They belong to the higher mind, and they're a pleasant way to live in this very life.\n7. \"The deep corruptions of his mind have ended. So, in this very life, he has reached a freedom of mind and a freedom through wisdom that have no corruption in them. He has experienced this for himself, through his own direct knowledge, and he lives in it.\n\n*(The four stages of deep stillness are the four jhānas, states of deep meditation.)*"
+      }
+    ],
+    "open_questions": [
+      "1.7 vinaye ṭhito: vinaya could mean the monastic rules or training more broadly (Sujato: 'the training'). I chose 'the rules' because the same word is in vinayadhara, the subject of the talk.",
+      "1.9 āsava has no house word. I used 'deep corruptions of his mind'; please confirm or supply a preferred term for use across the talks.",
+      "1.8 jhāna has no fixed house word. I used 'stages of deep stillness', following 'deep stillness' in Two Kinds of Thought, and explained it in a note.",
+      "The segments give no speaker or setting. I added no 'The Buddha said to the monks' line, since it isn't in the Pāli here; the published short talks do open with one, so you may want to add it.",
+      "1.7: does vinaye ṭhito mean firm in keeping the monks' rules, or firm in his command of the Vinaya as a body of learning, so that he can't be swayed when questioned about it? The draft's \"stands firm in the rules\" leans toward the first.",
+      "1.9: is \"corruptions\" the best plain word for āsava, and does it match the wording used in the other talks?"
+    ]
+  }
+}

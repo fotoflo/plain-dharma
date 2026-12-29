@@ -1,0 +1,68 @@
+{
+  "uid": "sn36.2",
+  "status": "AI draft, not reviewed",
+  "title": "Three Kinds of Feeling",
+  "subtitle": "The Buddha names three kinds of feeling, and says in a short verse how to see them. Told in plain modern English.",
+  "pali_name": "Sukhasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "impermanence",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:49:22.369Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0824,
+    "output_tokens": 2133
+  },
+  "passages": [
+    {
+      "from": "sn36.2:1.1",
+      "to": "sn36.2:1.4",
+      "en": "The Buddha said to the monks:\n\n\"There are three kinds of feeling. Which three?\n\n1. Pleasant feelings\n2. Painful feelings\n3. Feelings that are neither painful nor pleasant\n\n\"Those are the three kinds of feeling.",
+      "pali": "“Tisso imā, bhikkhave, vedanā. Katamā tisso? Sukhā vedanā, dukkhā vedanā, adukkhamasukhā vedanā— imā kho, bhikkhave, tisso vedanāti.",
+      "sujato": "“Mendicants, there are these three feelings. What three? Pleasant, painful, and neutral feeling. These are the three feelings."
+    },
+    {
+      "from": "sn36.2:2.1",
+      "to": "sn36.2:3.4",
+      "en": "> \"Pleasant or painful,  \n> or neither of the two,  \n> inside or outside,  \n> every feeling there is:\n>\n> once you know, 'This is suffering.  \n> It deceives, and it falls apart,'  \n> and with touch after touch you see it pass,  \n> that's how your wanting for it fades.\"",
+      "pali": "Sukhaṁ vā yadi vā dukkhaṁ, adukkhamasukhaṁ saha; Ajjhattañca bahiddhā ca, yaṁ kiñci atthi veditaṁ. Etaṁ dukkhanti ñatvāna, mosadhammaṁ palokinaṁ; Phussa phussa vayaṁ passaṁ, evaṁ tattha virajjatī”ti.",
+      "sujato": "Whether it’s pleasant or painful, as well as what’s neutral, whatever there is that is felt internally and externally: having known, ‘this is suffering, deceptive, breaking apart’, seeing feelings vanish with every contact, that’s how they become free of desire for them.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn36.2:3.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn36.2:2.1",
+        "problem": "Two lines nearly repeat Sujato's wording (\"Whether it's pleasant or painful\", \"whatever there is that's felt\"), and the verse is turned into commands, where the Pāli describes how knowing and seeing lead to desire fading.",
+        "pali": "Sukhaṁ vā yadi vā dukkhaṁ … yaṁ kiñci atthi veditaṁ; ñatvāna … passaṁ, evaṁ tattha virajjati",
+        "before": "> \"Whether it's pleasant or painful,  \n> or neither one of the two,  \n> inside yourself or outside,  \n> whatever there is that's felt,\n>\n> know it: 'This is suffering.  \n> It deceives, and it falls apart.'  \n> Touch after touch, see it vanish.  \n> That's how you stop wanting it.\""
+      }
+    ],
+    "open_questions": [
+      "3.3 'Phussa phussa vayaṁ passaṁ': read as 'contacting again and again, seeing the vanishing', that is, seeing feelings vanish with each contact. 'Phussa phussa' can also be taken as knowing or experiencing the vanishing directly, again and again. 'Touch' here means contact through any of the six senses, not only physical touch.",
+      "3.4 'virajjati': some editions read 'vijānāti' ('understands') in this verse where it appears elsewhere. The text given here has 'virajjati', 'loses desire' or 'becomes dispassionate', translated as 'stop wanting it'.",
+      "2.3 'Ajjhattañca bahiddhā ca': translated literally as inside and outside. The verse doesn't say whether 'outside' means other people's feelings or feelings that come from outside things.",
+      "The Pāli given here has no opening that names the speaker. 'The Buddha said to the monks' was added to match the published talks, based on the address 'bhikkhave'.",
+      "In 3.3, \"phussa phussa\" is read here as repeated sense contact (\"touch after touch\"). It can also be read as touching the feelings again and again with understanding, and so seeing them pass. Which reading should the verse follow?",
+      "In 2.3, \"ajjhattañca bahiddhā ca\" is kept as a plain \"inside or outside\". It may mean one's own feelings and other people's. Does it need a short note?"
+    ]
+  }
+}

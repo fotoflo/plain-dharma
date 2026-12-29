@@ -1,0 +1,80 @@
+{
+  "uid": "sn2.17",
+  "status": "AI draft, not reviewed",
+  "title": "The Mind That's Always Afraid",
+  "subtitle": "A god named Subrahmā asks the Buddha if there's any way to be free of fear. Told in plain modern English.",
+  "pali_name": "Subrahmasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "fear",
+    "worry",
+    "effort",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:53:51.973Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1028,
+    "output_tokens": 3060
+  },
+  "passages": [
+    {
+      "from": "sn2.17:1.1",
+      "to": "sn2.17:1.1",
+      "en": "A young god named Subrahmā stood respectfully to one side and spoke to the Buddha in verse:",
+      "pali": "Ekamantaṁ ṭhito kho subrahmā devaputto bhagavantaṁ gāthāya ajjhabhāsi:",
+      "sujato": "Standing to one side, the godling Subrahmā addressed the Buddha in verse:"
+    },
+    {
+      "from": "sn2.17:2.1",
+      "to": "sn2.17:2.6",
+      "en": "> \"This mind is always frightened,  \n> this mind is always troubled,  \n> about problems that haven't come yet  \n> and problems that already have.  \n> If there's such a thing as being free from fear,  \n> I'm asking you: please tell me.\"",
+      "pali": "“Niccaṁ utrastamidaṁ cittaṁ, niccaṁ ubbiggamidaṁ mano; Anuppannesu kicchesu, atho uppatitesu ca; Sace atthi anutrastaṁ, taṁ me akkhāhi pucchito”ti.",
+      "sujato": "“This mind is always anxious, this mind is always stressed about stresses that haven’t arisen and those that have. If there is a state free of anxiety, please answer my question.”"
+    },
+    {
+      "from": "sn2.17:3.1",
+      "to": "sn2.17:3.4",
+      "en": "The Buddha answered:\n\n> \"Without waking up and making a strong effort,  \n> without guarding the senses,  \n> without letting go of everything,  \n> I see no safety for living beings.\"",
+      "pali": "“Nāññatra bojjhā tapasā, nāññatrindriyasaṁvarā; Nāññatra sabbanissaggā, sotthiṁ passāmi pāṇinan”ti.",
+      "sujato": "“Not without understanding and fervor, not without restraining the sense faculties, not without letting go of everything, do I see safety for living creatures.”"
+    },
+    {
+      "from": "sn2.17:4.1",
+      "to": "sn2.17:4.2",
+      "en": "That's what the Buddha said. Subrahmā was glad to hear it. He bowed, walked around the Buddha respectfully, keeping him on his right, and vanished on the spot.",
+      "pali": "Idamavoca …pe… tatthevantaradhāyīti.",
+      "sujato": "That is what the Buddha said. … The godling vanished right there."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn2.17:3.1",
+        "problem": "The meaning is right, but \"Without waking up and strong effort\" joins a verb to a bare noun, so the line trips a reader on the first pass.",
+        "pali": "Nāññatra bojjhā tapasā",
+        "before": "The Buddha answered:\n\n> \"Without waking up and strong effort,  \n> without guarding the senses,  \n> without letting go of everything,  \n> I see no safety for living beings.\""
+      }
+    ],
+    "open_questions": [
+      "2.3 kicchesu: I read this as 'troubles, difficulties' (kiccha), as in the text given. Some editions read kiccesu, 'duties, things to be done', which would make the fear about tasks still to come and tasks already here.",
+      "3.1 bojjhā tapasā: I read bojjhā as 'awakening' and tapas as strong spiritual effort. Sujato has 'understanding and fervor'. Some editions read bojjhaṅga, 'the factors of awakening', in place of bojjhā.",
+      "4.1 …pe…: the Pāli abbreviates the closing. I filled it in with the stock ending used for visiting gods (glad, bowed, walked around him keeping him on the right, vanished). Please check that this is the expansion you want.",
+      "1.1 devaputta: literally 'son of the gods'. I used 'young god'; Sujato has 'godling'. The house may want one fixed wording across this collection.",
+      "3.1: 'The Buddha answered' is added to mark the change of speaker, which the Pāli shows only by the closing and opening of quotations.",
+      "2.3: The text given reads kicchesu (troubles, difficulties), which the draft follows. Some editions may read kiccesu (duties, things to be done), which would make the line about tasks. Please check the variants.",
+      "3.1: bojjhā and tapasā can be taken as two things (awakening or understanding, and effort or austerity), as here. Some editions may read a compound with bojjhaṅga (the factors of awakening). Please confirm the reading, and whether \"strong effort\" is enough for tapas, which can also mean austerity.",
+      "4.1: The Pāli abbreviates (Idamavoca …pe…) and does not name who spoke. The draft fills it with the stock ending in which the Buddha is the speaker and the god is glad, bows, circles him and vanishes. Another stock ending has the god as the speaker and the Buddha approving. Please confirm which one is meant here."
+    ]
+  }
+}

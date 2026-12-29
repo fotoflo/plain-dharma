@@ -1,0 +1,102 @@
+{
+  "uid": "an5.105",
+  "status": "AI draft, not reviewed",
+  "title": "Five Ways to Live at Ease",
+  "subtitle": "The Buddha lists five things that let monks live comfortably with each other. Told in plain modern English.",
+  "pali_name": "Phāsuvihārasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "kindness",
+    "friendship"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:32:04.822Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0988,
+    "output_tokens": 2756
+  },
+  "passages": [
+    {
+      "from": "an5.105:1.1",
+      "to": "an5.105:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Monks, there are five ways to live at ease. Which five?",
+      "pali": "“Pañcime, bhikkhave, phāsuvihārā. Katame pañca?",
+      "sujato": "“Mendicants, there are these five ways of living comfortably. What five?"
+    },
+    {
+      "from": "an5.105:1.3",
+      "to": "an5.105:1.3",
+      "en": "1. \"A monk is always kind to his fellow monks in what he **does**, whether they're there to see it or not.\n2. \"He is always kind to them in what he **says**, whether they're there to hear it or not.\n3. \"He is always kind to them in what he **thinks**, whether they're there or not.",
+      "pali": "Idha, bhikkhave, bhikkhuno mettaṁ kāyakammaṁ paccupaṭṭhitaṁ hoti sabrahmacārīsu āvi ceva raho ca, mettaṁ vacīkammaṁ … mettaṁ manokammaṁ paccupaṭṭhitaṁ hoti sabrahmacārīsu āvi ceva raho ca.",
+      "sujato": "It’s when a mendicant consistently treats their spiritual companions with kindness by way of body, speech, and mind, both in public and in private."
+    },
+    {
+      "from": "an5.105:1.4",
+      "to": "an5.105:1.4",
+      "en": "4. \"He keeps the same **rules of good conduct** as his fellow monks, whether they're there or not. These rules are kept unbroken, with no holes, no stains, and no smudges. They set you free. Wise people praise them. They're kept without clinging, and they lead to a deeply focused mind.",
+      "pali": "Yāni tāni sīlāni akhaṇḍāni acchiddāni asabalāni akammāsāni bhujissāni viññuppasatthāni aparāmaṭṭhāni samādhisaṁvattanikāni, tathārūpehi sīlehi sīlasāmaññagato viharati sabrahmacārīhi āvi ceva raho ca.",
+      "sujato": "They live according to the precepts shared with their spiritual companions, both in public and in private. Those precepts are intact, impeccable, spotless, and unmarred, liberating, praised by sensible people, not mistaken, and leading to immersion."
+    },
+    {
+      "from": "an5.105:1.5",
+      "to": "an5.105:1.5",
+      "en": "5. \"He shares the same **way of seeing things** as his fellow monks, whether they're there or not. This way of seeing is noble. It leads the way out, and it takes whoever acts on it to the complete end of suffering.",
+      "pali": "Yāyaṁ diṭṭhi ariyā niyyānikā niyyāti takkarassa sammā dukkhakkhayāya, tathārūpāya diṭṭhiyā diṭṭhisāmaññagato viharati sabrahmacārīhi āvi ceva raho ca.",
+      "sujato": "They live according to the view shared with their spiritual companions, both in public and in private. That view is noble and emancipating, and delivers one who applies it to the complete ending of suffering."
+    },
+    {
+      "from": "an5.105:1.6",
+      "to": "an5.105:1.6",
+      "en": "\"Those, monks, are the five ways to live at ease.\"",
+      "pali": "Ime kho, bhikkhave, pañca phāsuvihārā”ti.",
+      "sujato": "These are the five ways of living comfortably.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.105:1.7",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.105:1.3",
+        "problem": "\"About them and to them\" is not in the Pāli, and \"when he's alone\" misreads the contrast, which is between acting openly in front of the others and acting out of their sight.",
+        "pali": "mettaṁ vacīkammaṁ … sabrahmacārīsu āvi ceva raho ca",
+        "before": "1. \"A monk is always kind in what he **does** for the monks he lives with, both in front of them and when he's alone.\n2. \"He is always kind in what he **says** about them and to them, both in front of them and when he's alone.\n3. \"He is always kind in what he **thinks** of them, both in front of them and when he's alone."
+      },
+      {
+        "from": "an5.105:1.4",
+        "problem": "\"They aren't something to cling to\" turns a description of how the rules are kept (not clung to) into a piece of advice, and \"when he's alone\" misses the sense of out of the others' sight.",
+        "pali": "aparāmaṭṭhāni … sabrahmacārīhi āvi ceva raho ca",
+        "before": "4. \"He keeps the same **rules of good conduct** as the monks he lives with, both in front of them and when he's alone. These rules are kept unbroken, with no holes, no stains, and no smudges. They set you free. Wise people praise them. They aren't something to cling to, and they lead to a deeply focused mind."
+      },
+      {
+        "from": "an5.105:1.5",
+        "problem": "\"When he's alone\" misses the sense of out of the others' sight, and the wording should match the other items because the Pāli phrase is the same.",
+        "pali": "sabrahmacārīhi āvi ceva raho ca",
+        "before": "5. \"He shares the same **way of seeing things** as the monks he lives with, both in front of them and when he's alone. This way of seeing is noble. It leads the way out, and it takes whoever acts on it to the complete end of suffering."
+      }
+    ],
+    "open_questions": [
+      "aparāmaṭṭhāni (1.4): literally 'not grasped' or 'not touched'. Sujato has 'not mistaken'. I followed the sense of not being held on to ('They aren't something to cling to'), which fits the use of parāmasati for grasping at rules. The commentaries explain it as not grasped through craving and views, or as beyond criticism.",
+      "raho (1.3 to 1.5): 'in private'. I read it as the monk being alone or out of the others' sight ('when he's alone'). It could also mean 'behind their backs', that is, when the companions are absent.",
+      "sabrahmacārī (1.3 to 1.5): literally 'companions in the holy life'. 'The monks he lives with' is plainer but slightly narrower, since the word can cover fellow practitioners who don't live in the same place.",
+      "bhujissāni (1.4): 'freeing', or 'belonging to a free person, not a slave'. I took it as 'They set you free', in line with the usual explanation that these rules free a person from slavery to craving.",
+      "The Pāli gives no setting or speaker. 'The Buddha said to the monks' was added to match the published talks from the same collection.",
+      "aparāmaṭṭhāni (1.4): is it best read as \"not clung to\" (not grasped through craving and views), as chosen here, or as \"not mistaken\" or \"beyond reproach\", as others take it?",
+      "āvi ceva raho ca: this is read as \"in their presence and out of their sight\". Should it instead be the more general \"openly and privately\"?"
+    ]
+  }
+}

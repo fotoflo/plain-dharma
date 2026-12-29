@@ -1,0 +1,76 @@
+{
+  "uid": "sn28.4",
+  "status": "AI draft, not reviewed",
+  "title": "Stillness Without \"I\"",
+  "subtitle": "Ānanda asks Sāriputta why he looks so clear and bright, and hears about a stillness with no thought of \"I\" in it. Told in plain modern English.",
+  "pali_name": "Upekkhāsutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "not-self",
+    "focus",
+    "pride"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:34:52.037Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1121,
+    "output_tokens": 3157
+  },
+  "passages": [
+    {
+      "from": "sn28.4:1.1",
+      "to": "sn28.4:1.4",
+      "en": "This happened at Sāvatthī. Ānanda saw Sāriputta coming and said to him:\n\n\"Sāriputta, my friend, your senses are so clear, and your face is pure and bright. How did you spend your meditation today?\"",
+      "pali": "Sāvatthinidānaṁ. Addasā kho āyasmā ānando …pe… “vippasannāni kho te, āvuso sāriputta, indriyāni; parisuddho mukhavaṇṇo pariyodāto. Katamenāyasmā sāriputto ajja vihārena vihāsī”ti?",
+      "sujato": "At Sāvatthī. Venerable Ānanda saw Venerable Sāriputta and said to him: “Reverend Sāriputta, your faculties are so very clear, and your complexion is pure and bright. What meditation were you practicing today?”"
+    },
+    {
+      "from": "sn28.4:2.1",
+      "to": "sn28.4:2.3",
+      "en": "\"My friend, I had let go of pleasure and pain, and the happiness and sadness from before had gone. I entered the fourth stage of deep stillness and stayed there. It is neither painful nor pleasant, and mindfulness is made pure by balance.\n\n*(These stages are called the jhānas. This is the fourth of four.)*\n\n\"But it never occurred to me, 'I'm entering the fourth stage,' or 'I've entered the fourth stage,' or 'I've come out of the fourth stage.'\"",
+      "pali": "“Idhāhaṁ, āvuso, sukhassa ca pahānā dukkhassa ca pahānā pubbeva somanassadomanassānaṁ atthaṅgamā adukkhamasukhaṁ upekkhāsatipārisuddhiṁ catutthaṁ jhānaṁ upasampajja viharāmi. Tassa mayhaṁ, āvuso, na evaṁ hoti: ‘ahaṁ catutthaṁ jhānaṁ samāpajjāmī’ti vā ‘ahaṁ catutthaṁ jhānaṁ samāpanno’ti vā ‘ahaṁ catutthā jhānā vuṭṭhito’ti vā”ti.",
+      "sujato": "“Reverend, with the giving up of pleasure and pain, and the disappearance of former happiness and sadness, I entered and remained in the fourth absorption, without pleasure or pain, with pure equanimity and mindfulness. But it didn’t occur to me: ‘I am entering the fourth absorption’ or ‘I have entered the fourth absorption’ or ‘I am emerging from the fourth absorption’.”"
+    },
+    {
+      "from": "sn28.4:2.4",
+      "to": "sn28.4:2.6",
+      "en": "\"That must be because you completely rooted out all sense of 'I' and 'mine' long ago, Sāriputta, along with the pride that lies buried underneath. That's why it didn't occur to you, 'I'm entering the fourth stage,' or 'I've entered the fourth stage,' or 'I've come out of the fourth stage.'\"",
+      "pali": "Tathā hi panāyasmato sāriputtassa dīgharattaṁ ahaṅkāramamaṅkāramānānusayā susamūhatā. Tasmā āyasmato sāriputtassa na evaṁ hoti: “‘ahaṁ catutthaṁ jhānaṁ samāpajjāmī’ti vā ‘ahaṁ catutthaṁ jhānaṁ samāpanno’ti vā ‘ahaṁ catutthā jhānā vuṭṭhito’ti vā”ti.",
+      "sujato": "“That must be because Venerable Sāriputta has long ago totally eradicated I-making, mine-making, and the underlying tendency to conceit. That’s why it didn’t occur to you: ‘I am entering the fourth absorption’ or ‘I have entered the fourth absorption’ or ‘I am emerging from the fourth absorption’.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn28.4:2.7",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn28.4:2.4",
+        "problem": "\"The deep-seated tendency to conceit\" is stiff, scholarly English where the house word for māna is \"pride\", and the draft drops the emphasis of su- (\"completely\") in susamūhatā.",
+        "pali": "ahaṅkāramamaṅkāramānānusayā susamūhatā",
+        "before": "\"That must be because you rooted out all sense of 'I' and 'mine' long ago, Sāriputta, along with the deep-seated tendency to conceit. That's why it didn't occur to you, 'I'm entering the fourth stage,' or 'I've entered the fourth stage,' or 'I've come out of the fourth stage.'\""
+      }
+    ],
+    "open_questions": [
+      "2.4-2.6: The Pāli does not mark who is speaking, and it refers to Sāriputta in the third person. These lines could be the narrator's comment. I gave them to Ānanda, as Sujato does, because the third person with a title is also a normal polite way to address someone.",
+      "1.2: The Pāli abbreviates here (…pe…). I finished it only with Ānanda seeing Sāriputta coming and speaking to him, which I recall from the fuller opening of SN 28.1. That opening also describes Sāriputta's alms round and his day's meditation in the Dark Forest. Should any of that be restored? Please check it against SN 28.1.",
+      "2.1: upekkhāsatipārisuddhi can mean mindfulness purified by equanimity, or purity of both equanimity and mindfulness (closer to Sujato). I chose the first, which is the traditional explanation, and used 'balance' for upekkhā.",
+      "2.3: vuṭṭhito is a past participle, so I wrote 'I've come out of', where Sujato has 'I am emerging from'.",
+      "In 2.4 to 2.6 the Pāli does not name the speaker and refers to Sāriputta in the third person (āyasmato sāriputtassa). The draft, like Sujato, gives these lines to Ānanda, speaking politely to Sāriputta. They could also be read as the narrator's comment. Is Ānanda the right choice?",
+      "In 1.2 the Pāli is abbreviated (…pe…). \"Saw Sāriputta coming\" relies on the full wording in the first talk of this chapter (SN 28.1), which is not in the segments supplied. Please confirm it against that text."
+    ]
+  }
+}

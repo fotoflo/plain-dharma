@@ -1,0 +1,65 @@
+{
+  "uid": "an9.58",
+  "status": "AI draft, not reviewed",
+  "title": "What the Buddha Meant by Calm",
+  "subtitle": "One monk asks another what the Buddha meant by \"calm,\" and the answer comes in nine steps. Told in plain modern English.",
+  "pali_name": "Passaddhisutta",
+  "category": "Meditation",
+  "tags": [
+    "peace",
+    "meditation",
+    "focus",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:43:17.443Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1247,
+    "output_tokens": 4623
+  },
+  "passages": [
+    {
+      "from": "an9.58:1.1",
+      "to": "an9.58:1.1",
+      "en": "\"Friend, people talk about 'calm.' What did the Buddha say calm is?\"\n\n\"Friend, there are nine steps. The Buddha called each of the first eight calm in a limited sense.\n\n1. \"A monk, away from pleasures and away from bad states of mind, enters the first stage of stillness. He has the joy and ease that come from being apart from those things, and there is still thinking and exploring.\n2. \"The thinking and exploring settle down. He enters the second stage, where his mind is clear, confident, and gathered into one. He has the joy and ease that come from stillness.\n3. \"The joy fades. He enters the third stage, balanced, mindful, and aware, and he feels ease in his body. This is what the noble ones mean when they say, 'Balanced and mindful, he lives at ease.'\n4. \"He leaves pleasure and pain behind, and the happiness and sadness he had before are gone. He enters the fourth stage, which is neither painful nor pleasant, with pure balance and mindfulness.\n5. \"He goes completely beyond perceptions of form. Perceptions of things pushing against the senses end, and he pays no attention to perceptions of difference. Seeing that 'space is endless,' he enters the state of endless space.\n6. \"He goes completely beyond that. Seeing that 'awareness is endless,' he enters the state of endless awareness.\n7. \"He goes completely beyond that. Seeing that 'there is nothing at all,' he enters the state of nothingness.\n8. \"He goes completely beyond that, and enters the state of neither perception nor non-perception.\n9. \"He goes completely beyond that too, and enters the state where perception and feeling stop. He sees with wisdom, and everything that was clouding his mind comes to an end. This the Buddha called calm in the full sense.\"",
+      "pali": "“‘Passaddhi, passaddhī’ti, āvuso, vuccati ….",
+      "sujato": "“Reverend, they speak of ‘tranquility’. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an9.58:1.2",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an9.58:1.1",
+        "problem": "In filling out the abbreviated Pāli, the draft adds a line that is not in the standard formula (\"goes into deep stillness, step by step\"), drops real content from it (the noble ones' words in the third stage, the earlier happiness and sadness ending in the fourth, the fading of other perceptions and the thoughts \"space is endless\", \"awareness is endless\" and \"there is nothing at all\"), and uses stiff wording such as \"a confident, unified mind\".",
+        "pali": "‘Passaddhi, passaddhī’ti, āvuso, vuccati …. (elided here; the standard formula it stands for includes: yaṁ taṁ ariyā ācikkhanti: ‘upekkhako satimā sukhavihārī’ti; pubbeva somanassadomanassānaṁ atthaṅgamā; paṭighasaññānaṁ atthaṅgamā nānattasaññānaṁ amanasikārā ‘ananto ākāso’ti; ‘anantaṁ viññāṇan’ti; ‘natthi kiñcī’ti)",
+        "before": "\"Friend, people talk about 'calm.' What did the Buddha say calm is?\"\n\n\"Friend, take a monk who goes into deep stillness, step by step. At each of the first eight steps, the Buddha called it calm in a limited sense.\n\n1. \"Away from pleasures and bad states of mind, he enters the first stage of stillness. There is joy and ease that come from being apart from those things, and there is still thinking and exploring.\n2. \"The thinking and exploring settle down. He enters the second stage, with a confident, unified mind, and joy and ease that come from stillness.\n3. \"The joy fades. He enters the third stage, balanced, mindful, and aware, feeling ease in his body.\n4. \"He leaves pleasure and pain behind. He enters the fourth stage, with pure balance and mindfulness.\n5. \"He goes completely beyond perceptions of form, and enters the state of endless space.\n6. \"He goes completely beyond that, and enters the state of endless awareness.\n7. \"He goes completely beyond that, and enters the state of nothingness.\n8. \"He goes completely beyond that, and enters the state of neither perception nor non-perception.\n9. \"He goes completely beyond that too, and enters the state where perception and feeling stop. He sees with wisdom, and everything that was clouding his mind comes to an end. This the Buddha called calm in the full sense.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli of AN 9.58 is only one abbreviated line: \"'Calm, calm,' friend, it is said ….\" The question and the nine-step answer are filled in from memory of the pattern in the neighbouring talks (AN 9.42-51 and 9.52 onward), which were not supplied. Please check the expansion against AN 9.52, or decide whether to publish only the bare line.",
+      "The line names no speakers. In the earlier talks of this pattern (from AN 9.42) Udāyī asks and Ānanda answers, but the text here does not say so, so they are left unnamed. The subtitle's \"one monk asks another\" rests on the address \"āvuso\" and on the pattern.",
+      "\"Limited sense\" and \"full sense\" translate pariyāyena and nippariyāyena, supplied from the parallel talks. Pariyāyena could also be put as \"in a way\" or \"in a certain sense\".",
+      "Passaddhi is translated \"calm\", matching the published mindfulness talk. Sujato has \"tranquility\".",
+      "The Pāli of this talk is only an opening line followed by an ellipsis. The question, the nine steps and the closing are filled in from the neighbouring talks (AN 9.42 and those after it). Please confirm that this is the intended expansion.",
+      "The speakers are not named in this segment. In AN 9.42, which seems to open the series, Udāyī asks and Ānanda answers. Should they be named here, or left as \"one monk asks another\"?",
+      "The contrast pariyāyena / nippariyāyena is given as \"in a limited sense\" / \"in the full sense\". It could also be \"in a way\" / \"without qualification\". Please confirm the choice and use it across the whole series.",
+      "\"Everything that was clouding his mind\" stands for āsavā (often \"defilements\" or \"taints\"). Is this the wording to use throughout?",
+      "Paṭighasaññā is given as \"perceptions of things pushing against the senses\", following the usual explanation as sensory impact. Is that the preferred reading?"
+    ]
+  }
+}

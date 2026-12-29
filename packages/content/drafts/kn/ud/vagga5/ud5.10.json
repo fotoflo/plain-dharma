@@ -1,0 +1,100 @@
+{
+  "uid": "ud5.10",
+  "status": "AI draft, not reviewed",
+  "title": "Steady in Body, Steady in Mind",
+  "subtitle": "The Buddha sees a monk named Cūḷapanthaka meditating nearby, and speaks a short verse. Told in plain modern English.",
+  "pali_name": "Cūḷapanthakasutta",
+  "category": "Meditation",
+  "tags": [
+    "mindfulness",
+    "meditation",
+    "death"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:15:03.639Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0897,
+    "output_tokens": 2235
+  },
+  "passages": [
+    {
+      "from": "ud5.10:1.1",
+      "to": "ud5.10:1.3",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery Anāthapiṇḍika had given. A monk named Cūḷapanthaka was sitting not far from him, with his legs crossed and his body straight, and his mindfulness set up in front of him.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena āyasmā cūḷapanthako bhagavato avidūre nisinno hoti pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya parimukhaṁ satiṁ upaṭṭhapetvā.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Now at that time Venerable Cūḷapanthaka was sitting not far from the Buddha, cross-legged, his body set straight, and mindfulness brought to the present."
+    },
+    {
+      "from": "ud5.10:2.1",
+      "to": "ud5.10:3.1",
+      "en": "The Buddha saw him sitting there like that. He understood what it meant, and he was moved to speak this verse:",
+      "pali": "Addasā kho bhagavā āyasmantaṁ cūḷapanthakaṁ avidūre nisinnaṁ pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya parimukhaṁ satiṁ upaṭṭhapetvā. Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi:",
+      "sujato": "The Buddha saw him meditating there. Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment:"
+    },
+    {
+      "from": "ud5.10:4.1",
+      "to": "ud5.10:4.6",
+      "en": "> \"With a steady body and a steady mind,  \n> whether standing, sitting, or lying down,  \n> a monk who keeps this mindfulness firmly in place  \n> will reach one height after another.  \n> And once he has reached them, one after another,  \n> he'll go where the King of Death can't see him.\"",
+      "pali": "“Ṭhitena kāyena ṭhitena cetasā, Tiṭṭhaṁ nisinno uda vā sayāno; Etaṁ satiṁ bhikkhu adhiṭṭhahāno, Labhetha pubbāpariyaṁ visesaṁ; Laddhāna pubbāpariyaṁ visesaṁ, Adassanaṁ maccurājassa gacche”ti.",
+      "sujato": "“Steady in body, steady in mind, standing, sitting or lying down: a mendicant focusing on this mindfulness gains an ever higher distinction. And when they have done so, they vanish from the King of Death.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud5.10:4.7",
+      "pali": "Dasamaṁ."
+    },
+    {
+      "id": "ud5.10:4.8",
+      "pali": "Soṇavaggo pañcamo."
+    },
+    {
+      "id": "ud5.10:5.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "ud5.10:5.1",
+      "pali": "Piyo appāyukā kuṭṭhī,"
+    },
+    {
+      "id": "ud5.10:5.2",
+      "pali": "kumārakā uposatho;"
+    },
+    {
+      "id": "ud5.10:5.3",
+      "pali": "Soṇo ca revato bhedo,"
+    },
+    {
+      "id": "ud5.10:5.4",
+      "pali": "sadhāya panthakena cāti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ud5.10:1.1",
+        "problem": "\"Mindful of what was right in front of him\" makes the things in front of him the object of his mindfulness, but the Pāli says he had set up mindfulness itself in front of him.",
+        "pali": "parimukhaṁ satiṁ upaṭṭhapetvā",
+        "before": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery Anāthapiṇḍika had given. A monk named Cūḷapanthaka was sitting not far from him, with his legs crossed and his body straight, mindful of what was right in front of him."
+      }
+    ],
+    "open_questions": [
+      "parimukhaṁ satiṁ upaṭṭhapetvā (1.3, 2.1): the exact sense of parimukhaṁ is disputed ('in front', 'around the mouth', 'to the present'). I chose 'mindful of what was right in front of him', close to the literal 'in front'.",
+      "pubbāpariyaṁ visesaṁ (4.4, 4.5): literally 'a distinction that is earlier-and-later', taken here as progress in successive stages, each higher than the last. The Pāli does not say what the stages are.",
+      "labhetha and gacche (4.4, 4.6) are optative, so they could be 'would' or 'may' reach and go. I used 'will', reading them as the expected result of the practice.",
+      "anāthapiṇḍikassa ārāme (1.2): the Pāli says only 'Anāthapiṇḍika's monastery'. 'Had given' rests on the well-known story of his donation; change it to 'Anāthapiṇḍika's monastery' if you want nothing beyond the text.",
+      "The title \"Steady in Body, Steady in Mind\" is word for word Sujato's line for 4.1 (ṭhitena kāyena ṭhitena cetasā). It can't be fixed as a passage correction, but it should be changed, for example to \"A Steady Body and a Steady Mind\".",
+      "parimukhaṁ (1.3) is disputed: literally \"in front\" or \"around the mouth\", and also read as \"to the fore\" or \"in the present\". The correction keeps the literal \"in front of him\". Should the site use one fixed wording for this stock phrase?",
+      "pubbāpariyaṁ visesaṁ (4.4, 4.5) is literally a distinction or attainment in which earlier is followed by later. The draft's \"one height after another\" takes it as successive stages of progress, which seems well supported, but \"height\" is an image the Pāli does not have. Is that acceptable?"
+    ]
+  }
+}

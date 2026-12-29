@@ -1,0 +1,76 @@
+{
+  "uid": "an5.107",
+  "status": "AI draft, not reviewed",
+  "title": "Five Things That Make a Monk Worthy of Gifts",
+  "subtitle": "A very short talk on the five qualities that make a monk worth giving to. Told in plain modern English.",
+  "pali_name": "Sīlasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "generosity",
+    "freedom",
+    "wisdom",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:32:02.476Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0749,
+    "output_tokens": 1783
+  },
+  "passages": [
+    {
+      "from": "an5.107:1.1",
+      "to": "an5.107:1.1",
+      "en": "The Buddha said to the monks:\n\n\"A monk who has five qualities deserves offerings, a guest's welcome, gifts, and hands pressed together in respect. For the world, he's the best field there is for planting good deeds.",
+      "pali": "“Pañcahi, bhikkhave, dhammehi samannāgato bhikkhu āhuneyyo hoti pāhuneyyo dakkhiṇeyyo añjalikaraṇīyo anuttaraṁ puññakkhettaṁ lokassa.",
+      "sujato": "“Mendicants, a mendicant with five qualities is worthy of offerings dedicated to the gods, worthy of hospitality, worthy of a religious donation, worthy of veneration with cupped palms, and is the supreme field of merit for the world."
+    },
+    {
+      "from": "an5.107:2.1",
+      "to": "an5.107:2.2",
+      "en": "\"Which five?\n\n1. \"His good conduct is fully developed.\n2. \"His deep focus is fully developed.\n3. \"His wisdom is fully developed.\n4. \"His freedom is fully developed.\n5. \"His knowing and seeing that he's free is fully developed.",
+      "pali": "Katamehi pañcahi? Idha, bhikkhave, bhikkhu sīlasampanno hoti, samādhisampanno hoti, paññāsampanno hoti, vimuttisampanno hoti, vimuttiñāṇadassanasampanno hoti.",
+      "sujato": "What five? It’s when a mendicant is accomplished in ethics, immersion, wisdom, freedom, and the knowledge and vision of freedom."
+    },
+    {
+      "from": "an5.107:3.1",
+      "to": "an5.107:3.1",
+      "en": "\"A monk who has these five qualities deserves offerings, a guest's welcome, gifts, and hands pressed together in respect. For the world, he's the best field there is for planting good deeds.\"",
+      "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgato bhikkhu āhuneyyo hoti pāhuneyyo dakkhiṇeyyo añjalikaraṇīyo anuttaraṁ puññakkhettaṁ lokassā”ti.",
+      "sujato": "A mendicant with these five qualities is worthy of offerings dedicated to the gods, worthy of hospitality, worthy of a religious donation, worthy of veneration with cupped palms, and is the supreme field of merit for the world.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.107:3.2",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.107:2.1",
+        "problem": "Item 1 adds a gloss (\"he acts well\") that the Pāli does not have, since sīlasampanno is a single term like the other four, and \"complete in\" is stiff English throughout the list.",
+        "pali": "sīlasampanno hoti, samādhisampanno hoti, paññāsampanno hoti, vimuttisampanno hoti, vimuttiñāṇadassanasampanno hoti",
+        "before": "\"Which five?\n\n1. \"He is complete in how he lives: he acts well.\n2. \"He is complete in stillness of mind.\n3. \"He is complete in wisdom.\n4. \"He is complete in freedom.\n5. \"He is complete in knowing and seeing that he's free."
+      }
+    ],
+    "open_questions": [
+      "Āhuneyya: Sujato takes this as worthy of 'offerings dedicated to the gods', from the word's background in Vedic sacrifice. The Pāli has no separate word for gods, so this draft says 'offerings'.",
+      "Puññakkhetta ('field of merit'): rendered as a field for 'planting good deeds'. The Pāli image is that gifts given to such a person bear good results for the giver. The draft leaves that result implied. Should a short italic note explain it?",
+      "Sīla: rendered as 'how he lives: he acts well', since the house words have no fixed term for it. 'Ethics' or 'good conduct' would be shorter.",
+      "The Pāli starts directly with the Buddha's words. 'The Buddha said to the monks' was added as a frame, following the published talks 'Trades' and 'Eight Excuses to Lie Down'.",
+      "Puññakkhettaṁ is literally a \"field of merit\": gifts given to such a monk bring good results to the giver. Does \"the best field there is for planting good deeds\" carry enough of that, or should merit be made explicit?",
+      "Vimuttiñāṇadassana is taken here as knowing and seeing that one is free. Should it stay that way, or be the more literal \"knowledge and vision of freedom\"?"
+    ]
+  }
+}

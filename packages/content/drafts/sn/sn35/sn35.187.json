@@ -1,0 +1,63 @@
+{
+  "uid": "sn35.187",
+  "status": "AI draft, not reviewed",
+  "title": "The Senses Won't Last in the Future",
+  "subtitle": "A very short talk on the six senses in the future, from the eye to the mind. Told in plain modern English.",
+  "pali_name": "Ajjhattānāgatāniccasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:42:48.198Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0869,
+    "output_tokens": 2839
+  },
+  "passages": [
+    {
+      "from": "sn35.187:1.1",
+      "to": "sn35.187:1.1",
+      "en": "The Buddha said to the monks:\n\n\"Monks, the eye that is still to come won't last. The ear that is still to come won't last. The nose that is still to come won't last. The tongue that is still to come won't last. The body that is still to come won't last. The mind that is still to come won't last.\"",
+      "pali": "“Cakkhu, bhikkhave, aniccaṁ anāgataṁ …pe… jivhā aniccā anāgatā …pe… mano anicco anāgato.",
+      "sujato": "“Mendicants, in the future the eye, ear, nose, tongue, body, and mind will be impermanent …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn35.187:1.2",
+      "pali": "Evaṁ passaṁ …pe…"
+    },
+    {
+      "id": "sn35.187:1.3",
+      "pali": "nāparaṁ itthattāyāti pajānātī”ti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn35.187:1.1",
+        "problem": "\"The eye in the future won't last\" is awkward and easily reads as \"in the future, the eye will stop lasting,\" as if it lasts now, but the Pāli says that the future eye, the one that hasn't come yet, is impermanent.",
+        "pali": "Cakkhu, bhikkhave, aniccaṁ anāgataṁ … mano anicco anāgato",
+        "before": "The Buddha said to the monks:\n\n\"Monks, the eye in the future won't last. The ear in the future won't last. The nose in the future won't last. The tongue in the future won't last. The body in the future won't last. The mind in the future won't last.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli names only the eye, tongue and mind, with '…pe…' between them. The ear, nose and body are filled in from the standard list of six senses.",
+      "This talk belongs to a heavily abbreviated series. The full form probably goes on to say that someone who sees this loses interest in the senses and becomes free. The segment supplied has no such ending and no '…pe…' after the last item, so none was added. Should the published version include it?",
+      "'Aniccaṁ anāgataṁ' can be read as 'the future eye is impermanent' or, as Sujato has it, 'in the future the eye will be impermanent'. 'The eye in the future won't last' is meant to stay close to the first reading. It should not be taken to mean that the eye lasts now.",
+      "The opening line 'The Buddha said to the monks' is not in the segment. It was added to show who is speaking, as in the published talk 'Eight Excuses to Lie Down'.",
+      "The title, \"The Senses Won't Last in the Future,\" has the same ambiguity as the passage: it can suggest that the senses last now. Something like \"Future Senses Won't Last Either\" or \"The Senses Still to Come Won't Last\" would be closer to anāgata as a description of the senses.",
+      "The supplied segment stops after the mind, and Sujato's line ends with an ellipsis. Neighbouring talks in this series go on to say that a student who sees this lets go and is freed (evaṁ passaṁ …). Should the full Pāli be checked for a missing or abbreviated ending? Nothing was added here because the supplied Pāli doesn't contain it."
+    ]
+  }
+}

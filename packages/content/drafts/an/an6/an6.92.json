@@ -1,0 +1,74 @@
+{
+  "uid": "an6.92",
+  "status": "AI draft, not reviewed",
+  "title": "Six Things You Can't Do Once You See Clearly",
+  "subtitle": "The Buddha lists six things that are impossible for someone who has come to see clearly. Told in plain modern English.",
+  "pali_name": "Paṭhamaabhabbaṭṭhānasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "rebirth",
+    "faith"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:49:25.259Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0864,
+    "output_tokens": 2401
+  },
+  "passages": [
+    {
+      "from": "an6.92:1.1",
+      "to": "an6.92:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Monks, there are six things that can't happen. Which six?",
+      "pali": "“Chayimāni, bhikkhave, abhabbaṭṭhānāni. Katamāni cha?",
+      "sujato": "“Mendicants, these six things can’t be done. What six?"
+    },
+    {
+      "from": "an6.92:1.3",
+      "to": "an6.92:1.3",
+      "en": "\"Someone who has come to see clearly can't:\n\n1. Live without respecting and honoring the Teacher\n2. Live without respecting and honoring the teaching\n3. Live without respecting and honoring the community\n4. Live without respecting and honoring the training\n5. Go back to anything that shouldn't be gone back to\n6. Be reborn into an eighth life\n\n*(Someone who sees clearly in this way is usually called a stream-enterer: someone who has reached the first stage of awakening, and will be reborn seven more times at most.)*",
+      "pali": "Abhabbo diṭṭhisampanno puggalo satthari agāravo viharituṁ appatisso, abhabbo diṭṭhisampanno puggalo dhamme agāravo viharituṁ appatisso, abhabbo diṭṭhisampanno puggalo saṅghe agāravo viharituṁ appatisso, abhabbo diṭṭhisampanno puggalo sikkhāya agāravo viharituṁ appatisso, abhabbo diṭṭhisampanno puggalo anāgamanīyaṁ vatthuṁ paccāgantuṁ, abhabbo diṭṭhisampanno puggalo aṭṭhamaṁ bhavaṁ nibbattetuṁ.",
+      "sujato": "An individual accomplished in view can’t live disrespectful and irreverent toward the Teacher, the teaching, the Saṅgha, or the training. They can’t establish their belief on unreliable grounds. And they can’t generate an eighth rebirth."
+    },
+    {
+      "from": "an6.92:1.4",
+      "to": "an6.92:1.4",
+      "en": "\"Those are the six things that can't happen.\"",
+      "pali": "Imāni kho, bhikkhave, cha abhabbaṭṭhānānī”ti.",
+      "sujato": "These are the six things that can’t be done.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.92:1.5",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an6.92:1.3",
+        "problem": "The note presents Sujato's phrase \"accomplished in view\" as what the original says, and \"without respect and reverence\" is stiff and churchy.",
+        "pali": "diṭṭhisampanno puggalo; agāravo viharituṁ appatisso",
+        "before": "\"Someone who has come to see clearly can't:\n\n1. Live without respect and reverence for the Teacher\n2. Live without respect and reverence for the teaching\n3. Live without respect and reverence for the community\n4. Live without respect and reverence for the training\n5. Go back to anything that shouldn't be gone back to\n6. Be reborn into an eighth life\n\n*(The original says someone \"accomplished in view.\" This is usually called a stream-enterer: someone who has reached the first stage of awakening, and will be reborn seven more times at most.)*"
+      }
+    ],
+    "open_questions": [
+      "Item 5, anāgamanīyaṁ vatthuṁ paccāgantuṁ: the wording is literally 'to come back to a thing not to be come to', and the text doesn't say what the thing is. Sujato takes it as basing beliefs on unreliable grounds. The commentary, as I recall it (not checked here), explains it as the five dangers (such as killing) and the wrong views. I kept it general.",
+      "Item 6, aṭṭhamaṁ bhavaṁ: 'an eighth life' is counted from stream-entry, following the standard teaching of seven more lives at most. The note says this, but the sutta itself does not.",
+      "The source has no opening narration. 'The Buddha said to the monks' is supplied from the address 'bhikkhave', as in the published talks.",
+      "Saṅgha is translated 'community'. It could mean the community of monks or, more narrowly, the community of awakened disciples. The Pāli here doesn't specify.",
+      "In 1.3, anāgamanīyaṁ vatthuṁ paccāgantuṁ is literally to go back to a thing or ground that shouldn't be gone back to. Sujato takes it as basing beliefs on unreliable grounds; it may also cover wrong conduct. The draft keeps the literal, open sense. Should it be narrowed to views?"
+    ]
+  }
+}

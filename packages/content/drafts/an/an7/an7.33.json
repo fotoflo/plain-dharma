@@ -1,0 +1,79 @@
+{
+  "uid": "an7.33",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Things That Keep a Monk from Slipping Back",
+  "subtitle": "A god visits the Buddha at night and lists seven things to respect, including your own sense of shame. Told in plain modern English.",
+  "pali_name": "Hirigāravasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "teachers",
+    "gods",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:52:48.165Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0958,
+    "output_tokens": 2303
+  },
+  "passages": [
+    {
+      "from": "an7.33:1.1",
+      "to": "an7.33:1.1",
+      "en": "The Buddha said to the monks:\n\n\"Tonight, when the night was well along, a god of stunning beauty came to see me, lighting up the whole of Jeta's Grove. The god bowed, stood to one side, and said to me:",
+      "pali": "“Imaṁ, bhikkhave, rattiṁ aññatarā devatā abhikkantāya rattiyā abhikkantavaṇṇā kevalakappaṁ jetavanaṁ obhāsetvā yenāhaṁ tenupasaṅkami; upasaṅkamitvā maṁ abhivādetvā ekamantaṁ aṭṭhāsi. Ekamantaṁ ṭhitā kho, bhikkhave, sā devatā maṁ etadavoca:",
+      "sujato": "“Mendicants, tonight, a glorious deity, lighting up the entire Jeta’s Grove, came to me, bowed, stood to one side, and said to me:"
+    },
+    {
+      "from": "an7.33:1.2",
+      "to": "an7.33:1.5",
+      "en": "\"'Sir, there are seven things that keep a monk from slipping back. Which seven?\n\n1. Respect for the Teacher\n2. Respect for the teaching\n3. Respect for the community of monks\n4. Respect for the training\n5. Respect for deep focus\n6. Respect for the sense of shame that holds you back from doing wrong\n7. Respect for the fear of what comes from doing wrong\n\n\"'These are the seven things that keep a monk from slipping back.'",
+      "pali": "‘sattime, bhante, dhammā bhikkhuno aparihānāya saṁvattanti. Katame satta? Satthugāravatā, dhammagāravatā, saṅghagāravatā, sikkhāgāravatā, samādhigāravatā, hirigāravatā, ottappagāravatā. Ime kho, bhante, satta dhammā bhikkhuno aparihānāya saṁvattantī’ti.",
+      "sujato": "‘Sir, these seven things don’t lead to the decline of a mendicant. What seven? Respect for the Teacher, for the teaching, for the Saṅgha, for the training, for immersion, for conscience, and for prudence. These seven things don’t lead to the decline of a mendicant.’"
+    },
+    {
+      "from": "an7.33:1.6",
+      "to": "an7.33:1.7",
+      "en": "\"That's what the god said. Then the god bowed to me, walked around me respectfully, keeping me on the right, and vanished on the spot.",
+      "pali": "Idamavoca, bhikkhave, sā devatā. Idaṁ vatvā maṁ abhivādetvā padakkhiṇaṁ katvā tatthevantaradhāyīti.",
+      "sujato": "That is what that deity said. Then he bowed and respectfully circled me, keeping me on his right side, before vanishing right there."
+    },
+    {
+      "from": "an7.33:2.1",
+      "to": "an7.33:3.4",
+      "en": "> \"Respecting the Teacher, respecting the teaching,  \n> with keen respect for the community,  \n> respecting deep focus, making steady effort,  \n> with keen respect for the training,\n>\n> \"with a sense of shame, and a fear of doing wrong,  \n> looking up to others and full of respect,  \n> a monk like this can't slip back.  \n> He is close to nirvana.\"",
+      "pali": "Satthugaru dhammagaru, saṅghe ca tibbagāravo; Samādhigaru ātāpī, sikkhāya tibbagāravo. Hiriottappasampanno, sappatisso sagāravo; Abhabbo parihānāya, nibbānasseva santike”ti.",
+      "sujato": "One respectful of the Teacher and the teaching, keenly respecting the Saṅgha; respecting immersion, being energetic, and keenly respecting the training; endowed with conscience and prudence, reverential and respectful— it is impossible for them to decline; they have drawn near to extinguishment.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.33:3.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Hiri and ottappa (1.4, 3.1) have no exact English match. Sujato has 'conscience' and 'prudence'. I followed the traditional explanation: hiri is the inner shame that holds you back from wrongdoing, and ottappa is the fear of its consequences. The list spells this out, and the verse uses a shorter form.",
+      "Abhikkantāya rattiyā (1.1) is read as 'when the night was well along'. Some take it as late at night, others as the night being nearly over. Sujato leaves it out.",
+      "The Pāli gives no setting line or named speaker here. 'The Buddha said to the monks' is supplied from 'bhikkhave' and the first-person account.",
+      "Devatā is grammatically feminine but does not settle the god's sex. Sujato uses 'he'. I avoided a pronoun.",
+      "Saṅgha (1.4, 2.2) is given as 'the community of monks', following the house talks, though the word can also mean the community of awakened followers.",
+      "Sappatisso (3.2) is read as 'looking up to others', meaning deferential. The verse does not name who is looked up to.",
+      "The verse does not name its subject. 'A monk like this' is taken from the prose, which speaks of a bhikkhu.",
+      "an7.33:1.1: \"Imaṁ rattiṁ\" is literally \"this night\". The draft has \"Tonight\", but if the Buddha is speaking the next morning, \"Last night\" would be more natural. The Pāli here does not say when he is speaking.",
+      "an7.33:3.2: \"sappatisso\" (deferential, reverential) has no stated object. The draft's \"looking up to others\" supplies \"others\"; it could instead refer back to the things listed in the verse."
+    ]
+  }
+}

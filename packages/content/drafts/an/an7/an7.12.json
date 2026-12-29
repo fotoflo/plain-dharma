@@ -1,0 +1,94 @@
+{
+  "uid": "an7.12",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Hidden Habits of Mind",
+  "subtitle": "The Buddha names seven tendencies that lie deep in the mind, and says what it means to be rid of them. Told in plain modern English.",
+  "pali_name": "Dutiyaanusayasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "craving",
+    "desire",
+    "pride",
+    "doubt",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:51:26.258Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0999,
+    "output_tokens": 2452
+  },
+  "passages": [
+    {
+      "from": "an7.12:1.1",
+      "to": "an7.12:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Monks, you live the holy life to give up seven tendencies that lie deep in the mind, and to cut them out completely. Which seven?",
+      "pali": "“Sattannaṁ, bhikkhave, anusayānaṁ pahānāya samucchedāya brahmacariyaṁ vussati. Katamesaṁ sattannaṁ?",
+      "sujato": "“Mendicants, the spiritual life is lived to give up and cut out these seven underlying tendencies. What seven?"
+    },
+    {
+      "from": "an7.12:1.3",
+      "to": "an7.12:1.8",
+      "en": "1. The tendency to want pleasure\n2. The tendency to push away what you don't like\n3. The tendency to hold opinions about how things are\n4. The tendency to doubt\n5. The tendency to be proud\n6. The tendency to want another life\n7. The tendency to not understand",
+      "pali": "Kāmarāgānusayassa pahānāya samucchedāya brahmacariyaṁ vussati, paṭighānusayassa …pe… diṭṭhānusayassa … vicikicchānusayassa … mānānusayassa … bhavarāgānusayassa … avijjānusayassa pahānāya samucchedāya brahmacariyaṁ vussati.",
+      "sujato": "The underlying tendencies of sensual desire, aversion, views, doubt, conceit, desire to be reborn, and ignorance."
+    },
+    {
+      "from": "an7.12:1.9",
+      "to": "an7.12:1.9",
+      "en": "\"You live the holy life to give up these seven tendencies and cut them out completely.",
+      "pali": "Imesaṁ kho, bhikkhave, sattannaṁ anusayānaṁ pahānāya samucchedāya brahmacariyaṁ vussati.",
+      "sujato": "The spiritual life is lived to give up and cut out these seven underlying tendencies."
+    },
+    {
+      "from": "an7.12:2.1",
+      "to": "an7.12:2.7",
+      "en": "\"Say a monk has given up the tendency to want pleasure. He has cut it off at the root, like a palm tree with only bare ground left where it stood. It's gone, and it can never come up again.\n\n\"And say he has done the same with the other six: pushing away what he doesn't like, holding opinions, doubting, being proud, wanting another life, and not understanding. Each one is cut off at the root and gone, and it can never come up again.",
+      "pali": "Yato ca kho, bhikkhave, bhikkhuno kāmarāgānusayo pahīno hoti ucchinnamūlo tālāvatthukato anabhāvaṅkato āyatiṁ anuppādadhammo. Paṭighānusayo …pe… diṭṭhānusayo … vicikicchānusayo … mānānusayo … bhavarāgānusayo … avijjānusayo pahīno hoti ucchinnamūlo tālāvatthukato anabhāvaṅkato āyatiṁ anuppādadhammo.",
+      "sujato": "When a mendicant has given up the underlying tendencies of sensual desire, repulsion, views, doubt, conceit, desire to be reborn, and ignorance—cut them off at the root, made them like a palm stump, obliterated them, so they are unable to arise in the future—"
+    },
+    {
+      "from": "an7.12:2.8",
+      "to": "an7.12:2.8",
+      "en": "\"Then he's called a monk who has cut off craving and thrown off the chains. By rightly seeing through pride, he has put an end to suffering.\"",
+      "pali": "Ayaṁ vuccati, bhikkhave, bhikkhu acchecchi taṇhaṁ, vivattayi saṁyojanaṁ, sammā mānābhisamayā antamakāsi dukkhassā”ti.",
+      "sujato": "they’re called a mendicant who has cut off craving, cast off the fetters, and by rightly comprehending conceit has made an end of suffering.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.12:2.9",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an7.12:2.8",
+        "problem": "The Pāli says he ended suffering by rightly seeing through pride, but the draft makes these two separate achievements and turns \"rightly\" into \"completely\".",
+        "pali": "sammā mānābhisamayā antamakāsi dukkhassa",
+        "before": "\"Then he's called a monk who has cut off craving and thrown off the chains. He has completely seen through pride, and he has put an end to suffering.\""
+      }
+    ],
+    "open_questions": [
+      "anusaya: rendered 'tendencies that lie deep in the mind'. The word suggests something lying dormant or underlying; 'deep in the mind' carries that sense and is not a separate phrase in the Pāli.",
+      "The Pāli opens directly with the Buddha's words. 'The Buddha said to the monks' was added to identify the speaker, as in the published talks.",
+      "diṭṭhi: the Pāli says only 'views'. Here it means mistaken or fixed views, since the path also includes right view. 'Opinions about how things are' is meant to stay neutral; an editor may prefer 'fixed opinions'.",
+      "bhavarāga: literally 'desire for existence'. Rendered 'want another life', close to Sujato's 'desire to be reborn', but it could be read more broadly as wanting to go on existing.",
+      "tālāvatthukata: read as a palm whose site is left bare ('made like the ground where a palm stood'). Sujato and others take it as a palm stump. Either way, it cannot grow back.",
+      "vivattayi saṁyojanaṁ: editions vary between vivattayi and vāvattayi. Rendered 'thrown off the chains'; the published 'How to Stop Bad Thoughts' has 'broken the chains' for the same formula.",
+      "sammā mānābhisamayā: taken as rightly and fully understanding pride, using the published talks' 'seen through pride'. Some take abhisamaya here as breaking through or overcoming pride.",
+      "bhavarāga (1.7, 2.6): the draft has \"want another life\", close to Sujato's \"desire to be reborn\". The word can also mean wanting to go on existing in any form. Is \"want to keep existing\" better?",
+      "mānābhisamayā (2.8): abhisamaya can mean fully understanding pride or, as the commentary explains it, understanding it and giving it up. Is \"seeing through pride\" enough to carry both?"
+    ]
+  }
+}

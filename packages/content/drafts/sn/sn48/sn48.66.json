@@ -1,0 +1,88 @@
+{
+  "uid": "sn48.66",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Good Results of Five Strengths",
+  "subtitle": "What you can expect if you build up faith, energy, mindfulness, focus, and wisdom. Told in plain modern English.",
+  "pali_name": "Dutiyaphalasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "freedom",
+    "faith",
+    "wisdom",
+    "effort",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:01:30.118Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1196,
+    "output_tokens": 3485
+  },
+  "passages": [
+    {
+      "from": "sn48.66:1.1",
+      "to": "sn48.66:1.4",
+      "en": "The Buddha said to the monks:\n\n\"There are five strengths of mind. Which five?\n\n1. Faith\n2. Energy\n3. Mindfulness\n4. Deep focus\n5. Wisdom\n\n\"Those are the five.\n\n*(These are often called the Five Spiritual Faculties.)*",
+      "pali": "“Pañcimāni, bhikkhave, indriyāni. Katamāni pañca? Saddhindriyaṁ …pe… paññindriyaṁ— imāni kho, bhikkhave, pañcindriyāni.",
+      "sujato": "“Mendicants, there are these five faculties. What five? The faculties of faith, energy, mindfulness, immersion, and wisdom. These are the five faculties."
+    },
+    {
+      "from": "sn48.66:1.5",
+      "to": "sn48.66:1.6",
+      "en": "\"If you develop these five strengths and practice them a lot, you can expect seven good results. Which seven?",
+      "pali": "Imesaṁ kho, bhikkhave, pañcannaṁ indriyānaṁ bhāvitattā bahulīkatattā satta phalā sattānisaṁsā pāṭikaṅkhā. Katame satta phalā sattānisaṁsā?",
+      "sujato": "Because of developing and cultivating these five faculties, seven fruits and benefits can be expected. What seven?"
+    },
+    {
+      "from": "sn48.66:1.7",
+      "to": "sn48.66:1.13",
+      "en": "1. \"You become fully awakened early, in this very life.\n2. \"If not, you become fully awakened at the time of death.\n3. \"If that doesn't happen either, you've still broken the five lower chains, and you reach final nirvana in between this life and the next.\n4. \"If not, with those five chains broken, you reach final nirvana on landing in the next life.\n5. \"If not, with those five chains broken, you reach final nirvana without having to work at it.\n6. \"If not, with those five chains broken, you reach final nirvana by working at it.\n7. \"If not, with those five chains broken, you head upstream, all the way to the Akaniṭṭha realm.\n\n*(The five lower chains tie people to rebirth in this world of the senses: believing in a fixed self, doubt, clinging to rules and rituals, desire for pleasure, and ill will. Akaniṭṭha is the highest of the heavens where people who have broken them are reborn.)*",
+      "pali": "Diṭṭheva dhamme paṭikacca aññaṁ ārādheti, no ce diṭṭheva dhamme paṭikacca aññaṁ ārādheti, atha maraṇakāle aññaṁ ārādheti. No ce diṭṭheva dhamme aññaṁ ārādheti, no ce maraṇakāle aññaṁ ārādheti, atha pañcannaṁ orambhāgiyānaṁ saṁyojanānaṁ parikkhayā antarāparinibbāyī hoti, upahaccaparinibbāyī hoti, asaṅkhāraparinibbāyī hoti, sasaṅkhāraparinibbāyī hoti, uddhaṁsoto hoti akaniṭṭhagāmī.",
+      "sujato": "They attain enlightenment early on in this very life. If not, they attain enlightenment at the time of death. If not, with the ending of the five lower fetters, they’re extinguished between one life and the next … they’re extinguished upon landing … they’re extinguished without extra effort … they’re extinguished with extra effort … they head upstream, going to the Akaniṭṭha realm."
+    },
+    {
+      "from": "sn48.66:1.14",
+      "to": "sn48.66:1.14",
+      "en": "\"If you develop these five strengths and practice them a lot, these are the seven good results you can expect.\"",
+      "pali": "Imesaṁ kho, bhikkhave, pañcannaṁ indriyānaṁ bhāvitattā bahulīkatattā ime satta phalā sattānisaṁsā pāṭikaṅkhā”ti.",
+      "sujato": "Because of developing and cultivating these five faculties, these seven fruits and benefits can be expected.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn48.66:1.15",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn48.66:1.7",
+        "problem": "Item 3 adds \"before the next life is complete\", which the Pāli does not say and which is unclear; \"Or\" in items 4 to 7 hides that each result is the fallback if the one before is missed; and \"pushing hard\" overstates sasaṅkhāra, which only means with effort.",
+        "pali": "antarāparinibbāyī hoti ... asaṅkhāraparinibbāyī hoti, sasaṅkhāraparinibbāyī hoti",
+        "before": "1. \"You become fully awakened early, in this very life.\n2. \"If not, you become fully awakened at the time of death.\n3. \"If that doesn't happen either, you've still broken the five lower chains, and you reach final nirvana in between, before the next life is complete.\n4. \"Or, with those five chains broken, you reach final nirvana on landing in the next life.\n5. \"Or, with those five chains broken, you reach final nirvana without having to push.\n6. \"Or, with those five chains broken, you reach final nirvana by pushing hard.\n7. \"Or, with those five chains broken, you head upstream, all the way to the Akaniṭṭha realm.\n\n*(The five lower chains tie people to rebirth in this world of the senses: believing in a fixed self, doubt, clinging to rules and rituals, desire for pleasure, and ill will. Akaniṭṭha is the highest of the heavens where people who have broken them are reborn.)*"
+      }
+    ],
+    "open_questions": [
+      "1.1 indriya: rendered 'strengths of mind' because 'faculties' is not plain. This could collide with bala, the five powers, which have the same five members. If the site also translates the bala talks, a separate house word is needed.",
+      "1.7 paṭikacca: read as 'early' or 'beforehand', in contrast with the time of death in 1.8. Some editions read paṭihacca or paṭigacca.",
+      "1.9 antarāparinibbāyī: scholars disagree. Read here as reaching final nirvana between one life and the next. The Theravada commentaries, which reject an in-between state, take it as happening in the first half of the next life.",
+      "1.10 upahaccaparinibbāyī: read as 'on landing' in the next life, following the simile of the flying spark in AN 7.55. The commentaries take it as happening in the second half of that life, or close to its end.",
+      "1.10-1.13: the Pāli gives the breaking of the five lower fetters only in 1.9. It is repeated here for items 4 to 7 because the standard list applies it to all five kinds of non-returner.",
+      "1.1: the Pāli has no opening scene. 'The Buddha said to the monks' is supplied from the address 'bhikkhave', as in the published talks.",
+      "antarāparinibbāyī (1.9): the correction takes \"in between\" as between one life and the next. The Theravāda commentaries instead take it as within the first half of the next life. Which reading should the site follow?",
+      "upahaccaparinibbāyī (1.10): \"on landing in the next life\" follows the reading supported by the sparks simile in AN 7.55. The commentaries take it as after the midpoint of the next life, close to its end. Is \"on landing\" the right choice?",
+      "Items 4 to 7: the Pāli here simply lists the results without repeating \"no ce\" (if not). The correction supplies it from the fuller parallel in SN 46.3. Is that acceptable?",
+      "indriya is translated \"strengths\", which could be confused with the five bala (powers or strengths), a separate list with the same five items. Should the site use a different word for each?"
+    ]
+  }
+}

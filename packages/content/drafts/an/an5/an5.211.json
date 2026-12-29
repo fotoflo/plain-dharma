@@ -1,0 +1,70 @@
+{
+  "uid": "an5.211",
+  "status": "AI draft, not reviewed",
+  "title": "Five Dangers of Insulting Your Companions",
+  "subtitle": "The Buddha lists what a monk can expect if he abuses the people he lives and practices with. Told in plain modern English.",
+  "pali_name": "Akkosakasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "speech",
+    "community",
+    "conflict",
+    "heaven and hell",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:38:42.069Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.086,
+    "output_tokens": 2327
+  },
+  "passages": [
+    {
+      "from": "an5.211:1.1",
+      "to": "an5.211:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Say a monk abuses and insults his companions in the holy life, and speaks ill of the noble ones. He can expect five dangers. Which five?\n\n*(The \"noble ones\" are people who have awakened, or have reached one of the stages on the way there.)*",
+      "pali": "“Yo so, bhikkhave, bhikkhu akkosakaparibhāsako ariyūpavādī sabrahmacārīnaṁ, tassa pañca ādīnavā pāṭikaṅkhā. Katame pañca?",
+      "sujato": "“Mendicants, a mendicant who abuses and insults their spiritual companions, denouncing the noble ones, can expect these five drawbacks. What five?"
+    },
+    {
+      "from": "an5.211:1.3",
+      "to": "an5.211:1.3",
+      "en": "1. \"He's expelled, and his way forward is cut off.\n2. \"Or he breaks the rules in some other way that stains him.\n3. \"Or he comes down with a serious illness.\n4. \"He's confused when he dies.\n5. \"And when his body breaks up, after death, he's reborn in a state of misery, in a bad place, in a lower world, in hell.",
+      "pali": "Pārājiko vā hoti chinnaparipantho, aññataraṁ vā saṅkiliṭṭhaṁ āpattiṁ āpajjati, bāḷhaṁ vā rogātaṅkaṁ phusati, sammūḷho kālaṁ karoti, kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjati.",
+      "sujato": "They’re expelled, cut off, blocked out; or they commit a corrupt offense; or they contract a severe illness. They feel lost when they die. And when their body breaks up, after death, they’re reborn in a place of loss, a bad place, the underworld, hell."
+    },
+    {
+      "from": "an5.211:1.4",
+      "to": "an5.211:1.4",
+      "en": "\"When a monk abuses and insults his companions in the holy life, and speaks ill of the noble ones, these are the five dangers he can expect.\"",
+      "pali": "Yo so, bhikkhave, bhikkhu akkosakaparibhāsako ariyūpavādī sabrahmacārīnaṁ, tassa ime pañca ādīnavā pāṭikaṅkhā”ti.",
+      "sujato": "A mendicant who abuses and insults their spiritual companions, denouncing the noble ones, can expect these five drawbacks.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.211:1.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "an5.211:1.3 chinnaparipantho: the compound is odd, since paripantha usually means an obstacle or danger, which would literally give 'with obstacles cut off', a good thing. The context calls for something bad, so I took it as his way forward being cut off. Sujato has 'cut off, blocked out'. The reading should be checked against the commentary and variant readings.",
+      "an5.211:1.3 the grouping of the five: the Pāli puts 'or' (vā) with the first three items only. I counted expulsion, a staining offense, illness, a confused death, and rebirth in hell as the five, and kept 'or' only where the Pāli has it.",
+      "an5.211:1.3 saṅkiliṭṭhaṁ āpattiṁ: literally a 'stained' or 'corrupt' offense against the monks' rules. The Pāli here doesn't say which class of offense is meant, so I left it general.",
+      "an5.211:1.1 the opening line 'The Buddha said to the monks' is not in the segments. I added it to match the published short talks, because the Pāli addresses the monks directly (bhikkhave).",
+      "chinnaparipantho (1.3) is obscure: taken literally it could mean 'one whose obstacle is cut', which doesn't suit the context. The draft's 'his way forward is cut off' takes it as being cut off from the path, which fits being expelled. A Pāli reader should confirm this against the commentary and any variant readings.",
+      "aññataraṁ vā saṅkiliṭṭhaṁ āpattiṁ (1.3) may mean 'some other corrupt offense' (one short of expulsion) or just 'a certain corrupt offense'. The draft chooses 'in some other way', which fits the context but could be checked."
+    ]
+  }
+}

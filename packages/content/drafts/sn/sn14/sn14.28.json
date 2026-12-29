@@ -1,0 +1,74 @@
+{
+  "uid": "sn14.28",
+  "status": "AI draft, not reviewed",
+  "title": "People Come Together with Their Own Kind: The Eightfold Path",
+  "subtitle": "The Buddha says that people who do eight things wrong come together, and so do people who do them right. Told in plain modern English.",
+  "pali_name": "Aṭṭhaṅgikasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "friendship",
+    "community"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:51:40.266Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0942,
+    "output_tokens": 2396
+  },
+  "passages": [
+    {
+      "from": "sn14.28:1.1",
+      "to": "sn14.28:1.2",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, it's by their nature that living beings come together and get along.",
+      "pali": "Sāvatthiyaṁ viharati. “Dhātusova, bhikkhave, sattā saṁsandanti samenti.",
+      "sujato": "At Sāvatthī. “Mendicants, sentient beings join together and converge because of an element:"
+    },
+    {
+      "from": "sn14.28:1.3",
+      "to": "sn14.28:1.10",
+      "en": "\"These people come together and get along:\n\n1. People who see things wrongly, with others who see things wrongly.\n2. People with wrong intentions, with others who have wrong intentions.\n3. People who speak wrongly, with others who speak wrongly.\n4. People who act wrongly, with others who act wrongly.\n5. People who earn their living wrongly, with others who earn their living wrongly.\n6. People who make the wrong kind of effort, with others who make the wrong kind of effort.\n7. People who are mindful in the wrong way, with others who are mindful in the wrong way.\n8. People who focus in the wrong way, with others who focus in the wrong way.",
+      "pali": "Micchādiṭṭhikā micchādiṭṭhikehi saddhiṁ saṁsandanti samenti; micchāsaṅkappā …pe… micchāvācā … micchākammantā … micchāājīvā … micchāvāyāmā … micchāsatino … micchāsamādhino micchāsamādhīhi saddhiṁ saṁsandanti samenti.",
+      "sujato": "those of wrong view with those of wrong view … wrong purpose … wrong speech … wrong action … wrong livelihood … wrong effort … wrong mindfulness … wrong immersion …"
+    },
+    {
+      "from": "sn14.28:2.1",
+      "to": "sn14.28:2.8",
+      "en": "\"And in the same way:\n\n1. People who see clearly come together and get along with others who see clearly.\n2. People who live with intention, with others who live with intention.\n3. People who speak honestly, with others who speak honestly.\n4. People who act decently, with others who act decently.\n5. People who earn a living that does no harm, with others who earn a living that does no harm.\n6. People who make steady effort, with others who make steady effort.\n7. People who stay mindful, with others who stay mindful.\n8. People who focus deeply come together and get along with others who focus deeply.\"\n\n*(These eight things done right are often called the Noble Eightfold Path.)*",
+      "pali": "Sammādiṭṭhikā sammādiṭṭhikehi saddhiṁ saṁsandanti samenti; sammāsaṅkappā …pe… sammāvācā … sammākammantā … sammāājīvā … sammāvāyāmā … sammāsatino … sammāsamādhino sammāsamādhīhi saddhiṁ saṁsandanti samentī”ti.",
+      "sujato": "Those who have right view … right purpose … right speech … right action … right livelihood … right effort … right mindfulness … right immersion with those who have right immersion.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn14.28:2.9",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn14.28:1.3",
+        "problem": "The opening line \"Like comes together with like\" is an added general saying that the Pāli does not have; it only says each kind of person comes together with the same kind.",
+        "pali": "Micchādiṭṭhikā micchādiṭṭhikehi saddhiṁ saṁsandanti samenti",
+        "before": "\"Like comes together with like, and they get along:\n\n1. People who see things wrongly, with others who see things wrongly.\n2. People with wrong intentions, with others who have wrong intentions.\n3. People who speak wrongly, with others who speak wrongly.\n4. People who act wrongly, with others who act wrongly.\n5. People who earn their living wrongly, with others who earn their living wrongly.\n6. People who make the wrong kind of effort, with others who make the wrong kind of effort.\n7. People who are mindful in the wrong way, with others who are mindful in the wrong way.\n8. People who focus in the wrong way, with others who focus in the wrong way."
+      }
+    ],
+    "open_questions": [
+      "\"Dhātusova\" literally means \"just by element\" (dhātu). I read dhātu here as a being's nature or disposition, which fits the like-with-like lists, and wrote \"by their nature\". Sujato keeps \"because of an element\". Check that this matches the wording used in the other talks of SN 14.",
+      "\"Saṁsandanti samenti\" is a pair of near-synonyms: flow together, and meet or agree. I took the second as \"get along\"; it could also simply mean \"meet\".",
+      "The house wording for the eight right factors doesn't use the word \"right\" (sammā), so the exact wrong/right (micchā/sammā) pairing is less visible in English. The closing note is there to help, but \"live with intention\" against \"wrong intentions\" is the loosest pair.",
+      "1.2 dhātuso: the draft has \"by their nature\". The word literally means \"according to element\" (dhātu), the theme of this whole collection (SN 14). Is \"nature\" the right plain word, and should it match the wording used in the other SN 14 talks?",
+      "1.2 saṁsandanti samenti: the two verbs are near-synonyms for flowing together and meeting. Is \"get along\" acceptable for samenti, or does it suggest more harmony than the Pāli does, especially for the people on the wrong path?"
+    ]
+  }
+}

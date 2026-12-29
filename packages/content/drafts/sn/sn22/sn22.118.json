@@ -1,0 +1,83 @@
+{
+  "uid": "sn22.118",
+  "status": "AI draft, not reviewed",
+  "title": "Do You See This as Yourself?",
+  "subtitle": "The Buddha asks his monks whether they see the body, or anything in the mind, as who they are. Told in plain modern English.",
+  "pali_name": "Paripucchitasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "not-self",
+    "freedom",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:14:20.533Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.096,
+    "output_tokens": 2422
+  },
+  "passages": [
+    {
+      "from": "sn22.118:1.1",
+      "to": "sn22.118:1.4",
+      "en": "The Buddha was staying at Sāvatthī, and he asked the monks:\n\n\"What do you think, monks? Do you look at the body and see it this way: 'This is mine, this is what I am, this is my self'?\"\n\n\"No, sir.\"",
+      "pali": "Sāvatthinidānaṁ. “Taṁ kiṁ maññatha, bhikkhave, rūpaṁ ‘etaṁ mama, esohamasmi, eso me attā’ti samanupassathā”ti? “No hetaṁ, bhante”.",
+      "sujato": "At Sāvatthī. “What do you think, mendicants? Do you regard form like this: ‘This is mine, I am this, this is my self’?” “No, sir.”"
+    },
+    {
+      "from": "sn22.118:1.5",
+      "to": "sn22.118:1.6",
+      "en": "\"Good, monks. See the body as it really is, with clear understanding: 'This isn't mine, this isn't what I am, this isn't my self.'",
+      "pali": "“Sādhu, bhikkhave. Rūpaṁ, bhikkhave, ‘netaṁ mama, nesohamasmi, na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ.",
+      "sujato": "“Good, mendicants! Form should be truly seen with right understanding like this: ‘This is not mine, I am not this, this is not my self.’"
+    },
+    {
+      "from": "sn22.118:1.7",
+      "to": "sn22.118:1.11",
+      "en": "\"What about feelings? Perceptions? Impulses? Awareness? Do you look at any of these and see it this way: 'This is mine, this is what I am, this is my self'?\"\n\n\"No, sir.\"",
+      "pali": "Vedanaṁ … saññaṁ … saṅkhāre … viññāṇaṁ ‘etaṁ mama, esohamasmi, eso me attā’ti samanupassathā”ti? “No hetaṁ, bhante”.",
+      "sujato": "Do you regard feeling … perception … choices … consciousness like this: ‘This is mine, I am this, this is my self’?” “No, sir.”"
+    },
+    {
+      "from": "sn22.118:1.12",
+      "to": "sn22.118:1.13",
+      "en": "\"Good, monks. See each of these, too, as it really is, with clear understanding: 'This isn't mine, this isn't what I am, this isn't my self.'",
+      "pali": "“Sādhu, bhikkhave. Viññāṇaṁ, bhikkhave, ‘netaṁ mama, nesohamasmi, na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ …pe…",
+      "sujato": "“Good, mendicants! Consciousness should be truly seen with right understanding like this: ‘This is not mine, I am not this, this is not my self.’"
+    },
+    {
+      "from": "sn22.118:1.14",
+      "to": "sn22.118:1.15",
+      "en": "\"A well-taught student who sees this loses interest in the body, feelings, perceptions, impulses, and awareness. When they lose interest, wanting fades away. When wanting fades away, they're free. And when they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "evaṁ passaṁ …pe… nāparaṁ itthattāyāti pajānātī”ti.",
+      "sujato": "Seeing this … They understand: ‘… there is nothing further for this place.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn22.118:1.16",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.14-1.15: The Pāli abbreviates the ending (evaṁ passaṁ …pe… nāparaṁ itthattāyāti pajānātī). I filled it in from the standard passage, as in SN 22.59: the well-taught noble disciple (sutavā ariyasāvako), nibbindati, virajjati, vimuccati, and the knowledge of being free.",
+      "1.14: 'Loses interest in' translates nibbindati, which is also rendered as being disillusioned or disenchanted with something, or even repelled by it. A stronger wording may be preferred.",
+      "1.15: 'There is no more becoming' follows the wording of the published talks for nāparaṁ itthattāya, which is more literally 'there is nothing further for this state of existence.'",
+      "1.7-1.13: The Pāli asks and answers separately for each of the five, abbreviating the middle ones. I grouped feelings, perceptions, impulses, and awareness into one question and one answer.",
+      "The …pe… at the end of 1.13, before 'evaṁ passaṁ', may stand for the stock passage 'yaṁ kiñci rūpaṁ atītānāgatapaccuppannaṁ…' (any body at all, past, future or present, inside or outside, and so on), as in SN 22.59. The draft, like Sujato, does not fill it in. Should it be supplied?",
+      "In 1.14 the abbreviated text is filled out from the standard formula, where 'nibbindati' is rendered 'loses interest'. The Pāli word can be stronger (disenchanted, fed up). Is 'loses interest' strong enough, and is it the wording to use across the site?",
+      "In the same formula, 'sutavā ariyasāvako' is rendered 'a well-taught student', which leaves 'ariya' (noble) unexpressed. Is that acceptable as a house rendering?"
+    ]
+  }
+}

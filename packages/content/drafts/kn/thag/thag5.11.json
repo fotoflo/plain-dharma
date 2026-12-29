@@ -1,0 +1,97 @@
+{
+  "uid": "thag5.11",
+  "status": "AI draft, not reviewed",
+  "title": "Soṇa's Night with the Buddha",
+  "subtitle": "A monk named Soṇa remembers staying with the Buddha and reciting the teaching to him. Told in plain modern English.",
+  "pali_name": "Soṇakuṭikaṇṇattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "teachers",
+    "peace"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:18:06.957Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1189,
+    "output_tokens": 3509
+  },
+  "passages": [
+    {
+      "from": "thag5.11:1.1",
+      "to": "thag5.11:1.4",
+      "en": "> \"I've been ordained as a monk.  \n> I'm free, and nothing clouds my mind.  \n> I've seen the Buddha for myself,  \n> and I stayed with him in the same dwelling.",
+      "pali": "“Upasampadā ca me laddhā, vimutto camhi anāsavo; So ca me bhagavā diṭṭho, vihāre ca sahāvasiṁ.",
+      "sujato": "I’ve received ordination; I am liberated, without defilements; I’ve seen the Blessed One myself, and even stayed together with him."
+    },
+    {
+      "from": "thag5.11:2.1",
+      "to": "thag5.11:2.4",
+      "en": "> \"The Buddha spent much of the night  \n> outside, under the open sky.  \n> Then the Teacher, a master of meditation,  \n> went into his dwelling.",
+      "pali": "Bahudeva rattiṁ bhagavā, abbhokāsetināmayi; Vihārakusalo satthā, vihāraṁ pāvisī tadā.",
+      "sujato": "The Blessed One, the Teacher, spent much of the night in the open; then he, who is so skilled in meditation, entered his dwelling."
+    },
+    {
+      "from": "thag5.11:3.1",
+      "to": "thag5.11:3.4",
+      "en": "> \"Gotama spread out his outer robe  \n> and lay down to sleep,  \n> like a lion in a rocky cave,  \n> with fear and dread left behind.",
+      "pali": "Santharitvāna saṅghāṭiṁ, seyyaṁ kappesi gotamo; Sīho selaguhāyaṁva, pahīnabhayabheravo.",
+      "sujato": "Spreading his outer robe, Gotama made his bed, like a lion in a rocky cave, with fear and dread given up."
+    },
+    {
+      "from": "thag5.11:4.1",
+      "to": "thag5.11:4.4",
+      "en": "> \"Then Soṇa, who spoke beautifully,  \n> a follower of the fully awakened Buddha,  \n> recited the true teaching  \n> face to face with the best of Buddhas.",
+      "pali": "Tato kalyāṇavākkaraṇo, sammāsambuddhasāvako; Soṇo abhāsi saddhammaṁ, buddhaseṭṭhassa sammukhā.",
+      "sujato": "Then, with lovely enunciation, Soṇa, a disciple of the Buddha, recited the true teaching before the best of Buddhas."
+    },
+    {
+      "from": "thag5.11:5.1",
+      "to": "thag5.11:5.4",
+      "en": "> \"Once he has fully understood these five things,  \n> body, feelings, perceptions, impulses, and awareness,  \n> once he has developed the straight path  \n> and reached the highest peace,  \n> he'll reach final nirvana, with nothing clouding his mind.\"\n\n*(Final nirvana is the passing of someone fully awakened, with no more rebirth.)*",
+      "pali": "Pañcakkhandhe pariññāya, Bhāvayitvāna añjasaṁ; Pappuyya paramaṁ santiṁ, Parinibbissatyanāsavo”ti.",
+      "sujato": "When he has completely understood <j>the five aggregates, developed the direct route, and arrived at ultimate peace, undefiled, he’ll be fully quenched."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag5.11:5.5",
+      "pali": "… Soṇo kuṭikaṇṇatthero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag5.11:2.1",
+        "problem": "\"Who knew well how to dwell\" keeps the Pāli wordplay but means nothing to a plain reader; here vihāra in vihārakusalo means states of meditation, while the vihāra he enters is a building.",
+        "pali": "Vihārakusalo satthā, vihāraṁ pāvisī tadā",
+        "before": "> \"The Buddha spent much of the night  \n> outside, under the open sky.  \n> Then the Teacher, who knew well how to dwell,  \n> went into his dwelling."
+      },
+      {
+        "from": "thag5.11:5.1",
+        "problem": "\"Like a flame\" adds a simile that is not in the Pāli, \"go out completely\" is unclear where the house word is nirvana, and \"the five\" does not say five of what.",
+        "pali": "Pañcakkhandhe pariññāya ... Parinibbissatyanāsavo",
+        "before": "> \"Once he has fully understood the five:  \n> body, feelings, perceptions, impulses, and awareness,  \n> once he has developed the straight path  \n> and reached the highest peace,  \n> he'll go out completely, like a flame, with nothing clouding his mind.\"\n\n*(\"Go out completely\" is the verb form of nirvana. Here it means final nirvana, with no more rebirth.)*"
+      }
+    ],
+    "open_questions": [
+      "1.2 and 5.4, anāsavo: literally 'without āsavas' (the deep tendencies that keep a person bound to rebirth). There is no house word for this. I used 'nothing clouds my mind' and 'nothing clouding his mind'; please confirm or choose a standard wording.",
+      "2.3, vihārakusalo: the Pāli plays on vihāra, which means both a dwelling place and a way of dwelling in meditation. Sujato has 'skilled in meditation'. I kept the wordplay with 'knew well how to dwell', which leaves the meditation sense implicit.",
+      "4.1 to 5.4: Soṇa is named in the third person, though verse 1 is in the first person. I kept the shift. The last verse has no stated subject; I read it as Soṇa, but it could be a general statement about anyone who does this.",
+      "5.1, pañcakkhandhe: the Pāli says only 'the five khandhas'. I listed them by their house names so the reader knows what the five are, which adds a line to the verse.",
+      "5.4, parinibbissati: the Pāli has no flame. I added 'like a flame' to make the sense of 'go out' clear, and the note explains the link to nirvana. Cut the comparison if you want the line strictly literal.",
+      "5.1-5.4: The verse names no subject for parinibbissati. Is \"he\" Soṇa speaking of himself in the third person, or anyone who practices this way? As it stands, a reader could take \"he\" to be the Buddha, who is mentioned just before.",
+      "1.2 and 5.4: Is \"nothing clouds my mind\" strong enough for anāsavo? The āsavas are the deep-seated drives that keep a person bound to rebirth, so the phrase may be too mild. Whatever is chosen should match the other talks.",
+      "2.3: Vihārakusalo is read here as skill in meditative states. The verse plays on vihāra as both a way of abiding and a building, and the plain wording loses that play."
+    ]
+  }
+}

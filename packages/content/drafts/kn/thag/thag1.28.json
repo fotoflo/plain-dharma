@@ -1,0 +1,59 @@
+{
+  "uid": "thag1.28",
+  "status": "AI draft, not reviewed",
+  "title": "The Scent of Good Conduct",
+  "subtitle": "A four-line poem of questions about clothes, jewelry, and a different kind of perfume, kept under the name of the monk Jambugāmikaputta. Told in plain modern English.",
+  "pali_name": "Jambugāmikaputtattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "simple living",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:09:33.648Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.076,
+    "output_tokens": 2204
+  },
+  "passages": [
+    {
+      "from": "thag1.28:1.1",
+      "to": "thag1.28:1.4",
+      "en": "> \"You're not busy thinking about clothes, I hope?  \n> You're not in love with jewelry?  \n> And the scent that comes from good conduct:  \n> are you the one who gives it off, and not those other people?\"",
+      "pali": "“Kacci no vatthapasuto, Kacci no bhūsanārato; Kacci sīlamayaṁ gandhaṁ, Kiṁ tvaṁ vāyasi netarā pajā”ti.",
+      "sujato": "Aren’t you obsessed with clothes? Don’t you just love jewelry? Is it not you—and no one else— who spreads the scent of virtue?"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.28:1.5",
+      "pali": "… Jambugāmikaputto thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.28:1.1",
+        "problem": "\"Wrapped up in clothes\" can be read literally as wearing clothes, which hides the point that he might be preoccupied with them.",
+        "pali": "Kacci no vatthapasuto (pasuta: intent on, busy with)",
+        "before": "> \"You're not wrapped up in clothes, I hope?  \n> You're not in love with jewelry?  \n> And the scent that comes from good conduct:  \n> are you the one who gives it off, and not those other people?\""
+      }
+    ],
+    "open_questions": [
+      "Lines 1 and 2, 'kacci no': I read 'no' as 'not', so the speaker hopes the answer is no ('You're not wrapped up in clothes, I hope?'). Sujato's 'Aren't you obsessed with clothes?' can sound as if the speaker suspects the answer is yes. Please confirm the hopeful reading.",
+      "Line 4, 'kiṁ tvaṁ vāyasi netarā pajā': the wording is awkward, with 'kiṁ' following 'kacci' in line 3. I take lines 3 and 4 as one question: do you give off this scent, and not other people? 'Netarā pajā' is literally 'not the other people'.",
+      "The verse doesn't say who is speaking. As I recall, the traditional commentary says Jambugāmikaputta's father sent it to him as a test, and that it spurred him on to awakening. I couldn't check the commentary here, and the story isn't in the Pāli given, so I left it out. Should the page carry a note about it?",
+      "The verse does not say who is asking or who is being asked. As I recall, the commentary has the monk's father send him these questions, and the monk then repeats them as his own verse. Should a short note say so, or should the speaker stay unnamed as in the draft?",
+      "In the last line, \"netarā pajā\" is read as \"and not the other people\", contrasting the monk with everyone else. The wording of this line (\"Kiṁ tvaṁ vāyasi\") may differ between editions, so a Pāli reader should confirm the reading."
+    ]
+  }
+}

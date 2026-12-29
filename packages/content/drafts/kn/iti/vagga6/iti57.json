@@ -1,0 +1,90 @@
+{
+  "uid": "iti57",
+  "status": "AI draft, not reviewed",
+  "title": "Three Things That Cloud the Mind",
+  "subtitle": "The Buddha names three deep troubles of the mind, and describes a person who has ended them. Told in plain modern English.",
+  "pali_name": "Dutiyaāsavasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "freedom",
+    "desire",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:28:07.021Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0909,
+    "output_tokens": 2374
+  },
+  "passages": [
+    {
+      "from": "iti57:1.1",
+      "to": "iti57:1.1",
+      "en": "The Buddha, the fully awakened one, said this. This is what I heard:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti57:2.1",
+      "to": "iti57:2.4",
+      "en": "\"Monks, there are three things that cloud the mind. Which three?\n\n1. Wanting pleasure\n2. Wanting to go on existing, life after life\n3. Not understanding how things really are\n\n\"Those are the three things that cloud the mind.\"\n\n*(The Pāli word for these is \"āsava,\" something that flows. They are often called the taints.)*",
+      "pali": "“Tayome, bhikkhave, āsavā. Katame tayo? Kāmāsavo, bhavāsavo, avijjāsavo— ime kho, bhikkhave, tayo āsavā”ti.",
+      "sujato": "“Mendicants, there are these three defilements. What three? The defilements of sensuality, desire to be reborn, and ignorance. These are the three defilements.”"
+    },
+    {
+      "from": "iti57:2.5",
+      "to": "iti57:2.6",
+      "en": "That's what the Buddha said. And about this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti57:3.1",
+      "to": "iti57:3.6",
+      "en": "> \"Someone whose wanting for pleasure has ended,  \n> whose lack of understanding has faded away,  \n> whose wanting to go on existing is finished,  \n> is free, and holds on to nothing.  \n> The body they carry is their last.  \n> They have beaten Māra and his army.\"\n\n*(Māra is the tempter in these talks, the one who tries to keep people from waking up.)*",
+      "pali": "“Yassa kāmāsavo khīṇo, avijjā ca virājitā; Bhavāsavo parikkhīṇo, vippamutto nirūpadhi; Dhāreti antimaṁ dehaṁ, jetvā māraṁ savāhinin”ti.",
+      "sujato": "“One who has ended the defilement of sensuality, whose ignorance has faded away, and whose desire to be reborn is finished— liberated, free of attachments, they bear their final body, having vanquished Māra with his legions.”"
+    },
+    {
+      "from": "iti57:4.1",
+      "to": "iti57:4.1",
+      "en": "This too was said by the Buddha. This is what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti57:4.2",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti57:3.1",
+        "problem": "The verse opens with \"Their\" and no one for it to refer to, so the Pāli's \"one whose...\" is lost and it could be read as the monks; \"their not understanding\" is also stiff, and \"nothing left to hold on to\" can sound like loss instead of freedom from attachment.",
+        "pali": "Yassa kāmāsavo khīṇo, avijjā ca virājitā ... vippamutto nirūpadhi",
+        "before": "> \"Their wanting for pleasure has ended,  \n> their not understanding has faded away,  \n> their wanting to go on existing is finished.  \n> They are free, with nothing left to hold on to.  \n> The body they carry is their last.  \n> They have beaten Māra and his army.\"\n\n*(Māra is the tempter in these talks, the one who tries to keep people from waking up.)*"
+      }
+    ],
+    "open_questions": [
+      "Āsava (2.1) has no exact English match. It literally means a flowing, either an inflow or an outflow, and is often translated as taint, defilement or effluent. \"Things that cloud the mind\" is plain but loses the image of flowing, so a note gives it. Should this become the house wording?",
+      "Bhavāsava (2.3, 3.3) is literally the āsava of existence or becoming. I read it as wanting to go on existing, life after life, close to Sujato's \"desire to be reborn\". The Pāli itself has no separate word for wanting here, nor in kāmāsava.",
+      "Nirūpadhi (3.4) means without upadhi, which can mean attachments, possessions, or the basis for further rebirth. I chose \"with nothing left to hold on to\", in line with Sujato's \"free of attachments\".",
+      "Savāhiniṁ (3.6) is taken as \"with his army\" (vāhinī), as Sujato does. Some versions of this stock line read savāhanaṁ, \"with his mount\".",
+      "āsava (2.1): the literal sense is a flow (inflow, outflow or discharge), and \"things that cloud the mind\" is an interpretation. Is that the wording to use for āsava across the site?",
+      "nirūpadhi (3.4): upadhi can mean attachment, or the possessions and supports that lead to rebirth. Is \"holds on to nothing\" close enough, given that clinging (upādāna) is a different word?"
+    ]
+  }
+}

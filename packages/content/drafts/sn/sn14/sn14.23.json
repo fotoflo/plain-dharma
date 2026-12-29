@@ -1,0 +1,72 @@
+{
+  "uid": "sn14.23",
+  "status": "AI draft, not reviewed",
+  "title": "Scattered Minds Find Each Other",
+  "subtitle": "The Buddha names five kinds of people who come together with their own kind, and their five opposites. Told in plain modern English.",
+  "pali_name": "Asamāhitasutta",
+  "category": "Everyday life",
+  "tags": [
+    "friendship",
+    "community",
+    "faith",
+    "wisdom",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:50:52.543Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0799,
+    "output_tokens": 1889
+  },
+  "passages": [
+    {
+      "from": "sn14.23:1.1",
+      "to": "sn14.23:1.2",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Living beings come together and get along according to their basic nature.",
+      "pali": "Sāvatthiyaṁ viharati. “Dhātusova, bhikkhave, sattā saṁsandanti samenti.",
+      "sujato": "At Sāvatthī. “Mendicants, sentient beings join together and converge because of an element:"
+    },
+    {
+      "from": "sn14.23:1.3",
+      "to": "sn14.23:1.7",
+      "en": "1. \"People without faith come together and get along with people without faith.\n2. \"People with no sense of shame come together with others who have no sense of shame.\n3. \"People who aren't afraid of doing wrong come together with others who aren't afraid of it.\n4. \"People whose minds are scattered come together with others whose minds are scattered.\n5. \"Foolish people come together with foolish people.",
+      "pali": "Assaddhā assaddhehi saddhiṁ saṁsandanti samenti; ahirikā ahirikehi saddhiṁ saṁsandanti samenti; anottappino anottappīhi saddhiṁ saṁsandanti samenti; asamāhitā asamāhitehi saddhiṁ saṁsandanti samenti; duppaññā duppaññehi saddhiṁ saṁsandanti samenti.",
+      "sujato": "the faithless with the faithless … shameless … imprudent … lacking immersion … witless …"
+    },
+    {
+      "from": "sn14.23:2.1",
+      "to": "sn14.23:2.5",
+      "en": "\"And it's the same with their opposites.\n\n1. \"People with faith come together and get along with people with faith.\n2. \"People with a sense of shame come together with others who have a sense of shame.\n3. \"People who are afraid of doing wrong come together with others who are afraid of it.\n4. \"People whose minds are still and focused come together with others whose minds are still and focused.\n5. \"Wise people come together with wise people.\"",
+      "pali": "Saddhā saddhehi saddhiṁ saṁsandanti samenti; hirimanā hirimanehi saddhiṁ saṁsandanti samenti; ottappino ottappīhi saddhiṁ saṁsandanti samenti; samāhitā samāhitehi saddhiṁ saṁsandanti samenti; paññavanto paññavantehi saddhiṁ saṁsandanti samentī”ti.",
+      "sujato": "The faithful with the faithful … conscientious … prudent … possessing immersion … and the wise with the wise.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn14.23:2.6",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Dhātuso (1.2) literally means 'by way of element'. I took dhātu here as a being's basic nature or disposition, which fits the lists that follow. Sujato keeps 'because of an element'.",
+      "Saṁsandanti samenti (1.2) is a near-synonymous pair, literally 'flow together' and 'meet' or 'agree'. I used 'come together and get along' in full at the start of each list and shortened it to 'come together' for the other items.",
+      "Hiri and ottappa (1.4-1.5, 2.2-2.3) are rendered as a sense of shame and fear of doing wrong, following the traditional distinction. Sujato has 'conscientious' and 'prudent'.",
+      "Asamāhita (1.6) literally means 'not collected' or 'not in samādhi'. 'Scattered' is a plain equivalent for the lack of deep focus.",
+      "The line 'And it's the same with their opposites' at 2.1 is a short link that is not in the Pāli. It can be cut if you want strict literalness.",
+      "1.2 `dhātuso` is literally 'by way of element'. The draft's 'according to their basic nature' takes dhātu as a person's character or disposition, which fits this group of talks. Should the word 'element' appear once in an italic note?",
+      "1.2 `saṁsandanti samenti` is a pair of near-synonyms, 'flow together and meet'. 'Get along' brings in a sense of agreeing, which samenti can carry, but is it too strong here?",
+      "2.1 'And it's the same with their opposites' has no Pāli behind it. I left it because it only separates the two lists of five and adds no teaching. Keep it, or drop it and separate the lists another way?"
+    ]
+  }
+}

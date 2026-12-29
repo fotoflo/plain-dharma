@@ -1,0 +1,74 @@
+{
+  "uid": "an10.123",
+  "status": "AI draft, not reviewed",
+  "title": "Ten Things Made Pure",
+  "subtitle": "A very short talk on ten things that are only made pure by the Buddha's training. Told in plain modern English.",
+  "pali_name": "Paṭhamasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "freedom",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:54:33.271Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0726,
+    "output_tokens": 1830
+  },
+  "passages": [
+    {
+      "from": "an10.123:1.1",
+      "to": "an10.123:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are ten things that are pure and clean only in the Buddha's training, and nowhere else. Which ten?",
+      "pali": "“Dasayime, bhikkhave, dhammā parisuddhā pariyodātā, nāññatra sugatavinayā. Katame dasa?",
+      "sujato": "“Mendicants, these ten things are not purified and cleansed apart from the Holy One’s training. What ten?"
+    },
+    {
+      "from": "an10.123:1.3",
+      "to": "an10.123:1.3",
+      "en": "1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n9. Truly knowing\n10. Being truly free\n\n*(The first eight are often called the Noble Eightfold Path. The last two are often called Right Knowledge and Right Freedom.)*",
+      "pali": "Sammādiṭṭhi, sammāsaṅkappo, sammāvācā, sammākammanto, sammāājīvo, sammāvāyāmo, sammāsati, sammāsamādhi, sammāñāṇaṁ, sammāvimutti—",
+      "sujato": "Right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, right immersion, right knowledge, and right freedom."
+    },
+    {
+      "from": "an10.123:1.4",
+      "to": "an10.123:1.4",
+      "en": "\"These are the ten things that are pure and clean only in the Buddha's training, and nowhere else.\"",
+      "pali": "ime kho, bhikkhave, dasa dhammā parisuddhā pariyodātā, nāññatra sugatavinayā”ti.",
+      "sujato": "These ten things are not purified and cleansed apart from the Holy One’s training.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.123:1.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.123:1.3",
+        "problem": "The last two items, \"Knowing rightly\" and \"Being rightly freed\", are stiff and don't match the plain wording of the first eight.",
+        "pali": "sammāñāṇaṁ, sammāvimutti",
+        "before": "1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n9. Knowing rightly\n10. Being rightly freed\n\n*(The first eight are often called the Noble Eightfold Path. The last two are often called Right Knowledge and Right Freedom.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli says \"sugatavinaya\", the training of the Sugata (\"the one who has gone well\", Sujato's \"Holy One\"). Sugata is a title of the Buddha, so this draft says \"the Buddha's training\". Should the title be kept or explained in a note?",
+      "The segments don't name a speaker or setting. \"The Buddha said to the monks\" is supplied from the address \"bhikkhave\" and the convention of the collection, as in the published talks \"Trades\" and \"Eight Excuses to Lie Down\".",
+      "The house words cover only the eightfold path. \"Knowing rightly\" (sammāñāṇa) and \"Being rightly freed\" (sammāvimutti) are new wordings and need approval for use across the related talks.",
+      "The Pāli says only that the ten things are \"parisuddhā pariyodātā, nāññatra sugatavinayā\" (pure and clean, not apart from the Sugata's training). The passages say they are pure \"in\" the training, while the title and subtitle say they are \"made pure\" by it. Should the title and subtitle be brought into line with the passages?",
+      "Is \"truly\" the best plain word for sammā in sammāñāṇa and sammāvimutti, and should the same wording be used for these two items in the neighbouring talks that list all ten?"
+    ]
+  }
+}

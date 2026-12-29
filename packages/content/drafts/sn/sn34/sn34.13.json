@@ -1,0 +1,67 @@
+{
+  "uid": "sn34.13",
+  "status": "AI draft, not reviewed",
+  "title": "Four Meditators: Going In and Getting Ready",
+  "subtitle": "The Buddha sorts meditators into four kinds by two skills of deep focus. Told in plain modern English.",
+  "pali_name": "Samāpattimūlakakallitasutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:44:22.157Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0758,
+    "output_tokens": 1914
+  },
+  "passages": [
+    {
+      "from": "sn34.13:1.1",
+      "to": "sn34.13:1.3",
+      "en": "The Buddha was at Sāvatthī, and he said to the monks:\n\n\"Monks, there are four kinds of meditators. Which four?",
+      "pali": "Sāvatthinidānaṁ. “Cattārome, bhikkhave, jhāyī. Katame cattāro?",
+      "sujato": "At Sāvatthī. “Mendicants, there are these four meditators. What four?"
+    },
+    {
+      "from": "sn34.13:1.4",
+      "to": "sn34.13:1.7",
+      "en": "1. \"One meditator is good at going into deep focus, but not good at making the mind glad and ready for it.\n2. \"Another is good at making the mind glad and ready for deep focus, but not good at going into it.\n3. \"Another isn't good at going into deep focus, and isn't good at making the mind glad and ready for it either.\n4. \"And another is good at both: going into deep focus, and making the mind glad and ready for it.\"",
+      "pali": "Idha, bhikkhave, ekacco jhāyī samādhismiṁ samāpattikusalo hoti, na samādhismiṁ kallitakusalo. Idha pana, bhikkhave, ekacco jhāyī samādhismiṁ kallitakusalo hoti, na samādhismiṁ samāpattikusalo. Idha pana, bhikkhave, ekacco jhāyī neva samādhismiṁ samāpattikusalo hoti, na ca samādhismiṁ kallitakusalo. Idha pana, bhikkhave, ekacco jhāyī samādhismiṁ samāpattikusalo ca hoti, samādhismiṁ kallitakusalo ca.",
+      "sujato": "One meditator is skilled in entering immersion but not in positivity for immersion. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn34.13:1.8",
+      "pali": "Tatra …pe…"
+    },
+    {
+      "id": "sn34.13:1.9",
+      "pali": "pavaro cā”ti."
+    },
+    {
+      "id": "sn34.13:1.10",
+      "pali": "Terasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Kallitakusala is a rare term and its meaning is debated. The root word kalla means fit or ready, and the commentary, as I recall it, explains the skill as gladdening the mind and making it fit. I used 'making the mind glad and ready' to keep both senses. Sujato has 'positivity for immersion' in the text and 'gladdening' in the title.",
+      "The segments supplied stop after the list of four. Other talks in this collection go on to say that the meditator with both skills is the best of the four, with a comparison to milk, curds, butter and ghee. That ending is not in the supplied Pāli, so I did not add it. Please check whether the source abbreviates it here and whether you want a note.",
+      "Sāvatthinidānaṁ only marks the setting as Sāvatthī. I supplied the Buddha as the speaker, since the Pāli leaves this unstated in its shortened opening.",
+      "samādhismiṁ kallitakusalo: 'making the mind glad and ready' follows the commentary's explanation (gladdening the mind and making it fit). The word kallita by itself suggests only fitness or readiness, so a Pāli reader should decide whether 'glad' belongs in the text.",
+      "The segments supplied stop after the list of four. The first talk in this chapter (SN 34.1) goes on to say which meditator is best and gives a simile about milk and ghee. Someone should check whether that ending is meant to be understood here too, and whether to mention it."
+    ]
+  }
+}

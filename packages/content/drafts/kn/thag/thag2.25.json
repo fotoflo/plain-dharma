@@ -1,0 +1,60 @@
+{
+  "uid": "thag2.25",
+  "status": "AI draft, not reviewed",
+  "title": "Vītasoka Looks in the Mirror",
+  "subtitle": "A monk's short poem about a haircut, a mirror, and the end of being reborn. Told in plain modern English.",
+  "pali_name": "Vītasokattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "body",
+    "freedom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:14:40.518Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0814,
+    "output_tokens": 2328
+  },
+  "passages": [
+    {
+      "from": "thag2.25:1.1",
+      "to": "thag2.25:1.4",
+      "en": "> The barber came to me  \n> to shave off my hair.  \n> So I picked up a mirror  \n> and looked closely at my body.",
+      "pali": "“Kese me olikhissanti, kappako upasaṅkami; Tato ādāsamādāya, sarīraṁ paccavekkhisaṁ.",
+      "sujato": "The barber approached to shave my head. I picked up a mirror and examined my body."
+    },
+    {
+      "from": "thag2.25:2.1",
+      "to": "thag2.25:2.4",
+      "en": "> I saw that the body was empty.  \n> The blinding darkness was gone.  \n> Every rag has been cut away.  \n> Now there will be no more rebirth.",
+      "pali": "Tuccho kāyo adissittha, andhakāro tamo byagā; Sabbe coḷā samucchinnā, natthi dāni punabbhavo”ti.",
+      "sujato": "My body appeared hollow; I once was blind, but the darkness disappeared. My fancy hairdo has been cut off: now there’ll be no more future lives."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.25:2.5",
+      "pali": "… Vītasoko thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "2.3 \"coḷā\": the word as printed means cloths or rags, and I translated it that way, reading it as an image for what tied him to rebirth. Sujato takes it as hair (\"fancy hairdo\"), which fits the haircut and would suit a reading like \"cūḷā\" (topknots). If you prefer that, use \"All my locks have been cut off.\" The commentary and variant readings should be checked; I worked only from the text supplied.",
+      "2.1 \"tuccho\": this can mean empty, hollow or worthless. I chose \"empty\" and added no explanation.",
+      "2.2 \"andhakāro tamo\": two words for darkness side by side. I took the first as describing the second, \"blinding darkness\". The Pāli does not say outright that he was once blind, as Sujato's English does.",
+      "2.3 \"Sabbe coḷā samucchinnā\": coḷa normally means a cloth or rag, probably a figure for the impurities of the mind, and the draft keeps that literally (\"Every rag has been cut away\"). Sujato takes it as a hairstyle or topknot (as if from cūḷā), which fits the haircut. A Pāli reader should confirm which reading to print, since \"rag\" may puzzle readers without a note.",
+      "2.2 \"andhakāro tamo byagā\": the draft takes andhakāro as describing the darkness (\"the blinding darkness was gone\"). It could also be read as two parallel nouns, or with a locative variant (andhakāre), \"in the blindness, the darkness went away\". The sense is nearly the same, but the reading could be confirmed."
+    ]
+  }
+}

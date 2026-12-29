@@ -1,0 +1,62 @@
+{
+  "uid": "sn19.14",
+  "status": "AI draft, not reviewed",
+  "title": "The Fortune-Teller in the Sky",
+  "subtitle": "Moggallāna sees a woman chased through the air by birds, and the Buddha says who she used to be. Told in plain modern English.",
+  "pali_name": "Maṅgulitthisutta",
+  "category": "Life and death",
+  "tags": [
+    "karma",
+    "rebirth",
+    "heaven and hell"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:50:26.508Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1213,
+    "output_tokens": 4221
+  },
+  "passages": [
+    {
+      "from": "sn19.14:1.1",
+      "to": "sn19.14:1.3",
+      "en": "Moggallāna said to Lakkhaṇa, a fellow monk:\n\n\"As I was coming down from Vulture's Peak just now, friend, I saw a woman moving through the air. She stank, and she was hideous to look at. Vultures, crows, and hawks kept flying after her, pecking at her and tearing her apart, while she screamed in pain.\n\n\"I thought, 'How strange! How incredible! To think there could be a being like that, a spirit like that, a life like that!'\"",
+      "pali": "“Idhāhaṁ, āvuso, gijjhakūṭā pabbatā orohanto addasaṁ itthiṁ duggandhaṁ maṅguliṁ vehāsaṁ gacchantiṁ. Tamenaṁ gijjhāpi kākāpi kulalāpi anupatitvā anupatitvā vitacchenti virājenti. Sā sudaṁ aṭṭassaraṁ karoti …pe…",
+      "sujato": "“Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a woman stinking and dingy as a catfish flying through the air. Vultures, crows, and hawks kept chasing her, pecking and clawing as she screamed in pain. …” …"
+    },
+    {
+      "from": "sn19.14:1.4",
+      "to": "sn19.14:1.4",
+      "en": "Then the Buddha said to the monks:\n\n\"There really are students of mine who can see and know things like this. I had seen that woman before too, but I didn't speak of it. Others wouldn't have believed me, and that would have brought them harm and suffering for a long time.\n\n\"Monks, that woman used to be a fortune-teller right here in Rājagaha. Because of what she did, she burned in hell for many years, for many hundreds of thousands of years. What was left over from those same actions has now brought her this life.\"",
+      "pali": "esā, bhikkhave, itthī imasmiṁyeva rājagahe ikkhaṇikā ahosi …pe….",
+      "sujato": "“That woman used to be a sorceress right here in Rājagaha. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn19.14:1.5",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli here is heavily abbreviated (…pe…). I supplied the speakers (Moggallāna, Lakkhaṇa, the Buddha), Moggallāna's amazed thought, and the Buddha's remarks about seeing her before and her time in hell from the full pattern in SN 19.1. That wording comes from memory of SN 19.1, so please check it against the text. You may also prefer a shorter version if SN 19.1 is published alongside this one.",
+      "Maṅguli is a rare word. I took it as describing an ugly, unhealthy appearance ('hideous to look at'). Sujato connects it with a catfish ('dingy as a catfish'), and his title is 'A Fishwife'.",
+      "Ikkhaṇikā is translated as 'fortune-teller', a woman who claims to see the future or hidden things. Sujato has 'sorceress'. The Pāli given here doesn't say what she did wrong; I believe the commentary explains that she deceived people, but I left that out of the translation.",
+      "Virājenti is an uncertain reading, and editions vary in this series. I took the pair vitacchenti virājenti as 'pecking at her and tearing her apart'. Sujato has 'pecking and clawing'.",
+      "ikkhaṇikā (1.4): the draft has \"fortune-teller\", from the sense of one who looks or foresees, while Sujato has \"sorceress\". \"Fortune-teller\" seems the better-supported reading, but a Pāli reader should confirm it, since the title depends on it.",
+      "maṅguliṁ (1.1): this is a rare word. The draft follows the traditional explanation (ugly, hard to look at), while Sujato links it to a catfish (\"dingy as a catfish\"). Is \"hideous to look at\" the preferred reading?",
+      "The …pe… at the end of 1.3 stands for the rest of Moggallāna's words and also the Buddha's opening remarks, from the full version in SN 19.1. The draft puts the Buddha's opening remarks in the 1.4 passage, so that the break falls at the change of speaker. Is that acceptable for the line-up, or should they move to the end of the first passage?"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "uid": "an10.221",
+  "status": "AI draft, not reviewed",
+  "title": "Ten Things That Lead to Hell or Heaven",
+  "subtitle": "The Buddha lists ten things that put a person in hell, and their ten opposites that put a person in heaven. Told in plain modern English.",
+  "pali_name": "~",
+  "category": "Life and death",
+  "tags": [
+    "heaven and hell",
+    "karma",
+    "rebirth",
+    "speech"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:58:42.459Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0874,
+    "output_tokens": 1978
+  },
+  "passages": [
+    {
+      "from": "an10.221:1.1",
+      "to": "an10.221:1.2",
+      "en": "\"Monks, someone with ten qualities ends up in hell, as surely as if they'd been carried there and put down. Which ten?",
+      "pali": "“Dasahi, bhikkhave, dhammehi samannāgato yathābhataṁ nikkhitto evaṁ niraye. Katamehi dasahi?",
+      "sujato": "“Someone with ten qualities is placed in hell as if delivered there. What ten?"
+    },
+    {
+      "from": "an10.221:1.3",
+      "to": "an10.221:1.3",
+      "en": "1. \"They kill living beings.\n2. \"They steal.\n3. \"They commit sexual misconduct.\n4. \"They lie.\n5. \"They say things that turn people against each other.\n6. \"They speak harshly.\n7. \"They talk nonsense.\n8. \"They long for what belongs to others.\n9. \"Their mind is full of ill will.\n10. \"They see things wrongly.",
+      "pali": "Pāṇātipātī hoti, adinnādāyī hoti, kāmesumicchācārī hoti, musāvādī hoti, pisuṇavāco hoti, pharusavāco hoti, samphappalāpī hoti, abhijjhālu hoti, byāpannacitto hoti, micchādiṭṭhiko hoti—",
+      "sujato": "They kill living creatures, steal, and commit sexual misconduct. They use speech that’s false, backbiting, harsh, or nonsensical. And they’re covetous, malicious, with wrong view."
+    },
+    {
+      "from": "an10.221:1.4",
+      "to": "an10.221:1.4",
+      "en": "\"Someone with these ten qualities ends up in hell, as surely as if they'd been carried there and put down.",
+      "pali": "imehi kho, bhikkhave, dasahi dhammehi samannāgato yathābhataṁ nikkhitto evaṁ niraye.",
+      "sujato": "Someone with these ten qualities is placed in hell as if delivered there."
+    },
+    {
+      "from": "an10.221:2.1",
+      "to": "an10.221:2.2",
+      "heading": "Ten That Lead to Heaven",
+      "en": "\"Monks, someone with ten qualities ends up in heaven, as surely as if they'd been carried there and put down. Which ten?",
+      "pali": "Dasahi, bhikkhave, dhammehi samannāgato yathābhataṁ nikkhitto evaṁ sagge. Katamehi dasahi?",
+      "sujato": "Someone with ten qualities is placed in heaven as if delivered there. What ten?"
+    },
+    {
+      "from": "an10.221:2.3",
+      "to": "an10.221:2.3",
+      "en": "1. \"They don't kill living beings.\n2. \"They don't steal.\n3. \"They don't commit sexual misconduct.\n4. \"They don't lie.\n5. \"They don't say things that turn people against each other.\n6. \"They don't speak harshly.\n7. \"They don't talk nonsense.\n8. \"They don't long for what belongs to others.\n9. \"Their mind is free of ill will.\n10. \"They see clearly.\n\n*(Seeing clearly is often called Right View, the first step of the Noble Eightfold Path.)*",
+      "pali": "Pāṇātipātā paṭivirato hoti, adinnādānā paṭivirato hoti, kāmesumicchācārā paṭivirato hoti, musāvādā paṭivirato hoti, pisuṇāya vācāya paṭivirato hoti, pharusāya vācāya paṭivirato hoti, samphappalāpā paṭivirato hoti, anabhijjhālu hoti, abyāpannacitto hoti, sammādiṭṭhiko hoti—",
+      "sujato": "They don’t kill living creatures, steal, or commit sexual misconduct. They don’t use speech that’s false, backbiting, harsh, or nonsensical. They’re contented, kind-hearted, with right view."
+    },
+    {
+      "from": "an10.221:2.4",
+      "to": "an10.221:2.4",
+      "en": "\"Someone with these ten qualities ends up in heaven, as surely as if they'd been carried there and put down.\"",
+      "pali": "imehi kho, bhikkhave, dasahi dhammehi samannāgato yathābhataṁ nikkhitto evaṁ sagge”ti.",
+      "sujato": "Someone with these ten qualities is placed in heaven as if delivered there.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "yathābhataṁ nikkhitto: literally 'put down as if carried/brought (there)'. I took it as an image of certainty and added 'as surely as' to make that plain. The Pāli does not state the certainty outright.",
+      "abhijjhālu: rendered 'long for what belongs to others', following the fuller definition of this quality found elsewhere in the canon (e.g. AN 10.176, MN 41). The Pāli here has only the single word, 'covetous'.",
+      "pisuṇavāco: rendered 'say things that turn people against each other', also following the fuller definition elsewhere. The word alone means divisive or backbiting speech.",
+      "The Pāli names no speaker or setting. I left it that way, so the talk opens directly with the quotation. The editor may want to add 'The Buddha said to the monks:' to match other published talks.",
+      "kāmesumicchācārī / kāmesumicchācārā paṭivirato: the draft says \"sexual misconduct\", the standard rendering and also Sujato's. The Pāli here does not spell out what it covers, so should the site keep this term or settle on a plainer one across all talks?",
+      "micchādiṭṭhiko: \"They see things wrongly\" is literal, but in the fuller versions of this list (such as AN 10.211) it means holding specific false views, for example that actions have no results and there is no other world. Is the short wording clear enough here, given that this sutta does not explain it?"
+    ]
+  }
+}

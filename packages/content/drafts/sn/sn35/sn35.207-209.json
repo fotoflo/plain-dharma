@@ -1,0 +1,89 @@
+{
+  "uid": "sn35.207-209",
+  "status": "AI draft, not reviewed",
+  "title": "The Six Senses Are Suffering: Past, Future, and Present",
+  "subtitle": "A very short talk on why the eye, the ear, and the other senses aren't you or yours. Told in plain modern English.",
+  "pali_name": "Ajjhattātītādiyaṁdukkhasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "not-self",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:44:02.358Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0849,
+    "output_tokens": 2309
+  },
+  "passages": [
+    {
+      "from": "sn35.207-209:1.1",
+      "to": "sn35.207-209:1.3",
+      "en": "\"Monks, the eye is suffering, whether past, future, or present. Whatever is suffering isn't self. And whatever isn't self, see it with right understanding, as it really is: 'This isn't mine. This isn't what I am. This isn't my self.'",
+      "pali": "“Cakkhu, bhikkhave, dukkhaṁ atītaṁ anāgataṁ paccuppannaṁ. Yaṁ dukkhaṁ, tadanattā. Yadanattā, taṁ ‘netaṁ mama, nesohamasmi, na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ …pe…",
+      "sujato": "“Mendicants, in the past … future … present the eye, ear, nose, tongue, body, and mind are suffering. What’s suffering is not-self …”"
+    },
+    {
+      "from": "sn35.207-209:1.4",
+      "to": "sn35.207-209:1.4",
+      "en": "\"The ear is suffering, the nose is suffering, the tongue is suffering, and the body is suffering, whether past, future, or present. Whatever is suffering isn't self. See each of these in the same way, with right understanding, as it really is.",
+      "pali": "jivhā dukkhā …pe…",
+      "sujato": ""
+    },
+    {
+      "from": "sn35.207-209:1.5",
+      "to": "sn35.207-209:1.7",
+      "en": "\"The mind is suffering, whether past, future, or present. Whatever is suffering isn't self. And whatever isn't self, see it with right understanding, as it really is: 'This isn't mine. This isn't what I am. This isn't my self.'\"",
+      "pali": "mano dukkho atīto anāgato paccuppanno. Yaṁ dukkhaṁ, tadanattā. Yadanattā, taṁ ‘netaṁ mama, nesohamasmi, na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ.",
+      "sujato": ""
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn35.207-209:1.8",
+      "pali": "Evaṁ passaṁ …pe…"
+    },
+    {
+      "id": "sn35.207-209:1.9",
+      "pali": "nāparaṁ itthattāyāti pajānātī”ti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn35.207-209:1.1",
+        "problem": "The meaning is right, but \"What is suffering is not self\" reads at first like a question, and \"should be seen with right understanding\" is stiff, so a new reader would stumble.",
+        "pali": "Yaṁ dukkhaṁ, tadanattā. Yadanattā, taṁ … evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ",
+        "before": "\"Monks, the eye is suffering, whether past, future, or present. What is suffering is not self. And what is not self should be seen with right understanding, as it really is: 'This isn't mine. This isn't what I am. This isn't my self.'"
+      },
+      {
+        "from": "sn35.207-209:1.4",
+        "problem": "It repeats the same hard-to-read sentence and stiff \"should be seen\", and needs to match the wording of the first passage so the shortened repetition is clear.",
+        "pali": "jivhā dukkhā …pe…",
+        "before": "\"The ear is suffering, the nose is suffering, the tongue is suffering, and the body is suffering, whether past, future, or present. What is suffering is not self, and each of these should be seen in the same way."
+      },
+      {
+        "from": "sn35.207-209:1.5",
+        "problem": "It has the same hard-to-read sentence and stiff phrasing as the first passage, and the full closing repetition should match it.",
+        "pali": "Yaṁ dukkhaṁ, tadanattā. Yadanattā, taṁ … evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ",
+        "before": "\"The mind is suffering, whether past, future, or present. What is suffering is not self. And what is not self should be seen with right understanding, as it really is: 'This isn't mine. This isn't what I am. This isn't my self.'\""
+      }
+    ],
+    "open_questions": [
+      "The number 35.207-209 covers three suttas, apparently one each for the past, the future, and the present. The Pāli given here prints them as a single text with all three times together, so the translation does the same.",
+      "The Pāli names only the eye, tongue, and mind, with '…pe…' marking the gaps. The ear, nose, and body have been filled in from the standard list of six senses, as Sujato also does.",
+      "The Pāli names no speaker and has no closing line. The translation leaves the speaker unnamed instead of adding 'The Buddha said.'",
+      "The number 35.207-209 covers three separate talks (past, future, present) that the Pāli prints here as one. Is \"whether past, future, or present\" the best way to show this, or should a note say that these were three talks?",
+      "The ear and nose are not named in the Pāli given here. They fall under the …pe… at the end of segment 1.3, but the draft names them in the passage for segment 1.4. Is that placement acceptable?"
+    ]
+  }
+}

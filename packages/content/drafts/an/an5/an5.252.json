@@ -1,0 +1,75 @@
+{
+  "uid": "an5.252",
+  "status": "AI draft, not reviewed",
+  "title": "Who Can Take On a Student",
+  "subtitle": "Five things a monk needs before a newer monk can live under his guidance. Told in plain modern English.",
+  "pali_name": "Nissayasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "teachers",
+    "community",
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:40:45.986Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0773,
+    "output_tokens": 2091
+  },
+  "passages": [
+    {
+      "from": "an5.252:1.1",
+      "to": "an5.252:1.2",
+      "en": "The Buddha said to the monks:\n\n\"A monk who takes on a student, to live under his guidance and rely on him, should have five things. Which five?\n\n*(The original word is nissaya, \"dependence\" or \"support.\" A newly ordained monk lives under an experienced monk, who teaches him and looks after his training.)*",
+      "pali": "“Pañcahi, bhikkhave, dhammehi samannāgatena bhikkhunā nissayo dātabbo. Katamehi pañcahi?",
+      "sujato": "“Mendicants, dependence should be given by a mendicant with five qualities. What five?"
+    },
+    {
+      "from": "an5.252:1.3",
+      "to": "an5.252:1.3",
+      "en": "1. \"He has all the **good conduct** of someone who has finished the training.\n2. \"He has all the **deep focus** of someone who has finished the training.\n3. \"He has all the **wisdom** of someone who has finished the training.\n4. \"He has all the **freedom** of someone who has finished the training.\n5. \"He **knows and sees that he is free**, as completely as someone who has finished the training.",
+      "pali": "Idha, bhikkhave, bhikkhu asekhena sīlakkhandhena samannāgato hoti …pe… asekhena vimuttiñāṇadassanakkhandhena samannāgato hoti.",
+      "sujato": "It’s a mendicant who has the entire spectrum of an adept’s ethics, immersion, wisdom, freedom, and the knowledge and vision of freedom."
+    },
+    {
+      "from": "an5.252:1.4",
+      "to": "an5.252:1.4",
+      "en": "\"A monk who takes on a student to live under his guidance should have these five things.\"",
+      "pali": "Imehi …pe… nissayo dātabbo”ti.",
+      "sujato": "Dependence should be given by a mendicant with these five qualities.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.252:1.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.252:1.3",
+        "problem": "Item 5 is garbled: \"knowing and seeing that he is free of someone who has finished the training\" reads as if he is free of that person, when the Pāli means the knowing and seeing of freedom that belongs to someone who has finished the training.",
+        "pali": "asekhena vimuttiñāṇadassanakkhandhena samannāgato hoti",
+        "before": "1. \"He has all the **good conduct** of someone who has finished the training.\n2. \"He has all the **deep focus** of someone who has finished the training.\n3. \"He has all the **wisdom** of someone who has finished the training.\n4. \"He has all the **freedom** of someone who has finished the training.\n5. \"He has all the **knowing and seeing that he is free** of someone who has finished the training."
+      }
+    ],
+    "open_questions": [
+      "The Pāli gives no setting or speaker here. \"The Buddha said to the monks\" is supplied from the address \"bhikkhave\" and the convention of the collection, as in the published talks.",
+      "The Pāli abbreviates the list (…pe…), naming only the first and last items. The middle three (samādhi, paññā, vimutti) are filled in from the standard set of five, as Sujato does.",
+      "\"Nissayo dātabbo\" is literally \"dependence should be given.\" It is rendered as taking on a student who lives under the monk's guidance, with a note giving the Pāli term. Please check that this is clear enough for readers.",
+      "\"Asekha\" (literally \"one not in training\") is rendered as \"someone who has finished the training,\" meaning a fully awakened person. The text itself does not spell that out, so no note was added.",
+      "Asekha (literally \"one not in training\") is taken here as someone who has finished the training, a fully awakened person. Read strictly, only such a monk could take on a student, though monastic practice allows other qualified monks to do so. Should a reader be told this?"
+    ]
+  }
+}

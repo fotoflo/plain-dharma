@@ -1,0 +1,71 @@
+{
+  "uid": "sn1.79",
+  "status": "AI draft, not reviewed",
+  "title": "What Packs the Food for the Journey?",
+  "subtitle": "A god asks the Buddha five short questions, and three of the answers are the same. Told in plain modern English.",
+  "pali_name": "Pātheyyasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "desire",
+    "faith"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:51:10.846Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.091,
+    "output_tokens": 2584
+  },
+  "passages": [
+    {
+      "from": "sn1.79:1.1",
+      "to": "sn1.79:1.6",
+      "en": "A god asked the Buddha:\n\n> \"What packs the food for the journey?  \n> Where does wealth make its home?  \n> What drags a person around?  \n> What in the world is hard to give up?  \n> What keeps so many beings tied up,  \n> like a bird caught in a snare?\"",
+      "pali": "“Kiṁsu bandhati pātheyyaṁ, kiṁsu bhogānamāsayo; Kiṁsu naraṁ parikassati, kiṁsu lokasmi dujjahaṁ; Kismiṁ baddhā puthū sattā, pāsena sakuṇī yathā”ti.",
+      "sujato": "“What binds the provisions for a journey? What’s the vault of wealth? What drags a person around? What in the world is hard to give up? With what are ordinary beings bound, like birds in a snare?”"
+    },
+    {
+      "from": "sn1.79:2.1",
+      "to": "sn1.79:2.6",
+      "en": "The Buddha answered:\n\n> \"Faith packs the food for the journey.  \n> Good fortune is where wealth makes its home.  \n> Wanting drags a person around.  \n> Wanting, in this world, is hard to give up.  \n> Wanting keeps so many beings tied up,  \n> like a bird caught in a snare.\"",
+      "pali": "“Saddhā bandhati pātheyyaṁ, sirī bhogānamāsayo; Icchā naraṁ parikassati, icchā lokasmi dujjahā; Icchābaddhā puthū sattā, pāsena sakuṇī yathā”ti.",
+      "sujato": "“Faith binds the provisions for a journey. Majesty is the vault of wealth. Desire drags a person around. Desire in the world is hard to give up. Ordinary beings are bound by desire, like birds in a snare.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.79:1.1",
+        "problem": "\"All these many beings\" adds \"all these\", which the Pāli does not say, and the line is stiff to read aloud.",
+        "pali": "Kismiṁ baddhā puthū sattā",
+        "before": "A god asked the Buddha:\n\n> \"What packs the food for the journey?  \n> Where does wealth make its home?  \n> What drags a person around?  \n> What in the world is hard to give up?  \n> What are all these many beings tied up by,  \n> like a bird caught in a snare?\""
+      },
+      {
+        "from": "sn1.79:2.1",
+        "problem": "The same added \"all these\" appears in the answer, which should also match the wording of the corrected question.",
+        "pali": "Icchābaddhā puthū sattā",
+        "before": "The Buddha answered:\n\n> \"Faith packs the food for the journey.  \n> Good fortune is where wealth makes its home.  \n> Wanting drags a person around.  \n> Wanting, in this world, is hard to give up.  \n> Wanting is what ties up all these many beings,  \n> like a bird caught in a snare.\""
+      }
+    ],
+    "open_questions": [
+      "The verses don't name the speakers. \"A god asked the Buddha\" and \"The Buddha answered\" are supplied from the setting of this collection (the Devatāsaṁyutta, conversations with gods). Keep these lead-ins, or print the verses alone?",
+      "sirī (2.2) can mean luck, good fortune, glory or majesty. Sujato has \"Majesty\", and the traditional commentary explains it as something like power or lordship. I chose \"good fortune\" as the plain sense that best fits a source of wealth.",
+      "āsayo (1.2, 2.2) is a place where something rests, lives or is stored. Sujato has \"vault\". I used \"where wealth makes its home\".",
+      "puthū sattā (1.5, 2.5) can be read as \"many beings\" or \"ordinary beings\" (Sujato). I took puthū in its basic sense of \"many\".",
+      "bandhati (1.1, 2.1), \"ties up\", is used of the provisions, and the related baddhā, \"tied\", is used of the beings. English \"packs\" and \"ties up\" loses that echo. The commentary takes the journey to be the one to the next life, with faith leading to good deeds that serve as provisions. The verse doesn't say this, so I left it out.",
+      "sirī (2.2) can mean good fortune, glory or majesty. The draft's \"good fortune\" is kept, but a Pāli reader should confirm it over a sense closer to authority or splendour.",
+      "The Pāli uses the same verb for faith that \"binds\" the provisions (bandhati, 1.1 and 2.1) and beings \"bound\" by wanting (baddhā, 1.5 and 2.5). \"Packs\" and \"tied up\" read naturally but hide that echo. Should it be kept, for example with \"ties up the food for the journey\"?",
+      "The segments given do not name the speakers. \"A god asked the Buddha\" and \"The Buddha answered\" rest on the setting of this collection (the Devatā Saṁyutta). Is it fine to state this without a note?"
+    ]
+  }
+}

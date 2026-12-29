@@ -1,0 +1,52 @@
+{
+  "uid": "ja58",
+  "status": "AI draft, not reviewed",
+  "title": "Three Qualities That Beat an Enemy",
+  "subtitle": "A single verse, spoken to a monkey king, from the stories of the Buddha's past lives. Told in plain modern English.",
+  "pali_name": "8. Tayodhammajātaka",
+  "category": "The Buddha and his students",
+  "tags": [
+    "wisdom",
+    "conflict"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:31:04.140Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0607,
+    "output_tokens": 1479
+  },
+  "passages": [
+    {
+      "from": "ja58:1.1",
+      "to": "ja58:1.4",
+      "en": "> \"Monkey king, whoever has these three things,  \n> the way you do,  \n> skill, courage, and wisdom,  \n> gets past their enemy.\"",
+      "pali": "“Yassa ete tayo dhammā, vānarinda yathā tava; Dakkhiyaṁ sūriyaṁ paññā, diṭṭhaṁ so ativattatī”ti.",
+      "sujato": "Whoever possesses these three qualities like you, lord of langurs— adroitness, heroism, wisdom— escapes the visible foe."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja58:2.1",
+      "pali": "Tayodhammajātakaṁ aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "diṭṭhaṁ (1.4): literally 'what is seen'. In this verse it is traditionally taken to mean an enemy (compare Sanskrit dviṣat, 'foe'), and I followed that with 'enemy'. Sujato's 'visible foe' keeps both senses.",
+      "ativattati (1.4): can mean 'gets past', 'escapes' or 'overcomes'. I used 'gets past' in the verse. The title says 'beat', which leans toward 'overcomes'; change it if you prefer the 'escapes' reading.",
+      "vānarinda (1.2): literally 'lord of monkeys'. Sujato has 'langurs'; I used the general word 'monkey'.",
+      "The source given is only the verse. It does not say who is speaking or tell the story around it, which comes from the later prose commentary, so I added neither. Should the page carry a short note about the story?",
+      "ja58:1.4 diṭṭhaṁ: the draft takes it as 'enemy', the sense the Jātaka commentary gives it, rather than the ordinary 'what is seen'. Sujato's 'visible foe' seems to combine both. 'Enemy' looks best supported, but a Pāli reader should confirm it."
+    ]
+  }
+}

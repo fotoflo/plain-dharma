@@ -1,0 +1,54 @@
+{
+  "uid": "ja21",
+  "status": "AI draft, not reviewed",
+  "title": "The Antelope and the Fruit Tree",
+  "subtitle": "A short verse in which an antelope tells a tree he doesn't want its fruit. Told in plain modern English.",
+  "pali_name": "1. Kuruṅgamigajātaka",
+  "category": "The Buddha and his students",
+  "tags": [
+    "wisdom",
+    "nature"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:29:35.078Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0824,
+    "output_tokens": 2538
+  },
+  "passages": [
+    {
+      "from": "ja21:1.1",
+      "to": "ja21:1.4",
+      "en": "> \"White teak tree, this antelope knows  \n> about the fruit you're dropping.  \n> I'm off to find another white teak.  \n> Your fruit doesn't appeal to me.\"",
+      "pali": "“Ñātametaṁ kuruṅgassa, yaṁ tvaṁ sepaṇṇi siyyasi; Aññaṁ sepaṇṇi gacchāmi, na me te ruccate phalan”ti.",
+      "sujato": "The four-horned antelope knows that it’s you who tosses fruit from the beechwood tree. I’ll go to another beechwood, I don’t like your fruit."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja21:2.1",
+      "pali": "Kuruṅgamigajātakaṁ paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The verse makes little sense without its story, which is found only in the later commentary: a hunter hides in the tree and throws down fruit to lure the antelope, who sees through the trick and pretends to talk to the tree. I left this out because it isn't in the Pāli supplied. Would you like it added as a short italic note, marked as coming from the commentary?",
+      "'siyyasi' (1.2) is a rare and difficult verb. I follow the traditional explanation, that the tree is shedding or dropping its fruit. The word 'fruit' itself appears only in 1.4, so using it in 1.2 is an inference from context.",
+      "'sepaṇṇi' is usually identified as Gmelina arborea, called white teak or beechwood in English. I chose 'white teak'. In 1.2 I read it as the antelope speaking directly to the tree ('you, sepaṇṇi'), while Sujato's wording speaks to whoever is tossing the fruit from it.",
+      "'kuruṅga' is a kind of antelope or deer. Sujato specifies the four-horned antelope. I used plain 'antelope' because the verse doesn't mention horns.",
+      "ja21:1.2 siyyasi (also read seyyasi) is a rare verb form. The commentary takes it as the tree scattering or shedding its fruit, and the draft follows that. The word for fruit (phalaṁ) appears only in 1.4, so 'the fruit you're dropping' relies on that reading. Please confirm it.",
+      "sepaṇṇi is usually identified as Gmelina arborea, called white teak or beechwood in English. The draft uses 'white teak'. Please confirm that this is the name to use.",
+      "The verse makes full sense only with the commentary's story: a hunter hidden in the tree throws fruit to lure the antelope, who sees the trick and speaks to the tree. That story is not in the Pāli given here, so the draft rightly leaves it out. Should a short note, marked as coming from the commentary, be added for readers?"
+    ]
+  }
+}

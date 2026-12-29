@@ -1,0 +1,98 @@
+{
+  "uid": "sn45.7",
+  "status": "AI draft, not reviewed",
+  "title": "What Freedom from Death Means",
+  "subtitle": "A monk asks the Buddha what two well-known phrases really mean. Told in plain modern English.",
+  "pali_name": "Dutiyaaññatarabhikkhusutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "eightfold path"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:16:41.544Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1066,
+    "output_tokens": 2813
+  },
+  "passages": [
+    {
+      "from": "sn45.7:1.1",
+      "to": "sn45.7:1.2",
+      "en": "The Buddha was staying at Sāvatthī when a monk came to see him. The monk bowed, sat down respectfully to one side, and said:",
+      "pali": "Sāvatthinidānaṁ. Atha kho aññataro bhikkhu yena bhagavā tenupasaṅkami …pe… ekamantaṁ nisinno kho so bhikkhu bhagavantaṁ etadavoca:",
+      "sujato": "At Sāvatthī. Then a mendicant went up to the Buddha … and said to him:"
+    },
+    {
+      "from": "sn45.7:2.1",
+      "to": "sn45.7:2.3",
+      "en": "\"Sir, people talk about 'clearing away wanting, clearing away hatred, clearing away confusion.' What is that another name for?\"",
+      "pali": "“‘Rāgavinayo dosavinayo mohavinayo’ti, bhante, vuccati. Kissa nu kho etaṁ, bhante, adhivacanaṁ: ‘rāgavinayo dosavinayo mohavinayo’”ti?",
+      "sujato": "“Sir, they speak of ‘the removal of greed, hate, and delusion’. What is this a term for?”"
+    },
+    {
+      "from": "sn45.7:2.4",
+      "to": "sn45.7:2.6",
+      "en": "\"It's another name for nirvana, monk: clearing away wanting, clearing away hatred, clearing away confusion. It's how people speak of the end of the deep flows that trouble the mind.\"\n\n*(The original word for these flows is \"āsavas.\" The talks often list them as wanting pleasure, wanting to go on existing, and not understanding.)*",
+      "pali": "“Nibbānadhātuyā kho etaṁ, bhikkhu, adhivacanaṁ: ‘rāgavinayo dosavinayo mohavinayo’ti. Āsavānaṁ khayo tena vuccatī”ti.",
+      "sujato": "“Mendicant, the removal of greed, hate, and delusion is a term for an element of extinguishment. It’s used to speak of the ending of defilements.”"
+    },
+    {
+      "from": "sn45.7:3.1",
+      "to": "sn45.7:3.3",
+      "en": "Then the monk said to the Buddha:\n\n\"Sir, people talk about 'freedom from death, freedom from death.' What is freedom from death? And what is the path that leads to it?\"",
+      "pali": "Evaṁ vutte, so bhikkhu bhagavantaṁ etadavoca: “‘amataṁ, amatan’ti, bhante, vuccati. Katamaṁ nu kho, bhante, amataṁ, katamo amatagāmimaggo”ti?",
+      "sujato": "When he said this, the mendicant said to the Buddha: “Sir, they speak of ‘freedom from death’. What is freedom from death? And what is the path that leads to freedom from death?”"
+    },
+    {
+      "from": "sn45.7:3.4",
+      "to": "sn45.7:3.5",
+      "en": "\"The end of wanting, the end of hatred, and the end of confusion, monk. That's what is called freedom from death.",
+      "pali": "“Yo kho, bhikkhu, rāgakkhayo dosakkhayo mohakkhayo— idaṁ vuccati amataṁ.",
+      "sujato": "“The ending of greed, hate, and delusion. This is called freedom from death."
+    },
+    {
+      "from": "sn45.7:3.6",
+      "to": "sn45.7:3.7",
+      "en": "\"And the path that leads to freedom from death is just this, the noble eightfold path:\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\"",
+      "pali": "Ayameva ariyo aṭṭhaṅgiko maggo amatagāmimaggo, seyyathidaṁ— sammādiṭṭhi …pe… sammāsamādhī”ti.",
+      "sujato": "The path that leads to freedom from death is simply this noble eightfold path, that is: right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn45.7:3.8",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn45.7:3.6",
+        "problem": "\"This same\" points back to an earlier mention of the path, but this talk has not mentioned it yet; \"ayameva\" here means \"just this\".",
+        "pali": "Ayameva ariyo aṭṭhaṅgiko maggo amatagāmimaggo, seyyathidaṁ",
+        "before": "\"And the path that leads to freedom from death is this same noble eightfold path:\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\""
+      }
+    ],
+    "open_questions": [
+      "2.4: nibbānadhātu is literally 'the element of nirvana'. I translated it simply as 'nirvana', since 'element' would puzzle a new reader. Sujato keeps 'an element of extinguishment'.",
+      "2.6: 'Āsavānaṁ khayo tena vuccati' is terse. I read it as Sujato does: the phrase is also used to speak of the ending of the āsavas. It could also be read as 'because of that, it is called the ending of the āsavas'.",
+      "2.6: there is no house word for āsava. I used 'the deep flows that trouble the mind' with a note. 'That trouble the mind' is a small gloss, and the threefold list in the note comes from other suttas, not this one. Please confirm or choose a standard wording.",
+      "2.1 and 3.4: rāga is translated 'wanting' to match the published talks, though 'greed' or 'lust' would be closer to the usual dictionary sense.",
+      "3.2: amata can be read as 'the deathless' or 'freedom from death'. I chose the second because it is plainer.",
+      "1.2: the Pāli abbreviates the monk's arrival (…pe…). I filled in the bow from the standard formula.",
+      "2.4: \"Nibbānadhātuyā\" is literally \"the element of nirvana\". The draft says only \"nirvana\", which reads plainly but drops \"dhātu\". Is that acceptable?",
+      "2.6: \"Āsavānaṁ khayo tena vuccati\" is terse. The draft takes it to mean that the phrase is also a way of speaking of the end of the āsavas. It could also be read as \"that is why it is called the end of the āsavas\". Which is better?",
+      "2.6: The Pāli has only \"āsavānaṁ\". \"Deep flows that trouble the mind\" is a gloss placed in the Buddha's mouth. Should the site settle on one plain rendering of āsava and leave the explanation to the note?"
+    ]
+  }
+}

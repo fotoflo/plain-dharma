@@ -1,0 +1,83 @@
+{
+  "uid": "an4.66",
+  "status": "AI draft, not reviewed",
+  "title": "Four Kinds of People, Tied Up Tight",
+  "subtitle": "A short talk, mostly in verse, on people full of wanting, hatred, confusion, and pride. Told in plain modern English.",
+  "pali_name": "Sarāgasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "anger",
+    "pride",
+    "karma",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:05:11.030Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0997,
+    "output_tokens": 2781
+  },
+  "passages": [
+    {
+      "from": "an4.66:1.1",
+      "to": "an4.66:1.4",
+      "en": "The Buddha said to the monks:\n\n\"There are four kinds of people in the world. Which four?\n\n1. People full of wanting\n2. People full of hatred\n3. People full of confusion\n4. People full of pride\n\n\"Those are the four kinds of people in the world.",
+      "pali": "“Cattārome, bhikkhave, puggalā santo saṁvijjamānā lokasmiṁ. Katame cattāro? Sarāgo, sadoso, samoho, samāno— Ime kho, bhikkhave, cattāro puggalā santo saṁvijjamānā lokasminti.",
+      "sujato": "“Mendicants, these four individuals are found in the world. What four? The greedy, the hateful, the delusional, and the conceited. These are the four individuals found in the world."
+    },
+    {
+      "from": "an4.66:2.1",
+      "to": "an4.66:2.4",
+      "en": "> \"Hungry for things that stir up wanting,  \n> delighting in whatever seems lovely,  \n> living beings, wrapped in confusion,  \n> are tied up, and they add to their ties.",
+      "pali": "Sārattā rajanīyesu, Piyarūpābhinandino; Mohena āvutā sattā, Baddhā vaḍḍhenti bandhanaṁ.",
+      "sujato": "Full of desire for desirable things, enjoying things that seem pleasant, beings veiled by delusion only tighten their bonds."
+    },
+    {
+      "from": "an4.66:3.1",
+      "to": "an4.66:3.4",
+      "en": "> \"Out of wanting, out of hatred,  \n> and out of confusion, too,  \n> people who don't understand do bad things  \n> that bring distress and end in suffering.",
+      "pali": "Rāgajaṁ dosajañcāpi, mohajaṁ cāpaviddasū; Karontākusalaṁ kammaṁ, savighātaṁ dukhudrayaṁ.",
+      "sujato": "Born of greed, born of hate, born of delusion: the ignorant do unskillful deeds that afflict and produce pain."
+    },
+    {
+      "from": "an4.66:4.1",
+      "to": "an4.66:4.4",
+      "en": "> \"People closed in by ignorance  \n> are blind and have no sight.  \n> What's in them is what they are,  \n> but they don't think, 'That's how we are.'\"",
+      "pali": "Avijjānivutā posā, andhabhūtā acakkhukā; Yathā dhammā tathā santā, na tassevanti maññare”ti.",
+      "sujato": "If you act out of these qualities, <j>that’s what you become. But men shrouded by ignorance, are blind, with no eyes to see, and they never imagine that this could be so.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.66:4.5",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.66:4.1",
+        "problem": "The first two lines reuse Sujato's wording (\"shrouded\" in ignorance, \"are blind, with no eyes to see\" word for word), and the last line is stiff and leaves unclear that people fail to recognise this about themselves.",
+        "pali": "Avijjānivutā posā, andhabhūtā acakkhukā; ... na tassevanti maññare",
+        "before": "> \"People shrouded in ignorance  \n> are blind, with no eyes to see.  \n> What's in them is what they are,  \n> but they don't think that it's so.\""
+      }
+    ],
+    "open_questions": [
+      "4.3-4.4: The last two lines (yathā dhammā tathā santā, na tassevanti maññare) are terse and hard to read. I take them as: people are just as their qualities are, but they don't think of themselves that way. This is close to Sujato's sense. Another possible reading is that, being of that nature, they don't think about things in that way.",
+      "4.1-4.4: Sujato's lines for this verse are in a different order from the Pāli. I followed the Pāli order.",
+      "1.1: The Pāli has no opening narration. I added \"The Buddha said to the monks:\" to identify the speaker, as the published short talks do.",
+      "4.3-4.4 (yathā dhammā tathā santā, na tassevanti maññare) is very compressed. The reading here takes dhammā as the qualities just named (wanting, hatred, confusion): people are like those qualities but don't think of themselves that way. Is that the best reading, or should dhammā be taken more broadly as 'the way things are'?",
+      "The title's 'Tied Up Tight' draws on baddhā vaḍḍhenti bandhanaṁ (2.4), but 'tight' is a flourish. Would a plainer title such as 'Four Kinds of People' be better?"
+    ]
+  }
+}

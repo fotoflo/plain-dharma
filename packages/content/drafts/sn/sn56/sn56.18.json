@@ -1,0 +1,65 @@
+{
+  "uid": "sn56.18",
+  "status": "AI draft, not reviewed",
+  "title": "What Is Knowledge?",
+  "subtitle": "A monk asks the Buddha what it means to really know. Told in plain modern English.",
+  "pali_name": "Vijjāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:37:23.705Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0688,
+    "output_tokens": 1343
+  },
+  "passages": [
+    {
+      "from": "sn56.18:1.1",
+      "to": "sn56.18:1.4",
+      "en": "A monk went to see the Buddha. He bowed, sat down respectfully to one side, and asked:\n\n\"Sir, people talk about 'knowledge.' What is knowledge? And what does it take for someone to have it?\"",
+      "pali": "Atha kho aññataro bhikkhu yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho so bhikkhu bhagavantaṁ etadavoca: “‘vijjā, vijjā’ti, bhante, vuccati. Katamā nu kho, bhante, vijjā; kittāvatā ca vijjāgato hotī”ti?",
+      "sujato": "Then a mendicant went up to the Buddha, bowed, sat down to one side, and said to him: “Sir, they speak of this thing called ‘knowledge’. What is knowledge? And how is a knowing one defined?”"
+    },
+    {
+      "from": "sn56.18:1.5",
+      "to": "sn56.18:1.7",
+      "en": "\"Knowing suffering, knowing where it comes from, knowing how it ends, and knowing the way to its end: that's what is called knowledge. And that's what it takes for someone to have it.\n\n*(These four are often called the Four Noble Truths.)*",
+      "pali": "“Yaṁ kho, bhikkhu, dukkhe ñāṇaṁ, dukkhasamudaye ñāṇaṁ, dukkhanirodhe ñāṇaṁ, dukkhanirodhagāminiyā paṭipadāya ñāṇaṁ— ayaṁ vuccati, bhikkhu, vijjā; ettāvatā ca vijjāgato hotīti.",
+      "sujato": "“Knowing about suffering, the origin of suffering, the cessation of suffering, and the practice that leads to the cessation of suffering. This is called knowledge. And this is how a knowing one is defined."
+    },
+    {
+      "from": "sn56.18:2.1",
+      "to": "sn56.18:2.1",
+      "en": "\"So make the effort to see: 'This is suffering.' Make the effort to see: 'This is where suffering comes from.' Make the effort to see: 'This is how suffering ends.' And make the effort to see: 'This is the way to the end of suffering.'\"",
+      "pali": "Tasmātiha, bhikkhu, ‘idaṁ dukkhan’ti yogo karaṇīyo …pe… ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti yogo karaṇīyo”ti.",
+      "sujato": "That’s why you should practice meditation …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.18:2.2",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "2.1: \"yogo karaṇīyo\" literally means \"effort should be made\" or \"practice should be done.\" Sujato takes yoga here as meditation. This draft uses \"make the effort to see,\" where \"to see\" is supplied to link the effort to the quoted statement of each truth.",
+      "2.1: The Pāli abbreviates the second and third truths (…pe…). They are filled in here from the standard formula.",
+      "1.4 and 1.7: \"vijjāgato\" is literally \"gone to knowledge,\" meaning someone who has arrived at or possesses knowledge. It is rendered here as someone who \"has\" knowledge.",
+      "2.1 \"yogo karaṇīyo\": the draft takes yoga as effort (\"make the effort to see\"), while Sujato takes it as meditation practice. The Pāli has only \"effort should be made: 'This is suffering'\", so \"to see\" is supplied. Whatever wording is chosen should match the other talks in SN 56 that end with this line."
+    ]
+  }
+}

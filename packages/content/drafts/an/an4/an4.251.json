@@ -1,0 +1,73 @@
+{
+  "uid": "an4.251",
+  "status": "AI draft, not reviewed",
+  "title": "Four Honest Ways to Say You Don't Know",
+  "subtitle": "A very short talk on being honest about what you haven't seen, heard, sensed, or known. Told in plain modern English.",
+  "pali_name": "Dutiyavohārasutta",
+  "category": "Everyday life",
+  "tags": [
+    "honesty",
+    "speech"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:23:51.072Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0627,
+    "output_tokens": 1468
+  },
+  "passages": [
+    {
+      "from": "an4.251:1.1",
+      "to": "an4.251:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are four noble ways of speaking. Which four?",
+      "pali": "“Cattārome, bhikkhave, ariyavohārā. Katame cattāro?",
+      "sujato": "“Mendicants, there are these four noble expressions. What four?"
+    },
+    {
+      "from": "an4.251:1.3",
+      "to": "an4.251:1.3",
+      "en": "1. When you haven't seen something, you say you haven't seen it.\n2. When you haven't heard something, you say you haven't heard it.\n3. When you haven't sensed something, you say you haven't sensed it.\n4. When you don't know something, you say you don't know it.",
+      "pali": "Adiṭṭhe adiṭṭhavāditā, asute asutavāditā, amute amutavāditā, aviññāte aviññātavāditā—",
+      "sujato": "Saying you haven’t seen, heard, thought, or known something, and you haven’t."
+    },
+    {
+      "from": "an4.251:1.4",
+      "to": "an4.251:1.4",
+      "en": "\"Those are the four noble ways of speaking.\"",
+      "pali": "Ime kho, bhikkhave, cattāro ariyavohārā”ti.",
+      "sujato": "These are the four noble expressions.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.251:1.5",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.251:1.3",
+        "problem": "Item 4, \"When you haven't known something, you say you haven't known it,\" is stiff, unnatural English that a reader would stumble over; the plain way to say it is \"don't know.\"",
+        "pali": "aviññāte aviññātavāditā",
+        "before": "1. When you haven't seen something, you say you haven't seen it.\n2. When you haven't heard something, you say you haven't heard it.\n3. When you haven't sensed something, you say you haven't sensed it.\n4. When you haven't known something, you say you haven't known it."
+      }
+    ],
+    "open_questions": [
+      "\"Muta\" (an4.251:1.3) is translated \"sensed\", following the traditional explanation that it covers smell, taste, and touch, alongside the seen, the heard, and what is known by the mind. Sujato takes it as \"thought\". The word can support either reading.",
+      "\"Ariya\" is translated \"noble\". It could also mean \"of the noble ones\", that is, the way awakened people speak.",
+      "The opening line \"The Buddha said to the monks\" is not in the segments. It is supplied from the address \"bhikkhave\", to match the published talks.",
+      "Muta (in amute amutavāditā) is read here as \"sensed\", following the traditional explanation that it covers smell, taste and touch. Sujato takes it as \"thought\". Which should Plain Dharma use, and should it be the same across the neighbouring talks (AN 4.250-253)?",
+      "Viññāta is what the mind has cognized, not knowledge in general. Is \"don't know\" close enough for item 4?"
+    ]
+  }
+}

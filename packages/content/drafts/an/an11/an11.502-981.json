@@ -1,0 +1,66 @@
+{
+  "uid": "an11.502-981",
+  "status": "AI draft, not reviewed",
+  "title": "The Good Cowherd and Watching the Eye",
+  "subtitle": "The Buddha compares a monk who can watch how things change and end to a cowherd who knows his job. Told in plain modern English.",
+  "pali_name": "~",
+  "category": "Meditation",
+  "tags": [
+    "impermanence",
+    "mindfulness",
+    "not-self",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:03:01.110Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1216,
+    "output_tokens": 4143
+  },
+  "passages": [
+    {
+      "from": "an11.502-981:1.1",
+      "to": "an11.502-981:1.3",
+      "en": "The Buddha said to the monks:\n\n\"A cowherd who has eleven things going for him can look after a herd and make it grow. Which eleven?\n\n1. \"He knows what his cattle look like.\n2. \"He's good at reading their markings.\n3. \"He picks off flies' eggs.\n4. \"He covers their wounds.\n5. \"He makes smoke for them.\n6. \"He knows where to cross the river.\n7. \"He knows when they've had their drink.\n8. \"He knows the road.\n9. \"He's good at finding pasture.\n10. \"He leaves some milk when he milks them.\n11. \"He gives extra care to the bulls, the fathers and leaders of the herd.",
+      "pali": "Ekādasahi, bhikkhave, aṅgehi samannāgato gopālako bhabbo gogaṇaṁ pariharituṁ phātikātuṁ. Katamehi ekādasahi? Idha, bhikkhave, gopālako rūpaññū hoti… pe…",
+      "sujato": "“Mendicants, a cowherd with eleven factors can maintain and expand a herd of cattle. What eleven? It’s when a cowherd knows form …"
+    },
+    {
+      "from": "an11.502-981:2.1",
+      "to": "an11.502-981:2.3",
+      "en": "\"In the same way, a monk who has eleven qualities can keep watching the eye and seeing that it doesn't last. He can keep seeing that it's suffering, that it isn't self, that it wears out, that it passes away, that it fades, and that it ends. And he can keep watching how it's let go of.\"\n\n*(The original is cut short here, and its lists are filled in from fuller talks nearby. The monk's eleven qualities are spelled out in AN 11.17. This one text stands for 480 talks: the same eight ways of watching, for the eye and 59 other things, such as the other senses, what they sense, and the feelings and cravings that follow.)*",
+      "pali": "Evameva kho, bhikkhave, ekādasahi dhammehi samannāgato bhikkhu bhabbo cakkhusmiṁ aniccānupassī viharituṁ… pe… paṭinissaggānupassī viharitunti.",
+      "sujato": "In the same way, a mendicant with eleven qualities can meditate observing impermanence in the eye … meditate observing letting go. …”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "an11.502-981:2.1",
+        "problem": "\"Keep watching it and seeing letting go\" is garbled English that a first-time reader can't follow, and it hides that the letting go is what the monk observes about the eye.",
+        "pali": "cakkhusmiṁ … paṭinissaggānupassī viharituṁ",
+        "before": "\"In the same way, a monk who has eleven qualities can keep watching the eye and seeing that it doesn't last. He can keep seeing that it's suffering, that it isn't self, that it wears out, that it passes away, that it fades, and that it ends. And he can keep watching it and seeing letting go.\"\n\n*(The original is cut short here, and its lists are filled in from fuller talks nearby. The monk's eleven qualities are spelled out in AN 11.17. This one text stands for 480 talks: the same eight ways of watching, for the eye and 59 other things, such as the other senses, what they sense, and the feelings and cravings that follow.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli gives only the first of the cowherd's eleven factors (rūpaññū) and then abbreviates. The other ten are supplied from the full list in AN 11.17. Should they be listed here, or should the text stay as brief as the source?",
+      "The Pāli names only the first and last ways of watching the eye (aniccānupassī and paṭinissaggānupassī). The six between them (dukkha, anatta, khaya, vaya, virāga, nirodha) are supplied from the standard series of eight. This fits the numbering: 60 items times 8 makes 480 talks.",
+      "The monk's eleven qualities are not listed in this text, so the translation leaves them unnamed and points to AN 11.17 in a note. Should they be written out?",
+      "Rūpaññū is literally 'knows form'. For the cowherd it is taken as knowing his cattle by their appearance; the commentary, as recalled, explains it as knowing their number and color.",
+      "Pītaṁ jānāti, supplied from AN 11.17, is read as knowing when the cattle have drunk. It could also be taken as knowing what they have drunk or whether they are satisfied.",
+      "The Pāli here gives only the first of the cowherd's eleven skills (rūpaññū hoti… pe…) and only the first and last of the eight ways of watching. The draft fills in the rest from the fuller talks (AN 11.17 and the series just before this one). Is that full expansion wanted here, or should the talk stay as short as the source?",
+      "paṭinissaggānupassī can mean observing the letting go of the eye, or observing in a way that lets go of it. The corrected wording takes the first reading. Is that the best choice?",
+      "virāga (in virāgānupassī, supplied from the parallel talks) can mean the eye's fading away or the fading of desire for it. The draft's \"it fades\" gives only the first sense."
+    ]
+  }
+}

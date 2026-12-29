@@ -1,0 +1,83 @@
+{
+  "uid": "an5.84",
+  "status": "AI draft, not reviewed",
+  "title": "Why Monks Dislike or Love a Senior Monk",
+  "subtitle": "Five qualities that make a senior monk disliked, and five that make him loved and respected. Told in plain modern English.",
+  "pali_name": "Assaddhasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "faith",
+    "effort",
+    "wisdom",
+    "laziness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:30:39.308Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.09,
+    "output_tokens": 2303
+  },
+  "passages": [
+    {
+      "from": "an5.84:1.1",
+      "to": "an5.84:1.2",
+      "en": "\"Monks, when a senior monk has five qualities, the monks who share his life don't like him or enjoy having him around. They don't respect him or look up to him. Which five?",
+      "pali": "“Pañcahi, bhikkhave, dhammehi samannāgato thero bhikkhu sabrahmacārīnaṁ appiyo ca hoti, amanāpo ca agaru ca abhāvanīyo ca. Katamehi pañcahi?",
+      "sujato": "“Mendicants, a senior mendicant with five qualities is disliked and disagreeable to their spiritual companions, not respected or admired. What five?"
+    },
+    {
+      "from": "an5.84:1.3",
+      "to": "an5.84:1.4",
+      "en": "1. He has no faith.\n2. He has no sense of shame.\n3. He isn't afraid of doing wrong.\n4. He's lazy.\n5. He isn't wise.\n\n\"When a senior monk has these five qualities, the monks who share his life don't like him or enjoy having him around. They don't respect him or look up to him.",
+      "pali": "Assaddho hoti, ahiriko hoti, anottappī hoti, kusīto hoti, duppañño hoti— imehi kho, bhikkhave, pañcahi dhammehi samannāgato thero bhikkhu sabrahmacārīnaṁ appiyo ca hoti amanāpo ca agaru ca abhāvanīyo ca.",
+      "sujato": "They’re faithless, shameless, imprudent, lazy, and witless. A senior mendicant with these five qualities is disliked and disagreeable to their spiritual companions, not respected or admired."
+    },
+    {
+      "from": "an5.84:2.1",
+      "to": "an5.84:2.2",
+      "en": "\"When a senior monk has five other qualities, the monks who share his life love him and enjoy having him around. They respect him and look up to him. Which five?",
+      "pali": "Pañcahi, bhikkhave, dhammehi samannāgato thero bhikkhu sabrahmacārīnaṁ piyo ca hoti manāpo ca garu ca bhāvanīyo ca. Katamehi pañcahi?",
+      "sujato": "A senior mendicant with five qualities is dear and beloved to their spiritual companions, respected and admired. What five?"
+    },
+    {
+      "from": "an5.84:2.3",
+      "to": "an5.84:2.4",
+      "en": "1. He has faith.\n2. He has a sense of shame.\n3. He's afraid of doing wrong.\n4. He makes a steady effort.\n5. He's wise.\n\n\"When a senior monk has these five qualities, the monks who share his life love him and enjoy having him around. They respect him and look up to him.\"",
+      "pali": "Saddho hoti, hirīmā hoti, ottappī hoti, āraddhavīriyo hoti, paññavā hoti— imehi kho, bhikkhave, pañcahi dhammehi samannāgato thero bhikkhu sabrahmacārīnaṁ piyo ca hoti manāpo ca garu ca bhāvanīyo cā”ti.",
+      "sujato": "They’re faithful, conscientious, prudent, energetic, and wise. A senior mendicant with these five qualities is dear and beloved to their spiritual companions, respected and admired.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.84:2.5",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.84:2.3",
+        "problem": "\"He's full of energy\" sounds like a lively temperament, but the Pāli means effort that has been roused and applied, the opposite of being lazy.",
+        "pali": "āraddhavīriyo hoti",
+        "before": "1. He has faith.\n2. He has a sense of shame.\n3. He's afraid of doing wrong.\n4. He's full of energy.\n5. He's wise.\n\n\"When a senior monk has these five qualities, the monks who share his life love him and enjoy having him around. They respect him and look up to him.\""
+      }
+    ],
+    "open_questions": [
+      "bhāvanīya (1.1, 2.1): taken as 'looked up to', in line with Sujato's 'admired'. The word can also be read as 'worth cultivating', that is, someone whose company is worth seeking out.",
+      "hirī and ottappa (1.3, 2.3): given as 'a sense of shame' and 'afraid of doing wrong'. Ottappa is often explained as fear of the consequences or blame that follow wrongdoing; the Pāli here doesn't spell that out. Sujato has 'conscientious' and 'prudent'.",
+      "sabrahmacārī (1.1, 2.1): literally 'companions in the holy life'. Given as 'the monks who share his life', though the term could include others in the monastic community.",
+      "The draft pairs \"don't like him\" (appiyo) with \"love him\" (piyo). The Pāli words are exact opposites, so should the second half say \"like him\", or is \"love\" right for piyo in the sense of \"dear\"?",
+      "Ottappa is given as being afraid of doing wrong. Is that clear enough, or should it say that he fears what comes of doing wrong, to set it further apart from hirī (a sense of shame)?"
+    ]
+  }
+}

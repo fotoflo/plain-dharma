@@ -1,0 +1,61 @@
+{
+  "uid": "thig1.4",
+  "status": "AI draft, not reviewed",
+  "title": "Tissā, Don't Miss Your Chance",
+  "subtitle": "A four-line poem urging a nun named Tissā to train and be free. Told in plain modern English.",
+  "pali_name": "Tissātherīgāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "freedom",
+    "effort",
+    "women"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:03:10.306Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0869,
+    "output_tokens": 2791
+  },
+  "passages": [
+    {
+      "from": "thig1.4:1.1",
+      "to": "thig1.4:1.4",
+      "en": "> \"Tissā, train yourself in the training.  \n> Don't let your chances pass you by.  \n> Free from every yoke,  \n> live in the world with nothing left that taints you.\"",
+      "pali": "“Tisse sikkhassu sikkhāya, mā taṁ yogā upaccaguṁ; Sabbayogavisaṁyuttā, cara loke anāsavā”ti.",
+      "sujato": "Tissā, train in the trainings— don’t let your yokes overcome you. Unyoked from all yokes, live in the world free of defilements."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig1.4:2.1",
+      "pali": "… Tissā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig1.4:1.1",
+        "problem": "The draft adds \"that ties you down\" and \"a mind\", neither of which is in the Pāli, and \"with a mind nothing taints\" is stiff and hard to follow on a first reading.",
+        "pali": "Sabbayogavisaṁyuttā, cara loke anāsavā",
+        "before": "> \"Tissā, train yourself in the training.  \n> Don't let your chances pass you by.  \n> Free from every yoke that ties you down,  \n> live in the world with a mind nothing taints.\""
+      }
+    ],
+    "open_questions": [
+      "Line 1.2, 'mā taṁ yogā upaccaguṁ': 'yogā' can mean good opportunities or the yokes that bind people, and the verb can mean 'pass by' or 'overcome'. Sujato reads 'don't let your yokes overcome you'. I chose 'chances pass you by' because the next poem, also to a Tissā (Thig 1.5), uses the same verb in 'khaṇo taṁ mā upaccagā', 'don't let the moment pass you by'. The traditional commentary allows both readings. The Pāli plays on 'yoga' in lines 1.2 and 1.3, and that wordplay is lost here. If you prefer the other reading, use 'Don't let the yokes overcome you.'",
+      "The verse doesn't say who is speaking. The commentary says the Buddha spoke it to Tissā, and she later repeated it as her own. I left the speaker unnamed because the source segments don't give one.",
+      "Line 1.4, 'anāsavā' (Sujato: 'free of defilements'), is a term for full awakening: the āsavas are the deep tendencies that keep a person bound to rebirth. 'With a mind nothing taints' is a plain rendering, and 'mind' is supplied to make it clear. The house word list has no entry for āsava, so you may want to settle on one.",
+      "In \"mā taṁ yogā upaccaguṁ\", yogā can mean chances (the rare right conditions for practice) or yokes (the ties that bind). The commentary allows both, and Sujato chooses yokes: \"don't let your yokes overcome you\". The draft's \"chances\" is kept because upaccaguṁ naturally means \"pass by\" and the next poem (thig1.5) has the parallel \"khaṇo taṁ mā upaccagā\", \"don't let the moment pass you by\". Please confirm, since the title depends on this reading.",
+      "The Pāli plays on yoga in lines 2 and 3 (yogā, sabbayoga-), and the English loses this by using \"chances\" and then \"yoke\". Should an italic note mention it?",
+      "The subtitle calls Tissā a nun. The verse itself gives only her name, and the commentary tradition treats her as a trainee (sikkhamānā) when it was spoken to her. Is \"nun\" close enough?"
+    ]
+  }
+}

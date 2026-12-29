@@ -1,0 +1,61 @@
+{
+  "uid": "sn19.12",
+  "status": "AI draft, not reviewed",
+  "title": "The Man Who Ate Dung",
+  "subtitle": "Moggallāna sees a man sunk in a pit of dung, and the Buddha explains what he did in a past life. Told in plain modern English.",
+  "pali_name": "Gūthakhādasutta",
+  "category": "Life and death",
+  "tags": [
+    "karma",
+    "rebirth",
+    "heaven and hell"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:49:47.921Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.12,
+    "output_tokens": 4055
+  },
+  "passages": [
+    {
+      "from": "sn19.12:1.1",
+      "to": "sn19.12:1.1",
+      "en": "Moggallāna said to Lakkhaṇa, another monk:\n\n\"Just now, my friend, as I was coming down from Vulture's Peak, I saw a man sunk in a pit of dung, eating dung with both hands. I thought, 'How strange! How amazing! To think that there's a being like that, that anyone could have a life like that!'\"\n\nThen the Buddha said to the monks:\n\n\"There are students of mine who really can see and know, since one of them can see something like this for himself. I had already seen that being, but I didn't speak of it. If I had, others wouldn't have believed me, and that would have brought them harm and suffering for a long time.",
+      "pali": "“Idhāhaṁ, āvuso, gijjhakūṭā pabbatā orohanto addasaṁ purisaṁ gūthakūpe nimuggaṁ ubhohi hatthehi gūthaṁ khādantaṁ …pe…",
+      "sujato": "“Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a man sunk in a sewer, eating dung with both hands. …” …"
+    },
+    {
+      "from": "sn19.12:1.2",
+      "to": "sn19.12:1.4",
+      "en": "\"Monks, that being used to be a cruel brahmin, right here in Rājagaha. When the Buddha Kassapa's teaching was in the world, he invited the community of monks to a meal. Then he had troughs filled with dung, and he said to them, 'Here, sirs! Eat as much as you want, and take some away with you!'\n\n\"Because of what he did, he burned in hell for many years, for many hundreds of thousands of years. And because the result of that same act still isn't used up, he now has a life like this.\"\n\n*(Kassapa was a Buddha who lived long before this one.)*",
+      "pali": "eso, bhikkhave, satto imasmiṁyeva rājagahe duṭṭhabrāhmaṇo ahosi. So kassapassa sammāsambuddhassa pāvacane bhikkhusaṅghaṁ bhattena nimantetvā doṇiyo gūthassa pūrāpetvā etadavoca— aho bhonto yāvadatthaṁ bhuñjantu ceva harantu cā’ti …pe….",
+      "sujato": "“That being used to be a nasty brahmin right here in Rājagaha. In the time of the Buddha Kassapa’s dispensation he invited the Saṅgha of mendicants for a meal. He filled a trough with dung and said: ‘My good men, eat as much as you like, and take what’s left.’ …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn19.12:1.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli abbreviates heavily (…pe…) and doesn't name the speakers here. The speakers, Moggallāna's amazement, the Buddha's reply to the monks and the brahmin's time in hell are filled in from the first talk of this chapter (SN 19.1), which sets the pattern. I supplied that text from memory, so check it against the Pāli of SN 19.1.",
+      "\"Doṇiyo\" is plural, so I have \"troughs\" where Sujato has \"a trough\". \"Pūrāpetvā\" is causative, so I have \"had troughs filled\" where he has \"filled\".",
+      "\"Duṭṭhabrāhmaṇo\": \"duṭṭha\" can mean corrupt, wicked or hateful. I chose \"cruel\" to fit what he did; \"wicked\" is also possible.",
+      "\"Harantu\" is simply \"take away\". Sujato has \"take what's left\"; I have \"take some away with you\".",
+      "In 1.1 the Pāli breaks off with …pe…, and the draft fills it in from the pattern set in SN 19.1. From memory, that passage has three parts: such a being (satto), such a yakkha or spirit (yakkho), and such a form of life (attabhāvapaṭilābho). The draft gives only the first and third. Please check SN 19.1 and decide whether to add 'a spirit like that', and do the same across the whole series.",
+      "In 1.2 'duṭṭha' in 'duṭṭhabrāhmaṇo' means corrupt, wicked or malicious. The draft's 'cruel' fits the story but is a little narrow. Would 'wicked' be better?"
+    ]
+  }
+}

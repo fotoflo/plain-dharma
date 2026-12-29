@@ -1,0 +1,86 @@
+{
+  "uid": "an5.11",
+  "status": "AI draft, not reviewed",
+  "title": "Five Powers of a Buddha",
+  "subtitle": "The Buddha names the five powers that let him roar like a lion. Told in plain modern English.",
+  "pali_name": "Ananussutasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "wisdom",
+    "faith",
+    "effort",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:25:45.968Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0879,
+    "output_tokens": 2378
+  },
+  "passages": [
+    {
+      "from": "an5.11:1.1",
+      "to": "an5.11:1.1",
+      "en": "The Buddha said to the monks:\n\n\"There are things I had never heard from anyone before. I say that I've come to know them for myself, all the way to the end, to perfection.",
+      "pali": "“Pubbāhaṁ, bhikkhave, ananussutesu dhammesu abhiññāvosānapāramippatto paṭijānāmi.",
+      "sujato": "“I claim to have attained perfection and consummation of insight regarding teachings not learned before from another."
+    },
+    {
+      "from": "an5.11:1.2",
+      "to": "an5.11:1.3",
+      "en": "\"A Buddha has five powers that belong to a Buddha. Because he has them, he claims the place of the lead bull, roars his lion's roar in front of gatherings of people, and sets the holy wheel turning. Which five?\n\n*(The original says \"the Tathāgata,\" the Buddha's name for himself and for every Buddha. The holy wheel is his teaching.)*",
+      "pali": "Pañcimāni, bhikkhave, tathāgatassa tathāgatabalāni, yehi balehi samannāgato tathāgato āsabhaṁ ṭhānaṁ paṭijānāti, parisāsu sīhanādaṁ nadati, brahmacakkaṁ pavatteti. Katamāni pañca?",
+      "sujato": "The Realized One has five powers of a Realized One. With these he claims the bull’s place, roars his lion’s roar in the assemblies, and turns the divine wheel. What five?"
+    },
+    {
+      "from": "an5.11:1.4",
+      "to": "an5.11:1.4",
+      "en": "1. The power of faith\n2. The power of shame about doing wrong\n3. The power of fear of doing wrong\n4. The power of energy\n5. The power of wisdom",
+      "pali": "Saddhābalaṁ, hirībalaṁ, ottappabalaṁ, vīriyabalaṁ, paññābalaṁ—",
+      "sujato": "The powers of faith, conscience, prudence, energy, and wisdom."
+    },
+    {
+      "from": "an5.11:1.5",
+      "to": "an5.11:1.5",
+      "en": "\"Those are the five powers that belong to a Buddha. Because he has them, he claims the place of the lead bull, roars his lion's roar in front of gatherings of people, and sets the holy wheel turning.\"",
+      "pali": "imāni kho, bhikkhave, pañca tathāgatassa tathāgatabalāni yehi balehi samannāgato tathāgato āsabhaṁ ṭhānaṁ paṭijānāti, parisāsu sīhanādaṁ nadati, brahmacakkaṁ pavattetī”ti.",
+      "sujato": "These are the five powers of a Realized One. With these he claims the bull’s place, roars his lion’s roar in the assemblies, and turns the divine wheel.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.11:1.6",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.11:1.1",
+        "problem": "The meaning is right, but \"the very end, the perfection, of direct knowledge about things\" is stiff, scholarly English that a new reader would have to read twice.",
+        "pali": "ananussutesu dhammesu abhiññāvosānapāramippatto paṭijānāmi",
+        "before": "The Buddha said to the monks:\n\n\"I say that I have reached the very end, the perfection, of direct knowledge about things I had never heard from anyone before."
+      }
+    ],
+    "open_questions": [
+      "1.1: \"Pubbāhaṁ\" can be divided as pubbe/pubba + ahaṁ. I take \"pubba\" with \"ananussutesu\" (\"not heard before\"), as in the stock phrase \"pubbe ananussutesu dhammesu\". This agrees with Sujato.",
+      "1.1: \"dhammesu\" could mean teachings, truths or things in general. I used \"things\" to leave it open; Sujato has \"teachings\".",
+      "1.1: \"abhiññāvosānapāramippatto\" is a dense compound. I read it as having reached the end and perfection of direct knowledge.",
+      "1.2 and 1.5: \"brahmacakka\" can be read as the divine wheel, Brahmā's wheel or the supreme wheel. I used \"holy wheel\", and the note follows the traditional explanation that it means the wheel of the teaching.",
+      "1.2 and 1.5: \"āsabhaṁ ṭhānaṁ\" is literally \"the bull's place\", a figure for the foremost position. I added \"lead\" so the image is clear.",
+      "1.4: \"hirī\" and \"ottappa\" are close in meaning. I followed the traditional distinction: shame about doing wrong, and fear of doing wrong. Sujato has \"conscience\" and \"prudence\".",
+      "1.1: The Pāli starts directly with the Buddha's words to the monks. I added \"The Buddha said to the monks:\" to show the speaker and the address \"bhikkhave\", as in the published talks.",
+      "Brahmacakka: the draft has \"holy wheel\" and its note says the wheel is his teaching. This follows the traditional reading of brahma- as \"highest\" or \"holy\" and of the wheel as the wheel of the teaching, but \"divine wheel\" is also possible. Is the note acceptable as it stands?",
+      "Āsabhaṁ ṭhānaṁ: the draft keeps the image, \"the place of the lead bull\". The phrase can also be taken simply as the highest or foremost place. Should the image stay without explanation?"
+    ]
+  }
+}

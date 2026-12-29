@@ -1,0 +1,94 @@
+{
+  "uid": "sn56.96-101",
+  "status": "AI draft, not reviewed",
+  "title": "Few People Refrain from Violence",
+  "subtitle": "The Buddha uses a little dust on his fingernail to show how few beings refrain from violence and robbery, and says why. Told in plain modern English.",
+  "pali_name": "Chedanādisutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "violence",
+    "suffering",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:48:01.172Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0983,
+    "output_tokens": 2893
+  },
+  "passages": [
+    {
+      "from": "sn56.96-101:1.1",
+      "to": "sn56.96-101:1.1",
+      "en": "The Buddha picked up a little dust on the tip of his fingernail and asked the monks which was more: that dust, or the whole earth. The earth, they said. The dust was nothing next to it.\n\n\"In the same way, monks,\" said the Buddha, \"few beings refrain from these things, and many more don't:\n\n1. Cutting off body parts\n2. Killing\n3. Tying people up or locking them up\n4. Ambushing and robbing travelers\n5. Plundering\n6. Using violence",
+      "pali": "… “Evameva kho, bhikkhave, appakā te sattā ye chedanavadhabandhanaviparāmosaālopasahasākārā paṭiviratā; atha kho eteva bahutarā sattā ye chedanavadhabandhanaviparāmosaālopasahasākārā appaṭiviratā.",
+      "sujato": "“… the sentient beings who refrain from mutilation, murder, abduction, banditry, plunder, and violence are few, while those who don’t refrain are many."
+    },
+    {
+      "from": "sn56.96-101:1.2",
+      "to": "sn56.96-101:1.5",
+      "en": "\"Why is that? Because they haven't seen the four noble truths. Which four? The noble truth of suffering, the noble truth of where it comes from, the noble truth of how it ends, and the noble truth of the way there.",
+      "pali": "Taṁ kissa hetu? Adiṭṭhattā bhikkhave, catunnaṁ ariyasaccānaṁ. Katamesaṁ catunnaṁ? Dukkhassa ariyasaccassa …pe… dukkhanirodhagāminiyā paṭipadāya ariyasaccassa.",
+      "sujato": "Why is that? It’s because they haven’t seen the four noble truths. What four? The noble truths of suffering, its origin, its cessation, and the path."
+    },
+    {
+      "from": "sn56.96-101:2.1",
+      "to": "sn56.96-101:2.1",
+      "en": "\"So, monks, make the effort to see: 'This is suffering.' Make the effort to see: 'This is where suffering comes from.' Make the effort to see: 'This is how suffering ends.' Make the effort to see: 'This is the way to the end of suffering.'\"",
+      "pali": "Tasmātiha, bhikkhave, ‘idaṁ dukkhan’ti yogo karaṇīyo …pe… ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti yogo karaṇīyo”ti.",
+      "sujato": "That’s why you should practice meditation …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.96-101:2.2",
+      "pali": "Ekādasamaṁ."
+    },
+    {
+      "id": "sn56.96-101:2.3",
+      "pali": "Catutthaāmakadhaññapeyyālavaggo dasamo."
+    },
+    {
+      "id": "sn56.96-101:3.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "sn56.96-101:3.1",
+      "pali": "Khettaṁ kāyaṁ dūteyyañca,"
+    },
+    {
+      "id": "sn56.96-101:3.2",
+      "pali": "tulākūṭaṁ ukkoṭanaṁ;"
+    },
+    {
+      "id": "sn56.96-101:3.3",
+      "pali": "Chedanaṁ vadhabandhanaṁ,"
+    },
+    {
+      "id": "sn56.96-101:3.4",
+      "pali": "viparālopaṁ sāhasanti."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli here opens with an ellipsis and 'in the same way', which points back to the comparison of dust on a fingernail with the great earth, given in full earlier in this series (from memory, at SN 56.61). I restored it briefly so the talk makes sense alone. Please check it against that text, or cut it and adjust the subtitle if you want only the words printed here.",
+      "The range 56.96-101 covers six talks, apparently one for each of the six items in the compound. I combined them in one numbered list, as the source does.",
+      "'Viparāmosa' is uncertain. I followed the traditional explanation, ambushing and robbing travelers; Sujato has 'banditry'. 'Bandhana' literally means binding, so I used tying up or locking up where Sujato has 'abduction'.",
+      "'Yogo karaṇīyo' literally means 'effort should be made'. Sujato takes it as practicing meditation. I kept 'make the effort' and added 'to see', based on the statement just before that beings have not seen the truths.",
+      "The Pāli given here opens with an ellipsis. The draft fills it with the dust-on-the-fingernail comparison from the earlier talks in this series (SN 56.61 onward). Please confirm that this is the right opening to supply.",
+      "The range 56.96-101 counts as six talks, which may mean one talk for each of the six acts in the compound chedanavadhabandhanaviparāmosaālopasahasākārā. The draft follows the printed text and treats them as one list in one talk. Is that acceptable?",
+      "Vadha can mean killing or beating, and viparāmosa is a rare word, taken as highway robbery or ambush by some and as abduction by Sujato. The draft has 'Killing' and 'Ambushing and robbing travelers'. Are these the preferred readings?",
+      "Yogo karaṇīyo literally says that effort or practice should be applied. The draft has 'Make the effort to see', while Sujato takes it as practicing meditation. Is 'to see' the best way to complete the phrase?"
+    ]
+  }
+}

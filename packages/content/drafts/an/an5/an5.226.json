@@ -1,0 +1,69 @@
+{
+  "uid": "an5.226",
+  "status": "AI draft, not reviewed",
+  "title": "Too Much Time with Families",
+  "subtitle": "Five dangers for a monk who spends too long visiting people's homes, each leading to the next. Told in plain modern English.",
+  "pali_name": "Dutiyakulūpakasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "desire",
+    "women",
+    "community"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:39:22.584Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0762,
+    "output_tokens": 1763
+  },
+  "passages": [
+    {
+      "from": "an5.226:1.1",
+      "to": "an5.226:1.2",
+      "en": "The Buddha said to the monks:\n\n\"When a monk visits families, and spends too much time mixing closely with them, there are five dangers. Which five?",
+      "pali": "“Pañcime, bhikkhave, ādīnavā kulūpakassa bhikkhuno ativelaṁ kulesu saṁsaṭṭhassa viharato. Katame pañca?",
+      "sujato": "“Mendicants, there are these five drawbacks for a mendicant who visits families for too long, mixing closely with them. What five?"
+    },
+    {
+      "from": "an5.226:1.3",
+      "to": "an5.226:1.7",
+      "en": "1. \"He sees women often.\n2. \"Seeing them, he starts spending time with them.\n3. \"Spending time with them, he gets close to them.\n4. \"Once they're close, desire finds a way in.\n5. \"Once desire has taken hold of his mind, this is what you can expect: he'll live the holy life without any joy in it, or he'll commit one of the offenses that stain a monk, or he'll give up the training and go back to the lower life he left.",
+      "pali": "Mātugāmassa abhiṇhadassanaṁ, dassane sati saṁsaggo, saṁsagge sati vissāso, vissāse sati otāro, otiṇṇacittassetaṁ pāṭikaṅkhaṁ: ‘anabhirato vā brahmacariyaṁ carissati aññataraṁ vā saṅkiliṭṭhaṁ āpattiṁ āpajjissati sikkhaṁ vā paccakkhāya hīnāyāvattissati’.",
+      "sujato": "You often see members of the opposite sex. Seeing them, you become close. Being so close, you become familiar. Being familiar, lust overcomes you. When your mind is swamped by lust, you can expect that you will lead the spiritual life dissatisfied, or commit one of the corrupt offenses, or resign the training and return to a lesser life."
+    },
+    {
+      "from": "an5.226:1.8",
+      "to": "an5.226:1.8",
+      "en": "\"Those are the five dangers for a monk who visits families and spends too much time mixing closely with them.\"\n\n*(The \"lower life\" is ordinary life at home, outside the community of monks.)*",
+      "pali": "Ime kho, bhikkhave, pañca ādīnavā kulūpakassa bhikkhuno ativelaṁ kulesu saṁsaṭṭhassa viharato”ti.",
+      "sujato": "These are the five drawbacks for a mendicant who visits families for too long, mixing closely with them.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.226:1.9",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.3: mātugāma means \"women\". Sujato generalises to \"members of the opposite sex\"; this draft keeps \"women\", since the Pāli speaks of a monk (bhikkhu).",
+      "1.6: otāra is literally a \"way in\" or \"opening\", and the Pāli does not name what enters. Following Sujato and the related otiṇṇacitta in 1.7 (a mind overcome, in monastic usage by lust), this draft supplies \"desire\".",
+      "1.7: saṅkiliṭṭhā āpatti, \"a corrupt offense\", is not defined here. It is usually taken to mean the serious offenses, especially sexual ones, in the monks' rules. The draft leaves it as \"offenses that stain a monk\" without specifying.",
+      "1.1: ativelaṁ (\"too long\") could go with the visiting or with the mixing. The draft takes it with living in close contact (saṁsaṭṭhassa viharato).",
+      "The source has no opening line naming the speaker. \"The Buddha said to the monks\" is supplied from the address \"bhikkhave\", as in the published talks.",
+      "In 1.6 the Pāli has only 'otāro' (an opening, a way in, or being overcome) and does not name desire. The draft supplies 'desire' from the context and from 'otiṇṇacitta' in 1.7, which Vinaya usage supports. Is that acceptable without a note?",
+      "In 1.7 'saṅkiliṭṭhaṁ āpattiṁ' (a defiled or corrupt offense) is given as 'one of the offenses that stain a monk'. Does it mean a specific class of serious offenses, such as the sexual ones, and should the wording show that?"
+    ]
+  }
+}

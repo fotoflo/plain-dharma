@@ -1,0 +1,83 @@
+{
+  "uid": "sn56.59",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Pebbles and the Himalayas",
+  "subtitle": "The Buddha compares the suffering a student has left with the suffering that's already gone. Told in plain modern English.",
+  "pali_name": "Paṭhamapabbatūpamasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "freedom",
+    "wisdom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:43:05.950Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1061,
+    "output_tokens": 3129
+  },
+  "passages": [
+    {
+      "from": "sn56.59:1.1",
+      "to": "sn56.59:1.3",
+      "en": "The Buddha said to the monks:\n\n\"Monks, suppose a man put down seven pebbles, each the size of a mustard seed, next to the Himalayas, the king of mountains. What do you think? Which is more: the seven pebbles the size of mustard seeds, or the Himalayas, the king of mountains?\"",
+      "pali": "“Seyyathāpi, bhikkhave, puriso himavato pabbatarājassa satta sāsapamattiyo pāsāṇasakkharā upanikkhipeyya. Taṁ kiṁ maññatha, bhikkhave, katamaṁ nu kho bahutaraṁ—yā vā satta sāsapamattiyo pāsāṇasakkharā upanikkhittā, ayaṁ vā himavā pabbatarājā”ti?",
+      "sujato": "“Mendicants, suppose a person was to place seven pebbles the size of mustard seeds on the Himalayas, the king of mountains. What do you think, mendicants? Which is more: the seven pebbles the size of mustard seeds, or the Himalayas, the king of mountains?”"
+    },
+    {
+      "from": "sn56.59:1.4",
+      "to": "sn56.59:1.5",
+      "en": "\"The Himalayas, sir, the king of mountains. The seven pebbles the size of mustard seeds are tiny. Next to the Himalayas, they don't count. They don't compare. They aren't even a fraction.\"",
+      "pali": "“Etadeva, bhante, bahutaraṁ, yadidaṁ—himavā pabbatarājā; appamattikā satta sāsapamattiyo pāsāṇasakkharā upanikkhittā. Saṅkhampi na upenti, upanidhampi na upenti, kalabhāgampi na upenti himavantaṁ pabbatarājānaṁ upanidhāya satta sāsapamattiyo pāsāṇasakkharā upanikkhittā”ti.",
+      "sujato": "“Sir, the Himalayas, the king of mountains, is certainly more. The seven pebbles the size of mustard seeds are tiny. Compared to the Himalayas, they don’t count, there’s no comparison, they’re not worth a fraction.”"
+    },
+    {
+      "from": "sn56.59:1.6",
+      "to": "sn56.59:1.6",
+      "en": "\"It's the same, monks, for a noble disciple, someone who sees clearly and has understood the truth. The suffering that's over and done with is far more. What's left is tiny: seven more lives at most. Next to the great mass of suffering that's already gone, it doesn't count. It doesn't compare. It isn't even a fraction.\n\n\"This is someone who truly understands: 'This is suffering. This is where it comes from. This is how it ends. This is the way there.'",
+      "pali": "“Evameva kho, bhikkhave, ariyasāvakassa …pe…",
+      "sujato": "“In the same way, for a noble disciple …"
+    },
+    {
+      "from": "sn56.59:1.7",
+      "to": "sn56.59:1.7",
+      "en": "\"So, monks, make the effort to understand: 'This is suffering. This is where it comes from. This is how it ends. This is the way there.'\"\n\n*(These are often called the Four Noble Truths.)*",
+      "pali": "yogo karaṇīyo”ti.",
+      "sujato": "That’s why you should practice meditation …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.59:1.8",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn56.59:1.6",
+        "problem": "The passage ends with a closing quote mark although the Buddha is still speaking in 1.7, which looks like a change of speaker; and \"There are seven more lives at most\" stands apart as a loose fact, when the Pāli says this is the small remainder being compared.",
+        "pali": "Evameva kho, bhikkhave, ariyasāvakassa …pe… yogo karaṇīyo (one continuous speech; the standard full wording behind …pe… has: appamattakaṁ avasiṭṭhaṁ … upanidhāya yadidaṁ sattakkhattuparamatā)",
+        "before": "\"It's the same, monks, for a noble disciple, someone who sees clearly and has understood the truth. The suffering that's over and done with is far more. What's left is tiny. Next to the great mass of suffering that's already gone, it doesn't count. It doesn't compare. It isn't even a fraction. There are seven more lives at most.\n\n\"This is someone who truly understands: 'This is suffering. This is where it comes from. This is how it ends. This is the way there.'"
+      }
+    ],
+    "open_questions": [
+      "Segments 1.6 and 1.7 are heavily abbreviated in the Pāli (…pe…). I filled them in from memory of the full pattern in this chapter (as in SN 56.51), including 'seven more lives at most' (sattakkhattuparamatā) and the four truths. Please check the wording against that sutta.",
+      "upanikkhipeyya: I read this as putting the pebbles down next to the mountain, to compare them. Sujato has them placed 'on' the Himalayas.",
+      "yogo karaṇīyo: I took this as making an effort to understand the four truths. Sujato takes it as practicing meditation.",
+      "The source names no speaker or setting. I added 'The Buddha said to the monks', as in the published talks.",
+      "The text supplied abbreviates 1.6 with …pe…, so the content filled in (suffering already ended, seven more lives at most, the four truths) was checked against the standard wording of the neighbouring talks from memory, not against a supplied source. Please confirm it against the full version earlier in this chapter.",
+      "In 1.1, himavato … upanikkhipeyya is read as putting the pebbles down \"next to\" the Himalayas; Sujato has \"on\". The comparison is the same either way, but a Pāli reader may want to confirm."
+    ]
+  }
+}

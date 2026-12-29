@@ -1,0 +1,55 @@
+{
+  "uid": "sn12.8",
+  "status": "AI draft, not reviewed",
+  "title": "What Koṇāgamana Saw Before He Woke Up",
+  "subtitle": "The Buddha tells how an earlier Buddha, Koṇāgamana, worked out where suffering comes from and how it ends. Told in plain modern English.",
+  "pali_name": "Koṇāgamanasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "cause and effect",
+    "suffering",
+    "craving",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:31:29.732Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1319,
+    "output_tokens": 4812
+  },
+  "passages": [
+    {
+      "from": "sn12.8:1.1",
+      "to": "sn12.8:1.1",
+      "en": "The Buddha said to the monks:\n\n\"Koṇāgamana was a Buddha, worthy and fully awakened. Before he woke up, when he was still searching, he thought: 'This world is in real trouble. Beings are born, grow old, and die. They pass away and are born again. And they don't know the way out of this suffering, out of old age and death. When will a way out be found?'\n\n*(Koṇāgamana was a Buddha who lived long before the Buddha who is speaking here. The original gives only the opening words. The rest is filled in from the matching talk about another earlier Buddha, Vipassī.)*\n\n\"Then he thought, 'What has to be there for aging and death to happen? What causes them?' He looked carefully, and he understood: 'When there's birth, there's aging and death. Birth causes them.'\n\n\"He asked the same question about each thing he found, and traced it back, step by step:\n\n1. Aging and death come from **birth**.\n2. Birth comes from **momentum** toward another life.\n3. That momentum comes from **clinging**.\n4. Clinging comes from **craving**.\n5. Craving comes from **feelings**.\n6. Feelings come from **contact**.\n7. Contact comes from the **six senses**.\n8. The six senses come from **mind and body**.\n9. Mind and body come from **consciousness**.\n10. Consciousness comes from **impulses**, the will behind what we do.\n11. Impulses come from **not understanding**.\n\n\"That is how all this suffering comes about. 'This is how it starts! This is how it starts!' With that, he saw something he had never heard from anyone. Vision, knowledge, wisdom, insight, and light arose in him.\n\n\"Then he thought, 'What has to be gone for there to be no aging and death? What has to end for them to end?' He looked carefully, and he understood: 'When there's no birth, there's no aging and death. When birth ends, they end.'\n\n\"He traced this back in the same way. When not understanding ends, impulses end. When impulses end, consciousness ends. Then mind and body end, then the six senses, then contact, then feelings, then craving, then clinging, then the momentum toward another life, then birth, and then aging and death.\n\n\"That is how all this suffering ends. 'This is how it ends! This is how it ends!' With that, he saw something he had never heard from anyone. Vision, knowledge, wisdom, insight, and light arose in him.\"",
+      "pali": "“Koṇāgamanassa, bhikkhave, bhagavato arahato sammāsambuddhassa …pe….",
+      "sujato": "“Koṇāgamana, the Blessed One, the perfected one, the fully awakened Buddha …”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn12.8:1.1",
+        "problem": "The opening repeats Sujato's wording almost exactly (\"the perfected one, the fully awakened Buddha\") and wedges it between \"Before Koṇāgamana\" and \"woke up\", which makes a stiff sentence that is hard to follow on first reading.",
+        "pali": "Koṇāgamanassa, bhikkhave, bhagavato arahato sammāsambuddhassa",
+        "before": "The Buddha said to the monks:\n\n\"Before Koṇāgamana, the perfected one, the fully awakened Buddha, woke up, when he was still searching, he thought: 'This world is in real trouble. Beings are born, grow old, and die. They pass away and are born again. And they don't know the way out of this suffering, out of old age and death. When will a way out be found?'\n\n*(Koṇāgamana was a Buddha who lived long before the Buddha who is speaking here. The original gives only the opening words. The rest is filled in from the matching talk about another earlier Buddha, Vipassī.)*\n\n\"Then he thought, 'What has to be there for aging and death to happen? What causes them?' He looked carefully, and he understood: 'When there's birth, there's aging and death. Birth causes them.'\n\n\"He asked the same question about each thing he found, and traced it back, step by step:\n\n1. Aging and death come from **birth**.\n2. Birth comes from **momentum** toward another life.\n3. That momentum comes from **clinging**.\n4. Clinging comes from **craving**.\n5. Craving comes from **feelings**.\n6. Feelings come from **contact**.\n7. Contact comes from the **six senses**.\n8. The six senses come from **mind and body**.\n9. Mind and body come from **consciousness**.\n10. Consciousness comes from **impulses**, the will behind what we do.\n11. Impulses come from **not understanding**.\n\n\"That is how all this suffering comes about. 'This is how it starts! This is how it starts!' With that, he saw something he had never heard from anyone. Vision, knowledge, wisdom, insight, and light arose in him.\n\n\"Then he thought, 'What has to be gone for there to be no aging and death? What has to end for them to end?' He looked carefully, and he understood: 'When there's no birth, there's no aging and death. When birth ends, they end.'\n\n\"He traced this back in the same way. When not understanding ends, impulses end. When impulses end, consciousness ends. Then mind and body end, then the six senses, then contact, then feelings, then craving, then clinging, then the momentum toward another life, then birth, and then aging and death.\n\n\"That is how all this suffering ends. 'This is how it ends! This is how it ends!' With that, he saw something he had never heard from anyone. Vision, knowledge, wisdom, insight, and light arose in him.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is only the opening words followed by …pe…. I filled in the rest from my knowledge of the parallel talk on Vipassī (SN 12.4), whose text was not supplied. Please check it against that source, and decide whether you want the full version here or a short one that points to the Vipassī talk.",
+      "Saṅkhārā in the chain of causes is given as \"impulses, the will behind what we do\", to match the house word for the khandha. The published Kaccāna and Kassapa talks say \"we act on what we want\" instead.",
+      "Bhava is given as \"momentum toward another life\", following the published Kaccāna and Kassapa talks. \"Existence\" or \"becoming\" is the more literal sense.",
+      "The Pāli of this talk is only the opening words followed by …pe…. Everything after them is supplied from the Vipassī talk (SN 12.4), which was not in the source provided and was checked from memory. Someone should compare the filled-in part with the SN 12.4 text, and confirm that a full expansion is wanted here instead of a short note pointing to that talk."
+    ]
+  }
+}

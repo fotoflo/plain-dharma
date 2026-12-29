@@ -1,0 +1,72 @@
+{
+  "uid": "sn12.3",
+  "status": "AI draft, not reviewed",
+  "title": "The Wrong Way and the Right Way",
+  "subtitle": "The Buddha describes two ways to go: one builds suffering up, and the other brings it to an end. Told in plain modern English.",
+  "pali_name": "Paṭipadāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "cause and effect",
+    "craving",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:30:08.355Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0954,
+    "output_tokens": 2300
+  },
+  "passages": [
+    {
+      "from": "sn12.3:1.1",
+      "to": "sn12.3:1.5",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, I'll teach you the wrong way to practice and the right way. Listen carefully, and I'll speak.\"\n\n\"Yes, sir,\" the monks answered.\n\nThe Buddha said:",
+      "pali": "Sāvatthiyaṁ viharati …pe… “micchāpaṭipadañca vo, bhikkhave, desessāmi sammāpaṭipadañca. Taṁ suṇātha, sādhukaṁ manasi karotha, bhāsissāmī”ti. “Evaṁ, bhante”ti kho te bhikkhū bhagavato paccassosuṁ. Bhagavā etadavoca:",
+      "sujato": "At Sāvatthī. “Mendicants, I will teach you the wrong practice and the right practice. Listen and apply your mind well, I will speak.” “Yes, sir,” they replied. The Buddha said this:"
+    },
+    {
+      "from": "sn12.3:2.1",
+      "to": "sn12.3:2.5",
+      "heading": "The Wrong Way",
+      "en": "\"What is the wrong way?\n\n\"When we don't understand how things really are, that leads to **impulses**, the choices that drive what we do.\n\n\"Impulses lead to **consciousness**, the knowing in seeing, hearing, and thinking.\n\n\"Consciousness leads to **mind and body**.\n\n\"Mind and body lead to the **six senses**: sight, hearing, smell, taste, touch, and the mind.\n\n\"The six senses lead to **contact** with the world.\n\n\"Contact leads to **feelings**.\n\n\"Feelings lead to **craving**.\n\n\"Craving leads to **clinging**.\n\n\"Clinging leads to **momentum** toward another life.\n\n\"That momentum leads to **birth**.\n\n\"And birth leads to **aging and death**, along with grief, crying, pain, sadness, and despair.\n\n\"That is how this whole mass of suffering comes about.\n\n\"This is called the wrong way.",
+      "pali": "“Katamā ca, bhikkhave, micchāpaṭipadā? Avijjāpaccayā, bhikkhave, saṅkhārā; saṅkhārapaccayā viññāṇaṁ …pe… evametassa kevalassa dukkhakkhandhassa samudayo hoti. Ayaṁ vuccati, bhikkhave, micchāpaṭipadā.",
+      "sujato": "“And what’s the wrong practice? Ignorance is a requirement for choices. Choices are a requirement for consciousness. … That is how this entire mass of suffering originates. This is called the wrong practice."
+    },
+    {
+      "from": "sn12.3:3.1",
+      "to": "sn12.3:3.5",
+      "heading": "The Right Way",
+      "en": "\"And what is the right way?\n\n\"When that misunderstanding fades away and ends, with nothing left over, impulses end. When impulses end, consciousness ends. When consciousness ends, mind and body end. When mind and body end, the six senses end. When the six senses end, contact ends. When contact ends, feelings end. When feelings end, craving ends. When craving ends, clinging ends. When clinging ends, the momentum toward another life ends. When that momentum ends, birth ends. And when birth ends, aging and death end, along with grief, crying, pain, sadness, and despair.\n\n\"That is how this whole mass of suffering ends.\n\n\"This is called the right way.\"",
+      "pali": "Katamā ca, bhikkhave, sammāpaṭipadā? Avijjāya tveva asesavirāganirodhā saṅkhāranirodho; saṅkhāranirodhā viññāṇanirodho …pe… evametassa kevalassa dukkhakkhandhassa nirodho hoti. Ayaṁ vuccati, bhikkhave, sammāpaṭipadā”ti.",
+      "sujato": "And what’s the right practice? When ignorance fades away and ceases with no residue left behind, choices cease. When choices cease, consciousness ceases. … That is how this entire mass of suffering ceases. This is called the right practice.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn12.3:3.6",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli shortens the chain with …pe… at 2.3 and 3.3. The missing links are filled in from the standard twelve-link formula, as given in full in SN 12.1.",
+      "Paṭipadā can mean both 'practice' and 'way' or 'path'. The first mention says 'way to practice', and after that just 'way'. Here the wrong way is simply the arising of suffering, and the right way is its ending.",
+      "Saṅkhārā is given as 'impulses, the choices that drive what we do', to match the house word for the khandha. The published Kaccāna and Kassapa talks say 'we act on what we want' at this link instead, so you may want to make them consistent.",
+      "Bhava is given as 'momentum toward another life', following the published talks. A more literal wording would be 'existence' or 'becoming'.",
+      "The short glosses on impulses, consciousness, and the six senses are not in the Pāli of this talk. They follow the published talks and are there to help new readers.",
+      "sn12.3:2.2: saṅkhārā is given as \"impulses, the choices that drive what we do\". This uses the house word for the khandha, while the published talks on the same sequence (SN 12.15, SN 12.17) say \"we act on what we want\". Should the wording of this link be the same across the talks?",
+      "sn12.3:1.2: paṭipadā can mean a way or path, or the practice of following it. The draft says \"way to practice\" once and then \"way\". Is that the best fit here, where the talk calls the arising and ending of suffering themselves the wrong and right paṭipadā?"
+    ]
+  }
+}

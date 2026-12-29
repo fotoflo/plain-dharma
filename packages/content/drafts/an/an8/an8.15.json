@@ -1,0 +1,103 @@
+{
+  "uid": "an8.15",
+  "status": "AI draft, not reviewed",
+  "title": "Eight Stains",
+  "subtitle": "The Buddha lists eight things that spoil something good, and names the worst of them. Told in plain modern English.",
+  "pali_name": "Malasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "laziness",
+    "wisdom",
+    "generosity",
+    "women"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:59:04.402Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1105,
+    "output_tokens": 2995
+  },
+  "passages": [
+    {
+      "from": "an8.15:1.1",
+      "to": "an8.15:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are eight stains. Which eight?",
+      "pali": "“Aṭṭhimāni, bhikkhave, malāni. Katamāni aṭṭha?",
+      "sujato": "“Mendicants, there are these eight stains. What eight?"
+    },
+    {
+      "from": "an8.15:1.3",
+      "to": "an8.15:1.10",
+      "en": "1. \"Sacred chants are stained when no one recites them.\n2. \"Houses are stained when no one works to keep them up.\n3. \"Beauty is stained by laziness.\n4. \"Someone on guard is stained by carelessness.\n5. \"A woman is stained by bad conduct.\n6. \"Someone who gives is stained by stinginess.\n7. \"Bad, harmful qualities are stains in this world and the next.\n8. \"And there's a stain worse than those: not understanding how things really are. That's the greatest stain.",
+      "pali": "Asajjhāyamalā, bhikkhave, mantā; anuṭṭhānamalā, bhikkhave, gharā; malaṁ, bhikkhave, vaṇṇassa kosajjaṁ; pamādo, bhikkhave, rakkhato malaṁ; malaṁ, bhikkhave, itthiyā duccaritaṁ; maccheraṁ, bhikkhave, dadato malaṁ; malā, bhikkhave, pāpakā akusalā dhammā asmiṁ loke paramhi ca; tato, bhikkhave, malā malataraṁ avijjā paramaṁ malaṁ.",
+      "sujato": "Not rehearsing is the stain of hymns. Neglect is the stain of houses. Laziness is the stain of beauty. Negligence is a guard’s stain. Misconduct is a woman’s stain. Stinginess is a giver’s stain. Bad, unskillful qualities are a stain in this world and the next. Worse than any of these is ignorance, the worst stain of all."
+    },
+    {
+      "from": "an8.15:1.11",
+      "to": "an8.15:1.11",
+      "en": "\"Those are the eight stains.",
+      "pali": "Imāni kho, bhikkhave, aṭṭha malānīti.",
+      "sujato": "These are the eight stains."
+    },
+    {
+      "from": "an8.15:2.1",
+      "to": "an8.15:2.4",
+      "en": "> \"Chants are stained when they're not recited,  \n> houses when no one keeps them up.  \n> Beauty is stained by laziness,  \n> someone on guard by carelessness.",
+      "pali": "Asajjhāyamalā mantā, anuṭṭhānamalā gharā; Malaṁ vaṇṇassa kosajjaṁ, pamādo rakkhato malaṁ.",
+      "sujato": "Not rehearsing is the stain of hymns. The stain of houses is neglect. Laziness is the stain of beauty. A guard’s stain is negligence."
+    },
+    {
+      "from": "an8.15:3.1",
+      "to": "an8.15:3.6",
+      "en": "> \"A woman is stained by bad conduct,  \n> someone who gives by stinginess.  \n> Bad qualities are stains indeed,  \n> in this world and the next.  \n> But there's a stain that's worse than those:  \n> not understanding how things are, the greatest stain.\"",
+      "pali": "Malitthiyā duccaritaṁ, maccheraṁ dadato malaṁ; Malā ve pāpakā dhammā, asmiṁ loke paramhi ca; Tato malā malataraṁ, avijjā paramaṁ malan”ti.",
+      "sujato": "Misconduct is a woman’s stain. A giver’s stain is stinginess. Bad qualities are a stain in this world and the next. But a worse stain than these is ignorance, the worst stain of all.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an8.15:3.7",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an8.15:1.3",
+        "problem": "Item 8 repeats Sujato's phrase \"ignorance, the worst stain of all\" word for word, and \"ignorance\" is not how our published talks put avijjā (\"not understanding how things really are\").",
+        "pali": "tato, bhikkhave, malā malataraṁ avijjā paramaṁ malaṁ",
+        "before": "1. \"Sacred chants are stained when no one recites them.\n2. \"Houses are stained when no one works to keep them up.\n3. \"Beauty is stained by laziness.\n4. \"Someone on guard is stained by carelessness.\n5. \"A woman is stained by bad conduct.\n6. \"Someone who gives is stained by stinginess.\n7. \"Bad, harmful qualities are stains in this world and the next.\n8. \"And there's a stain worse than those: ignorance, the worst stain of all."
+      },
+      {
+        "from": "an8.15:2.1",
+        "problem": "\"Laziness is the stain of beauty\" is Sujato's line word for word, and \"the stain of a guard\" is stiff and could be misread.",
+        "pali": "Malaṁ vaṇṇassa kosajjaṁ, pamādo rakkhato malaṁ",
+        "before": "> \"Chants are stained when they're not recited,  \n> houses when no one keeps them up.  \n> Laziness is the stain of beauty,  \n> carelessness the stain of a guard."
+      },
+      {
+        "from": "an8.15:3.1",
+        "problem": "The closing lines reuse Sujato's \"is ignorance, the worst stain of all\", the opening line stays close to his, and avijjā should match the plain wording used in the list.",
+        "pali": "Malitthiyā duccaritaṁ ... Tato malā malataraṁ, avijjā paramaṁ malaṁ",
+        "before": "> \"Bad conduct is a woman's stain,  \n> stinginess the stain of a giver.  \n> Bad qualities are stains indeed,  \n> in this world and the next.  \n> But a stain that's worse than those  \n> is ignorance, the worst stain of all.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli has no opening narration. \"The Buddha said to the monks\" was added to show who is speaking, as in the published talk on AN 8.80.",
+      "mantā (1.3, 2.1): this could mean the Vedic hymns of the brahmins or memorised sacred texts more generally, including the Buddha's teaching. \"Sacred chants\" leaves both open.",
+      "anuṭṭhāna (1.4, 2.2): literally \"not getting up\" or lack of effort. It is read here as people failing to keep a house up. It could also cover the household's work and livelihood in general.",
+      "rakkhato (1.6, 2.4): literally \"of one who is guarding\". It could be a guard by trade, anyone looking after something such as property or cattle, or someone guarding themselves. The list uses the wider \"someone on guard\", and the verse uses \"guard\" for brevity.",
+      "duccarita (1.7, 3.1): the word means bad conduct in general. In this line it is often taken to mean adultery, but the Pāli doesn't say so, so the general wording was kept.",
+      "1.7 and 3.1: duccarita is literally \"bad conduct\". Said of a woman, it may mean adultery in particular. The general wording is kept here; should a note mention the narrower sense?",
+      "1.10 and 3.6: avijjā is given as \"not understanding how things really are\", to match the published talks. The Pāli has only the single word, so a reader of Pāli may prefer plain \"not understanding\" or \"ignorance\"."
+    ]
+  }
+}

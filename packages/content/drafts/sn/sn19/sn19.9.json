@@ -1,0 +1,77 @@
+{
+  "uid": "sn19.9",
+  "status": "AI draft, not reviewed",
+  "title": "The Second Man with Needles for Hair",
+  "subtitle": "Moggallāna sees a man pierced by his own needles, and the Buddha says what he did in a past life. Told in plain modern English.",
+  "pali_name": "Dutiyasūcilomasutta",
+  "category": "Life and death",
+  "tags": [
+    "karma",
+    "rebirth",
+    "heaven and hell",
+    "speech"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:49:11.587Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1169,
+    "output_tokens": 3773
+  },
+  "passages": [
+    {
+      "from": "sn19.9:1.1",
+      "to": "sn19.9:1.7",
+      "en": "With the Buddha there, Moggallāna told his fellow monk Lakkhaṇa what he had seen:\n\n\"Just now, friend, as I was coming down from Vulture's Peak, I saw a man moving through the air. The hairs on his body were needles.\n\n\"The needles went into his head and came out of his mouth. They went into his mouth and came out of his chest. They went into his chest and came out of his belly. They went into his belly and came out of his thighs. They went into his thighs and came out of his calves. They went into his calves and came out of his feet.",
+      "pali": "“Idhāhaṁ, āvuso, gijjhakūṭā pabbatā orohanto addasaṁ sūcilomaṁ purisaṁ vehāsaṁ gacchantaṁ. Tassa tā sūciyo sīse pavisitvā mukhato nikkhamanti; mukhe pavisitvā urato nikkhamanti; ure pavisitvā udarato nikkhamanti; udare pavisitvā ūrūhi nikkhamanti; ūrūsu pavisitvā jaṅghāhi nikkhamanti; jaṅghāsu pavisitvā pādehi nikkhamanti;",
+      "sujato": "“Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a man whose body hairs were needles flying through the air. The needles bored into his head and out his mouth, into his mouth and out his chest, into his chest and out his belly, into his belly and out his thighs, into his thighs and out his calves, and into his calves and out his feet."
+    },
+    {
+      "from": "sn19.9:1.8",
+      "to": "sn19.9:1.8",
+      "en": "\"And he was screaming in pain. I thought, 'It's incredible, it's amazing, that there can be a being like this, a spirit like this, a life like this!'\"\n\nThen the Buddha said to the monks, \"Monks, there are students of mine who have real vision and real knowledge, since a student can know or see something like this, or witness it for himself. I saw that being before too, but I didn't speak of it. If I had, others wouldn't have believed me, and that would have brought them harm and suffering for a long time.",
+      "pali": "so sudaṁ aṭṭassaraṁ karoti …pe…",
+      "sujato": "And he screamed in pain. …” …"
+    },
+    {
+      "from": "sn19.9:1.9",
+      "to": "sn19.9:1.9",
+      "en": "\"Monks, that being used to be an informer, right here in Rājagaha. Because of what he did, he burned in hell for many hundreds of thousands of years. Now, with what is left of the result of that same act, he has this kind of life.\"",
+      "pali": "eso, bhikkhave, satto imasmiṁyeva rājagahe sūcako ahosi …pe….",
+      "sujato": "“That being used to be an informant right here in Rājagaha. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn19.9:1.10",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn19.9:1.8",
+        "problem": "In filling out the abbreviated passage, the draft leaves out the Buddha's opening praise of his students' power to see such things, so his \"too\" has little to refer to, and it cuts Moggallāna's three-part exclamation to one part.",
+        "pali": "…pe… (standing for the full text in SN 19.1: \"Evarūpopi nāma satto bhavissati. Evarūpopi nāma yakkho bhavissati. Evarūpopi nāma attabhāvapaṭilābho bhavissati\" and \"cakkhubhūtā vata, bhikkhave, sāvakā viharanti; ñāṇabhūtā vata, bhikkhave, sāvakā viharanti, yatra hi nāma sāvakopi evarūpaṁ ñassati vā dakkhati vā sakkhiṁ vā karissati\")",
+        "before": "\"And he was screaming in pain. I thought, 'It's incredible, it's amazing, that there can be a being like this!'\"\n\nThen the Buddha said to the monks, \"I saw that being before too, but I didn't speak of it. If I had, others wouldn't have believed me, and that would have brought them harm and suffering for a long time."
+      }
+    ],
+    "open_questions": [
+      "The source gives no speaker names in this talk. Moggallāna, Lakkhaṇa, and the Buddha's presence are supplied from the full frame story in SN 19.1. Should that short lead-in stay?",
+      "The two abbreviations (…pe…) in 1.8 and 1.9 are filled in, in shortened form, from the full wording in SN 19.1, recalled from memory because that text was not supplied. Please check them against the Pāli. The line about disciples who can see such things is left out.",
+      "Sūcaka (1.9) can mean an informer or someone who spreads slander to divide people. The translation follows 'informer', as Sujato does. The word also echoes sūci, 'needle', a pun that is lost in English.",
+      "The Pāli title is only 'Needle Hairs (2nd)', since the previous talk has a similar title. The English title keeps 'second' for that reason.",
+      "The source given here has only \"…pe…\" at 1.8 and 1.9. The correction restores wording from the full pattern in SN 19.1, quoted from memory, so please check it against the edition you use.",
+      "sūcako (1.9): \"informer\" is a well-supported reading, but the word can also mean a slanderer or someone who turns people against each other with tales. It also plays on sūci, \"needle\". Should the translation stay with \"informer\", or suggest malicious talebearing?",
+      "The opening line (\"With the Buddha there, Moggallāna told his fellow monk Lakkhaṇa...\") is supplied from the frame story in SN 19.1 and is not in this sutta's own text. Is that acceptable, or should it be marked as an added setting?"
+    ]
+  }
+}

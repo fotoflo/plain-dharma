@@ -1,0 +1,91 @@
+{
+  "uid": "sn4.8",
+  "status": "AI draft, not reviewed",
+  "title": "Children and Cattle",
+  "subtitle": "Māra tells the Buddha that the things we hold on to make us happy, and the Buddha answers him. Told in plain modern English.",
+  "pali_name": "Nandatisutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "grief",
+    "happiness",
+    "family",
+    "craving",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:04:16.148Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0983,
+    "output_tokens": 2695
+  },
+  "passages": [
+    {
+      "from": "sn4.8:1.1",
+      "to": "sn4.8:1.3",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery given by Anāthapiṇḍika. Māra, the Wicked One, went up to him and spoke this verse:\n\n*(Māra is the tempter in these talks, the one who tries to keep people from waking up.)*",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Atha kho māro pāpimā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavato santike imaṁ gāthaṁ abhāsi:",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Then Māra the Wicked went up to the Buddha and spoke this verse in the Buddha’s presence:"
+    },
+    {
+      "from": "sn4.8:2.1",
+      "to": "sn4.8:2.4",
+      "en": "> \"A man with children is happy because of his children.  \n> A man with cattle is happy because of his cattle.  \n> The things he holds on to are what make a man happy.  \n> A man who holds on to nothing isn't happy.\"",
+      "pali": "“Nandati puttehi puttimā, Gomā gobhi tatheva nandati; Upadhīhi narassa nandanā, Na hi so nandati yo nirūpadhī”ti.",
+      "sujato": "“Children bring you delight! Cattle also bring you delight! For attachments are a man’s delight; without attachments there’s no delight.”"
+    },
+    {
+      "from": "sn4.8:3.1",
+      "to": "sn4.8:3.4",
+      "en": "The Buddha answered:\n\n> \"A man with children grieves because of his children.  \n> A man with cattle grieves because of his cattle.  \n> The things he holds on to are what make a man grieve.  \n> A man who holds on to nothing doesn't grieve.\"",
+      "pali": "“Socati puttehi puttimā, Gomā gobhi tatheva socati; Upadhīhi narassa socanā, Na hi so socati yo nirūpadhī”ti.",
+      "sujato": "“Your children bring you sorrow. Your cattle also bring you sorrow. For attachments are a man’s sorrow; without attachments there are no sorrows.”"
+    },
+    {
+      "from": "sn4.8:4.1",
+      "to": "sn4.8:4.1",
+      "en": "Then Māra, the Wicked One, thought, \"The Buddha knows who I am! The one who has gone the right way knows who I am!\" Miserable and downhearted, he vanished on the spot.",
+      "pali": "Atha kho māro pāpimā “jānāti maṁ bhagavā, jānāti maṁ sugato”ti dukkhī dummano tatthevantaradhāyīti.",
+      "sujato": "Then Māra the Wicked, thinking, “The Buddha knows me! The Holy One knows me!” miserable and sad, vanished right there."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn4.8:2.1",
+        "problem": "\"With nothing to hold on to, no one is happy\" sounds like someone who lacks support, but the Pāli describes a particular person, the one who is without attachments, and says that he does not delight.",
+        "pali": "Na hi so nandati yo nirūpadhī",
+        "before": "> \"A man with children is happy because of his children.  \n> A man with cattle is happy because of his cattle.  \n> The things he holds on to are what make a man happy.  \n> With nothing to hold on to, no one is happy.\""
+      },
+      {
+        "from": "sn4.8:3.1",
+        "problem": "\"With nothing to hold on to, no one grieves\" blurs the point of the reply in the same way: the Pāli says that the person who is without attachments does not grieve.",
+        "pali": "Na hi so socati yo nirūpadhī",
+        "before": "The Buddha answered:\n\n> \"A man with children grieves because of his children.  \n> A man with cattle grieves because of his cattle.  \n> The things he holds on to are what make a man grieve.  \n> With nothing to hold on to, no one grieves.\""
+      },
+      {
+        "from": "sn4.8:4.1",
+        "problem": "Māra's words repeat Sujato's English exactly, and \"the Holy One\" is churchy and does not give the sense of sugata, \"well gone\".",
+        "pali": "jānāti maṁ bhagavā, jānāti maṁ sugato",
+        "before": "Then Māra, the Wicked One, thought, \"The Buddha knows me! The Holy One knows me!\" Miserable and downhearted, he vanished on the spot."
+      }
+    ],
+    "open_questions": [
+      "Upadhi (2.3-2.4, 3.3-3.4) can mean possessions, the things a person is attached to, or the attachment itself, the basis for rebirth. 'The things he holds on to' is meant to cover both possessions and attachment, but it does not show the link to rebirth.",
+      "Putta (2.1, 3.1) can mean 'sons' or 'children'. I chose 'children', as Sujato does.",
+      "The Pāli does not name the speaker of the second verse. 'The Buddha answered' was added for clarity, since Māra's reaction in 4.1 shows that the Buddha is speaking.",
+      "Sugata (4.1) is literally 'well-gone' or 'fortunate one'. 'The Holy One' is the same rendering Sujato uses; a house term may be preferred.",
+      "Upadhi can mean possessions (here children and cattle) or the inner attachment to them. \"The things he holds on to\" tries to cover both. Is that the best choice, or should one sense lead?",
+      "Sugata is an epithet of the Buddha, literally \"well gone\". Is \"the one who has gone the right way\" acceptable as the plain rendering, and should it be the same across all the talks?"
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "uid": "an5.248",
+  "status": "AI draft, not reviewed",
+  "title": "Five Dangers of Thinking Badly",
+  "subtitle": "Five things that go wrong when you do wrong in your mind, and five good things that come from doing right. Told in plain modern English.",
+  "pali_name": "Dutiyamanoduccaritasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:40:41.826Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0932,
+    "output_tokens": 3103
+  },
+  "passages": [
+    {
+      "from": "an5.248:1.1",
+      "to": "an5.248:1.1",
+      "en": "The Buddha said to the monks:\n\n\"There are five dangers in doing wrong with your mind. Which five?\n\n1. You blame yourself.\n2. Wise people look into it and criticize you.\n3. You get a bad reputation.\n4. You move away from the true teaching.\n5. You settle into a false one.\n\n\"Those are the five dangers in doing wrong with your mind.\n\n\"And there are five benefits in doing right with your mind. Which five?\n\n1. You don't blame yourself.\n2. Wise people look into it and praise you.\n3. You get a good reputation.\n4. You move away from false teaching.\n5. You settle into the true one.\n\n\"Those are the five benefits in doing right with your mind.\"",
+      "pali": "“Pañcime, bhikkhave, ādīnavā manoduccarite …pe… ānisaṁsā manosucarite.",
+      "sujato": "“Mendicants, there are these five drawbacks in bad mental conduct … benefits in good mental conduct …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.248:1.2",
+      "pali": "Katame pañca?"
+    },
+    {
+      "id": "an5.248:1.3",
+      "pali": "Attāpi attānaṁ na upavadati;"
+    },
+    {
+      "id": "an5.248:1.4",
+      "pali": "anuvicca viññū pasaṁsanti;"
+    },
+    {
+      "id": "an5.248:1.5",
+      "pali": "kalyāṇo kittisaddo abbhuggacchati;"
+    },
+    {
+      "id": "an5.248:1.6",
+      "pali": "asaddhammā vuṭṭhāti;"
+    },
+    {
+      "id": "an5.248:1.7",
+      "pali": "saddhamme patiṭṭhāti."
+    },
+    {
+      "id": "an5.248:1.8",
+      "pali": "Ime kho, bhikkhave, pañca ānisaṁsā manosucarite”ti."
+    },
+    {
+      "id": "an5.248:1.9",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.248:1.1",
+        "problem": "The two lists mirror each other with the same verb, but the draft says \"drift away\" in one and \"move away\" in the other, and \"drift\" adds an idea of slow, unintended movement that the Pāli does not have.",
+        "pali": "saddhammā vuṭṭhāti; asaddhamme patiṭṭhāti … asaddhammā vuṭṭhāti; saddhamme patiṭṭhāti (abbreviated here as …pe…; supplied from the full wording in AN 5.245)",
+        "before": "The Buddha said to the monks:\n\n\"There are five dangers in doing wrong with your mind. Which five?\n\n1. You blame yourself.\n2. Wise people look into it and criticize you.\n3. You get a bad reputation.\n4. You drift away from the true teaching.\n5. You settle into a false one.\n\n\"Those are the five dangers in doing wrong with your mind.\n\n\"And there are five benefits in doing right with your mind. Which five?\n\n1. You don't blame yourself.\n2. Wise people look into it and praise you.\n3. You get a good reputation.\n4. You move away from false teachings.\n5. You settle into the true one.\n\n\"Those are the five benefits in doing right with your mind.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here gives only the opening words and an abbreviation (…pe…). I filled in the two lists from memory of the full version in AN 5.245, the first talk of this second set, which was not in the source I was given. Please check them against that text. The first set (AN 5.241-244) differs in its last two items: dying confused and being reborn in hell, or dying with a clear mind and being reborn in heaven.",
+      "The segment does not name the speaker. \"The Buddha said to the monks\" is supplied from \"bhikkhave\" and the usual setting of these talks.",
+      "In items 4 and 5, \"saddhamma\" and \"asaddhamma\" are read as the true teaching and false teaching. They could also mean good and bad qualities or ways of living.",
+      "\"Manoduccarita\" is translated as \"doing wrong with your mind\". Elsewhere it is defined as coveting, ill will and wrong view, but this text does not say so, so I did not add it.",
+      "The Pāli of this talk is abbreviated (…pe…), so both lists are filled in from outside the given segment. I checked them from memory against AN 5.245, the full talk that opens this second set (5.245 to 5.248). Please confirm that items 4 and 5 should follow 5.245 (saddhammā vuṭṭhāti; asaddhamme patiṭṭhāti) and not the earlier set, 5.241 to 5.244, which ends with dying confused and being reborn in hell.",
+      "Do saddhamma and asaddhamma here mean the true and false teaching, as in the draft, or good and bad qualities or conduct? Both readings are possible.",
+      "The title \"Five Dangers of Thinking Badly\" could be read as being poor at thinking, and it leaves out the five benefits. Something like \"Doing Wrong and Doing Right with Your Mind\" would be closer to manoduccarita and manosucarita."
+    ]
+  }
+}

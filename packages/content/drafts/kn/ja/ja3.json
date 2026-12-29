@@ -1,0 +1,61 @@
+{
+  "uid": "ja3",
+  "status": "AI draft, not reviewed",
+  "title": "The Merchant's Regret",
+  "subtitle": "A single verse, from a story of the Buddha's past lives, about missing your chance with the true teaching. Told in plain modern English.",
+  "pali_name": "3. Serivavāṇijajātaka",
+  "category": "The heart of the teaching",
+  "tags": [
+    "effort",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:28:41.148Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0793,
+    "output_tokens": 2409
+  },
+  "passages": [
+    {
+      "from": "ja3:1.1",
+      "to": "ja3:1.4",
+      "en": "> \"If you miss it here,  \n> the sure course of the true teaching,  \n> you'll regret it for a long time,  \n> like this merchant, Seriva.\"",
+      "pali": "“Idha ce naṁ virādhesi, saddhammassa niyāmataṁ; Ciraṁ tvaṁ anutappesi, serivāyaṁva vāṇijo”ti.",
+      "sujato": "If you fail to achieve certainty regarding the true teaching you’ll regret it for a long time, like this wanton merchant."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja3:2.1",
+      "pali": "Serivavāṇijajātakaṁ tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja3:1.1",
+        "problem": "\"Become certain of the true teaching\" makes this about feeling sure of a belief, but the Pāli says what is missed is the teaching's own fixed, assured course; \"your chance\" is also not in the Pāli.",
+        "pali": "Idha ce naṁ virādhesi, saddhammassa niyāmataṁ",
+        "before": "> \"If you miss your chance here  \n> to become certain of the true teaching,  \n> you'll regret it for a long time,  \n> like this merchant, Seriva.\""
+      }
+    ],
+    "open_questions": [
+      "serivāyaṁva (1.4): I read this as serivā + ayaṁ + va, \"like this Seriva\", taking Seriva as the merchant's name, as the traditional commentary does. Sujato takes it as a description, \"wanton\" (from seri, doing as one pleases). It could also be linked to a place name, \"the merchant from Seri\".",
+      "saddhammassa niyāmataṁ (1.2): literally the \"fixedness\" or \"sure course\" of the true teaching. The commentary takes it as the path of stream-entry, the point after which awakening is assured. I used \"become certain of the true teaching\", close to Sujato's sense, but \"certain\" may sound like mere belief, when the Pāli may mean that the outcome is now assured.",
+      "idha (1.1): literally \"here\". It probably means in this teaching, or in this life. I kept \"here\" and did not specify. \"Miss your chance\" renders virādhesi, \"miss\" or \"fail at\".",
+      "The source gives only the verse. The story of the merchant and the reason for his regret come from the commentary, so I left them out. A reader may need a short note or a link to the story.",
+      "saddhammassa niyāmataṁ: I read this as the fixed, assured course of the true teaching, which the commentary takes as the path of stream-entry. Sujato has \"certainty regarding the true teaching\". Should the plain wording be \"the sure course of the true teaching\", or does it need a short italic note?",
+      "serivāyaṁva: I kept the draft's reading, Serivā + ayaṁ, a merchant named Seriva, which follows the commentary. Sujato takes it as a description, \"wanton\". Please confirm the name, and whether it should be spelled Seriva or Serivā.",
+      "idha (\"here\"): this could mean in this life or in the Buddha's teaching and community. The translation leaves it open as \"here\". Is that clear enough?"
+    ]
+  }
+}

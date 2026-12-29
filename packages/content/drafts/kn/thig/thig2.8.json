@@ -1,0 +1,75 @@
+{
+  "uid": "thig2.8",
+  "status": "AI draft, not reviewed",
+  "title": "Abhaya's Mother",
+  "subtitle": "A nun is told to take an honest look at her body, and says what came of it. Told in plain modern English.",
+  "pali_name": "Abhayamātutherīgāthā",
+  "category": "Meditation",
+  "tags": [
+    "body",
+    "desire",
+    "freedom",
+    "women"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:04:15.688Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0982,
+    "output_tokens": 3161
+  },
+  "passages": [
+    {
+      "from": "thig2.8:1.1",
+      "to": "thig2.8:1.4",
+      "en": "> \"Mother, from the soles of your feet up  \n> and from the hair on top of your head down,  \n> look closely at this body.  \n> It's unclean, and it smells rotten.\"",
+      "pali": "“Uddhaṁ pādatalā amma, adho ve kesamatthakā; Paccavekkhassumaṁ kāyaṁ, asuciṁ pūtigandhikaṁ.",
+      "sujato": "My dear mother, examine this body, up from the soles of the feet, and down from the tips of the hairs, so impure and foul-smelling."
+    },
+    {
+      "from": "thig2.8:2.1",
+      "to": "thig2.8:2.4",
+      "en": "> \"I've lived like this,  \n> and all my lust has been rooted out.  \n> The fever is cut off.  \n> I've grown cool. The fire is out.\"",
+      "pali": "Evaṁ viharamānāya, sabbo rāgo samūhato; Pariḷāho samucchinno, sītibhūtāmhi nibbutā”ti.",
+      "sujato": "Meditating like this, all my lust is eradicated. The fever of passion is cut off, I’m cooled and quenched."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig2.8:3.1",
+      "pali": "… Abhayamātā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig2.8:1.1",
+        "problem": "The second and third lines repeat Sujato's wording almost word for word (\"up from the soles of the feet, and down from the tips of the hairs\").",
+        "pali": "Uddhaṁ pādatalā amma, adho ve kesamatthakā; Paccavekkhassumaṁ kāyaṁ",
+        "before": "> \"Mother, look closely at this body,  \n> up from the soles of the feet  \n> and down from the tips of the hair.  \n> It's unclean, and it smells rotten.\""
+      },
+      {
+        "from": "thig2.8:2.1",
+        "problem": "\"I've had all my lust rooted out\" is awkward and sounds as if someone else did it for her, while the Pāli simply says that, as she lived this way, all lust was rooted out.",
+        "pali": "Evaṁ viharamānāya, sabbo rāgo samūhato",
+        "before": "> \"Living like this,  \n> I've had all my lust rooted out.  \n> The fever is cut off.  \n> I've grown cool. The fire is out.\""
+      }
+    ],
+    "open_questions": [
+      "Who speaks the first verse? The Pāli only shows someone addressing their mother (amma). The traditional commentary says it was her son Abhaya, a monk. Sujato's title makes the speaker a daughter, Abhayā. The compound Abhayamātu fits either, so the title and subtitle here leave it open.",
+      "Where does the speaker change? The Pāli edition puts both verses inside one pair of quotation marks. The feminine forms in the second verse (viharamānāya, sītibhūtāmhi nibbutā) show a woman speaking. Following the commentary, this draft gives that verse to the mother and quotes the two verses separately. If a daughter speaks throughout, as Sujato's title suggests, they should be one quotation, and the subtitle would need to change.",
+      "viharamānāya literally means 'living' or 'dwelling'. Sujato has 'meditating'. This draft keeps the literal sense, which includes keeping up the practice in the first verse.",
+      "nibbutā is related to nirvana and means quenched, like a fire that has gone out. This draft says 'The fire is out' to keep the image of heat and cooling. The Pāli has no separate word for 'fire' here.",
+      "Who speaks the first verse? The Pāli prints both verses as one quotation with no change of speaker marked. The commentary tradition takes the first verse as advice from her son, the monk Abhaya, which she repeats before adding her own verse. The draft closes the quotation after the first verse and opens a new one, which fits that reading but does not tell the reader who is speaking. Should the verses stay as two quotations, or become one with the son's words quoted inside it, perhaps with a short italic note?",
+      "The last word, nibbutā, is from the same family as nirvana. Is \"The fire is out\" enough, or should an italic note point out the link?"
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "uid": "an5.85",
+  "status": "AI draft, not reviewed",
+  "title": "The Senior Monk Who Can't Put Up with Things",
+  "subtitle": "Five things that make a senior monk disliked if he can't bear them, and loved if he can. Told in plain modern English.",
+  "pali_name": "Akkhamasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "patience",
+    "community"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:30:37.996Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0865,
+    "output_tokens": 2046
+  },
+  "passages": [
+    {
+      "from": "an5.85:1.1",
+      "to": "an5.85:1.2",
+      "en": "The Buddha said to the monks:\n\n\"When a senior monk has five qualities, the monks who live the holy life with him don't love him or like him, and they don't respect him or look up to him. Which five?",
+      "pali": "“Pañcahi, bhikkhave, dhammehi samannāgato thero bhikkhu sabrahmacārīnaṁ appiyo ca hoti amanāpo ca agaru ca abhāvanīyo ca. Katamehi pañcahi?",
+      "sujato": "“Mendicants, a senior mendicant with five qualities is disliked and disagreeable to their spiritual companions, not respected or admired. What five?"
+    },
+    {
+      "from": "an5.85:1.3",
+      "to": "an5.85:1.3",
+      "en": "1. \"He can't bear sights.\n2. \"He can't bear sounds.\n3. \"He can't bear smells.\n4. \"He can't bear tastes.\n5. \"He can't bear things that touch his body.",
+      "pali": "Akkhamo hoti rūpānaṁ, akkhamo saddānaṁ, akkhamo gandhānaṁ, akkhamo rasānaṁ, akkhamo phoṭṭhabbānaṁ—",
+      "sujato": "They can’t endure sights, sounds, smells, tastes, and touches."
+    },
+    {
+      "from": "an5.85:1.4",
+      "to": "an5.85:1.4",
+      "en": "\"When a senior monk has these five qualities, the others don't love him or like him, and they don't respect him or look up to him.",
+      "pali": "imehi kho, bhikkhave, pañcahi dhammehi samannāgato thero bhikkhu sabrahmacārīnaṁ appiyo ca hoti amanāpo ca agaru ca abhāvanīyo ca.",
+      "sujato": "A senior mendicant with these five qualities is disliked and disagreeable to their spiritual companions, not respected or admired."
+    },
+    {
+      "from": "an5.85:2.1",
+      "to": "an5.85:2.2",
+      "en": "\"When a senior monk has five other qualities, the monks who live the holy life with him love him and like him, and they respect him and look up to him. Which five?",
+      "pali": "Pañcahi, bhikkhave, dhammehi samannāgato thero bhikkhu sabrahmacārīnaṁ piyo ca hoti manāpo ca garu ca bhāvanīyo ca. Katamehi pañcahi?",
+      "sujato": "A senior mendicant with five qualities is dear and beloved to their spiritual companions, respected and admired. What five?"
+    },
+    {
+      "from": "an5.85:2.3",
+      "to": "an5.85:2.3",
+      "en": "1. \"He can bear sights.\n2. \"He can bear sounds.\n3. \"He can bear smells.\n4. \"He can bear tastes.\n5. \"He can bear things that touch his body.",
+      "pali": "Khamo hoti rūpānaṁ, khamo saddānaṁ, khamo gandhānaṁ, khamo rasānaṁ, khamo phoṭṭhabbānaṁ—",
+      "sujato": "They can endure sights, sounds, smells, tastes, and touches."
+    },
+    {
+      "from": "an5.85:2.4",
+      "to": "an5.85:2.4",
+      "en": "\"When a senior monk has these five qualities, the others love him and like him, and they respect him and look up to him.\"",
+      "pali": "imehi kho, bhikkhave, pañcahi dhammehi samannāgato thero bhikkhu sabrahmacārīnaṁ piyo ca hoti manāpo ca garu ca bhāvanīyo cā”ti.",
+      "sujato": "A senior mendicant with these five qualities is dear and beloved to their spiritual companions, respected and admired.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.85:2.5",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Akkhamo / khamo rūpānaṁ: the Pāli doesn't say whether this means putting up with unpleasant sights, sounds and so on, or also not being overcome by attractive ones. I kept it open with \"can't bear\" and \"can bear\".",
+      "The opening line \"The Buddha said to the monks\" is not in the segments. It is supplied from the address \"bhikkhave\", as in the published talks.",
+      "Bhāvanīyo is read as \"looked up to\" (esteemed), which fits its pairing with garu (respected). It could also be taken more literally as \"worth cultivating\".",
+      "Sabrahmacārī means anyone living the same holy life. I used \"the monks who live the holy life with him\", though the word could also cover others who share that life.",
+      "1.3 and 2.3, akkhamo/khamo rūpānaṁ etc.: \"can't bear\" suggests only unpleasant sights and sounds. In AN 5.139 the same phrase is explained as a monk being drawn in by tempting sights, sounds, smells, tastes and touches. Should the wording also cover being overcome by pleasant things, for example \"He can't stand up to sights\"? The draft's literal reading is defensible because this sutta doesn't explain the phrase. If it changes, the title and subtitle need to change too.",
+      "2.1: the draft says \"five other qualities\" where the Pāli has only \"pañcahi dhammehi\" (five qualities). \"Other\" makes the contrast clear and doesn't change the meaning, so it was left. Remove it if a strictly literal wording is preferred."
+    ]
+  }
+}

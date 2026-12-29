@@ -1,0 +1,73 @@
+{
+  "uid": "sn1.25",
+  "status": "AI draft, not reviewed",
+  "title": "Can an Awakened Monk Say \"I\"?",
+  "subtitle": "A god asks the Buddha why someone who is fully awakened would still say \"I\" and \"me.\" Told in plain modern English.",
+  "pali_name": "Arahantasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "not-self",
+    "pride",
+    "speech",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:43:00.676Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1151,
+    "output_tokens": 3087
+  },
+  "passages": [
+    {
+      "from": "sn1.25:1.1",
+      "to": "sn1.25:1.4",
+      "en": "A god asked the Buddha:\n\n> \"Say a monk is fully awakened. His task is done,  \n> his inner poisons are gone, and this body is his last.  \n> Would he still say, 'I speak'?  \n> Would he still say, 'They speak to me'?\"",
+      "pali": "“Yo hoti bhikkhu arahaṁ katāvī, Khīṇāsavo antimadehadhārī; Ahaṁ vadāmītipi so vadeyya, Mamaṁ vadantītipi so vadeyyā”ti.",
+      "sujato": "“When a mendicant is perfected, well-versed, with defilements ended, bearing the final body: would they say, ‘I speak’, or even ‘they speak to me’?”"
+    },
+    {
+      "from": "sn1.25:2.1",
+      "to": "sn1.25:2.6",
+      "en": "The Buddha answered:\n\n> \"Say a monk is fully awakened. His task is done,  \n> his inner poisons are gone, and this body is his last.  \n> He would still say, 'I speak.'  \n> He would still say, 'They speak to me.'  \n> He's skilled, and he knows the names the world uses.  \n> He'd use those words only as a way of speaking.\"",
+      "pali": "“Yo hoti bhikkhu arahaṁ katāvī, Khīṇāsavo antimadehadhārī; Ahaṁ vadāmītipi so vadeyya, Mamaṁ vadantītipi so vadeyya; Loke samaññaṁ kusalo viditvā, Vohāramattena so vohareyyā”ti.",
+      "sujato": "“When a mendicant is perfected, well-versed, with defilements ended, bearing the final body: they would say, ‘I speak’, and also ‘they speak to me’. Skillful, understanding the world’s labels, they’d use these terms as mere expressions.”"
+    },
+    {
+      "from": "sn1.25:3.1",
+      "to": "sn1.25:3.5",
+      "en": "The god asked:\n\n> \"Say a monk is fully awakened. His task is done,  \n> his inner poisons are gone, and this body is his last.  \n> Is it because he's fallen into pride  \n> that he would say, 'I speak,'  \n> and would say, 'They speak to me'?\"",
+      "pali": "“Yo hoti bhikkhu arahaṁ katāvī, Khīṇāsavo antimadehadhārī; Mānaṁ nu kho so upagamma bhikkhu, Ahaṁ vadāmītipi so vadeyya; Mamaṁ vadantītipi so vadeyyā”ti.",
+      "sujato": "“When a mendicant is perfected, well-versed, with defilements ended, bearing the final body: is such a mendicant drawing close to conceit if they’d say, ‘I speak’, or even ‘they speak to me’?”"
+    },
+    {
+      "from": "sn1.25:4.1",
+      "to": "sn1.25:5.3",
+      "en": "The Buddha answered:\n\n> \"Someone who has given up pride has no knots left.  \n> All the knots of pride have been blown away.  \n> He's wise, and he's gone beyond that way of thinking.  \n> He would still say, 'I speak.'  \n> He would still say, 'They speak to me.'  \n> He's skilled, and he knows the names the world uses.  \n> He'd use those words only as a way of speaking.\"\n\n*(\"Pride\" here goes deeper than showing off. It includes the basic sense that \"I am.\")*",
+      "pali": "“Pahīnamānassa na santi ganthā, Vidhūpitā mānaganthassa sabbe; Sa vītivatto maññataṁ sumedho, Ahaṁ vadāmītipi so vadeyya. Mamaṁ vadantītipi so vadeyya, Loke samaññaṁ kusalo viditvā; Vohāramattena so vohareyyā”ti.",
+      "sujato": "“Someone who has given up conceit has no ties, the ties of conceit are all dissipated. Though that intelligent person <j>has passed beyond conceiving, they’d still say, ‘I speak’, and also ‘they speak to me’. Skillful, understanding the world’s labels, they’d use these terms as mere expressions.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli of this sutta gives only the verses and names no speakers. The tags 'A god asked' and 'The Buddha answered' are added for clarity, based on its place in the collection of talks with deities (Devatāsaṁyutta).",
+      "'Mamaṁ vadanti' (1.4 and repeats) is read as 'they speak to me', in agreement with Sujato. It could also be read as 'they say \"mine\"'.",
+      "'Maññataṁ' (4.3) is an uncertain form, and editions differ on the reading. It is taken here as 'conceiving', the kind of thinking tied to pride (māna), and rendered 'that way of thinking'. It may be broader, covering conceiving through craving and views as well.",
+      "'Āsava' (in khīṇāsavo) has no house word. 'Inner poisons' is used here; please confirm or supply a preferred term.",
+      "'Māna' is rendered 'pride', following the published 'How to Stop Bad Thoughts'. Because the question turns on the sense of 'I am', an italic note explains this wider meaning. The note is not in the Pāli.",
+      "4.3 \"vītivatto maññataṁ\": the draft has \"gone beyond that way of thinking\", which ties maññataṁ to the pride just mentioned. The word can also be read more broadly as all conceiving or supposing (the commentary, as I recall it, includes craving and views as well as conceit), and there are variant readings. Is the narrower sense acceptable?",
+      "4.2 \"mānaganthassa sabbe\": the grammar is awkward (a singular genitive with a plural \"all\"), and editions may differ here. The draft reads it as \"all the knots of pride\", as Sujato does. It could also mean that all knots, pride included, are gone.",
+      "Subtitle: it says the god asks \"why\" an awakened monk would say \"I\" and \"me\". In the Pāli he asks whether such a monk would say it, and then whether pride is the reason. Consider \"A god asks the Buddha whether someone who is fully awakened would still say 'I' and 'me.'\""
+    ]
+  }
+}

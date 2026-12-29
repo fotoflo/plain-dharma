@@ -1,0 +1,87 @@
+{
+  "uid": "sn35.100",
+  "status": "AI draft, not reviewed",
+  "title": "Make Time to Be Alone",
+  "subtitle": "The Buddha tells his monks to practice alone, and what they'll see when they do. Told in plain modern English.",
+  "pali_name": "Paṭisallānasutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "solitude",
+    "impermanence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:59:21.954Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0936,
+    "output_tokens": 2511
+  },
+  "passages": [
+    {
+      "from": "sn35.100:1.1",
+      "to": "sn35.100:1.3",
+      "en": "\"Monks, go off by yourselves and put your effort into meditation. A monk who meditates alone sees things as they really are.\n\n\"What does he see as it really is?",
+      "pali": "“Paṭisallāne, bhikkhave, yogamāpajjatha. Paṭisallīno, bhikkhave, bhikkhu yathābhūtaṁ pajānāti. Kiñca yathābhūtaṁ pajānāti?",
+      "sujato": "“Mendicants, meditate in retreat. A mendicant in retreat truly understands. What do they truly understand?"
+    },
+    {
+      "from": "sn35.100:1.4",
+      "to": "sn35.100:1.7",
+      "en": "\"He sees, as it really is, that the eye doesn't last. He sees that the things the eye sees don't last. He sees that the awareness that comes with seeing doesn't last. He sees that the eye's contact with what it sees doesn't last. And he sees that whatever feeling comes from that contact, pleasant, painful, or neutral, doesn't last either.\n\n\"He sees the same about the ear and sounds, the nose and smells, the tongue and tastes, and the body and what it touches. For each of them, the awareness that comes with it doesn't last, the contact doesn't last, and whatever feeling comes from that contact doesn't last.\n\n\"And he sees the same about the mind: the mind doesn't last, its thoughts don't last, the awareness that comes with them doesn't last, and the mind's contact with them doesn't last.",
+      "pali": "‘Cakkhu aniccan’ti yathābhūtaṁ pajānāti; ‘rūpā aniccā’ti yathābhūtaṁ pajānāti; ‘cakkhuviññāṇaṁ aniccan’ti yathābhūtaṁ pajānāti; ‘cakkhusamphasso anicco’ti yathābhūtaṁ pajānāti …pe…",
+      "sujato": "They truly understand that the eye is impermanent. They truly understand that sights … eye consciousness … eye contact …"
+    },
+    {
+      "from": "sn35.100:1.8",
+      "to": "sn35.100:1.8",
+      "en": "\"And he sees, as it really is, that whatever feeling comes from the mind's contact with its thoughts, pleasant, painful, or neutral, doesn't last either.",
+      "pali": "‘yampidaṁ manosamphassapaccayā uppajjati vedayitaṁ sukhaṁ vā dukkhaṁ vā adukkhamasukhaṁ vā tampi aniccan’ti yathābhūtaṁ pajānāti.",
+      "sujato": "the pleasant, painful, or neutral feeling that arises dependent on mind contact is impermanent."
+    },
+    {
+      "from": "sn35.100:1.9",
+      "to": "sn35.100:1.10",
+      "en": "\"Monks, go off by yourselves and put your effort into meditation. A monk who meditates alone sees things as they really are.\"",
+      "pali": "Paṭisallāne, bhikkhave, yogamāpajjatha. Paṭisallīno, bhikkhave, bhikkhu yathābhūtaṁ pajānātī”ti.",
+      "sujato": "Mendicants, meditate in retreat. A mendicant in retreat truly understands.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn35.100:1.11",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn35.100:1.4",
+        "problem": "The shortened round for the ear through the mind mentions only awareness and contact, so the feeling that comes from each contact is left out of the passage where the Pāli's …pe… covers it.",
+        "pali": "‘cakkhusamphasso anicco’ti yathābhūtaṁ pajānāti …pe…",
+        "before": "\"He sees, as it really is, that the eye doesn't last. He sees that the things the eye sees don't last. He sees that the awareness that comes with seeing doesn't last. He sees that the eye's contact with what it sees doesn't last. And he sees that whatever feeling comes from that contact, pleasant, painful, or neutral, doesn't last either.\n\n\"He sees the same about the ear and sounds, the nose and smells, the tongue and tastes, the body and what it touches, and the mind and its thoughts. For each of them, he sees that the awareness that comes with it doesn't last, and that the contact doesn't last."
+      },
+      {
+        "from": "sn35.100:1.8",
+        "problem": "This line is only about feeling that comes from the mind's contact, but the draft blurs it with \"that contact, all the way to the mind's contact,\" which is not in the Pāli and is hard to follow.",
+        "pali": "yampidaṁ manosamphassapaccayā uppajjati vedayitaṁ sukhaṁ vā dukkhaṁ vā adukkhamasukhaṁ vā tampi aniccan’ti",
+        "before": "\"And he sees, as it really is, that whatever feeling comes from that contact, all the way to the mind's contact with its thoughts, doesn't last either, whether it's pleasant, painful, or neutral."
+      }
+    ],
+    "open_questions": [
+      "Paṭisallāna means being withdrawn or secluded, and often implies meditating alone. The Pāli says 'apply yourselves to seclusion' (paṭisallāne yogamāpajjatha). This draft spells out both the being alone and the meditating.",
+      "Yathābhūtaṁ pajānāti is literally 'understands as it really is'. This draft uses 'sees' for pajānāti to keep the wording plain; 'understands' would be closer.",
+      "The Pāli abbreviates (…pe…) from eye contact to the feeling that comes from mind contact. The feeling from eye contact and the middle senses are filled in from the standard pattern.",
+      "Dhammā, the objects of the mind, is given as 'thoughts', as in the published talks, though the Pāli term is wider.",
+      "Paṭisallāna literally means withdrawal or seclusion, and yogamāpajjatha means 'apply yourselves'. The draft spells this out as going off alone and putting effort into meditation. Is naming meditation outright right here, or should the line stay closer to 'put your effort into being alone'?"
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "uid": "sn29.10",
+  "status": "AI draft, not reviewed",
+  "title": "How Someone Is Reborn as a Dragon Born Without Parents",
+  "subtitle": "A monk asks why some people are reborn among the dragons that simply appear, fully formed. Told in plain modern English.",
+  "pali_name": "Catutthasutasutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:37:05.921Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0907,
+    "output_tokens": 2240
+  },
+  "passages": [
+    {
+      "from": "sn29.10:1.1",
+      "to": "sn29.10:1.3",
+      "en": "The Buddha was staying at Sāvatthī. A monk sat down to one side and asked him:\n\n\"Sir, why are some people reborn, after they die, among the dragons that are born without parents?\"\n\n*(The Pāli word for these dragons is \"nāga\": powerful, snake-like beings. Some hatch from eggs, some are born from a womb, and some are born from moisture. These ones simply appear, without parents.)*",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho so bhikkhu bhagavantaṁ etadavoca: “ko nu kho, bhante, hetu, ko paccayo, yena midhekacco kāyassa bhedā paraṁ maraṇā opapātikānaṁ nāgānaṁ sahabyataṁ upapajjatī”ti?",
+      "sujato": "At Sāvatthī. Seated to one side, that mendicant said to the Buddha: “Sir, what is the cause, what is the reason why someone, when their body breaks up, after death, is reborn in the company of the spontaneously-born dragons?”"
+    },
+    {
+      "from": "sn29.10:2.1",
+      "to": "sn29.10:2.7",
+      "en": "\"Take someone who does both kinds of things, good and bad, with their body, their words, and their mind. They've heard, 'The dragons that are born without parents live long, they're beautiful, and they're very happy.'\n\n\"They think, 'If only I could be reborn among those dragons after I die!' And when their body breaks up, after death, they are reborn among them.\n\n\"That's the reason, monk, why some people are reborn, after they die, among the dragons that are born without parents.\"",
+      "pali": "“Idha, bhikkhu, ekacco kāyena dvayakārī hoti, vācāya dvayakārī, manasā dvayakārī. Tassa sutaṁ hoti: ‘opapātikā nāgā dīghāyukā vaṇṇavanto sukhabahulā’ti. Tassa evaṁ hoti: ‘aho vatāhaṁ kāyassa bhedā paraṁ maraṇā opapātikānaṁ nāgānaṁ sahabyataṁ upapajjeyyan’ti. So kāyassa bhedā paraṁ maraṇā opapātikānaṁ nāgānaṁ sahabyataṁ upapajjati. Ayaṁ kho, bhikkhu, hetu, ayaṁ paccayo, yena midhekacco kāyassa bhedā paraṁ maraṇā opapātikānaṁ nāgānaṁ sahabyataṁ upapajjatī”ti.",
+      "sujato": "“Mendicant, it’s when someone does both kinds of deeds by body, speech, and mind. And they’ve heard: ‘The spontaneously-born dragons are long-lived, beautiful, and very happy.’ They think: ‘If only, when my body breaks up, after death, I would be reborn in the company of the spontaneously-born dragons!’ When their body breaks up, after death, they’re reborn in the company of the spontaneously-born dragons. This is the cause, this is the reason why someone, when their body breaks up, after death, is reborn in the company of the spontaneously-born dragons.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn29.10:2.8",
+      "pali": "Dasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn29.10:1.1",
+        "problem": "\"Appear spontaneously\" is stiff and echoes Sujato's \"spontaneously-born\"; plain wording that matches the title is clearer.",
+        "pali": "opapātikānaṁ nāgānaṁ sahabyataṁ upapajjati",
+        "before": "The Buddha was staying at Sāvatthī. A monk sat down to one side and asked him:\n\n\"Sir, why are some people reborn, after they die, among the dragons that appear spontaneously?\"\n\n*(The Pāli word for these dragons is \"nāga\": powerful, snake-like beings. Some hatch from eggs, some are born from a womb, and some are born from moisture. These ones simply appear, without parents.)*"
+      },
+      {
+        "from": "sn29.10:2.1",
+        "problem": "\"Appear spontaneously\" is stiff and echoes Sujato's \"spontaneously-born\"; it should match the plain wording used in the question.",
+        "pali": "opapātikā nāgā dīghāyukā vaṇṇavanto sukhabahulā",
+        "before": "\"Take someone who does both kinds of things, good and bad, with their body, their words, and their mind. They've heard, 'The dragons that appear spontaneously live long, they're beautiful, and they're very happy.'\n\n\"They think, 'If only I could be reborn among those dragons after I die!' And when their body breaks up, after death, they are reborn among them.\n\n\"That's the reason, monk, why some people are reborn, after they die, among the dragons that appear spontaneously.\""
+      }
+    ],
+    "open_questions": [
+      "\"Dvayakārī\" literally means \"doing both kinds\" or \"acting in two ways\". The Pāli here doesn't name the two kinds. I followed the usual reading, good and bad deeds, and spelled it out as \"good and bad\".",
+      "\"Nāga\" is translated as \"dragon\", as Sujato does. Another option is to keep \"nāga\", or to use \"serpent\". The choice should match the other talks in this chapter.",
+      "The note on the four kinds of birth draws on the opening talk of the same chapter (SN 29.1), not on this talk itself. It can be cut if the talks are read together.",
+      "\"Dragon\" for nāga is also Sujato's choice. Should the site use \"dragon\", or keep \"nāga\" with a note, across all the talks in SN 29?",
+      "Dvayakārī literally means \"doing both\" or \"acting in two ways\". The draft spells this out as \"good and bad\", which is the usual reading, but the Pāli here does not name the two kinds. Is it right to have this in the text itself?"
+    ]
+  }
+}

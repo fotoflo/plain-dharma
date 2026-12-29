@@ -1,0 +1,61 @@
+{
+  "uid": "an3.107",
+  "status": "AI draft, not reviewed",
+  "title": "Singing, Dancing, and Laughing Out Loud",
+  "subtitle": "The Buddha tells his monks what singing, dancing, and too much laughter amount to in their training. Told in plain modern English.",
+  "pali_name": "Ruṇṇasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "simple living",
+    "happiness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:43:50.021Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0679,
+    "output_tokens": 1640
+  },
+  "passages": [
+    {
+      "from": "an3.107:1.1",
+      "to": "an3.107:1.3",
+      "en": "\"Monks, in the training of the noble ones, singing is wailing.\n\n\"In the training of the noble ones, dancing is madness.\n\n\"In the training of the noble ones, laughing too long, with your teeth showing, is childish.",
+      "pali": "“Ruṇṇamidaṁ, bhikkhave, ariyassa vinaye yadidaṁ gītaṁ. Ummattakamidaṁ, bhikkhave, ariyassa vinaye yadidaṁ naccaṁ. Komārakamidaṁ, bhikkhave, ariyassa vinaye yadidaṁ ativelaṁ dantavidaṁsakahasitaṁ.",
+      "sujato": "“Singing is regarded as wailing in the training of the Noble One. Dancing is regarded as madness. Too much laughter, showing the teeth, is regarded as childish."
+    },
+    {
+      "from": "an3.107:1.4",
+      "to": "an3.107:1.4",
+      "en": "\"So, monks, cut off singing completely. Cut off dancing completely. When you're glad because of the teaching, it's enough just to smile.\"",
+      "pali": "Tasmātiha, bhikkhave, setughāto gīte, setughāto nacce, alaṁ vo dhammappamoditānaṁ sataṁ sitaṁ sitamattāyā”ti.",
+      "sujato": "So break off singing and dancing; and when you’re appropriately pleased, it’s enough to simply smile.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.107:1.5",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.1: ariyassa vinaye is singular, 'in the training of the noble one', which can mean the Buddha himself or noble people in general. I used 'the noble ones'. Sujato capitalises it as 'the Noble One'.",
+      "1.4: setughāta is literally 'destroying the bridge', an idiom for cutting something off completely. I gave the sense and dropped the image.",
+      "1.4: dhammappamoditānaṁ sataṁ can mean 'glad because of the teaching' or 'glad for a proper reason' (Sujato: 'appropriately pleased'). I chose the first. Sataṁ can be read as 'being' (when you are glad) or as 'of good people'; I took it as 'being'.",
+      "The Pāli given has no opening line naming the speaker or place, so none was added to the talk. The subtitle names the Buddha as the speaker, following the usual understanding of this collection.",
+      "1.1-1.3: `ariyassa vinaye` is grammatically singular, 'in the training of the noble one', which can mean the Buddha himself. The draft's plural 'noble ones' takes it as a general term. Should it be singular?",
+      "1.4: `dhammappamoditānaṁ` can mean 'glad because of the teaching', as the draft has it, or 'glad for a good or fitting reason', which is how Sujato takes it. Which reading should stand?",
+      "1.4: `sataṁ` can be read simply as 'being' (when you are glad), as the draft takes it, or as 'of good people'. Is the first reading right here?"
+    ]
+  }
+}

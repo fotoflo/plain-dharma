@@ -1,0 +1,87 @@
+{
+  "uid": "thag6.3",
+  "status": "AI draft, not reviewed",
+  "title": "Respect for the People You Practice With",
+  "subtitle": "A poem by the monk Mahānāga about fish, seeds, and respect. Told in plain modern English.",
+  "pali_name": "Mahānāgattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "friendship"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:18:10.072Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.085,
+    "output_tokens": 1726
+  },
+  "passages": [
+    {
+      "from": "thag6.3:1.1",
+      "to": "thag6.3:1.4",
+      "heading": "Without Respect",
+      "en": "> \"If you have no respect  \n> for the people you share this holy life with,  \n> you drop away from the true teaching,  \n> like a fish where there's hardly any water.",
+      "pali": "“Yassa sabrahmacārīsu, gāravo nūpalabbhati; Parihāyati saddhammā, maccho appodake yathā.",
+      "sujato": "Whoever has no respect for their spiritual companions falls away from the true teaching, like a fish in a little puddle."
+    },
+    {
+      "from": "thag6.3:2.1",
+      "to": "thag6.3:2.4",
+      "en": "> \"If you have no respect  \n> for the people you share this holy life with,  \n> you don't grow in the true teaching,  \n> like a rotten seed in a field.",
+      "pali": "Yassa sabrahmacārīsu, gāravo nūpalabbhati; Na virūhati saddhamme, khette bījaṁva pūtikaṁ.",
+      "sujato": "Whoever has no respect for their spiritual companions doesn’t thrive in the true teaching, like a rotten seed in a field."
+    },
+    {
+      "from": "thag6.3:3.1",
+      "to": "thag6.3:3.4",
+      "en": "> \"If you have no respect  \n> for the people you share this holy life with,  \n> you're a long way from nirvana,  \n> in the teaching of the king of truth.\n\n*(The king of truth is the Buddha.)*",
+      "pali": "Yassa sabrahmacārīsu, gāravo nūpalabbhati; Ārakā hoti nibbānā, dhammarājassa sāsane.",
+      "sujato": "Whoever has no respect for their spiritual companions is far from extinguishment, in the teaching of the Dhamma king."
+    },
+    {
+      "from": "thag6.3:4.1",
+      "to": "thag6.3:4.4",
+      "heading": "With Respect",
+      "en": "> \"If you do have respect  \n> for the people you share this holy life with,  \n> you don't drop away from the true teaching,  \n> like a fish where there's plenty of water.",
+      "pali": "Yassa sabrahmacārīsu, gāravo upalabbhati; Na vihāyati saddhammā, maccho bavhodake yathā.",
+      "sujato": "Whoever does have respect for their spiritual companions doesn’t fall away from the true teaching, like a fish in plenty of water."
+    },
+    {
+      "from": "thag6.3:5.1",
+      "to": "thag6.3:5.4",
+      "en": "> \"If you do have respect  \n> for the people you share this holy life with,  \n> you grow in the true teaching,  \n> like a good seed in a field.",
+      "pali": "Yassa sabrahmacārīsu, gāravo upalabbhati; So virūhati saddhamme, khette bījaṁva bhaddakaṁ.",
+      "sujato": "Whoever does have respect for their spiritual companions thrives in the true teaching, like a fine seed in a field."
+    },
+    {
+      "from": "thag6.3:6.1",
+      "to": "thag6.3:6.4",
+      "en": "> \"If you do have respect  \n> for the people you share this holy life with,  \n> you're close to nirvana,  \n> in the teaching of the king of truth.\"",
+      "pali": "Yassa sabrahmacārīsu, gāravo upalabbhati; Santike hoti nibbānaṁ, dhammarājassa sāsane”ti.",
+      "sujato": "Whoever does have respect for their spiritual companions is close to extinguishment in the teaching of the Dhamma king."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag6.3:6.5",
+      "pali": "… Mahānāgo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "\"Sabrahmacārī\" means those who live the same holy life, in this setting fellow monks. I used \"the people you share this holy life with\" to keep the literal sense without narrowing it to monks. Is that plain enough for the refrain?",
+      "\"Dhammarāja\" is given as \"king of truth\", with a short note that this is the Buddha. \"King of the teaching\" would match the house word for dhamma, but it would read awkwardly as \"the teaching of the king of the teaching\". Is \"truth\" acceptable here?",
+      "thag6.3:3.4 and 6.4: dhammarājassa is given as \"the king of truth\". Since dhamma is \"the teaching\" elsewhere in the poem (saddhamma), should this stay \"king of truth\", or become something like \"king of the teaching\"? The meaning (the Buddha) is not in doubt."
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "uid": "sn56.6",
+  "status": "AI draft, not reviewed",
+  "title": "What Every Awakened Teacher Makes Known",
+  "subtitle": "The Buddha says that holy men of the past, future, and present all wake up to the same four truths. Told in plain modern English.",
+  "pali_name": "Dutiyasamaṇabrāhmaṇasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "wisdom",
+    "effort",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:36:13.365Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1078,
+    "output_tokens": 2995
+  },
+  "passages": [
+    {
+      "from": "sn56.6:1.1",
+      "to": "sn56.6:1.3",
+      "en": "The Buddha said to the monks:\n\n\"Take any holy men and brahmins in the past who made it known that they had woken up to things as they really are. All of them made it known that they had woken up to the four noble truths as they really are.\n\n\"Take any holy men and brahmins in the future who will make it known that they have woken up to things as they really are. All of them will make it known that they have woken up to the four noble truths as they really are.\n\n\"And take any holy men and brahmins right now who make it known that they have woken up to things as they really are. All of them make it known that they have woken up to the four noble truths as they really are.",
+      "pali": "“Ye hi keci, bhikkhave, atītamaddhānaṁ samaṇā vā brāhmaṇā vā yathābhūtaṁ abhisambuddhaṁ pakāsesuṁ, sabbe te cattāri ariyasaccāni yathābhūtaṁ abhisambuddhaṁ pakāsesuṁ. Ye hi keci, bhikkhave, anāgatamaddhānaṁ samaṇā vā brāhmaṇā vā yathābhūtaṁ abhisambuddhaṁ pakāsessanti, sabbe te cattāri ariyasaccāni yathābhūtaṁ abhisambuddhaṁ pakāsessanti. Ye hi keci, bhikkhave, etarahi samaṇā vā brāhmaṇā vā yathābhūtaṁ abhisambuddhaṁ pakāsenti, sabbe te cattāri ariyasaccāni yathābhūtaṁ abhisambuddhaṁ pakāsenti.",
+      "sujato": "“Mendicants, whatever ascetics and brahmins—past, future, or present—reveal that they are awakened, all of them reveal that they truly awakened to the four noble truths."
+    },
+    {
+      "from": "sn56.6:2.1",
+      "to": "sn56.6:2.2",
+      "en": "\"Which four?\n\n1. The noble truth of suffering\n2. The noble truth of where suffering comes from\n3. The noble truth of how suffering ends\n4. The noble truth of the way that leads to the end of suffering",
+      "pali": "Katamāni cattāri? Dukkhaṁ ariyasaccaṁ …pe… dukkhanirodhagāminī paṭipadā ariyasaccaṁ.",
+      "sujato": "What four? The noble truths of suffering, the origin of suffering, the cessation of suffering, and the practice that leads to the cessation of suffering. …"
+    },
+    {
+      "from": "sn56.6:2.3",
+      "to": "sn56.6:2.5",
+      "en": "\"Take any holy men and brahmins, in the past, in the future, or right now, who make it known that they have woken up to things as they really are. All of them make it known that they have woken up to these four noble truths as they really are.",
+      "pali": "Ye hi keci, bhikkhave, atītamaddhānaṁ samaṇā vā brāhmaṇā vā yathābhūtaṁ abhisambuddhaṁ pakāsesuṁ …pe… pakāsessanti …pe… pakāsenti, sabbe te imāni cattāri ariyasaccāni yathābhūtaṁ abhisambuddhaṁ pakāsenti.",
+      "sujato": ""
+    },
+    {
+      "from": "sn56.6:3.1",
+      "to": "sn56.6:3.1",
+      "en": "\"So, monks, make an effort to understand: 'This is suffering.' Make an effort to understand: 'This is where suffering comes from.' Make an effort to understand: 'This is how suffering ends.' And make an effort to understand: 'This is the way that leads to the end of suffering.'\"",
+      "pali": "Tasmātiha, bhikkhave, ‘idaṁ dukkhan’ti yogo karaṇīyo …pe… ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti yogo karaṇīyo”ti.",
+      "sujato": "That’s why you should practice meditation …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.6:3.2",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn56.6:1.1",
+        "problem": "The draft states as fact that such holy men existed, exist now and will exist, where the Pāli only makes a general statement about whoever does this, and \"What all of them made known was that\" is stiff.",
+        "pali": "Ye hi keci ... samaṇā vā brāhmaṇā vā ... sabbe te",
+        "before": "The Buddha said to the monks:\n\n\"In the past, there were holy men and brahmins who made it known that they had woken up to things as they really are. What all of them made known was that they had woken up to the four noble truths as they really are.\n\n\"In the future, there will be holy men and brahmins who make it known that they have woken up to things as they really are. What all of them will make known is that they have woken up to the four noble truths as they really are.\n\n\"And right now, there are holy men and brahmins who make it known that they have woken up to things as they really are. What all of them make known is that they have woken up to the four noble truths as they really are."
+      },
+      {
+        "from": "sn56.6:2.3",
+        "problem": "The draft drops \"as they really are\" from the waking up to the four truths, and the run-on \"as they really are make known that they\" is hard to follow on a first reading.",
+        "pali": "sabbe te imāni cattāri ariyasaccāni yathābhūtaṁ abhisambuddhaṁ pakāsenti",
+        "before": "\"Whether in the past, in the future, or right now, all the holy men and brahmins who make it known that they have woken up to things as they really are make known that they have woken up to these four noble truths."
+      }
+    ],
+    "open_questions": [
+      "1.1-1.3: 'yathābhūtaṁ abhisambuddhaṁ pakāsesuṁ' can mean that they revealed themselves as awakened, or that they revealed what they had awakened to. I followed the first reading, as Sujato does, wording it as 'made it known that they had woken up to things as they really are'. The object 'things' is supplied for plain English.",
+      "3.1: 'yogo karaṇīyo' literally means 'effort (or practice) should be made'. Sujato takes yoga here as meditation. I used 'make an effort to understand', where 'understand' is supplied to connect the effort to the quoted truths.",
+      "The Pāli does not name the speaker or give a setting. 'The Buddha said to the monks' is added from the address 'bhikkhave' and the convention of the collection.",
+      "In \"yathābhūtaṁ abhisambuddhaṁ pakāsesuṁ\", does \"abhisambuddhaṁ\" mean that they declared themselves awakened (as the draft and Sujato take it), or that they revealed what they had awakened to? The Pāli wording seems to allow either.",
+      "\"Yogo karaṇīyo\" literally means that effort or practice should be applied. The draft's \"make an effort to understand\" supplies \"understand\" from the quoted statements, while Sujato has \"practice meditation\". Is the draft's reading the one to keep?",
+      "The subtitle says holy men of all times \"all wake up to the same four truths\", but the Pāli speaks only of those who make their awakening known. Should it be narrowed, for example to \"The Buddha says that all who make their awakening known, past, future, or present, woke up to the same four truths. Told in plain modern English.\"?"
+    ]
+  }
+}

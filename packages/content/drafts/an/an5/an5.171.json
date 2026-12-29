@@ -1,0 +1,76 @@
+{
+  "uid": "an5.171",
+  "status": "AI draft, not reviewed",
+  "title": "What Takes Away Your Confidence",
+  "subtitle": "Five things that leave a follower timid, and how giving them up makes a follower confident. Told in plain modern English.",
+  "pali_name": "Sārajjasutta",
+  "category": "Everyday life",
+  "tags": [
+    "fear",
+    "honesty",
+    "violence",
+    "sex",
+    "alcohol"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:35:44.870Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1013,
+    "output_tokens": 2640
+  },
+  "passages": [
+    {
+      "from": "an5.171:1.1",
+      "to": "an5.171:1.6",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery Anāthapiṇḍika had given. \"Monks!\" he said.\n\n\"Yes, sir,\" they answered.\n\nThe Buddha said:",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tatra kho bhagavā bhikkhū āmantesi: “bhikkhavo”ti. “Bhadante”ti te bhikkhū bhagavato paccassosuṁ. Bhagavā etadavoca:",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. There the Buddha addressed the mendicants, “Mendicants!” “Venerable sir,” they replied. The Buddha said this:"
+    },
+    {
+      "from": "an5.171:2.1",
+      "to": "an5.171:2.4",
+      "en": "\"When a lay follower has five qualities, timidity takes hold of them. Which five?\n\n1. They kill living beings.\n2. They steal.\n3. They commit sexual misconduct.\n4. They lie.\n5. They drink alcohol, which makes people careless.\n\n\"When a lay follower has these five qualities, timidity takes hold of them.\"\n\n*(A lay follower is someone who follows the Buddha's teaching without becoming a monk or nun.)*",
+      "pali": "“Pañcahi, bhikkhave, dhammehi samannāgato upāsako sārajjaṁ okkanto hoti. Katamehi pañcahi? Pāṇātipātī hoti, adinnādāyī hoti, kāmesumicchācārī hoti, musāvādī hoti, surāmerayamajjapamādaṭṭhāyī hoti. Imehi kho, bhikkhave, pañcahi dhammehi samannāgato upāsako sārajjaṁ okkanto hoti.",
+      "sujato": "“A lay follower with five qualities is overcome by timidity. What five? They kill living creatures, steal, commit sexual misconduct, lie, and consume intoxicants of beer, wine, and liquor. A lay follower with these five qualities is overcome by timidity."
+    },
+    {
+      "from": "an5.171:3.1",
+      "to": "an5.171:3.4",
+      "en": "\"When a lay follower has five qualities, they're confident. Which five?\n\n1. They don't kill living beings.\n2. They don't steal.\n3. They don't commit sexual misconduct.\n4. They don't lie.\n5. They don't drink alcohol, which makes people careless.\n\n\"When a lay follower has these five qualities, they're confident.\"\n\n*(These are often called the Five Precepts.)*",
+      "pali": "Pañcahi, bhikkhave, dhammehi samannāgato upāsako visārado hoti. Katamehi pañcahi? Pāṇātipātā paṭivirato hoti, adinnādānā paṭivirato hoti, kāmesumicchācārā paṭivirato hoti, musāvādā paṭivirato hoti, surāmerayamajjapamādaṭṭhānā paṭivirato hoti. Imehi kho, bhikkhave, pañcahi dhammehi samannāgato upāsako visārado hotī”ti.",
+      "sujato": "A lay follower with five qualities is self-assured. What five? They don’t kill living creatures, steal, commit sexual misconduct, lie, or consume intoxicants of beer, wine, and liquor. A lay follower with these five qualities is self-assured.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.171:3.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.171:2.1",
+        "problem": "The Pāli uses the same phrase, \"has five qualities\", in both halves, but the draft says \"does five things\" here and \"has five qualities\" in the next passage, which breaks the matched pair; the quotation also needs closing before the note.",
+        "pali": "Pañcahi, bhikkhave, dhammehi samannāgato upāsako sārajjaṁ okkanto hoti … Pañcahi, bhikkhave, dhammehi samannāgato upāsako visārado hoti",
+        "before": "\"When a lay follower does five things, timidity takes hold of them. Which five?\n\n1. They kill living beings.\n2. They steal.\n3. They commit sexual misconduct.\n4. They lie.\n5. They drink alcohol, which makes people careless.\n\n\"When a lay follower does these five things, timidity takes hold of them.\n\n*(A lay follower is someone who follows the Buddha's teaching without becoming a monk or nun.)*"
+      }
+    ],
+    "open_questions": [
+      "Sārajja (2.1) can mean timidity, shyness or lack of confidence. The text doesn't say what the follower is timid about, so 'timidity' is left unexplained. It is the opposite of visārada, 'confident' (3.1).",
+      "Surāmerayamajjapamādaṭṭhāna (2.3, 3.3) can be read as 'alcoholic drinks, which are a basis for carelessness' or as 'carelessness due to alcoholic drinks'. The first reading is used here. Surā, meraya and majja are combined as 'alcohol'; majja may cover intoxicants more broadly.",
+      "Upāsaka is grammatically masculine. It is translated as 'lay follower' with 'they', since the rule applies generally.",
+      "surāmerayamajjapamādaṭṭhāna: the compound can be read as \"alcohol, which is a basis for carelessness\" (as in the draft) or as \"drinking to the point of carelessness\". Should majja also be widened to \"alcohol and drugs\", as in the published \"Trades\"?",
+      "kāmesumicchācāra: \"sexual misconduct\" is the standard phrase and also Sujato's. Should the site use a plainer house wording, given that \"How to Decide What to Believe\" has \"sleeping with someone else's partner\" for a related but narrower expression?"
+    ]
+  }
+}

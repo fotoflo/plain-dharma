@@ -1,0 +1,102 @@
+{
+  "uid": "thig6.4",
+  "status": "AI draft, not reviewed",
+  "title": "Sujātā's Day at the Park",
+  "subtitle": "A rich woman on her way home from a day out meets the Buddha, and becomes a nun. Told in plain modern English.",
+  "pali_name": "Sujātātherīgāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "women",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:05:46.268Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1191,
+    "output_tokens": 3318
+  },
+  "passages": [
+    {
+      "from": "thig6.4:1.1",
+      "to": "thig6.4:1.4",
+      "en": "> \"I wore my jewelry and my fine clothes,  \n> with garlands, and sandalwood paste on my skin.  \n> I was covered in ornaments of every kind,  \n> with a crowd of slave women around me.",
+      "pali": "“Alaṅkatā suvasanā, mālinī candanokkhitā; Sabbābharaṇasañchannā, dāsīgaṇapurakkhatā.",
+      "sujato": "I was adorned with jewelry and all dressed up, with garlands, and sandalwood makeup piled on, all covered over with decorations, and surrounded by my maids."
+    },
+    {
+      "from": "thig6.4:2.1",
+      "to": "thig6.4:2.4",
+      "en": "> \"I took food and drink,  \n> things to snack on and things for a meal, and plenty of both.  \n> I set out from my house  \n> and had it all brought to the park.",
+      "pali": "Annaṁ pānañca ādāya, khajjaṁ bhojjaṁ anappakaṁ; Gehato nikkhamitvāna, uyyānamabhihārayiṁ.",
+      "sujato": "Taking food and drink, staples and dainties in no small amount, I left my house and took myself to the park."
+    },
+    {
+      "from": "thig6.4:3.1",
+      "to": "thig6.4:3.4",
+      "en": "> \"I played there and enjoyed myself.  \n> Then, on the way back to my own house,  \n> I went in to see the place where the monks lived,  \n> in the Añjana wood at Sāketa.",
+      "pali": "Tattha ramitvā kīḷitvā, āgacchantī sakaṁ gharaṁ; Vihāraṁ daṭṭhuṁ pāvisiṁ, sākete añjanaṁ vanaṁ.",
+      "sujato": "I enjoyed myself there and played about, and then, returning to my own house, I saw a monastic dwelling, and so I entered the Añjana wood at Sāketa."
+    },
+    {
+      "from": "thig6.4:4.1",
+      "to": "thig6.4:4.4",
+      "en": "> \"I saw the light of the world.  \n> I bowed to him and sat down.  \n> He taught me the teaching, because he cared,  \n> the one who sees.\n\n*(\"The light of the world\" and \"the one who sees\" are names for the Buddha.)*",
+      "pali": "Disvāna lokapajjotaṁ, vanditvāna upāvisiṁ; So me dhammamadesesi, anukampāya cakkhumā.",
+      "sujato": "Seeing the light of the world, I paid homage and sat down. Out of compassion the Clear-eyed One taught me the Dhamma."
+    },
+    {
+      "from": "thig6.4:5.1",
+      "to": "thig6.4:5.4",
+      "en": "> \"And when I heard the great sage,  \n> I saw deep into the truth.  \n> Right there, I touched what is spotless,  \n> the place where there is no death.",
+      "pali": "Sutvā ca kho mahesissa, saccaṁ sampaṭivijjhahaṁ; Tattheva virajaṁ dhammaṁ, phusayiṁ amataṁ padaṁ.",
+      "sujato": "When I heard the great seer, I penetrated the truth. Right there I found the stainless Dhamma, the state free of death."
+    },
+    {
+      "from": "thig6.4:6.1",
+      "to": "thig6.4:6.4",
+      "en": "> \"Then, knowing the true teaching,  \n> I left home and became a nun.  \n> I have gained the three knowledges.  \n> What the Buddha taught was not in vain.\"\n\n*(The three knowledges are remembering your past lives, seeing how beings die and are born again according to what they've done, and knowing that everything that clouds the mind has ended.)*",
+      "pali": "Tato viññātasaddhammā, pabbajiṁ anagāriyaṁ; Tisso vijjā anuppattā, amoghaṁ buddhasāsanan”ti.",
+      "sujato": "Then, having understood the true teaching, I went forth to homelessness. I’ve attained the three knowledges; the Buddha’s bidding was not in vain."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig6.4:7.1",
+      "pali": "… Sujātā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig6.4:1.1",
+        "problem": "\"Servant women\" softens the Pāli, which says a troop of female slaves.",
+        "pali": "dāsīgaṇapurakkhatā",
+        "before": "> \"I wore my jewelry and my fine clothes,  \n> with garlands, and sandalwood paste on my skin.  \n> I was covered in ornaments of every kind,  \n> with a crowd of servant women around me."
+      },
+      {
+        "from": "thig6.4:2.1",
+        "problem": "\"We took\" changes the speaker's \"I\" to a group, and \"of every sort\" blurs the two kinds of food the Pāli names.",
+        "pali": "Annaṁ pānañca ādāya, khajjaṁ bhojjaṁ anappakaṁ; Gehato nikkhamitvāna, uyyānamabhihārayiṁ (first person singular, with khajja and bhojja as a pair)",
+        "before": "> \"We took food and drink,  \n> plenty to eat, of every sort.  \n> I set out from my house  \n> and had it all brought to the park."
+      }
+    ],
+    "open_questions": [
+      "2.4 uyyānamabhihārayiṁ: the verb is causative in form, so I read it as having the food and drink brought to the park. Sujato takes it as 'took myself to the park'. The Pāli has no stated object in this line, so either reading is possible.",
+      "3.3 vihāraṁ daṭṭhuṁ pāvisiṁ: I read daṭṭhuṁ as an infinitive, 'I went in to see the dwelling'. Sujato has 'I saw a monastic dwelling, and so I entered'. Vihāra is only 'dwelling' in the Pāli; 'where the monks lived' spells out the usual sense.",
+      "5.3-5.4 virajaṁ dhammaṁ ... amataṁ padaṁ: dhamma here seems to mean the deathless state itself, not the teaching, so I wrote 'what is spotless'. It could also be rendered 'the spotless truth'.",
+      "2.1 ādāya has no stated subject. I used 'we' because the servants are with her, but it could be 'I took'.",
+      "thig6.4:2.4: abhihārayiṁ is causative in form. Is it \"I had it all brought to the park\" (the draft's reading, kept here), \"I took it to the park\", or \"I took myself to the park\" (Sujato)?",
+      "thig6.4:3.3: does vihāraṁ daṭṭhuṁ pāvisiṁ mean she went in to see the monastery (the draft's reading, kept here), or that she saw it and then went into the wood (Sujato)?",
+      "thig6.4:5.3: is virajaṁ dhammaṁ the spotless teaching or a spotless state, meaning nirvana? The draft's \"what is spotless\" leaves this open."
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "uid": "ja60",
+  "status": "AI draft, not reviewed",
+  "title": "The Conch Blower",
+  "subtitle": "A four-line verse from a story of the Buddha's past lives, about a father who didn't know when to stop. Told in plain modern English.",
+  "pali_name": "10. Saṅkhadhamajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "money",
+    "family"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:31:10.783Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0683,
+    "output_tokens": 1861
+  },
+  "passages": [
+    {
+      "from": "ja60:1.1",
+      "to": "ja60:1.4",
+      "en": "> \"Blow the conch, blow it, but don't blow too much.  \n> Blowing too much is bad.  \n> Blowing won us our riches,  \n> and my father, blowing, blew them all away.\"",
+      "pali": "“Dhame dhame nātidhame, atidhantañhi pāpakaṁ; Dhantenādhigatā bhogā, te tāto vidhamī dhaman”ti.",
+      "sujato": "Blow, blow, don’t overblow, for overblowing is bad. By blowing riches were earned, but your blowing dad blew it."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja60:2.1",
+      "pali": "Saṅkhadhamajātakaṁ dasamaṁ."
+    },
+    {
+      "id": "ja60:2.2",
+      "pali": "Āsīsavaggo chaṭṭho."
+    },
+    {
+      "id": "ja60:3.1",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "ja60:4.1",
+      "pali": "Yathā icchiṁ tathāhudakā thalā,"
+    },
+    {
+      "id": "ja60:4.2",
+      "pali": "Sura sāduphalo ca alīnamano;"
+    },
+    {
+      "id": "ja60:4.3",
+      "pali": "Sampahaṭṭhamano caturo ca tayo,"
+    },
+    {
+      "id": "ja60:4.4",
+      "pali": "Sataladdhaka bhogadhanena dasāti."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The verse names no instrument. 'Conch' comes from the title (saṅkha, a conch shell); Sujato has 'Horn-Blower'. I put it in the first line so the verse makes sense on its own.",
+      "In the last line, 'te' could mean 'those' (the riches) or 'your'. I read it as 'those riches', the object of 'vidhamī' (scattered, blew away), which matches the plural 'bhogā' in the line before. Sujato's English has 'your blowing dad'.",
+      "The Pāli says only 'father' (tāto) and doesn't say whose riches they were. 'My' and 'us' follow the traditional commentary's story, in which a son warns his father not to keep blowing the conch, and the noise brings robbers who take their money. The verse alone doesn't name the speaker.",
+      "The background story is only in the commentary, not in the segments supplied, so I left it out of the translation. Would you like a short italic note giving it?",
+      "The verse itself only says \"blow\" (dhame dhame). The draft's \"the conch\" comes from the story's title and prose, not from these lines. It makes the verse clear to a new reader, but should it stay in the verse or be left to the title?",
+      "\"Us\" in \"won us our riches\" and \"all\" in \"blew them all away\" are not stated in the Pāli (dhantenādhigatā bhogā, te tāto vidhamī dhamaṁ). Both fit the prose story, where father and son earn the money together and robbers take it. Are they acceptable, or should the lines be kept barer?"
+    ]
+  }
+}

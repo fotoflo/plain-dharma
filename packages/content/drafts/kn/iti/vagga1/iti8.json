@@ -1,0 +1,102 @@
+{
+  "uid": "iti8",
+  "status": "AI draft, not reviewed",
+  "title": "Understanding Pride",
+  "subtitle": "A very short talk on why suffering can't end until pride does. Told in plain modern English.",
+  "pali_name": "Mānapariññāsutta",
+  "category": "Working with your mind",
+  "tags": [
+    "pride",
+    "suffering",
+    "freedom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:21:26.979Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0934,
+    "output_tokens": 2385
+  },
+  "passages": [
+    {
+      "from": "iti8:1.1",
+      "to": "iti8:1.1",
+      "en": "I heard that the Buddha, the fully awakened one, said this:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti8:2.1",
+      "to": "iti8:2.2",
+      "en": "\"Monks, if you don't know pride directly and understand it completely, and if your mind doesn't lose its passion for it and give it up, you can't end suffering.\n\n\"But if you do know pride directly and understand it completely, and if your mind loses its passion for it and gives it up, you can end suffering.\"",
+      "pali": "“Mānaṁ, bhikkhave, anabhijānaṁ aparijānaṁ tattha cittaṁ avirājayaṁ appajahaṁ abhabbo dukkhakkhayāya. Mānañca kho, bhikkhave, abhijānaṁ parijānaṁ tattha cittaṁ virājayaṁ pajahaṁ bhabbo dukkhakkhayāyā”ti.",
+      "sujato": "“Mendicants, without directly knowing and completely understanding conceit, without dispassion for it and giving it up, you can’t end suffering. By directly knowing and completely understanding conceit, having dispassion for it and giving it up, you can end suffering.”"
+    },
+    {
+      "from": "iti8:2.3",
+      "to": "iti8:2.4",
+      "en": "That's what the Buddha said. And about this, there are these verses:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti8:3.1",
+      "to": "iti8:3.4",
+      "en": "> \"People are full of pride,  \n> tied up by pride, in love with existing.  \n> Without fully understanding what pride is,  \n> they come back to be born again.",
+      "pali": "“Mānupetā ayaṁ pajā, mānaganthā bhave ratā; Mānaṁ aparijānantā, āgantāro punabbhavaṁ.",
+      "sujato": "“These folk are caught up in conceit, tied by conceit, delighting in existence. Not completely understanding conceit, they return in future lives."
+    },
+    {
+      "from": "iti8:4.1",
+      "to": "iti8:4.4",
+      "en": "> \"But those who have given up pride  \n> are free, because pride has ended.  \n> They have beaten the ties of pride  \n> and gone beyond all suffering.\"",
+      "pali": "Ye ca mānaṁ pahantvāna, vimuttā mānasaṅkhaye; Te mānaganthābhibhuno, sabbadukkhamupaccagun”ti.",
+      "sujato": "Those who have given up conceit, freed with the ending of conceit, vanquishers of the tie of conceit, have risen above all suffering.”"
+    },
+    {
+      "from": "iti8:5.1",
+      "to": "iti8:5.1",
+      "en": "This too was said by the Buddha. That's what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti8:5.2",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti8:1.1",
+        "problem": "This repeats Sujato's sentence almost word for word, and \"the perfected one\" is churchy where our published talks say \"fully awakened\" for an arahant.",
+        "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ",
+        "before": "This was said by the Buddha, the perfected one. That's what I heard:"
+      },
+      {
+        "from": "iti8:3.1",
+        "problem": "\"Not completely understanding pride\" is Sujato's line with one word changed, and it is stiff to read aloud.",
+        "pali": "Mānaṁ aparijānantā, āgantāro punabbhavaṁ",
+        "before": "> \"People are full of pride,  \n> tied up by pride, in love with existing.  \n> Not completely understanding pride,  \n> they come back to be born again."
+      }
+    ],
+    "open_questions": [
+      "Māna is translated as \"pride\", matching \"seen through pride\" in How to Stop Bad Thoughts. In Buddhist usage it is wider than the English word: it also covers comparing yourself with others as equal or worse. Should the talk carry an italic note saying so?",
+      "4.2 vimuttā mānasaṅkhaye: the locative can be read as \"freed in the ending of pride\" or \"freed with/through the ending of pride\". The draft takes the second sense: \"free, because pride has ended\".",
+      "3.2 bhave ratā: bhava is rendered as \"existing\". It can also mean continued existence through future lives, which the next lines about being born again bring out.",
+      "māna is wider than everyday \"pride\": elsewhere in the canon it also covers measuring yourself as equal to or worse than others. Is \"pride\" enough on its own here, or does it need a short italic note?",
+      "vimuttā mānasaṅkhaye (4.2) is a locative: \"freed in, or with, the ending of pride\". The draft's \"because pride has ended\" makes the link causal. Is that acceptable, or would \"freed with the ending of pride\" in plainer words be safer?"
+    ]
+  }
+}

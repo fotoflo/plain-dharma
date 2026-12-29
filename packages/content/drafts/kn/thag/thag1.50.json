@@ -1,0 +1,84 @@
+{
+  "uid": "thag1.50",
+  "status": "AI draft, not reviewed",
+  "title": "Vimala's Still Mind in a Storm",
+  "subtitle": "A short poem by a monk named Vimala, whose mind is still while a storm blows. Told in plain modern English.",
+  "pali_name": "Vimalattheragāthā",
+  "category": "Meditation",
+  "tags": [
+    "focus",
+    "peace",
+    "nature"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:10:32.651Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0628,
+    "output_tokens": 1556
+  },
+  "passages": [
+    {
+      "from": "thag1.50:1.1",
+      "to": "thag1.50:1.4",
+      "en": "> \"Rain soaks the earth, the wind blows,  \n> and lightning moves across the sky.  \n> My thoughts grow quiet.  \n> My mind is completely still.\"",
+      "pali": "“Dharaṇī ca siñcati vāti, Māluto vijjutā carati nabhe; Upasamanti vitakkā, Cittaṁ susamāhitaṁ mamā”ti.",
+      "sujato": "The celestial lake Dharaṇī pours, <j>the heavenly gale blows, and lightning flashes across the sky! But my thoughts are stilled, my mind is serene."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.50:1.5",
+      "pali": "… Vimalo thero …"
+    },
+    {
+      "id": "thag1.50:1.6",
+      "pali": "vaggo pañcamo."
+    },
+    {
+      "id": "thag1.50:2.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "thag1.50:2.1",
+      "pali": "Sirīvaḍḍho revato thero,"
+    },
+    {
+      "id": "thag1.50:2.2",
+      "pali": "sumaṅgalo sānusavhayo;"
+    },
+    {
+      "id": "thag1.50:2.3",
+      "pali": "Ramaṇīyavihārī ca,"
+    },
+    {
+      "id": "thag1.50:2.4",
+      "pali": "samiddhiujjayasañjayā;"
+    },
+    {
+      "id": "thag1.50:2.5",
+      "pali": "Rāmaṇeyyo ca so thero,"
+    },
+    {
+      "id": "thag1.50:2.6",
+      "pali": "vimalo ca raṇañjahoti."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.1: \"Dharaṇī ca siñcati\" can be read two ways. Dharaṇī ordinarily means the earth, giving \"the earth is sprinkled\", though siñcati is active in form (\"sprinkles, pours\") and a passive would normally be siccati. Sujato takes Dharaṇī as the name of the celestial lake that rain comes from (as in DN 32), which fits the active verb. I followed the ordinary meaning, the earth being wetted. The word \"rain\" is implied by the verb and the storm, not stated in the Pāli. Please confirm which reading you prefer.",
+      "1.3: The Pāli has no word for \"but\". Sujato adds one to contrast the storm with the mind. I left the two halves side by side.",
+      "Title and subtitle: the Pāli title gives only the name Vimala. \"Storm\" is my summary of the rain, wind and lightning.",
+      "1.1 \"Dharaṇī ca siñcati\": the draft takes dharaṇī as the earth, being soaked by rain. Rain is not named in the Pāli, only implied by siñcati (\"sprinkles, pours\"), and dharaṇī looks like the subject of an active verb. Sujato instead takes Dharaṇī as a celestial lake that pours down rain. The earth reading is the ordinary sense of the word and seems reasonable, but someone who reads Pāli should confirm it."
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "uid": "an8.75",
+  "status": "AI draft, not reviewed",
+  "title": "Eight Things to Be Good At",
+  "subtitle": "Eight strengths that bring people with homes and jobs happiness in this life and in lives to come. Told in plain modern English.",
+  "pali_name": "Paṭhamasampadāsutta",
+  "category": "Everyday life",
+  "tags": [
+    "work",
+    "money",
+    "generosity",
+    "faith",
+    "friendship"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:36:28.487Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1135,
+    "output_tokens": 3236
+  },
+  "passages": [
+    {
+      "from": "an8.75:1.1",
+      "to": "an8.75:1.4",
+      "en": "The Buddha said to the monks:\n\n\"Monks, there are eight things to be good at. Which eight?\n\n1. Working hard\n2. Protecting what you have\n3. Having good friends\n4. Living within your means\n5. Faith\n6. Acting decently\n7. Generosity\n8. Wisdom\n\n\"Those are the eight things to be good at.",
+      "pali": "“Aṭṭhimā, bhikkhave, sampadā. Katamā aṭṭha? Uṭṭhānasampadā, ārakkhasampadā, kalyāṇamittatā, samajīvitā, saddhāsampadā, sīlasampadā, cāgasampadā, paññāsampadā— imā kho, bhikkhave, aṭṭha sampadāti.",
+      "sujato": "“Mendicants, there are these eight accomplishments. What eight? Accomplishment in initiative, protection, good friendship, and balanced finances. And accomplishment in faith, ethics, generosity, and wisdom. These are the eight accomplishments."
+    },
+    {
+      "from": "an8.75:2.1",
+      "to": "an8.75:2.4",
+      "en": "> \"They work hard at their jobs,  \n> they're careful and well organized,  \n> they live within their means,  \n> and they look after what they've earned.",
+      "pali": "Uṭṭhātā kammadheyyesu, appamatto vidhānavā; Samaṁ kappeti jīvikaṁ, sambhataṁ anurakkhati.",
+      "sujato": "They’re enterprising in the workplace, diligent in managing things, they balance their finances, and preserve their wealth."
+    },
+    {
+      "from": "an8.75:3.1",
+      "to": "an8.75:3.4",
+      "en": "> \"They have faith, they act decently,  \n> they're open-handed and never stingy,  \n> and they're always clearing the path  \n> to safety in the lives to come.",
+      "pali": "Saddho sīlena sampanno, vadaññū vītamaccharo; Niccaṁ maggaṁ visodheti, sotthānaṁ samparāyikaṁ.",
+      "sujato": "Faithful, accomplished in ethics, bountiful, rid of stinginess, they always purify the path to well-being in lives to come."
+    },
+    {
+      "from": "an8.75:4.1",
+      "to": "an8.75:5.4",
+      "en": "> \"These are the eight things  \n> for a person of faith who lives at home.  \n> The one whose name is true has said  \n> they bring happiness in both places:\n>\n> \"they do you good in this present life,  \n> and bring happiness in the lives to come.  \n> This is how, for people who live at home,  \n> good karma grows through giving.\"\n\n*(\"The one whose name is true\" is the Buddha, \"the one who woke up.\")*",
+      "pali": "Iccete aṭṭha dhammā ca, saddhassa gharamesino; Akkhātā saccanāmena, ubhayattha sukhāvahā. Diṭṭhadhammahitatthāya, samparāyasukhāya ca; Evametaṁ gahaṭṭhānaṁ, cāgo puññaṁ pavaḍḍhatī”ti.",
+      "sujato": "And so these eight qualities of a faithful householder of discernment are declared by the one who is truly named to lead to happiness in both spheres, welfare and benefit in this life, and happiness in lives to come. This is how, for a householder, merit grows by generosity.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an8.75:5.5",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an8.75:4.1",
+        "problem": "\"Good in this present life\" reads as an adjective with nothing to attach to, so the reader misses that the eight things bring benefit (hita) now and happiness later.",
+        "pali": "Diṭṭhadhammahitatthāya, samparāyasukhāya ca",
+        "before": "> \"These are the eight things  \n> for a person of faith who lives at home.  \n> The one whose name is true has said  \n> they bring happiness in both places:\n>\n> \"good in this present life,  \n> and happiness in the lives to come.  \n> This is how, for people who live at home,  \n> good karma grows through giving.\"\n\n*(\"The one whose name is true\" is the Buddha, \"the one who woke up.\")*"
+      }
+    ],
+    "open_questions": [
+      "5.4 cāgo puññaṁ pavaḍḍhati: the grammar is loose. It could mean 'generosity and merit grow' or 'merit grows through generosity'. I followed the second, as Sujato does.",
+      "5.4 puñña is given as 'good karma' because 'merit' may be unclear to a new reader. Please check this against the house wording.",
+      "4.2 gharamesino: literally 'seeking a home', taken here as someone living the household life. Sujato adds 'of discernment', which I left out because I don't see a separate word for it in the Pāli.",
+      "4.3 saccanāmena: 'the one whose name is true', taken as the Buddha, whose name 'awakened' fits what he is. The italic note explains this and is not in the Pāli.",
+      "1.1 sampadā: literally 'accomplishment' or 'being well endowed'. 'Things to be good at' is plainer, but fits faith and having good friends a little loosely.",
+      "The source has no opening line naming the speaker. 'The Buddha said to the monks' was added to match the published talks.",
+      "5.4 cāgo puññaṁ pavaḍḍhati: cāgo is nominative, so the line could mean \"giving and good karma grow\" rather than \"good karma grows through giving\". The draft follows the second reading, as Sujato does. Is that the better choice?",
+      "4.3 saccanāmena: the draft's note takes \"the one whose name is true\" to mean that the title \"Buddha\" truly fits him. The verse itself does not spell this out. Should the note stay?"
+    ]
+  }
+}

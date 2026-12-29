@@ -1,0 +1,61 @@
+{
+  "uid": "thag1.37",
+  "status": "AI draft, not reviewed",
+  "title": "Wandering from Country to Country",
+  "subtitle": "A short poem by a monk, known only as Kumāputta's friend, on travel that gets you nowhere. Told in plain modern English.",
+  "pali_name": "Kumāputtasahāyakattheragāthā",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:09:58.190Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0754,
+    "output_tokens": 2109
+  },
+  "passages": [
+    {
+      "from": "thag1.37:1.1",
+      "to": "thag1.37:1.6",
+      "en": "> They go to all sorts of countries,  \n> roaming around with no self-control.  \n> And they lose their stillness of mind.  \n> What good will touring the land do them?  \n> So get rid of your quarrelsome streak  \n> and meditate, not led around by anything.",
+      "pali": "“Nānājanapadaṁ yanti, Vicarantā asaññatā; Samādhiñca virādhenti, Kiṁsu raṭṭhacariyā karissati; Tasmā vineyya sārambhaṁ, Jhāyeyya apurakkhato”ti.",
+      "sujato": "Some travel to different countries, wandering undisciplined. If they lose their meditation, what will such rotten conduct achieve? So you should dispel aggression, practicing absorption undistracted."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.37:1.7",
+      "pali": "… Kumāputtattherassa sahāyako thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.37:1.1",
+        "problem": "The last line turns the passive 'apurakkhato' (not put in front, not led) into a warning against self-promotion that the Pāli does not give, and 'that agitation' softens 'sārambha' (aggression, contentiousness) and points back to something not mentioned before.",
+        "pali": "Tasmā vineyya sārambhaṁ, Jhāyeyya apurakkhato",
+        "before": "> They go to all sorts of countries,  \n> roaming around with no self-control.  \n> And they lose their stillness of mind.  \n> What good will touring the land do them?  \n> So clear away that agitation  \n> and meditate, without putting yourself in front."
+      }
+    ],
+    "open_questions": [
+      "apurakkhato (1.6): literally 'not put in front'. It could mean not seeking honor or a following, not being led by craving or other harmful states, or, as Sujato has it, 'undistracted'. I chose 'without putting yourself in front', which stays near the literal sense but leans toward the first reading.",
+      "sārambha (1.5): can mean aggression or rivalry (Sujato: 'aggression') or agitation and vehemence. I chose 'agitation' because the verse is about restless travel that spoils stillness.",
+      "raṭṭhacariyā (1.4): I read it as 'traveling around the country' (raṭṭha, 'country'). Sujato's 'rotten conduct' seems to rest on a different reading or derivation of the word.",
+      "samādhiñca virādhenti (1.3): the Pāli is a plain statement ('and they lose/fail at stillness'), where Sujato has 'if'. I kept it as a statement.",
+      "The subtitle takes the speaker's name, Kumāputtasahāyaka, literally as 'Kumāputta's friend'. The verse itself doesn't name the speaker.",
+      "apurakkhato (1.6) literally means 'not put in front'. It can be read as 'not led by' distractions such as wrong thoughts or craving, which is the reading chosen here, or as 'not honoured, not made much of' by other people. A Pāli reader should confirm which is better.",
+      "sārambha (1.5) usually means aggression, rivalry or contentiousness, but some may take it here as the restless agitation of constant travel. The correction uses the usual sense."
+    ]
+  }
+}

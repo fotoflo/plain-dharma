@@ -1,0 +1,62 @@
+{
+  "uid": "ja6",
+  "status": "AI draft, not reviewed",
+  "title": "Who Is Truly Godlike?",
+  "subtitle": "A single verse on what it takes for people to be called godlike. Told in plain modern English.",
+  "pali_name": "6. Devadhammajātaka",
+  "category": "Working with your mind",
+  "tags": [
+    "gods"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:28:44.508Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0661,
+    "output_tokens": 1759
+  },
+  "passages": [
+    {
+      "from": "ja6:1.1",
+      "to": "ja6:1.4",
+      "en": "> \"Those with a sense of shame, who are afraid to do wrong,  \n> who are steady in bright, pure qualities,  \n> the peaceful, the good people in this world:  \n> they're the ones said to have the qualities of gods.\"",
+      "pali": "“Hiriottappasampannā, sukkadhammasamāhitā; Santo sappurisā loke, devadhammāti vuccare”ti.",
+      "sujato": "Endowed with conscience and prudence, and comprised of bright qualities, the good and true persons in the world are said to have godly qualities."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja6:2.1",
+      "pali": "Devadhammajātakaṁ chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja6:1.1",
+        "problem": "\"All that's bright and pure\" adds an \"all\" the Pāli doesn't have and drops the word \"qualities\" (dhamma), which the verse picks up again in its last line.",
+        "pali": "sukkadhammasamāhitā … devadhammāti vuccare",
+        "before": "> \"Those with a sense of shame, who are afraid to do wrong,  \n> who are steady in all that's bright and pure,  \n> the peaceful, the good people in this world:  \n> they're the ones said to have the qualities of gods.\""
+      }
+    ],
+    "open_questions": [
+      "Hiri and ottappa: rendered as a sense of shame and being afraid to do wrong. Sujato has 'conscience and prudence'. The traditional explanation is shame at doing wrong and dread of doing wrong or of its results.",
+      "Santo can mean 'peaceful' (from sammati) or 'good, true' (plural of sant). I chose 'peaceful' to keep it distinct from sappurisā, 'good people'. Sujato takes it as 'good'.",
+      "Sukkadhammasamāhitā: samāhita can mean 'steady, settled in' or 'endowed with, made up of'. I chose 'steady in'; Sujato has 'comprised of'.",
+      "Devadhammā: read as a compound describing the people, 'having the qualities of gods'. It could also be read as a plain noun, 'godly qualities', with the people themselves being called that.",
+      "The source given is only the verse. The background story, which comes from the commentary, is not included, so the speaker is not named here.",
+      "sukkadhammasamāhitā: samāhita can mean \"steady, settled in\" or, more loosely, \"endowed with\" bright qualities. The draft's \"steady in\" is kept; Sujato takes the looser sense.",
+      "santo: it can mean \"peaceful\" or simply \"good\", as a near-synonym of sappurisā. The draft's \"peaceful\" is kept; Sujato reads \"good\".",
+      "devadhammā: read here as describing the people (\"those who have the qualities of gods\"). It could also be read as naming the qualities themselves (\"these are called godly qualities\").",
+      "The title's \"Truly\" has no direct match in the verse, which only says who is called godlike. Consider \"Who Is Called Godlike?\""
+    ]
+  }
+}

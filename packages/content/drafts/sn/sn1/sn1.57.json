@@ -1,0 +1,55 @@
+{
+  "uid": "sn1.57",
+  "status": "AI draft, not reviewed",
+  "title": "What Brings a Person to Birth? (Third)",
+  "subtitle": "Four short questions about birth, the mind, and what we depend on, with four short answers. Told in plain modern English.",
+  "pali_name": "Tatiyajanasutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "karma",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:48:26.383Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0647,
+    "output_tokens": 1482
+  },
+  "passages": [
+    {
+      "from": "sn1.57:1.1",
+      "to": "sn1.57:1.4",
+      "en": "> \"What brings a person to birth?  \n> What do they have that runs around?  \n> What goes on from life to life?  \n> What do they have to depend on?\"",
+      "pali": "“Kiṁsu janeti purisaṁ, kiṁsu tassa vidhāvati; Kiṁsu saṁsāramāpādi, kiṁsu tassa parāyanan”ti.",
+      "sujato": "“What gives birth to a person? What do they have that runs about? What enters transmigration? What is their destiny?”"
+    },
+    {
+      "from": "sn1.57:2.1",
+      "to": "sn1.57:2.4",
+      "en": "> \"Craving brings a person to birth.  \n> Their mind is what runs around.  \n> A living being goes on from life to life.  \n> What they've done is what they have to depend on.\"",
+      "pali": "“Taṇhā janeti purisaṁ, cittamassa vidhāvati; Satto saṁsāramāpādi, kammaṁ tassa parāyanan”ti.",
+      "sujato": "“Craving gives birth to a person. Their mind is what runs about. A sentient being enters transmigration. Deeds are their final haven.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Parāyana (1.4, 2.4) can mean a final destination or a support to rely on. Sujato uses 'destiny' in the question and 'final haven' in the answer. I used 'what they have to depend on' in both, so the answer matches the question, but this loses some of the sense of where a person ends up.",
+      "The Pāli segments don't name the speakers. In this collection the questions are usually asked by a god and answered by the Buddha. I left the speakers unnamed; you may want to add a line saying who is talking.",
+      "The title keeps '(Third)' because the Pāli title is Tatiyajanasutta, the third of a set of similar talks. Drop it if the site doesn't number them.",
+      "1.4 and 2.4, parāyana: it can mean what someone relies on (support, refuge) or where they are headed (destination, final end). The draft takes 'what they have to depend on' in both the question and the answer, which is well supported and keeps the two matching. Sujato splits it into 'destiny' and 'final haven'. Should the sense of where a person ends up be brought out instead?",
+      "1.4 and 2.4: 'have to depend on' could be misheard as 'must depend on'. If a reviewer finds that confusing, 'What can they depend on?' and 'What they've done is what they can depend on' would avoid it, though 'can' sounds a little more reassuring than the Pāli."
+    ]
+  }
+}

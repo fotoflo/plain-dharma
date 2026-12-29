@@ -1,0 +1,59 @@
+{
+  "uid": "thag1.66",
+  "status": "AI draft, not reviewed",
+  "title": "Meghiya's Verse",
+  "subtitle": "A monk named Meghiya remembers being taught by the Buddha, and what came of it. Told in plain modern English.",
+  "pali_name": "Meghiyattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "teachers",
+    "freedom",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:11:11.065Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.06,
+    "output_tokens": 1313
+  },
+  "passages": [
+    {
+      "from": "thag1.66:1.1",
+      "to": "thag1.66:1.6",
+      "en": "> \"The great hero taught me,  \n> he who has crossed to the far shore of all things.  \n> When I'd heard his teaching,  \n> I lived near him and stayed mindful.  \n> I've reached the three knowledges.  \n> I've done what the Buddha taught.\"\n\n*(The three knowledges are remembering your past lives, seeing how beings die and are reborn according to what they've done, and knowing that everything that clouds the mind has ended.)*",
+      "pali": "“Anusāsi mahāvīro, sabbadhammāna pāragū; Tassāhaṁ dhammaṁ sutvāna, vihāsiṁ santike sato; Tisso vijjā anuppattā, kataṁ buddhassa sāsanan”ti.",
+      "sujato": "He counseled me, the great hero, the one who has gone beyond all things. When I heard his teaching I stayed close by him, mindful. I’ve attained the three knowledges and fulfilled the Buddha’s instructions."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.66:1.7",
+      "pali": "… Meghiyo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.66:1.1",
+        "problem": "The second line repeats Sujato's wording exactly (\"the one who has gone beyond all things\") and loses the image of reaching the far shore in pāragū.",
+        "pali": "sabbadhammāna pāragū",
+        "before": "> \"The great hero taught me,  \n> the one who has gone beyond all things.  \n> When I'd heard his teaching,  \n> I lived near him and stayed mindful.  \n> I've reached the three knowledges.  \n> I've done what the Buddha taught.\"\n\n*(The three knowledges are remembering your past lives, seeing how beings die and are reborn according to what they've done, and knowing that everything that clouds the mind has ended.)*"
+      }
+    ],
+    "open_questions": [
+      "sabbadhammāna pāragū (1.2): dhamma here could mean 'all things' or 'all teachings', and pāragū 'gone beyond' or 'mastered'. I chose 'gone beyond all things', which agrees with Sujato.",
+      "santike sato (1.4): sato is read as 'mindful', describing Meghiya. It could also be read as a form of the verb 'to be', but 'mindful' is the best-supported reading.",
+      "The note on the three knowledges is not in the verse. It gives the standard list found elsewhere in the canon; drop it if you want the verse to stand alone.",
+      "In sabbadhammāna pāragū (1.2), does dhamma mean \"all things\", so that the Buddha has gone beyond everything, or does the phrase mean he has fully mastered all things or all teachings? The correction keeps \"all things\" and the literal image of the far shore."
+    ]
+  }
+}

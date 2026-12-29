@@ -1,0 +1,78 @@
+{
+  "uid": "thig3.5",
+  "status": "AI draft, not reviewed",
+  "title": "Ubbirī Grieves for Her Daughter",
+  "subtitle": "A mother crying for her daughter in the forest is asked a hard question, and her grief ends. Told in plain modern English.",
+  "pali_name": "Ubbiritherīgāthā",
+  "category": "Life and death",
+  "tags": [
+    "grief",
+    "death",
+    "family",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:04:41.295Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1064,
+    "output_tokens": 3198
+  },
+  "passages": [
+    {
+      "from": "thig3.5:1.1",
+      "to": "thig3.5:1.6",
+      "en": "> \"'Jīvā, my dear!' you cry in the forest.  \n> Ubbirī, come back to yourself.  \n> Eighty-four thousand,  \n> all of them named Jīvā,  \n> have been burned in this cremation ground.  \n> Which of them are you grieving for?\"\n\n*(Jīvā was her daughter's name. It means \"alive.\")*",
+      "pali": "“Amma jīvāti vanamhi kandasi, Attānaṁ adhigaccha ubbiri; Cullāsītisahassāni, Sabbā jīvasanāmikā; Etamhāḷāhane daḍḍhā, Tāsaṁ kamanusocasi”.",
+      "sujato": "“You cry ‘Live, my dear mother!’ in the forest. Ubbirī, get a hold of yourself! Eighty-four thousand people, all named ‘Live’, have been burnt in this funeral ground: which one do you grieve for?”"
+    },
+    {
+      "from": "thig3.5:2.1",
+      "to": "thig3.5:2.4",
+      "en": "> \"You've pulled out my arrow,  \n> so hard to see, lodged in my heart.  \n> I was overcome with grief,  \n> and you drove it away, that grief for my daughter.",
+      "pali": "“Abbahī vata me sallaṁ, duddasaṁ hadayassitaṁ; Yaṁ me sokaparetāya, dhītusokaṁ byapānudi.",
+      "sujato": "“Oh! For you have plucked the arrow from me, so hard to see, stuck in the heart. You’ve swept away the grief for my daughter in which I once was mired."
+    },
+    {
+      "from": "thig3.5:3.1",
+      "to": "thig3.5:3.4",
+      "en": "> \"Today the arrow is out.  \n> My hunger is gone, and I've reached nirvana.  \n> I go for refuge to the Buddha, the sage,  \n> to his teaching, and to his community.\"",
+      "pali": "Sājja abbūḷhasallāhaṁ, Nicchātā parinibbutā; Buddhaṁ dhammañca saṅghañca, Upemi saraṇaṁ munin”ti.",
+      "sujato": "Today I’ve plucked the arrow, I’m hungerless, quenched. I go for refuge to that sage, the Buddha, to his teaching, and to the Saṅgha.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig3.5:4.1",
+      "pali": "… Ubbirī therī …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig3.5:3.1",
+        "problem": "\"Completely at peace\" softens parinibbutā, which is the word for having reached nirvana, into an ordinary calm mood.",
+        "pali": "Nicchātā parinibbutā",
+        "before": "> \"Today the arrow is out.  \n> My hunger is gone, and I'm completely at peace.  \n> I go for refuge to the Buddha, the sage,  \n> to his teaching, and to his community.\""
+      }
+    ],
+    "open_questions": [
+      "1.1: \"Amma jīvā\" can be read as a call to a daughter named Jīvā or as the cry \"Live, my dear!\" (Sujato: \"Live, my dear mother!\"). I took it as the name, because 1.4 says all the dead share the name and 2.4 says the grief is for a daughter. \"Amma\" literally means \"mother\", but it is also used as an affectionate address to a daughter or other woman. The note giving the name and its meaning rests on this reading.",
+      "1.1-1.6: The Pāli does not say who speaks the first verse. The traditional commentary says it is the Buddha. I left the speaker unnamed; a note could be added if you want one.",
+      "1.3-1.4: The Pāli gives only the number, with no noun. The feminine forms (sabbā, tāsaṁ) point to women or girls, and the commentary takes them as Ubbirī's own daughters from past lives. I left it as open as the Pāli does.",
+      "2.1-2.4: The verbs \"abbahī\" and \"byapānudi\" can be read as \"you\" or \"he\". I used \"you\", since she is answering the person who spoke to her.",
+      "3.2: \"Parinibbutā\" literally suggests being fully quenched or cooled, like a fire gone out. I used \"completely at peace\", which is plainer but loses the image. \"Nirvana\" comes from the same root.",
+      "The verbs abbahī and byapānudi can be read as \"you\" or \"he\" (byapānudi looks more naturally third person). The draft has Ubbirī speak to the Buddha as \"you\", but the last verse names him in the third person. Should the second verse be \"he pulled out my arrow\"?",
+      "Sabbā and tāsaṁ are feminine, so the eighty-four thousand named Jīvā are women or girls, and the commentary takes them as daughters. The draft says only \"eighty-four thousand, all of them named Jīvā\". Is that clear enough, or should it say \"daughters\"?",
+      "Is \"I've reached nirvana\" the best plain wording for parinibbutā here, given that the literal sense is a fire that has gone out completely?"
+    ]
+  }
+}

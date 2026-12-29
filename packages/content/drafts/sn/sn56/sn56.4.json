@@ -1,0 +1,82 @@
+{
+  "uid": "sn56.4",
+  "status": "AI draft, not reviewed",
+  "title": "Everyone Who Sees Things as They Are",
+  "subtitle": "The Buddha says that everyone who leaves home and comes to see things as they really are sees the same four truths. Told in plain modern English.",
+  "pali_name": "Dutiyakulaputtasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "wisdom",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:35:44.353Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0969,
+    "output_tokens": 2459
+  },
+  "passages": [
+    {
+      "from": "sn56.4:1.1",
+      "to": "sn56.4:1.3",
+      "en": "The Buddha said to the monks:\n\n\"In the past, whenever people from good families left home in the right way, became monks, and saw things as they really are, all of them saw the four noble truths as they really are.\n\n\"In the future, whenever people from good families leave home in the right way, become monks, and see things as they really are, all of them will see the four noble truths as they really are.\n\n\"And today, whenever people from good families leave home in the right way, become monks, and see things as they really are, all of them see the four noble truths as they really are.",
+      "pali": "“Ye hi keci, bhikkhave, atītamaddhānaṁ kulaputtā sammā agārasmā anagāriyaṁ pabbajitā yathābhūtaṁ abhisamesuṁ, sabbe te cattāri ariyasaccāni yathābhūtaṁ abhisamesuṁ. Ye hi keci, bhikkhave, anāgatamaddhānaṁ kulaputtā sammā agārasmā anagāriyaṁ pabbajitā yathābhūtaṁ abhisamessanti, sabbe te cattāri ariyasaccāni yathābhūtaṁ abhisamessanti. Ye hi keci, bhikkhave, etarahi kulaputtā sammā agārasmā anagāriyaṁ pabbajitā yathābhūtaṁ abhisamenti, sabbe te cattāri ariyasaccāni yathābhūtaṁ abhisamenti.",
+      "sujato": "“Mendicants, whatever gentlemen—past, future, or present—truly comprehend after rightly going forth from the lay life to homelessness, all of them truly comprehend the four noble truths."
+    },
+    {
+      "from": "sn56.4:2.1",
+      "to": "sn56.4:2.2",
+      "en": "\"Which four?\n\n1. The noble truth of suffering\n2. The noble truth of where suffering comes from\n3. The noble truth of how suffering ends\n4. The noble truth of the way that leads to the end of suffering",
+      "pali": "Katamāni cattāri? Dukkhaṁ ariyasaccaṁ, dukkhasamudayaṁ ariyasaccaṁ, dukkhanirodhaṁ ariyasaccaṁ, dukkhanirodhagāminī paṭipadā ariyasaccaṁ.",
+      "sujato": "What four? The noble truths of suffering, the origin of suffering, the cessation of suffering, and the practice that leads to the cessation of suffering. …"
+    },
+    {
+      "from": "sn56.4:2.3",
+      "to": "sn56.4:2.5",
+      "en": "\"Everyone like this who saw things as they really are in the past, everyone who will in the future, and everyone who does now: these four noble truths are what they all see.",
+      "pali": "Ye hi keci, bhikkhave, atītamaddhānaṁ kulaputtā sammā agārasmā anagāriyaṁ pabbajitā yathābhūtaṁ abhisamesuṁ …pe… abhisamessanti …pe… abhisamenti, sabbe te imāni cattāri ariyasaccāni yathābhūtaṁ abhisamenti.",
+      "sujato": ""
+    },
+    {
+      "from": "sn56.4:3.1",
+      "to": "sn56.4:3.1",
+      "en": "\"So, monks, make an effort to see: 'This is suffering.' Make an effort to see: 'This is where suffering comes from.' Make an effort to see: 'This is how suffering ends.' And make an effort to see: 'This is the way that leads to the end of suffering.'\"",
+      "pali": "Tasmātiha, bhikkhave, ‘idaṁ dukkhan’ti yogo karaṇīyo …pe… ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti yogo karaṇīyo”ti.",
+      "sujato": "That’s why you should practice meditation …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.4:3.2",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn56.4:1.1",
+        "problem": "The Pāli states a general rule about whoever sees things as they are, but the draft turned it into a claim that such people existed, exist and will exist, and it rendered 'sammā' (rightly, properly) as 'for the right reasons', which adds a motive.",
+        "pali": "Ye hi keci ... kulaputtā sammā agārasmā anagāriyaṁ pabbajitā yathābhūtaṁ abhisamesuṁ, sabbe te cattāri ariyasaccāni yathābhūtaṁ abhisamesuṁ",
+        "before": "The Buddha said to the monks:\n\n\"In the past, there were people from good families who left home for the right reasons, became monks, and came to see things as they really are. All of them saw the four noble truths as they really are.\n\n\"In the future, there will be people from good families who leave home for the right reasons, become monks, and come to see things as they really are. All of them will see the four noble truths as they really are.\n\n\"And there are people from good families right now who have left home for the right reasons, become monks, and are coming to see things as they really are. All of them are seeing the four noble truths as they really are."
+      }
+    ],
+    "open_questions": [
+      "\"Yogo karaṇīyo\" (3.1): Sujato takes yoga here as meditation practice. I used the broader sense, \"make an effort,\" and added \"to see\" to connect it to the quoted truths. Is that the reading you want across SN 56?",
+      "\"Kulaputtā\" (1.1-1.3) is literally \"sons of good families\" and is masculine. I used \"people from good families,\" with \"monks\" for those who have gone forth. Should it be \"men from good families\"?",
+      "\"Sammā ... pabbajitā\" (1.1-1.3) means \"rightly gone forth.\" I read \"rightly\" as \"for the right reasons,\" but it could also mean \"in the right way.\"",
+      "The Pāli gives no speaker or setting in these segments. I opened with \"The Buddha said to the monks,\" based on the address \"bhikkhave\" and the style of the published talks.",
+      "'Sammā ... pabbajitā' is literally 'rightly gone forth'. Should it be read as leaving home in the right way, or as leaving with the right purpose? The correction uses the more literal 'in the right way'.",
+      "'Yogo karaṇīyo' means 'effort should be made'. Sujato takes 'yoga' here as meditation practice. The draft's 'make an effort to see' is kept, but 'to see' is supplied, since the Pāli only gives the quoted statement with 'ti'."
+    ]
+  }
+}

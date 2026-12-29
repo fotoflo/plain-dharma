@@ -1,0 +1,81 @@
+{
+  "uid": "sn56.29",
+  "status": "AI draft, not reviewed",
+  "title": "What to Do with the Four Noble Truths",
+  "subtitle": "Each of the four noble truths asks something different of you. Told in plain modern English.",
+  "pali_name": "Pariññeyyasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "eightfold path",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:38:52.583Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0894,
+    "output_tokens": 2144
+  },
+  "passages": [
+    {
+      "from": "sn56.29:1.1",
+      "to": "sn56.29:1.4",
+      "en": "The Buddha said to the monks:\n\n\"There are four noble truths. Which four?\n\n1. The noble truth of suffering\n2. The noble truth of where suffering comes from\n3. The noble truth of the end of suffering\n4. The noble truth of the way to the end of suffering\n\n\"These are the four noble truths.",
+      "pali": "“Cattārimāni, bhikkhave, ariyasaccāni. Katamāni cattāri? Dukkhaṁ ariyasaccaṁ, dukkhasamudayaṁ ariyasaccaṁ, dukkhanirodhaṁ ariyasaccaṁ, dukkhanirodhagāminī paṭipadā ariyasaccaṁ— imāni kho, bhikkhave, cattāri ariyasaccāni.",
+      "sujato": "“Mendicants, there are these four noble truths. What four? The noble truths of suffering, the origin of suffering, the cessation of suffering, and the practice that leads to the cessation of suffering. These are the four noble truths."
+    },
+    {
+      "from": "sn56.29:1.5",
+      "to": "sn56.29:1.5",
+      "en": "\"Of these four, there's one to fully understand, one to let go of, one to experience for yourself, and one to develop.",
+      "pali": "Imesaṁ kho, bhikkhave, catunnaṁ ariyasaccānaṁ atthi ariyasaccaṁ pariññeyyaṁ, atthi ariyasaccaṁ pahātabbaṁ, atthi ariyasaccaṁ sacchikātabbaṁ, atthi ariyasaccaṁ bhāvetabbaṁ.",
+      "sujato": "Of these four noble truths, there is one to be completely understood, one to be given up, one to be realized, and one to be developed."
+    },
+    {
+      "from": "sn56.29:2.1",
+      "to": "sn56.29:2.2",
+      "en": "\"Which is which?\n\n1. **Suffering** is the noble truth to fully understand.\n2. **Where suffering comes from** is the noble truth to let go of.\n3. **The end of suffering** is the noble truth to experience for yourself.\n4. **The way to the end of suffering** is the noble truth to develop.",
+      "pali": "Katamañca, bhikkhave, ariyasaccaṁ pariññeyyaṁ? Dukkhaṁ, bhikkhave, ariyasaccaṁ pariññeyyaṁ, dukkhasamudayaṁ ariyasaccaṁ pahātabbaṁ, dukkhanirodhaṁ ariyasaccaṁ sacchikātabbaṁ, dukkhanirodhagāminī paṭipadā ariyasaccaṁ bhāvetabbaṁ.",
+      "sujato": "And which noble truth should be completely understood? The noble truth of suffering should be completely understood. The noble truth of the origin of suffering should be given up. The noble truth of the cessation of suffering should be realized. The noble truth of the practice that leads to the cessation of suffering should be developed."
+    },
+    {
+      "from": "sn56.29:3.1",
+      "to": "sn56.29:3.1",
+      "en": "\"So, monks, make the effort to see: 'This is suffering.' Make the effort to see: 'This is where suffering comes from.' Make the effort to see: 'This is the end of suffering.' And make the effort to see: 'This is the way to the end of suffering.'\"",
+      "pali": "Tasmātiha, bhikkhave, ‘idaṁ dukkhan’ti yogo karaṇīyo …pe… ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti yogo karaṇīyo”ti.",
+      "sujato": "That’s why you should practice meditation …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.29:3.2",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn56.29:1.1",
+        "problem": "The third truth is the ending of suffering itself, but \"how suffering ends\" sounds like the method, which is the fourth truth, and it doesn't match \"the end of suffering\" used for the same term later in the draft.",
+        "pali": "dukkhanirodhaṁ ariyasaccaṁ, dukkhanirodhagāminī paṭipadā ariyasaccaṁ",
+        "before": "The Buddha said to the monks:\n\n\"There are four noble truths. Which four?\n\n1. The noble truth of suffering\n2. The noble truth of where suffering comes from\n3. The noble truth of how suffering ends\n4. The noble truth of the way to the end of suffering\n\n\"These are the four noble truths."
+      }
+    ],
+    "open_questions": [
+      "3.1: 'yogo karaṇīyo' is literally 'an effort (or application) should be made'. Sujato takes yoga here as meditation practice. I used 'make the effort to see', where 'to see' is supplied to connect the effort with the quoted statement.",
+      "2.1: The Pāli question asks only which truth should be fully understood, but the answer covers all four. I widened the question to 'Which is which?' to fit the answer.",
+      "1.1: The Pāli of this sutta names no speaker. 'The Buddha said to the monks' is supplied from the address 'bhikkhave' and the collection's usual setting, as in the published talks.",
+      "3.1: \"yogo karaṇīyo\" can be read as making an effort or as practicing meditation (Sujato's choice). The draft's \"make the effort to see\" takes the broader sense and supplies \"to see\", which the Pāli leaves unstated. Is that the best reading here?",
+      "2.1: The Pāli asks only which truth is to be fully understood, then answers for all four. The draft widens the question to \"Which is which?\" so that it fits the answer. Is that acceptable, or should the narrower question be kept?"
+    ]
+  }
+}

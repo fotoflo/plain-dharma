@@ -1,0 +1,99 @@
+{
+  "uid": "an3.145",
+  "status": "AI draft, not reviewed",
+  "title": "Three Qualities of the Best Among Gods and Humans",
+  "subtitle": "The Buddha names three qualities of a monk who has gone all the way to the end. Told in plain modern English.",
+  "pali_name": "Tatiyamoranivāpasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "wisdom",
+    "eightfold path"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:49:30.244Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0728,
+    "output_tokens": 1763
+  },
+  "passages": [
+    {
+      "from": "an3.145:1.1",
+      "to": "an3.145:1.2",
+      "en": "The Buddha said to the monks:\n\n\"A monk with three qualities has gone all the way to the end. He is completely safe from everything that ties people down. He has lived the holy life completely, and he has fully reached its goal. He is the best among gods and humans. Which three?",
+      "pali": "“Tīhi, bhikkhave, dhammehi samannāgato bhikkhu accantaniṭṭho hoti accantayogakkhemī accantabrahmacārī accantapariyosāno seṭṭho devamanussānaṁ. Katamehi tīhi?",
+      "sujato": "“Mendicants, a mendicant with three qualities has reached the ultimate end, the ultimate sanctuary from the yoke, the ultimate spiritual life, the ultimate goal. They are best among gods and humans. What three?"
+    },
+    {
+      "from": "an3.145:1.3",
+      "to": "an3.145:1.3",
+      "en": "1. Seeing clearly\n2. Knowing truly\n3. Being truly free\n\n*(These are often called Right View, Right Knowledge, and Right Liberation. The first is also the first step of the Noble Eightfold Path.)*",
+      "pali": "Sammādiṭṭhiyā, sammāñāṇena, sammāvimuttiyā—",
+      "sujato": "Right view, right knowledge, and right freedom."
+    },
+    {
+      "from": "an3.145:1.4",
+      "to": "an3.145:1.4",
+      "en": "\"A monk with these three qualities has gone all the way to the end. He is completely safe from everything that ties people down. He has lived the holy life completely, and he has fully reached its goal. He is the best among gods and humans.\"",
+      "pali": "Imehi kho, bhikkhave, tīhi dhammehi samannāgato bhikkhu accantaniṭṭho hoti accantayogakkhemī accantabrahmacārī accantapariyosāno seṭṭho devamanussānan”ti.",
+      "sujato": "A mendicant with these three qualities has reached the ultimate end, the ultimate sanctuary from the yoke, the ultimate spiritual life, the ultimate goal. They are best among gods and humans.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.145:1.5",
+      "pali": "Terasamaṁ."
+    },
+    {
+      "id": "an3.145:1.6",
+      "pali": "Yodhājīvavaggo cuddasamo."
+    },
+    {
+      "id": "an3.145:2.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "an3.145:2.1",
+      "pali": "Yodho parisamittañca,"
+    },
+    {
+      "id": "an3.145:2.2",
+      "pali": "uppādā kesakambalo;"
+    },
+    {
+      "id": "an3.145:2.3",
+      "pali": "Sampadā vuddhi tayo assā,"
+    },
+    {
+      "id": "an3.145:2.4",
+      "pali": "tayo moranivāpinoti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an3.145:1.3",
+        "problem": "Items 2 and 3 repeat Sujato's \"right knowledge\" and \"right freedom\" word for word, and they don't match the plain wording of item 1, though all three share the same \"sammā\" in the Pāli.",
+        "pali": "Sammādiṭṭhiyā, sammāñāṇena, sammāvimuttiyā",
+        "before": "1. Seeing clearly\n2. Right knowledge\n3. Right freedom\n\n*(These are often called Right View, Right Knowledge, and Right Liberation. The first is also the first step of the Noble Eightfold Path.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli title means 'The Third Talk at the Peacocks' Feeding Ground', but the segments given name no place, so the setting is left out of the translation. Should a note mention it?",
+      "'Yogakkhema' is literally safety or rest from the yoke (yoga). It is translated here as being safe from 'everything that ties people down'. It can also be read more generally as 'security' or 'sanctuary'.",
+      "The opening line 'The Buddha said to the monks' is not in the segments. It is added from the address 'bhikkhave', following the published talks.",
+      "'Sammāñāṇa' and 'sammāvimutti' have no house wording. 'Right knowledge' and 'right freedom' are used here, next to the house phrase 'seeing clearly' for 'sammādiṭṭhi', so the shared 'sammā' (right) shows only in the note.",
+      "Sammāñāṇa and sammāvimutti have no house wording yet. Are \"knowing truly\" and \"being truly free\" the right plain forms for sammā here, and should they be used wherever the tenfold list appears?",
+      "Accantayogakkhemī is given as \"completely safe from everything that ties people down\", taking yoga as the yokes or bonds. Is that preferred to a plainer \"completely safe\"?"
+    ]
+  }
+}

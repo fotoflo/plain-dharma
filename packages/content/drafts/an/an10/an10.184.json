@@ -1,0 +1,81 @@
+{
+  "uid": "an10.184",
+  "status": "AI draft, not reviewed",
+  "title": "What Deserves Blame and What Doesn't",
+  "subtitle": "The Buddha lists ten things that deserve blame, and ten that don't. Told in plain modern English.",
+  "pali_name": "Vajjasutta",
+  "category": "Everyday life",
+  "tags": [
+    "speech",
+    "honesty",
+    "violence",
+    "greed",
+    "sex"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:57:11.829Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0946,
+    "output_tokens": 2741
+  },
+  "passages": [
+    {
+      "from": "an10.184:1.1",
+      "to": "an10.184:1.2",
+      "en": "\"Monks, I'll teach you what deserves blame and what doesn't. Listen and pay close attention, and I'll speak.\"\n\n\"Yes, sir,\" the monks answered.\n\nThe Buddha said:",
+      "pali": "“Sāvajjañca vo, bhikkhave, dhammaṁ desessāmi anavajjañca. Taṁ suṇātha …pe…",
+      "sujato": "“I will teach you the blameworthy principle and the blameless. …"
+    },
+    {
+      "from": "an10.184:1.3",
+      "to": "an10.184:1.6",
+      "en": "\"What deserves blame, monks?\n\n1. Killing living beings\n2. Stealing\n3. Sexual misconduct\n4. Lying\n5. Saying things that turn people against each other\n6. Speaking harshly\n7. Talking nonsense\n8. Longing for what belongs to others\n9. Ill will\n10. Seeing things wrongly\n\n\"That, monks, is what deserves blame.",
+      "pali": "katamo ca, bhikkhave, sāvajjo dhammo? Pāṇātipāto …pe… micchādiṭṭhi— ayaṁ vuccati, bhikkhave, sāvajjo dhammo.",
+      "sujato": "And what is the blameworthy principle? Killing living creatures … wrong view. This is called the blameworthy principle."
+    },
+    {
+      "from": "an10.184:2.1",
+      "to": "an10.184:2.4",
+      "en": "\"And what doesn't deserve blame, monks?\n\n1. Not killing living beings\n2. Not stealing\n3. No sexual misconduct\n4. Not lying\n5. Not saying things that turn people against each other\n6. Not speaking harshly\n7. Not talking nonsense\n8. Not longing for what belongs to others\n9. No ill will\n10. Seeing clearly\n\n\"That, monks, is what doesn't deserve blame.\"\n\n*(\"Seeing clearly\" is often called Right View, the first step of the Noble Eightfold Path.)*",
+      "pali": "Katamo ca, bhikkhave, anavajjo dhammo? Pāṇātipātā veramaṇī …pe… sammādiṭṭhi— ayaṁ vuccati, bhikkhave, anavajjo dhammo”ti.",
+      "sujato": "And what is the blameless principle? Not killing living creatures … right view. This is called the blameless principle.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.184:2.5",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.184:1.3",
+        "problem": "The closing line, \"This is called what deserves blame,\" is stiff, unnatural English that a reader would stumble over, and it drops the address to the monks.",
+        "pali": "ayaṁ vuccati, bhikkhave, sāvajjo dhammo",
+        "before": "\"What deserves blame, monks?\n\n1. Killing living beings\n2. Stealing\n3. Sexual misconduct\n4. Lying\n5. Saying things that turn people against each other\n6. Speaking harshly\n7. Talking nonsense\n8. Longing for what belongs to others\n9. Ill will\n10. Seeing things wrongly\n\n\"This is called what deserves blame."
+      },
+      {
+        "from": "an10.184:2.1",
+        "problem": "The closing line, \"This is called what doesn't deserve blame,\" is stiff, unnatural English and drops the address to the monks.",
+        "pali": "ayaṁ vuccati, bhikkhave, anavajjo dhammo",
+        "before": "\"And what doesn't deserve blame, monks?\n\n1. Not killing living beings\n2. Not stealing\n3. No sexual misconduct\n4. Not lying\n5. Not saying things that turn people against each other\n6. Not speaking harshly\n7. Not talking nonsense\n8. Not longing for what belongs to others\n9. No ill will\n10. Seeing clearly\n\n\"This is called what doesn't deserve blame.\"\n\n*(\"Seeing clearly\" is often called Right View, the first step of the Noble Eightfold Path.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli abbreviates both lists (…pe…), giving only the first and last items. I filled in the middle eight from the standard list of ten courses of action used in the neighbouring talks of this chapter. Should the full lists stay?",
+      "The Pāli also abbreviates the opening after 'Listen to this' (Taṁ suṇātha …pe…). I filled in the stock call to pay attention and the monks' reply. Sujato leaves this out.",
+      "'Dhamma' here is singular ('the blameworthy dhamma') but covers ten items. I translated it as 'what deserves blame' instead of 'principle' or 'teaching'.",
+      "The Pāli here names only the first and last items of each list (…pe…). The draft fills in the middle eight from the standard ten ways of acting given in full elsewhere in this part of AN 10, and fills in the opening exchange with the monks the same way. Please confirm that you want both written out."
+    ]
+  }
+}

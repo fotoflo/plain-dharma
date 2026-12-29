@@ -1,0 +1,60 @@
+{
+  "uid": "an8.32",
+  "status": "AI draft, not reviewed",
+  "title": "The Path to Heaven",
+  "subtitle": "A four-line verse on faith, a sense of shame, and good giving. Told in plain modern English.",
+  "pali_name": "Dutiyadānasutta",
+  "category": "Everyday life",
+  "tags": [
+    "generosity",
+    "faith",
+    "heaven and hell",
+    "gods"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T01:00:42.328Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0607,
+    "output_tokens": 1470
+  },
+  "passages": [
+    {
+      "from": "an8.32:1.1",
+      "to": "an8.32:1.4",
+      "en": "> \"Faith, a sense of shame, and good giving:  \n> these are the things good people follow.  \n> People call this the heavenly path,  \n> because it's how you get to the world of the gods.\"",
+      "pali": "“Saddhā hiriyaṁ kusalañca dānaṁ, Dhammā ete sappurisānuyātā; Etañhi maggaṁ diviyaṁ vadanti, Etena hi gacchati devalokan”ti.",
+      "sujato": "“Faith, conscience, and skillful giving are qualities true persons follow. For this, they say, is the path of the gods, which leads to the heavenly realm.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an8.32:1.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an8.32:1.1",
+        "problem": "The third line repeats Sujato's wording almost exactly (\"this, they say, is the path of the gods\"), and the last line drops the \"hi\" (\"for, because\") that gives the reason for the name.",
+        "pali": "Etañhi maggaṁ diviyaṁ vadanti, Etena hi gacchati devalokan”ti.",
+        "before": "> \"Faith, a sense of shame, and good giving:  \n> these are the things good people follow.  \n> This, they say, is the path of the gods.  \n> This is how you go to the gods' world.\""
+      }
+    ],
+    "open_questions": [
+      "hiriyaṁ (1.1): taken as hiri, the sense of shame that holds a person back from doing wrong. Sujato has 'conscience'. 'A sense of shame' is closer to the Pāli, but some readers may hear it as feeling bad about oneself.",
+      "kusalañca dānaṁ (1.1): kusala is read as describing dāna, 'good giving', as Sujato also does. It could also be read as a separate item, 'what is good, and giving'.",
+      "The source names no speaker or setting, only a quoted verse, so none has been added. Should the site note that the talk is given without an introduction?",
+      "In \"kusalañca dānaṁ\", does kusalaṁ describe the giving (\"good giving\", as in the draft and Sujato), or is it a separate item (\"what is good, and giving\")? The placing of \"ca\" allows either. The draft's reading is kept, and it makes three items instead of four."
+    ]
+  }
+}

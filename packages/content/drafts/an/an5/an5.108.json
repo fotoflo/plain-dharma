@@ -1,0 +1,77 @@
+{
+  "uid": "an5.108",
+  "status": "AI draft, not reviewed",
+  "title": "Five Things That Make a Monk Worthy of Gifts",
+  "subtitle": "The Buddha lists five qualities of a monk who has finished the training. Told in plain modern English.",
+  "pali_name": "Asekhasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "freedom",
+    "wisdom",
+    "focus",
+    "generosity"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:32:09.910Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0791,
+    "output_tokens": 1999
+  },
+  "passages": [
+    {
+      "from": "an5.108:1.1",
+      "to": "an5.108:1.1",
+      "en": "The Buddha said to the monks:\n\n\"A monk with five qualities is worthy of gifts, worthy of being welcomed as a guest, worthy of offerings, and worthy of being greeted with joined palms. There is no better field in the world for planting good deeds.",
+      "pali": "“Pañcahi, bhikkhave, dhammehi samannāgato bhikkhu āhuneyyo hoti pāhuneyyo dakkhiṇeyyo …pe… anuttaraṁ puññakkhettaṁ lokassa.",
+      "sujato": "“Mendicants, a mendicant with five qualities is worthy of offerings dedicated to the gods, worthy of hospitality, worthy of a religious donation, worthy of veneration with cupped palms, and is the supreme field of merit for the world."
+    },
+    {
+      "from": "an5.108:2.1",
+      "to": "an5.108:2.2",
+      "en": "\"Which five? He has these five things, each one as complete as it is in someone who has finished the training:\n\n1. Good conduct\n2. Deep focus\n3. Wisdom\n4. Freedom\n5. Knowing and seeing that he is free\n\n*(The original says \"asekha,\" someone with nothing left to train in: a fully awakened person.)*",
+      "pali": "Katamehi, pañcahi? Idha, bhikkhave, bhikkhu asekhena sīlakkhandhena samannāgato hoti, asekhena samādhikkhandhena samannāgato hoti, asekhena paññākkhandhena samannāgato hoti, asekhena vimuttikkhandhena samannāgato hoti, asekhena vimuttiñāṇadassanakkhandhena samannāgato hoti.",
+      "sujato": "What five? It’s when they have the entire spectrum of the adept’s ethics, immersion, wisdom, freedom, and knowledge and vision of freedom."
+    },
+    {
+      "from": "an5.108:2.3",
+      "to": "an5.108:2.3",
+      "en": "\"A monk with these five qualities is worthy of gifts, worthy of being welcomed as a guest, worthy of offerings, and worthy of being greeted with joined palms. There is no better field in the world for planting good deeds.\"",
+      "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgato bhikkhu āhuneyyo hoti …pe… anuttaraṁ puññakkhettaṁ lokassā”ti.",
+      "sujato": "A mendicant with these five qualities … is the supreme field of merit for the world.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.108:2.4",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.108:2.1",
+        "problem": "The lead-in \"He has everything that belongs to these, as someone who has finished the training\" is stiff and hard to follow on a first reading, and it blurs the point that each of the five is the complete set belonging to someone who has finished training.",
+        "pali": "asekhena sīlakkhandhena samannāgato hoti … asekhena vimuttiñāṇadassanakkhandhena samannāgato hoti",
+        "before": "\"Which five? He has everything that belongs to these, as someone who has finished the training:\n\n1. Good conduct\n2. Deep focus\n3. Wisdom\n4. Freedom\n5. Knowing and seeing that he is free\n\n*(The original says \"asekha,\" someone with nothing left to train in: a fully awakened person.)*"
+      }
+    ],
+    "open_questions": [
+      "\"Khandha\" in sīlakkhandha and the rest means a mass or whole body of something. I rendered it as \"everything that belongs to these\". It could also be read simply as a category or group.",
+      "\"Asekha\" (literally \"not a trainee\") is rendered as \"someone who has finished the training\", with a note identifying this as a fully awakened person. That is the standard understanding, but this text does not spell it out.",
+      "\"Puññakkhetta\" (field of merit) is rendered as a field for planting good deeds. The idea that gifts to such a monk bring great merit to the giver is only implied by the image. Should a note say so?",
+      "The Pāli abbreviates the list of what the monk is worthy of. I filled in \"añjalikaraṇīyo\" (worthy of being greeted with joined palms) from the standard formula.",
+      "The source starts directly with the Buddha's words. \"The Buddha said to the monks\" was added to identify the speaker, as in the published talks.",
+      "\"Anuttaraṁ puññakkhettaṁ lokassa\" is literally \"the unsurpassed field of merit for the world\". The draft has \"no better field in the world for planting good deeds\". Is it acceptable to move \"the world\" from those who benefit to the place, and to use \"good deeds\" for puñña (merit)?",
+      "\"Khandha\" in sīlakkhandha and the rest means a mass, group or whole body of something. Is \"complete\" the right plain sense here, or should it be closer to \"the whole set of\"?"
+    ]
+  }
+}

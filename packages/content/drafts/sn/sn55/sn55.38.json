@@ -1,0 +1,69 @@
+{
+  "uid": "sn55.38",
+  "status": "AI draft, not reviewed",
+  "title": "Rain on a Mountain",
+  "subtitle": "Four things that carry a person along, the way rain finds its way to the ocean. Told in plain modern English.",
+  "pali_name": "Vassasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "faith",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:30:03.506Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0942,
+    "output_tokens": 2691
+  },
+  "passages": [
+    {
+      "from": "sn55.38:1.1",
+      "to": "sn55.38:1.1",
+      "en": "The Buddha said to the monks:\n\n\"Imagine heavy rain falling on a mountaintop in big drops. The water runs downhill and fills the cracks, gullies, and creeks. When those are full, they fill the small pools. The small pools fill the big pools, the big pools fill the streams, and the streams fill the great rivers. And when the great rivers are full, they fill the ocean.",
+      "pali": "“Seyyathāpi, bhikkhave, uparipabbate thullaphusitake deve vassante taṁ udakaṁ yathāninnaṁ pavattamānaṁ pabbatakandarapadarasākhā paripūreti, pabbatakandarapadarasākhā paripūrā kusobbhe paripūrenti, kusobbhā paripūrā mahāsobbhe paripūrenti, mahāsobbhā paripūrā kunnadiyo paripūrenti, kunnadiyo paripūrā mahānadiyo paripūrenti, mahānadiyo paripūrā mahāsamuddaṁ paripūrenti;",
+      "sujato": "“Mendicants, suppose the heavens rain heavily on a mountain top, and the water flows downhill to fill the hollows, crevices, and creeks. As they become full, they fill up the pools. The pools fill up the lakes, the lakes fill up the streams, and the streams fill up the rivers. And as the rivers become full, they fill up the ocean."
+    },
+    {
+      "from": "sn55.38:1.2",
+      "to": "sn55.38:1.3",
+      "en": "\"It's the same with a noble disciple, who has four things:\n\n1. Confidence in the Buddha that comes from understanding\n2. Confidence in the teaching that comes from understanding\n3. Confidence in the Saṅgha that comes from understanding\n4. The kind of good conduct that the noble ones love\n\n\"These things flow on, reach the far shore, and lead to the end of the mind's deep corruptions.\"\n\n*(The \"noble ones\" are people who have reached one of the stages of awakening, and the Saṅgha is their community. A \"noble disciple\" here is a follower with these four things. The \"far shore\" is nirvana.)*",
+      "pali": "evameva kho, bhikkhave, ariyasāvakassa yo ca buddhe aveccappasādo, yo ca dhamme aveccappasādo, yo ca saṅghe aveccappasādo, yāni ca ariyakantāni sīlāni— ime dhammā sandamānā pāraṁ gantvā āsavānaṁ khayāya saṁvattantī”ti.",
+      "sujato": "In the same way, a noble disciple has experiential confidence in the Buddha, the teaching, and the Saṅgha, and the ethics loved by the noble ones. These things flow onwards; and, after crossing to the far shore, they lead to the ending of defilements.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn55.38:1.4",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn55.38:1.1",
+        "problem": "The closing quote mark after \"ocean\" ends the Buddha's speech although he keeps talking in the next passage, and nothing tells the reader who is speaking, which the published talks supply even when the Pāli opens straight with the speech.",
+        "pali": "“Seyyathāpi, bhikkhave … mahāsamuddaṁ paripūrenti; evameva kho, bhikkhave",
+        "before": "\"Monks, imagine heavy rain falling on a mountaintop in big drops. The water runs downhill and fills the cracks, gullies, and creeks. When those are full, they fill the small pools. The small pools fill the big pools, the big pools fill the streams, and the streams fill the great rivers. And when the great rivers are full, they fill the ocean."
+      }
+    ],
+    "open_questions": [
+      "aveccappasāda (1.2): translated as 'confidence that comes from understanding', taking avecca as 'having understood'. Sujato has 'experiential confidence'. Some translators prefer 'unwavering' or 'confirmed' confidence.",
+      "pāraṁ gantvā (1.3): literally 'having gone to the far shore'. It can be read as a step before the ending of the āsavas, or as happening together with it. The translation keeps the Pāli order, and the note follows the usual explanation of the far shore as nirvana.",
+      "āsavā (1.3): there is no house word for this term. 'The mind's deep corruptions' is used here; the literal sense is 'inflows' or 'outflows', which may echo the water image.",
+      "pabbatakandarapadarasākhā (1.1): the exact landforms are uncertain. 'Cracks, gullies, and creeks' is a plain approximation of kandara, padara and sākhā.",
+      "saṅgha (1.2): the note explains it as the community of the noble ones, following the standard formula for this confidence. This text itself does not define it.",
+      "aveccappasāda (1.2): the draft takes avecca as \"having understood\", so \"confidence that comes from understanding\". Others read it as \"unshakable confidence\". The draft's reading is well supported, but it should match the other talks that use this formula.",
+      "āsava (1.3): \"the mind's deep corruptions\" is accurate enough but a little churchy. Is there a plainer house term to use across all the talks?",
+      "pāraṁ gantvā (1.3): the note says the far shore is nirvana, which is the traditional explanation. The Pāli here only says \"having gone to the far shore\", and places it before the ending of the āsavas. Should the note say this is the traditional reading?"
+    ]
+  }
+}

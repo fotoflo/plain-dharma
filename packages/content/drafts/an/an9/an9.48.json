@@ -1,0 +1,66 @@
+{
+  "uid": "an9.48",
+  "status": "AI draft, not reviewed",
+  "title": "What Is Nirvana?",
+  "subtitle": "One monk asks another what the Buddha meant by nirvana, and hears nine answers. Told in plain modern English.",
+  "pali_name": "Nibbānasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "meditation",
+    "peace",
+    "focus",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:42:33.215Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1341,
+    "output_tokens": 5016
+  },
+  "passages": [
+    {
+      "from": "an9.48:1.1",
+      "to": "an9.48:1.1",
+      "en": "Udāyī asked Ānanda, \"Friend, people talk about 'nirvana.' What did the Buddha say it is?\"\n\n1. \"Take a monk, friend, who leaves behind pleasures of the senses and everything harmful. He enters the first stage of deep stillness, with the joy and happiness that come from being apart from those things. His mind is still thinking and exploring. The Buddha called this nirvana, in a limited sense.\n2. \"Then the thinking and exploring settle down. He enters the second stage, clear and confident inside, his mind gathered into one, with the joy and happiness that come from stillness. The Buddha called this nirvana too, in a limited sense.\n3. \"Then the joy fades. He enters the third stage, balanced, mindful, and aware, and he feels happiness in his body. It's the stage the noble ones describe by saying, 'Balanced and mindful, he lives happily.' The Buddha called this nirvana too, in a limited sense.\n4. \"Then he lets go of pleasure and pain, and the gladness and sadness he had before are gone. He enters the fourth stage, with no pleasure or pain, only pure balance and mindfulness. The Buddha called this nirvana too, in a limited sense.\n5. \"Then he goes completely beyond perceptions of physical form. Perceptions of things pressing on the senses end, and he pays no attention to perceptions of difference. Aware that space is infinite, he enters the plane of infinite space. The Buddha called this nirvana too, in a limited sense.\n6. \"Then he goes completely beyond that. Aware that consciousness is infinite, he enters the plane of infinite consciousness. The Buddha called this nirvana too, in a limited sense.\n7. \"Then he goes completely beyond that. Aware that there is nothing at all, he enters the plane of nothingness. The Buddha called this nirvana too, in a limited sense.\n8. \"Then he goes completely beyond that, and enters the plane of neither perception nor non-perception. The Buddha called this nirvana too, in a limited sense.\n9. \"Then he goes completely beyond that, and enters the state where perception and feeling stop. He sees with wisdom, and everything that was still polluting his mind is ended. The Buddha called this nirvana, in the full sense.\"",
+      "pali": "“‘Nibbānaṁ, nibbānan’ti, āvuso, vuccati …pe….",
+      "sujato": "“Reverend, they speak of ‘extinguishment’. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an9.48:1.2",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an9.48:1.1",
+        "problem": "When the abbreviated Pāli is filled in from the standard formula, the draft drops distinct parts of stages three, four and five, turns the Buddha's reported words into the speaker's own claim in items 3 to 8 ('This too is nirvana'), and adds a framing line about 'one stage after another' that the Pāli does not have.",
+        "pali": "The segment has only '…pe…'; the full wording comes from the parallel talk AN 9.46 and the standard formula: 'yaṁ taṁ ariyā ācikkhanti: upekkhako satimā sukhavihārī'; 'pubbeva somanassadomanassānaṁ atthaṅgamā'; 'paṭighasaññānaṁ atthaṅgamā nānattasaññānaṁ amanasikārā'; 'vuttaṁ bhagavatā pariyāyena'.",
+        "before": "Udāyī asked Ānanda, \"Friend, people talk about 'nirvana.' What did the Buddha say it is?\"\n\n\"Take a monk who goes into deep stillness, friend, one stage after another:\n\n1. \"He leaves behind pleasures of the senses and everything harmful. He enters the first stage of stillness, with the joy and happiness that come from being apart from those things. His mind is still thinking and exploring. The Buddha called this nirvana, in a limited sense.\n2. \"The thinking and exploring settle down. He enters the second stage, clear and confident inside, his mind gathered into one, with the joy and happiness that come from stillness. The Buddha called this nirvana too, in a limited sense.\n3. \"The joy fades. He enters the third stage, balanced, mindful, and aware, and feels happiness in his body. This too is nirvana, in a limited sense.\n4. \"He lets go of pleasure and pain. He enters the fourth stage, with neither one, only pure balance and mindfulness. This too is nirvana, in a limited sense.\n5. \"He goes completely beyond perceptions of physical form. Aware that space is infinite, he enters the plane of infinite space. This too is nirvana, in a limited sense.\n6. \"He goes completely beyond that. Aware that consciousness is infinite, he enters the plane of infinite consciousness. This too is nirvana, in a limited sense.\n7. \"He goes completely beyond that. Aware that there is nothing at all, he enters the plane of nothingness. This too is nirvana, in a limited sense.\n8. \"He goes completely beyond that, and enters the plane of neither perception nor non-perception. This too is nirvana, in a limited sense.\n9. \"He goes completely beyond that, and enters the state where perception and feeling stop. He sees with wisdom, and everything that was still polluting his mind is ended. The Buddha called this nirvana, in the full sense.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is only one abbreviated line: \"'Nirvana, nirvana,' friend, it is said …pe….\" The rest of the question and the whole answer are filled in from the pattern of the neighbouring talks (AN 9.42 to 9.47), from memory, since their text was not supplied. Please check the expansion against the Pāli of those talks.",
+      "This segment names no speakers. Udāyī and Ānanda are carried over from AN 9.42, which opens this run of talks. If you prefer to stay strictly within the segment, change the opening to \"One monk asked another.\"",
+      "\"In a limited sense\" and \"in the full sense\" translate pariyāyena and nippariyāyena, which come from the parallel talks. Pariyāyena could also be rendered \"in a way\" or \"in a manner of speaking.\"",
+      "The fifth stage is condensed: the full formula also mentions perceptions of impact ending and not attending to perceptions of variety. The third and fourth are also condensed: the third omits the noble ones' description of it (\"balanced and mindful, he lives happily\"), and the fourth omits the earlier ending of gladness and sadness. Restore these if the talk should carry the full formulas.",
+      "\"Everything that was still polluting his mind\" translates āsavā, for which the house style gives no set wording.",
+      "The source segment is only the opening words and '…pe…'. The nine answers are filled in from the parallel talk AN 9.46 and the standard formulas, quoted here from memory, so please check them against the full Pāli of the neighbouring talks.",
+      "The segment names no speakers. Udāyī and Ānanda are carried over from AN 9.42, on the reading that this run of talks continues their conversation. Should the names stay in the text?",
+      "'Pariyāyena' and 'nippariyāyena' are given as 'in a limited sense' and 'in the full sense'. 'In a manner of speaking' and 'without qualification' are also possible. Which is better?",
+      "'Paṭighasaññā' in the fifth stage is taken as perceptions of things pressing on the senses (sensory impact), not as perceptions of aversion. Is that the preferred reading?"
+    ]
+  }
+}

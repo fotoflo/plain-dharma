@@ -1,0 +1,60 @@
+{
+  "uid": "sn29.5",
+  "status": "AI draft, not reviewed",
+  "title": "Why Some Moisture-Born Nāgas Keep the Holy Day",
+  "subtitle": "A monk asks the Buddha why some serpent beings keep the holy day and let go of their bodies. Told in plain modern English.",
+  "pali_name": "Tatiyauposathasutta",
+  "category": "Life and death",
+  "tags": [
+    "karma",
+    "rebirth",
+    "heaven and hell"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:36:26.415Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0892,
+    "output_tokens": 2585
+  },
+  "passages": [
+    {
+      "from": "sn29.5:1.1",
+      "to": "sn29.5:1.3",
+      "en": "The Buddha was staying at Sāvatthī. A monk sat down to one side and asked him:\n\n\"Sir, why do some of the nāgas that are born from moisture keep the holy day, and let go of their bodies?\"\n\n*(Nāgas are powerful serpent beings, sometimes called dragons. The holy day, the uposatha, comes around with the phases of the moon.)*",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho so bhikkhu bhagavantaṁ etadavoca: “ko nu kho, bhante, hetu, ko paccayo, yena m’idhekacce saṁsedajā nāgā uposathaṁ upavasanti vossaṭṭhakāyā ca bhavantī”ti?",
+      "sujato": "At Sāvatthī. Seated to one side, that mendicant said to the Buddha: “Sir, what is the cause, what is the reason why some moisture-born dragons keep the sabbath, having transformed their bodies?”"
+    },
+    {
+      "from": "sn29.5:1.4",
+      "to": "sn29.5:1.5",
+      "en": "\"Some moisture-born nāgas think, 'In the past we did both good and bad, in what we did, what we said, and what we thought. So when our bodies broke up, after death, we were reborn among the moisture-born nāgas. If we do good now with our bodies, our words, and our minds, then when our bodies break up, after death, we'll be reborn in a good place, in heaven. So let's do good now, in what we do, what we say, and what we think.'\n\n\"That's the reason, monk. That's why some moisture-born nāgas keep the holy day, and let go of their bodies.\"",
+      "pali": "(Sabbaṁ vitthāretabbaṁ.) “Ayaṁ kho, bhikkhu, hetu, ayaṁ paccayo, yena m’idhekacce saṁsedajā nāgā uposathaṁ upavasanti vossaṭṭhakāyā ca bhavantī”ti.",
+      "sujato": "(Tell all in full.)"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn29.5:1.6",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.3 and 1.5, vossaṭṭhakāyā: literally 'with bodies given up'. I translated it literally, as 'let go of their bodies'. It is usually explained as giving up concern for the body while keeping the holy day. Sujato takes it as 'having transformed their bodies'.",
+      "1.4, Sabbaṁ vitthāretabbaṁ ('all to be told in full') is an instruction to the reciter. I filled in the Buddha's answer from the parallel talk on egg-born nāgas (SN 29.3), working from memory because its text wasn't supplied. Please check it against the Pāli of SN 29.3.",
+      "1.3, nāgā: I kept the Pāli word and explained it in a note, where Sujato has 'dragons'. The choice should match the other talks in this chapter.",
+      "vossaṭṭhakāyā (1.3, 1.5): the draft takes it literally as 'let go of their bodies', meaning they give up concern for the body while keeping the holy day. Sujato reads it as 'having transformed their bodies'. The literal reading looks better supported, but a Pāli reader should confirm it, and check that readers won't take the English to mean that the nāgas die.",
+      "Sabbaṁ vitthāretabbaṁ (1.4) only says to give everything in full. The draft fills in the nāgas' reasoning from the parallel talk on egg-born nāgas (SN 29.3), which was not among the segments supplied. From memory the wording matches (dvayakārino, sucaritaṁ, sugatiṁ saggaṁ lokaṁ), but it should be checked against that text."
+    ]
+  }
+}

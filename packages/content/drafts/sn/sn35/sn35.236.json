@@ -1,0 +1,98 @@
+{
+  "uid": "sn35.236",
+  "status": "AI draft, not reviewed",
+  "title": "Hands and Feet",
+  "subtitle": "The Buddha uses hands, feet, joints, and a belly to show where pleasure and pain come from. Told in plain modern English.",
+  "pali_name": "Paṭhamahatthapādopamasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "cause and effect",
+    "body",
+    "pain"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:46:40.903Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1049,
+    "output_tokens": 2695
+  },
+  "passages": [
+    {
+      "from": "sn35.236:1.1",
+      "to": "sn35.236:1.4",
+      "en": "\"Monks, when there are hands, there's picking up and putting down. When there are feet, there's going forward and going back. When there are joints, there's bending and stretching. When there's a belly, there's hunger and thirst.",
+      "pali": "“Hatthesu, bhikkhave, sati ādānanikkhepanaṁ paññāyati; pādesu sati abhikkamapaṭikkamo paññāyati; pabbesu sati samiñjanapasāraṇaṁ paññāyati; kucchismiṁ sati jighacchā pipāsā paññāyati.",
+      "sujato": "“Mendicants, when there are hands, picking up and putting down are found. When there are feet, coming and going are found. When there are joints, contracting and extending are found. When there’s a belly, hunger and thirst are found."
+    },
+    {
+      "from": "sn35.236:1.5",
+      "to": "sn35.236:1.7",
+      "en": "\"In the same way, when there's an eye, pleasure and pain arise inside you because of contact through the eye. When there's an ear, they arise because of contact through the ear. When there's a nose, they arise because of contact through the nose. When there's a tongue, they arise because of contact through the tongue. When there's a body, they arise because of contact through the body. And when there's a mind, pleasure and pain arise inside you because of contact through the mind.",
+      "pali": "Evameva kho, bhikkhave, cakkhusmiṁ sati cakkhusamphassapaccayā uppajjati ajjhattaṁ sukhaṁ dukkhaṁ …pe… jivhāya sati jivhāsamphassapaccayā uppajjati ajjhattaṁ sukhaṁ dukkhaṁ …pe… manasmiṁ sati manosamphassapaccayā uppajjati ajjhattaṁ sukhaṁ dukkhaṁ …pe….",
+      "sujato": "In the same way, when there’s an eye, pleasure and pain arise internally conditioned by eye contact. When there’s an ear … nose … tongue … body … mind, pleasure and pain arise internally conditioned by mind contact."
+    },
+    {
+      "from": "sn35.236:2.1",
+      "to": "sn35.236:2.4",
+      "en": "\"When there are no hands, there's no picking up and putting down. When there are no feet, there's no going forward and going back. When there are no joints, there's no bending and stretching. When there's no belly, there's no hunger and thirst.",
+      "pali": "Hatthesu, bhikkhave, asati ādānanikkhepanaṁ na paññāyati; pādesu asati abhikkamapaṭikkamo na paññāyati; pabbesu asati samiñjanapasāraṇaṁ na paññāyati; kucchismiṁ asati jighacchā pipāsā na paññāyati.",
+      "sujato": "When there are no hands, picking up and putting down aren’t found. When there are no feet, coming and going aren’t found. When there are no joints, contracting and extending aren’t found. When there’s no belly, hunger and thirst aren’t found."
+    },
+    {
+      "from": "sn35.236:2.5",
+      "to": "sn35.236:2.7",
+      "en": "\"In the same way, when there's no eye, pleasure and pain don't arise inside you from contact through the eye. When there's no ear, they don't arise from contact through the ear. When there's no nose, they don't arise from contact through the nose. When there's no tongue, they don't arise from contact through the tongue. When there's no body, they don't arise from contact through the body. And when there's no mind, pleasure and pain don't arise inside you from contact through the mind.\"",
+      "pali": "Evameva kho, bhikkhave, cakkhusmiṁ asati cakkhusamphassapaccayā nuppajjati ajjhattaṁ sukhaṁ dukkhaṁ …pe… jivhāya asati jivhāsamphassapaccayā nuppajjati …pe… manasmiṁ asati manosamphassapaccayā nuppajjati ajjhattaṁ sukhaṁ dukkhan”ti.",
+      "sujato": "In the same way, when there’s no eye, pleasure and pain don’t arise internally conditioned by eye contact. When there’s no ear … nose … tongue … body … mind, pleasure and pain don’t arise internally conditioned by mind contact.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn35.236:2.8",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn35.236:1.1",
+        "problem": "\"Coming and going\" is Sujato's phrase and reverses the Pāli pair, which is going forward and then going back.",
+        "pali": "abhikkamapaṭikkamo",
+        "before": "\"Monks, when there are hands, there's picking up and putting down. When there are feet, there's coming and going. When there are joints, there's bending and stretching. When there's a belly, there's hunger and thirst."
+      },
+      {
+        "from": "sn35.236:1.5",
+        "problem": "\"The eye meeting what it sees\" is an added explanation, and \"eye contact\" in everyday English means looking someone in the eye.",
+        "pali": "cakkhusamphassapaccayā uppajjati ajjhattaṁ sukhaṁ dukkhaṁ",
+        "before": "\"In the same way, when there's an eye, pleasure and pain arise inside you because of eye contact, the eye meeting what it sees. When there's an ear, they arise because of ear contact. When there's a nose, they arise because of nose contact. When there's a tongue, they arise because of tongue contact. When there's a body, they arise because of body contact. And when there's a mind, pleasure and pain arise inside you because of mind contact."
+      },
+      {
+        "from": "sn35.236:2.1",
+        "problem": "\"Coming and going\" is Sujato's phrase and reverses the Pāli pair, which is going forward and then going back.",
+        "pali": "abhikkamapaṭikkamo na paññāyati",
+        "before": "\"When there are no hands, there's no picking up and putting down. When there are no feet, there's no coming and going. When there are no joints, there's no bending and stretching. When there's no belly, there's no hunger and thirst."
+      },
+      {
+        "from": "sn35.236:2.5",
+        "problem": "\"No pleasure and pain arise inside you because of eye contact\" is stiff and can be misread as saying that contact stops them from arising, when the Pāli says they don't arise from that contact.",
+        "pali": "cakkhusmiṁ asati cakkhusamphassapaccayā nuppajjati ajjhattaṁ sukhaṁ dukkhaṁ",
+        "before": "\"In the same way, when there's no eye, no pleasure and pain arise inside you because of eye contact. When there's no ear, none arise because of ear contact. When there's no nose, none arise because of nose contact. When there's no tongue, none arise because of tongue contact. When there's no body, none arise because of body contact. And when there's no mind, no pleasure and pain arise inside you because of mind contact.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli has only \"eye contact\" (cakkhusamphassa). The short gloss \"the eye meeting what it sees\" was added at first mention so readers don't take it to mean looking someone in the eye. Strictly, contact is the meeting of eye, sight, and eye awareness. Should the gloss stay, or move to an italic note?",
+      "The Pāli abbreviates with …pe… and names only eye, tongue, and mind. Ear, nose, and body have been filled in from the standard list of six senses.",
+      "\"Paññāyati\" means \"is found\" or \"is evident\". It is translated here simply as \"there's\".",
+      "This is the first of two talks with the same simile, so the title may need something to tell it apart from the second (SN 35.237)."
+    ]
+  }
+}

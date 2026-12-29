@@ -1,0 +1,83 @@
+{
+  "uid": "sn33.3",
+  "status": "AI draft, not reviewed",
+  "title": "Not Knowing Perceptions",
+  "subtitle": "A wanderer named Vacchagotta asks the Buddha why people hold so many views about the world, the soul, and life after death. Told in plain modern English.",
+  "pali_name": "Saññāaññāṇasutta",
+  "category": "Questions and debates",
+  "tags": [
+    "belief",
+    "cause and effect",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:40:48.200Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0928,
+    "output_tokens": 2413
+  },
+  "passages": [
+    {
+      "from": "sn33.3:1.1",
+      "to": "sn33.3:1.2",
+      "en": "This took place at Sāvatthī. Vacchagotta, a wandering holy man from another tradition, sat down to one side and asked the Buddha:",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho vacchagotto paribbājako bhagavantaṁ etadavoca:",
+      "sujato": "At Sāvatthī. Then the wanderer Vacchagotta said to the Buddha:"
+    },
+    {
+      "from": "sn33.3:1.3",
+      "to": "sn33.3:1.5",
+      "en": "\"Master Gotama, there are all these different views in the world. What causes them? Why do they come up? People say:\n\n1. \"'The world is eternal.'\n2. \"'The world is not eternal.'\n3. \"'The world is finite.'\n4. \"'The world is infinite.'\n5. \"'The soul and the body are the same thing.'\n6. \"'The soul is one thing and the body is another.'\n7. \"'A Buddha exists after death.'\n8. \"'A Buddha doesn't exist after death.'\n9. \"'A Buddha both exists and doesn't exist after death.'\n10. \"'A Buddha neither exists nor doesn't exist after death.'\"\n\n*(For \"a Buddha,\" the original says \"the Tathāgata,\" the Buddha's name for himself and for every Buddha.)*",
+      "pali": "“ko nu kho, bho gotama, hetu, ko paccayo, yānimāni anekavihitāni diṭṭhigatāni loke uppajjanti— sassato lokoti vā, asassato lokoti vā …pe… neva hoti na na hoti tathāgato paraṁ maraṇāti vā”ti?",
+      "sujato": "“What is the cause, worthy Gotama, what is the reason why these various misconceptions arise in the world? …”"
+    },
+    {
+      "from": "sn33.3:1.6",
+      "to": "sn33.3:1.9",
+      "en": "\"It's because people don't know perceptions, Vaccha. They don't know where perceptions come from, they don't know how perceptions end, and they don't know the way that leads to their ending. That's how all these different views come up in the world, from 'The world is eternal' and 'The world is not eternal' all the way to 'A Buddha neither exists nor doesn't exist after death.'",
+      "pali": "“Saññāya kho, vaccha, aññāṇā, saññāsamudaye aññāṇā, saññānirodhe aññāṇā, saññānirodhagāminiyā paṭipadāya aññāṇā; evamimāni anekavihitāni diṭṭhigatāni loke uppajjanti— sassato lokoti vā, asassato lokoti vā …pe… neva hoti na na hoti tathāgato paraṁ maraṇāti vāti.",
+      "sujato": "“Vaccha, it is because of not knowing perception, its origin, its cessation, and the practice that leads to its cessation …”"
+    },
+    {
+      "from": "sn33.3:1.10",
+      "to": "sn33.3:1.10",
+      "en": "\"That's the cause, Vaccha. That's why all these different views come up in the world.\"",
+      "pali": "Ayaṁ kho, vaccha, hetu, ayaṁ paccayo, yānimāni anekavihitāni diṭṭhigatāni loke uppajjanti—",
+      "sujato": ""
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn33.3:1.11",
+      "pali": "sassato lokoti vā, asassato lokoti vā …pe…"
+    },
+    {
+      "id": "sn33.3:1.12",
+      "pali": "neva hoti na na hoti tathāgato paraṁ maraṇāti vā”ti."
+    },
+    {
+      "id": "sn33.3:1.13",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli abbreviates the list of views with …pe… after the first two. I filled in the standard ten in full the first time (world eternal or not, finite or infinite, soul and body the same or different, and the four about a Tathāgata after death), then shortened the list in the Buddha's answer. Please check this against the full list in SN 33.1.",
+      "The last segment supplied (1.10) ends with a dash, just before the list of views would be repeated. The source may have further segments that were not included. I closed the sentence there without repeating the list.",
+      "\"Tathāgata\" in the four views about death is translated as \"a Buddha,\" following the published talks. Some readers take it here more broadly, as any fully awakened person, or, following the commentaries on such passages, as a living being.",
+      "\"Saññā\" is singular in the Pāli. I used the plural \"perceptions\" to match the house word for this khandha.",
+      "\"Diṭṭhigata\" is translated neutrally as \"views.\" Sujato's \"misconceptions\" makes the negative sense explicit, which the word often carries.",
+      "In the four views about what happens after death (hoti tathāgato paraṁ maraṇā and so on), the draft takes tathāgata as \"a Buddha\". Some readers, following the commentaries, take it in this stock list as a living being or a self in general. Should the note mention this?"
+    ]
+  }
+}

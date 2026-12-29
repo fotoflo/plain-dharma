@@ -1,0 +1,88 @@
+{
+  "uid": "an4.15",
+  "status": "AI draft, not reviewed",
+  "title": "Four Who Are Called the Greatest",
+  "subtitle": "The Buddha names the greatest in size, in pleasure, and in power, and the greatest of all. Told in plain modern English.",
+  "pali_name": "Paññattisutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "gods",
+    "kings"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:54:32.942Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0939,
+    "output_tokens": 2232
+  },
+  "passages": [
+    {
+      "from": "an4.15:1.1",
+      "to": "an4.15:1.2",
+      "en": "\"Monks, there are four who are called the greatest. Which four?",
+      "pali": "“Catasso imā, bhikkhave, aggapaññattiyo. Katamā catasso?",
+      "sujato": "“Mendicants, these four are regarded as foremost. What four?"
+    },
+    {
+      "from": "an4.15:1.3",
+      "to": "an4.15:1.9",
+      "en": "1. \"Of all who have a body, the greatest in size is Rāhu, lord of the asuras.\n2. \"Of all who enjoy pleasures, the greatest is King Mandhātā.\n3. \"Of all who rule over others, the greatest is Māra, the Evil One.\n4. \"In this world with its gods, its Māras, and its Brahmās, among all its people, with their holy men and brahmins, their gods and humans, the Buddha is called the greatest: the Tathāgata, the perfected one, the fully awakened one.",
+      "pali": "Etadaggaṁ, bhikkhave, attabhāvīnaṁ yadidaṁ— rāhu asurindo. Etadaggaṁ, bhikkhave, kāmabhogīnaṁ yadidaṁ— rājā mandhātā. Etadaggaṁ, bhikkhave, ādhipateyyānaṁ yadidaṁ— māro pāpimā. Sadevake, bhikkhave, loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya tathāgato aggamakkhāyati arahaṁ sammāsambuddho.",
+      "sujato": "The foremost in size of incarnation is Rāhu, lord of titans. The foremost pleasure seeker is King Mandhātā. The foremost in sovereignty is Māra the Wicked. In this world—with its gods, Māras, and divinities, this population with its ascetics and brahmins, gods and humans—a Realized One, the perfected one, the fully awakened Buddha is said to be the best."
+    },
+    {
+      "from": "an4.15:1.10",
+      "to": "an4.15:1.10",
+      "en": "\"Those are the four who are called the greatest.\n\n*(The asuras are powerful beings who fight with the gods. Māra is the tempter in these talks, the one who tries to keep people from waking up. \"The Tathāgata\" is the Buddha's name for himself and for every Buddha.)*",
+      "pali": "Imā kho, bhikkhave, catasso aggapaññattiyoti.",
+      "sujato": "These are the four regarded as foremost."
+    },
+    {
+      "from": "an4.15:2.1",
+      "to": "an4.15:2.4",
+      "en": "> \"Rāhu is the greatest in size,  \n> Mandhātā in enjoying pleasures,  \n> and Māra in ruling over others,  \n> blazing with power and fame.",
+      "pali": "Rāhuggaṁ attabhāvīnaṁ, mandhātā kāmabhoginaṁ; Māro ādhipateyyānaṁ, iddhiyā yasasā jalaṁ.",
+      "sujato": "Rāhu is foremost in size of incarnation, Mandhātā in enjoying sensual pleasures, Māra in sovereignty, shining with power and glory."
+    },
+    {
+      "from": "an4.15:3.1",
+      "to": "an4.15:3.4",
+      "en": "> \"Upward, across, and downward,  \n> as far as the world goes,  \n> of everyone in it, gods included,  \n> the Buddha is called the greatest.\"",
+      "pali": "Uddhaṁ tiriyaṁ apācīnaṁ, yāvatājagatogati; Sadevakassa lokassa, buddho aggo pavuccatī”ti.",
+      "sujato": "Above, below, all round, as far as the planet extends; in all the world with its gods, the Buddha is declared foremost.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.15:3.5",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.15:3.1",
+        "problem": "The third line repeats Sujato's \"in all the world with its gods\" word for word, and the first line nearly repeats his \"Above, below, all round\" while losing the Pāli order of up, across, down.",
+        "pali": "Uddhaṁ tiriyaṁ apācīnaṁ ... Sadevakassa lokassa",
+        "before": "> \"Above, below, and all around,  \n> as far as the world goes,  \n> in all the world with its gods,  \n> the Buddha is called the greatest.\""
+      }
+    ],
+    "open_questions": [
+      "1.3: attabhāvīnaṁ literally means 'of those who have a body or individual existence'. The Pāli does not state size. 'In size' follows the traditional understanding of Rāhu as having the largest body, as Sujato also does.",
+      "2.4: iddhiyā yasasā jalaṁ ('blazing with power and fame') is singular, so it is read with Māra, the nearest name. It could be taken more loosely with the others in the verse.",
+      "3.2: jagatogati is read as 'the extent of the world'. It could also be understood as the range of places where living beings go or are reborn.",
+      "1.4: asurinda is given as 'lord of the asuras', keeping the Pāli word and explaining it in the note. Sujato has 'titans'. The house style has no set word for asura.",
+      "an4.15:2.4: does \"iddhiyā yasasā jalaṁ\" (singular) describe only Māra, as the draft reads it, or Rāhu, Mandhātā and Māra each in turn?",
+      "an4.15:3.2: \"yāvatā jagato gati\" is taken as the extent of the world. Could \"gati\" here mean the realms or destinations of living beings instead?"
+    ]
+  }
+}

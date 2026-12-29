@@ -1,0 +1,61 @@
+{
+  "uid": "sn46.44",
+  "status": "AI draft, not reviewed",
+  "title": "What Makes Someone a Fool",
+  "subtitle": "A monk asks the Buddha what people mean by \"a stupid fool.\" Told in plain modern English.",
+  "pali_name": "Duppaññasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "wisdom",
+    "mindfulness",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:36:48.861Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0781,
+    "output_tokens": 1881
+  },
+  "passages": [
+    {
+      "from": "sn46.44:1.1",
+      "to": "sn46.44:1.3",
+      "en": "A monk went to see the Buddha, sat down respectfully to one side, and asked:\n\n\"Sir, people say 'a stupid fool, a stupid fool.' What makes someone a stupid fool?\"",
+      "pali": "Atha kho aññataro bhikkhu yena bhagavā tenupasaṅkami …pe… ekamantaṁ nisinno kho so bhikkhu bhagavantaṁ etadavoca: “‘duppañño eḷamūgo, duppañño eḷamūgo’ti, bhante, vuccati. Kittāvatā nu kho, bhante, ‘duppañño eḷamūgo’ti vuccatī”ti?",
+      "sujato": "Then a mendicant went up to the Buddha … and asked him, “Sir, they speak of ‘a witless idiot’. How is a witless idiot defined?”"
+    },
+    {
+      "from": "sn46.44:1.4",
+      "to": "sn46.44:1.7",
+      "en": "\"Someone is called a stupid fool, monk, because they haven't developed the seven factors of awakening or practiced them again and again. Which seven?\n\n1. Mindfulness\n2. Looking closely into the teaching\n3. Energy\n4. Joy\n5. Calm\n6. Deep focus\n7. Balance\n\n\"Someone is called a stupid fool because they haven't developed these seven factors of awakening or practiced them again and again.\"",
+      "pali": "“Sattannaṁ kho, bhikkhu, bojjhaṅgānaṁ abhāvitattā abahulīkatattā ‘duppañño eḷamūgo’ti vuccati. Katamesaṁ sattannaṁ? Satisambojjhaṅgassa …pe… upekkhāsambojjhaṅgassa— imesaṁ kho, bhikkhu, sattannaṁ bojjhaṅgānaṁ abhāvitattā abahulīkatattā ‘duppañño eḷamūgo’ti vuccatī”ti.",
+      "sujato": "“Mendicant, they’re called a witless idiot because they haven’t developed and cultivated the seven awakening factors. What seven? The awakening factors of mindfulness, investigation of principles, energy, rapture, tranquility, immersion, and equanimity. They’re called a witless idiot because they haven’t developed and cultivated these seven awakening factors.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn46.44:1.8",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "eḷamūga (1.2): the literal sense is disputed. It is often explained as 'deaf and dumb' or 'drooling and mute', and used as an insult for someone dull. I took duppañño eḷamūgo as one insult, 'a stupid fool', and left out any reference to disability.",
+      "dhammavicaya (1.6, abbreviated in the Pāli): dhamma here can mean the teaching or mental qualities and things in general. I chose 'looking closely into the teaching', which fits SN 46.3, where a monk investigates the teaching he has heard. Sujato has 'investigation of principles'.",
+      "The Pāli abbreviates the list in 1.6 to the first and last factors. The middle five are filled in from the standard list.",
+      "The Pāli abbreviates the monk's arrival in 1.1 (…pe…). The standard full wording probably includes bowing, but only his approach and sitting to one side are given here, so the bow is left out.",
+      "\"Eḷamūgo\" (1.2) is an insult whose literal sense is disputed: perhaps \"drooling and mute\" or \"deaf and dumb\". The draft's \"stupid fool\" gives the force of \"duppañño eḷamūgo\" but not the literal image, and it hides that \"duppañño\" means \"lacking wisdom\". Is that acceptable?",
+      "\"Dhammavicaya\", the second factor (abbreviated by …pe… in 1.6), can mean looking into the teaching or looking into the things you experience. The draft chooses \"the teaching\". Should this match the wording used for the seven factors in the other talks?"
+    ]
+  }
+}

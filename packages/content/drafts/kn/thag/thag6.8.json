@@ -1,0 +1,107 @@
+{
+  "uid": "thag6.8",
+  "status": "AI draft, not reviewed",
+  "title": "Migajāla's Poem About the Path",
+  "subtitle": "A monk named Migajāla praises the eightfold path and what it does. Told in plain modern English.",
+  "pali_name": "Migajālattheragāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "freedom",
+    "craving",
+    "karma",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:18:47.913Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.148,
+    "output_tokens": 4696
+  },
+  "passages": [
+    {
+      "from": "thag6.8:1.1",
+      "to": "thag6.8:1.4",
+      "en": "> It was taught well by the one who sees,  \n> the Buddha, Kinsman of the Sun.  \n> It goes beyond everything that ties us down.  \n> It destroys the whole round of rebirth.",
+      "pali": "“Sudesito cakkhumatā, buddhenādiccabandhunā; Sabbasaṁyojanātīto, sabbavaṭṭavināsano.",
+      "sujato": "It was well-taught by the Clear-eyed One, the Buddha, Kinsman of the Sun, who has transcended all fetters, and destroyed all rolling-on."
+    },
+    {
+      "from": "thag6.8:2.1",
+      "to": "thag6.8:2.4",
+      "en": "> It leads us out and takes us across.  \n> It dries up the root of craving.  \n> It cuts the poisonous root, the slaughterhouse,  \n> and brings us to nirvana.",
+      "pali": "Niyyāniko uttaraṇo, taṇhāmūlavisosano; Visamūlaṁ āghātanaṁ, chetvā pāpeti nibbutiṁ.",
+      "sujato": "Emancipating, it leads across, drying up the root of craving, and, having cut off the poisonous root, <j>the slaughterhouse, it leads to quenching."
+    },
+    {
+      "from": "thag6.8:3.1",
+      "to": "thag6.8:3.4",
+      "en": "> By breaking the root of not knowing,  \n> it smashes the machine of karma.  \n> Where awareness of any kind gets taken up,  \n> it brings down the thunderbolt of knowledge.",
+      "pali": "Aññāṇamūlabhedāya, kammayantavighāṭano; Viññāṇānaṁ pariggahe, ñāṇavajiranipātano.",
+      "sujato": "By breaking the root of unknowing, it smashes the mechanism of deeds, and drops the thunderbolt of knowledge on the taking up of consciousnesses."
+    },
+    {
+      "from": "thag6.8:4.1",
+      "to": "thag6.8:4.4",
+      "en": "> It makes our feelings known to us.  \n> It frees us from clinging.  \n> With knowledge, it sees existence  \n> as like a pit of burning coals.",
+      "pali": "Vedanānaṁ viññāpano, upādānappamocano; Bhavaṁ aṅgārakāsuṁva, ñāṇena anupassano.",
+      "sujato": "It informs us of our feelings, releasing us from grasping, contemplating with understanding all states of existence as a pit of burning coals."
+    },
+    {
+      "from": "thag6.8:5.1",
+      "to": "thag6.8:5.4",
+      "en": "> Its taste is great, and it is very deep.  \n> It holds back aging and death.  \n> It is the noble eightfold path,  \n> the calming of suffering, safe and blissful.\n\n*(The eight parts of the path are seeing clearly, living with intention, speaking honestly, acting decently, earning a living that does no harm, making steady effort, staying mindful, and focusing deeply.)*",
+      "pali": "Mahāraso sugambhīro, jarāmaccunivāraṇo; Ariyo aṭṭhaṅgiko maggo, dukkhūpasamano sivo.",
+      "sujato": "It’s very sweet and very deep, holding birth and death at bay; it is the noble eightfold path— the stilling of suffering, bliss."
+    },
+    {
+      "from": "thag6.8:6.1",
+      "to": "thag6.8:6.6",
+      "en": "> It knows an action as an action,  \n> and a result as a result.  \n> It sees things that arise from causes  \n> in the light of how they really are.  \n> It goes to the great safety. It is peaceful,  \n> and it is good at its end.",
+      "pali": "Kammaṁ kammanti ñatvāna, vipākañca vipākato; Paṭiccuppannadhammānaṁ, yathāvālokadassano; Mahākhemaṅgamo santo, pariyosānabhaddako”ti.",
+      "sujato": "Knowing deed as deed and result as result; seeing dependently originated phenomena as if they were in a clear light; leading to the great sanctuary and peace, it’s excellent at the end."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag6.8:6.7",
+      "pali": "… Migajālo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag6.8:4.1",
+        "problem": "The simile was lost, since the Pāli says existence is seen as like a pit of coals, and \"for what they are\" was added to the line about feelings.",
+        "pali": "Vedanānaṁ viññāpano; Bhavaṁ aṅgārakāsuṁva, ñāṇena anupassano",
+        "before": "> It shows us our feelings for what they are.  \n> It frees us from clinging.  \n> With knowledge, it looks at existence  \n> and sees a pit of burning coals."
+      },
+      {
+        "from": "thag6.8:6.1",
+        "problem": "\"Good in the end\" reads as the idiom \"it all turns out fine\", but the Pāli says the path is good at its end point.",
+        "pali": "pariyosānabhaddako",
+        "before": "> It knows an action as an action,  \n> and a result as a result.  \n> It sees things that arise from causes  \n> in the light of how they really are.  \n> It goes to the great safety. It is peaceful,  \n> and it is good in the end."
+      }
+    ],
+    "open_questions": [
+      "1.3-1.4: Sujato applies 'transcended all fetters' and 'destroyed all rolling-on' to the Buddha. In the Pāli these words are nominative, matching 'sudesito' (well taught) and the later 'maggo' (path), while the words for the Buddha are instrumental. I applied them to the path.",
+      "2.3: 'Visamūlaṁ āghātanaṁ' is terse. I took 'slaughterhouse' as a second description of the poisonous root, as Sujato seems to. It could also be read as 'place of execution' or as something that wounds.",
+      "2.4: 'Nibbuti' literally means quenching or coolness. I used 'nirvana', the house word for the closely related nibbāna.",
+      "3.3-3.4: 'Viññāṇānaṁ pariggahe' could mean taking up or grasping kinds of consciousness, or fully comprehending them. I followed the first reading, as Sujato does, with the thunderbolt falling on that taking up.",
+      "5.2: The Pāli has 'jarāmaccu', aging and death. Sujato's English has 'birth and death'. I followed the Pāli.",
+      "6.1-6.4: 'Ñatvāna' (having known) has no stated subject. I kept the path as the subject, matching the nominative 'dassano', though the sense may be that a person on the path knows and sees these things.",
+      "2.3 visamūlaṁ āghātanaṁ: is \"slaughterhouse\" (place of execution) in apposition to \"poisonous root\", as the draft and Sujato take it, or should āghātana be understood another way? The image is abrupt in English, but the draft keeps it.",
+      "3.3 viññāṇānaṁ pariggahe: does this mean awareness being taken up at rebirth, driven by karma, or the grasping of kinds of awareness more generally? The draft's \"Where awareness of any kind gets taken up\" leaves it open and may puzzle a new reader.",
+      "5.4 sivo: the draft uses two words, \"safe and blissful\", for one Pāli word. Would \"safe\" alone be better?"
+    ]
+  }
+}

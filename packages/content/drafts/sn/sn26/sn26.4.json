@@ -1,0 +1,79 @@
+{
+  "uid": "sn26.4",
+  "status": "AI draft, not reviewed",
+  "title": "When Contact Arises, Suffering Arises",
+  "subtitle": "A very short talk on the six kinds of contact, and how suffering begins and ends with them. Told in plain modern English.",
+  "pali_name": "Samphassasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "cause and effect"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:32:09.808Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0962,
+    "output_tokens": 2878
+  },
+  "passages": [
+    {
+      "from": "sn26.4:1.1",
+      "to": "sn26.4:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthinidānaṁ.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn26.4:1.2",
+      "to": "sn26.4:1.5",
+      "en": "\"Monks, when contact through the eye arises, continues, is born, and appears, that is suffering arising, sickness continuing, and old age and death appearing.\n\n\"It's the same with contact through the ear, the nose, the tongue, and the body. And when contact through the mind arises, continues, is born, and appears, that too is suffering arising, sickness continuing, and old age and death appearing.\"\n\n*(\"Contact\" is the meeting of three things: a sense, what it senses, and the awareness of it. The mind counts as the sixth sense.)*",
+      "pali": "“Yo kho, bhikkhave, cakkhusamphassassa uppādo ṭhiti …pe… jarāmaraṇassa pātubhāvo …pe… yo manosamphassassa uppādo ṭhiti …pe… jarāmaraṇassa pātubhāvo.",
+      "sujato": "“Mendicants, the arising of eye contact … mind contact … is the manifestation of old age and death."
+    },
+    {
+      "from": "sn26.4:1.6",
+      "to": "sn26.4:1.9",
+      "en": "\"But when contact through the eye ends, settles down, and disappears, that is suffering ending, sickness settling down, and old age and death disappearing.\n\n\"It's the same with contact through the ear, the nose, the tongue, and the body. And when contact through the mind ends, settles down, and disappears, that too is suffering ending, sickness settling down, and old age and death disappearing.\"",
+      "pali": "Yo ca kho, bhikkhave, cakkhusamphassassa nirodho …pe… jarāmaraṇassa atthaṅgamo …pe… yo manosamphassassa nirodho …pe… jarāmaraṇassa atthaṅgamo”ti.",
+      "sujato": "The cessation of eye contact … mind contact … is the disappearance of old age and death.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn26.4:1.10",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn26.4:1.2",
+        "problem": "The Buddha's quotation is left open when the editor's note interrupts it, so the note reads as part of his speech; the published talks close the quote before a note.",
+        "pali": "jarāmaraṇassa pātubhāvo (his words in this part end here; the note is not in the Pāli)",
+        "before": "\"Monks, when contact through the eye arises, continues, is born, and appears, that is suffering arising, sickness continuing, and old age and death appearing.\n\n\"It's the same with contact through the ear, the nose, the tongue, and the body. And when contact through the mind arises, continues, is born, and appears, that too is suffering arising, sickness continuing, and old age and death appearing.\n\n*(\"Contact\" is the meeting of three things: a sense, what it senses, and the awareness of it. The mind counts as the sixth sense.)*"
+      },
+      {
+        "from": "sn26.4:1.6",
+        "problem": "\"Ceases\" and \"sickness settling\" are stiff, scholarly English; the published talks say \"ends\" for nirodha.",
+        "pali": "cakkhusamphassassa nirodho …pe… jarāmaraṇassa atthaṅgamo",
+        "before": "\"But when contact through the eye ceases, settles, and disappears, that is suffering ceasing, sickness settling, and old age and death disappearing.\n\n\"It's the same with contact through the ear, the nose, the tongue, and the body. And when contact through the mind ceases, settles, and disappears, that too is suffering ceasing, sickness settling, and old age and death disappearing.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli abbreviates heavily here (…pe…). The missing words, including 'is born, and appears', 'suffering arising, sickness continuing' and their opposites, are filled in from the full formula in the first talk of this chapter (SN 26.1). The four middle senses are filled in from the standard list of six. Please check these against SN 26.1.",
+      "'Roga' is plural in the full formula (rogānaṁ, 'diseases'). It is translated here as 'sickness', which reads more naturally in English.",
+      "'Cakkhusamphassa' is translated as 'contact through the eye' because 'eye contact' has a different everyday meaning in English.",
+      "The Pāli here abbreviates with …pe…. The draft fills the gaps from the full formula in SN 26.1 (uppādo ṭhiti abhinibbatti pātubhāvo, dukkhasseso uppādo, rogānaṁ ṭhiti; and nirodho vūpasamo atthaṅgamo, dukkhasseso nirodho, rogānaṁ vūpasamo). Please confirm the wording against that talk.",
+      "In that formula, abhinibbatti can mean 'production' or 'coming into being' as well as 'rebirth'. Is 'is born' the best plain wording when the subject is contact?"
+    ]
+  }
+}

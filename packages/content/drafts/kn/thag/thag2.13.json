@@ -1,0 +1,58 @@
+{
+  "uid": "thag2.13",
+  "status": "AI draft, not reviewed",
+  "title": "Like Water in a Little Stream",
+  "subtitle": "A short poem by the monk Heraññakāni, on how fast life runs out and what a fool doesn't see. Told in plain modern English.",
+  "pali_name": "Heraññakānittheragāthā",
+  "category": "Life and death",
+  "tags": [
+    "death",
+    "impermanence",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:13:55.159Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0592,
+    "output_tokens": 1206
+  },
+  "passages": [
+    {
+      "from": "thag2.13:1.1",
+      "to": "thag2.13:1.4",
+      "en": "> Days and nights go by,  \n> and life comes to a stop.  \n> The time that mortals have dries up  \n> like the water in little streams.",
+      "pali": "“Accayanti ahorattā, jīvitaṁ uparujjhati; Āyu khīyati maccānaṁ, kunnadīnaṁva odakaṁ.",
+      "sujato": "The days and nights rush by, and then life is cut short. The life of mortals wastes away, like the water in tiny streams."
+    },
+    {
+      "from": "thag2.13:2.1",
+      "to": "thag2.13:2.4",
+      "en": "> Still, a fool does bad things  \n> and doesn't understand:  \n> it will be bitter for him later,  \n> because what comes of it is bad.",
+      "pali": "Atha pāpāni kammāni, karaṁ bālo na bujjhati; Pacchāssa kaṭukaṁ hoti, vipāko hissa pāpako”ti.",
+      "sujato": "But while doing bad deeds the fool doesn’t realize— it’ll be bitter later on; for the result will be bad for them."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.13:2.5",
+      "pali": "… Heraññakānitthero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli \"na bujjhati\" (doesn't understand) has no stated object. I follow Sujato in taking it to be the bitter result described in the next two lines. It could also mean that the fool doesn't realize he is doing wrong, with the last two lines as a separate statement.",
+      "The verses don't name their speaker. The subtitle credits Heraññakāni on the basis of the Pāli title.",
+      "In 2.2–2.3, is the bitter result what the fool fails to understand (as the draft's colon suggests), or does \"na bujjhati\" stand alone, meaning he doesn't realize what he is doing is bad, with \"pacchāssa kaṭukaṁ hoti\" as a separate statement? The Pāli allows both."
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "uid": "sn24.40",
+  "status": "AI draft, not reviewed",
+  "title": "The Belief in a Self Neither With Form Nor Without It",
+  "subtitle": "The Buddha asks the monks where one belief about life after death comes from. Told in plain modern English.",
+  "pali_name": "Nevarūpīnārūpīattāsutta",
+  "category": "Questions and debates",
+  "tags": [
+    "belief",
+    "not-self",
+    "impermanence",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:28:05.971Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0944,
+    "output_tokens": 3116
+  },
+  "passages": [
+    {
+      "from": "sn24.40:1.1",
+      "to": "sn24.40:1.1",
+      "en": "The Buddha asked the monks:\n\n\"What has to be there for someone to believe this: 'The self neither has form nor is without form, and it is well after death'? What are they clinging to? What are they insisting on?\"\n\n\"Sir, our teachings come from you. Please tell us what this means. We'll listen and remember it.\"\n\n\"When there is a body, monks, and someone clings to the body and insists on it, they come to believe this. It's the same with feelings, perceptions, impulses, and awareness.\n\n\"What do you think? Does the body last, or does it change?\"\n\n\"It changes, sir.\"\n\n\"If something changes, is it suffering or happiness?\"\n\n\"Suffering, sir.\"\n\n\"If something doesn't last, is suffering, and is bound to change, could someone come to believe this without clinging to it?\"\n\n\"No, sir.\"\n\nHe asked the same about feelings, perceptions, impulses, and awareness, and they gave the same answers.\n\n\"So when there is suffering, monks, and someone clings to suffering and insists on it, they come to believe this: 'The self neither has form nor is without form, and it is well after death.'\"",
+      "pali": "“Neva rūpī nārūpī attā hoti arogo paraṁ maraṇā”ti …pe….",
+      "sujato": "“‘The self is neither formed nor formless, and is healthy after death’?” …"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn24.40:1.2",
+      "pali": "Bāvīsatimaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The source text here is only the quoted belief followed by '…pe…'. The speakers, questions, answers and conclusion are filled in from the standard pattern of this chapter (SN 24), using the ending that marks the second round: 'when there is suffering, clinging to suffering, insisting on suffering'. I supplied this from memory of the parallel talks, so please check it against the full text of the first talk in this round, SN 24.19. If you'd rather print only what this segment spells out, cut it back to the quoted belief.",
+      "'Arogo' literally means 'free of sickness'. The commentarial tradition takes it to mean 'permanent' in this context. I kept close to the literal sense with 'well'.",
+      "'Rūpī' and 'arūpī' are translated as 'has form' and 'without form'. 'Rūpa' as the first of the five khandhas is translated as 'body', following the house style, so the shared Pāli word doesn't show in the English.",
+      "The Pāli given here is only the quoted view plus '…pe…'. The draft fills in the rest from the pattern of the second round in this chapter (SN 24.19 onward), which ends with 'dukkhe sati, dukkhaṁ upādāya, dukkhaṁ abhinivissa'. I checked this from memory of the pattern, not against the full text, so someone should compare it with the full version of the neighbouring talks.",
+      "'Rūpī / arūpī' is translated as having or lacking 'form', while the khandha 'rūpa' is translated as 'body' in the same talk. This hides the shared word. Should the view read 'neither has a body nor is without one', or is 'form' better because arūpa also covers formless states? The choice should match the neighbouring talks (SN 24.37 to 24.39).",
+      "'Arogo' literally means 'free from sickness'. The draft has 'well after death'. Some readers of the Pāli take it in this context to mean that the self survives unimpaired. Should that sense be made clearer?"
+    ]
+  }
+}

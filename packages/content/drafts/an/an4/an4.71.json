@@ -1,0 +1,77 @@
+{
+  "uid": "an4.71",
+  "status": "AI draft, not reviewed",
+  "title": "Four Things That Can't Go Wrong",
+  "subtitle": "The Buddha names four qualities that put a monk on a path that can't fail. Told in plain modern English.",
+  "pali_name": "Padhānasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "effort",
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:06:04.403Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0763,
+    "output_tokens": 2003
+  },
+  "passages": [
+    {
+      "from": "an4.71:1.1",
+      "to": "an4.71:1.2",
+      "en": "The Buddha said to the monks:\n\n\"When a monk has four things, he's on a path that can't go wrong, and he's made a real start on ending the deep habits that keep the mind from being free. Which four?",
+      "pali": "“Catūhi, bhikkhave, dhammehi samannāgato bhikkhu apaṇṇakappaṭipadaṁ paṭipanno hoti, yoni cassa āraddhā hoti āsavānaṁ khayāya. Katamehi catūhi?",
+      "sujato": "“Mendicants, when a mendicant has four things their practice is a sure bet, and they have laid the groundwork for ending the defilements. What four?"
+    },
+    {
+      "from": "an4.71:1.3",
+      "to": "an4.71:1.3",
+      "en": "1. He lives decently.\n2. He's learned a lot of the teaching.\n3. He puts in strong effort.\n4. He's wise.",
+      "pali": "Idha, bhikkhave, bhikkhu sīlavā hoti, bahussuto hoti, āraddhavīriyo hoti, paññavā hoti.",
+      "sujato": "It’s when a mendicant is ethical, learned, energetic, and wise."
+    },
+    {
+      "from": "an4.71:1.4",
+      "to": "an4.71:1.4",
+      "en": "\"When a monk has these four things, he's on a path that can't go wrong, and he's made a real start on ending those deep habits.\"",
+      "pali": "Imehi kho, bhikkhave, catūhi dhammehi samannāgato bhikkhu apaṇṇakappaṭipadaṁ paṭipanno hoti, yoni cassa āraddhā hoti āsavānaṁ khayāyā”ti.",
+      "sujato": "When a mendicant possesses these four things their practice is a sure bet, and they have laid the groundwork for ending the defilements.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.71:1.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.71:1.3",
+        "problem": "\"Acts decently\" is the house phrase for right action alone, but sīlavā covers good conduct as a whole, including speech; and \"energetic\" repeats Sujato's word and sounds like natural liveliness, while āraddhavīriyo means effort that has been roused and put to work.",
+        "pali": "sīlavā hoti, bahussuto hoti, āraddhavīriyo hoti, paññavā hoti",
+        "before": "1. He acts decently.\n2. He's learned a lot of the teaching.\n3. He's energetic.\n4. He's wise."
+      }
+    ],
+    "open_questions": [
+      "Āsava (Sujato: 'defilements') has no house word. I used 'the deep habits that keep the mind from being free', which is partly an explanation. The literal sense is something that flows in or out, and the usual list is desire for pleasure, desire to keep existing, and ignorance. Please confirm or choose a standard wording.",
+      "Yoni cassa āraddhā: yoni is literally 'womb' or 'source', so the phrase means that the basis for ending the āsavas has been laid or activated. I used 'made a real start on'. Sujato takes it as laying the groundwork.",
+      "Apaṇṇaka is understood as 'unfailing' or 'certain', possibly with a background in dice or betting, which Sujato's 'sure bet' reflects. I used 'can't go wrong' and left out the gambling image.",
+      "Bahussuta is literally 'having heard much'. I took this to mean learned in the teaching, its usual sense for a monk, though the Pāli here doesn't state the object.",
+      "The opening line 'The Buddha said to the monks' is not in the segments supplied. It is added from the address 'bhikkhave' and follows the published talks.",
+      "āsavānaṁ khayāya: the draft has \"the deep habits that keep the mind from being free\". This explains the term as much as it translates it. Is it the wording the site wants for āsavā everywhere?",
+      "yoni cassa āraddhā: the draft has \"he's made a real start on\". Yoni is the source or basis, so the sense may be closer to having the basis for ending the āsavas firmly in place. Is \"a real start\" strong enough?",
+      "The title \"Four Things That Can't Go Wrong\" says the four things can't go wrong, but apaṇṇaka describes the practice or path (paṭipadā). Would \"A Path That Can't Go Wrong\" be better?"
+    ]
+  }
+}

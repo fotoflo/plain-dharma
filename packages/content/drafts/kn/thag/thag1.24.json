@@ -1,0 +1,52 @@
+{
+  "uid": "thag1.24",
+  "status": "AI draft, not reviewed",
+  "title": "Sugandha: One Rainy Season",
+  "subtitle": "A short poem by the monk Sugandha about how quickly the teaching worked for him. Told in plain modern English.",
+  "pali_name": "Sugandhattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:09:12.588Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0531,
+    "output_tokens": 1062
+  },
+  "passages": [
+    {
+      "from": "thag1.24:1.1",
+      "to": "thag1.24:1.4",
+      "en": "> I've been a monk for a single rainy season.  \n> Look how good the teaching is!  \n> I've gained the three knowledges.  \n> I've done what the Buddha taught.\n\n*(The three knowledges are remembering your past lives, seeing how beings die and are born again according to what they've done, and knowing that everything that clouds the mind has ended.)*",
+      "pali": "“Anuvassiko pabbajito, passa dhammasudhammataṁ; Tisso vijjā anuppattā, kataṁ buddhassa sāsanan”ti.",
+      "sujato": "See the excellence of the teaching! Just one rainy season after I went forth, I attained the three knowledges and fulfilled the Buddha’s instructions."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.24:1.5",
+      "pali": "… Sugandho thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "\"Anuvassiko pabbajito\" (1.1): read as \"one rainy season since ordaining\", in agreement with Sujato. The compound is unusual, and it could mean that he has just completed one rains or is within a year of ordaining. The English \"for a single rainy season\" leaves this slightly open.",
+      "\"Passa\" (1.2) is a singular imperative with no named listener. It is rendered as a general \"Look\".",
+      "The poem doesn't list the three knowledges (tisso vijjā). The italic note gives the standard list from other suttas; please confirm that you want it here.",
+      "The title is descriptive: the source heading gives only the monk's name, Sugandha.",
+      "\"Anuvassiko pabbajito\" is a rare expression. The draft takes it, as Sujato does, to mean that he has been a monk for just one rainy season. A Pāli reader may want to confirm that \"anuvassiko\" means a single rains here."
+    ]
+  }
+}

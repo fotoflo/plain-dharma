@@ -1,0 +1,76 @@
+{
+  "uid": "an9.25",
+  "status": "AI draft, not reviewed",
+  "title": "When Wisdom Has Made the Mind Firm",
+  "subtitle": "Nine things a monk knows about his own mind when he can say the task is done. Told in plain modern English.",
+  "pali_name": "Paññāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "wisdom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:40:03.351Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1114,
+    "output_tokens": 2837
+  },
+  "passages": [
+    {
+      "from": "an9.25:1.1",
+      "to": "an9.25:1.2",
+      "en": "\"Monks, when wisdom has made a monk's mind truly firm, it's right for him to say, 'I know: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*'",
+      "pali": "“Yato kho, bhikkhave, bhikkhuno paññāya cittaṁ suparicitaṁ hoti, tassetaṁ, bhikkhave, bhikkhuno kallaṁ vacanāya: ‘khīṇā jāti, vusitaṁ brahmacariyaṁ, kataṁ karaṇīyaṁ, nāparaṁ itthattāyāti pajānāmī’ti.",
+      "sujato": "“Mendicants, when a mendicant’s mind has been well consolidated with wisdom it’s appropriate for them to say: ‘I understand: “Rebirth is ended, the spiritual journey has been completed, what had to be done has been done, there is nothing further for this place.”’"
+    },
+    {
+      "from": "an9.25:2.1",
+      "to": "an9.25:2.10",
+      "en": "\"And how does wisdom make a monk's mind truly firm? It's truly firm when he wisely knows:\n\n1. 'My mind is free of wanting.'\n2. 'My mind is free of hatred.'\n3. 'My mind is free of confusion.'\n4. 'My mind can't fall into wanting.'\n5. 'My mind can't fall into hatred.'\n6. 'My mind can't fall into confusion.'\n7. 'My mind can't go back to a life in the world of the senses.'\n8. 'My mind can't go back to a life in the world of pure form.'\n9. 'My mind can't go back to a life in the formless world.'\n\n*(These three worlds are all the places a being can be reborn. The last two are high heavens, reached through deep meditation.)*",
+      "pali": "Kathañca, bhikkhave, bhikkhuno paññāya cittaṁ suparicitaṁ hoti? ‘Vītarāgaṁ me cittan’ti paññāya cittaṁ suparicitaṁ hoti; ‘vītadosaṁ me cittan’ti paññāya cittaṁ suparicitaṁ hoti; ‘vītamohaṁ me cittan’ti paññāya cittaṁ suparicitaṁ hoti; ‘asarāgadhammaṁ me cittan’ti paññāya cittaṁ suparicitaṁ hoti; ‘asadosadhammaṁ me cittan’ti paññāya cittaṁ suparicitaṁ hoti; ‘asamohadhammaṁ me cittan’ti paññāya cittaṁ suparicitaṁ hoti; ‘anāvattidhammaṁ me cittaṁ kāmabhavāyā’ti paññāya cittaṁ suparicitaṁ hoti; ‘anāvattidhammaṁ me cittaṁ rūpabhavāyā’ti paññāya cittaṁ suparicitaṁ hoti; ‘anāvattidhammaṁ me cittaṁ arūpabhavāyā’ti paññāya cittaṁ suparicitaṁ hoti.",
+      "sujato": "And how is a mendicant’s mind well consolidated with wisdom? The mind is well consolidated with wisdom when they know: ‘My mind is without greed.’ … ‘My mind is without hate.’ … ‘My mind is without delusion.’ … ‘My mind is not liable to become greedy.’ … ‘My mind is not liable to become hateful.’ … ‘My mind is not liable to become deluded.’ … ‘My mind is not liable to return to rebirth in the sensual realm.’ … ‘My mind is not liable to return to rebirth in the realm of luminous form.’ … ‘My mind is not liable to return to rebirth in the formless realm.’"
+    },
+    {
+      "from": "an9.25:2.11",
+      "to": "an9.25:2.12",
+      "en": "\"When wisdom has made a monk's mind truly firm, it's right for him to say, 'I know: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*'\"",
+      "pali": "Yato kho, bhikkhave, bhikkhuno paññāya cittaṁ suparicitaṁ hoti, tassetaṁ, bhikkhave, bhikkhuno kallaṁ vacanāya: ‘khīṇā jāti, vusitaṁ brahmacariyaṁ, kataṁ karaṇīyaṁ, nāparaṁ itthattāyāti pajānāmī’”ti.",
+      "sujato": "When a mendicant’s mind has been well consolidated with wisdom it’s appropriate for them to say: ‘I understand: “Rebirth is ended, the spiritual journey has been completed, what had to be done has been done, there is nothing further for this place.”’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an9.25:2.13",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an9.25:2.1",
+        "problem": "Items 4 to 6 add \"again\", but the Pāli only says the mind is not of a kind to have wanting, hatred or confusion; the idea of going back belongs only to items 7 to 9 (anāvatti).",
+        "pali": "asarāgadhammaṁ me cittaṁ … asadosadhammaṁ me cittaṁ … asamohadhammaṁ me cittaṁ (compare anāvattidhammaṁ me cittaṁ kāmabhavāya)",
+        "before": "\"And how does wisdom make a monk's mind truly firm? It's truly firm when he wisely knows:\n\n1. 'My mind is free of wanting.'\n2. 'My mind is free of hatred.'\n3. 'My mind is free of confusion.'\n4. 'My mind can't fall into wanting again.'\n5. 'My mind can't fall into hatred again.'\n6. 'My mind can't fall into confusion again.'\n7. 'My mind can't go back to a life in the world of the senses.'\n8. 'My mind can't go back to a life in the world of pure form.'\n9. 'My mind can't go back to a life in the formless world.'\n\n*(These three worlds are all the places a being can be reborn. The last two are high heavens, reached through deep meditation.)*"
+      }
+    ],
+    "open_questions": [
+      "Suparicitaṁ (1.1 and throughout) can mean 'well built up, consolidated' or 'well practiced, familiar'. I chose 'truly firm', in line with Sujato's 'well consolidated'. The other reading would give 'when a monk has trained his mind well with wisdom'.",
+      "Paññāya with the quoted statements (2.2-2.10) could be the noun 'with wisdom' or be heard as 'having understood'. I took it as the noun, matching 1.1, and used 'wisely knows' to introduce the list.",
+      "Asarāgadhammaṁ, asadosadhammaṁ and asamohadhammaṁ (2.5-2.7) literally mean 'not of a nature to have wanting, hatred, confusion'. The word 'again' is implied by the three items before them and is not in the Pāli. Should it stay?",
+      "Nāparaṁ itthattāya (1.2, 2.12) is literally 'nothing further for this state of being'. I used the site's standing wording, 'there is no more becoming'.",
+      "The note on the three worlds is an editorial addition, not in the Pāli. It can be cut if you prefer the talk without it.",
+      "Suparicita (1.1, 2.1 to 2.11) can mean well built up or consolidated, or well practiced and familiar. The draft's \"made truly firm\" follows the first sense. Is that the best reading here, or would \"well trained by wisdom\" be closer?",
+      "In 2.2 to 2.10, paññāya is taken as the noun \"with wisdom\", and the draft supplies \"he knows\" to introduce each quoted statement. Is \"wisely knows\" acceptable for this, given that the Pāli has no separate verb of knowing in these lines?"
+    ]
+  }
+}

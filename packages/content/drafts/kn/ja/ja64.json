@@ -1,0 +1,52 @@
+{
+  "uid": "ja64",
+  "status": "AI draft, not reviewed",
+  "title": "Hard to Understand",
+  "subtitle": "A four-line verse from a story of the Buddha's past lives, about women and whether they love you. Told in plain modern English.",
+  "pali_name": "4. Durājānajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "women",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:31:16.181Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0517,
+    "output_tokens": 1032
+  },
+  "passages": [
+    {
+      "from": "ja64:1.1",
+      "to": "ja64:1.4",
+      "en": "> Don't be glad, thinking, \"She wants me.\"  \n> Don't be sad, thinking, \"She doesn't want me.\"  \n> What women feel is hard to know,  \n> like the path of a fish through water.",
+      "pali": "Mā su nandi icchati maṁ, mā su soci na micchati; Thīnaṁ bhāvo durājāno, macchassevodake gatan”ti.",
+      "sujato": "Do not rejoice, “She loves me,” nor lament, “She loves me not.” The mood of women is hard to understand, like the track of fish in water."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja64:2.1",
+      "pali": "Durājānajātakaṁ catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The segments contain only the verse. The prose story that explains who is speaking, and to whom, belongs to the later commentary, so no speaker or setting is given here.",
+      "\"Bhāvo\" (1.3) can mean a state, nature or disposition. It is taken here as what women feel, because the first two lines are about whether she wants him. \"Women's nature is hard to know\" is also possible.",
+      "\"Su\" (1.1 and 1.2) is read as a light emphatic particle and left untranslated. \"Nandi\" and \"soci\" are read as prohibitions with \"mā\": don't be glad, don't be sad.",
+      "\"Gataṁ\" (1.4) can mean the going, the movement or the track of the fish. \"Path\" is meant to cover these.",
+      "1.3 \"bhāvo\" can mean a woman's state of mind or intention, or women's nature in general. The draft's \"What women feel\" takes the first sense, which fits the lines about whether she wants you. Should it be the broader \"The nature of women is hard to know\"?"
+    ]
+  }
+}

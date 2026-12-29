@@ -1,0 +1,68 @@
+{
+  "uid": "sn47.41",
+  "status": "AI draft, not reviewed",
+  "title": "Don't Miss the Deathless",
+  "subtitle": "The Buddha tells his monks to keep their minds steady on four things. Told in plain modern English.",
+  "pali_name": "Amatasutta",
+  "category": "Meditation",
+  "tags": [
+    "mindfulness",
+    "meditation",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:49:56.382Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0782,
+    "output_tokens": 1809
+  },
+  "passages": [
+    {
+      "from": "sn47.41:1.1",
+      "to": "sn47.41:1.3",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, live with your minds firmly settled in the four kinds of mindfulness. Don't lose your chance at the deathless.\"\n\n*(\"The deathless\" is another name for nirvana.)*",
+      "pali": "Sāvatthinidānaṁ. “Catūsu, bhikkhave, satipaṭṭhānesu suppatiṭṭhitacittā viharatha. Mā vo amataṁ panassa.",
+      "sujato": "At Sāvatthī. “Mendicants, you should meditate with your mind firmly established in the four kinds of mindfulness meditation. Don’t let freedom from death be lost on you."
+    },
+    {
+      "from": "sn47.41:1.4",
+      "to": "sn47.41:1.8",
+      "en": "\"Which four?\n\n1. \"A monk keeps watching the **body** as body. He's determined, clearly aware, and mindful, and he has put aside wanting and distress about the world.\n2. \"He keeps watching **feelings** as feelings, in the same way.\n3. \"He keeps watching the **mind** as mind, in the same way.\n4. \"He keeps watching the **contents of experience** as just what they are. He's determined, clearly aware, and mindful, and he has put aside wanting and distress about the world.",
+      "pali": "Katamesu catūsu? Idha, bhikkhave, bhikkhu kāye kāyānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṁ; vedanāsu …pe… citte …pe… dhammesu dhammānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṁ.",
+      "sujato": "What four? It’s when a mendicant meditates by observing an aspect of the body—keen, aware, and mindful, rid of covetousness and displeasure for the world. They meditate observing an aspect of feelings … mind … principles—keen, aware, and mindful, rid of covetousness and displeasure for the world."
+    },
+    {
+      "from": "sn47.41:1.9",
+      "to": "sn47.41:1.10",
+      "en": "\"Monks, live with your minds firmly settled in these four kinds of mindfulness. Don't lose your chance at the deathless.\"",
+      "pali": "Imesu, bhikkhave, catūsu satipaṭṭhānesu suppatiṭṭhitacittā viharatha. Mā vo amataṁ panassā”ti.",
+      "sujato": "You should meditate with your mind firmly established in the four kinds of mindfulness meditation. Don’t let freedom from death be lost on you.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn47.41:1.11",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Mā vo amataṁ panassa (1.3, 1.10): literally \"don't let the deathless be lost for you.\" I read this as losing the chance to reach it, not losing something already gained, since the deathless itself doesn't perish. Sujato's \"be lost on you\" could suggest failing to appreciate it.",
+      "Amata is given as \"the deathless,\" with a note saying it is another name for nirvana. \"Freedom from death\" would be plainer, but it could be heard as living forever.",
+      "Kāye kāyānupassī (1.5) is literally \"watching body in the body.\" I followed the published mindfulness talk (\"the body as body\"). Sujato takes it as observing one aspect of the body.",
+      "Dhammesu (1.8) is debated: \"principles,\" \"phenomena\" or \"mind-objects.\" I used the house wording from the published mindfulness talk, \"the contents of experience.\"",
+      "Vineyya (1.5, 1.8) can mean \"having put aside\" or \"putting aside\" as part of the practice. I used \"has put aside.\"",
+      "\"Mā vo amataṁ panassa\" is literally \"don't let the deathless be lost to you\". The draft's \"Don't lose your chance at the deathless\" reads naturally but supplies the idea of a \"chance\". Is that acceptable, or would \"Don't let the deathless slip away from you\" be better?"
+    ]
+  }
+}

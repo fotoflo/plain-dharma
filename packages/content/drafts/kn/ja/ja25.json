@@ -1,0 +1,50 @@
+{
+  "uid": "ja25",
+  "status": "AI draft, not reviewed",
+  "title": "Take the Horse to Different Fords",
+  "subtitle": "A short verse to a chariot driver about watering a horse, from the stories of the Buddha's past lives. Told in plain modern English.",
+  "pali_name": "5. Titthajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "food"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:29:39.248Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0626,
+    "output_tokens": 1588
+  },
+  "passages": [
+    {
+      "from": "ja25:1.1",
+      "to": "ja25:1.4",
+      "en": "> \"Driver, take the horse to drink  \n> at one ford, then another.  \n> When a man eats too much of it,  \n> he gets tired even of milk-rice.\"",
+      "pali": "“Aññamaññehi titthehi, assaṁ pāyehi sārathi; Accāsanassa puriso, pāyāsassapi tappatī”ti.",
+      "sujato": "At one ford or another lead the horse to drink, rider. For man who overeats, even milk-rice is a torment."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja25:2.1",
+      "pali": "Titthajātakaṁ pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "ja25:1.4 tappati: I read this as 'has had his fill of' (from the root meaning to be satisfied). It fits the genitive pāyāsassa, 'of milk-rice', and the point about variety, and as I recall the traditional commentary takes it this way too, though I haven't checked the text here. Sujato takes it as 'is a torment' (from the root meaning to burn). 'Gets tired of' is a plain rendering of being sated.",
+      "ja25:1.3 accāsanassa: literally 'of overeating' or 'of one who overeats'. I added 'of it' to link the overeating to the milk-rice, as the grammar seems to imply. Sujato keeps it general: a man who overeats.",
+      "The source gives only the verse. It doesn't say who is speaking, and the background story is found in the commentary, so I left both out. Should a short italic note tell the story for readers?",
+      "ja25:1.4 `tappati` can be read as 'is sated, has had enough' (from the root tṛp, which takes the genitive, as in `pāyāsassa`) or as 'is tormented' (from tap, as Sujato has it). The draft's 'gets tired even of milk-rice' follows the first reading, which fits the grammar and the advice to change fords. A Pāli reader should confirm it."
+    ]
+  }
+}

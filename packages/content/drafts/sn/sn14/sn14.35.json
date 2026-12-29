@@ -1,0 +1,85 @@
+{
+  "uid": "sn14.35",
+  "status": "AI draft, not reviewed",
+  "title": "Delighting in the Four Elements",
+  "subtitle": "A very short talk on earth, water, fire, and air, and who is free from suffering. Told in plain modern English.",
+  "pali_name": "Abhinandasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "craving",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:52:31.568Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0766,
+    "output_tokens": 1484
+  },
+  "passages": [
+    {
+      "from": "sn14.35:1.1",
+      "to": "sn14.35:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthiyaṁ viharati.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn14.35:1.2",
+      "to": "sn14.35:1.3",
+      "en": "\"Monks, whoever delights in the element of earth delights in suffering. And whoever delights in suffering, I say, is not free from suffering.",
+      "pali": "“Yo, bhikkhave, pathavīdhātuṁ abhinandati, dukkhaṁ so abhinandati. Yo dukkhaṁ abhinandati, ‘aparimutto so dukkhasmā’ti vadāmi.",
+      "sujato": "“Mendicants, if you take pleasure in the earth element, you take pleasure in suffering. If you take pleasure in suffering, you’re not free from suffering, I say."
+    },
+    {
+      "from": "sn14.35:1.4",
+      "to": "sn14.35:1.7",
+      "en": "\"It's the same with the element of water, the element of fire, and the element of air. Whoever delights in any of these delights in suffering. And whoever delights in suffering, I say, is not free from suffering.",
+      "pali": "Yo āpodhātuṁ abhinandati …pe… yo tejodhātuṁ … yo vāyodhātuṁ abhinandati, dukkhaṁ so abhinandati. Yo dukkhaṁ abhinandati, ‘aparimutto so dukkhasmā’ti vadāmi.",
+      "sujato": "If you take pleasure in the water element … If you take pleasure in the fire element … If you take pleasure in the air element, you take pleasure in suffering. If you take pleasure in suffering, you’re not free from suffering, I say."
+    },
+    {
+      "from": "sn14.35:2.1",
+      "to": "sn14.35:2.2",
+      "en": "\"But whoever doesn't delight in the element of earth doesn't delight in suffering. And whoever doesn't delight in suffering, I say, is free from suffering.",
+      "pali": "Yo ca kho, bhikkhave, pathavīdhātuṁ nābhinandati, dukkhaṁ so nābhinandati. Yo dukkhaṁ nābhinandati, ‘parimutto so dukkhasmā’ti vadāmi.",
+      "sujato": "If you don’t take pleasure in the earth element, you don’t take pleasure in suffering. If you don’t take pleasure in suffering, you’re free from suffering, I say."
+    },
+    {
+      "from": "sn14.35:2.3",
+      "to": "sn14.35:2.6",
+      "en": "\"It's the same with the element of water, the element of fire, and the element of air. With each one, whoever doesn't delight in it doesn't delight in suffering. And whoever doesn't delight in suffering, I say, is free from suffering.\"",
+      "pali": "Yo āpodhātuṁ …pe… yo tejodhātuṁ … yo vāyodhātuṁ nābhinandati, dukkhaṁ so nābhinandati. Yo dukkhaṁ nābhinandati, ‘parimutto so dukkhasmā’ti vadāmī”ti.",
+      "sujato": "If you don’t take pleasure in the water element … If you don’t take pleasure in the fire element … If you don’t take pleasure in the air element, you don’t take pleasure in suffering. If you don’t take pleasure in suffering, you’re free from suffering, I say.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn14.35:2.7",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn14.35:2.3",
+        "problem": "\"Doesn't delight in any one of these\" is ambiguous (it can mean 'delights in none of the three'), while the Pāli makes a separate statement about each element.",
+        "pali": "Yo āpodhātuṁ …pe… yo tejodhātuṁ … yo vāyodhātuṁ nābhinandati, dukkhaṁ so nābhinandati.",
+        "before": "\"It's the same with the element of water, the element of fire, and the element of air. Whoever doesn't delight in any one of these doesn't delight in suffering. And whoever doesn't delight in suffering, I say, is free from suffering.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli opening says only \"He was staying at Sāvatthī.\" The Buddha as the subject, and \"he said to the monks,\" are supplied from the standard opening and from the address \"bhikkhave\" in 1.2.",
+      "\"Abhinandati\" is translated \"delights in.\" It can also mean to welcome or approve of something, so the sense may be wider than enjoyment."
+    ]
+  }
+}

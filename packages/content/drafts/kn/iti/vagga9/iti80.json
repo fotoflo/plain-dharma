@@ -1,0 +1,106 @@
+{
+  "uid": "iti80",
+  "status": "AI draft, not reviewed",
+  "title": "Three Harmful Thoughts",
+  "subtitle": "Three kinds of thought that keep a monk from getting free. Told in plain modern English.",
+  "pali_name": "Vitakkasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "pride",
+    "greed",
+    "friendship",
+    "simple living",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:32:00.088Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1083,
+    "output_tokens": 3116
+  },
+  "passages": [
+    {
+      "from": "iti80:1.1",
+      "to": "iti80:1.1",
+      "en": "I heard that the Buddha, who was fully awakened, said this:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti80:2.1",
+      "to": "iti80:2.4",
+      "en": "\"Monks, there are three kinds of harmful thoughts. Which three?\n\n1. Thoughts about not being looked down on\n2. Thoughts about getting things, honor, and fame\n3. Thoughts tied up with fondness for other people\n\n\"Those are the three kinds of harmful thoughts.\"",
+      "pali": "“Tayome, bhikkhave, akusalavitakkā. Katame tayo? Anavaññattipaṭisaṁyutto vitakko, lābhasakkārasilokapaṭisaṁyutto vitakko, parānuddayatāpaṭisaṁyutto vitakko. Ime kho, bhikkhave, tayo akusalavitakkā”ti.",
+      "sujato": "“Mendicants, there are these three unskillful thoughts. What three? The thought of status; of getting material things, honor, and popularity; and of fondness for others. These are the three unskillful thoughts.”"
+    },
+    {
+      "from": "iti80:2.5",
+      "to": "iti80:2.6",
+      "en": "That's what the Buddha said. And about this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti80:3.1",
+      "to": "iti80:3.4",
+      "en": "> \"Caught up in not being looked down on,  \n> prizing gain and honor,  \n> sharing in the joys of friends,  \n> you're far from the end of what ties you down.",
+      "pali": "“Anavaññattisaṁyutto, lābhasakkāragāravo; Sahanandī amaccehi, ārā saṁyojanakkhayā.",
+      "sujato": "“One concerned with being looked up to, with possessions, honor, and respect, with sharing joys with friends, is far from the ending of fetters."
+    },
+    {
+      "from": "iti80:4.1",
+      "to": "iti80:4.4",
+      "en": "> \"But a monk who has given up children and cattle,  \n> weddings and piling up belongings,  \n> a monk like that is able  \n> to reach the highest awakening.\"",
+      "pali": "Yo ca puttapasuṁ hitvā, Vivāhe saṁharāni ca; Bhabbo so tādiso bhikkhu, Phuṭṭhuṁ sambodhimuttaman”ti.",
+      "sujato": "But one who gives up children and herds, marriage and acquisitions— such a mendicant is capable of experiencing the highest awakening.”"
+    },
+    {
+      "from": "iti80:5.1",
+      "to": "iti80:5.1",
+      "en": "This too was said by the Buddha. That's what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti80:5.2",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti80:1.1",
+        "problem": "\"The Buddha, the Perfected One\" is Sujato's own phrase and sounds churchy; the house wording for an arahant is \"fully awakened\".",
+        "pali": "vuttamarahatā",
+        "before": "I heard that the Buddha, the Perfected One, said this:"
+      },
+      {
+        "from": "iti80:3.1",
+        "problem": "The second line followed Sujato in making \"respect\" a third thing a person gets, but the compound is singular and describes the person, as someone who holds gain and honor in high regard.",
+        "pali": "lābhasakkāragāravo",
+        "before": "> \"Caught up in not being looked down on,  \n> in getting things, in honor and respect,  \n> sharing in the joys of friends,  \n> you're far from the end of what ties you down."
+      }
+    ],
+    "open_questions": [
+      "2.3 and 3.1, anavaññatti: literally 'not being despised'. I kept the negative form, 'not being looked down on'. Sujato takes it positively, as status or being looked up to.",
+      "2.3, parānuddayatā: usually a good word, 'sympathy' or 'care for others'. Because it is listed here as harmful, and the verse speaks of sharing joys with friends, I read it as worldly attachment and used 'fondness'. A reader may still wonder why it is harmful; I added no explanation because the Pāli gives none.",
+      "3.3, amaccehi: can mean friends and companions, or ministers and members of a household. I chose 'friends', as Sujato does.",
+      "4.2, saṁharāni: the word is rare and its sense is uncertain. I took it as gathering or accumulating things, close to Sujato's 'acquisitions'.",
+      "iti80:3.2 lābhasakkāragāravo: read here as \"one who prizes gain and honor\" (a compound describing the person). Sujato reads it as a list, \"possessions, honor, and respect\". Please confirm.",
+      "iti80:4.2 vivāhe: the plural could mean marriage in general, or weddings and arranging marriages for one's children. The draft's \"weddings\" was kept, but \"marriage\" may be clearer.",
+      "iti80:4.2 saṁharāni: a rare word, taken here as gathered belongings. Please check the variant readings and the commentary.",
+      "iti80:2.3 parānuddayatā: elsewhere anuddayā can be a good quality (sympathy or care). Here it is listed as harmful, and the verse ties it to sharing joys with companions, so \"fondness\" was kept. Is that clear enough that it means attachment, not compassion?"
+    ]
+  }
+}

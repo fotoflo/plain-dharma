@@ -1,0 +1,54 @@
+{
+  "uid": "ja55",
+  "status": "AI draft, not reviewed",
+  "title": "Prince Five-Weapons",
+  "subtitle": "A short verse about a person who doesn't hold back, and where that leads. Told in plain modern English.",
+  "pali_name": "5. Pañcāvudhajātaka",
+  "category": "Working with your mind",
+  "tags": [
+    "effort",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:30:53.129Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0581,
+    "output_tokens": 1272
+  },
+  "passages": [
+    {
+      "from": "ja55:1.1",
+      "to": "ja55:1.6",
+      "en": "> \"When someone's heart doesn't shrink back,  \n> when their mind doesn't shrink back,  \n> and they grow what is good in themselves  \n> to reach safety from all that ties us down,  \n> then step by step they'll come  \n> to the end of every chain.\"",
+      "pali": "“Yo alīnena cittena, alīnamanaso naro; Bhāveti kusalaṁ dhammaṁ, yogakkhemassa pattiyā; Pāpuṇe anupubbena, sabbasaṁyojanakkhayan”ti.",
+      "sujato": "He whose heart is not stuck, a man of intrepid mind, develops skillful qualities for the sake of sanctuary from the yoke. Gradually he would attain the ending of all fetters."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja55:2.1",
+      "pali": "Pañcāvudhajātakaṁ pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "alīnena cittena / alīnamanaso (1.1-1.2): līna can mean 'stuck, clinging' or 'shrinking, sluggish'. Sujato has 'not stuck' for the first and 'intrepid' for the second. I read both as 'doesn't shrink back', since the Pāli repeats the same word and this suits the commentary's story of a prince who won't give up. Should the first line instead be 'isn't stuck'?",
+      "yogakkhema (1.4): literally 'safety from the yoke', a term for nirvana. I used 'safety from all that ties us down', which loses the yoke image. Is that acceptable, or should the yoke be kept?",
+      "naro (1.2) is literally 'a man'. I used 'someone' and 'they' because the verse states a general rule.",
+      "The title comes from the Pāli title, but the prince and his five weapons appear only in the commentary's prose story, not in this verse. Should an italic note explain this to readers?",
+      "The source verse doesn't name a speaker, so none is given.",
+      "alīna (1.1–1.2) can mean not shrinking back, not sluggish, or not stuck. The draft's 'doesn't shrink back' is well supported, and fits the story of the brave prince in the commentary, but a Pāli reader may want to confirm it.",
+      "The title 'Prince Five-Weapons' translates the traditional name of this Jātaka, but the prince and his story are only in the commentary, not in this verse. Should the title stay, or should it describe the verse itself?"
+    ]
+  }
+}

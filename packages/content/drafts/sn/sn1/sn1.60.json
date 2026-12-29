@@ -1,0 +1,94 @@
+{
+  "uid": "sn1.60",
+  "status": "AI draft, not reviewed",
+  "title": "Where Poems Come From",
+  "subtitle": "Four short questions about poetry, and four short answers. Told in plain modern English.",
+  "pali_name": "Kavisutta",
+  "category": "Questions and debates",
+  "tags": [
+    "speech"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:48:49.984Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0816,
+    "output_tokens": 2315
+  },
+  "passages": [
+    {
+      "from": "sn1.60:1.1",
+      "to": "sn1.60:1.4",
+      "en": "> \"Where do verses begin?  \n> What gives them their wording?  \n> What do verses depend on?  \n> What is the home of verses?\"",
+      "pali": "“Kiṁsu nidānaṁ gāthānaṁ, kiṁsu tāsaṁ viyañjanaṁ; Kiṁsu sannissitā gāthā, kiṁsu gāthānamāsayo”ti.",
+      "sujato": "“What’s the source of verses? What constitutes their phrasing? What do verses depend upon? What underlies verses?”"
+    },
+    {
+      "from": "sn1.60:2.1",
+      "to": "sn1.60:2.4",
+      "en": "> \"Verses begin with meter.  \n> Syllables give them their wording.  \n> Verses depend on names.  \n> The poet is the home of verses.\"\n\n*(Meter is the rhythm of a verse. In the Buddha's language, it's a pattern of long and short syllables.)*",
+      "pali": "“Chando nidānaṁ gāthānaṁ, akkharā tāsaṁ viyañjanaṁ; Nāmasannissitā gāthā, kavi gāthānamāsayo”ti.",
+      "sujato": "“Metre is the source of verses. Syllables constitute their phrasing. Verses depend on names. A poet underlies verses.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn1.60:2.5",
+      "pali": "Jarāvaggo chaṭṭho."
+    },
+    {
+      "id": "sn1.60:3.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "sn1.60:3.1",
+      "pali": "Jarā ajarasā mittaṁ,"
+    },
+    {
+      "id": "sn1.60:3.2",
+      "pali": "vatthu tīṇi janāni ca;"
+    },
+    {
+      "id": "sn1.60:3.3",
+      "pali": "Uppatho ca dutiyo ca,"
+    },
+    {
+      "id": "sn1.60:3.4",
+      "pali": "kavinā pūrito vaggoti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.60:1.1",
+        "problem": "\"Expression\" is stiff and can be misread as emotional expressiveness, when viyañjana here means the wording or phrasing of the verses.",
+        "pali": "kiṁsu tāsaṁ viyañjanaṁ",
+        "before": "> \"Where do verses begin?  \n> What gives them their expression?  \n> What do verses depend on?  \n> What is the home of verses?\""
+      },
+      {
+        "from": "sn1.60:2.1",
+        "problem": "\"Expression\" has to change to match the question, and the note wrongly describes meter as a pattern of beats, when Pāli meter is a pattern of long and short syllables.",
+        "pali": "Chando nidānaṁ gāthānaṁ, akkharā tāsaṁ viyañjanaṁ",
+        "before": "> \"Verses begin with meter.  \n> Syllables give them their expression.  \n> Verses depend on names.  \n> The poet is the home of verses.\"\n\n*(Meter is the pattern of beats in a line of verse.)*"
+      }
+    ],
+    "open_questions": [
+      "Chando (2.1) can mean poetic meter or desire/intention. In a verse about poetry, alongside syllables and names, meter is the best-supported reading, and Sujato agrees. A pun on desire is possible but is not shown in the English.",
+      "Viyañjana (1.2, 2.2) can mean phrasing, expression, or the distinguishing feature or letters of a text. I used 'expression': syllables are what make a verse take shape in words.",
+      "Āsaya (1.4, 2.4) literally means a resting place, abode, or what something lies in. I kept the image as 'home', where Sujato has 'underlies'.",
+      "Nāma (2.3) is translated literally as 'names'. It may mean words or concepts for things more broadly, that is, the subjects verses are about.",
+      "The Pāli does not name the speakers in this text. By the convention of this collection a god asks and the Buddha answers, but I did not add that to the translation. The editors may want to say so outside the text.",
+      "chando (2.1) is read as \"meter\", which fits the context of verses. The same word form can also mean \"desire\" or \"intention\". Is a play on words intended, and is it worth a note?",
+      "nāma (2.3) is kept as \"names\". It may mean the names or concepts of the things a verse is about, rather than personal names. Is plain \"names\" clear enough?",
+      "āsaya (1.4, 2.4) is given as \"home\", in the sense of an abode or resting place. It could also mean the underlying source or support. Is \"home\" the best choice?"
+    ]
+  }
+}

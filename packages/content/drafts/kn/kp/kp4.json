@@ -1,0 +1,129 @@
+{
+  "uid": "kp4",
+  "status": "AI draft, not reviewed",
+  "title": "The Boy's Questions",
+  "subtitle": "Ten short questions and answers that count from one to ten. Told in plain modern English.",
+  "pali_name": "Kumārapañhā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "suffering",
+    "eightfold path"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:24:24.229Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1078,
+    "output_tokens": 3096
+  },
+  "passages": [
+    {
+      "from": "kp4:1.1",
+      "to": "kp4:1.2",
+      "en": "What is one?\n\nAll living beings depend on food.",
+      "pali": "Ekaṁ nāma kiṁ? Sabbe sattā āhāraṭṭhitikā.",
+      "sujato": "What is the one? All sentient beings are sustained by food."
+    },
+    {
+      "from": "kp4:2.1",
+      "to": "kp4:2.2",
+      "en": "What is two?\n\nMind and body.",
+      "pali": "Dve nāma kiṁ? Nāmañca rūpañca.",
+      "sujato": "What is the two? Name and form."
+    },
+    {
+      "from": "kp4:3.1",
+      "to": "kp4:3.2",
+      "en": "What is three?\n\nThe three kinds of feeling.",
+      "pali": "Tīṇi nāma kiṁ? Tisso vedanā.",
+      "sujato": "What is the three? Three feelings."
+    },
+    {
+      "from": "kp4:4.1",
+      "to": "kp4:4.2",
+      "en": "What is four?\n\nThe four noble truths.",
+      "pali": "Cattāri nāma kiṁ? Cattāri ariyasaccāni.",
+      "sujato": "What is the four? Four noble truths."
+    },
+    {
+      "from": "kp4:5.1",
+      "to": "kp4:5.2",
+      "en": "What is five?\n\nThe five parts of a person that we cling to.\n\n*(These are often called the Five Aggregates: body, feelings, perceptions, impulses, and awareness.)*",
+      "pali": "Pañca nāma kiṁ? Pañcupādānakkhandhā.",
+      "sujato": "What is the five? Five grasping aggregates."
+    },
+    {
+      "from": "kp4:6.1",
+      "to": "kp4:6.2",
+      "en": "What is six?\n\nThe six inner senses.",
+      "pali": "Cha nāma kiṁ? Cha ajjhattikāni āyatanāni.",
+      "sujato": "What is the six? Six interior sense fields."
+    },
+    {
+      "from": "kp4:7.1",
+      "to": "kp4:7.2",
+      "en": "What is seven?\n\nThe seven qualities that lead to awakening.",
+      "pali": "Satta nāma kiṁ? Satta bojjhaṅgā.",
+      "sujato": "What is the seven? Seven awakening factors."
+    },
+    {
+      "from": "kp4:8.1",
+      "to": "kp4:8.2",
+      "en": "What is eight?\n\nThe noble eightfold path.",
+      "pali": "Aṭṭha nāma kiṁ? Ariyo aṭṭhaṅgiko maggo.",
+      "sujato": "What is the eight? The noble eightfold path."
+    },
+    {
+      "from": "kp4:9.1",
+      "to": "kp4:9.2",
+      "en": "What is nine?\n\nThe nine places where beings live.",
+      "pali": "Nava nāma kiṁ? Nava sattāvāsā.",
+      "sujato": "What is the nine? Nine abodes of sentient beings."
+    },
+    {
+      "from": "kp4:10.1",
+      "to": "kp4:10.2",
+      "en": "What is ten?\n\nSomeone who has ten qualities is called \"fully awakened.\"\n\n*(The Pāli word is \"arahant.\")*",
+      "pali": "Dasa nāma kiṁ? Dasahaṅgehi samannāgato “arahā”ti vuccatīti.",
+      "sujato": "What is the ten? One endowed with ten factors is called “perfected”."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "kp4:11.1",
+      "pali": "Kumārapañhā."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "kp4:9.1",
+        "problem": "\"Dwell\" is stiff, old-fashioned English where the house voice wants an everyday word; the meaning is right.",
+        "pali": "Nava sattāvāsā",
+        "before": "What is nine?\n\nThe nine places where living beings dwell."
+      }
+    ],
+    "open_questions": [
+      "The text never says who is asking or answering. The title mentions only a boy, and the commentary tells of the Buddha questioning a seven-year-old named Sopāka. I left the speakers unnamed. Should a note mention the traditional story?",
+      "\"Ekaṁ nāma kiṁ?\" can be read as \"What is one?\", \"What is the one?\" or \"What is meant by one?\" I chose the simplest wording.",
+      "\"Nāmañca rūpañca\" is literally \"name and form.\" I used \"mind and body\" to match the published talks.",
+      "\"Upādānakkhandhā\" can mean the aggregates that are clung to, or the aggregates connected with clinging. I chose the first, \"that we cling to.\" \"Parts of a person\" is a plain stand-in for \"khandhā.\"",
+      "\"Bojjhaṅgā\" can mean factors that lead to awakening or factors that make it up. I chose \"lead to awakening.\"",
+      "\"Arahā\" is given as \"fully awakened\" to match the published talks. \"Perfected\" or \"worthy\" would also be possible.",
+      "The text names most of its lists without spelling out the items. I listed only the five aggregates, in a note, because the plain wording hides the familiar term. Should the site link the other lists to talks that explain them?",
+      "Title: \"The Boy's Questions\" follows the traditional Pāli title (Kumārapañhā), but nothing in the text mentions a boy, and the commentary has the boy Sopāka answering questions the Buddha puts to him. Should the title make clear that the questions are put to the boy, not asked by him?",
+      "kp4:1.2: āhāra covers more than edible food in the suttas (four kinds: solid food, contact, intention and consciousness). The draft keeps the literal \"food\"; is that enough, or is a short note wanted?",
+      "kp4:6.2: ajjhattikāni āyatanāni means the eye, ear, nose, tongue, body and mind, as opposed to the outer things they sense. \"The six inner senses\" keeps the inner/outer distinction, but a new reader could take it to mean something like intuition. Is a short note listing the six wanted?",
+      "kp4:10.2: the text does not name the ten factors (aṅga). They are usually taken as the eight path factors perfected, plus right knowledge and right freedom. Is \"qualities\" the best plain word, and should the ten be identified in a note?"
+    ]
+  }
+}

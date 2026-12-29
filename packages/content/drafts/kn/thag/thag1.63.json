@@ -1,0 +1,55 @@
+{
+  "uid": "thag1.63",
+  "status": "AI draft, not reviewed",
+  "title": "Pakkha's Verse",
+  "subtitle": "A monk named Pakkha's short poem about falling, greed, and happiness. Told in plain modern English.",
+  "pali_name": "Pakkhattheragāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "happiness",
+    "greed",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:11:01.896Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0657,
+    "output_tokens": 1712
+  },
+  "passages": [
+    {
+      "from": "thag1.63:1.1",
+      "to": "thag1.63:1.4",
+      "en": "> They slip, they drop, they lie fallen,  \n> and in their greed they come back again.  \n> The task is done. What brings joy has been enjoyed.  \n> Through happiness, happiness has come.",
+      "pali": "“Cutā patanti patitā, giddhā ca punarāgatā; Kataṁ kiccaṁ rataṁ rammaṁ, sukhenanvāgataṁ sukhan”ti.",
+      "sujato": "They fall, collapsed and fallen; greedy, they return. The work is done, the joyful is enjoyed, happiness is found through happiness."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.63:1.5",
+      "pali": "… Pakkho thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Lines 1-2: the Pāli doesn't say who or what falls. The traditional commentary tells of Pakkha watching hawks fight over a piece of meat, each dropping it and another greedily snatching it, and he compares this to people and sense pleasures. The verse can also be read as beings dying and being reborn (cuta often means 'passed away', punarāgata 'come back'). The translation leaves the subject as an open 'they' and does not add the birds.",
+      "Line 1: cutā, patanti and patitā are near-synonyms. They are taken here as three stages (slipping, dropping, lying fallen), but they could simply be piled up for emphasis.",
+      "Line 3: rataṁ rammaṁ is terse. It is read as 'what is enjoyable has been enjoyed', which the commentary takes to mean the joy of nirvana or of the awakened state. The verse doesn't name it, so the translation doesn't either.",
+      "Line 4: sukhenanvāgataṁ sukhaṁ is read as 'happiness has been reached through happiness'. The commentary offers more than one explanation, including the happiness of nirvana reached through the happiness of meditation, or by a pleasant way of practice. The wording is left open.",
+      "1.1-1.2: The verse doesn't say who falls and returns. The commentary's story has Pakkha watching birds fight over a piece of meat, and \"patanti\" can mean \"fly\" or \"swoop\" as well as \"fall\". It can also be read as beings falling from one life and greedily coming back to another. The draft leaves \"they\" open. Should a short note mention the birds?",
+      "1.4: \"sukhenanvāgataṁ sukhaṁ\" can mean that happiness was reached by way of happiness (a pleasant practice leading to nirvana), or that happiness has followed on happiness. The draft takes the first reading. Is that the preferred one?",
+      "1.3: \"rataṁ rammaṁ\" is very compressed. The draft takes it as \"what brings joy has been enjoyed\", but it could also be \"delighted in what is delightful\", with the delightful thing understood as nirvana. Is the impersonal wording best, or should it be spoken as \"I\"?"
+    ]
+  }
+}

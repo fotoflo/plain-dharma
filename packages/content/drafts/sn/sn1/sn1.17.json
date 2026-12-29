@@ -1,0 +1,64 @@
+{
+  "uid": "sn1.17",
+  "status": "AI draft, not reviewed",
+  "title": "Hard to Do",
+  "subtitle": "A short exchange in verse about why a monk's life is hard, and how a tortoise shows the way to live it. Told in plain modern English.",
+  "pali_name": "Dukkarasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "focus",
+    "effort",
+    "peace"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:41:40.388Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0979,
+    "output_tokens": 2881
+  },
+  "passages": [
+    {
+      "from": "sn1.17:1.1",
+      "to": "sn1.17:1.4",
+      "en": "*(The original doesn't name the speakers. In this part of the collection, gods come to talk with the Buddha in verse. A god speaks first here, and the Buddha answers.)*\n\n> \"It's hard to do and hard to bear,  \n> a monk's life, if you have no skill.  \n> It has so many tight places  \n> where a fool gets stuck and sinks.\"",
+      "pali": "“Dukkaraṁ duttitikkhañca, abyattena ca sāmaññaṁ; Bahūhi tattha sambādhā, yattha bālo visīdatī”ti.",
+      "sujato": "“Hard to do, hard to endure, is the ascetic life for the inept, for it has many narrow passes where the fool founders.”"
+    },
+    {
+      "from": "sn1.17:2.1",
+      "to": "sn1.17:2.4",
+      "en": "> \"How many days could you live as a monk  \n> if you didn't hold back your mind?  \n> You'd sink at every step,  \n> pulled along by your thoughts.",
+      "pali": "“Katihaṁ careyya sāmaññaṁ, cittañce na nivāraye; Pade pade visīdeyya, saṅkappānaṁ vasānugoti.",
+      "sujato": "“How many days could an ascetic live without controlling the mind? They’d founder with each step, under the sway of thoughts."
+    },
+    {
+      "from": "sn1.17:3.1",
+      "to": "sn1.17:3.4",
+      "en": "> \"Like a tortoise drawing its limbs into its shell,  \n> a monk draws in the thoughts in his mind.  \n> Not leaning on anything, not hurting anyone,  \n> his fires all gone out, he wouldn't speak ill of anyone.\"",
+      "pali": "Kummova aṅgāni sake kapāle, Samodahaṁ bhikkhu manovitakke; Anissito aññamaheṭhayāno, Parinibbuto nūpavadeyya kañcī”ti.",
+      "sujato": "A mendicant should collect their thoughts as a tortoise draws its limbs into its shell. Independent, not disturbing others, quenched: they wouldn’t blame anyone.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli names no speakers. I followed the setting of this part of the collection and the usual reading: a god speaks the first verse and the Buddha the other two. The opening note says this; please confirm you want it there.",
+      "Segment 2.4 ends with a quotation marker (-ti), which could mean the second verse is a separate speech. I followed the punctuation of the given text, which runs the second and third verses together as one reply.",
+      "'Parinibbuto' (3.4) literally means fully quenched, like a fire. I wrote 'his fires all gone out' to keep the image. 'Fires' is supplied, since the Pāli has only the one word. It describes a living person here, not someone who has died.",
+      "'Anissito' (3.3) means not dependent or not leaning. The Pāli doesn't say on what, so 'anything' is supplied. It is usually understood as not depending on craving and views.",
+      "'Sambādhā' (1.3) can mean narrow places or, more loosely, obstacles and troubles. I kept the physical image, 'tight places', because it fits with getting stuck and sinking.",
+      "The Pāli names no speakers. The draft gives verse 1 to a god and verses 2 and 3 to the Buddha, but verse 2 also ends with a quotation marker (vasānugoti). Should verses 2 and 3 stay one continuous reply, or could verse 2 belong to a different speaker?",
+      "Parinibbuto (3.4) is rendered 'his fires all gone out'. The Pāli word means fully quenched and does not mention fires separately. Is the spelled-out image acceptable, or would wording closer to the house word 'nirvana' be better?"
+    ]
+  }
+}

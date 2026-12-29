@@ -1,0 +1,68 @@
+{
+  "uid": "sn31.1",
+  "status": "AI draft, not reviewed",
+  "title": "Gods Who Live in Fragrant Plants",
+  "subtitle": "The Buddha lists the gods called gandhabbas by the scented places they live in. Told in plain modern English.",
+  "pali_name": "Suddhikasutta",
+  "category": "Life and death",
+  "tags": [
+    "gods",
+    "nature"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:38:29.818Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0887,
+    "output_tokens": 2076
+  },
+  "passages": [
+    {
+      "from": "sn31.1:1.1",
+      "to": "sn31.1:1.4",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery Anāthapiṇḍika had given. He said to the monks:\n\n\"Monks, I'll teach you about the gods who belong to the gandhabbas. Listen.\"\n\n*(Gandhabbas are a kind of god. Their name sounds like \"gandha,\" the Pāli word for scent.)*",
+      "pali": "Ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme …pe… bhagavā etadavoca: “gandhabbakāyike vo, bhikkhave, deve desessāmi. Taṁ suṇātha.",
+      "sujato": "At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. … The Buddha said this: “Mendicants, I will teach you about the gods of the centaur realm. Listen …"
+    },
+    {
+      "from": "sn31.1:1.5",
+      "to": "sn31.1:1.15",
+      "en": "\"Who are the gandhabba gods?\n\n1. There are gods who live in fragrant roots.\n2. There are gods who live in fragrant heartwood.\n3. There are gods who live in fragrant softwood.\n4. There are gods who live in fragrant inner bark.\n5. There are gods who live in fragrant outer bark.\n6. There are gods who live in fragrant leaves.\n7. There are gods who live in fragrant flowers.\n8. There are gods who live in fragrant fruit.\n9. There are gods who live in fragrant sap.\n10. There are gods who live in fragrant scents.",
+      "pali": "Katamā ca, bhikkhave, gandhabbakāyikā devā? Santi, bhikkhave, mūlagandhe adhivatthā devā. Santi, bhikkhave, sāragandhe adhivatthā devā. Santi, bhikkhave, pheggugandhe adhivatthā devā. Santi, bhikkhave, tacagandhe adhivatthā devā. Santi, bhikkhave, papaṭikagandhe adhivatthā devā. Santi, bhikkhave, pattagandhe adhivatthā devā. Santi, bhikkhave, pupphagandhe adhivatthā devā. Santi, bhikkhave, phalagandhe adhivatthā devā. Santi, bhikkhave, rasagandhe adhivatthā devā. Santi, bhikkhave, gandhagandhe adhivatthā devā.",
+      "sujato": "And what are the gods of the centaur realm? There are gods who live in fragrant roots, fragrant heartwood, fragrant softwood, fragrant bark, fragrant shoots, fragrant leaves, fragrant flowers, fragrant fruit, fragrant sap, and fragrant scents."
+    },
+    {
+      "from": "sn31.1:1.16",
+      "to": "sn31.1:1.16",
+      "en": "\"Monks, these are called the gandhabba gods.\"",
+      "pali": "Ime vuccanti, bhikkhave, gandhabbakāyikā devā”ti.",
+      "sujato": "These are called the gods of the centaur realm.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn31.1:1.17",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "gandhabbakāyikā devā: Sujato has 'gods of the centaur realm'. I kept the Pāli name 'gandhabba' with a short note, because 'centaur' would suggest the half-horse of Greek myth. Please confirm this as the house choice for the rest of SN 31.",
+      "papaṭikagandhe (1.10): Sujato has 'shoots'. Papaṭikā usually means the outer, flaking bark, as in the simile of the tree in MN 29, where it is listed separately from taca (bark). I used 'inner bark' for taca and 'outer bark' for papaṭikā to keep the two items distinct.",
+      "mūlagandhe and the parallel compounds can mean 'fragrant roots' or 'the scent of roots'. I followed the first reading, as Sujato does.",
+      "gandhagandhe (1.15) is literally 'scent-scent', and its exact meaning is unclear. It may be a catch-all for scents in general. I kept it close to the Pāli as 'fragrant scents'.",
+      "1.1 is abbreviated in the Pāli (…pe…). I filled it only with the Buddha speaking to the monks, and described Anāthapiṇḍikassa ārāme as the monastery Anāthapiṇḍika 'had given', which is common knowledge but not stated in this text.",
+      "sn31.1:1.9-1.10: The draft takes taca as inner bark and papaṭika as outer bark, which fits the order of tree parts in the heartwood similes (MN 29 and MN 30). Sujato has 'bark' and 'shoots'. Please confirm the inner/outer bark reading.",
+      "sn31.1:1.6-1.15: Compounds such as mūlagandhe can mean 'in fragrant roots' or 'in the scent of roots'. The draft follows the first. Should it stay, given that the last item, gandhagandhe, is literally 'in the scent of scents' and its exact meaning is unclear?"
+    ]
+  }
+}

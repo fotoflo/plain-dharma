@@ -1,0 +1,78 @@
+{
+  "uid": "sn13.3",
+  "status": "AI draft, not reviewed",
+  "title": "A Few Drops from Where the Rivers Meet",
+  "subtitle": "The Buddha uses the water of five great rivers to show how much suffering ends when someone first understands the teaching. Told in plain modern English.",
+  "pali_name": "Sambhejjaudakasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "wisdom",
+    "freedom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:46:17.362Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1028,
+    "output_tokens": 2899
+  },
+  "passages": [
+    {
+      "from": "sn13.3:1.1",
+      "to": "sn13.3:1.5",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, think of a place where the great rivers meet and flow together: the Ganges, the Yamunā, the Aciravatī, the Sarabhū, and the Mahī. Suppose a man scooped two or three drops of water out of it.\n\n\"What do you think, monks? Which is more: the two or three drops he took out, or the water where the rivers meet?\"",
+      "pali": "Sāvatthiyaṁ viharati. “Seyyathāpi, bhikkhave, yatthimā mahānadiyo saṁsandanti samenti, seyyathidaṁ— gaṅgā yamunā aciravatī sarabhū mahī, tato puriso dve vā tīṇi vā udakaphusitāni uddhareyya. Taṁ kiṁ maññatha, bhikkhave, katamaṁ nu kho bahutaraṁ, yāni vā dve vā tīṇi vā udakaphusitāni ubbhatāni yaṁ vā sambhejjaudakan”ti?",
+      "sujato": "At Sāvatthī. “Mendicants, there are places where the great rivers—the Ganges, Yamunā, Aciravatī, Sarabhū, and Mahī—join together and converge. Suppose a person was to draw two or three drops of water from such a place. What do you think, mendicants? Which is more: the two or three drops drawn out or the water in the confluence?”"
+    },
+    {
+      "from": "sn13.3:2.1",
+      "to": "sn13.3:2.3",
+      "en": "\"The water where the rivers meet is far more, sir. The two or three drops he took out are tiny. Next to all that water, they don't come to a hundredth of it, or a thousandth, or even a hundred-thousandth.\"",
+      "pali": "“Etadeva, bhante, bahutaraṁ yadidaṁ sambhejjaudakaṁ; appamattakāni dve vā tīṇi vā udakaphusitāni ubbhatāni. Neva satimaṁ kalaṁ upenti na sahassimaṁ kalaṁ upenti na satasahassimaṁ kalaṁ upenti sambhejjaudakaṁ upanidhāya dve vā tīṇi vā udakaphusitāni ubbhatānī”ti.",
+      "sujato": "“Sir, the water in the confluence is certainly more. The two or three drops drawn out are tiny. Compared to the water in the confluence, it’s not nearly a hundredth, a thousandth, or a hundred thousandth part.”"
+    },
+    {
+      "from": "sn13.3:2.4",
+      "to": "sn13.3:2.4",
+      "en": "\"It's the same, monks, for a noble disciple, a person who sees clearly and has understood the teaching. The suffering that's used up and gone is far more. What's left is tiny: seven more lives at the very most. Next to the whole mass of suffering that's already gone, it doesn't come to a hundredth of it, or a thousandth, or even a hundred-thousandth.\n\n\"That's how much good it does, monks, to understand the teaching. That's how much good it does to gain the eye that sees it.\"",
+      "pali": "“Evameva kho, bhikkhave …pe…",
+      "sujato": "“In the same way, for a noble disciple, the suffering that’s over and done with is more …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn13.3:2.5",
+      "pali": "dhammacakkhupaṭilābho”ti."
+    },
+    {
+      "id": "sn13.3:2.6",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn13.3:2.4",
+        "problem": "\"Since there are seven more lives at the very most\" turns what the Pāli identifies as the remainder into a reason, \"mass of suffering\" (dukkhakkhandha) was flattened, and \"the suffering that's over and done with\" is Sujato's own phrase.",
+        "pali": "Evameva kho, bhikkhave …pe… (filled from SN 13.1: dukkhaṁ yadidaṁ parikkhīṇaṁ pariyādiṇṇaṁ; appamattakaṁ avasiṭṭhaṁ … purimaṁ dukkhakkhandhaṁ parikkhīṇaṁ pariyādiṇṇaṁ upanidhāya yadidaṁ sattakkhattuṁparamatā)",
+        "before": "\"It's the same, monks, for a noble disciple, a person who sees clearly and has understood the teaching. The suffering that's over and done with is far more. What's left is tiny. Next to all the suffering that has ended, it doesn't come to a hundredth, or a thousandth, or even a hundred-thousandth, since there are seven more lives at the very most.\n\n\"That's how much good it does, monks, to understand the teaching. That's how much good it does to gain the eye that sees it.\""
+      }
+    ],
+    "open_questions": [
+      "Segment 2.4 is cut short in the Pāli (…pe…). The ending is filled in from my memory of the full wording in SN 13.1, the first talk in this chapter, which was not among the segments supplied. Please check it against that text.",
+      "Sambhejjaudaka is taken as the water at the place where the rivers meet, in line with the opening description and Sujato's 'confluence'. The Pāli names five rivers together, though they don't all meet at one spot on the map. The translation keeps the image as the Pāli gives it.",
+      "The Pāli of 2.4 is only \"Evameva kho, bhikkhave …pe…\". The ending is filled in from memory of the first talk in this chapter (SN 13.1), which was not in the supplied text. Please check it against that sutta.",
+      "In the SN 13.1 ending, \"yadidaṁ sattakkhattuṁparamatā\" is read here as naming what is left (at most seven more lives). Is that the best way to take the phrase?"
+    ]
+  }
+}

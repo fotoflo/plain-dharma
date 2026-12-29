@@ -1,0 +1,97 @@
+{
+  "uid": "iti45",
+  "status": "AI draft, not reviewed",
+  "title": "Enjoy Being Alone",
+  "subtitle": "The Buddha tells his monks to love time alone, and what they can expect from it. Told in plain modern English.",
+  "pali_name": "Paṭisallānasutta",
+  "category": "Meditation",
+  "tags": [
+    "solitude",
+    "meditation",
+    "freedom",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:26:22.915Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0955,
+    "output_tokens": 2322
+  },
+  "passages": [
+    {
+      "from": "iti45:1.1",
+      "to": "iti45:1.1",
+      "en": "I heard that this was said by the Buddha, the fully awakened one:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti45:2.1",
+      "to": "iti45:2.1",
+      "en": "\"Monks, enjoy being alone to meditate. Love it. Keep working at a calm mind within. Don't neglect deep meditation. Look deeply and see things as they are. Spend plenty of time in empty huts.",
+      "pali": "“Paṭisallānārāmā, bhikkhave, viharatha paṭisallānaratā, ajjhattaṁ cetosamathamanuyuttā, anirākatajjhānā, vipassanāya samannāgatā, brūhetāro suññāgārānaṁ.",
+      "sujato": "“Enjoy retreat, mendicants, love retreat. Be committed to inner serenity of the heart, don’t neglect absorption, be endowed with discernment, and frequent empty huts."
+    },
+    {
+      "from": "iti45:2.2",
+      "to": "iti45:2.3",
+      "en": "\"If you live like this, you can expect one of two results: full awakening in this very life or, if there's still some clinging left, never coming back to this world.\"\n\n*(Someone who never comes back is often called a non-returner. After death they're reborn in a high heaven, and they reach nirvana there.)*",
+      "pali": "Paṭisallānārāmānaṁ, bhikkhave, viharataṁ paṭisallānaratānaṁ ajjhattaṁ cetosamathamanuyuttānaṁ anirākatajjhānānaṁ vipassanāya samannāgatānaṁ brūhetānaṁ suññāgārānaṁ dvinnaṁ phalānaṁ aññataraṁ phalaṁ pāṭikaṅkhaṁ— diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā”ti.",
+      "sujato": "A mendicant who enjoys retreat can expect one of two results: enlightenment in this very life, or if there’s residue left behind, non-return.”"
+    },
+    {
+      "from": "iti45:2.4",
+      "to": "iti45:2.5",
+      "en": "That's what the Buddha said. And about this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti45:3.1",
+      "to": "iti45:4.4",
+      "en": "> \"Those with peaceful minds, who are wise,  \n> who are mindful and meditate,  \n> see deeply and rightly into how things are,  \n> with no longing for pleasures.\n>\n> \"Peaceful, and happy to be careful,  \n> seeing the danger in being careless,  \n> they cannot fall back.  \n> They are close to nirvana.\"",
+      "pali": "“Ye santacittā nipakā, satimanto ca jhāyino; Sammā dhammaṁ vipassanti, kāmesu anapekkhino. Appamādaratā santā, pamāde bhayadassino; Abhabbā parihānāya, nibbānasseva santike”ti.",
+      "sujato": "“With minds at peace, alert, mindful and meditative, they rightly discern the Dhamma, unconcerned for sensual pleasures. Delighting in diligence, peaceful, seeing fear in negligence, such a one can’t decline, and has drawn near to extinguishment.”"
+    },
+    {
+      "from": "iti45:5.1",
+      "to": "iti45:5.1",
+      "en": "This too was said by the Buddha. That's what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti45:5.2",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti45:3.1",
+        "problem": "\"Loving to take care\" is awkward and can be read as looking after other people, which hides the exact pair appamāda/pamāda (being careful/being careless); the second stanza also lacks its opening quote mark.",
+        "pali": "Appamādaratā santā, pamāde bhayadassino",
+        "before": "> \"Those with peaceful minds, who are wise,  \n> who are mindful and meditate,  \n> see deeply and rightly into how things are,  \n> with no longing for pleasures.\n>\n> Peaceful, loving to take care,  \n> seeing the danger in carelessness,  \n> they cannot fall back.  \n> They are close to nirvana.\""
+      }
+    ],
+    "open_questions": [
+      "2.3 upādisese: this can mean a remainder of clinging or, more loosely, 'something left over' (Sujato: 'residue'). I followed the reading 'some clinging left', since the contrast is with full awakening in this life.",
+      "2.1 brūhetāro suññāgārānaṁ: literally 'those who increase (or devote themselves to) empty huts'. I took it in the usual sense of spending a lot of time in them.",
+      "3.3 dhammaṁ: this could be 'the teaching' (Sujato: 'the Dhamma') or the way things are. I chose 'how things are' because it is the object of vipassanti, seeing deeply.",
+      "2.3 anāgāmitā: the text only says 'non-return'. 'To this world' and the italic note about rebirth in a high heaven come from the standard explanation elsewhere in the canon, not from this sutta.",
+      "iti45:2.3 `sati vā upādisese`: the draft reads the remainder as leftover clinging. It could also be a more neutral \"if there's something left over\". Should the wording name clinging or leave it open?",
+      "iti45:3.3 `sammā dhammaṁ vipassanti`: singular `dhammaṁ` could mean the teaching or truth, or how things are. The draft chooses \"how things are\". Is that the preferred reading?"
+    ]
+  }
+}

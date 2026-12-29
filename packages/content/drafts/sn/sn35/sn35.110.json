@@ -1,0 +1,72 @@
+{
+  "uid": "sn35.110",
+  "status": "AI draft, not reviewed",
+  "title": "What We Cling To, and the Clinging",
+  "subtitle": "The Buddha separates the six senses from the clinging itself. Told in plain modern English.",
+  "pali_name": "Upādāniyasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T15:00:58.433Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0796,
+    "output_tokens": 1979
+  },
+  "passages": [
+    {
+      "from": "sn35.110:1.1",
+      "to": "sn35.110:1.3",
+      "en": "The Buddha said to the monks:\n\n\"I'll teach you about the things that get clung to, and about the clinging. Listen.\n\n\"What are the things that get clung to? And what is the clinging?",
+      "pali": "“Upādāniye ca, bhikkhave, dhamme desessāmi upādānañca. Taṁ suṇātha. Katame ca, bhikkhave, upādāniyā dhammā, katamañca upādānaṁ?",
+      "sujato": "“Mendicants, I will teach you the things that fuel grasping, and the grasping. Listen … What are the things that fuel grasping? And what is the grasping?"
+    },
+    {
+      "from": "sn35.110:1.4",
+      "to": "sn35.110:1.8",
+      "en": "1. \"**The eye** is a thing that gets clung to. The clinging is the wanting and passion you have for it.\n2. \"**The ear** is a thing that gets clung to. The clinging is the wanting and passion you have for it.\n3. \"**The nose** is a thing that gets clung to. The clinging is the wanting and passion you have for it.\n4. \"**The tongue** is a thing that gets clung to. The clinging is the wanting and passion you have for it.\n5. \"**The body** is a thing that gets clung to. The clinging is the wanting and passion you have for it.\n6. \"**The mind** is a thing that gets clung to. The clinging is the wanting and passion you have for it.",
+      "pali": "Cakkhuṁ, bhikkhave, upādāniyo dhammo. Yo tattha chandarāgo, taṁ tattha upādānaṁ …pe… jivhā upādāniyo dhammo …pe… mano upādāniyo dhammo. Yo tattha chandarāgo, taṁ tattha upādānaṁ.",
+      "sujato": "The eye is something that fuels grasping. The desire and greed for it is the grasping. The ear … nose … tongue … body … mind is something that fuels grasping. The desire and greed for it is the grasping."
+    },
+    {
+      "from": "sn35.110:1.9",
+      "to": "sn35.110:1.9",
+      "en": "\"Those are called the things that get clung to, and that is the clinging.\"",
+      "pali": "Ime vuccanti, bhikkhave, upādāniyā dhammā, idaṁ upādānan”ti.",
+      "sujato": "These are called the things that fuel grasping, and this is the grasping.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn35.110:1.10",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn35.110:1.4",
+        "problem": "\"The desire and greed for it is the...\" repeats Sujato's sentence almost word for word, six times, and it reads stiffly.",
+        "pali": "Yo tattha chandarāgo, taṁ tattha upādānaṁ",
+        "before": "1. \"**The eye** is a thing that gets clung to. The desire and greed for it is the clinging.\n2. \"**The ear** is a thing that gets clung to. The desire and greed for it is the clinging.\n3. \"**The nose** is a thing that gets clung to. The desire and greed for it is the clinging.\n4. \"**The tongue** is a thing that gets clung to. The desire and greed for it is the clinging.\n5. \"**The body** is a thing that gets clung to. The desire and greed for it is the clinging.\n6. \"**The mind** is a thing that gets clung to. The desire and greed for it is the clinging."
+      }
+    ],
+    "open_questions": [
+      "upādāniya (1.1 and throughout): read here as 'that can be clung to', the object of clinging. Sujato takes it as 'that fuels grasping', drawing on upādāna's other sense of 'fuel'. The line 'the desire and greed for it (tattha) is the clinging' fits the object reading well, but both are defensible. 'Gets clung to' is also slightly stronger than 'can be clung to'.",
+      "The opening line 'The Buddha said to the monks' is not in the segments given. It is supplied from the address 'bhikkhave' and the house style, to show who is speaking.",
+      "1.5 and 1.6: the Pāli abbreviates with …pe… and names only the eye, tongue and mind. The ear, nose and body are filled in from the standard list of six senses.",
+      "upādāniya: the draft's \"things that get clung to\" follows the common reading \"that can be clung to\"; Sujato reads it as \"things that fuel grasping\", drawing on upādāna as fuel. Should it be \"can be clung to\", which shows more clearly that the eye and the rest are only clung to when there is wanting for them?"
+    ]
+  }
+}

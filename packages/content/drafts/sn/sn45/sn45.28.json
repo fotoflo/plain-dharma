@@ -1,0 +1,67 @@
+{
+  "uid": "sn45.28",
+  "status": "AI draft, not reviewed",
+  "title": "What Deep Focus Rests On",
+  "subtitle": "The Buddha names the seven things that support the right kind of deep focus. Told in plain modern English.",
+  "pali_name": "Samādhisutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "focus",
+    "eightfold path",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:18:42.897Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0739,
+    "output_tokens": 1726
+  },
+  "passages": [
+    {
+      "from": "sn45.28:1.1",
+      "to": "sn45.28:1.3",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, I'll teach you about the noble way of focusing deeply, with what it depends on and what equips it. Listen.",
+      "pali": "Sāvatthinidānaṁ. “Ariyaṁ vo, bhikkhave, sammāsamādhiṁ desessāmi saupanisaṁ saparikkhāraṁ. Taṁ suṇātha.",
+      "sujato": "At Sāvatthī. “Mendicants, I will teach you noble right immersion with its vital conditions and its prerequisites. Listen …"
+    },
+    {
+      "from": "sn45.28:1.4",
+      "to": "sn45.28:1.5",
+      "en": "\"What is the noble way of focusing deeply, with what it depends on and what equips it? There are these seven things:\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful",
+      "pali": "Katamo ca, bhikkhave, ariyo sammāsamādhi saupaniso saparikkhāro? Seyyathidaṁ—sammādiṭṭhi …pe… sammāsati.",
+      "sujato": "And what is noble right immersion with its vital conditions and its prerequisites? There are right view, right purpose, right speech, right action, right livelihood, right effort, and right mindfulness."
+    },
+    {
+      "from": "sn45.28:1.6",
+      "to": "sn45.28:1.7",
+      "en": "\"When the mind is gathered into one, equipped with these seven, that's called the noble way of focusing deeply, 'with what it depends on' and also 'with what equips it.'\"\n\n*(This is often called Right Concentration, the last step of the Noble Eightfold Path. The seven things listed are the other steps.)*",
+      "pali": "Yā kho, bhikkhave, imehi sattahaṅgehi cittassa ekaggatā saparikkhāratā— ayaṁ vuccati, bhikkhave, ariyo sammāsamādhi saupaniso itipi saparikkhāro itipī”ti.",
+      "sujato": "Unification of mind with these seven factors as prerequisites is called noble right immersion ‘with its vital conditions’ and also ‘with its prerequisites’.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn45.28:1.8",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "saupanisaṁ (1.2, 1.4, 1.7): upanisā can mean a supporting condition or cause, or something closely connected. I took it as 'what it depends on', which fits the seven factors serving as supports and agrees with Sujato's 'vital conditions'.",
+      "saparikkhāraṁ (1.2, 1.4, 1.7) and saparikkhāratā (1.6): parikkhāra means equipment, requisites or accessories. I used 'what equips it' to keep it distinct from upanisā. Sujato has 'prerequisites'. The Pāli does not say outright that the seven must be completed first.",
+      "saparikkhāratā (1.6): the Pāli has an abstract noun, literally 'one-pointedness of mind, the state of being equipped with these seven factors'. I read it as describing the one-pointedness, as in the parallel wording in MN 117 (parikkhatā).",
+      "The Pāli abbreviates the list in 1.5 (…pe…). I filled in the five missing factors from the standard eightfold path.",
+      "saupanisaṁ saparikkhāraṁ (1.2, 1.4, 1.7): the draft has 'what it depends on' and 'what equips it'. Upanisa can mean a supporting condition or basis, and parikkhāra means equipment or requisites. The seven factors are explicitly called the parikkhāra (sattahaṅgehi ... saparikkhāratā), and the closing line applies both terms to the same thing. Should the two stay as distinct as they are here, and is 'what equips it' plain enough for a first-time reader?"
+    ]
+  }
+}

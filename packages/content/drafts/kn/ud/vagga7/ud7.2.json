@@ -1,0 +1,76 @@
+{
+  "uid": "ud7.2",
+  "status": "AI draft, not reviewed",
+  "title": "Teaching Someone Who Is Already Free",
+  "subtitle": "Sāriputta keeps teaching a monk he thinks still has more to learn, and the Buddha responds with a short verse. Told in plain modern English.",
+  "pali_name": "Dutiyalakuṇḍakabhaddiyasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "teachers",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:17:34.034Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.095,
+    "output_tokens": 2496
+  },
+  "passages": [
+    {
+      "from": "ud7.2:1.1",
+      "to": "ud7.2:1.3",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery that Anāthapiṇḍika had given.\n\nAt that time, Sāriputta was teaching a monk called Bhaddiya the Dwarf. Sāriputta thought Bhaddiya was still in training, so he taught him all the more. In many different ways he explained the teaching to him, urged him to take it up, fired him up, and gladdened him.\n\n*(Someone \"in training\" is sure to wake up fully, but hasn't got there yet.)*",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena āyasmā sāriputto āyasmantaṁ lakuṇḍakabhaddiyaṁ sekhaṁ maññamāno bhiyyoso mattāya anekapariyāyena dhammiyā kathāya sandasseti samādapeti samuttejeti sampahaṁseti.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Now at that time Venerable Sāriputta was educating, encouraging, firing up, and inspiring Venerable Bhaddiya the Dwarf in even more ways with a Dhamma talk, thinking that he was still a trainee."
+    },
+    {
+      "from": "ud7.2:2.1",
+      "to": "ud7.2:2.1",
+      "en": "The Buddha saw Sāriputta teaching Bhaddiya like this, all the more and in many different ways, because he thought Bhaddiya was still in training.",
+      "pali": "Addasā kho bhagavā āyasmantaṁ sāriputtaṁ āyasmantaṁ lakuṇḍakabhaddiyaṁ sekhaṁ maññamānaṁ bhiyyoso mattāya anekapariyāyena dhammiyā kathāya sandassentaṁ samādapentaṁ samuttejentaṁ sampahaṁsentaṁ.",
+      "sujato": "The Buddha saw what was happening."
+    },
+    {
+      "from": "ud7.2:3.1",
+      "to": "ud7.2:4.4",
+      "en": "The Buddha understood what this meant, and he spoke this verse from the heart:\n\n> \"He has cut the cycle and gone where there is no more wanting.  \n> The stream has dried up. It doesn't flow.  \n> The cycle is cut. It doesn't turn.  \n> This itself is the end of suffering.\"",
+      "pali": "Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Acchecchi vaṭṭaṁ byagā nirāsaṁ, Visukkhā saritā na sandati; Chinnaṁ vaṭṭaṁ na vattati, Esevanto dukkhassā”ti.",
+      "sujato": "Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment: “They’ve cut the cycle, gone to the wishless; the streams are dried, they flow no more. Cut, the cycle no longer spins. Just this is the end of suffering.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud7.2:4.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ud7.2:3.1",
+        "problem": "The Pāli has one stream with a singular verb, not \"streams\"; \"the place without wishes\" is stiff and adds a \"place\"; and \"They flow no more\" and \"Just this is the end of suffering\" repeat Sujato's wording.",
+        "pali": "byagā nirāsaṁ; Visukkhā saritā na sandati (singular verb; the plural would be sandanti); Esevanto dukkhassa",
+        "before": "The Buddha understood what this meant, and he spoke this verse from the heart:\n\n> \"He has cut the cycle and reached the place without wishes.  \n> The streams have dried up. They flow no more.  \n> The cycle is cut. It turns no more.  \n> Just this is the end of suffering.\""
+      }
+    ],
+    "open_questions": [
+      "4.1: The verbs acchecchi and byagā are singular with no stated subject. I read them as 'he', meaning Bhaddiya, as the story implies. Sujato uses a general 'they'.",
+      "4.1: nirāsaṁ can be read as the wishless state that is reached (nirvana), or as describing the person, 'free of wishes'. I followed the first reading, as Sujato does.",
+      "Title and 1.3: The Pāli never says outright that Bhaddiya was already fully awakened. It says only that Sāriputta 'thought' he was still a trainee (sekhaṁ maññamāno), and the verse implies the rest. The title states it openly, so please check you are happy with that.",
+      "1.3: Lakuṇḍaka is a nickname for Bhaddiya's very short stature. I kept 'the Dwarf' rather than softening it.",
+      "1.3: The note on 'in training' explains sekha in its standard sense: someone who has reached at least the first stage of awakening but is not yet fully awakened. The explanation is not in the Pāli of this talk.",
+      "4.1 nirāsaṁ: literally \"without hope or longing\" (āsā). It is taken here as the goal he has reached, nirvana as the end of wanting. Should it instead describe the person, \"he has become free of wanting\"?",
+      "4.2 saritā: the singular verb sandati points to one stream, but Sujato translates it as plural. Is the singular right here, and should the reader be told that the stream is usually understood as craving?"
+    ]
+  }
+}

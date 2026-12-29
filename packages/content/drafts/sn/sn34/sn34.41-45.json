@@ -1,0 +1,85 @@
+{
+  "uid": "sn34.41-45",
+  "status": "AI draft, not reviewed",
+  "title": "Four Kinds of Meditators: What the Mind Rests On",
+  "subtitle": "Five short talks on the skills of deep focus, and which meditator is the best. Told in plain modern English.",
+  "pali_name": "Ārammaṇamūlakagocarasuttādipañcaka",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:46:05.626Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.139,
+    "output_tokens": 4803
+  },
+  "passages": [
+    {
+      "from": "sn34.41-45:1.1",
+      "to": "sn34.41-45:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"There are four kinds of meditators. Which four?",
+      "pali": "Sāvatthinidānaṁ …",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn34.41-45:1.2",
+      "to": "sn34.41-45:1.5",
+      "en": "1. \"One is skilled in what the mind rests on in deep focus, but not in the territory of deep focus.\n2. \"One is skilled in the territory of deep focus, but not in what the mind rests on.\n3. \"One isn't skilled in either.\n4. \"One is skilled in both: what the mind rests on in deep focus, and the territory of deep focus.",
+      "pali": "“samādhismiṁ ārammaṇakusalo hoti, na samādhismiṁ gocarakusalo … samādhismiṁ gocarakusalo hoti, na samādhismiṁ ārammaṇakusalo … neva samādhismiṁ ārammaṇakusalo hoti, na ca samādhismiṁ gocarakusalo … samādhismiṁ ārammaṇakusalo ca hoti, samādhismiṁ gocarakusalo ca.",
+      "sujato": "“One meditator is skilled in the supports for immersion but not in the territory of immersion. …”"
+    },
+    {
+      "from": "sn34.41-45:1.6",
+      "to": "sn34.41-45:1.8",
+      "en": "\"Of these four, the meditator who is skilled in both is the first, the best, the leader, the highest, and the finest.\n\n\"From a cow comes milk, from milk comes curds, from curds comes butter, from butter comes ghee, and from ghee comes the cream of the ghee. That is said to be the best of them all. In the same way, the meditator who is skilled in both is the first of the four, the best, the leader, the highest, and the finest.\"",
+      "pali": "Tatra, bhikkhave, yvāyaṁ jhāyī …pe… uttamo ca pavaro cā”ti. Ekacattālīsamaṁ.",
+      "sujato": ""
+    },
+    {
+      "from": "sn34.41-45:1.9",
+      "to": "sn34.41-45:1.9",
+      "heading": "The Other Four Talks",
+      "en": "*(The original tells us to fill in the rest of this set of five the same way as the sets before it. The other four talks are the same as this one, with one change. They all start from skill in what the mind rests on, but in place of the territory of deep focus, each has one of these:)*\n\n1. Skill in directing the mind in deep focus\n2. Practicing deep focus with care\n3. Practicing deep focus steadily, without letting up\n4. Doing what helps deep focus\n\nIn each talk, one meditator is skilled in what the mind rests on, but doesn't have the other quality. One has the other quality, but isn't skilled in what the mind rests on. One has neither, and one has both. And each time, the one who has both is the best of the four.",
+      "pali": "(Purimamūlakāni viya yāva pañcacattālīsamā ārammaṇamūlakasappāyakārīsuttā pañca suttāni pūretabbāni.)",
+      "sujato": "(These five discourses should be told in full as the previous set.)"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn34.41-45:1.10",
+      "pali": "(Ārammaṇamūlakaṁ.)"
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn34.41-45:1.9",
+        "problem": "Right after a numbered list of four skills, \"the first but not the second\" reads as items 1 and 2 of that list, so the reader loses which two skills are being compared; the constant skill (what the mind rests on) has to be named.",
+        "pali": "Purimamūlakāni viya yāva pañcacattālīsamā ārammaṇamūlakasappāyakārīsuttā pañca suttāni pūretabbāni (with the pattern ārammaṇakusalo hoti, na … gocarakusalo … ārammaṇakusalo ca hoti … gocarakusalo ca)",
+        "before": "*(The original tells us to fill in the rest of this set of five the same way as the sets before it. The other four talks are the same as this one, with one change. Each keeps skill in what the mind rests on, and pairs it with something else in place of the territory of deep focus:)*\n\n1. Skill in directing the mind in deep focus\n2. Practicing deep focus with care\n3. Practicing deep focus steadily, without letting up\n4. Doing what helps deep focus\n\nEach time, one meditator has the first but not the second, one has the second but not the first, one has neither, and one has both. And each time, the one who has both is the best of the four."
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is heavily abbreviated. The opening line about four kinds of meditators, the full list of praise, and the cow's milk comparison are filled in from the standard pattern of the earlier talks in SN 34, recalled rather than supplied with the segments. Please check them against SN 34.1.",
+      "The closing note (1.9) names only the last of the remaining talks, on doing what helps (sappāyakārī). The three between it and the first (abhinīhāra, sakkaccakārī, sātaccakārī) are supplied from the usual order of skills in SN 34. Should the site spell them out, as here, or publish only the first talk?",
+      "Ārammaṇa is translated as 'what the mind rests on', meaning the object or support of meditation. Sujato has 'supports'.",
+      "Gocara literally means a pasture or range. It is kept as 'territory', which is also Sujato's word, because the text doesn't explain it. It may mean the area the meditation covers or the right setting for it.",
+      "Samādhi is translated as 'deep focus' to match the house wording 'focusing deeply'. Sujato has 'immersion'.",
+      "Mokkha in the list of praise is read as 'leader' or 'foremost' (compare pāmokkha), not as 'liberation'.",
+      "gocara (1.2-1.5): \"territory\" is close to the literal sense (pasture, range), but it is also Sujato's word and may not mean much to a new reader. Should it become something like \"the range of deep focus\"? Any change should be made across all the SN 34 talks.",
+      "ārammaṇa (1.2-1.5): the draft takes it as the object the mind rests on, while Sujato has \"supports\". Is the meditation object the right reading here, and is it distinct enough from gocara?",
+      "abhinīhāra (1.9, supplied from the earlier sets): is \"directing the mind in deep focus\" right, or does it mean directing the focused mind onward to something further?"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "uid": "thag1.25",
+  "status": "AI draft, not reviewed",
+  "title": "Nandiya's Warning to Māra",
+  "subtitle": "A monk named Nandiya warns the Dark One what comes of attacking an awakened mind. Told in plain modern English.",
+  "pali_name": "Nandiyattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "karma",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:09:24.613Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0727,
+    "output_tokens": 2034
+  },
+  "passages": [
+    {
+      "from": "thag1.25:1.1",
+      "to": "thag1.25:1.4",
+      "en": "> There are monks whose minds shine constantly,  \n> minds that have reached the fruit.  \n> Attack a monk like that, Dark One,  \n> and you'll come to suffering.\n\n*(\"The fruit\" is what the practice leads to: awakening. \"Dark One\" is a name for Māra, the tempter in these talks, the one who tries to keep people from waking up.)*",
+      "pali": "“Obhāsajātaṁ phalagaṁ, cittaṁ yassa abhiṇhaso; Tādisaṁ bhikkhumāsajja, kaṇha dukkhaṁ nigacchasī”ti.",
+      "sujato": "Dark One, after attacking such a monk— one who has arrived at the fruit, and whose mind is always full of light— you’ll fall into suffering."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.25:1.5",
+      "pali": "… Nandiyo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.25:1.1",
+        "problem": "The draft reuses Sujato's phrase \"mind is always full of light\", makes the monk rather than his mind the one that has reached the fruit, leaves \"the fruit of the path\" unexplained, and strings \"when\" and \"if\" together in a sentence that is hard to follow.",
+        "pali": "Obhāsajātaṁ phalagaṁ, cittaṁ yassa abhiṇhaso (both words describe cittaṁ, the mind); Tādisaṁ bhikkhumāsajja",
+        "before": "> When a monk's mind is always full of light,  \n> and he has reached the fruit of the path,  \n> if you attack a monk like that, Dark One,  \n> you're headed for suffering.\n\n*(\"Dark One\" is a name for Māra, the tempter in these talks, the one who tries to keep people from waking up.)*"
+      }
+    ],
+    "open_questions": [
+      "\"Phalagaṁ\" (\"gone to the fruit\") does not say which fruit. The commentary takes it as the highest one, full awakening (arahantship). The verse here says \"the fruit of the path\", which adds \"of the path\" to make the word understandable. The title and subtitle are editorial, and the subtitle's \"awakened mind\" follows the commentary's reading.",
+      "\"Obhāsajātaṁ\" (\"become light, luminous\") and \"phalagaṁ\" both agree grammatically with \"cittaṁ\", so the Pāli can be read as saying that the mind itself has reached the fruit. Like Sujato, this version says it of the monk.",
+      "\"Kaṇha\" (\"Dark One\") is taken as Māra, following the traditional background story and the common use of this name for him. The verse itself does not name Māra, so the title and the note depend on that identification.",
+      "\"Āsajja\" can mean attacking, or approaching and provoking. \"Attack\" was chosen because it fits the warning.",
+      "Does phalagaṁ (\"gone to the fruit\") describe the mind, as the grammar with cittaṁ suggests, or the monk, as Sujato has it? The correction follows the grammar. A reader of Pāli should also confirm that the fruit here means full awakening (arahantship), as the note implies.",
+      "The subtitle says Nandiya warns against attacking \"an awakened mind\", but in the Pāli the one attacked is the monk (bhikkhumāsajja). Consider \"what comes of attacking an awakened monk\".",
+      "The verse itself names neither Nandiya nor Māra: it only says kaṇha (\"Dark One\"). Both names rest on the collection's attribution and the traditional background story, so please confirm they belong in the title and subtitle."
+    ]
+  }
+}

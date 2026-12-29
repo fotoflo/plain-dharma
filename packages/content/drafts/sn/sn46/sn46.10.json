@@ -1,0 +1,100 @@
+{
+  "uid": "sn46.10",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Qualities Found Only in the Buddha's Training",
+  "subtitle": "The Buddha names seven qualities that lead to waking up, and says where they arise. Told in plain modern English.",
+  "pali_name": "Dutiyauppannasutta",
+  "category": "Meditation",
+  "tags": [
+    "mindfulness",
+    "focus",
+    "effort",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:32:37.123Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0779,
+    "output_tokens": 2100
+  },
+  "passages": [
+    {
+      "from": "sn46.10:1.1",
+      "to": "sn46.10:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are seven qualities that lead to waking up. When they're developed and practiced often, they arise where they hadn't arisen before, but only in a Buddha's training, nowhere else. Which seven?",
+      "pali": "“Sattime, bhikkhave, bojjhaṅgā bhāvitā bahulīkatā anuppannā uppajjanti, nāññatra sugatavinayā. Katame satta?",
+      "sujato": "“Mendicants, these seven awakening factors don’t arise to be developed and cultivated apart from the Holy One’s training. What seven?"
+    },
+    {
+      "from": "sn46.10:1.3",
+      "to": "sn46.10:1.3",
+      "en": "1. Mindfulness\n2. Looking closely into the teaching\n3. Energy\n4. Joy\n5. Calm\n6. Deep focus\n7. Balance",
+      "pali": "Satisambojjhaṅgo …pe… upekkhāsambojjhaṅgo—",
+      "sujato": "The awakening factors of mindfulness, investigation of principles, energy, rapture, tranquility, immersion, and equanimity."
+    },
+    {
+      "from": "sn46.10:1.4",
+      "to": "sn46.10:1.4",
+      "en": "\"When these seven qualities are developed and practiced often, they arise where they hadn't arisen before, but only in a Buddha's training, nowhere else.\"\n\n*(These are often called the Seven Factors of Awakening.)*",
+      "pali": "ime kho, bhikkhave, satta bojjhaṅgā bhāvitā bahulīkatā anuppannā uppajjanti, nāññatra sugatavinayā”ti.",
+      "sujato": "These seven awakening factors don’t arise to be developed and cultivated apart from the Holy One’s training.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn46.10:1.5",
+      "pali": "Dasamaṁ."
+    },
+    {
+      "id": "sn46.10:1.6",
+      "pali": "Pabbatavaggo paṭhamo."
+    },
+    {
+      "id": "sn46.10:2.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "sn46.10:2.1",
+      "pali": "Himavantaṁ kāyaṁ sīlaṁ,"
+    },
+    {
+      "id": "sn46.10:2.2",
+      "pali": "vatthaṁ bhikkhu ca kuṇḍali;"
+    },
+    {
+      "id": "sn46.10:2.3",
+      "pali": "Kūṭañca upavānañca,"
+    },
+    {
+      "id": "sn46.10:2.4",
+      "pali": "uppannā apare duveti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn46.10:1.1",
+        "problem": "The quotation is closed after \"Which seven?\", which cuts the Buddha's list off from his speech, though he is still speaking until the end of 1.4.",
+        "pali": "Katame satta? Satisambojjhaṅgo …pe… upekkhāsambojjhaṅgo— … nāññatra sugatavinayā”ti (the quotation closes only here)",
+        "before": "The Buddha said to the monks:\n\n\"There are seven qualities that lead to waking up. When they're developed and practiced often, they arise where they hadn't arisen before, but only in a Buddha's training, nowhere else. Which seven?"
+      }
+    ],
+    "open_questions": [
+      "The grammar of \"bhāvitā bahulīkatā anuppannā uppajjanti\" is compressed. Sujato takes it as the factors not arising \"to be developed and cultivated\" outside the training. This draft reads it more literally: developed and practiced often, the unarisen factors arise, but only in the training.",
+      "\"Sugata\" (literally \"well-gone\", Sujato's \"Holy One\") is a title of the Buddha. It is given here as \"a Buddha's training\", though it could also be \"the Buddha's training\", meaning Gotama's in particular.",
+      "\"Dhammavicaya\" is given as \"looking closely into the teaching\". \"Dhamma\" here could also mean things or mental qualities in general, as in Sujato's \"investigation of principles\".",
+      "The Pāli abbreviates the list with …pe…, naming only the first and last factors. The middle five are filled in from the standard list. The opening line \"The Buddha said to the monks\" is also supplied, from the address \"bhikkhave\".",
+      "In \"bhāvitā bahulīkatā anuppannā uppajjanti\", how do the participles relate to the verb? The draft reads \"when developed and practiced often, they arise where they hadn't arisen before\"; Sujato reads \"don't arise to be developed and cultivated apart from…\". The draft stays close to the word order, but it can sound odd that something is developed before it has arisen.",
+      "The second quality is hidden by …pe… here and is dhammavicaya in the full list. Does \"dhamma\" mean the teaching (as in the draft) or things and mental qualities as they are experienced? Both readings have support."
+    ]
+  }
+}

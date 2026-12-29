@@ -1,0 +1,61 @@
+{
+  "uid": "an6.66",
+  "status": "AI draft, not reviewed",
+  "title": "Six Things to Give Up",
+  "subtitle": "The Buddha lists six things that stand between a person and full awakening. Told in plain modern English.",
+  "pali_name": "Arahattasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "laziness",
+    "doubt",
+    "effort",
+    "faith",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:47:24.378Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.063,
+    "output_tokens": 1188
+  },
+  "passages": [
+    {
+      "from": "an6.66:1.1",
+      "to": "an6.66:1.4",
+      "en": "\"Monks, there are six things you have to give up. If you don't, you can't become fully awakened. Which six?\n\n1. Dullness\n2. Drowsiness\n3. Restlessness\n4. Regret\n5. Lack of faith\n6. Carelessness\n\n\"If you don't give up these six things, you can't become fully awakened.\n\n*(The original says \"arahatta,\" the state of an arahant: someone who is completely free and won't be born again.)*",
+      "pali": "“Cha, bhikkhave, dhamme appahāya abhabbo arahattaṁ sacchikātuṁ. Katame cha? Thinaṁ, middhaṁ, uddhaccaṁ, kukkuccaṁ, assaddhiyaṁ, pamādaṁ— ime kho, bhikkhave, cha dhamme appahāya abhabbo arahattaṁ sacchikātuṁ.",
+      "sujato": "“Mendicants, without giving up six things you can’t realize perfection. What six? Dullness, drowsiness, restlessness, remorse, lack of faith, and negligence. Without giving up these six things you can’t realize perfection."
+    },
+    {
+      "from": "an6.66:2.1",
+      "to": "an6.66:2.4",
+      "en": "\"If you do give up six things, you can become fully awakened. Which six? The same ones: dullness, drowsiness, restlessness, regret, lack of faith, and carelessness.\n\n\"If you give up these six things, you can become fully awakened.\"",
+      "pali": "Cha, bhikkhave, dhamme pahāya bhabbo arahattaṁ sacchikātuṁ. Katame cha? Thinaṁ, middhaṁ, uddhaccaṁ, kukkuccaṁ, assaddhiyaṁ, pamādaṁ— ime kho, bhikkhave, cha dhamme pahāya bhabbo arahattaṁ sacchikātun”ti.",
+      "sujato": "After giving up six things you can realize perfection. What six? Dullness, drowsiness, restlessness, remorse, lack of faith, and negligence. After giving up these six things you can realize perfection.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.66:2.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "\"Arahattaṁ sacchikātuṁ\" is literally \"to realize arahantship.\" I used \"become fully awakened,\" following the Kassapa talk, and explained the term in a note. Is that the house wording you want for arahatta?",
+      "\"Kukkucca\" can mean remorse over what you've done or a more general worry. I chose \"regret\"; the published mindfulness talk says \"worry\" for the same word in the five obstacles.",
+      "The Pāli names no speaker or place. I left it that way, but the published short talks open with \"The Buddha said to the monks:\". Should that line be added here for consistency?",
+      "Kukkucca is \"regret\" here, but the published mindfulness talk has \"restlessness and worry\" for uddhacca-kukkucca. Both are defensible (the word covers remorse and uneasy scruples about what one has done or not done). Should the site settle on one word?"
+    ]
+  }
+}

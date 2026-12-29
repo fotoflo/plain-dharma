@@ -1,0 +1,86 @@
+{
+  "uid": "an3.94",
+  "status": "AI draft, not reviewed",
+  "title": "Like the Autumn Sun",
+  "subtitle": "What falls away when someone first sees the truth, and what they leave behind after that. Told in plain modern English.",
+  "pali_name": "Saradasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "wisdom",
+    "doubt",
+    "rebirth",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:42:22.997Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0959,
+    "output_tokens": 2557
+  },
+  "passages": [
+    {
+      "from": "an3.94:1.1",
+      "to": "an3.94:1.1",
+      "en": "\"Monks, think of autumn, when the sky is clear and the clouds are gone. The sun climbs up the sky and drives away all the darkness in the air, and it shines, and blazes, and gleams.",
+      "pali": "“Seyyathāpi, bhikkhave, saradasamaye viddhe vigatavalāhake deve ādicco nabhaṁ abbhussakkamāno sabbaṁ ākāsagataṁ tamagataṁ abhivihacca bhāsate ca tapate ca virocati ca.",
+      "sujato": "“In the autumn, the heavens are sunny and cloudless. And as the sun is rising to the firmament, having dispelled all the darkness of space, it shines and glows and dazzles."
+    },
+    {
+      "from": "an3.94:2.1",
+      "to": "an3.94:2.2",
+      "en": "\"It's the same when the clear, spotless eye that sees the truth opens in a noble disciple. As soon as they see, three chains fall away:\n\n1. The belief that there's a self in body or mind\n2. Doubt\n3. Clinging to rules and rituals\n\n*(This first sight of the truth is often called stream-entry. The \"chains\", or fetters, are what tie a person to being born again and again.)*",
+      "pali": "Evamevaṁ kho, bhikkhave, yato ariyasāvakassa virajaṁ vītamalaṁ dhammacakkhuṁ uppajjati, saha dassanuppādā, bhikkhave, ariyasāvakassa tīṇi saṁyojanāni pahīyanti— sakkāyadiṭṭhi, vicikicchā, sīlabbataparāmāso.",
+      "sujato": "In the same way, when the stainless, immaculate vision of the teaching arises in a noble disciple, three fetters are given up: substantialist view, doubt, and misapprehension of precepts and observances."
+    },
+    {
+      "from": "an3.94:3.1",
+      "to": "an3.94:3.2",
+      "en": "\"After that, they get free of two more things: greed and ill will.\n\n\"Far from the pleasures of the senses, and far from harmful states of mind, they enter the first stage of deep stillness and stay there. It has joy and ease that come from being apart from those things, and the mind is still thinking and exploring.\n\n*(This stage is often called the first jhāna.)*",
+      "pali": "Athāparaṁ dvīhi dhammehi niyyāti abhijjhāya ca byāpādena ca. So vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṁ savicāraṁ vivekajaṁ pītisukhaṁ paṭhamaṁ jhānaṁ upasampajja viharati.",
+      "sujato": "Afterwards they are delivered from two things: covetousness and ill will. Quite secluded from sensual pleasures, secluded from unskillful qualities, they enter and remain in the first absorption, which has the rapture and bliss born of seclusion, while placing the mind and keeping it connected."
+    },
+    {
+      "from": "an3.94:3.3",
+      "to": "an3.94:3.3",
+      "en": "\"If that noble disciple died at that time, monks, there would be no chain holding them that could bring them back to this world.\"",
+      "pali": "Tasmiñce, bhikkhave, samaye ariyasāvako kālaṁ kareyya, natthi taṁ saṁyojanaṁ yena saṁyojanena saṁyutto ariyasāvako puna imaṁ lokaṁ āgaccheyyā”ti.",
+      "sujato": "If that noble disciple passed away at that time, they’re bound by no fetter that might return them to this world.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.94:3.4",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an3.94:3.3",
+        "problem": "The conditional is broken (\"If a noble disciple died ... there is no chain\"), and \"a noble disciple\" sounds like someone new, when the Pāli means the same disciple, dying while in that state.",
+        "pali": "Tasmiñce, bhikkhave, samaye ariyasāvako kālaṁ kareyya, natthi taṁ saṁyojanaṁ yena saṁyojanena saṁyutto ariyasāvako puna imaṁ lokaṁ āgaccheyya",
+        "before": "\"If a noble disciple died at that time, monks, there is no chain left holding them that would bring them back to this world.\""
+      }
+    ],
+    "open_questions": [
+      "2.1 dhammacakkhu: rendered as the eye that sees 'the truth'. It could also be 'the teaching' (Sujato). 'Truth' was chosen because the term describes direct insight into how things are.",
+      "2.2 sakkāyadiṭṭhi: rendered as the belief that there's a self in body or mind, following the standard explanation in terms of the five khandhas. Sujato has 'substantialist view'.",
+      "2.2 sīlabbataparāmāsa: parāmāsa is read as clinging or holding on to rules and rituals. Sujato reads it as 'misapprehension' of precepts and observances.",
+      "3.1 niyyāti with the instrumental dvīhi dhammehi: read as getting free of two things, as Sujato does, since greed and ill will are what is left behind. The construction is unusual.",
+      "3.2 vitakka and vicāra: rendered as the mind 'still thinking and exploring'. Sujato takes them as placing the mind and keeping it connected. The meaning of these terms in jhāna is debated.",
+      "3.3 'this world' (imaṁ lokaṁ): the text implies a non-returner, though it does not use that term. It also does not say whether the two things in 3.1 are cut off for good or only set aside by the jhāna. The translation leaves this open.",
+      "3.1: niyyāti with dvīhi dhammehi is read as \"get free of\" greed and ill will. Should a reader take this as giving them up for good, as a non-returner does, or as setting them aside by entering the first jhāna? The draft leaves it open, as the Pāli does.",
+      "3.2: savitakkaṁ savicāraṁ is translated \"still thinking and exploring\". Some scholars, and Sujato, take these words in jhāna to mean placing the mind and keeping it connected, not ordinary thinking. Which reading should the site use throughout?"
+    ]
+  }
+}

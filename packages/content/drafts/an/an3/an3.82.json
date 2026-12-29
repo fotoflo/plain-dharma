@@ -1,0 +1,78 @@
+{
+  "uid": "an3.82",
+  "status": "AI draft, not reviewed",
+  "title": "The Donkey Who Followed the Cattle",
+  "subtitle": "The Buddha compares a certain kind of monk to a donkey trailing behind a herd. Told in plain modern English.",
+  "pali_name": "Gadrabhasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "effort",
+    "community"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:39:48.756Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1056,
+    "output_tokens": 2687
+  },
+  "passages": [
+    {
+      "from": "an3.82:1.1",
+      "to": "an3.82:1.5",
+      "en": "The Buddha said to the monks:\n\n\"Imagine a donkey walking along right behind a herd of cattle, thinking, 'I'm an ox too! I'm an ox too!' He doesn't look like the cattle. He doesn't sound like them. He doesn't leave hoofprints like theirs. But he keeps walking along right behind the herd, thinking, 'I'm an ox too! I'm an ox too!'",
+      "pali": "“Seyyathāpi, bhikkhave, gadrabho gogaṇaṁ piṭṭhito piṭṭhito anubandho hoti: ‘ahampi dammo, ahampi dammo’ti. Tassa na tādiso vaṇṇo hoti seyyathāpi gunnaṁ, na tādiso saro hoti seyyathāpi gunnaṁ, na tādisaṁ padaṁ hoti seyyathāpi gunnaṁ. So gogaṇaṁyeva piṭṭhito piṭṭhito anubandho hoti: ‘ahampi dammo, ahampi dammo’ti.",
+      "sujato": "“Suppose, mendicants, a donkey followed behind a herd of cattle, thinking: ‘I can moo too! I can moo too!’ But it doesn’t look like a cow, or sound like a cow, or leave a footprint like a cow. Still it follows behind a herd of cattle, thinking: ‘I can moo too! I can moo too!’"
+    },
+    {
+      "from": "an3.82:2.1",
+      "to": "an3.82:2.5",
+      "en": "\"In the same way, there's a kind of monk who follows right behind the community of monks, thinking, 'I'm a monk too! I'm a monk too!' He isn't eager, the way the other monks are, to take up the higher training in good conduct. He isn't eager, the way they are, to take up the higher training of the mind. And he isn't eager, the way they are, to take up the higher training in wisdom. But he keeps following right behind the community of monks, thinking, 'I'm a monk too! I'm a monk too!'",
+      "pali": "Evamevaṁ kho, bhikkhave, idhekacco bhikkhu bhikkhusaṅghaṁ piṭṭhito piṭṭhito anubandho hoti: ‘ahampi bhikkhu, ahampi bhikkhū’ti. Tassa na tādiso chando hoti adhisīlasikkhāsamādāne seyyathāpi aññesaṁ bhikkhūnaṁ, na tādiso chando hoti adhicittasikkhāsamādāne seyyathāpi aññesaṁ bhikkhūnaṁ, na tādiso chando hoti adhipaññāsikkhāsamādāne seyyathāpi aññesaṁ bhikkhūnaṁ. So bhikkhusaṅghaṁyeva piṭṭhito piṭṭhito anubandho hoti: ‘ahampi bhikkhu, ahampi bhikkhū’ti.",
+      "sujato": "In the same way, some mendicant follows behind the mendicant Saṅgha, thinking: ‘I’m a monk too! I’m a monk too!’ But they don’t have the same enthusiasm for undertaking the training in the higher ethics, the higher mind, and the higher wisdom as the other mendicants. Still they follow behind the mendicant Saṇgha, thinking: ‘I’m a monk too! I’m a monk too!’"
+    },
+    {
+      "from": "an3.82:3.1",
+      "to": "an3.82:3.3",
+      "en": "\"So train yourselves like this, monks: 'We'll be truly eager to take up the higher training in good conduct, the higher training of the mind, and the higher training in wisdom.' That's how you should train.\"",
+      "pali": "Tasmātiha, bhikkhave, evaṁ sikkhitabbaṁ: ‘tibbo no chando bhavissati adhisīlasikkhāsamādāne, tibbo no chando bhavissati adhicittasikkhāsamādāne, tibbo no chando bhavissati adhipaññāsikkhāsamādāne’ti. Evañhi vo, bhikkhave, sikkhitabban”ti.",
+      "sujato": "So you should train like this: ‘We will have keen enthusiasm for undertaking the training in the higher ethics, the higher mind, and the higher wisdom.’ That’s how you should train.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.82:3.4",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an3.82:1.1",
+        "problem": "The passage closes the Buddha's quotation with a double quote mark, but he is still speaking in the next passage, so only the last paragraph should close it.",
+        "pali": "‘ahampi dammo, ahampi dammo’ti. (the Buddha's speech runs on to sikkhitabban”ti)",
+        "before": "The Buddha said to the monks:\n\n\"Imagine a donkey walking along right behind a herd of cattle, thinking, 'I'm an ox too! I'm an ox too!' He doesn't look like the cattle. He doesn't sound like them. He doesn't leave hoofprints like theirs. But he keeps walking along right behind the herd, thinking, 'I'm an ox too! I'm an ox too!'"
+      },
+      {
+        "from": "an3.82:2.1",
+        "problem": "The passage closes the Buddha's quotation with a double quote mark, but he is still speaking in the next passage, so only the last paragraph should close it.",
+        "pali": "‘ahampi bhikkhu, ahampi bhikkhū’ti. (the Buddha's speech runs on to sikkhitabban”ti)",
+        "before": "\"In the same way, there's a kind of monk who follows right behind the community of monks, thinking, 'I'm a monk too! I'm a monk too!' He isn't eager, the way the other monks are, to take up the higher training in good conduct. He isn't eager, the way they are, to take up the higher training of the mind. And he isn't eager, the way they are, to take up the higher training in wisdom. But he keeps following right behind the community of monks, thinking, 'I'm a monk too! I'm a monk too!'"
+      }
+    ],
+    "open_questions": [
+      "1.2 and 1.5, 'dammo': the Pāli given here literally means 'one to be tamed', used of a young ox ready for training. Sujato's 'I can moo too!' does not match that word and seems to rest on a different reading, one that imitates or names a cow's sound. I followed the text as given with 'I'm an ox too!', which also matches 'I'm a monk too!' in the second half. Please check the variant readings.",
+      "1.2 and 2.2: the Pāli marks the words as a quotation but has no verb for thinking or saying. I chose 'thinking', as Sujato does. 'Saying' is also possible.",
+      "The segments begin directly with the Buddha's words. I added 'The Buddha said to the monks:' to show who is speaking, as in the published 'Eight Excuses' talk.",
+      "What does the donkey say in 'ahampi dammo' (1.2, 1.5)? The word dammo normally means an animal to be tamed, such as a young ox, which supports the draft's 'I'm an ox too!' Other editions are reported to read differently, with a word for a cow or for mooing, and Sujato has 'I can moo too!' The draft's reading fits the printed text and the parallel with 'I'm a monk too!', but a Pāli reader should confirm it."
+    ]
+  }
+}

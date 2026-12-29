@@ -1,0 +1,79 @@
+{
+  "uid": "an10.41",
+  "status": "AI draft, not reviewed",
+  "title": "Why Monks Quarrel",
+  "subtitle": "Upāli asks the Buddha what makes a community of monks fall into fighting, and gets ten answers. Told in plain modern English.",
+  "pali_name": "Vivādasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "conflict",
+    "community",
+    "speech"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:48:07.883Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0971,
+    "output_tokens": 2409
+  },
+  "passages": [
+    {
+      "from": "an10.41:1.1",
+      "to": "an10.41:1.2",
+      "en": "A monk named Upāli went to see the Buddha. He bowed, sat down respectfully to one side, and asked:\n\n\"Sir, what's the cause, what's the reason, when quarrels, fights, conflicts, and arguments break out in the community of monks, and the monks don't live at ease?\"",
+      "pali": "Atha kho āyasmā upāli yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho āyasmā upāli bhagavantaṁ etadavoca: “ko nu kho, bhante, hetu ko paccayo, yena saṅghe bhaṇḍanakalahaviggahavivādā uppajjanti, bhikkhū ca na phāsu viharantī”ti?",
+      "sujato": "Then Venerable Upāli went up to the Buddha, bowed, sat down to one side, and said to him: “What is the cause, sir, what is the reason, why fights, quarrels, arguments, and disputes arise in the Saṅgha, and the mendicants don’t live happily?”"
+    },
+    {
+      "from": "an10.41:1.3",
+      "to": "an10.41:1.3",
+      "en": "\"Upāli, it happens when monks do these things:\n\n1. \"They say something is the teaching when it isn't.\n2. \"They say something isn't the teaching when it is.\n3. \"They say something is in the monks' rules when it isn't.\n4. \"They say something isn't in the monks' rules when it is.\n5. \"They say the Buddha said something when he didn't.\n6. \"They say the Buddha didn't say something when he did.\n7. \"They say the Buddha made a practice of something when he didn't.\n8. \"They say the Buddha didn't make a practice of something when he did.\n9. \"They say the Buddha laid down a rule when he didn't.\n10. \"They say the Buddha didn't lay down a rule when he did.\n\n*(The original says \"the Tathāgata,\" the Buddha's name for himself and for every Buddha: someone who finds the way when no one else knows it, and teaches it.)*",
+      "pali": "“Idhupāli, bhikkhū adhammaṁ dhammoti dīpenti, dhammaṁ adhammoti dīpenti, avinayaṁ vinayoti dīpenti, vinayaṁ avinayoti dīpenti, abhāsitaṁ alapitaṁ tathāgatena bhāsitaṁ lapitaṁ tathāgatenāti dīpenti, bhāsitaṁ lapitaṁ tathāgatena abhāsitaṁ alapitaṁ tathāgatenāti dīpenti, anāciṇṇaṁ tathāgatena āciṇṇaṁ tathāgatenāti dīpenti, āciṇṇaṁ tathāgatena anāciṇṇaṁ tathāgatenāti dīpenti, apaññattaṁ tathāgatena paññattaṁ tathāgatenāti dīpenti, paññattaṁ tathāgatena apaññattaṁ tathāgatenāti dīpenti.",
+      "sujato": "“Upāli, it’s when a mendicant explains what is not the teaching as the teaching, and what is the teaching as not the teaching. They explain what is not the training as the training, and what is the training as not the training. They explain what was not spoken and stated by the Realized One as spoken and stated by the Realized One, and what was spoken and stated by the Realized One as not spoken and stated by the Realized One. They explain what was not practiced by the Realized One as practiced by the Realized One, and what was practiced by the Realized One as not practiced by the Realized One. They explain what was not prescribed by the Realized One as prescribed by the Realized One, and what was prescribed by the Realized One as not prescribed by the Realized One."
+    },
+    {
+      "from": "an10.41:1.4",
+      "to": "an10.41:1.4",
+      "en": "\"That's the cause, Upāli, that's the reason, when quarrels, fights, conflicts, and arguments break out in the community of monks, and the monks don't live at ease.\"",
+      "pali": "Ayaṁ kho, upāli, hetu ayaṁ paccayo, yena saṅghe bhaṇḍanakalahaviggahavivādā uppajjanti, bhikkhū ca na phāsu viharantī”ti.",
+      "sujato": "This is the cause, this is the reason why fights, quarrels, arguments, and disputes arise in the Saṅgha, and the mendicants don’t live happily.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.41:1.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.41:1.1",
+        "problem": "The list \"fights, quarrels, arguments, and disputes\" is Sujato's word for word, and the draft ties the cause to the quarrels and the reason to the monks' unease, while the Pāli asks for one cause and reason behind both.",
+        "pali": "ko nu kho, bhante, hetu ko paccayo, yena saṅghe bhaṇḍanakalahaviggahavivādā uppajjanti, bhikkhū ca na phāsu viharanti",
+        "before": "A monk named Upāli went to see the Buddha. He bowed, sat down respectfully to one side, and asked:\n\n\"Sir, why do fights, quarrels, arguments, and disputes break out in the community of monks? What's the cause? What's the reason the monks don't live at ease?\""
+      },
+      {
+        "from": "an10.41:1.4",
+        "problem": "The list \"fights, quarrels, arguments, and disputes\" is Sujato's word for word, and it has to match the corrected question.",
+        "pali": "Ayaṁ kho, upāli, hetu ayaṁ paccayo, yena saṅghe bhaṇḍanakalahaviggahavivādā uppajjanti",
+        "before": "\"That's the cause, Upāli. That's the reason fights, quarrels, arguments, and disputes break out in the community of monks, and the monks don't live at ease.\""
+      }
+    ],
+    "open_questions": [
+      "Vinaya is translated as \"the monks' rules\". It can also mean the monastic training more broadly, as in Sujato's \"the training\".",
+      "Paññatta (\"laid down\", \"prescribed\") is translated as laying down a rule, its usual sense in a monastic setting. The Pāli doesn't name what was laid down, so it could be read more broadly.",
+      "The Pāli gives the ten items as one running sentence. They are numbered here because this is in the Book of Tens, and the numbers are not in the text itself.",
+      "Vinaya is given as \"the monks' rules\" in items 3 and 4. It can also mean the monastic training or discipline more broadly, as Sujato's \"training\" suggests. Is \"rules\" too narrow here, especially next to paññatta (\"laid down a rule\") in items 9 and 10?"
+    ]
+  }
+}

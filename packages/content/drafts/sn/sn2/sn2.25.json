@@ -1,0 +1,100 @@
+{
+  "uid": "sn2.25",
+  "status": "AI draft, not reviewed",
+  "title": "A God Scolds Some Monks",
+  "subtitle": "A young god named Jantu tells a group of careless monks how far they've slipped. Told in plain modern English.",
+  "pali_name": "Jantusutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "laziness",
+    "simple living",
+    "community",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:55:15.725Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1167,
+    "output_tokens": 3157
+  },
+  "passages": [
+    {
+      "from": "sn2.25:1.1",
+      "to": "sn2.25:1.2",
+      "en": "A group of monks was once staying in the kingdom of Kosala, in a forest hut on the slopes of the Himalayas. They were restless, full of themselves, and fickle. They were rude, and they chattered about anything. They weren't mindful, they weren't aware of what they were doing, and they weren't focused. Their minds wandered, and they let their senses run loose.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ sambahulā bhikkhū, kosalesu viharanti himavantapasse araññakuṭikāya uddhatā unnaḷā capalā mukharā vikiṇṇavācā muṭṭhassatino asampajānā asamāhitā vibbhantacittā pākatindriyā.",
+      "sujato": "So I have heard. At one time several mendicants were staying in the Kosalan lands, in a wilderness hut on the slopes of the Himalayas. They were haughty, insolent, fickle, scurrilous, loose-tongued, unmindful, lacking situational awareness and immersion, with straying minds and undisciplined faculties."
+    },
+    {
+      "from": "sn2.25:2.1",
+      "to": "sn2.25:2.1",
+      "en": "Then a young god named Jantu came to them. It was the fifteenth day of the half-month, the day monks and followers set aside for religious practice. He spoke to them in verse:",
+      "pali": "Atha kho jantu devaputto tadahuposathe pannarase yena te bhikkhū tenupasaṅkami; upasaṅkamitvā te bhikkhū gāthāhi ajjhabhāsi:",
+      "sujato": "Then on the fifteenth day sabbath the godling Jantu went up to those mendicants and addressed them in verse:"
+    },
+    {
+      "from": "sn2.25:3.1",
+      "to": "sn2.25:3.6",
+      "en": "> \"Monks used to live happily,  \n> the students of Gotama.  \n> They went out to collect food, wanting nothing.  \n> They used their beds and shelters, wanting nothing.  \n> They knew that nothing in the world lasts,  \n> and they put an end to suffering.",
+      "pali": "“Sukhajīvino pure āsuṁ, bhikkhū gotamasāvakā; Anicchā piṇḍamesanā, anicchā sayanāsanaṁ; Loke aniccataṁ ñatvā, dukkhassantaṁ akaṁsu te.",
+      "sujato": "“The mendicants used to live happily, as disciples of Gotama. Desireless they sought alms; desireless they used their lodgings. Knowing that the world was impermanent they made an end of suffering."
+    },
+    {
+      "from": "sn2.25:4.1",
+      "to": "sn2.25:4.4",
+      "en": "> \"Now they've made themselves hard to support,  \n> like headmen in a village.  \n> They eat and eat, and then lie down,  \n> besotted with what's in other people's houses.",
+      "pali": "Dupposaṁ katvā attānaṁ, gāme gāmaṇikā viya; Bhutvā bhutvā nipajjanti, parāgāresu mucchitā.",
+      "sujato": "But now they’ve made themselves hard to look after, like chiefs in a village. They eat and eat and then lie down, passed out in the homes of others."
+    },
+    {
+      "from": "sn2.25:5.1",
+      "to": "sn2.25:5.4",
+      "en": "> \"I put my palms together to the community of monks.  \n> I'm only talking about some of the ones here.  \n> They're thrown away, with no one to protect them,  \n> just like the dead.",
+      "pali": "Saṅghassa añjaliṁ katvā, idhekacce vadāmahaṁ; Apaviddhā anāthā te, yathā petā tatheva te.",
+      "sujato": "Having raised my cupped palms to the Saṅgha, I speak here only about certain people. They’re dregs, with no protector, just like those who have passed away."
+    },
+    {
+      "from": "sn2.25:6.1",
+      "to": "sn2.25:6.4",
+      "en": "> \"The ones who live carelessly,  \n> they're the ones I mean.  \n> To the ones who live with care,  \n> I bow.\"",
+      "pali": "Ye kho pamattā viharanti, te me sandhāya bhāsitaṁ; Ye appamattā viharanti, namo tesaṁ karomahan”ti.",
+      "sujato": "I’m speaking about those who live negligently. To those who live diligently I pay homage.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn2.25:3.1",
+        "problem": "\"Looked for food\" loses the fact that this is almsfood, and \"craving it\" uses the house word for taṇhā where the Pāli has anicchā, being without wants.",
+        "pali": "Anicchā piṇḍamesanā, anicchā sayanāsanaṁ",
+        "before": "> \"Monks used to live happily,  \n> the students of Gotama.  \n> They looked for food without craving it.  \n> They took a place to sleep without craving it.  \n> They knew that nothing in the world lasts,  \n> and they put an end to suffering."
+      },
+      {
+        "from": "sn2.25:5.1",
+        "problem": "\"Some of you\" adds a direct address that the Pāli lacks, and it clashes with the \"they\" in the next line; the verse speaks of these monks in the third person throughout.",
+        "pali": "idhekacce vadāmahaṁ; Apaviddhā anāthā te",
+        "before": "> \"I put my palms together to the community of monks.  \n> It's only some of you here I'm talking about.  \n> They're thrown away, with no one to protect them,  \n> just like the dead."
+      }
+    ],
+    "open_questions": [
+      "4.4 parāgāresu mucchitā: mucchita can mean 'infatuated, besotted' or 'fainted, unconscious'. Sujato takes the second ('passed out in the homes of others'). I took the first, its common sense in passages about monks and greed, so the line is about being infatuated with what other people's houses offer. 'What's in' is supplied to make that clear.",
+      "5.4 petā: either 'the dead' (corpses thrown away, which fits apaviddhā, 'discarded') or 'hungry ghosts'. I chose 'the dead', in line with Sujato.",
+      "5.2 idhekacce: literally 'some here'. I read it as some of the monks being addressed ('some of you here'). It could also mean some people in the community generally.",
+      "1.2 uddhatā: literally 'agitated, restless'. Sujato has 'haughty'. I kept 'restless', and 'full of themselves' covers unnaḷā.",
+      "2.1 tadahuposathe pannarase: the uposatha day is explained in a few added words, since a reader without background would not know it. Please check that this gloss is acceptable.",
+      "2.1 devaputto: literally 'son of a god'. I used 'young god'; Sujato has 'godling'. The house style may want one fixed term across this collection.",
+      "4.4 parāgāresu mucchitā: the draft takes mucchitā as infatuated, in or with other people's houses, while Sujato has \"passed out in the homes of others\". The infatuated sense seems better supported, but should the line say what they are infatuated with, or stay as open as the Pāli?",
+      "5.4 petā: this can mean the dead (corpses thrown away and left) or hungry ghosts. The draft's \"the dead\" fits apaviddhā, \"thrown away\", but a Pāli reader should confirm it."
+    ]
+  }
+}

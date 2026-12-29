@@ -1,0 +1,63 @@
+{
+  "uid": "an9.50",
+  "status": "AI draft, not reviewed",
+  "title": "Nirvana in One Respect",
+  "subtitle": "A monk asks what \"nirvana in one respect\" means, and is answered with nine stages of stillness. Told in plain modern English.",
+  "pali_name": "Tadaṅganibbānasutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "freedom",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:42:40.910Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1351,
+    "output_tokens": 5076
+  },
+  "passages": [
+    {
+      "from": "an9.50:1.1",
+      "to": "an9.50:1.1",
+      "en": "\"Friend,\" said Udāyī, \"people talk about 'nirvana in one respect.' What did the Buddha mean by that?\"\n\n*(The original is only one line long, and leaves the rest to be filled in from the talks around it. In this set of talks, a monk named Udāyī puts questions like this one to Ānanda.)*\n\n\"Friend,\" said Ānanda, \"take a monk who goes into deep stillness, one stage after another.\n\n1. \"Away from pleasures and bad states of mind, he enters the first stage. There is joy and ease, and he is still thinking and exploring. The Buddha called this nirvana in one respect, in a limited sense.\n2. \"The thinking and exploring settle down, and he enters the second stage, with the joy and ease of a still mind.\n3. \"The joy fades, and he enters the third stage, balanced, mindful, and at ease.\n4. \"Pleasure and pain are left behind, and he enters the fourth stage, with pure balance and mindfulness.\n5. \"He goes beyond all perception of form, and enters the stage of endless space.\n6. \"He goes beyond that, and enters the stage of endless awareness.\n7. \"He goes beyond that, and enters the stage of nothing at all.\n8. \"He goes beyond that, and enters the stage of neither perception nor non-perception. The Buddha called each of these stages, from the second to this one, nirvana in one respect too, in a limited sense.\n9. \"He goes beyond that, and enters the stage where perception and feeling stop. He sees with wisdom, and the deep flaws in his mind are ended. The Buddha called this nirvana in one respect, and this time in the full sense.\"",
+      "pali": "“‘Tadaṅganibbānaṁ, tadaṅganibbānan’ti, āvuso, vuccati …pe….",
+      "sujato": "“Reverend, they speak of ‘extinguishment in a certain respect’. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an9.50:1.2",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an9.50:1.1",
+        "problem": "The statement covering stages two to eight was tucked into item 2, before those stages had been described, and \"that kept his mind bound\" was an added explanation of the flaws (āsavā) that the Pāli does not give.",
+        "pali": "Source: \"tadaṅganibbānan'ti, āvuso, vuccati …pe…\". The elided text follows the pattern of AN 9.51: \"Ettāvatāpi kho, āvuso, … vuttaṁ bhagavatā pariyāyena\" after each stage, then \"paññāya cassa disvā āsavā parikkhīṇā honti … vuttaṁ bhagavatā nippariyāyena\".",
+        "before": "\"Friend,\" said Udāyī, \"people talk about 'nirvana in one respect.' What did the Buddha mean by that?\"\n\n*(The original is only one line long, and leaves the rest to be filled in from the talks just before it. There, a monk named Udāyī puts questions like this one to Ānanda.)*\n\n\"Friend,\" said Ānanda, \"take a monk who goes into deep stillness, one stage after another.\n\n1. \"Away from pleasures and bad states of mind, he enters the first stage. There is joy and ease, and he is still thinking and exploring. The Buddha called this nirvana in one respect, in a limited sense.\n2. \"The thinking and exploring settle down, and he enters the second stage, with the joy and ease of a still mind. The Buddha called this nirvana in one respect too, in a limited sense. He said the same of each stage up to the eighth.\n3. \"The joy fades, and he enters the third stage, balanced, mindful, and at ease.\n4. \"Pleasure and pain are left behind, and he enters the fourth stage, with pure balance and mindfulness.\n5. \"He goes beyond all perception of form, and enters the stage of endless space.\n6. \"He goes beyond that, and enters the stage of endless awareness.\n7. \"He goes beyond that, and enters the stage of nothing at all.\n8. \"He goes beyond that, and enters the stage of neither perception nor non-perception.\n9. \"He goes beyond that, and enters the stage where perception and feeling stop. He sees with wisdom, and the deep flaws that kept his mind bound are ended. The Buddha called this nirvana in one respect, and this time in the full sense.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli gives only the opening line and then '…pe…'. The question, the nine stages, and the contrast between a limited sense (pariyāyena) and the full sense (nippariyāyena) are filled in from memory of the parallel talks in this series (AN 9.42 to 9.51), which were not supplied. Please check them against the Pāli. If you would rather not expand, only the opening line is actually in the source.",
+      "The speakers are not named in this segment. Udāyī and Ānanda are taken from AN 9.42, which opens the series. The Pāli here has only 'āvuso' (friend).",
+      "Tadaṅganibbāna is rendered 'nirvana in one respect'. Tadaṅga means 'by that factor' or 'in that particular respect', and it could also be read as 'partial' or 'temporary' nirvana. The phrase sits a little awkwardly with the ninth stage, which the series pattern calls nirvana in the full sense.",
+      "Āsavā is rendered 'the deep flaws that kept his mind bound', as there is no house word for it.",
+      "The Pāli of AN 9.50 is a single abbreviated line. Is it right to expand it in full on the pattern of the neighbouring talks (AN 9.42 to 9.51), or should the published version stay closer to the one line?",
+      "The line itself names no speakers. Udāyī and Ānanda are carried over from AN 9.42, the first talk in the series. Should they be named in the text or only in the note?",
+      "Tadaṅga can mean 'in a certain respect' or 'by means of a particular factor' (the commentarial sense of temporary replacement by an opposite). Is 'nirvana in one respect' the best plain wording, especially as the ninth stage is called this 'in the full sense' (nippariyāyena)?",
+      "There is no house word for āsavā. Is 'deep flaws in his mind' acceptable, and is it consistent with the other talks?"
+    ]
+  }
+}

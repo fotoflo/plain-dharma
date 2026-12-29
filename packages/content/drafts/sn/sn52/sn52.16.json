@@ -1,0 +1,62 @@
+{
+  "uid": "sn52.16",
+  "status": "AI draft, not reviewed",
+  "title": "Knowing the Results of What People Do",
+  "subtitle": "Anuruddha, one of the Buddha's leading monks, says what he came to understand by practicing mindfulness. Told in plain modern English.",
+  "pali_name": "Kammasamādānasutta",
+  "category": "Life and death",
+  "tags": [
+    "karma",
+    "mindfulness",
+    "cause and effect",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:14:42.359Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0712,
+    "output_tokens": 1962
+  },
+  "passages": [
+    {
+      "from": "sn52.16:1.1",
+      "to": "sn52.16:1.1",
+      "en": "Anuruddha said:\n\n\"Friends, because I've developed these four ways of staying mindful and practiced them a lot, I also know what comes of the things people choose to do, in the past, the future, and the present. I understand those results as they really are, by way of the conditions and causes behind them.\"\n\n*(The four are staying mindful of the body, of feelings, of the mind, and of the contents of experience. They're often called the Four Foundations of Mindfulness.)*",
+      "pali": "“Imesañca panāhaṁ, āvuso, catunnaṁ satipaṭṭhānānaṁ bhāvitattā bahulīkatattā atītānāgatapaccuppannānaṁ kammasamādānānaṁ ṭhānaso hetuso vipākaṁ yathābhūtaṁ pajānāmī”ti.",
+      "sujato": "“… And it’s because of developing and cultivating these four kinds of mindfulness meditation that I truly understand the result of deeds undertaken in the past, future, and present in terms of grounds and causes.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn52.16:1.2",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn52.16:1.1",
+        "problem": "\"Along with the grounds and the causes\" makes the causes a separate extra thing he knows, when the Pāli says he understands the result by way of them; \"grounds and causes\" also echoes Sujato, \"take on actions\" is stiff, and \"there's something else I can do\" is added.",
+        "pali": "kammasamādānānaṁ ṭhānaso hetuso vipākaṁ yathābhūtaṁ pajānāmi",
+        "before": "Anuruddha said:\n\n\"Friends, there's something else I can do because I've developed these four ways of staying mindful and practiced them a lot. When people take on actions, whether in the past, the future, or the present, I know the results as they really are, along with the grounds and the causes.\"\n\n*(The four are staying mindful of the body, of feelings, of the mind, and of the contents of experience. They're often called the Four Foundations of Mindfulness.)*"
+      }
+    ],
+    "open_questions": [
+      "The segment names no speaker. I supplied Anuruddha because this is one of a run of talks in the Anuruddha collection (SN 52), where he describes what he gained from the four kinds of mindfulness. Please confirm you want him named in the text.",
+      "\"Āvuso\" can address one person or several. I used \"Friends\", taking the listeners to be a group of monks, as in the opening talk of this series (SN 52.11). That setting isn't in the segment supplied.",
+      "\"Ṭhānaso hetuso\" is read here as \"along with the grounds and the causes\" of the result. The commentaries on the parallel passage about the Buddha's powers take \"ṭhāna\" as the conditions in which a deed ripens and \"hetu\" as the deed itself. I kept the wording general.",
+      "The Pāli says only \"these four\" kinds of mindfulness, pointing back to an earlier talk. I listed them in an italic note so this talk can be read on its own.",
+      "ṭhānaso hetuso: ṭhāna can be read as the ground or condition for a result, or as what is possible. The correction uses \"conditions and causes\"; should it be \"possibilities and causes\"?",
+      "The segment itself does not name the speaker. The draft takes Anuruddha from the setting of this collection (SN 52); please confirm that naming him here is wanted."
+    ]
+  }
+}

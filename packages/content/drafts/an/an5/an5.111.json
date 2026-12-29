@@ -1,0 +1,101 @@
+{
+  "uid": "an5.111",
+  "status": "AI draft, not reviewed",
+  "title": "How to Be a Good Visitor",
+  "subtitle": "Five habits that make families dislike a visiting monk, and what happens when he doesn't have them. Told in plain modern English.",
+  "pali_name": "Kulūpakasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "friendship",
+    "speech"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:32:39.934Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1204,
+    "output_tokens": 3708
+  },
+  "passages": [
+    {
+      "from": "an5.111:1.1",
+      "to": "an5.111:1.2",
+      "en": "The Buddha said to the monks:\n\n\"When a monk who visits families has five habits, they don't like him or enjoy having him around. They don't respect him or look up to him. Which five?",
+      "pali": "“Pañcahi, bhikkhave, dhammehi samannāgato kulūpako bhikkhu kulesu appiyo ca hoti amanāpo ca agaru ca abhāvanīyo ca. Katamehi pañcahi?",
+      "sujato": "“Mendicants, a mendicant with five qualities who visits families is disliked and disagreeable, not respected or admired. What five?"
+    },
+    {
+      "from": "an5.111:1.3",
+      "to": "an5.111:1.3",
+      "en": "1. \"He acts like a close friend with people he hardly knows.\n2. \"He decides what happens to things that aren't his.\n3. \"He spends time with people who have fallen out with each other.\n4. \"He whispers in people's ears.\n5. \"He asks for too much.",
+      "pali": "Asanthavavissāsī ca hoti, anissaravikappī ca, vissaṭṭhupasevī ca, upakaṇṇakajappī ca, atiyācanako ca.",
+      "sujato": "They act as though they're familiar with people they hardly know. They give away things they don’t own. They over-associate with close friends. They whisper in the ear. And they ask for too much."
+    },
+    {
+      "from": "an5.111:1.4",
+      "to": "an5.111:1.4",
+      "en": "\"When a monk who visits families has these five habits, they don't like him or enjoy having him around. They don't respect him or look up to him.",
+      "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgato kulūpako bhikkhu kulesu appiyo ca hoti amanāpo ca agaru ca abhāvanīyo ca.",
+      "sujato": "A mendicant with these five qualities who visits families is disliked and disagreeable, not respected or admired."
+    },
+    {
+      "from": "an5.111:2.1",
+      "to": "an5.111:2.2",
+      "en": "\"When a monk who visits families has five other habits, they like him and enjoy having him around. They respect him and look up to him. Which five?",
+      "pali": "Pañcahi, bhikkhave, dhammehi samannāgato kulūpako bhikkhu kulesu piyo ca hoti manāpo ca garu ca bhāvanīyo ca. Katamehi pañcahi?",
+      "sujato": "A mendicant with five qualities who visits families is dear and beloved, respected and admired. What five?"
+    },
+    {
+      "from": "an5.111:2.3",
+      "to": "an5.111:2.3",
+      "en": "1. \"He doesn't act like a close friend with people he hardly knows.\n2. \"He doesn't decide what happens to things that aren't his.\n3. \"He doesn't spend time with people who have fallen out with each other.\n4. \"He doesn't whisper in people's ears.\n5. \"He doesn't ask for too much.",
+      "pali": "Na asanthavavissāsī ca hoti, na anissaravikappī ca, na vissaṭṭhupasevī ca, na upakaṇṇakajappī ca, na atiyācanako ca.",
+      "sujato": "They don’t act as though they're familiar with people they hardly know. They don’t give away things they don’t own. They don’t over-associate with close friends. They don’t whisper in the ear. And they don’t ask for too much."
+    },
+    {
+      "from": "an5.111:2.4",
+      "to": "an5.111:2.4",
+      "en": "\"When a monk who visits families has these five habits, they like him and enjoy having him around. They respect him and look up to him.\"",
+      "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgato kulūpako bhikkhu kulesu piyo ca hoti manāpo ca garu ca bhāvanīyo cā”ti.",
+      "sujato": "A mendicant with these five qualities who visits families is dear and beloved, respected and admired.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.111:2.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.111:1.3",
+        "problem": "Item 3 follows Sujato's reading and adds \"too much\", which has no Pāli behind it (only item 5 has ati-); the traditional explanation takes vissaṭṭha here as people who are split or estranged.",
+        "pali": "vissaṭṭhupasevī ca",
+        "before": "1. \"He acts like a close friend with people he hardly knows.\n2. \"He decides what happens to things that aren't his.\n3. \"He spends too much time with the people he's close to.\n4. \"He whispers in people's ears.\n5. \"He asks for too much."
+      },
+      {
+        "from": "an5.111:2.3",
+        "problem": "Item 3 has the same unsupported \"too much\" and the same reading as in the first list, and must match it.",
+        "pali": "na vissaṭṭhupasevī ca",
+        "before": "1. \"He doesn't act like a close friend with people he hardly knows.\n2. \"He doesn't decide what happens to things that aren't his.\n3. \"He doesn't spend too much time with the people he's close to.\n4. \"He doesn't whisper in people's ears.\n5. \"He doesn't ask for too much."
+      }
+    ],
+    "open_questions": [
+      "vissaṭṭhupasevī (1.3, 2.3): the meaning and the reading are uncertain. I took vissaṭṭha as 'trusted, intimate', so the monk keeps too much company with people he is close to; 'too much' is implied, not stated. As I recall, some editions read viyatthupasevī or similar, and the commentary explains it as associating with families who are divided or have fallen out. This should be checked against the editions and the commentary.",
+      "anissaravikappī (1.3, 2.3): literally, one who makes arrangements about things he has no authority over. Sujato takes it as giving away things he doesn't own. As I recall, the commentary describes him telling people to give this or take that, so I used the broader 'decides what happens to things that aren't his'.",
+      "The Pāli given here names no speaker. 'The Buddha said to the monks' is supplied from the address 'bhikkhave', as in our other short talks.",
+      "vissaṭṭhupasevī (1.3, 2.3): does vissaṭṭha mean people who are split or estranged, or people he is on close, trusting terms with (Sujato's \"over-associate with close friends\")? The correction follows the first reading, which I recall from the commentary (bhinnakula, divided families) and Bhikkhu Bodhi's translation but have not looked up here; editions also vary in the spelling of the word. If the second reading is preferred, the draft's original item 3 can stand, though \"too much\" is still an interpretation.",
+      "anissaravikappī (1.3, 2.3): the draft's \"decides what happens to things that aren't his\" covers both giving away what he doesn't own (Sujato) and giving orders about it as if he were the owner. Is the broad wording preferred, or should it be narrowed to one of these?"
+    ]
+  }
+}

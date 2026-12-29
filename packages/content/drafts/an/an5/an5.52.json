@@ -1,0 +1,81 @@
+{
+  "uid": "an5.52",
+  "status": "AI draft, not reviewed",
+  "title": "A Heap of Bad Things",
+  "subtitle": "The Buddha names the five obstacles that get in the mind's way, and says what they add up to. Told in plain modern English.",
+  "pali_name": "Akusalarāsisutta",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "anger",
+    "laziness",
+    "worry",
+    "doubt"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:28:17.492Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.074,
+    "output_tokens": 1748
+  },
+  "passages": [
+    {
+      "from": "an5.52:1.1",
+      "to": "an5.52:1.2",
+      "en": "The Buddha said to the monks:\n\n\"If you want to call something 'a heap of bad things,' the right things to call that are the five obstacles. Because that's all these five obstacles are: a heap of bad things.",
+      "pali": "“Akusalarāsīti, bhikkhave, vadamāno pañca nīvaraṇe sammā vadamāno vadeyya. Kevalo hāyaṁ, bhikkhave, akusalarāsi yadidaṁ pañca nīvaraṇā.",
+      "sujato": "“Mendicants, rightly speaking, you’d call the five hindrances a ‘heap of the unskillful’. For these five hindrances are entirely a heap of the unskillful."
+    },
+    {
+      "from": "an5.52:1.3",
+      "to": "an5.52:1.4",
+      "en": "\"Which five?\n\n1. Wanting pleasure\n2. Ill will\n3. Dullness and drowsiness\n4. Restlessness and regret\n5. Doubt\n\n*(These are often called the Five Hindrances.)*",
+      "pali": "Katame pañca? Kāmacchandanīvaraṇaṁ, byāpādanīvaraṇaṁ, thinamiddhanīvaraṇaṁ, uddhaccakukkuccanīvaraṇaṁ, vicikicchānīvaraṇaṁ.",
+      "sujato": "What five? The hindrances of sensual desire, ill will, dullness and drowsiness, restlessness and remorse, and doubt."
+    },
+    {
+      "from": "an5.52:1.5",
+      "to": "an5.52:1.6",
+      "en": "\"If you want to call something 'a heap of bad things,' the right things to call that are these five obstacles. Because that's all these five obstacles are: a heap of bad things.\"",
+      "pali": "Akusalarāsīti, bhikkhave, vadamāno ime pañca nīvaraṇe sammā vadamāno vadeyya. Kevalo hāyaṁ, bhikkhave, akusalarāsi yadidaṁ pañca nīvaraṇā”ti.",
+      "sujato": "Rightly speaking, you’d call these five hindrances a ‘heap of the unskillful’. For these five hindrances are entirely a heap of the unskillful.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.52:1.7",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.52:1.1",
+        "problem": "The first sentence is tangled and hard to follow on one reading, the link 'for' (hi) is dropped, and 'one whole heap' blurs kevalo, which says the five are entirely a heap of bad things.",
+        "pali": "sammā vadamāno vadeyya. Kevalo hāyaṁ, bhikkhave, akusalarāsi yadidaṁ pañca nīvaraṇā",
+        "before": "The Buddha said to the monks:\n\n\"If you called something 'a heap of bad things,' and you wanted to be right, you'd say it about the five obstacles. These five obstacles are one whole heap of bad things."
+      },
+      {
+        "from": "an5.52:1.5",
+        "problem": "The closing repeats the same tangled sentence, drops 'for' (hi), and blurs kevalo in the same way as the opening.",
+        "pali": "ime pañca nīvaraṇe sammā vadamāno vadeyya. Kevalo hāyaṁ, bhikkhave, akusalarāsi",
+        "before": "\"If you called something 'a heap of bad things,' and you wanted to be right, you'd say it about these five obstacles. These five obstacles are one whole heap of bad things.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli given here has no opening line naming the speaker. 'The Buddha said to the monks' was added to match the published talks; the address to the monks (bhikkhave) is in the text.",
+      "Akusala is translated 'bad', following the house words. 'Harmful' would also work: 'a heap of harmful things'.",
+      "Kukkucca is translated 'regret'. The published mindfulness talk uses 'worry' for the same term. 'Regret' is closer to the usual sense of unease over what one has done or not done, but you may want one word across the site.",
+      "Kevalo can mean 'entirely, nothing but' or 'whole, complete'. The correction takes it as 'nothing but'; a Pāli reader may prefer 'a complete heap of bad things'."
+    ]
+  }
+}

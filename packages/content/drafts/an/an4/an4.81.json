@@ -1,0 +1,69 @@
+{
+  "uid": "an4.81",
+  "status": "AI draft, not reviewed",
+  "title": "Four Things That Lead to Hell or Heaven",
+  "subtitle": "The Buddha names four things that put a person in hell, and says that giving them up leads to heaven. Told in plain modern English.",
+  "pali_name": "Pāṇātipātasutta",
+  "category": "Life and death",
+  "tags": [
+    "heaven and hell",
+    "karma",
+    "violence",
+    "honesty",
+    "sex"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:07:27.074Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0909,
+    "output_tokens": 2519
+  },
+  "passages": [
+    {
+      "from": "an4.81:1.1",
+      "to": "an4.81:1.4",
+      "en": "\"Monks, anyone who does four things ends up in hell, as surely as if they'd been carried off and put there. Which four?\n\n1. They kill living beings.\n2. They take what isn't given to them.\n3. They do wrong in sex.\n4. They tell lies.\n\n\"Anyone who does these four things ends up in hell, as surely as if they'd been carried off and put there.",
+      "pali": "“Catūhi, bhikkhave, dhammehi samannāgato yathābhataṁ nikkhitto evaṁ niraye. Katamehi catūhi? Pāṇātipātī hoti, adinnādāyī hoti, kāmesumicchācārī hoti, musāvādī hoti— imehi kho, bhikkhave, catūhi dhammehi samannāgato yathābhataṁ nikkhitto evaṁ niraye.",
+      "sujato": "“Mendicants, someone with four qualities is placed in hell as if delivered there. What four? They kill living creatures, steal, commit sexual misconduct, and lie. Someone with these four qualities is placed in hell as if delivered there."
+    },
+    {
+      "from": "an4.81:2.1",
+      "to": "an4.81:2.4",
+      "en": "\"And monks, anyone who stays away from four things ends up in heaven, as surely as if they'd been carried off and put there. Which four?\n\n1. They stay away from killing living beings.\n2. They stay away from taking what isn't given to them.\n3. They stay away from doing wrong in sex.\n4. They stay away from telling lies.\n\n\"Anyone who stays away from these four things ends up in heaven, as surely as if they'd been carried off and put there.\"",
+      "pali": "Catūhi, bhikkhave, dhammehi samannāgato yathābhataṁ nikkhitto evaṁ sagge. Katamehi catūhi? Pāṇātipātā paṭivirato hoti, adinnādānā paṭivirato hoti, kāmesumicchācārā paṭivirato hoti, musāvādā paṭivirato hoti— imehi kho, bhikkhave, catūhi dhammehi samannāgato yathābhataṁ nikkhitto evaṁ sagge”ti.",
+      "sujato": "Someone with four qualities is placed in heaven as if delivered there. What four? They don’t kill living creatures, steal, commit sexual misconduct, or lie. Someone with these four qualities is placed in heaven as if delivered there.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.81:2.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.81:2.1",
+        "problem": "\"Does four other things\" adds \"other\" and makes no sense with a list of things the person doesn't do; the Pāli describes someone who keeps away from the same four acts.",
+        "pali": "Catūhi, bhikkhave, dhammehi samannāgato … Pāṇātipātā paṭivirato hoti, adinnādānā paṭivirato hoti, kāmesumicchācārā paṭivirato hoti, musāvādā paṭivirato hoti",
+        "before": "\"And monks, anyone who does four other things ends up in heaven, as surely as if they'd been carried off and put there. Which four?\n\n1. They don't kill living beings.\n2. They don't take what isn't given to them.\n3. They don't do wrong in sex.\n4. They don't tell lies.\n\n\"Anyone who does these four things ends up in heaven, as surely as if they'd been carried off and put there.\""
+      }
+    ],
+    "open_questions": [
+      "\"Yathābhataṁ nikkhitto\" is a terse idiom, literally \"put down as if carried [there]\". I read it, as Sujato does, as being delivered to hell or heaven. \"As surely as\" brings out the sense of certainty, which the Pāli implies but does not state. Another reading takes it as \"put down just as one was brought\".",
+      "\"Kāmesumicchācāra\" is literally \"wrong conduct in sensual pleasures\". It is taken here in its usual sense of sexual misconduct. This text does not define it, so the translation does not either.",
+      "\"Dhammehi samannāgato\" is literally \"having four qualities\". It is rendered as \"does four things\" because all four items are ways of acting. In the second half the four are things the person refrains from (paṭivirato), so \"does four other things\" is a little loose.",
+      "kāmesumicchācārī: \"do wrong in sex\" is literal but a little stiff, and this talk doesn't define it. Should it stay, or be spelled out from the definition elsewhere (AN 10.176) as having sex with people who are off limits?",
+      "yathābhataṁ nikkhitto: this is read here as \"put there as if carried there\". Is \"as surely as if\" acceptable for the certainty the idiom implies, or should it be just \"as if\"?"
+    ]
+  }
+}

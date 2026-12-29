@@ -1,0 +1,83 @@
+{
+  "uid": "sn46.48",
+  "status": "AI draft, not reviewed",
+  "title": "Good Friends Come First",
+  "subtitle": "The Buddha compares having good friends to the first light before sunrise. Told in plain modern English.",
+  "pali_name": "Ādiccasutta",
+  "category": "Everyday life",
+  "tags": [
+    "friendship",
+    "mindfulness",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:37:14.258Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0904,
+    "output_tokens": 2263
+  },
+  "passages": [
+    {
+      "from": "sn46.48:1.1",
+      "to": "sn46.48:1.1",
+      "en": "The Buddha said to the monks:\n\n\"Before the sun rises, dawn comes first. It's the sign that the sun is on its way.",
+      "pali": "“Ādiccassa, bhikkhave, udayato etaṁ pubbaṅgamaṁ etaṁ pubbanimittaṁ, yadidaṁ—aruṇuggaṁ.",
+      "sujato": "“Mendicants, the dawn is the forerunner and harbinger of the sunrise."
+    },
+    {
+      "from": "sn46.48:1.2",
+      "to": "sn46.48:1.3",
+      "en": "\"In the same way, before the seven factors of awakening appear in a monk, good friendship comes first. It's the sign that they're on their way. When a monk has good friends, you can expect that he'll develop the seven factors of awakening and practice them often.",
+      "pali": "Evameva kho, bhikkhave, bhikkhuno sattannaṁ bojjhaṅgānaṁ uppādāya etaṁ pubbaṅgamaṁ etaṁ pubbanimittaṁ, yadidaṁ—kalyāṇamittatā. Kalyāṇamittassetaṁ, bhikkhave, bhikkhuno pāṭikaṅkhaṁ—satta bojjhaṅge bhāvessati, satta bojjhaṅge bahulīkarissati.",
+      "sujato": "In the same way, for a mendicant good friendship is the forerunner and harbinger of the arising of the seven awakening factors. A mendicant with good friends can expect to develop and cultivate the seven awakening factors."
+    },
+    {
+      "from": "sn46.48:1.4",
+      "to": "sn46.48:1.6",
+      "en": "\"And how does a monk with good friends develop the seven factors of awakening and practice them often? He develops each of these:\n\n1. Staying mindful\n2. Looking closely into the teaching\n3. Energy\n4. Joy\n5. Calm\n6. Deep focus\n7. Balance\n\n\"Each one depends on seclusion, on wanting fading away, and on things coming to an end. And each one ripens into letting go.",
+      "pali": "Kathañca, bhikkhave, bhikkhu kalyāṇamitto satta bojjhaṅge bhāveti, satta bojjhaṅge bahulīkaroti? Idha, bhikkhave, bhikkhu satisambojjhaṅgaṁ bhāveti vivekanissitaṁ …pe… upekkhāsambojjhaṅgaṁ bhāveti vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ.",
+      "sujato": "And how does a mendicant with good friends develop and cultivate the seven awakening factors? It’s when a mendicant develops the awakening factors of mindfulness, investigation of principles, energy, rapture, tranquility, immersion, and equanimity, which rely on seclusion, fading away, and cessation, and ripen as letting go."
+    },
+    {
+      "from": "sn46.48:1.7",
+      "to": "sn46.48:1.7",
+      "en": "\"That's how a monk with good friends develops the seven factors of awakening and practices them often.\"",
+      "pali": "Evaṁ kho, bhikkhave, bhikkhu kalyāṇamitto satta bojjhaṅge bhāveti, satta bojjhaṅge bahulīkarotī”ti.",
+      "sujato": "That’s how a mendicant with good friends develops and cultivates the seven awakening factors.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn46.48:1.8",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn46.48:1.4",
+        "problem": "The closing sentence is stiff and hard to follow on first reading: 'with the support of seclusion, of wanting fading away, and of ending' leaves 'ending' hanging and strings together abstract nouns.",
+        "pali": "vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ",
+        "before": "\"And how does a monk with good friends develop the seven factors of awakening and practice them often? He develops each of these:\n\n1. Staying mindful\n2. Looking closely into the teaching\n3. Energy\n4. Joy\n5. Calm\n6. Deep focus\n7. Balance\n\n\"He develops each one with the support of seclusion, of wanting fading away, and of ending, and each one ripens into letting go."
+      }
+    ],
+    "open_questions": [
+      "1.1: The Pāli given here starts directly with the Buddha's words. 'The Buddha said to the monks' was added to show who is speaking, as in the published talks.",
+      "1.5: The Pāli names only the first factor (mindfulness) and the last (upekkhā), with …pe… between them. The five in the middle are filled in from the standard list.",
+      "1.5: In the second factor, dhammavicaya, 'dhamma' can mean the teaching or things and mental qualities in general. 'Looking closely into the teaching' follows the first reading; Sujato has 'investigation of principles'.",
+      "1.6: Virāga can mean fading away or dispassion, and the Pāli doesn't say what fades. 'Wanting fading away' supplies the object. Nirodha is left as plain 'ending', also without a stated object.",
+      "1.2: Kalyāṇamittatā can mean having good friends or being a good friend. 'Good friendship' keeps it open there, while kalyāṇamitto, describing the monk, is taken as 'with good friends', as Sujato does.",
+      "virāga and nirodha have no stated object in the Pāli. The English supplies 'wanting' for what fades and 'things' for what ends. Is that the best plain wording, and does it match the other talks that use this formula?",
+      "dhammavicaya (in the passage abbreviated by …pe…) is given as 'looking closely into the teaching', but dhamma here can also mean things or mental qualities as they are experienced. Which sense should the site use throughout?"
+    ]
+  }
+}

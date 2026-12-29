@@ -1,0 +1,73 @@
+{
+  "uid": "sn23.15",
+  "status": "AI draft, not reviewed",
+  "title": "What Is Suffering?",
+  "subtitle": "A monk named Rādha asks the Buddha what the word \"suffering\" means. Told in plain modern English.",
+  "pali_name": "Dukkhasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:21:38.450Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0751,
+    "output_tokens": 1861
+  },
+  "passages": [
+    {
+      "from": "sn23.15:1.1",
+      "to": "sn23.15:1.4",
+      "en": "The Buddha was staying at Sāvatthī. A monk named Rādha sat down to one side and said to him:\n\n\"Sir, people talk about 'suffering.' What is suffering?\"",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho āyasmā rādho bhagavantaṁ etadavoca: “‘dukkhaṁ, dukkhan’ti, bhante, vuccati. Katamaṁ nu kho, bhante, dukkhan”ti?",
+      "sujato": "At Sāvatthī. Seated to one side, Venerable Rādha said to the Buddha: “Sir, they speak of ‘suffering’. What is suffering?”"
+    },
+    {
+      "from": "sn23.15:1.5",
+      "to": "sn23.15:1.5",
+      "en": "\"The body is suffering, Rādha. Feelings are suffering. Perceptions are suffering. Impulses are suffering. Awareness is suffering.",
+      "pali": "“Rūpaṁ kho, rādha, dukkhaṁ, vedanā dukkhā, saññā dukkhā, saṅkhārā dukkhā, viññāṇaṁ dukkhaṁ.",
+      "sujato": "“Rādha, form, feeling, perception, choices, and consciousness are suffering."
+    },
+    {
+      "from": "sn23.15:1.6",
+      "to": "sn23.15:1.7",
+      "en": "\"When a noble student who's been taught well sees this, they've had enough of the body, of feelings, of perceptions, of impulses, and of awareness. Having had enough, they stop wanting. When the wanting fades, they're free. And when they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "Evaṁ passaṁ …pe… nāparaṁ itthattāyāti pajānātī”ti.",
+      "sujato": "Seeing this … They understand: ‘… there is nothing further for this place.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn23.15:1.8",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn23.15:1.6",
+        "problem": "The meaning is right, but \"student of the noble ones\" and \"grows disenchanted\" / \"Being disenchanted\" are stiff, scholarly English that a new reader would stumble on.",
+        "pali": "Evaṁ passaṁ …pe… (in full elsewhere: sutavā ariyasāvako rūpasmimpi nibbindati … nibbindaṁ virajjati; virāgā vimuccati)",
+        "before": "\"A well-taught student of the noble ones who sees this grows disenchanted with the body, with feelings, with perceptions, with impulses, and with awareness. Being disenchanted, they stop wanting. When the wanting fades, they're free. And when they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\""
+      }
+    ],
+    "open_questions": [
+      "1.6: The Pāli abbreviates after 'Evaṁ passaṁ' (…pe…). I filled it in with the standard passage used across this collection (sutavā ariyasāvako … nibbindati … virajjati … vimuccati), which is where 'well-taught student of the noble ones' and the steps to freedom come from.",
+      "1.7: 'Nāparaṁ itthattāya' literally means 'nothing further for this state of being'. I used the house wording from the published talks, 'there is no more becoming'.",
+      "1.5: 'Saṅkhārā' is given as 'impulses', the house word. Sujato has 'choices'.",
+      "The Pāli abbreviates at 1.6 (…pe…). The passage is filled in from the stock formula used elsewhere in the Khandha talks (sutavā ariyasāvako … nibbindati … virajjati … vimuccati). Is that the expansion intended here?",
+      "Is \"they've had enough of\" the best plain wording for nibbindati, or should it match \"stop being so gripped by\" / \"cool toward\" in the published talks?"
+    ]
+  }
+}

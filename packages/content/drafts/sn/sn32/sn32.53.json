@@ -1,0 +1,65 @@
+{
+  "uid": "sn32.53",
+  "status": "AI draft, not reviewed",
+  "title": "Why It Sometimes Turns Cool",
+  "subtitle": "A monk asks the Buddha why the weather cools, and hears about the gods of the cool clouds. Told in plain modern English.",
+  "pali_name": "Sītavalāhakasutta",
+  "category": "Life and death",
+  "tags": [
+    "gods",
+    "nature"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:39:45.084Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0734,
+    "output_tokens": 1748
+  },
+  "passages": [
+    {
+      "from": "sn32.53:1.1",
+      "to": "sn32.53:1.3",
+      "en": "This took place at Sāvatthī. A monk, sitting to one side, said to the Buddha:\n\n\"Sir, why does it sometimes turn cool? What's the cause?\"",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho so bhikkhu bhagavantaṁ etadavoca: “ko nu kho, bhante, hetu, ko paccayo, yenekadā sītaṁ hotī”ti?",
+      "sujato": "At Sāvatthī. Seated to one side, that mendicant said to the Buddha: “Sir, what is the cause, what is the reason why sometimes it becomes cool?”"
+    },
+    {
+      "from": "sn32.53:1.4",
+      "to": "sn32.53:1.7",
+      "en": "\"Monk, there are gods called the gods of the cool clouds. When they think, 'Why don't we enjoy ourselves in our own way?' they set their minds on it, and because of that it turns cool.\n\n\"That's the cause, monk. That's why it sometimes turns cool.\"",
+      "pali": "“Santi, bhikkhu, sītavalāhakā nāma devā. Tesaṁ yadā evaṁ hoti: ‘yannūna mayaṁ sakāya ratiyā vaseyyāmā’ti, tesaṁ taṁ cetopaṇidhimanvāya sītaṁ hoti. Ayaṁ kho, bhikkhu, hetu, ayaṁ paccayo, yenekadā sītaṁ hotī”ti.",
+      "sujato": "“Mendicant, there are what are called gods of the cool thunderclouds. Sometimes they think: ‘Why don’t we revel in our own kind of enjoyment?’ Then, in accordance with their wish, it becomes cool. This is the cause, this is the reason why sometimes it becomes cool.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn32.53:1.8",
+      "pali": "Tepaññāsamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn32.53:1.4",
+        "problem": "\"Special\" is not in the Pāli, which only says the gods' \"own\" enjoyment, and \"Sometimes they think\" loosens the \"when\" that ties their thought to the cooling.",
+        "pali": "Tesaṁ yadā evaṁ hoti: 'yannūna mayaṁ sakāya ratiyā vaseyyāmā'ti",
+        "before": "\"Monk, there are gods called the gods of the cool clouds. Sometimes they think, 'Why don't we enjoy ourselves in our own special way?' And because they've set their minds on that, it turns cool.\n\n\"That's the cause, monk. That's why it sometimes turns cool.\""
+      }
+    ],
+    "open_questions": [
+      "1.6 `sakāya ratiyā vaseyyāma`: read as 'live in / enjoy our own kind of delight', in line with Sujato. Some editions read `rameyyāma` ('let us delight') instead of `vaseyyāma`; the meaning is nearly the same.",
+      "1.4 `sītavalāhakā devā`: `sīta` can mean 'cool' or 'cold', and `valāhaka` is a cloud, often a rain or thunder cloud. 'Cool clouds' was chosen; Sujato has 'cool thunderclouds'. The wording should match the other talks in this chapter.",
+      "Sīta can mean \"cool\" or \"cold\". The draft's \"cool\" is kept, but a Pāli reader may prefer \"cold\", and the choice should match the neighbouring talks on heat, clouds, wind and rain.",
+      "Sakāya ratiyā vaseyyāma is literally \"live in (or by) our own delight\". \"Enjoy ourselves in our own way\" is a plain reading of a brief idiom; please confirm it, and check whether other editions have a different verb here."
+    ]
+  }
+}

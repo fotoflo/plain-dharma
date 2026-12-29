@@ -1,0 +1,88 @@
+{
+  "uid": "iti31",
+  "status": "AI draft, not reviewed",
+  "title": "Two Things That Bring No Regret",
+  "subtitle": "The Buddha names two things that won't trouble you when you look back. Told in plain modern English.",
+  "pali_name": "Atapanīyasutta",
+  "category": "Life and death",
+  "tags": [
+    "karma",
+    "rebirth",
+    "heaven and hell"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:24:31.917Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1072,
+    "output_tokens": 2975
+  },
+  "passages": [
+    {
+      "from": "iti31:1.1",
+      "to": "iti31:1.1",
+      "en": "The Buddha, the perfected one, said this. This is what I heard:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti31:2.1",
+      "to": "iti31:2.5",
+      "en": "\"Monks, there are two things that bring no regret. Which two?\n\n\"Take someone who has done what's good and helpful, and has made a shelter from fear. They haven't done anything bad, cruel, or wrong. They think, 'I've done good things,' and they feel no regret. They think, 'I haven't done bad things,' and they feel no regret.\n\n\"Those are the two things that bring no regret.\"",
+      "pali": "“Dveme, bhikkhave, dhammā atapanīyā. Katame dve? Idha, bhikkhave, ekacco katakalyāṇo hoti, katakusalo, katabhīruttāṇo, akatapāpo, akataluddo, akatakibbiso. So ‘kataṁ me kalyāṇan’tipi na tappati, ‘akataṁ me pāpan’tipi na tappati. Ime kho, bhikkhave, dve dhammā atapanīyā”ti.",
+      "sujato": "“These two things, mendicants, are not mortifying. What two? It’s when someone has done good and skillful things that keep them safe, but has not done bad things, violence and sin. Thinking, ‘I have done good things’, they’re not mortified. Thinking, ‘I haven’t done bad things’, they’re not mortified. These are the two things that are not mortifying.”"
+    },
+    {
+      "from": "iti31:2.6",
+      "to": "iti31:2.7",
+      "en": "That's what the Buddha said. And about this, it is said:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti31:3.1",
+      "to": "iti31:4.4",
+      "en": "> \"They've given up doing wrong with the body,  \n> and doing wrong in what they say.  \n> They've given up doing wrong in the mind,  \n> and anything else that's tainted.\n>\n> \"They haven't done bad deeds,  \n> and they've done many that are good.  \n> When the body falls apart, someone this wise  \n> goes on to be reborn in heaven.\"",
+      "pali": "“Kāyaduccaritaṁ hitvā, vacīduccaritāni ca; Manoduccaritaṁ hitvā, yañcaññaṁ dosasañhitaṁ. Akatvākusalaṁ kammaṁ, katvāna kusalaṁ bahuṁ; Kāyassa bhedā sappañño, saggaṁ so upapajjatī”ti.",
+      "sujato": "“Having given up bad conduct by way of body, speech, and mind, and whatever else is corrupt; not having done bad deeds, and having done many good, when their body breaks up, that wise person is reborn in heaven.”"
+    },
+    {
+      "from": "iti31:5.1",
+      "to": "iti31:5.1",
+      "en": "This too was said by the Buddha. That is what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti31:5.2",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti31:3.1",
+        "problem": "\"At death\" is added to a line that only says the body breaks up, and \"anything else that's corrupt\", \"when their body breaks up\" and \"that wise person is reborn in heaven\" follow Sujato's wording almost word for word.",
+        "pali": "yañcaññaṁ dosasañhitaṁ ... Kāyassa bhedā sappañño, saggaṁ so upapajjatī",
+        "before": "> \"They've given up doing wrong with the body,  \n> and doing wrong in what they say.  \n> They've given up doing wrong in the mind,  \n> and anything else that's corrupt.\n>\n> \"They haven't done bad deeds,  \n> and they've done many that are good.  \n> When their body breaks up at death,  \n> that wise person is reborn in heaven.\""
+      }
+    ],
+    "open_questions": [
+      "2.3 katabhīruttāṇo: the compound can mean someone who has made a protection for themselves against fear (through good deeds), or someone who has given protection to the frightened. I followed the first, which is also how Sujato takes it. \"Made a shelter from fear\" leans that way.",
+      "2.1 atapanīyā / 2.4 na tappati: literally \"not burning\" or \"not tormenting\". I used \"bring no regret\" and \"feel no regret\", which gives the sense but loses the image of burning.",
+      "3.4 dosasañhitaṁ: dosa can mean \"fault, corruption\" or \"hatred\". I read it as \"corrupt\", since the line sums up any other wrongdoing, but \"connected with hatred\" is possible.",
+      "iti31:2.3 katabhīruttāṇo: is this a shelter from fear for oneself (the draft's reading, close to Sujato's \"keep them safe\"), or a shelter given to others who are afraid? The compound literally suggests \"protection for the fearful\".",
+      "iti31:3.4 dosasañhitaṁ: dosa can mean \"fault\" or \"hatred\". The correction uses the broader sense, \"tainted\". Should it be \"tied up with hatred\"?"
+    ]
+  }
+}

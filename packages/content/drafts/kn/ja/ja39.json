@@ -1,0 +1,54 @@
+{
+  "uid": "ja39",
+  "status": "AI draft, not reviewed",
+  "title": "Nanda and the Heap of Gold",
+  "subtitle": "A single verse from the stories of past lives, about a slave, his shouting, and where the gold must be. Told in plain modern English.",
+  "pali_name": "9. Nandajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "money",
+    "speech"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:30:16.058Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0662,
+    "output_tokens": 1765
+  },
+  "passages": [
+    {
+      "from": "ja39:1.1",
+      "to": "ja39:1.4",
+      "en": "> \"I think the heap of gold  \n> and the golden garlands are in the place  \n> where Nandaka, the slave born to a slave,  \n> stands and shouts harsh words.\"",
+      "pali": "“Maññe sovaṇṇayo rāsi, soṇṇamālā ca nandako; Yattha dāso āmajāto, ṭhito thullāni gajjatī”ti.",
+      "sujato": "I suspect the heap of gold and golden chains is where the house-born slave Nandaka stands yelling curses."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja39:2.1",
+      "pali": "Nandajātakaṁ navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The source given here is only the verse. The story around it (who is speaking, and why the gold is there) comes from the later commentary, so it has been left out. Without it the verse is hard to follow. Should the published page carry a short, clearly marked note summarising the commentary's story?",
+      "\"Āmajāto\" is read as \"born to a slave woman\", so a slave from birth. Sujato has \"house-born slave\". The two readings are close, but the wording here makes the mother's status explicit.",
+      "\"Soṇṇamālā\" is literally \"golden garland\" or \"golden wreath\". It is translated as a plural, \"golden garlands\", though the form could also be singular. Sujato has \"golden chains\".",
+      "\"Nandako\" sits in the second line beside the gold, but it is read as the slave's name and taken with \"dāso\" in the third line, as Sujato also does. The title of the story calls him Nanda, while the verse uses the longer form Nandaka. Both are kept, in the title and the verse.",
+      "In 1.2, \"nandako\" stands next to \"soṇṇamālā\" but is read here as the name of the slave in 1.3 (\"dāso āmajāto\"), as Sujato also does. A Pāli reader should confirm this.",
+      "\"Soṇṇamālā\" could be one golden garland or several, and \"mālā\" could mean a garland or a chain. The draft's \"golden garlands\" is a fair choice, but the number is not certain.",
+      "The title says \"Nanda\" while the verse says \"Nandaka\". Should the title use the name as it appears in the verse, so readers don't think these are two people?"
+    ]
+  }
+}

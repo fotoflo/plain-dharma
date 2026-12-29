@@ -1,0 +1,60 @@
+{
+  "uid": "thig1.11",
+  "status": "AI draft, not reviewed",
+  "title": "Free from Three Crooked Things",
+  "subtitle": "A short poem by a nun named Muttā, whose name means \"free.\" Told in plain modern English.",
+  "pali_name": "Muttātherīgāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "women",
+    "marriage",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:03:26.837Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0689,
+    "output_tokens": 1794
+  },
+  "passages": [
+    {
+      "from": "thig1.11:1.1",
+      "to": "thig1.11:1.6",
+      "en": "> \"I'm free, so wonderfully free,  \n> free from three crooked things:  \n> the mortar, the pestle,  \n> and my crooked-backed husband.  \n> I'm free from birth and death.  \n> The cord that pulled me into another life is torn out.\"\n\n*(A mortar and pestle are the heavy bowl and pole used for pounding grain.)*",
+      "pali": "“Sumuttā sādhumuttāmhi, tīhi khujjehi muttiyā; Udukkhalena musalena, patinā khujjakena ca; Muttāmhi jātimaraṇā, bhavanetti samūhatā”ti.",
+      "sujato": "I’m well freed, so very well freed, freed from the three things that humped me: the mortar, the pestle, and my humpbacked husband. I’m freed from birth and death; the leash to existence is eradicated."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig1.11:2.1",
+      "pali": "… Muttā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig1.11:1.1",
+        "problem": "\"My crooked husband\" reads in English as \"my dishonest husband\", but the Pāli means his back is bent; the first line also says \"free\" three times where the Pāli says it twice, and \"pulls\" should be past tense because the cord is already gone.",
+        "pali": "patinā khujjakena ca; Sumuttā sādhumuttāmhi; bhavanetti samūhatā",
+        "before": "> \"I'm free, so free, so wonderfully free,  \n> free from three crooked things:  \n> the mortar, the pestle,  \n> and my crooked husband.  \n> I'm free from birth and death.  \n> The cord that pulls me into another life is torn out.\"\n\n*(A mortar and pestle are the heavy bowl and pole used for pounding grain.)*"
+      }
+    ],
+    "open_questions": [
+      "khujja / khujjaka (1.2, 1.4): literally 'crooked' or 'hunchbacked'. Sujato takes the three things as what bent her ('humped me'). The Pāli says 'freed by/from three crooked things', with the husband called crooked by the same word, so I used 'crooked' for both. The commentary explains that the mortar and pestle are called crooked because the work bends the person doing it, while the husband really was a hunchback. 'Crooked husband' could be misread in English as 'dishonest husband'; 'hunchbacked husband' is the clearer alternative, but it loses the repeated word.",
+      "bhavanetti (1.6): literally 'what leads to existence', which the tradition explains as craving. I kept the image of a cord and did not name craving, since the verse doesn't.",
+      "The subtitle explains that the name Muttā means 'free'. The Pāli plays on this (sumuttā, sādhumuttā, muttāmhi) but does not state it. The word can also mean 'pearl'.",
+      "Khujja describes all three things, but a mortar and pestle are not bent themselves. The traditional explanation, as I recall it, is that they make the person using them bend over. Should the italic note say so, or is \"three crooked things\" enough by itself?"
+    ]
+  }
+}

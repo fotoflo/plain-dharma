@@ -1,0 +1,70 @@
+{
+  "uid": "sn14.1",
+  "status": "AI draft, not reviewed",
+  "title": "The Eighteen Elements",
+  "subtitle": "The Buddha lists the different elements that make up seeing, hearing, smelling, tasting, touching, and thinking. Told in plain modern English.",
+  "pali_name": "Dhātunānattasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:47:32.000Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.09,
+    "output_tokens": 2374
+  },
+  "passages": [
+    {
+      "from": "sn14.1:1.1",
+      "to": "sn14.1:1.5",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, I'll teach you about the variety of elements. Listen and pay close attention, and I'll speak.\"\n\n\"Yes, sir,\" they answered.\n\nThe Buddha said:",
+      "pali": "Sāvatthiyaṁ viharati. “Dhātunānattaṁ vo, bhikkhave, desessāmi. Taṁ suṇātha, sādhukaṁ manasi karotha, bhāsissāmī”ti. “Evaṁ, bhante”ti kho te bhikkhū bhagavato paccassosuṁ. Bhagavā etadavoca:",
+      "sujato": "At Sāvatthī. “Mendicants, I will teach you the diversity of elements. Listen and apply your mind well, I will speak.” “Yes, sir,” they replied. The Buddha said this:"
+    },
+    {
+      "from": "sn14.1:2.1",
+      "to": "sn14.1:2.3",
+      "en": "\"And what is the variety of elements?\n\n1. The element of the **eye**, the element of sights, and the element of eye awareness.\n2. The element of the **ear**, the element of sounds, and the element of ear awareness.\n3. The element of the **nose**, the element of smells, and the element of nose awareness.\n4. The element of the **tongue**, the element of tastes, and the element of tongue awareness.\n5. The element of the **body**, the element of things touched, and the element of body awareness.\n6. The element of the **mind**, the element of thoughts, and the element of mind awareness.\n\n\"This, monks, is what's called the variety of elements.\"\n\n*(These are often called the Eighteen Elements. Eye awareness is the knowing in seeing, ear awareness is the knowing in hearing, and so on.)*",
+      "pali": "“Katamañca, bhikkhave, dhātunānattaṁ? Cakkhudhātu rūpadhātu cakkhuviññāṇadhātu, sotadhātu saddadhātu sotaviññāṇadhātu, ghānadhātu gandhadhātu ghānaviññāṇadhātu, jivhādhātu rasadhātu jivhāviññāṇadhātu, kāyadhātu phoṭṭhabbadhātu kāyaviññāṇadhātu, manodhātu dhammadhātu manoviññāṇadhātu— idaṁ vuccati, bhikkhave, dhātunānattan”ti.",
+      "sujato": "“And what is the diversity of elements? The eye element, sight element, and eye consciousness element. The ear element, sound element, and ear consciousness element. The nose element, smell element, and nose consciousness element. The tongue element, taste element, and tongue consciousness element. The body element, touch element, and body consciousness element. The mind element, ideas element, and mind consciousness element. This is called the diversity of elements.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn14.1:2.4",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn14.1:1.1",
+        "problem": "\"How the elements differ\" promises an explanation of their differences, but the Pāli term means the variety of elements, which the talk then simply lists.",
+        "pali": "Dhātunānattaṁ vo, bhikkhave, desessāmi",
+        "before": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, I'll teach you how the elements differ. Listen and pay close attention, and I'll speak.\"\n\n\"Yes, sir,\" they answered.\n\nThe Buddha said:"
+      },
+      {
+        "from": "sn14.1:2.1",
+        "problem": "The key term dhātunānatta was worded differently in the question and the conclusion, and \"the difference in elements\" wrongly suggests a single contrast instead of a variety.",
+        "pali": "Katamañca, bhikkhave, dhātunānattaṁ? … idaṁ vuccati, bhikkhave, dhātunānattan",
+        "before": "\"What are the different elements?\n\n1. The element of the **eye**, the element of sights, and the element of eye awareness.\n2. The element of the **ear**, the element of sounds, and the element of ear awareness.\n3. The element of the **nose**, the element of smells, and the element of nose awareness.\n4. The element of the **tongue**, the element of tastes, and the element of tongue awareness.\n5. The element of the **body**, the element of things touched, and the element of body awareness.\n6. The element of the **mind**, the element of thoughts, and the element of mind awareness.\n\n\"This is what's called the difference in elements.\"\n\n*(These are often called the Eighteen Elements. Eye awareness is the knowing in seeing, ear awareness is the knowing in hearing, and so on.)*"
+      }
+    ],
+    "open_questions": [
+      "Dhammadhātu (2.2) is given as \"the element of thoughts\", matching \"mind, thoughts\" in the published Fire Sermon. The Pāli dhamma here covers anything the mind can know, so \"thoughts\" may be too narrow. Sujato has \"ideas\".",
+      "Viññāṇa is given as \"awareness\", the house word for the fifth khandha. The published Kaccāna and Kassapa talks use \"consciousness\" for the same Pāli word in dependent arising. Should the two be made the same across the site?",
+      "The Pāli does not number the elements or give a total. The numbered list groups them by sense, and \"eighteen\" in the title and note is the traditional count.",
+      "Dhammadhātu is given as \"the element of thoughts\", which matches the site's other talks. The Pāli term can cover anything the mind knows, not only thoughts. Should it be something wider, such as \"things known by the mind\"?"
+    ]
+  }
+}

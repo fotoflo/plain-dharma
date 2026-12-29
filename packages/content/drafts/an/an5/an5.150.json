@@ -1,0 +1,103 @@
+{
+  "uid": "an5.150",
+  "status": "AI draft, not reviewed",
+  "title": "Five Ways to Lose Ground",
+  "subtitle": "Five things that make a monk whose freedom is only temporary slip back, and five that keep him from slipping. Told in plain modern English.",
+  "pali_name": "Dutiyasamayavimuttasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "freedom",
+    "work",
+    "speech",
+    "food",
+    "laziness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:34:37.776Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0719,
+    "output_tokens": 1505
+  },
+  "passages": [
+    {
+      "from": "an5.150:1.1",
+      "to": "an5.150:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Monks, when a monk is free only for a time, five things make him slip back. Which five?\n\n*(\"Free only for a time\" is usually taken to mean that his mind is freed in deep meditation, but the freedom doesn't last.)*",
+      "pali": "“Pañcime, bhikkhave, dhammā samayavimuttassa bhikkhuno parihānāya saṁvattanti. Katame pañca?",
+      "sujato": "“Mendicants, these five things lead to the decline of a mendicant who is temporarily free. What five?"
+    },
+    {
+      "from": "an5.150:1.3",
+      "to": "an5.150:1.4",
+      "en": "1. He loves being busy with work.\n2. He loves talking.\n3. He loves sleeping.\n4. He doesn't guard his senses.\n5. He doesn't know the right amount to eat.\n\n\"Those are the five things that make a monk slip back when he's free only for a time.",
+      "pali": "Kammārāmatā, bhassārāmatā, niddārāmatā, indriyesu aguttadvāratā, bhojane amattaññutā. Ime kho, bhikkhave, pañca dhammā samayavimuttassa bhikkhuno parihānāya saṁvattanti.",
+      "sujato": "They relish work, talk, and sleep. They don’t guard the sense doors and they eat too much. These five things lead to the decline of a mendicant who is temporarily free."
+    },
+    {
+      "from": "an5.150:2.1",
+      "to": "an5.150:2.2",
+      "en": "\"And when a monk is free only for a time, five things keep him from slipping back. Which five?",
+      "pali": "Pañcime, bhikkhave, dhammā samayavimuttassa bhikkhuno aparihānāya saṁvattanti. Katame pañca?",
+      "sujato": "These five things don’t lead to the decline of a mendicant who is temporarily free. What five?"
+    },
+    {
+      "from": "an5.150:2.3",
+      "to": "an5.150:2.4",
+      "en": "1. He doesn't love being busy with work.\n2. He doesn't love talking.\n3. He doesn't love sleeping.\n4. He guards his senses.\n5. He knows the right amount to eat.\n\n\"Those are the five things that keep a monk from slipping back when he's free only for a time.\"",
+      "pali": "Na kammārāmatā, na bhassārāmatā, na niddārāmatā, indriyesu guttadvāratā, bhojane mattaññutā. Ime kho, bhikkhave, pañca dhammā samayavimuttassa bhikkhuno aparihānāya saṁvattantī”ti.",
+      "sujato": "They don’t relish work, talk, and sleep. They guard the sense doors and they have moderation in eating. These five things don’t lead to the decline of a mendicant who is temporarily free.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.150:2.5",
+      "pali": "Dasamaṁ."
+    },
+    {
+      "id": "an5.150:2.6",
+      "pali": "Tikaṇḍakīvaggo pañcamo."
+    },
+    {
+      "id": "an5.150:3.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "an5.150:3.1",
+      "pali": "Datvā avajānāti ārabhati ca,"
+    },
+    {
+      "id": "an5.150:3.2",
+      "pali": "Sārandada tikaṇḍa nirayena ca;"
+    },
+    {
+      "id": "an5.150:3.3",
+      "pali": "Mitto asappurisasappurisena,"
+    },
+    {
+      "id": "an5.150:3.4",
+      "pali": "Samayavimuttaṁ apare dveti."
+    },
+    {
+      "id": "an5.150:3.5",
+      "pali": "Tatiyo paṇṇāsako samatto."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "samayavimutta (1.1 and throughout): the sutta doesn't define it. I read it as 'free only for a time', meaning the temporary release of mind in meditation, which fits the talk of slipping back. The Abhidhamma (Puggalapaññatti) instead applies the term to stream-enterers, once-returners and non-returners, and some Buddhist schools applied it to an arahant who can fall back. Is the italic note acceptable, or should it be cut?",
+      "The opening line 'The Buddha said to the monks' isn't in the Pāli segments, which begin directly with his speech. It was added to match the published talks, and the speaker is implied by 'bhikkhave'.",
+      "bhojane amattaññutā (1.3) is literally 'not knowing moderation in food'. Sujato has 'eat too much'. I kept the literal sense, 'doesn't know the right amount to eat'.",
+      "samayavimutta (1.1): the draft reads it as 'free only for a time' and its note explains this as the mind being freed in deep meditation without the freedom lasting. This follows the usual commentarial reading (temporary release through absorption), but the sutta itself doesn't define the term, and some take it as 'freed on occasion'. A Pāli reader should confirm the wording and the note."
+    ]
+  }
+}

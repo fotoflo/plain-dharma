@@ -1,0 +1,72 @@
+{
+  "uid": "sn37.1",
+  "status": "AI draft, not reviewed",
+  "title": "What a Man Likes and Dislikes in a Woman",
+  "subtitle": "Five things that put a man off a woman completely, and five that please him completely. Told in plain modern English.",
+  "pali_name": "Mātugāmasutta",
+  "category": "Everyday life",
+  "tags": [
+    "women",
+    "marriage"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:54:51.576Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0877,
+    "output_tokens": 2343
+  },
+  "passages": [
+    {
+      "from": "sn37.1:1.1",
+      "to": "sn37.1:1.4",
+      "en": "The Buddha said to the monks:\n\n\"When a woman has five things about her, a man isn't pleased with her at all. Which five?\n\n1. She isn't beautiful.\n2. She isn't rich.\n3. She doesn't act decently.\n4. She's lazy.\n5. She doesn't have children with him.\n\n\"When a woman has these five things about her, a man isn't pleased with her at all.",
+      "pali": "“Pañcahi, bhikkhave, aṅgehi samannāgato mātugāmo ekantaamanāpo hoti purisassa. Katamehi pañcahi? Na ca rūpavā hoti, na ca bhogavā hoti, na ca sīlavā hoti, alaso ca hoti, pajañcassa na labhati— imehi kho, bhikkhave, pañcahi aṅgehi samannāgato mātugāmo ekantaamanāpo hoti purisassa.",
+      "sujato": "“Mendicants, when a lady has five factors she is extremely undesirable to a man. What five? She’s not attractive, wealthy, or ethical; she’s idle, and she doesn’t beget children. When a lady has these five factors she is extremely undesirable to a man."
+    },
+    {
+      "from": "sn37.1:1.5",
+      "to": "sn37.1:1.8",
+      "en": "\"When a woman has five things about her, a man is completely pleased with her. Which five?\n\n1. She's beautiful.\n2. She's rich.\n3. She acts decently.\n4. She's skillful, and she isn't lazy.\n5. She has children with him.\n\n\"When a woman has these five things about her, a man is completely pleased with her.\"",
+      "pali": "Pañcahi, bhikkhave, aṅgehi samannāgato mātugāmo ekantamanāpo hoti purisassa. Katamehi pañcahi? Rūpavā ca hoti, bhogavā ca hoti, sīlavā ca hoti, dakkho ca hoti analaso, pajañcassa labhati— imehi kho, bhikkhave, pañcahi aṅgehi samannāgato mātugāmo ekantamanāpo hoti purisassā”ti.",
+      "sujato": "When a lady has five factors she is extremely desirable to a man. What five? She’s attractive, wealthy, and ethical; she’s deft and tireless, and she begets children. When a lady has these five factors she is extremely desirable to a man.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn37.1:1.9",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn37.1:1.1",
+        "problem": "\"She doesn't live a good life\" is ambiguous, since right after \"rich\" it can be read as not living comfortably, while the Pāli is about moral conduct; the main phrase is also reworded so that it stays an exact opposite of the one in the second half.",
+        "pali": "na ca sīlavā hoti; ekantaamanāpo",
+        "before": "The Buddha said to the monks:\n\n\"When a woman has five things about her, a man doesn't like her at all. Which five?\n\n1. She isn't beautiful.\n2. She isn't rich.\n3. She doesn't live a good life.\n4. She's lazy.\n5. She doesn't have children with him.\n\n\"When a woman has these five things about her, a man doesn't like her at all."
+      },
+      {
+        "from": "sn37.1:1.5",
+        "problem": "\"Other\" is not in the Pāli, \"lives a good life\" is ambiguous for moral conduct, \"hardworking\" loses the exact opposite of \"lazy\", and \"likes her completely\" is stiff English.",
+        "pali": "Pañcahi, bhikkhave, aṅgehi samannāgato; sīlavā ca hoti; dakkho ca hoti analaso; ekantamanāpo",
+        "before": "\"When a woman has five other things about her, a man likes her completely. Which five?\n\n1. She's beautiful.\n2. She's rich.\n3. She lives a good life.\n4. She's skillful and hardworking.\n5. She has children with him.\n\n\"When a woman has these five things about her, a man likes her completely.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli gives no setting or speaker. \"The Buddha said to the monks\" is supplied from the address \"bhikkhave\" and the usual frame, as in the published talks.",
+      "\"Pajañcassa na labhati\": \"assa\" is read as \"for him\" (the man), so she doesn't have children with him. Sujato leaves the man out: \"she doesn't beget children.\"",
+      "\"Ekantaamanāpo\" and \"ekantamanāpo\" are literally \"entirely displeasing\" and \"entirely pleasing\" to a man. Sujato has \"extremely undesirable\" and \"extremely desirable.\" The draft uses \"doesn't like her at all\" and \"likes her completely\" to keep the sense of \"entirely\" and avoid a purely sexual meaning.",
+      "\"Sīlavā\" (ethical, of good conduct) is given as \"lives a good life.\" Check that readers won't take this to mean a comfortable life; \"she's a decent person\" is an alternative.",
+      "In \"pajañcassa labhati\", \"assa\" is taken as \"for him\", giving \"has children with him\". Should this be the more literal \"gives him children\"?"
+    ]
+  }
+}

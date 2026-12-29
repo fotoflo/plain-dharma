@@ -1,0 +1,53 @@
+{
+  "uid": "ja32",
+  "status": "AI draft, not reviewed",
+  "title": "No Daughter for a Dancer",
+  "subtitle": "A short verse from the stories of past lives, turning down a suitor because of the way he dances. Told in plain modern English.",
+  "pali_name": "2. Naccajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "marriage",
+    "family"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:29:54.241Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.062,
+    "output_tokens": 1503
+  },
+  "passages": [
+    {
+      "from": "ja32:1.1",
+      "to": "ja32:1.4",
+      "en": "> \"Your call is lovely, and your back is beautiful.  \n> Your neck is the color of beryl.  \n> Your tail feathers are as long as a man's outstretched arms.  \n> But because of your dancing, I won't give you my daughter.\"",
+      "pali": "“Rudaṁ manuññaṁ rucirā ca piṭṭhi, Veḷuriyavaṇṇūpanibhā ca gīvā; Byāmamattāni ca pekhuṇāni, Naccena te dhītaraṁ no dadāmī”ti.",
+      "sujato": "Your cry is sweet, your back brilliant, your neck the color of sapphire, and your feathers a full fathom long; still, because of your dancing, I will not give you my daughter."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja32:2.1",
+      "pali": "Naccajātakaṁ dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The verse names neither the speaker nor the suitor. The traditional commentary says the golden goose, king of the birds, is refusing a peacock who exposed himself while dancing. I left this out because the Pāli given here doesn't say it. Should the published page add a short italic note? Without one, readers may not realize the suitor is a peacock.",
+      "Veḷuriya: I chose 'beryl', the usual dictionary meaning. Sujato has 'sapphire', which suits a peacock's blue neck. The word has also been taken as lapis lazuli or cat's-eye, so the exact stone and color are uncertain.",
+      "Pekhuṇa can mean a wing or a peacock's tail feather. I chose 'tail feathers' because of the length and the dancing; Sujato has just 'feathers'.",
+      "Byāma is a fathom, the span of both arms stretched out. I gave the span instead of the unit, since many readers won't know what a fathom is.",
+      "Veḷuriya (1.2) is a gem usually identified as beryl, though some take it as lapis lazuli or cat's eye, and Sujato has sapphire. 'Beryl' is well supported, but many readers won't know the word or picture a color. Should it stay, or become something like 'a blue gem'?",
+      "The verse never says who is speaking or who is being refused. In the commentary's prose story, the golden goose king is refusing a peacock who danced shamelessly and exposed himself. Without that, a reader may be puzzled by the neck and tail feathers. Should an italic note, marked as coming from the commentary, say so?"
+    ]
+  }
+}

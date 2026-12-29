@@ -1,0 +1,76 @@
+{
+  "uid": "sn27.8",
+  "status": "AI draft, not reviewed",
+  "title": "Six Cravings That Stain the Mind",
+  "subtitle": "A very short talk on being attached to craving itself, in each of its six kinds. Told in plain modern English.",
+  "pali_name": "Taṇhāsutta",
+  "category": "Working with your mind",
+  "tags": [
+    "craving",
+    "desire",
+    "greed"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:33:41.775Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0827,
+    "output_tokens": 2387
+  },
+  "passages": [
+    {
+      "from": "sn27.8:1.1",
+      "to": "sn27.8:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthinidānaṁ.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn27.8:1.2",
+      "to": "sn27.8:1.7",
+      "en": "\"Monks, feeling desire and greed for any of these is a stain on the mind:\n\n1. Craving for sights\n2. Craving for sounds\n3. Craving for smells\n4. Craving for tastes\n5. Craving for touches\n6. Craving for ideas\"",
+      "pali": "“Yo, bhikkhave, rūpataṇhāya chandarāgo, cittasseso upakkileso. Yo saddataṇhāya … yo gandhataṇhāya … yo rasataṇhāya … yo phoṭṭhabbataṇhāya … yo dhammataṇhāya chandarāgo, cittasseso upakkileso.",
+      "sujato": "“Mendicants, desire and greed for craving for sights, craving for sounds, craving for smells, craving for tastes, craving for touches, or craving for ideas is a corruption of the mind. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn27.8:1.8",
+      "pali": "Yato kho, bhikkhave, bhikkhuno …pe…"
+    },
+    {
+      "id": "sn27.8:1.9",
+      "pali": "abhiññā sacchikaraṇīyesu dhammesū”ti."
+    },
+    {
+      "id": "sn27.8:1.10",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn27.8:1.2",
+        "problem": "The draft adds a separate statement that \"there is craving for sights\", which the Pāli does not say, then promises \"the other kinds of craving\" but lists sights again, so the first item appears twice and the list contradicts its introduction.",
+        "pali": "Yo, bhikkhave, rūpataṇhāya chandarāgo, cittasseso upakkileso. Yo saddataṇhāya … yo dhammataṇhāya chandarāgo, cittasseso upakkileso.",
+        "before": "\"Monks, there is craving for sights. To feel desire and greed for that craving is a stain on the mind.\n\n\"It's the same with the other kinds of craving. Desire and greed for any of these is a stain on the mind:\n\n1. Craving for sights\n2. Craving for sounds\n3. Craving for smells\n4. Craving for tastes\n5. Craving for touches\n6. Craving for ideas\""
+      }
+    ],
+    "open_questions": [
+      "The other talks in this chapter (see SN 27.1) go on to say that when a monk has given up the stain in all six cases, his mind leans toward renunciation and becomes workable. The Pāli supplied here stops before that, with no mark of abbreviation, though Sujato's English ends with an ellipsis. I left the ending out. Should it be restored from SN 27.1?",
+      "\"Rūpataṇhāya chandarāgo\" is literally desire and greed for (or in regard to) craving for sights, so the object is the craving itself. I kept that, though it could also be read more loosely as the desire and greed involved in the craving.",
+      "\"Dhammataṇhā\" is craving for the objects of the mind. I used \"ideas\", which matches Sujato's word; \"thoughts\" is a possible alternative, though both are narrower than the Pāli.",
+      "\"Upakkilesa\" is translated as \"stain\" to avoid \"defilement\" and \"corruption\". The same word should be used across the other talks in SN 27.",
+      "The supplied Pāli ends without a closing quotation mark, and Sujato ends with an ellipsis. This suggests that the closing passage given in full in SN 27.1 (when a monk gives up the mind's stains in these six areas, his mind leans toward letting go and becomes workable) is meant to be repeated here. Should it be supplied, or should the talk end where the given text ends?",
+      "The compound rūpataṇhāya chandarāgo is read here as desire and greed directed at craving itself, as Sujato also takes it. Could it instead mean the desire and greed that belong to craving for sights, and so on?"
+    ]
+  }
+}

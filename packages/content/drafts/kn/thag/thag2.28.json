@@ -1,0 +1,60 @@
+{
+  "uid": "thag2.28",
+  "status": "AI draft, not reviewed",
+  "title": "Bharata's Lion's Roar",
+  "subtitle": "A short poem in which the monk Bharata calls Nandaka to come and tell the Buddha they've reached the goal. Told in plain modern English.",
+  "pali_name": "Bharatattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "teachers",
+    "compassion"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:14:46.354Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0684,
+    "output_tokens": 1646
+  },
+  "passages": [
+    {
+      "from": "thag2.28:1.1",
+      "to": "thag2.28:1.4",
+      "en": "> \"Come on, Nandaka, let's go  \n> and see our teacher.  \n> We'll roar the lion's roar  \n> face to face with the greatest of Buddhas.",
+      "pali": "“Ehi nandaka gacchāma, upajjhāyassa santikaṁ; Sīhanādaṁ nadissāma, buddhaseṭṭhassa sammukhā.",
+      "sujato": "Come, Nandaka, let’s go to visit our preceptor. We’ll roar our lion’s roar before the best of Buddhas."
+    },
+    {
+      "from": "thag2.28:2.1",
+      "to": "thag2.28:2.4",
+      "en": "> \"The sage cared about us,  \n> and so he made us monks.  \n> What he did it for, we've now reached:  \n> the end of everything that tied us down.\"\n\n*(A \"lion's roar\" is a bold, confident declaration, here that they've reached the goal.)*",
+      "pali": "Yāya no anukampāya, amhe pabbājayī muni; So no attho anuppatto, sabbasaṁyojanakkhayo”ti.",
+      "sujato": "The sage gave us the going forth out of compassion, so we could realize the ending of all fetters— now we have reached that goal."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.28:2.5",
+      "pali": "… Bharato thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "upajjhāya (1.2) is the preceptor, the senior monk who sponsors an ordination. It is given here as \"our teacher\". The poem seems to mean the Buddha himself, since the roar is made in his presence and \"the sage\" ordained them, but the Pāli does not say so outright.",
+      "Yāya ... anukampāya (2.1) literally means \"the compassion out of which\" the sage ordained them, with \"that goal\" (so attho) picking it up loosely in 2.3. The translation takes the goal to be the purpose of the ordination, as Sujato does.",
+      "sabbasaṁyojana (2.4) is \"all fetters\", a technical term for the ties that bind a person to rebirth. It is given as \"everything that tied us down\", without a note on the traditional list of ten.",
+      "The verse itself does not name its speaker. Bharata comes from the title, and the tradition that Nandaka was his younger brother comes from the commentary, so the brother relationship is left out.",
+      "In 1.2, upajjhāya is the technical word for the senior monk who sponsors an ordination. The draft says \"our teacher\" and treats him as the same person as the Buddha in 1.4 (buddhaseṭṭhassa) and the sage in 2.2 (muni). That is the natural reading of the verse, but a Pāli reader should confirm that the upajjhāya is not a separate person."
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "uid": "iti39",
+  "status": "AI draft, not reviewed",
+  "title": "Two Ways the Buddha Teaches",
+  "subtitle": "A short talk on seeing what's bad for what it is, and then getting free of it. Told in plain modern English.",
+  "pali_name": "Desanāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "craving",
+    "suffering",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:25:41.523Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1228,
+    "output_tokens": 3583
+  },
+  "passages": [
+    {
+      "from": "iti39:1.1",
+      "to": "iti39:1.1",
+      "en": "I heard that the Buddha, the perfected one, said this:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti39:2.1",
+      "to": "iti39:2.2",
+      "en": "\"Monks, a Buddha, perfected and fully awakened, has two ways of giving the teaching, one after the other. Which two?\n\n*(The original says \"the Tathāgata,\" the Buddha's name for himself and for every Buddha: someone who finds the way when no one else knows it, and teaches it.)*",
+      "pali": "“Tathāgatassa, bhikkhave, arahato sammāsambuddhassa dve dhammadesanā pariyāyena bhavanti. Katamā dve?",
+      "sujato": "“Mendicants, the Realized One, the perfected one, the fully awakened Buddha has two approaches to teaching Dhamma. What two?"
+    },
+    {
+      "from": "iti39:2.3",
+      "to": "iti39:2.6",
+      "en": "1. \"'See what's bad as bad.' This is the first teaching.\n2. \"'Once you've seen what's bad as bad, grow tired of it, let your desire for it fade, and be free of it.' This is the second teaching.",
+      "pali": "‘Pāpaṁ pāpakato passathā’ti— ayaṁ paṭhamā dhammadesanā; ‘pāpaṁ pāpakato disvā tattha nibbindatha virajjatha vimuccathā’ti— ayaṁ dutiyā dhammadesanā.",
+      "sujato": "‘See evil as evil’— this is the first approach to teaching Dhamma. ‘Having seen evil as evil, be disillusioned, dispassionate, and freed from it’— this is the second approach to teaching Dhamma."
+    },
+    {
+      "from": "iti39:2.7",
+      "to": "iti39:2.7",
+      "en": "\"Those are the two ways a Buddha, perfected and fully awakened, gives the teaching.\"",
+      "pali": "Tathāgatassa, bhikkhave, arahato sammāsambuddhassa imā dve dhammadesanā pariyāyena bhavantī”ti.",
+      "sujato": "The Realized One, the perfected one, the fully awakened Buddha has these two approaches to teaching Dhamma.”"
+    },
+    {
+      "from": "iti39:2.8",
+      "to": "iti39:2.9",
+      "en": "That's what the Buddha said. And about this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti39:3.1",
+      "to": "iti39:3.4",
+      "en": "> \"The Buddha, the Tathāgata,  \n> cares about every living being.  \n> Look at the way he teaches,  \n> and the two things he has made known.",
+      "pali": "“Tathāgatassa buddhassa, sabbabhūtānukampino; Pariyāyavacanaṁ passa, dve ca dhammā pakāsitā.",
+      "sujato": "“See the two approaches for explaining the Dhamma used by the Realized One, the Buddha, compassionate for all beings:"
+    },
+    {
+      "from": "iti39:4.1",
+      "to": "iti39:4.4",
+      "en": "> \"See what's bad as bad,  \n> and let your desire for it fade.  \n> Once your minds have lost that desire,  \n> you'll put an end to suffering.\"",
+      "pali": "Pāpakaṁ passatha cetaṁ, tattha cāpi virajjatha; Tato virattacittāse, dukkhassantaṁ karissathā”ti.",
+      "sujato": "see that that is evil, and be dispassionate toward it. Then, with a mind free of desire, you’ll make an end of suffering.”"
+    },
+    {
+      "from": "iti39:5.1",
+      "to": "iti39:5.1",
+      "en": "I heard that the Buddha said this too.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti39:5.2",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti39:1.1",
+        "problem": "This is almost word for word Sujato's sentence, and it is stiffer than it needs to be.",
+        "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ",
+        "before": "This was said by the Buddha, the perfected one. That's what I heard."
+      },
+      {
+        "from": "iti39:4.1",
+        "problem": "The last two lines follow Sujato's wording almost exactly, and \"See what is bad\" loses the link back to the first teaching, which is to see this bad as bad.",
+        "pali": "Pāpakaṁ passatha cetaṁ … Tato virattacittāse, dukkhassantaṁ karissatha",
+        "before": "> \"See what is bad,  \n> and let your desire for it fade.  \n> Then, with minds free of desire,  \n> you will make an end of suffering.\""
+      },
+      {
+        "from": "iti39:5.1",
+        "problem": "The closing formula stays close to Sujato's phrasing and should match the corrected opening line.",
+        "pali": "Ayampi attho vutto bhagavatā, iti me sutanti",
+        "before": "This too was said by the Buddha. That's what I heard."
+      }
+    ],
+    "open_questions": [
+      "2.1 and 2.7, pariyāyena: this can mean 'in turn, one after the other' or 'by way of method, approach'. Sujato takes it as 'approaches'. I chose 'one after the other' because the second teaching begins from having done the first (disvā), and kept 'ways' for the sense of method. In 2.7 I did not repeat 'one after the other'.",
+      "3.3, pariyāyavacana: this could mean his words given in turn, his way of explaining, or a figurative or qualified statement. I used 'the way he teaches', which is close to Sujato.",
+      "2.3 onward, pāpa: Sujato has 'evil'. I used 'bad' to fit the plain house wording. 'Evil' is stronger and may be preferred.",
+      "2.5, nibbindatha: 'grow tired of it' is a plain choice for a word that also suggests disenchantment or revulsion.",
+      "In 2.1 and 2.7, does pariyāyena mean \"in turn, one after the other\" (as the draft has it, supported by \"first\" and \"second\") or \"by a certain method or approach\" (as Sujato takes it)? The same choice affects pariyāyavacanaṁ in 3.3, which the draft translates as \"the way he teaches\".",
+      "In 4.3, is tato \"then\" (a point in time) or \"from that\" (minds free of desire for what is bad)? The correction, \"Once your minds have lost that desire\", leans on both senses."
+    ]
+  }
+}

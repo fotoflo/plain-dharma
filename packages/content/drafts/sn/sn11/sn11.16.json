@@ -1,0 +1,80 @@
+{
+  "uid": "sn11.16",
+  "status": "AI draft, not reviewed",
+  "title": "Where Should You Give?",
+  "subtitle": "The lord of the gods asks the Buddha, in verse, which gifts bear the most fruit. Told in plain modern English.",
+  "pali_name": "Yajamānasutta",
+  "category": "Everyday life",
+  "tags": [
+    "generosity",
+    "karma",
+    "community",
+    "gods"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:28:29.303Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0963,
+    "output_tokens": 2479
+  },
+  "passages": [
+    {
+      "from": "sn11.16:1.1",
+      "to": "sn11.16:1.3",
+      "en": "The Buddha was once staying near Rājagaha, on the mountain called Vulture's Peak. Sakka, the lord of the gods, came to see him. He bowed, stood respectfully to one side, and spoke to the Buddha in verse:",
+      "pali": "Ekaṁ samayaṁ bhagavā rājagahe viharati gijjhakūṭe pabbate. Atha kho sakko devānamindo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ aṭṭhāsi. Ekamantaṁ ṭhito kho sakko devānamindo bhagavantaṁ gāthāya ajjhabhāsi:",
+      "sujato": "At one time the Buddha was staying near Rājagaha, on the Vulture’s Peak Mountain. And then Sakka, lord of gods, went up to the Buddha, bowed, stood to one side, and addressed him in verse:"
+    },
+    {
+      "from": "sn11.16:2.1",
+      "to": "sn11.16:2.4",
+      "en": "> \"People make offerings,  \n> living beings hoping for merit,  \n> doing good that bears fruit in lives to come.  \n> Where does a gift bear great fruit?\"\n\n*(Merit is the good that comes back to you, in this life or a later one, from the good you do.)*",
+      "pali": "“Yajamānānaṁ manussānaṁ, puññapekkhāna pāṇinaṁ; Karotaṁ opadhikaṁ puññaṁ, kattha dinnaṁ mahapphalan”ti.",
+      "sujato": "“For humans, those merit-seeking creatures, who sponsor sacrifices, making worldly merit, where is a gift very fruitful?”"
+    },
+    {
+      "from": "sn11.16:3.1",
+      "to": "sn11.16:3.4",
+      "en": "The Buddha answered:\n\n> \"Four are practicing the way,  \n> and four have reached its fruit.  \n> This is the Sangha: upright,  \n> wise, decent, and deeply focused.\n\n*(The Sangha is the community of the Buddha's followers. Here it means those at the four stages of awakening. At each stage, some are still on the way to it and some have reached it.)*",
+      "pali": "“Cattāro ca paṭipannā, cattāro ca phale ṭhitā; Esa saṅgho ujubhūto, paññāsīlasamāhito.",
+      "sujato": "“Four practicing the path, and four established in the fruit. This is the upright Saṅgha, with wisdom, ethics, and immersion."
+    },
+    {
+      "from": "sn11.16:4.1",
+      "to": "sn11.16:4.4",
+      "en": "> \"People make offerings,  \n> living beings hoping for merit,  \n> doing good that bears fruit in lives to come.  \n> A gift to the Sangha bears great fruit.\"",
+      "pali": "Yajamānānaṁ manussānaṁ, Puññapekkhāna pāṇinaṁ; Karotaṁ opadhikaṁ puññaṁ, Saṅghe dinnaṁ mahapphalan”ti.",
+      "sujato": "For humans, those merit-seeking creatures, who sponsor sacrifices, making worldly merit, what is given to the Saṅgha is very fruitful.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn11.16:3.1",
+        "problem": "\"Upright and true\" adds a quality the Pāli does not have: it says only that the Sangha is upright (straight).",
+        "pali": "Esa saṅgho ujubhūto",
+        "before": "The Buddha answered:\n\n> \"Four are practicing the way,  \n> and four have reached its fruit.  \n> This is the Sangha, upright and true,  \n> wise, decent, and deeply focused.\n\n*(The Sangha is the community of the Buddha's followers. Here it means those at the four stages of awakening. At each stage, some are still on the way to it and some have reached it.)*"
+      }
+    ],
+    "open_questions": [
+      "opadhikaṁ puññaṁ (2.3, 4.3): the word comes from upadhi, the 'attachments' or 'belongings' that keep rebirth going. Sujato has 'worldly merit'. I followed the usual explanation, merit that ripens in further existence, and wrote 'good that bears fruit in lives to come'. The Pāli does not mention future lives in so many words.",
+      "yajamānānaṁ (2.1, 4.1): literally people who sacrifice, or who sponsor a sacrifice. I used 'make offerings' because the verse goes on to ask about gifts (dinnaṁ), but this makes the link to ritual sacrifice less visible.",
+      "paññāsīlasamāhito (3.4): this can be read as three qualities (wisdom, ethics, and immersion), as Sujato does, or as 'endowed with wisdom and ethics', taking samāhita as 'possessed of'. I followed the three-quality reading.",
+      "ujubhūto (3.3) is the single idea 'upright' or 'straight'. 'Upright and true' uses two words for it, for the rhythm of the verse.",
+      "'The Buddha answered' is added at 3.1 to mark the change of speaker, which the Pāli shows only by closing one quotation and opening another.",
+      "The house style has no set word for Saṅgha. I kept 'Sangha' with a note, because 'community of monks' would be too narrow for the eight kinds of people described here.",
+      "opadhikaṁ puññaṁ (2.3, 4.3): the draft takes this as good deeds that ripen in future lives, from upadhi as the basis for rebirth. Sujato has \"worldly merit\". Is \"bears fruit in lives to come\" the best plain wording, or is it too narrow?",
+      "paññāsīlasamāhito (3.4): the draft reads the compound as three qualities (wise, decent, deeply focused). It could also be read as \"composed in wisdom and ethics\". Is the threefold reading preferred?"
+    ]
+  }
+}

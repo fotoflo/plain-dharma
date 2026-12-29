@@ -1,0 +1,56 @@
+{
+  "uid": "thag1.52",
+  "status": "AI draft, not reviewed",
+  "title": "Subāhu's Poem About the Rain",
+  "subtitle": "A monk named Subāhu, snug in his little hut, tells the sky it can rain. Told in plain modern English.",
+  "pali_name": "Subāhuttheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "peace",
+    "simple living",
+    "nature",
+    "meditation",
+    "body"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:10:43.647Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0626,
+    "output_tokens": 1527
+  },
+  "passages": [
+    {
+      "from": "thag1.52:1.1",
+      "to": "thag1.52:1.4",
+      "en": "> \"The sky is raining, like a song sung well.  \n> My little hut has a good roof. It's pleasant, and out of the wind.  \n> My mind is steady and still, settled in the body.  \n> So go ahead and rain, sky, if you want to.\"",
+      "pali": "“Vassati devo yathā sugītaṁ, Channā me kuṭikā sukhā nivātā; Cittaṁ susamāhitañca kāye, Atha ce patthayasi pavassa devā”ti.",
+      "sujato": "The heavens rain like a sweet song; my hut is roofed and pleasant, sheltered from the wind. My mind is immersed in my body: so rain forth, heavens, if you wish."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.52:1.5",
+      "pali": "… Subāhutthero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "\"Deva\" in lines 1 and 4 can mean the sky, the rain, or the rain god. I used \"sky\" and kept the direct address in line 4. \"Rain god\" would also be possible.",
+      "\"Cittaṁ susamāhitañca kāye\" (line 3): I took \"kāye\" as where the mind is settled, \"in the body\", as Sujato does. The line may be read more loosely as the mind being well settled with regard to the body, that is, through mindfulness of the body.",
+      "\"Yathā sugītaṁ\" (line 1) is literally \"as if well sung\". I took it as describing the sound of the rain. The Pāli doesn't spell out the point of the comparison.",
+      "1.1 and 1.4: \"devo\" / \"devā\" can mean the sky or the rain god. The draft uses \"sky\", which suits the plain sense, but the last line speaks to it directly (\"patthayasi\", \"if you wish\"). Should the hint of a god be kept, perhaps in a short note?",
+      "1.2: \"channā\" only says the hut is roofed or thatched. The draft's \"has a good roof\" implies the roof keeps the rain out, which fits the context, but \"good\" is not a separate word in the Pāli. Is that acceptable?",
+      "1.3: \"susamāhitañca kāye\" is read here as the mind being well settled in the body, probably meaning mindfulness of the body. Please confirm that reading of the locative \"kāye\"."
+    ]
+  }
+}

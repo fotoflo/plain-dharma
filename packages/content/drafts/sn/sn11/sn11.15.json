@@ -1,0 +1,81 @@
+{
+  "uid": "sn11.15",
+  "status": "AI draft, not reviewed",
+  "title": "What Makes a Place Beautiful",
+  "subtitle": "The ruler of the gods asks the Buddha what makes a place a delight to be in. Told in plain modern English.",
+  "pali_name": "Rāmaṇeyyakasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "nature",
+    "gods"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:28:05.084Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0903,
+    "output_tokens": 2444
+  },
+  "passages": [
+    {
+      "from": "sn11.15:1.1",
+      "to": "sn11.15:1.3",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, when Sakka, the ruler of the gods, came to see him. Sakka bowed, stood respectfully to one side, and asked:\n\n\"Sir, what makes a place a delight?\"",
+      "pali": "Sāvatthiyaṁ jetavane. Atha kho sakko devānamindo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ aṭṭhāsi. Ekamantaṁ ṭhito kho sakko devānamindo bhagavantaṁ etadavoca: “kiṁ nu kho, bhante, bhūmirāmaṇeyyakan”ti?",
+      "sujato": "Near Sāvatthī in Jeta’s Grove. And then Sakka, lord of gods, went up to the Buddha, bowed, stood to one side, and said to him, “Sir, what is a delightful place?”"
+    },
+    {
+      "from": "sn11.15:2.1",
+      "to": "sn11.15:2.4",
+      "en": "The Buddha answered:\n\n> \"Shrines in parks, shrines in the woods,  \n> lotus ponds made with skill:  \n> next to a person who is a delight,  \n> they aren't worth a sixteenth part.",
+      "pali": "“Ārāmacetyā vanacetyā, pokkharañño sunimmitā; Manussarāmaṇeyyassa, kalaṁ nāgghanti soḷasiṁ.",
+      "sujato": "“Shrines in parks and forests, well-made lotus ponds, are not worth a sixteenth part of a delightful human being."
+    },
+    {
+      "from": "sn11.15:3.1",
+      "to": "sn11.15:3.4",
+      "en": "> \"In a village or in the forest,  \n> on low ground or on high,  \n> wherever awakened ones live,  \n> that place is a delight.\"\n\n*(\"Awakened ones\" here are arahants: people who are fully awakened and free.)*",
+      "pali": "Gāme vā yadi vāraññe, Ninne vā yadi vā thale; Yattha arahanto viharanti, Taṁ bhūmirāmaṇeyyakan”ti.",
+      "sujato": "Whether in village or wilderness, in a valley or the uplands, wherever the perfected ones live is a delightful place.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn11.15:1.1",
+        "problem": "\"Beautiful\" narrows the question to looks, but the Pāli word is about a place that people delight in.",
+        "pali": "bhūmirāmaṇeyyakaṁ",
+        "before": "The Buddha was staying near Sāvatthī, in Jeta's Grove, when Sakka, the ruler of the gods, came to see him. Sakka bowed, stood respectfully to one side, and asked:\n\n\"Sir, what makes a place beautiful?\""
+      },
+      {
+        "from": "sn11.15:2.1",
+        "problem": "\"The beauty of a human being\" sounds like physical good looks, while the Pāli speaks of a human being who is a delight, using the same word as in Sakka's question.",
+        "pali": "Manussarāmaṇeyyassa, kalaṁ nāgghanti soḷasiṁ",
+        "before": "The Buddha answered:\n\n> \"Shrines in parks, shrines in the woods,  \n> lotus ponds made with skill:  \n> next to the beauty of a human being,  \n> they aren't worth a sixteenth part."
+      },
+      {
+        "from": "sn11.15:3.1",
+        "problem": "The last line answers Sakka's question in his own word, so it needs \"a delight\" and not \"beautiful\".",
+        "pali": "Taṁ bhūmirāmaṇeyyakaṁ",
+        "before": "> \"In a village or in the forest,  \n> on low ground or on high,  \n> wherever awakened ones live,  \n> that is a beautiful place.\"\n\n*(\"Awakened ones\" here are arahants: people who are fully awakened and free.)*"
+      }
+    ],
+    "open_questions": [
+      "2.3 manussarāmaṇeyyassa: this can mean 'human delightfulness' (what is delightful in people) or 'a delightful human being' (Sujato). I read it as an abstract noun, parallel to bhūmirāmaṇeyyaka, 'the delightfulness of a place'. The verse doesn't say outright which people are meant, though the next verse points to the arahants.",
+      "rāmaṇeyyaka means 'delightful' or 'lovely'. I used 'beautiful' and 'beauty' so one everyday word could carry the question and both verses. 'Delightful' is closer to the sense of enjoyment, if you prefer it.",
+      "2.1 ārāmacetyā vanacetyā: cetiya can be a shrine or a sacred tree or site. I kept 'shrines'.",
+      "3.3 arahanto: translated as 'awakened ones', with a note so that readers don't take it to mean only Buddhas.",
+      "The title \"What Makes a Place Beautiful\" has the same problem as the passages and can't be changed through a passage correction. If the corrections are accepted, change it to \"What Makes a Place a Delight\".",
+      "manussarāmaṇeyyassa (2.3) can be read as \"a delightful human being\" or as \"the delightfulness of human beings\". The correction follows the first reading. Should a Pāli reader prefer the second?"
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "uid": "an5.115",
+  "status": "AI draft, not reviewed",
+  "title": "Five Ways a Nun Can Be Stingy",
+  "subtitle": "Five kinds of stinginess that lead a nun to hell, and how being free of them leads to heaven. Told in plain modern English.",
+  "pali_name": "Maccharinīsutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "generosity",
+    "greed",
+    "heaven and hell",
+    "karma",
+    "community"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:32:34.238Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0793,
+    "output_tokens": 1788
+  },
+  "passages": [
+    {
+      "from": "an5.115:1.1",
+      "to": "an5.115:1.2",
+      "en": "The Buddha said to the monks:\n\n\"A nun with five qualities ends up in hell, as surely as if she'd been carried there and put down. Which five?",
+      "pali": "“Pañcahi, bhikkhave, dhammehi samannāgatā bhikkhunī yathābhataṁ nikkhittā evaṁ niraye. Katamehi pañcahi?",
+      "sujato": "“Mendicants, a nun with five qualities is placed in hell as if delivered there. What five?"
+    },
+    {
+      "from": "an5.115:1.3",
+      "to": "an5.115:1.3",
+      "en": "1. \"She's stingy with places to stay.\n2. \"She's stingy with the families who support her.\n3. \"She's stingy with the things she's given.\n4. \"She's stingy with praise.\n5. \"She's stingy with the teaching.",
+      "pali": "Āvāsamaccharinī hoti, kulamaccharinī hoti, lābhamaccharinī hoti, vaṇṇamaccharinī hoti, dhammamaccharinī hoti.",
+      "sujato": "She is stingy with dwellings, families, material things, praise, and the teaching."
+    },
+    {
+      "from": "an5.115:1.4",
+      "to": "an5.115:1.4",
+      "en": "\"A nun with these five qualities ends up in hell, as surely as if she'd been carried there and put down.",
+      "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgatā bhikkhunī yathābhataṁ nikkhittā evaṁ niraye.",
+      "sujato": "A nun with these five qualities is placed in hell as if delivered there."
+    },
+    {
+      "from": "an5.115:2.1",
+      "to": "an5.115:2.2",
+      "en": "\"And a nun with five qualities ends up in heaven, as surely as if she'd been carried there and put down. Which five?",
+      "pali": "Pañcahi, bhikkhave, dhammehi samannāgatā bhikkhunī yathābhataṁ nikkhittā evaṁ sagge. Katamehi pañcahi?",
+      "sujato": "A nun with five qualities is placed in heaven as if delivered there. What five?"
+    },
+    {
+      "from": "an5.115:2.3",
+      "to": "an5.115:2.3",
+      "en": "1. \"She isn't stingy with places to stay.\n2. \"She isn't stingy with the families who support her.\n3. \"She isn't stingy with the things she's given.\n4. \"She isn't stingy with praise.\n5. \"She isn't stingy with the teaching.",
+      "pali": "Na āvāsamaccharinī hoti, na kulamaccharinī hoti, na lābhamaccharinī hoti, na vaṇṇamaccharinī hoti, na dhammamaccharinī hoti.",
+      "sujato": "She is not stingy with dwellings, families, material things, praise, or the teaching."
+    },
+    {
+      "from": "an5.115:2.4",
+      "to": "an5.115:2.4",
+      "en": "\"A nun with these five qualities ends up in heaven, as surely as if she'd been carried there and put down.\"",
+      "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgatā bhikkhunī yathābhataṁ nikkhittā evaṁ sagge”ti.",
+      "sujato": "A nun with these five qualities is placed in heaven as if delivered there.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.115:2.5",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.115:2.1",
+        "problem": "The draft adds \"other\", which the Pāli does not say; it simply says \"five qualities\", and these are the absence of the same five.",
+        "pali": "Pañcahi, bhikkhave, dhammehi samannāgatā bhikkhunī yathābhataṁ nikkhittā evaṁ sagge.",
+        "before": "\"And a nun with five other qualities ends up in heaven, as surely as if she'd been carried there and put down. Which five?"
+      }
+    ],
+    "open_questions": [
+      "yathābhataṁ nikkhittā: literally \"put down as if carried (there)\". I read it as an image of certainty and added \"as surely as\" to make that clear. The Pāli has only the comparison.",
+      "kulamaccharinī: the Pāli says only \"stingy with families\". I took these to be the lay families who support her, whom she doesn't want to share with other nuns, and added \"who support her\" so the line makes sense to a new reader.",
+      "vaṇṇamaccharinī: vaṇṇa can mean praise or beauty. I followed \"praise\", as Sujato does. It could mean being unwilling to praise others or resenting the praise they get, and \"stingy with praise\" leans toward the first.",
+      "The Pāli has no opening line naming the speaker. I added \"The Buddha said to the monks\", based on the address \"bhikkhave\" and the pattern of the published talks.",
+      "vaṇṇamaccharinī: vaṇṇa can mean praise or beauty. \"Stingy with praise\" (unwilling to see others praised) is the usual reading here and has been kept; should it be spelled out more?",
+      "kulamaccharinī: the Pāli says only \"families\". \"The families who support her\" makes the usual understanding (lay families who give to monastics) explicit. Is that small addition acceptable?"
+    ]
+  }
+}

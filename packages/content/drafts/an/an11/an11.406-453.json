@@ -1,0 +1,58 @@
+{
+  "uid": "an11.406-453",
+  "status": "AI draft, not reviewed",
+  "title": "Thoughts About What We Sense",
+  "subtitle": "Forty-eight very short talks, squeezed into one list, on thoughts a careless monk can't see clearly. Told in plain modern English.",
+  "pali_name": "~",
+  "category": "Meditation",
+  "tags": [
+    "mindfulness",
+    "impermanence",
+    "not-self",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:02:40.905Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1052,
+    "output_tokens": 3553
+  },
+  "passages": [
+    {
+      "from": "an11.406-453:1.1",
+      "to": "an11.406-453:1.7",
+      "en": "*(The original gives only the list of six. The rest is filled in from the start of this series, where the Buddha compares a monk with eleven faults to a cowherd who can't look after his herd.)*\n\n\"A monk with those eleven faults can't keep watching his thoughts and see that they don't last, that they're suffering, that they're not self, that they wear out, that they vanish, that they fade away, and that they end. And he can't keep watching how they're let go. It's the same for all six kinds:\n\n1. Thoughts about sights\n2. Thoughts about sounds\n3. Thoughts about smells\n4. Thoughts about tastes\n5. Thoughts about touches\n6. Thoughts about ideas\"",
+      "pali": "… Rūpavitakke… saddavitakke… gandhavitakke… rasavitakke… phoṭṭhabbavitakke… dhammavitakke…",
+      "sujato": "… “… thoughts about sights … thoughts about sounds … thoughts about smells … thoughts about tastes … thoughts about touches … thoughts about ideas. …”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "an11.406-453:1.1",
+        "problem": "The eighth way of watching is watching letting go, not judging that something \"is to be let go\"; and \"these eleven faults ... any of these\" followed by a list of six makes the six kinds of thoughts look like the faults.",
+        "pali": "Rūpavitakke… saddavitakke… gandhavitakke… rasavitakke… phoṭṭhabbavitakke… dhammavitakke… (with the abbreviated frame from the start of the series, quoted from memory because it is not in the supplied segments: aniccānupassī … paṭinissaggānupassī viharituṁ)",
+        "before": "*(The original gives only the list of six. The rest is filled in from the start of this series, where the Buddha compares a monk with eleven faults to a cowherd who can't look after his herd.)*\n\n\"A monk with these eleven faults can't keep watching any of these and see that it doesn't last, that it's suffering, that it's not self, that it wears out, that it vanishes, that it fades away, that it ends, and that it's to be let go:\n\n1. Thoughts about sights\n2. Thoughts about sounds\n3. Thoughts about smells\n4. Thoughts about tastes\n5. Thoughts about touches\n6. Thoughts about ideas\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is only '…' and six phrases. The frame was filled in from memory of the opening of the series (AN 11.22-29), which was not among the segments supplied. Please check it against that text.",
+      "The number 48 fits six kinds of thought times eight ways of watching: impermanence, suffering, not-self, wearing out, vanishing, fading away, ending, and letting go. I read this block as part of the negative round (a monk who can't do this), with the positive round coming later in the series. Please confirm from the neighbouring suttas.",
+      "Dhammavitakka is translated as 'thoughts about ideas', taking dhamma as the object of the mind, sixth after the five senses. It does not mean 'thoughts about the teaching' here.",
+      "Should the published page keep the filled-in frame, or show only the bare list with a note?",
+      "The subtitle calls the monk \"careless\", which the Pāli does not say. \"A monk with eleven faults\" would be closer. The subtitle is outside the passages, so it needs changing separately.",
+      "The supplied Pāli has only the six items. The frame (a monk with eleven faults, and eight ways of watching, giving 6 x 8 = 48 talks) is rebuilt from the start of the series at AN 11.22 onward. Please check the wording and order of the eight against that text, and confirm that this block belongs to the negative (\"can't\") half of the series.",
+      "Virāga in virāgānupassī can mean \"fading away\" or \"dispassion\". The draft's \"fade away\" is kept here. Should it match the wording used in the related talks?"
+    ]
+  }
+}

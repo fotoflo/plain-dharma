@@ -1,0 +1,63 @@
+{
+  "uid": "sn24.42",
+  "status": "AI draft, not reviewed",
+  "title": "The Belief in a Self That Only Suffers",
+  "subtitle": "The Buddha explains where one belief about the self after death comes from. Told in plain modern English.",
+  "pali_name": "Ekantadukkhīsutta",
+  "category": "Questions and debates",
+  "tags": [
+    "belief",
+    "not-self",
+    "suffering",
+    "impermanence",
+    "death"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:28:41.118Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1116,
+    "output_tokens": 3957
+  },
+  "passages": [
+    {
+      "from": "sn24.42:1.1",
+      "to": "sn24.42:1.1",
+      "en": "The Buddha asked the monks:\n\n\"Some people believe this: 'The self feels nothing but suffering, and after death it is free of sickness.' What has to be there for someone to come to believe that? What are they clinging to, and what are they insisting on?\"\n\n\"Sir, our teachings come from you. Please tell us what this means. We'll remember what you say.\"\n\n\"When there's a body, monks, it's by clinging to the body and insisting on it that someone comes to believe this. It's the same with feelings, perceptions, impulses, and awareness.\n\n\"What do you think? Does the body last, or does it change?\"\n\n\"It changes, sir.\"\n\n\"And if something changes, is it suffering or happiness?\"\n\n\"Suffering, sir.\"\n\n\"If something doesn't last, is suffering, and is bound to change, could anyone come to believe this without clinging to it?\"\n\n\"No, sir.\"\n\n\"So when there's suffering, it's by clinging to suffering and insisting on it that someone comes to believe: 'The self feels nothing but suffering, and after death it is free of sickness.'\"\n\nThe Buddha asked the same questions about feelings, perceptions, impulses, and awareness, and the monks gave the same answers. Each time he said, \"So when there's suffering, it's by clinging to suffering and insisting on it that someone comes to believe this.\"",
+      "pali": "“Ekantadukkhī attā hoti arogo paraṁ maraṇā”ti …pe….",
+      "sujato": "“‘The self is absolutely suffering, and is free of disease after death’?” …"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn24.42:1.2",
+      "pali": "Catuvīsatimaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn24.42:1.1",
+        "problem": "The meaning is sound, but the opening question copies the Pāli word order ('When what is there, by clinging to what and insisting on what...') and is too stiff to follow on a first reading.",
+        "pali": "“Ekantadukkhī attā hoti arogo paraṁ maraṇā”ti …pe…. (the abbreviated opening is the stock question of this series: kismiṁ nu kho, bhikkhave, sati, kiṁ upādāya, kiṁ abhinivissa evaṁ diṭṭhi uppajjati)",
+        "before": "The Buddha asked the monks:\n\n\"When what is there, by clinging to what and insisting on what, does someone come to believe this: 'The self feels nothing but suffering, and after death it is free of sickness'?\"\n\n\"Sir, our teachings come from you. Please tell us what this means. We'll remember what you say.\"\n\n\"When there's a body, monks, it's by clinging to the body and insisting on it that someone comes to believe this. It's the same with feelings, perceptions, impulses, and awareness.\n\n\"What do you think? Does the body last, or does it change?\"\n\n\"It changes, sir.\"\n\n\"And if something changes, is it suffering or happiness?\"\n\n\"Suffering, sir.\"\n\n\"If something doesn't last, is suffering, and is bound to change, could anyone come to believe this without clinging to it?\"\n\n\"No, sir.\"\n\n\"So when there's suffering, it's by clinging to suffering and insisting on it that someone comes to believe: 'The self feels nothing but suffering, and after death it is free of sickness.'\"\n\nThe Buddha asked the same questions about feelings, perceptions, impulses, and awareness, and the monks gave the same answers. Each time he said, \"So when there's suffering, it's by clinging to suffering and insisting on it that someone comes to believe this.\""
+      }
+    ],
+    "open_questions": [
+      "The source gives only the statement of the belief, followed by '…pe…'. The rest is filled in from memory of the standard pattern of this chapter's second round (as in SN 24.19 and following), not from supplied text. Please check it against the full Pāli there, especially the closing lines on suffering.",
+      "'Arogo' literally means 'free of disease'. The commentarial tradition takes it to mean 'permanent' in statements like this one. The translation keeps the literal sense, 'free of sickness'.",
+      "'Ekantadukkhī' could be read as the self 'is nothing but suffering' or 'feels nothing but suffering'. The ending '-ī' (having suffering) favours the second, which is used here. Sujato has 'absolutely suffering'.",
+      "The Pāli does not say whether 'after death' covers only being free of disease or also the suffering. The translation attaches it to 'free of sickness', as Sujato does. The other reading is that the self survives death unimpaired and in constant suffering.",
+      "Arogo is translated literally as 'free of sickness'. In these views about the self after death, the commentaries take it to mean 'permanent' or 'unimpaired'. Should it read 'and it lasts, unharmed, after death' instead? The choice should match the neighbouring talks in this series.",
+      "The segment gives only the view itself and then …pe…. The rest is filled in from the second round of this series (SN 24.19 onward), which ends with 'when there's suffering, by clinging to suffering' (dukkhe sati, dukkhaṁ upādāya). Please confirm against the full text of SN 24.19 and SN 24.37 that this is the right pattern for SN 24.42."
+    ]
+  }
+}

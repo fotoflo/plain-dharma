@@ -1,0 +1,66 @@
+{
+  "uid": "thag2.19",
+  "status": "AI draft, not reviewed",
+  "title": "Nanda, Who Loved to Dress Up",
+  "subtitle": "A short poem by the monk Nanda, the Buddha's half-brother, on the man he used to be and how he got free. Told in plain modern English.",
+  "pali_name": "Nandattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "desire",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:14:25.704Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0897,
+    "output_tokens": 2678
+  },
+  "passages": [
+    {
+      "from": "thag2.19:1.1",
+      "to": "thag2.19:1.4",
+      "en": "> \"I paid attention in the wrong way,  \n> so I was always dressing myself up.  \n> I was restless and flighty,  \n> tormented by desire for pleasure.",
+      "pali": "“Ayoniso manasikārā, maṇḍanaṁ anuyuñjisaṁ; Uddhato capalo cāsiṁ, kāmarāgena aṭṭito.",
+      "sujato": "Because of focusing on the wrong things, I was addicted to ornamentation. I was vain, fickle, racked by desire for pleasures of the senses."
+    },
+    {
+      "from": "thag2.19:2.1",
+      "to": "thag2.19:2.4",
+      "en": "> \"Then, through the Buddha, Kinsman of the Sun,  \n> who is good at finding ways to teach,  \n> I practiced in the right way  \n> and pulled my mind out of the cycle of lives.\"\n\n*(\"Kinsman of the Sun\" is a name for the Buddha. His family traced its line back to the sun.)*",
+      "pali": "Upāyakusalenāhaṁ, buddhenādiccabandhunā; Yoniso paṭipajjitvā, bhave cittaṁ udabbahin”ti.",
+      "sujato": "But with the help of the Buddha, the Kinsman of the Sun, so skilled in means, I practiced rationally and extracted attachment to continued existence from my mind."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.19:2.5",
+      "pali": "… Nando thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.19:2.1",
+        "problem": "\"With the Buddha's help, the Kinsman of the Sun, so skilled in his methods\" follows Sujato's wording almost word for word, and \"skilled in his methods\" is stiff English.",
+        "pali": "Upāyakusalenāhaṁ, buddhenādiccabandhunā",
+        "before": "> \"Then, with the Buddha's help,  \n> the Kinsman of the Sun, so skilled in his methods,  \n> I practiced in the right way  \n> and pulled my mind out of the cycle of lives.\"\n\n*(\"Kinsman of the Sun\" is a name for the Buddha. His family traced its line back to the sun.)*"
+      }
+    ],
+    "open_questions": [
+      "2.4 bhave cittaṁ udabbahiṁ: 'cittaṁ' is the object of 'pulled out', so I read it as pulling the mind out of 'bhava' (continued existence, life after life), taking 'bhave' in the sense of 'from existence'. Sujato instead has attachment to existence being extracted from the mind. 'The cycle of lives' is a plain rendering of 'bhava'; 'becoming' would be more literal.",
+      "1.3 uddhato: this can mean restless or, as Sujato takes it, vain. I used 'restless', its usual sense, though the lines about dressing up may favor 'vain' or 'showy'. 'Capalo' (fickle, flighty) can also suggest showiness.",
+      "The subtitle identifies Nanda as the Buddha's half-brother. This comes from the wider tradition, not from the verses themselves.",
+      "In 2.4, bhave cittaṁ udabbahiṁ is literally \"I pulled up my mind in regard to existence\". The locative bhave can be read as drawing the mind up out of existence itself, or as drawing out the mind's attachment to existence, as Sujato has it. The draft's \"out of the cycle of lives\" takes the first reading and spells out bhava as repeated lives. Is that acceptable?",
+      "In 1.3, capalo can mean fickle or, more specifically, vain about clothes and appearance, which would suit the line about dressing up. Is \"flighty\" enough, or should it be \"vain\"?"
+    ]
+  }
+}

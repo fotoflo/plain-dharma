@@ -1,0 +1,55 @@
+{
+  "uid": "an7.89",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Things to Wash Off",
+  "subtitle": "The Buddha says what a person has to wash off to be truly bathed. Told in plain modern English.",
+  "pali_name": "Nhātakasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "not-self",
+    "doubt",
+    "pride",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:57:26.654Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0757,
+    "output_tokens": 2287
+  },
+  "passages": [
+    {
+      "from": "an7.89:1.1",
+      "to": "an7.89:1.1",
+      "en": "The Buddha said to the monks:\n\n\"When you've washed off seven things, you're one who has bathed. Which seven?\n\n1. Believing that your body or mind is a self\n2. Doubt\n3. Clinging to rules and rituals\n4. Wanting\n5. Hatred\n6. Confusion\n7. Pride\n\n\"When you've washed off these seven things, you're one who has bathed.\"\n\n*(\"One who has bathed\" was a title for a brahmin who had finished his religious studies and taken the ritual bath that marked the end of them.)*",
+      "pali": "“… Nhātattā nhātako hoti …pe….",
+      "sujato": "“Mendicants, it’s because of bathing off seven things that you become a bathed initiate …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.89:1.2",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli here is only a fragment: \"… Nhātattā nhātako hoti …pe….\" The opening, the address to the monks, the number seven and the list itself are filled in from the first talk of this series, AN 7.85 (Bhikkhusutta), recalled from memory because its text was not supplied. Please check the list against it: sakkāyadiṭṭhi, vicikicchā, sīlabbataparāmāsa, rāga, dosa, moha, māna.",
+      "The closing line repeats the opening statement, as I recall AN 7.85 doing. Please confirm this against the source, or cut the line if you want to stay closer to the fragment.",
+      "Nhātaka is a pun: literally \"one who has bathed\", and also the title of a brahmin who has completed his studies. I kept the literal sense in the text and explained the title in a note, which is background knowledge and not in the Pāli.",
+      "The Pāli given here is only \"Nhātattā nhātako hoti …pe…\". The draft fills in the seven items, the \"Which seven?\" question and the closing line from the full pattern in AN 7.85 (sakkāyadiṭṭhi, vicikicchā, sīlabbataparāmāsa, rāga, dosa, moha, māna). I matched the list from memory, since the text of AN 7.85 was not supplied. Please confirm it against that sutta.",
+      "Sakkāyadiṭṭhi is rendered \"Believing that your body or mind is a self\". This is a fair plain version, but the term covers several ways of relating a self to the five khandhas (being them, owning them, being in them, containing them). Is the shorter wording acceptable, and is it the same in the neighbouring talks AN 7.85 to 7.92?"
+    ]
+  }
+}

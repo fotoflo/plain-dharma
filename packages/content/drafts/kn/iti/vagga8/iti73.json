@@ -1,0 +1,101 @@
+{
+  "uid": "iti73",
+  "status": "AI draft, not reviewed",
+  "title": "More Peaceful",
+  "subtitle": "The Buddha says what is more peaceful than having a form, and what is more peaceful still. Told in plain modern English.",
+  "pali_name": "Santatarasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "peace",
+    "freedom",
+    "rebirth",
+    "death"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:30:31.563Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1191,
+    "output_tokens": 3551
+  },
+  "passages": [
+    {
+      "from": "iti73:1.1",
+      "to": "iti73:2.1",
+      "en": "I heard that the Buddha, the perfected one, said this:\n\n\"Monks, formless states are more peaceful than states with form. And ending is more peaceful than formless states.\"\n\n*(\"States with form\" and \"formless states\" are deep stillness of mind, and also the heavens where beings are reborn through it. \"Ending\" is often called cessation: the end of suffering.)*",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: “Rūpehi, bhikkhave, arūpā santatarā, arūpehi nirodho santataro”ti.",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard. “Mendicants, formless states are more peaceful than states of form; cessation is more peaceful than formless states.”"
+    },
+    {
+      "from": "iti73:2.2",
+      "to": "iti73:2.3",
+      "en": "That's what the Buddha said. And about this, it is said:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti73:3.1",
+      "to": "iti73:3.4",
+      "en": "> \"Some beings are reborn in the world of form,  \n> and some stay in the formless.  \n> If they don't understand ending,  \n> they come back to live another life.",
+      "pali": "“Ye ca rūpūpagā sattā, ye ca arūpaṭṭhāyino; Nirodhaṁ appajānantā, āgantāro punabbhavaṁ.",
+      "sujato": "“There are beings in the realm of luminous form, and others stuck in the formless. Not understanding cessation, they return in future lives."
+    },
+    {
+      "from": "iti73:4.1",
+      "to": "iti73:4.4",
+      "en": "> \"But some people fully understand form,  \n> and don't settle in the formless.  \n> Set free in ending,  \n> they leave death behind.",
+      "pali": "Ye ca rūpe pariññāya, arūpesu asaṇṭhitā; Nirodhe ye vimuccanti, te janā maccuhāyino.",
+      "sujato": "But the people who completely understand form, not stuck in the formless, released in cessation— they are conquerors of death."
+    },
+    {
+      "from": "iti73:5.1",
+      "to": "iti73:5.6",
+      "en": "> \"The fully awakened Buddha has touched the deathless with his body,  \n> where there is no holding on.  \n> He has seen for himself  \n> what it is to let go of all holding on.  \n> Free of everything that clouds the mind,  \n> he teaches the place  \n> without sorrow, without a stain.\"",
+      "pali": "Kāyena amatadhātuṁ, phusayitvā nirūpadhiṁ; Upadhippaṭinissaggaṁ, sacchikatvā anāsavo; Deseti sammāsambuddho, asokaṁ virajaṁ padan”ti.",
+      "sujato": "Having directly experienced <j>the element free of death, free of attachments; having realized relinquishment of attachments, the undefiled fully awakened Buddha teaches the sorrowless, stainless state.”"
+    },
+    {
+      "from": "iti73:6.1",
+      "to": "iti73:6.1",
+      "en": "This too was said by the Buddha. That's what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti73:6.2",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti73:5.1",
+        "problem": "\"He\" follows straight after \"they leave death behind\" and isn't identified until the sixth line, so a reader can't tell who has touched the deathless; also \"nothing left to hold on to\" can sound like having no support, while the Pāli says the deathless is free of attachment.",
+        "pali": "Kāyena amatadhātuṁ, phusayitvā nirūpadhiṁ ... Deseti sammāsambuddho",
+        "before": "> \"He has touched the deathless with his own body,  \n> where there's nothing left to hold on to.  \n> He has seen for himself  \n> what it is to let go of all holding on.  \n> Free of everything that clouds the mind,  \n> the fully awakened Buddha teaches  \n> the place without sorrow, without a stain.\""
+      }
+    ],
+    "open_questions": [
+      "2.1: rūpehi and arūpā are bare plurals ('forms', 'formless things'). I read them as states of form and formless states, covering both meditation and the realms of rebirth, because the verse speaks of beings who go to form and stay in the formless. The note explaining this is an addition for the reader.",
+      "2.1, 3.3, 4.3: nirodha is translated 'ending'. I take it as the end of suffering, that is nirvana, rather than the meditative attainment called the cessation of perception and feeling. The Pāli does not specify which.",
+      "3.2 and 4.2: some editions read arūpavāsino ('living in the formless') for arūpaṭṭhāyino, and susaṇṭhitā ('well settled') for asaṇṭhitā. I followed the text given: 'stay in' and 'don't settle in'.",
+      "4.4: maccuhāyino is literally 'those who leave death behind' or 'abandon death'. Sujato has 'conquerors of death'. I kept the literal sense.",
+      "5.1: kāyena ('with the body') is often taken as an idiom for direct personal experience, as in Sujato. I kept the body and added 'his own' to carry that sense.",
+      "5.2 and 5.3: upadhi can mean attachments, possessions, or the basis for further rebirth. I used 'holding on', which overlaps with the house wording for upādāna.",
+      "5.4: anāsavo (free of the āsavas) is given as 'free of everything that clouds the mind'. The āsavas are more exactly the deep tendencies that keep rebirth going, so a fixed house wording would help.",
+      "2.1: The note explains rūpā and arūpā as both meditation states and heavens, and nirodho as the end of suffering. The Pāli line doesn't spell this out. Is this the reading you want readers to be given?",
+      "3.3: \"Nirodhaṁ appajānantā\" is a participle. The draft makes it a condition (\"If they don't understand ending\"). It could also be a plain statement about these beings (\"They don't understand ending, so they come back\"). Which is better here?",
+      "5.1: \"Kāyena\" is translated literally as \"with his body\". It may instead be an idiom for direct, personal experience, as Sujato takes it. Should the literal wording stay?"
+    ]
+  }
+}

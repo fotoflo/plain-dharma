@@ -1,0 +1,69 @@
+{
+  "uid": "thag2.42",
+  "status": "AI draft, not reviewed",
+  "title": "Awake While Others Sleep",
+  "subtitle": "A short poem by the monk Dhammapāla about a young monk whose life isn't wasted. Told in plain modern English.",
+  "pali_name": "Dhammapālattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "effort",
+    "faith",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:15:23.618Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.074,
+    "output_tokens": 1925
+  },
+  "passages": [
+    {
+      "from": "thag2.42:1.1",
+      "to": "thag2.42:1.4",
+      "en": "> \"When a young monk  \n> gives himself to the Buddha's teaching,  \n> awake while others sleep,  \n> his life isn't wasted.",
+      "pali": "“Yo have daharo bhikkhu, yuñjati buddhasāsane; Jāgaro sa hi suttesu, amoghaṁ tassa jīvitaṁ.",
+      "sujato": "The young monk who is devoted to the teaching of the Buddha, wakeful while others sleep— his life is not in vain."
+    },
+    {
+      "from": "thag2.42:2.1",
+      "to": "thag2.42:2.4",
+      "en": "> \"So if you're wise, work at these:  \n> faith, good conduct,  \n> trust, and seeing the teaching.  \n> Keep in mind what the Buddhas taught.\"",
+      "pali": "Tasmā saddhañca sīlañca, pasādaṁ dhammadassanaṁ; Anuyuñjetha medhāvī, saraṁ buddhāna sāsanan”ti.",
+      "sujato": "So let the wise devote themselves to faith, ethical behavior, confidence, and insight into the teaching, remembering the instructions of the Buddhas."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.42:2.5",
+      "pali": "… Dhammapālo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.42:2.1",
+        "problem": "\"For yourself\" is added: the Pāli only says \"seeing the Dhamma\", with no word for doing it personally or independently.",
+        "pali": "pasādaṁ dhammadassanaṁ",
+        "before": "> \"So if you're wise, work at these:  \n> faith, good conduct,  \n> trust, and seeing the teaching for yourself.  \n> Keep in mind what the Buddhas taught.\""
+      }
+    ],
+    "open_questions": [
+      "Pasāda (2.2) sits beside saddhā (faith) and overlaps with it. It can mean confidence, or a calm and clear gladness of heart. I used \"trust\" to keep it a separate item from faith.",
+      "Dhammadassana (2.2) is literally \"seeing the Dhamma\". I took dhamma as the teaching and wrote \"seeing the teaching for yourself\"; \"for yourself\" is not a separate word in the Pāli but is meant to bring out direct seeing (dassana). It could also be read as seeing the truth, or how things are.",
+      "Jāgaro sa hi suttesu (1.3) may be meant literally (awake at night, practicing) or figuratively (alert among people who are heedless). The English leaves both open.",
+      "Buddhāna (2.4) is a genitive plural, so I wrote \"the Buddhas\", while buddhasāsane (1.2) is a compound that doesn't show number, so I wrote \"the Buddha's\".",
+      "The verses don't name their speaker. The subtitle credits Dhammapāla on the basis of the Pāli title, Dhammapālattheragāthā.",
+      "In 2.2, does dhamma in dhammadassanaṁ mean the teaching, as here and in Sujato, or the truth that the teaching points to (\"seeing the truth\")?",
+      "In 2.2, is \"trust\" distinct enough from \"faith\" (saddhā) for pasāda, or would \"confidence\" or \"a clear, settled heart\" be better?"
+    ]
+  }
+}

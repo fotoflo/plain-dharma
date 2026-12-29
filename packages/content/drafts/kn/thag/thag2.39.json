@@ -1,0 +1,62 @@
+{
+  "uid": "thag2.39",
+  "status": "AI draft, not reviewed",
+  "title": "Collecting Food on an Elephant",
+  "subtitle": "A monk named Usabha remembers riding into a village on an elephant, and the shock that came when he got down. Told in plain modern English.",
+  "pali_name": "Usabhattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "pride",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:15:28.159Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0901,
+    "output_tokens": 2711
+  },
+  "passages": [
+    {
+      "from": "thag2.39:1.1",
+      "to": "thag2.39:1.4",
+      "en": "> \"With my robe over my shoulder,  \n> the color of new mango leaves,  \n> I rode in on an elephant's neck  \n> to collect food in the village.",
+      "pali": "“Ambapallavasaṅkāsaṁ, aṁse katvāna cīvaraṁ; Nisinno hatthigīvāyaṁ, gāmaṁ piṇḍāya pāvisiṁ.",
+      "sujato": "Arranging a robe over my shoulder, the color of young mango sprouts, I entered the village for alms sitting on an elephant’s neck!"
+    },
+    {
+      "from": "thag2.39:2.1",
+      "to": "thag2.39:2.4",
+      "en": "> \"I got down from the elephant's back,  \n> and then a shock went through me.  \n> I had been proud. Then I grew peaceful,  \n> and all that poisoned my mind came to an end.\"",
+      "pali": "Hatthikkhandhato oruyha, saṁvegaṁ alabhiṁ tadā; Sohaṁ ditto tadā santo, patto me āsavakkhayo”ti.",
+      "sujato": "But when I dismounted from the elephant, I was struck with a sense of urgency. I burned with shame, but then I found peace, and attained the ending of defilements."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.39:2.5",
+      "pali": "… Usabho thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "2.3 'ditto': this can mean 'proud' (Sanskrit dṛpta) or 'burning' (Sanskrit dīpta). I chose 'proud', which fits the showy ride on the elephant. Sujato takes it as burning with shame, but the Pāli has no separate word for shame.",
+      "2.3 'santo': this can mean 'peaceful' or simply 'being' (so 'being proud at that time'). I chose 'peaceful', as Sujato does, because it leads into the last line. The contrast between the earlier pride and the later peace is inferred, since the Pāli has only one 'then' (tadā) in the line.",
+      "2.2 'saṁvega': translated as 'a shock'. It is the jolt that makes someone take the practice seriously, and Sujato has 'a sense of urgency'. Is 'shock' enough by itself?",
+      "2.4 'āsavakkhaya': translated as 'all that poisoned my mind came to an end'. The house word list has no set wording for āsava, so an editor may want to choose one for all the talks.",
+      "As I recall, the traditional commentary says the elephant ride was a dream. The verses don't say so, so I left it out. This should be checked against the commentary before any note is added.",
+      "2.3 'ditto': the draft reads it as 'proud' (Sanskrit dṛpta). Sujato seems to take it as 'burning' (Sanskrit dīpta), giving 'burned with shame'. The Pāli form allows either; 'proud' fits the elephant ride well and needs no added word for shame.",
+      "2.3 'santo': the draft reads it as 'peaceful'. It could also be the present participle 'being', so that the line means 'I, who was proud then', with no separate step of becoming peaceful. A Pāli reader should decide.",
+      "As I recall it, the traditional commentary says Usabha dreamed the elephant ride and was shaken when he woke. The verse itself does not mention a dream, so the draft rightly leaves it out, but the subtitle's 'remembers riding into a village' treats it as a real event. Someone should check the commentary and decide whether the subtitle should be more neutral."
+    ]
+  }
+}

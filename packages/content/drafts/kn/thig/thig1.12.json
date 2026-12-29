@@ -1,0 +1,57 @@
+{
+  "uid": "thig1.12",
+  "status": "AI draft, not reviewed",
+  "title": "Heading Upstream",
+  "subtitle": "A short poem by the nun Dhammadinnā about a mind set on the goal. Told in plain modern English.",
+  "pali_name": "Dhammadinnātherīgāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "effort",
+    "freedom",
+    "women"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:03:33.885Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0737,
+    "output_tokens": 2127
+  },
+  "passages": [
+    {
+      "from": "thig1.12:1.1",
+      "to": "thig1.12:1.4",
+      "en": "> If she longs for the goal, and is set on reaching it,  \n> and her mind is filled with it,  \n> if her heart isn't tied to pleasures,  \n> she's called \"one who is heading upstream.\"",
+      "pali": "“Chandajātā avasāyī, Manasā ca phuṭā siyā; Kāmesu appaṭibaddhacittā, Uddhaṁsotāti vuccatī”ti.",
+      "sujato": "One who is eager and determined would be filled with awareness. Their mind not bound to pleasures of sense, they’re said to be heading upstream."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig1.12:2.1",
+      "pali": "… Dhammadinnā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "avasāyī (1.1): the reading and meaning are disputed. It can be taken as 'determined, resolved' (as Sujato does) or, following the commentary's link with avasāya, as set on the ending or final goal. 'Set on reaching it' follows the sense of resolve. The Pāli names no object for the longing (chanda), so 'the goal' is supplied from the commentary's explanation that it is desire for the highest fruit.",
+      "manasā ca phuṭā siyā (1.2): literally 'and would be filled (or touched) with mind'. The Pāli doesn't say what fills or is touched. Sujato has 'filled with awareness'; the commentary takes it as the mind having touched nirvana through the earlier stages of the path. 'Her mind is filled with it' carries the object over from line 1, which is an interpretation.",
+      "siyā (1.2) is optative ('would be' or 'should be'), so the verse could be read as advice: 'she should be filled'. The draft reads it as describing the kind of person meant.",
+      "uddhaṁsotā (1.4): 'heading upstream' is also a technical term for a type of non-returner, someone who is reborn in higher and higher heavens and reaches nirvana there. The verse doesn't explain it, so the draft keeps the image without a note. An editor may want to add one.",
+      "The feminine forms (chandajātā, phuṭā, appaṭibaddhacittā) are translated as 'she'. Sujato uses a neutral 'one' and 'they'.",
+      "1.1: The Pāli has no separate word for what she longs for. \"The goal\" rests on taking avasāyī as \"set on the end\", which is how the commentary explains it (the completion of the spiritual life). Others read avasāyī simply as \"determined\", and the parallel verse, Dhammapada 218, has anakkhāte (\"for what can't be described\") in its place. Is \"the goal\" acceptable without a note?",
+      "1.2: Manasā ca phuṭā siyā has no stated object. It can mean \"filled with mind\" (Sujato: awareness) or \"having touched it with the mind\". The draft's \"her mind is filled with it\" supplies \"it\" from the line before. The optative siyā could also be \"she should be\" instead of a condition. Is the draft's reading the best one?",
+      "1.4: Uddhaṁsotā is also a technical term for a non-returner, someone who will not be reborn in this world and moves upward to the highest pure heaven. The draft keeps only the image. Should a short italic note mention this meaning?"
+    ]
+  }
+}

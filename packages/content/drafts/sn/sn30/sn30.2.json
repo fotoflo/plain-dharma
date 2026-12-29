@@ -1,0 +1,78 @@
+{
+  "uid": "sn30.2",
+  "status": "AI draft, not reviewed",
+  "title": "Which Nāgas the Supaṇṇas Carry Off",
+  "subtitle": "Four kinds of giant bird, and which serpents each kind can catch. Told in plain modern English.",
+  "pali_name": "Harantisutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:37:44.766Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.093,
+    "output_tokens": 2366
+  },
+  "passages": [
+    {
+      "from": "sn30.2:1.1",
+      "to": "sn30.2:1.5",
+      "en": "At Sāvatthī, the Buddha said:\n\n\"Monks, supaṇṇas are born in four ways. Which four?\n\n1. From an egg\n2. From a womb\n3. From moisture\n4. Spontaneously\n\n\"Those are the four ways supaṇṇas are born.\n\n*(Supaṇṇas are giant birds, also called garuḍas. They prey on nāgas, powerful serpent beings. To be born spontaneously is to simply appear, with no egg, womb, or moisture.)*",
+      "pali": "Sāvatthinidānaṁ. “Catasso imā, bhikkhave, supaṇṇayoniyo. Katamā catasso? Aṇḍajā …pe… imā kho, bhikkhave, catasso supaṇṇayoniyo.",
+      "sujato": "At Sāvatthī. “Mendicants, phoenixes reproduce in these four ways. What four? Phoenixes are born from eggs, from a womb, from moisture, or spontaneously. These are the four ways that phoenixes reproduce."
+    },
+    {
+      "from": "sn30.2:1.6",
+      "to": "sn30.2:1.9",
+      "en": "1. \"Of these, supaṇṇas born from an egg carry off only nāgas born from an egg. They don't carry off those born from a womb, from moisture, or spontaneously.\n2. \"Supaṇṇas born from a womb carry off nāgas born from an egg or a womb. They don't carry off those born from moisture or spontaneously.\n3. \"Supaṇṇas born from moisture carry off nāgas born from an egg, a womb, or moisture. They don't carry off those born spontaneously.\n4. \"Supaṇṇas born spontaneously carry off nāgas born in any of the four ways: from an egg, from a womb, from moisture, or spontaneously.",
+      "pali": "Tatra, bhikkhave, aṇḍajā supaṇṇā aṇḍajeva nāge haranti, na jalābuje, na saṁsedaje, na opapātike. Tatra, bhikkhave, jalābujā supaṇṇā aṇḍaje ca jalābuje ca nāge haranti, na saṁsedaje, na opapātike. Tatra, bhikkhave, saṁsedajā supaṇṇā aṇḍaje ca jalābuje ca saṁsedaje ca nāge haranti, na opapātike. Tatra, bhikkhave, opapātikā supaṇṇā aṇḍaje ca jalābuje ca saṁsedaje ca opapātike ca nāge haranti.",
+      "sujato": "Of these, phoenixes born from an egg can only carry off dragons born from an egg, not those born from a womb, from moisture, or spontaneously. Phoenixes born from a womb can carry off dragons born from an egg or from a womb, but not those born from moisture or spontaneously. Phoenixes born from moisture can carry off dragons born from an egg, from a womb, or from moisture, but not those born spontaneously. Phoenixes born spontaneously can carry off dragons born from an egg, from a womb, from moisture, or spontaneously."
+    },
+    {
+      "from": "sn30.2:1.10",
+      "to": "sn30.2:1.10",
+      "en": "\"Those, monks, are the four ways supaṇṇas are born.\"",
+      "pali": "Imā kho, bhikkhave, catasso supaṇṇayoniyo”ti.",
+      "sujato": "These are the four ways that phoenixes reproduce.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn30.2:1.11",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn30.2:1.1",
+        "problem": "The fourth list item puts an explanation in the Buddha's mouth (\"with no egg, womb, or moisture\") that the Pāli does not have; it belongs in the italic note.",
+        "pali": "Aṇḍajā …pe… (the full list ends simply with opapātikā)",
+        "before": "At Sāvatthī, the Buddha said:\n\n\"Monks, supaṇṇas are born in four ways. Which four?\n\n1. From an egg\n2. From a womb\n3. From moisture\n4. Spontaneously, with no egg, womb, or moisture\n\n\"Those are the four ways supaṇṇas are born.\n\n*(Supaṇṇas are giant birds, also called garuḍas. They prey on nāgas, powerful serpent beings.)*"
+      },
+      {
+        "from": "sn30.2:1.6",
+        "problem": "The opening sentence \"Nāgas are born in the same four ways\" is added; the Pāli goes straight from the four births of supaṇṇas to which nāgas each kind carries off.",
+        "pali": "Tatra, bhikkhave, aṇḍajā supaṇṇā aṇḍajeva nāge haranti",
+        "before": "\"Nāgas are born in the same four ways.\n\n1. \"Supaṇṇas born from an egg carry off only nāgas born from an egg. They don't carry off those born from a womb, from moisture, or spontaneously.\n2. \"Supaṇṇas born from a womb carry off nāgas born from an egg or a womb. They don't carry off those born from moisture or spontaneously.\n3. \"Supaṇṇas born from moisture carry off nāgas born from an egg, a womb, or moisture. They don't carry off those born spontaneously.\n4. \"Supaṇṇas born spontaneously carry off nāgas born in any of the four ways: from an egg, from a womb, from moisture, or spontaneously."
+      }
+    ],
+    "open_questions": [
+      "Supaṇṇa and nāga are kept in Pāli, with one note, where Sujato has 'phoenix' and 'dragon'. Supaṇṇas are the garuḍas of Indian myth, and a phoenix suggests a different creature. Please confirm this as the house choice for the whole chapter.",
+      "The Pāli says only that each kind 'carries off' (haranti) certain nāgas. Sujato reads this as 'can carry off'. The translation keeps the plain verb, but the subtitle says 'can catch'.",
+      "'Nāgas are born in the same four ways' is a short linking line that is not a separate statement in the Pāli here. It is implied by the four kinds of nāga listed in 1.6-1.9. Cut it if you want no linking lines.",
+      "Opapātika is given as 'spontaneously, with no egg, womb, or moisture'. The words after the comma are a brief gloss, not in the Pāli.",
+      "haranti is a plain present, \"carry off\". Sujato reads it as ability (\"can carry off\"). The draft keeps the literal sense in the text, while its subtitle says \"can catch\". Should the text also say \"can\"?"
+    ]
+  }
+}

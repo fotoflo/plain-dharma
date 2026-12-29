@@ -1,0 +1,59 @@
+{
+  "uid": "sn56.91",
+  "status": "AI draft, not reviewed",
+  "title": "Accepting Fields and Land",
+  "subtitle": "The Buddha uses a little dust on his fingernail to show how few beings turn down fields and land. Told in plain modern English.",
+  "pali_name": "Khettavatthusutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "simple living",
+    "suffering",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:47:13.063Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0909,
+    "output_tokens": 2926
+  },
+  "passages": [
+    {
+      "from": "sn56.91:1.1",
+      "to": "sn56.91:1.1",
+      "en": "The Buddha picked up a little dust on the tip of his fingernail and said to the monks:\n\n\"What do you think, monks? Which is more: this little bit of dust on my fingernail, or the whole earth?\"\n\n\"The earth is far more, sir. The dust on your fingernail is tiny. Next to the earth, it doesn't even count.\"\n\n\"In the same way, monks, only a few beings keep from accepting fields and land. Far more beings don't.\n\n\"Why is that? Because they haven't seen the four noble truths. Which four? Suffering, where it comes from, how it ends, and the way there.\n\n\"So make an effort to understand: 'This is suffering.' Make an effort to understand: 'This is where it comes from.' Make an effort to understand: 'This is how it ends.' Make an effort to understand: 'This is the way there.'\"",
+      "pali": "… “Evameva kho, bhikkhave, appakā te sattā ye khettavatthupaṭiggahaṇā paṭiviratā; atha kho eteva bahutarā sattā ye khettavatthupaṭiggahaṇā appaṭiviratā …pe….",
+      "sujato": "“… the sentient beings who refrain from receiving fields and land are few, while those who don’t refrain are many. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.91:1.2",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn56.91:1.1",
+        "problem": "The key sentence follows Sujato's wording closely (\"refrain from ... fields and land are few\", \"don't refrain\") and \"refrain\" is stiff for this voice; the meaning was right.",
+        "pali": "appakā te sattā ye khettavatthupaṭiggahaṇā paṭiviratā; atha kho eteva bahutarā sattā ye khettavatthupaṭiggahaṇā appaṭiviratā",
+        "before": "The Buddha picked up a little dust on the tip of his fingernail and said to the monks:\n\n\"What do you think, monks? Which is more: this little bit of dust on my fingernail, or the whole earth?\"\n\n\"The earth is far more, sir. The dust on your fingernail is tiny. Next to the earth, it doesn't even count.\"\n\n\"In the same way, monks, the beings who refrain from accepting fields and land are few. The beings who don't refrain from it are far more.\n\n\"Why is that? Because they haven't seen the four noble truths. Which four? Suffering, where it comes from, how it ends, and the way there.\n\n\"So make an effort to understand: 'This is suffering.' Make an effort to understand: 'This is where it comes from.' Make an effort to understand: 'This is how it ends.' Make an effort to understand: 'This is the way there.'\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is only one abbreviated sentence. The opening comparison (dust on a fingernail and the whole earth) and the ending (the four noble truths) are filled in from the standard pattern of this series of talks, as recalled, since the full text was not supplied. Please check them against the first full talk in the series, around SN 56.61. If you want only the words printed in this segment, keep just the paragraph beginning \"In the same way, monks\".",
+      "The subtitle also relies on the restored fingernail comparison, so it would need changing if that opening is cut.",
+      "Paṭiggahaṇa means accepting or receiving. In the standard lists of conduct this is something monks and nuns refrain from, but the Pāli here speaks of \"beings\" in general, so the translation does too and adds no explanation.",
+      "The segment gives only the central sentence, with the rest abbreviated (… and …pe…). The fingernail opening and the four truths ending are filled in from the full pattern earlier in this series (SN 56.61). Please confirm that the full frame should be restored here."
+    ]
+  }
+}

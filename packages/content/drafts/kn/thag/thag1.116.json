@@ -1,0 +1,60 @@
+{
+  "uid": "thag1.116",
+  "status": "AI draft, not reviewed",
+  "title": "Pārāpariya Guards the Doors",
+  "subtitle": "A monk's four-line poem about guarding the senses and getting free. Told in plain modern English.",
+  "pali_name": "Pārāpariyattheragāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:13:13.551Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0662,
+    "output_tokens": 1712
+  },
+  "passages": [
+    {
+      "from": "thag1.116:1.1",
+      "to": "thag1.116:1.4",
+      "en": "> I've let go of the six places where the senses meet the world.  \n> My doors are guarded, and I keep myself well in check.  \n> I've vomited up the root of misery,  \n> and I've reached the end of everything that clouds the mind.\n\n*(The six are sight, hearing, smell, taste, touch, and the mind. They're also the \"doors.\")*",
+      "pali": "“Chaphassāyatane hitvā, guttadvāro susaṁvuto; Aghamūlaṁ vamitvāna, patto me āsavakkhayo”ti.",
+      "sujato": "I’ve given up the six spheres of sense-contact, my sense doors are guarded and well restrained; I’ve ejected the root of gloom and attained the ending of defilements."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.116:1.5",
+      "pali": "… Pārāpariyo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.116:1.1",
+        "problem": "The second line repeats Sujato's \"guarded and well restrained\", and \"well restrained\" is stiff English.",
+        "pali": "guttadvāro susaṁvuto",
+        "before": "> I've let go of the six places where the senses meet the world.  \n> The doors are guarded, and I'm well restrained.  \n> I've vomited up the root of misery,  \n> and I've reached the end of everything that clouds the mind.\n\n*(The six are sight, hearing, smell, taste, touch, and the mind. They're also the \"doors.\")*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli title gives the monk's name as Pārāpariya, while Sujato has Pārāsariya (1st). I followed the Pāli given here.",
+      "'Chaphassāyatane hitvā' literally says he has given up the six fields of contact themselves. This is usually understood as giving up attachment to them. I kept the literal sense and did not explain it in the text.",
+      "'Agha' in 'aghamūlaṁ' can mean misery or pain, or wrongdoing. I chose 'misery'; Sujato has 'gloom'. The verse does not say what the root is, so the translation doesn't either.",
+      "'Āsavakkhayo' is the ending of the āsavas (literally 'inflows' or 'outflows'). There is no house word for āsava, so I used 'everything that clouds the mind'. This should be checked for consistency with other talks.",
+      "Āsavakkhaya: is \"the end of everything that clouds the mind\" the right plain wording for the ending of the āsavas (the deep tendencies toward sense pleasure, continued existence and ignorance), and does it match how other talks on the site put it?",
+      "Aghamūla: agha can mean misery or evil. \"The root of misery\" is a sound reading, but a Pāli reader may want to confirm it."
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "uid": "sn48.17",
+  "status": "AI draft, not reviewed",
+  "title": "Five Strengths, from Strongest to Weakest",
+  "subtitle": "The Buddha lists ten kinds of people, by how strong five qualities are in them. Told in plain modern English.",
+  "pali_name": "Tatiyavitthārasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "faith",
+    "effort",
+    "wisdom",
+    "mindfulness",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:54:15.286Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1147,
+    "output_tokens": 3466
+  },
+  "passages": [
+    {
+      "from": "sn48.17:1.1",
+      "to": "sn48.17:1.4",
+      "en": "The Buddha said to the monks:\n\n\"There are five strengths. Which five? Faith, energy, mindfulness, deep focus, and wisdom. Those are the five strengths.\n\n*(These are often called the Five Faculties.)*",
+      "pali": "“Pañcimāni, bhikkhave, indriyāni. Katamāni pañca? Saddhindriyaṁ …pe… paññindriyaṁ— imāni kho, bhikkhave, pañcindriyāni.",
+      "sujato": "“Mendicants, there are these five faculties. What five? The faculties of faith, energy, mindfulness, immersion, and wisdom. These are the five faculties."
+    },
+    {
+      "from": "sn48.17:1.5",
+      "to": "sn48.17:1.5",
+      "en": "\"Someone in whom these five are full and complete is fully awakened. When the five are weaker than that, a person is the next one on this list, and so on down, weaker each time:\n\n1. Someone who is fully awakened.\n2. Someone who reaches final nirvana between one life and the next.\n3. Someone who reaches final nirvana soon after being reborn.\n4. Someone who reaches final nirvana without having to push.\n5. Someone who reaches final nirvana by pushing hard.\n6. Someone who heads upstream, all the way to the Akaniṭṭha heaven.\n7. Someone who will come back to this world only once.\n8. Someone who has entered the stream.\n9. Someone who follows the teaching.\n10. Someone who follows out of faith.\n\n*(The first is often called an arahant, the seventh a once-returner, and the eighth a stream-enterer. The second to the sixth are kinds of non-returner: people who never come back to this world.)*",
+      "pali": "Imesaṁ kho, bhikkhave, pañcannaṁ indriyānaṁ samattā paripūrattā arahaṁ hoti, tato mudutarehi antarāparinibbāyī hoti, tato mudutarehi upahaccaparinibbāyī hoti, tato mudutarehi asaṅkhāraparinibbāyī hoti, tato mudutarehi sasaṅkhāraparinibbāyī hoti, tato mudutarehi uddhaṁsoto hoti akaniṭṭhagāmī, tato mudutarehi sakadāgāmī hoti, tato mudutarehi sotāpanno hoti, tato mudutarehi dhammānusārī hoti, tato mudutarehi saddhānusārī hoti.",
+      "sujato": "Someone who has completed and fulfilled these five faculties is a perfected one. If they are weaker than that, they’re one who is extinguished between one life and the next … one who is extinguished upon landing … one who is extinguished without extra effort … one who is extinguished with extra effort … one who heads upstream, going to the Akaniṭṭha realm … a once-returner … a stream-enterer … a follower of teachings … a follower by faith."
+    },
+    {
+      "from": "sn48.17:1.6",
+      "to": "sn48.17:1.7",
+      "en": "\"So, monks, someone who does the whole practice gets the whole result, and someone who does part of it gets part of the result. But these five strengths, I tell you, are never fruitless.\"",
+      "pali": "Iti kho, bhikkhave, paripūraṁ paripūrakārī ārādheti, padesaṁ padesakārī ārādheti. ‘Avañjhāni tvevāhaṁ, bhikkhave, pañcindriyānī’ti vadāmī”ti.",
+      "sujato": "So, mendicants, if you practice fully you succeed fully. If you practice partially you succeed partially. But in any case, these five faculties are not barren, I say.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn48.17:1.8",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn48.17:1.6",
+        "problem": "The two sentences about practicing fully and in part are almost word for word Sujato's (\"if you practice fully you succeed fully. If you practice partially you succeed partially\"), so they need fresh wording.",
+        "pali": "paripūraṁ paripūrakārī ārādheti, padesaṁ padesakārī ārādheti",
+        "before": "\"So if you practice fully, you succeed fully. If you practice in part, you succeed in part. But these five strengths, I tell you, are never fruitless.\""
+      }
+    ],
+    "open_questions": [
+      "Antarāparinibbāyī (1.5): taken as reaching final nirvana between one life and the next, which is the plain sense of the word and Sujato's reading. The Theravāda commentaries instead take it as final nirvana in the first half of the next life.",
+      "Upahaccaparinibbāyī (1.5): taken as final nirvana soon after being reborn, following the sense of 'landing'. The commentaries take it as final nirvana in the later half of that life, or close to death.",
+      "Indriya is rendered 'strengths' for plainness. The related list of five powers (bala) may need a different word if it is translated later.",
+      "The Pāli names no speaker or place. 'The Buddha said to the monks' is supplied from the address 'bhikkhave', as in the published talks.",
+      "Asaṅkhāra and sasaṅkhāra (1.5) are taken as 'without' and 'with' deliberate effort, the usual reading. The Pāli does not spell out what kind of effort is meant.",
+      "Title: \"Five Strengths, from Strongest to Weakest\" sounds as if the five strengths are ranked against each other, but the Pāli ranks ten kinds of people by how developed all five are in them. Something like \"Ten Kinds of People, from Strongest to Weakest\" would be more accurate.",
+      "indriya is translated \"strengths\", which could be confused with the five powers (bala), a separate list with the same five members. Should the site keep \"strengths\" for bala and use another word here?",
+      "antarāparinibbāyī: the draft follows the reading \"between one life and the next\", which has support in the suttas. The Theravāda commentaries take it as reaching final nirvana in the first half of the next life. Is the draft's reading the one to keep?",
+      "upahaccaparinibbāyī: the draft says \"soon after being reborn\", which fits the literal sense of \"landing\". The Theravāda commentaries take it as reaching final nirvana in the later part of that life, so \"soon\" depends on which reading is chosen.",
+      "dhammānusārī: \"Someone who follows the teaching\" could describe any Buddhist. The term means a person on the way to stream-entry who is led mainly by wisdom, in contrast to saddhānusārī, who is led mainly by faith. Should a short note say so?"
+    ]
+  }
+}

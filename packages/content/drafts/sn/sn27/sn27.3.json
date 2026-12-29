@@ -1,0 +1,75 @@
+{
+  "uid": "sn27.3",
+  "status": "AI draft, not reviewed",
+  "title": "Wanting and the Six Kinds of Awareness",
+  "subtitle": "A very short talk on how wanting stains the mind, and what the mind can do without it. Told in plain modern English.",
+  "pali_name": "Viññāṇasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "greed",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:33:09.099Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0829,
+    "output_tokens": 2131
+  },
+  "passages": [
+    {
+      "from": "sn27.3:1.1",
+      "to": "sn27.3:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthinidānaṁ.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn27.3:1.2",
+      "to": "sn27.3:1.7",
+      "en": "\"Monks, there's the awareness that comes with seeing. Desire and greed for it are a stain on the mind.\n\n\"It's the same with the awareness that comes with hearing, with smelling, with tasting, and with touch. And it's the same with the awareness that comes with the mind itself. Desire and greed for any of these are a stain on the mind.",
+      "pali": "“Yo, bhikkhave, cakkhuviññāṇasmiṁ chandarāgo, cittasseso upakkileso. Yo sotaviññāṇasmiṁ … yo ghānaviññāṇasmiṁ … yo jivhāviññāṇasmiṁ … yo kāyaviññāṇasmiṁ … yo manoviññāṇasmiṁ chandarāgo, cittasseso upakkileso.",
+      "sujato": "“Mendicants, desire and greed for eye consciousness, ear consciousness, nose consciousness, tongue consciousness, body consciousness, or mind consciousness is a corruption of the mind."
+    },
+    {
+      "from": "sn27.3:1.8",
+      "to": "sn27.3:1.9",
+      "en": "\"When a monk has got rid of the mind's stain in these six places, his mind leans toward letting go. And a mind steeped in letting go shows itself ready for work: ready for whatever is to be known directly and experienced for yourself.\"",
+      "pali": "Yato kho, bhikkhave, bhikkhuno imesu chasu ṭhānesu cetaso upakkileso pahīno hoti, nekkhammaninnañcassa cittaṁ hoti. Nekkhammaparibhāvitaṁ cittaṁ kammaniyaṁ khāyati, abhiññā sacchikaraṇīyesu dhammesū”ti.",
+      "sujato": "When a mendicant has given up mental corruption in these six cases, their mind inclines to renunciation. A mind imbued with renunciation is said to be fit for work regarding anything that can be realized by insight.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn27.3:1.10",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn27.3:1.8",
+        "problem": "The last sentence is stiff and hard to follow (\"the things that are to be experienced for yourself through direct knowledge\"), and \"you can see that\" brings in an observer where the Pāli only says the mind shows itself to be workable.",
+        "pali": "kammaniyaṁ khāyati, abhiññā sacchikaraṇīyesu dhammesu",
+        "before": "\"When a monk has got rid of the mind's stain in these six places, his mind leans toward letting go. And when a mind is steeped in letting go, you can see that it's fit for use, ready for the things that are to be experienced for yourself through direct knowledge.\""
+      }
+    ],
+    "open_questions": [
+      "khāyati (1.9): taken as 'appears, is seen to be', so 'you can see that it's fit for use'. Sujato has 'is said to be'. The verb normally means 'seems' or 'appears', which favours the reading used here.",
+      "nekkhamma (1.8-1.9): translated 'letting go', matching 'thoughts of letting go' in Two Kinds of Thought. It can also mean renunciation in the sense of leaving home life, which the plain wording does not show.",
+      "upakkilesa: translated 'stain'. 'Corruption' or 'impurity' are also possible; the word suggests something that dirties or spoils the mind.",
+      "Sāvatthinidānaṁ (1.1) is only a tag for the standard opening set at Sāvatthī. It has been filled out to say that the Buddha was staying there and spoke to the monks.",
+      "khāyati (1.9) normally means \"appears\" or \"seems\", which the correction follows with \"shows itself\"; Sujato has \"is said to be\". Please confirm the reading.",
+      "manoviññāṇa (1.7) is given as \"the awareness that comes with the mind itself\". \"The awareness that comes with thinking\" would be easier for a new reader and closer to the published talks, but it is narrower than the Pāli. Which is preferred?"
+    ]
+  }
+}

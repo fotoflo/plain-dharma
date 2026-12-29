@@ -1,0 +1,80 @@
+{
+  "uid": "sn17.7",
+  "status": "AI draft, not reviewed",
+  "title": "The Poisoned Arrow",
+  "subtitle": "A short warning to monks about gifts, honor, and fame. Told in plain modern English.",
+  "pali_name": "Diddhasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "greed",
+    "pride"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:41:44.238Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0889,
+    "output_tokens": 2568
+  },
+  "passages": [
+    {
+      "from": "sn17.7:1.1",
+      "to": "sn17.7:1.2",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Gifts, honor, and fame are a cruel thing, monks. They're bitter and harsh, and they get in the way of reaching the highest safety, free from everything that ties us down.",
+      "pali": "Sāvatthiyaṁ viharati. “Dāruṇo, bhikkhave, lābhasakkārasiloko …pe… adhigamāya.",
+      "sujato": "At Sāvatthī. “Possessions, honor, and popularity are grim …"
+    },
+    {
+      "from": "sn17.7:1.3",
+      "to": "sn17.7:1.3",
+      "en": "\"Who should be shot with a poisoned arrow, monks? Let gifts, honor, and fame come to someone who is still in training and hasn't yet reached the goal they long for.",
+      "pali": "Kaṁ, bhikkhave, diddhagatena visallena sallena vijjhatu, sekhaṁ appattamānasaṁ lābhasakkārasiloko anupāpuṇātu.",
+      "sujato": "Let whom be pierced by a poisoned arrow? Let possessions, honor, and popularity come to a trainee who has not achieved their heart’s desire."
+    },
+    {
+      "from": "sn17.7:2.1",
+      "to": "sn17.7:2.1",
+      "en": "\"'Arrow,' monks, is a word for gifts, honor, and fame.",
+      "pali": "Sallanti kho, bhikkhave, lābhasakkārasilokassetaṁ adhivacanaṁ.",
+      "sujato": "‘Arrow’ is a term for possessions, honor, and popularity."
+    },
+    {
+      "from": "sn17.7:2.2",
+      "to": "sn17.7:2.2",
+      "en": "\"That's how cruel gifts, honor, and fame are. They're bitter and harsh, and they get in the way of reaching the highest safety.\n\n\"So train yourselves like this: 'When gifts, honor, and fame come to us, we'll let them go. We won't let them take over our minds.' That's how you should train.\"",
+      "pali": "Evaṁ dāruṇo kho, bhikkhave, lābhasakkārasiloko …pe…",
+      "sujato": "So grim are possessions, honor, and popularity. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn17.7:2.3",
+      "pali": "evañhi vo, bhikkhave, sikkhitabban”ti."
+    },
+    {
+      "id": "sn17.7:2.4",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Segments 1.2 and 2.2 are abbreviated in the Pāli (…pe…). I filled them in from the standard wording of SN 17.1, including the closing instruction on training. Please check that you want the closing written out here.",
+      "In 1.3, the phrase 'diddhagatena visallena sallena' is difficult and its wording may be corrupt. I followed the usual sense, an arrow smeared with poison, which fits the title Diddhasutta.",
+      "In 1.3, the Pāli puts a question ('whom should it pierce?') next to a wish or command ('let gifts, honor, and fame come to a trainee'). I kept both forms. The point seems to be that when these things come to a trainee, it is like being shot with a poisoned arrow.",
+      "'Sekha' (trainee) usually means someone who has reached a stage of awakening but is not yet fully awakened. I used 'someone who is still in training' without adding a note.",
+      "'Yogakkhema' is literally safety or rest from the yoke. I translated it as 'safety, free from everything that ties us down' the first time and shortened it to 'the highest safety' in the repeat.",
+      "1.3: The reading 'diddhagatena visallena sallena' is uncertain. The draft follows the usual sense, an arrow smeared with poison. Please confirm that 'visallena' adds nothing that should be translated.",
+      "1.3: The Pāli uses imperatives ('vijjhatu', 'anupāpuṇātu'), and the draft keeps this with 'Let gifts, honor, and fame come to...'. The point is that a trainee who gets these things is the one hit by the arrow, but a first-time reader could take the line as a wish. Should it be worded more directly, for example 'It's someone still in training... when gifts, honor, and fame come to them'?",
+      "1.3: 'appattamānasaṁ' is translated as not yet having reached 'the goal they long for'. It refers to a trainee who has not yet reached full awakening (arahantship). Is the plain wording clear enough, or is a short italic note needed?"
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "uid": "sn19.8",
+  "status": "AI draft, not reviewed",
+  "title": "The Man with Needles for Hair",
+  "subtitle": "Moggallāna sees a man tormented by his own body hair, and the Buddha explains what he did in a past life. Told in plain modern English.",
+  "pali_name": "Sūcilomasutta",
+  "category": "Life and death",
+  "tags": [
+    "karma",
+    "rebirth",
+    "heaven and hell"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:48:58.889Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1073,
+    "output_tokens": 3556
+  },
+  "passages": [
+    {
+      "from": "sn19.8:1.1",
+      "to": "sn19.8:1.3",
+      "en": "Moggallāna said to the monk Lakkhaṇa:\n\n\"Just now, my friend, as I was coming down from Vulture's Peak, I saw a man flying through the air. The hairs on his body were needles. They kept shooting up and falling back down onto his body, and he was screaming in pain.\n\n\"I thought, 'How strange! How amazing! To think there could be a being like that, a spirit like that, a life like that!'\"\n\nThen the Buddha said to the monks:\n\n\"Monks, I have students who really do see and know, since a student of mine can know and see something like this for himself. I saw that being before too, but I didn't talk about it. If I had, other people wouldn't have believed me, and that would have brought them harm and suffering for a long time.",
+      "pali": "“Idhāhaṁ, āvuso, gijjhakūṭā pabbatā orohanto addasaṁ sūcilomaṁ purisaṁ vehāsaṁ gacchantaṁ. Tassa tā sūciyo uppatitvā uppatitvā tasseva kāye nipatanti. So sudaṁ aṭṭassaraṁ karoti …pe…",
+      "sujato": "“Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a man whose body hairs were needles flying through the air. And those needles kept rising up and falling on his body as he screamed in pain. …” …"
+    },
+    {
+      "from": "sn19.8:1.4",
+      "to": "sn19.8:1.4",
+      "en": "\"Monks, that being used to be a horse trainer, right here in Rājagaha. Because of what he did, he burned in hell for many years, for many hundreds of thousands of years. Now, because of what is still left over from those same actions, he has been given a life like this.\"",
+      "pali": "eso, bhikkhave, satto imasmiṁyeva rājagahe sūto ahosi …pe….",
+      "sujato": "“That being used to be an equerry right here in Rājagaha. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn19.8:1.5",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli abbreviates heavily here (…pe…). The names of the speakers, Moggallāna's amazement, the Buddha's remarks about his students, and the account of hell are filled in from the full pattern in the first talk of this chapter (SN 19.1), which was not among the segments supplied. Please check them against that text.",
+      "\"Sūta\" can mean a charioteer, a groom, or someone who trains horses. Sujato has \"equerry.\" I chose \"horse trainer,\" which follows my recollection of the commentary's explanation (a tamer of horses); I have not checked the commentary directly.",
+      "The Pāli doesn't say what the man did wrong, only what his job was. The translation leaves that unexplained. The commentary, as I recall it, links the needles to his use of a goad or needle on animals.",
+      "1.4 `sūto`: the usual dictionary sense is 'charioteer', and Sujato has 'equerry'. The draft's 'horse trainer' follows what I recall of the commentary's gloss (assadamako, a trainer who pricked the animals with a goad), which would explain the needles. I had no commentary text to check here, so please confirm the gloss and the choice.",
+      "Subtitle: it says the Buddha 'explains what he did in a past life', but the Pāli only gives the man's occupation and never names a specific wrong. 'Explains who he was in a past life' would be closer.",
+      "1.3 and 1.4 `…pe…`: the framing (Moggallāna speaking to Lakkhaṇa, his amazement, the Buddha's reply, the years in hell) is filled in from the full wording of SN 19.1, which was not among the segments supplied. It matches that text as I know it, but please check it against SN 19.1."
+    ]
+  }
+}

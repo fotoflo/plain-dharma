@@ -1,0 +1,108 @@
+{
+  "uid": "thag2.30",
+  "status": "AI draft, not reviewed",
+  "title": "Kaṇhadinna's Verses",
+  "subtitle": "A monk tells how he listened, practiced, and lost all desire to go on existing. Told in plain modern English.",
+  "pali_name": "Kaṇhadinnattheragāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "freedom",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:14:59.677Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0941,
+    "output_tokens": 2920
+  },
+  "passages": [
+    {
+      "from": "thag2.30:1.1",
+      "to": "thag2.30:1.4",
+      "en": "> \"I spent time close to good people.  \n> I heard the teachings again and again.  \n> And once I'd heard them, I took the straight road,  \n> the one that leads to where there is no death.",
+      "pali": "“Upāsitā sappurisā, sutā dhammā abhiṇhaso; Sutvāna paṭipajjissaṁ, añjasaṁ amatogadhaṁ.",
+      "sujato": "I regularly sat close by true persons and learnt the teaching. What I learned, I practiced, the direct route whose objective is freedom from death."
+    },
+    {
+      "from": "thag2.30:2.1",
+      "to": "thag2.30:2.4",
+      "en": "> \"The desire to go on existing has been killed in me.  \n> There's none of it in me anymore.  \n> There was none, there will be none,  \n> and there is none in me now.\"",
+      "pali": "Bhavarāgahatassa me sato, Bhavarāgo puna me na vijjati; Na cāhu na ca me bhavissati, Na ca me etarahi vijjatī”ti.",
+      "sujato": "I’ve slain the desire for continued existence, it won’t be found in me again. It was not, and it won’t be in me, and it isn’t found in me now."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.30:2.5",
+      "pali": "… Kaṇhadinno thero …"
+    },
+    {
+      "id": "thag2.30:2.6",
+      "pali": "vaggo tatiyo."
+    },
+    {
+      "id": "thag2.30:3.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "thag2.30:3.1",
+      "pali": "Uttaro bhaddajitthero,"
+    },
+    {
+      "id": "thag2.30:3.2",
+      "pali": "sobhito valliyo isi;"
+    },
+    {
+      "id": "thag2.30:3.3",
+      "pali": "Vītasoko ca yo thero,"
+    },
+    {
+      "id": "thag2.30:3.4",
+      "pali": "puṇṇamāso ca nandako;"
+    },
+    {
+      "id": "thag2.30:3.5",
+      "pali": "Bharato bhāradvājo ca,"
+    },
+    {
+      "id": "thag2.30:3.6",
+      "pali": "kaṇhadinno mahāmunīti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.30:1.1",
+        "problem": "\"The deathless\" is a scholarly term that a reader with no background won't follow the first time.",
+        "pali": "añjasaṁ amatogadhaṁ",
+        "before": "> \"I spent time close to good people.  \n> I heard the teachings again and again.  \n> And once I'd heard them, I took the straight road,  \n> the one that leads to the deathless."
+      },
+      {
+        "from": "thag2.30:2.1",
+        "problem": "The last line, \"and it isn't found in me now\", is Sujato's wording word for word.",
+        "pali": "Na ca me etarahi vijjatī",
+        "before": "> \"The desire to go on existing has been killed in me.  \n> That desire isn't found in me anymore.  \n> It wasn't there, it won't be there,  \n> and it isn't found in me now.\""
+      }
+    ],
+    "open_questions": [
+      "1.3: paṭipajjissaṁ looks like a future form ('I will practice'), but it can also be read as a past tense. I took it as past, as Sujato does, because the second verse describes the goal as already reached.",
+      "2.1: sato can mean 'being' (agreeing with me) or 'mindful'. I took it as 'being', so it adds no separate word in English. The other reading would be 'in me, who am mindful'.",
+      "2.1: bhavarāgahatassa could in form mean 'struck down by desire for existence'. I read it as 'in whom desire for existence has been killed', which fits the next line and agrees with Sujato.",
+      "2.3: na cāhu ('it was not') is puzzling, since the desire must once have been there to be killed. It may mean that it was already gone in the time since he was freed. I kept the plain statement and did not explain it.",
+      "2.1 bhavarāgahatassa me sato: the compound can mean \"I, whose desire for existence has been killed\" (the reading used here, and Sujato's) or \"I, who was struck down by desire for existence\", which would describe his state before awakening. Which should we follow?",
+      "2.1 sato: taken here as \"being\" (from the verb \"to be\"), so it isn't translated separately. It could also be read as \"mindful\". Is the first reading right?",
+      "2.3 na cāhu: literally \"it was not\". This sounds odd beside a desire that had to be killed. It may mean that there has been none since he was awakened. The translation keeps the literal sense; should a short note explain it?",
+      "1.3 paṭipajjissaṁ: read here as past (\"I took the road\"), but the form could also be future (\"I will take\"). Is the past right?"
+    ]
+  }
+}

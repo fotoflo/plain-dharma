@@ -1,0 +1,60 @@
+{
+  "uid": "thag1.81",
+  "status": "AI draft, not reviewed",
+  "title": "Samitigutta: Paying for Past Lives",
+  "subtitle": "A short poem by the monk Samitigutta about the bad things he did in earlier lives. Told in plain modern English.",
+  "pali_name": "Samitiguttattheragāthā",
+  "category": "Life and death",
+  "tags": [
+    "karma",
+    "rebirth",
+    "pain"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:11:49.074Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0593,
+    "output_tokens": 1403
+  },
+  "passages": [
+    {
+      "from": "thag1.81:1.1",
+      "to": "thag1.81:1.4",
+      "en": "> \"Whatever bad things I did  \n> in other lives, before this one,  \n> I have to feel the results right here.  \n> There's nowhere else for that to happen.\"",
+      "pali": "“Yaṁ mayā pakataṁ pāpaṁ, pubbe aññāsu jātisu; Idheva taṁ vedanīyaṁ, vatthu aññaṁ na vijjatī”ti.",
+      "sujato": "Any bad things I’ve done in previous lives, are to be experienced right here, not in any other place."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.81:1.5",
+      "pali": "… Samitigutto thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.81:1.1",
+        "problem": "The last line, \"There's no other ground for them,\" is a stiff, literal rendering of vatthu that a reader new to this won't follow, and it is unclear what \"them\" refers to.",
+        "pali": "vatthu aññaṁ na vijjati",
+        "before": "> \"Whatever bad things I did  \n> in other lives, before this one,  \n> I have to feel the results right here.  \n> There's no other ground for them.\""
+      }
+    ],
+    "open_questions": [
+      "In 1.4, 'vatthu aññaṁ na vijjati' is unclear. 'Vatthu' can mean a place, a ground or basis, or a matter. Sujato takes it as 'place'. It could also mean that no other basis for results remains, since this is his last life. I used 'ground', which stays close to the Pāli and leaves both readings open.",
+      "In 1.3, the Pāli says only that the bad deed (taṁ) is 'to be felt' or 'to be experienced' right here. I added 'the results' because in English a person feels the results of a deed, not the deed itself.",
+      "'Idheva' (right here) most likely means in this very life. I kept the literal 'right here' and did not spell that out.",
+      "The verse does not say what Samitigutta was going through. The traditional commentary supplies a background story of illness, which I left out because it is not in the Pāli given.",
+      "In \"vatthu aññaṁ na vijjati\", vatthu can mean a place, a ground or basis, or a matter. The correction takes it as the place or basis where the results are felt. Is the implied sense that there is no further life in which they could ripen, because Samitigutta is fully awakened, and should an italic note say so?"
+    ]
+  }
+}

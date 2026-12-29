@@ -1,0 +1,52 @@
+{
+  "uid": "ja12",
+  "status": "AI draft, not reviewed",
+  "title": "The Deer Named Banyan",
+  "subtitle": "A four-line verse, from a story of the Buddha's past lives, about which of two deer to follow. Told in plain modern English.",
+  "pali_name": "2. Nigrodhamigajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "friendship",
+    "death"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:28:57.710Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.055,
+    "output_tokens": 1203
+  },
+  "passages": [
+    {
+      "from": "ja12:1.1",
+      "to": "ja12:1.4",
+      "en": "> \"Follow only Banyan.  \n> Don't live with Branch.  \n> It's better to die with Banyan  \n> than to live with Branch.\"",
+      "pali": "“Nigrodhameva seveyya, na sākhamupasaṁvase; Nigrodhasmiṁ mataṁ seyyo, yañce sākhasmi jīvitan”ti.",
+      "sujato": "Befriend only Banyan, stay away from Branch. Better is death with Banyan than life with Branch."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja12:2.1",
+      "pali": "Nigrodhamigajātakaṁ dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The verse names no speaker and doesn't say that Banyan and Branch are deer. That comes from the title and the later commentary story, where they lead two herds and a doe gives this advice to her son. The subtitle says 'two deer' on that basis. Should the page add a short note with the background story? None was added, because it isn't in the verse.",
+      "'Seveyya' can mean to follow, serve, or keep company with. 'Follow' was chosen because it suits a herd leader and contrasts with 'upasaṁvase' (live with, stay close to). 'Keep company with' is also possible.",
+      "The names Nigrodha and Sākha are translated as Banyan and Branch, although the house rule is to keep names in Pāli. The Pāli title calls the deer Nigrodha, and the plain meaning helps a new reader. Should the Pāli names be used instead?",
+      "`seveyya` can mean 'follow', 'serve' or 'keep company with'. The draft's 'Follow' fits a herd leader, but a Pāli reader may prefer 'Stay with only Banyan', which pairs more closely with `upasaṁvase` ('live with').",
+      "The verse itself never says that Nigrodha (Banyan) and Sākha (Branch) are deer. That comes from the commentary's story, and the draft gives it only in the title and subtitle. Is that enough for readers, or should a short italic note say who the two are?"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "uid": "sn34.16",
+  "status": "AI draft, not reviewed",
+  "title": "Going Into Stillness and Directing the Mind",
+  "subtitle": "The Buddha describes four kinds of meditators, by which of two skills they have. Told in plain modern English.",
+  "pali_name": "Samāpattimūlakaabhinīhārasutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:44:45.007Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0819,
+    "output_tokens": 2195
+  },
+  "passages": [
+    {
+      "from": "sn34.16:1.1",
+      "to": "sn34.16:1.3",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"There are these four kinds of meditators. Which four?",
+      "pali": "Sāvatthinidānaṁ. “Cattārome, bhikkhave, jhāyī. Katame cattāro?",
+      "sujato": "At Sāvatthī. “Mendicants, there are these four meditators. What four?"
+    },
+    {
+      "from": "sn34.16:1.4",
+      "to": "sn34.16:1.7",
+      "en": "1. \"One meditator is good at going into deep stillness, but not at directing the mind in that stillness.\n2. \"Another is good at directing the mind in deep stillness, but not at going into it.\n3. \"Another isn't good at going into deep stillness or at directing the mind in it.\n4. \"And another is good both at going into deep stillness and at directing the mind in it.\"\n\n*(Deep stillness is samādhi, the focused mind of meditation.)*",
+      "pali": "Idha, bhikkhave, ekacco jhāyī samādhismiṁ samāpattikusalo hoti, na samādhismiṁ abhinīhārakusalo. Idha pana, bhikkhave, ekacco jhāyī samādhismiṁ abhinīhārakusalo hoti, na samādhismiṁ samāpattikusalo. Idha pana, bhikkhave, ekacco jhāyī neva samādhismiṁ samāpattikusalo hoti, na ca samādhismiṁ abhinīhārakusalo. Idha pana, bhikkhave, ekacco jhāyī samādhismiṁ samāpattikusalo ca hoti, samādhismiṁ abhinīhārakusalo ca.",
+      "sujato": "One meditator is skilled in entering immersion but not in projecting the mind purified by immersion. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn34.16:1.8",
+      "pali": "Tatra …pe…"
+    },
+    {
+      "id": "sn34.16:1.9",
+      "pali": "pavaro cā”ti."
+    },
+    {
+      "id": "sn34.16:1.10",
+      "pali": "Soḷasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn34.16:1.4",
+        "problem": "\"Directing the mind from it\" turns the locative into \"out of\" stillness, and the note's second sentence explains a disputed term in a way the Pāli does not state.",
+        "pali": "samādhismiṁ abhinīhārakusalo",
+        "before": "1. \"One meditator is good at going into deep stillness, but not at directing the mind from it.\n2. \"Another is good at directing the mind from deep stillness, but not at going into it.\n3. \"Another isn't good at going into deep stillness or at directing the mind from it.\n4. \"And another is good both at going into deep stillness and at directing the mind from it.\"\n\n*(Deep stillness is samādhi, the focused mind of meditation. Directing the mind means turning that focused mind toward something.)*"
+      }
+    ],
+    "open_questions": [
+      "abhinīhārakusalo (1.4-1.7): the Pāli says only 'skilled in abhinīhāra with regard to samādhi'. I read it as directing the mind from stillness, in line with the common phrase cittaṁ abhinīharati, where the settled mind is turned toward knowledge. It could also mean directing the stillness itself, for example toward higher stages of meditation. The talk does not say what the mind is directed toward.",
+      "The Pāli of this segment range ends after listing the four meditators. Other talks in this collection go on to say which of the four is best, with a simile about milk and ghee. It is not in the text supplied, so it has not been added. Should the published page mention that the text is abbreviated here?",
+      "Sujato's English gives only the first meditator and then an ellipsis. The other three are translated directly from the Pāli.",
+      "The setting line is only 'Sāvatthinidānaṁ' (set at Sāvatthī). 'The Buddha was staying' and 'he said to the monks' fill out that abbreviation and the address 'bhikkhave'.",
+      "What does abhinīhāra mean here? It could be directing the focused mind toward something, such as higher knowledge (close to Sujato's \"projecting the mind purified by immersion\"), or, as the commentary seems to take it, carrying the meditation subject on to a higher stage. The Pāli gives only \"skilled in abhinīhāra in regard to samādhi\".",
+      "Other talks in this chapter go on to say that the meditator with both skills is the best of the four, with a simile about milk and ghee. The segments supplied here stop after the fourth meditator. Is that ending meant to be understood here, and should the reader be told?"
+    ]
+  }
+}

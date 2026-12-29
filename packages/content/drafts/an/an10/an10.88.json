@@ -1,0 +1,87 @@
+{
+  "uid": "an10.88",
+  "status": "AI draft, not reviewed",
+  "title": "Ten Disasters for a Monk Who Insults Others",
+  "subtitle": "What can happen to a monk who abuses his fellow monks and speaks ill of the noble ones. Told in plain modern English.",
+  "pali_name": "Akkosakasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "speech",
+    "community",
+    "karma",
+    "heaven and hell"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:51:40.395Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1224,
+    "output_tokens": 3901
+  },
+  "passages": [
+    {
+      "from": "an10.88:1.1",
+      "to": "an10.88:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Say a monk abuses and insults the people who share the holy life with him, and speaks ill of the noble ones. It's quite possible that he'll meet with one or another of ten disasters. Which ten?\n\n*(\"The noble ones\" are people who are awakened, or who are sure to be.)*",
+      "pali": "“Yo so, bhikkhave, bhikkhu akkosakaparibhāsako ariyūpavādī sabrahmacārīnaṁ ṭhānametaṁ avakāso yaṁ so dasannaṁ byasanānaṁ aññataraṁ byasanaṁ nigaccheyya. Katamesaṁ dasannaṁ?",
+      "sujato": "“Mendicants, any mendicant who abuses and insults their spiritual companions, denouncing the noble ones, will, without a doubt, fall into one or other of these ten disasters. What ten?"
+    },
+    {
+      "from": "an10.88:1.3",
+      "to": "an10.88:1.3",
+      "en": "1. \"He doesn't reach what he hasn't reached yet.\n2. \"He loses what he has reached.\n3. \"His good qualities don't become any purer.\n4. \"He thinks his good qualities are greater than they are.\n5. \"He lives the holy life without any joy in it.\n6. \"He breaks one of the monks' rules in a corrupt way.\n7. \"He comes down with a serious illness.\n8. \"He goes mad and loses his mind.\n9. \"He dies confused.\n10. \"When his body breaks up, after death, he's reborn in a place of loss, a bad place, a lower world, hell.",
+      "pali": "Anadhigataṁ nādhigacchati, adhigatā parihāyati, saddhammassa na vodāyanti, saddhammesu vā adhimāniko hoti anabhirato vā brahmacariyaṁ carati, aññataraṁ vā saṅkiliṭṭhaṁ āpattiṁ āpajjati, gāḷhaṁ vā rogātaṅkaṁ phusati, ummādaṁ vā pāpuṇāti cittakkhepaṁ, sammūḷho kālaṁ karoti, kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjati.",
+      "sujato": "They don’t achieve the unachieved. What they have achieved falls away. They don’t refine their good qualities. They overestimate their good qualities. Or they lead the spiritual life dissatisfied. Or they commit a corrupt offense. Or they contract a severe illness. Or they go mad and lose their mind. They feel lost when they die. And when their body breaks up, after death, they are reborn in a place of loss, a bad place, the underworld, hell."
+    },
+    {
+      "from": "an10.88:1.4",
+      "to": "an10.88:1.4",
+      "en": "\"When a monk abuses and insults the people who share the holy life with him, and speaks ill of the noble ones, it's quite possible that he'll meet with one or another of these ten disasters.\"",
+      "pali": "Yo so, bhikkhave, bhikkhu akkosakaparibhāsako ariyūpavādī sabrahmacārīnaṁ, ṭhānametaṁ avakāso yaṁ so imesaṁ dasannaṁ byasanānaṁ aññataraṁ byasanaṁ nigaccheyyā”ti.",
+      "sujato": "Any mendicant who abuses and insults their spiritual companions, denouncing the noble ones, will, without a doubt, fall into one or other of these ten disasters.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.88:1.5",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.88:1.1",
+        "problem": "\"He can expect to meet with\" makes the outcome sound more certain than the Pāli, which only says that it is possible and that there is an opening for it.",
+        "pali": "ṭhānametaṁ avakāso yaṁ so dasannaṁ byasanānaṁ aññataraṁ byasanaṁ nigaccheyya",
+        "before": "The Buddha said to the monks:\n\n\"Say a monk abuses and insults the people who share the holy life with him, and speaks ill of the noble ones. He can expect to meet with one or another of ten disasters. Which ten?\n\n*(\"The noble ones\" are people who are awakened, or who are sure to be.)*"
+      },
+      {
+        "from": "an10.88:1.3",
+        "problem": "In item 6 the Pāli calls the offense itself corrupt and says he commits one or another such offense; it does not say that breaking the rules corrupts him.",
+        "pali": "aññataraṁ vā saṅkiliṭṭhaṁ āpattiṁ āpajjati",
+        "before": "1. \"He doesn't reach what he hasn't reached yet.\n2. \"He loses what he has reached.\n3. \"His good qualities don't become any purer.\n4. \"He thinks his good qualities are greater than they are.\n5. \"He lives the holy life without any joy in it.\n6. \"He breaks the monks' rules in a way that corrupts him.\n7. \"He comes down with a serious illness.\n8. \"He goes mad and loses his mind.\n9. \"He dies confused.\n10. \"When his body breaks up, after death, he's reborn in a place of loss, a bad place, a lower world, hell."
+      },
+      {
+        "from": "an10.88:1.4",
+        "problem": "As in the opening, \"he can expect to meet with\" is stronger than the Pāli, which says only that it is possible.",
+        "pali": "ṭhānametaṁ avakāso yaṁ so imesaṁ dasannaṁ byasanānaṁ aññataraṁ byasanaṁ nigaccheyyā",
+        "before": "\"When a monk abuses and insults the people who share the holy life with him, and speaks ill of the noble ones, he can expect to meet with one or another of these ten disasters.\""
+      }
+    ],
+    "open_questions": [
+      "ṭhānametaṁ avakāso (1.1, 1.4): literally 'this is possible, there is an opening for it'. Sujato has 'without a doubt', which fits the stronger double-negative wording (aṭṭhānametaṁ anavakāso ... na) found in a similar passage, AN 11.6. I followed the wording given here with 'can expect to', which is stronger than 'might' but not a certainty.",
+      "saddhammassa na vodāyanti and saddhammesu adhimāniko (1.3): saddhamma can mean 'good qualities' or 'the true teaching'. I chose 'good qualities', as Sujato does, because the plural fits that better. The other reading would be 'the true teaching doesn't become clear to him' and 'he overestimates himself in the true teaching'.",
+      "The opening line 'The Buddha said to the monks:' is not in the segments supplied. It is implied by the address 'bhikkhave' and follows the published talks, such as 'Trades'. Remove it if you want only what the segments say.",
+      "The Pāli given here reads \"ṭhānametaṁ avakāso\" (it is possible), but Sujato's \"without a doubt\" seems to follow a reading like \"aṭṭhānametaṁ anavakāso ... na nigaccheyya\" (it is impossible that he would not). Should the talk say the disaster is possible or certain?",
+      "\"Saddhammassa na vodāyanti\" and \"saddhammesu adhimāniko\" are taken as being about the monk's own good qualities. Could \"saddhamma\" here mean the true teachings instead, so that they don't become clear to him and he overrates his grasp of them?"
+    ]
+  }
+}

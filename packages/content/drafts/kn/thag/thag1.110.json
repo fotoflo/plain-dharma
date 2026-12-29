@@ -1,0 +1,92 @@
+{
+  "uid": "thag1.110",
+  "status": "AI draft, not reviewed",
+  "title": "Usabha and the Mountain Trees",
+  "subtitle": "A short poem by the monk Usabha about trees, fresh rain, and a mind that loves to be alone in the forest. Told in plain modern English.",
+  "pali_name": "Usabhattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "solitude",
+    "nature"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:13:04.174Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0794,
+    "output_tokens": 2361
+  },
+  "passages": [
+    {
+      "from": "thag1.110:1.1",
+      "to": "thag1.110:1.4",
+      "en": "> High on the mountain peaks, the trees are fully grown,  \n> watered by a fresh rain cloud, far up in the sky.  \n> Usabha loves to be alone, and his mind is on the forest.  \n> All this makes him more and more fit and ready.",
+      "pali": "“Nagā nagaggesu susaṁvirūḷhā, Udaggameghena navena sittā; Vivekakāmassa araññasaññino, Janeti bhiyyo usabhassa kalyatan”ti.",
+      "sujato": "The trees on the mountain tops have grown tall, freshly sprinkled by towering clouds. For Usabha, who loves seclusion, <j>and who thinks only of wilderness, goodness flourishes more and more."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.110:1.5",
+      "pali": "… Usabho thero …"
+    },
+    {
+      "id": "thag1.110:1.6",
+      "pali": "vaggo ekādasamo."
+    },
+    {
+      "id": "thag1.110:2.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "thag1.110:2.1",
+      "pali": "Belaṭṭhāniko setuccho,"
+    },
+    {
+      "id": "thag1.110:2.2",
+      "pali": "Bandhuro khitako isi;"
+    },
+    {
+      "id": "thag1.110:2.3",
+      "pali": "Malitavambho suhemanto,"
+    },
+    {
+      "id": "thag1.110:2.4",
+      "pali": "Dhammasavo dhammasavapitā;"
+    },
+    {
+      "id": "thag1.110:2.5",
+      "pali": "Saṅgharakkhitatthero ca,"
+    },
+    {
+      "id": "thag1.110:2.6",
+      "pali": "Usabho ca mahāmunīti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.110:1.1",
+        "problem": "\"And this makes him\" reads as if his love of being alone is the cause, when the Pāli has the rain-watered mountain scene bring it about for him; \"to practice\" is not in the verse, and \"have grown up tall\" and \"towering cloud\" follow Sujato's wording too closely.",
+        "pali": "Vivekakāmassa araññasaññino, janeti bhiyyo usabhassa kalyataṁ (kalyatā is just fitness or readiness, and Usabha is the one it is produced for); susaṁvirūḷhā; udaggameghena navena sittā",
+        "before": "> Trees on the mountaintops have grown up tall,  \n> watered by fresh rain from a towering cloud.  \n> Usabha loves to be alone, his mind on the forest,  \n> and this makes him more and more ready to practice."
+      }
+    ],
+    "open_questions": [
+      "1.4 kalyataṁ: read as kalyatā, 'readiness' or 'fitness', here a mind fit for practice. 'To practice' is supplied to make that sense clear in English. Sujato has 'goodness'.",
+      "1.4 janeti ('produces') is singular and has no stated subject, while the trees in 1.1 are plural. I took the whole scene of rain-watered trees as what produces the readiness, and wrote 'this'.",
+      "1.1 nagā can mean either 'trees' or 'mountains'. I read it as trees growing on the mountaintops (nagaggesu), as Sujato does.",
+      "1.2 navena ('new, fresh') describes the cloud in the Pāli. I moved 'fresh' to the rain, which is only implied by 'watered' (sittā).",
+      "kalyata (1.4): this could be fitness or readiness (from kalya, \"sound, able\"), or \"goodness\" or \"excellence\", as Sujato takes it. The correction uses \"fit and ready\". Should that stand?",
+      "janeti (1.4) is singular and has no stated subject, while the trees (nagā) are plural. The correction takes the subject to be the whole scene of trees and rain (\"All this\"). Is that the best reading?"
+    ]
+  }
+}

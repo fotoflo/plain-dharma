@@ -1,0 +1,83 @@
+{
+  "uid": "thag5.3",
+  "status": "AI draft, not reviewed",
+  "title": "Rain If You Want To",
+  "subtitle": "Five short verses by a monk named Girimānanda, at peace in his hut while the rain comes down. Told in plain modern English.",
+  "pali_name": "Girimānandattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "peace",
+    "solitude",
+    "nature",
+    "simple living",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:17:16.840Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0811,
+    "output_tokens": 1624
+  },
+  "passages": [
+    {
+      "from": "thag5.3:1.1",
+      "to": "thag5.3:1.4",
+      "en": "> \"The sky is raining, like a song sung well.  \n> My little hut has a good roof. It's snug, and out of the wind.  \n> I live in it, calm.  \n> So rain, sky, if you want to.",
+      "pali": "“Vassati devo yathā sugītaṁ, Channā me kuṭikā sukhā nivātā; Tassaṁ viharāmi vūpasanto, Atha ce patthayasī pavassa deva.",
+      "sujato": "The heavens rain like a sweet song; my hut is roofed and pleasant, sheltered from the wind. I meditate there, peaceful: so rain forth, heavens, if you wish."
+    },
+    {
+      "from": "thag5.3:2.1",
+      "to": "thag5.3:2.4",
+      "en": "> \"The sky is raining, like a song sung well.  \n> My little hut has a good roof. It's snug, and out of the wind.  \n> I live in it, my mind at peace.  \n> So rain, sky, if you want to.",
+      "pali": "Vassati devo yathā sugītaṁ, Channā me kuṭikā sukhā nivātā; Tassaṁ viharāmi santacitto, Atha ce patthayasī pavassa deva.",
+      "sujato": "The heavens rain like a sweet song; my hut is roofed and pleasant, sheltered from the wind. I meditate there, my mind at peace: so rain forth, heavens, if you wish."
+    },
+    {
+      "from": "thag5.3:3.1",
+      "to": "thag5.3:3.4",
+      "en": "> \"The sky is raining, like a song sung well.  \n> My little hut has a good roof. It's snug, and out of the wind.  \n> I live in it, free of wanting.  \n> So rain, sky, if you want to.",
+      "pali": "Vassati devo, … pe … tassaṁ viharāmi vītarāgo, … pe …",
+      "sujato": "The heavens rain like a sweet song; my hut is roofed and pleasant, sheltered from the wind. I meditate there, free of greed: so rain forth, heavens, if you wish."
+    },
+    {
+      "from": "thag5.3:4.1",
+      "to": "thag5.3:4.4",
+      "en": "> \"The sky is raining, like a song sung well.  \n> My little hut has a good roof. It's snug, and out of the wind.  \n> I live in it, free of hatred.  \n> So rain, sky, if you want to.",
+      "pali": "Vassati devo, … pe … tassaṁ viharāmi vītadoso, … pe …",
+      "sujato": "The heavens rain like a sweet song; my hut is roofed and pleasant, sheltered from the wind. I meditate there, free of hate: so rain forth, heavens, if you wish."
+    },
+    {
+      "from": "thag5.3:5.1",
+      "to": "thag5.3:5.4",
+      "en": "> \"The sky is raining, like a song sung well.  \n> My little hut has a good roof. It's snug, and out of the wind.  \n> I live in it, free of confusion.  \n> So rain, sky, if you want to.\"",
+      "pali": "Vassati devo, … pe … tassaṁ viharāmi vītamoho, Atha ce patthayasī pavassa devā”ti.",
+      "sujato": "The heavens rain like a sweet song; my hut is roofed and pleasant, sheltered from the wind. I meditate there, free of delusion: so rain forth, heavens, if you wish."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag5.3:5.5",
+      "pali": "… Girimānando thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "\"Deva\" can mean the sky, the rain cloud, or the rain god. The verses speak to it directly (\"pavassa deva\"). I used \"sky\" throughout so that the thing raining and the thing spoken to stay the same, but this makes the possible sense of a god less visible.",
+      "\"Viharāmi\" literally means \"I live\" or \"I stay\". Sujato has \"I meditate\". I kept the literal sense, since the Pāli doesn't mention meditation outright.",
+      "\"Yathā sugītaṁ\" is literally \"as (something) well sung\". I took it as comparing the rain to a well-sung song, in line with Sujato's \"like a sweet song\".",
+      "The Pāli shortens verses 3 to 5 with \"pe\". I wrote the refrain out in full each time because it carries the poem.",
+      "In 'vassati devo' and the vocative 'pavassa deva', deva can mean the sky or rain, or the rain god being spoken to directly. The draft uses 'sky' throughout. Should the god be made visible, given the rule about keeping gods in?"
+    ]
+  }
+}

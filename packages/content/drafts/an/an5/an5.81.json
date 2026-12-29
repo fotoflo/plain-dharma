@@ -1,0 +1,102 @@
+{
+  "uid": "an5.81",
+  "status": "AI draft, not reviewed",
+  "title": "Why Monks Dislike a Senior Monk",
+  "subtitle": "Five things that make other monks dislike a senior monk, and five that make them love and respect him. Told in plain modern English.",
+  "pali_name": "Rajanīyasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "desire",
+    "anger",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:30:16.292Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0913,
+    "output_tokens": 2227
+  },
+  "passages": [
+    {
+      "from": "an5.81:1.1",
+      "to": "an5.81:1.2",
+      "en": "\"Monks, when a senior monk has five qualities, the monks who share his life don't like him or enjoy his company. They don't respect him or look up to him. Which five?",
+      "pali": "“Pañcahi, bhikkhave, dhammehi samannāgato thero bhikkhu sabrahmacārīnaṁ appiyo ca hoti amanāpo ca agaru ca abhāvanīyo ca. Katamehi pañcahi?",
+      "sujato": "“Mendicants, a senior mendicant with five qualities is disliked and disagreeable to their spiritual companions, not respected or admired. What five?"
+    },
+    {
+      "from": "an5.81:1.3",
+      "to": "an5.81:1.3",
+      "en": "1. \"When something stirs up desire, he desires it.\n2. \"When something stirs up hatred, he hates it.\n3. \"When something is confusing, he gets confused.\n4. \"When something is irritating, he gets irritated.\n5. \"When something can go to a person's head, it goes to his.",
+      "pali": "Rajanīye rajjati, dussanīye dussati, mohanīye muyhati, kuppanīye kuppati, madanīye majjati—",
+      "sujato": "They desire the desirable, they hate the hateful, they’re deluded by the delusory, they’re annoyed by the annoying, and they’re intoxicated by the intoxicating."
+    },
+    {
+      "from": "an5.81:1.4",
+      "to": "an5.81:1.4",
+      "en": "\"When a senior monk has these five qualities, the monks who share his life don't like him or enjoy his company. They don't respect him or look up to him.",
+      "pali": "imehi kho, bhikkhave, pañcahi dhammehi samannāgato thero bhikkhu sabrahmacārīnaṁ appiyo ca hoti amanāpo ca agaru ca abhāvanīyo ca.",
+      "sujato": "A senior mendicant with these five qualities is disliked and disagreeable by their spiritual companions, not respected or admired."
+    },
+    {
+      "from": "an5.81:2.1",
+      "to": "an5.81:2.2",
+      "en": "\"When a senior monk has five other qualities, the monks who share his life love him and enjoy his company. They respect him and look up to him. Which five?",
+      "pali": "Pañcahi, bhikkhave, dhammehi samannāgato thero bhikkhu sabrahmacārīnaṁ piyo ca hoti manāpo ca garu ca bhāvanīyo ca. Katamehi pañcahi?",
+      "sujato": "A senior mendicant with five qualities is dear and beloved to their spiritual companions, respected and admired. What five?"
+    },
+    {
+      "from": "an5.81:2.3",
+      "to": "an5.81:2.3",
+      "en": "1. \"When something stirs up desire, he doesn't desire it.\n2. \"When something stirs up hatred, he doesn't hate it.\n3. \"When something is confusing, he doesn't get confused.\n4. \"When something is irritating, he doesn't get irritated.\n5. \"When something can go to a person's head, it doesn't go to his.",
+      "pali": "Rajanīye na rajjati, dussanīye na dussati, mohanīye na muyhati, kuppanīye na kuppati, madanīye na majjati—",
+      "sujato": "They don’t desire the desirable, they don’t hate the hateful, they’re not deluded by the delusory, they’re not annoyed by the annoying, and they’re not intoxicated by the intoxicating."
+    },
+    {
+      "from": "an5.81:2.4",
+      "to": "an5.81:2.4",
+      "en": "\"When a senior monk has these five qualities, the monks who share his life love him and enjoy his company. They respect him and look up to him.\"",
+      "pali": "imehi kho, bhikkhave, pañcahi dhammehi samannāgato thero bhikkhu sabrahmacārīnaṁ piyo ca hoti manāpo ca garu ca bhāvanīyo cā”ti.",
+      "sujato": "A senior mendicant with these five qualities is dear and beloved to their spiritual companions, respected and admired.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.81:2.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.81:1.3",
+        "problem": "In item 5, \"intoxicating... intoxicated\" repeats Sujato's wording and will make a modern reader think of alcohol, while the Pāli covers anything that makes the mind giddy or heedless.",
+        "pali": "madanīye majjati",
+        "before": "1. \"When something stirs up desire, he desires it.\n2. \"When something stirs up hatred, he hates it.\n3. \"When something is confusing, he gets confused.\n4. \"When something is irritating, he gets irritated.\n5. \"When something is intoxicating, he gets intoxicated."
+      },
+      {
+        "from": "an5.81:2.3",
+        "problem": "In item 5, \"intoxicating... intoxicated\" repeats Sujato's wording and suggests alcohol, and it has to match the corrected item in the first list.",
+        "pali": "madanīye na majjati",
+        "before": "1. \"When something stirs up desire, he doesn't desire it.\n2. \"When something stirs up hatred, he doesn't hate it.\n3. \"When something is confusing, he doesn't get confused.\n4. \"When something is irritating, he doesn't get irritated.\n5. \"When something is intoxicating, he doesn't get intoxicated."
+      }
+    ],
+    "open_questions": [
+      "madanīye majjati: the verb covers being drunk and also being carried away or made vain (as with youth, health or status). I kept 'intoxicated', which allows both, but a phone reader may think only of alcohol. Is that acceptable without a note?",
+      "bhāvanīyo: literally 'to be developed' or 'to be esteemed'. I followed the usual reading, someone others look up to.",
+      "sabrahmacārī: literally 'companions in the holy life'. I used 'the monks who share his life'. The Pāli term could include other monastics, but the talk is addressed to monks.",
+      "The source segments have no opening scene or named speaker, so I added none. Should the published page open with 'The Buddha said to the monks:' as other short talks do?",
+      "madanīye majjati: is \"goes to his head\" the best plain wording? The verb covers being intoxicated, carried away, conceited or heedless, and the talk does not say which is meant."
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "uid": "an5.102",
+  "status": "AI draft, not reviewed",
+  "title": "Five Ways a Monk Comes Under Suspicion",
+  "subtitle": "The Buddha names five kinds of company that make people distrust a monk, even a good one. Told in plain modern English.",
+  "pali_name": "Ussaṅkitasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "sex"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:31:50.530Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0905,
+    "output_tokens": 2669
+  },
+  "passages": [
+    {
+      "from": "an5.102:1.1",
+      "to": "an5.102:1.1",
+      "en": "The Buddha said to the monks:\n\n\"There are five things that make people suspect and distrust a monk. They think, 'He's a bad monk,' even if his goodness can't be shaken.",
+      "pali": "“Pañcahi, bhikkhave, dhammehi samannāgato bhikkhu ussaṅkitaparisaṅkito hoti pāpabhikkhūti api akuppadhammopi.",
+      "sujato": "“Mendicants, even if a monk is of impeccable character, he might be suspected and distrusted as a ‘bad monk’ for five reasons."
+    },
+    {
+      "from": "an5.102:2.1",
+      "to": "an5.102:2.2",
+      "en": "\"Which five? A monk regularly visits any one of these:\n\n1. Prostitutes\n2. Widows\n3. Older unmarried women\n4. Eunuchs\n5. Nuns",
+      "pali": "Katamehi pañcahi? Idha, bhikkhave, bhikkhu vesiyāgocaro vā hoti, vidhavāgocaro vā hoti, thullakumārikāgocaro vā hoti, paṇḍakagocaro vā hoti, bhikkhunīgocaro vā hoti.",
+      "sujato": "What five? It’s when a monk resorts to prostitutes, widows, voluptuous girls, eunuchs, or nuns for alms."
+    },
+    {
+      "from": "an5.102:3.1",
+      "to": "an5.102:3.1",
+      "en": "\"These are the five things that make people suspect and distrust a monk, and think, 'He's a bad monk,' even if his goodness can't be shaken.\"",
+      "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgato bhikkhu ussaṅkitaparisaṅkito hoti pāpabhikkhūti api akuppadhammopī”ti.",
+      "sujato": "Even if a monk is of impeccable character, he might be suspected and distrusted as a ‘bad monk’ for these five reasons.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.102:3.2",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.102:2.1",
+        "problem": "Starting list items with \"Or\" reads awkwardly and blurs the point that any one of the five is enough to bring suspicion.",
+        "pali": "vesiyāgocaro vā hoti, vidhavāgocaro vā hoti, thullakumārikāgocaro vā hoti, paṇḍakagocaro vā hoti, bhikkhunīgocaro vā hoti",
+        "before": "\"Which five? A monk regularly visits:\n\n1. Prostitutes\n2. Or widows\n3. Or older unmarried women\n4. Or eunuchs\n5. Or nuns"
+      }
+    ],
+    "open_questions": [
+      "akuppadhammo literally means 'of unshakable nature'. The commentary takes it as a fully awakened monk; Sujato has 'of impeccable character'. I used 'his goodness can't be shaken', which keeps the literal image but does not state full awakening. Should it be more explicit?",
+      "thullakumārikā is uncertain. The commentary explains it as older unmarried women, which I followed. Sujato takes thulla ('stout, big') as 'voluptuous girls'.",
+      "gocara means a place or group someone regularly goes to. Sujato adds 'for alms', but the Pāli here does not say that, so I used 'regularly visits'.",
+      "paṇḍaka has no exact English match. It covers men seen as sexually abnormal or impotent, and scholars disagree about its range. I kept the common rendering 'eunuchs'.",
+      "The Pāli has no opening narration. I added 'The Buddha said to the monks:' to match the published talks, based on the address 'bhikkhave'.",
+      "akuppadhammo (1.1, 3.1): the word means someone whose state is unshakable, and the commentary takes it as a fully awakened monk. The draft's \"his goodness can't be shaken\" narrows this to character. Should it say something like \"even if he's fully awakened and can't be shaken\"?",
+      "thullakumārikā (2.2): the draft follows the commentarial sense, older unmarried women, while Sujato has \"voluptuous girls\". Is the commentarial reading the one to keep?",
+      "paṇḍaka (2.2): the meaning is disputed. \"Eunuchs\" is the traditional rendering, but the term may cover a wider group of people seen as sexually non-normative. Is \"eunuchs\" acceptable here?",
+      "gocara (2.2): the word can mean the places a monk goes for alms, as Sujato takes it, or the company he keeps more generally. The draft's \"regularly visits\" leaves alms out. Is that the right choice?"
+    ]
+  }
+}

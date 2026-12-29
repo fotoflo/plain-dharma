@@ -1,0 +1,82 @@
+{
+  "uid": "an3.150",
+  "status": "AI draft, not reviewed",
+  "title": "Three Ways to Damage Yourself",
+  "subtitle": "How what you do, say, and think can leave you broken or keep you whole. Told in plain modern English.",
+  "pali_name": "Paṭhamakhatasutta",
+  "category": "Everyday life",
+  "tags": [
+    "karma",
+    "speech",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:50:02.291Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0843,
+    "output_tokens": 2082
+  },
+  "passages": [
+    {
+      "from": "an3.150:1.1",
+      "to": "an3.150:1.2",
+      "en": "\"Monks, a foolish, incapable, bad person who has three things goes around broken and damaged. They're at fault, wise people criticize them, and they create a lot of bad karma. Which three?",
+      "pali": "“Tīhi, bhikkhave, dhammehi samannāgato bālo abyatto asappuriso khataṁ upahataṁ attānaṁ pariharati, sāvajjo ca hoti sānuvajjo ca viññūnaṁ, bahuñca apuññaṁ pasavati. Katamehi tīhi?",
+      "sujato": "“When a foolish, incompetent untrue person has three qualities they keep themselves broken and damaged. They deserve to be blamed and reproved by sensible people, and they brim with much wickedness. What three?"
+    },
+    {
+      "from": "an3.150:1.3",
+      "to": "an3.150:1.4",
+      "en": "1. Doing bad things with the body\n2. Saying bad things\n3. Thinking bad things\n\n\"A foolish, incapable, bad person who has these three things goes around broken and damaged. They're at fault, wise people criticize them, and they create a lot of bad karma.",
+      "pali": "Akusalena kāyakammena, akusalena vacīkammena, akusalena manokammena— Imehi kho, bhikkhave, tīhi dhammehi samannāgato bālo abyatto asappuriso khataṁ upahataṁ attānaṁ pariharati, sāvajjo ca hoti sānuvajjo ca viññūnaṁ, bahuñca apuññaṁ pasavati.",
+      "sujato": "Unskillful deeds by way of body, speech, and mind. …"
+    },
+    {
+      "from": "an3.150:2.1",
+      "to": "an3.150:2.2",
+      "en": "\"Monks, a wise, capable, good person who has three things goes around unbroken and undamaged. They're not at fault, wise people don't criticize them, and they create a lot of good karma. Which three?",
+      "pali": "Tīhi, bhikkhave, dhammehi samannāgato paṇḍito viyatto sappuriso akkhataṁ anupahataṁ attānaṁ pariharati, anavajjo ca hoti ananuvajjo ca viññūnaṁ, bahuñca puññaṁ pasavati. Katamehi tīhi?",
+      "sujato": "When an astute, competent true person has three qualities they keep themselves healthy and whole. They don’t deserve to be blamed and criticized by sensible people, and they brim with much merit. What three?"
+    },
+    {
+      "from": "an3.150:2.3",
+      "to": "an3.150:2.3",
+      "en": "1. Doing good things with the body\n2. Saying good things\n3. Thinking good things\n\n\"A wise, capable, good person who has these three things goes around unbroken and undamaged. They're not at fault, wise people don't criticize them, and they create a lot of good karma.\"",
+      "pali": "Kusalena kāyakammena, kusalena vacīkammena, kusalena manokammena …pe….",
+      "sujato": "Skillful deeds by way of body, speech, and mind. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.150:2.4",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an3.150:1.3",
+        "problem": "The Pāli sets akusala against its exact opposite kusala, but the draft pairs 'harmful' here with 'good' in the second half, which breaks the house pairs (bad/good or harmful/helpful).",
+        "pali": "Akusalena kāyakammena, akusalena vacīkammena, akusalena manokammena (against Kusalena kāyakammena, kusalena vacīkammena, kusalena manokammena)",
+        "before": "1. Doing harmful things with the body\n2. Saying harmful things\n3. Thinking harmful things\n\n\"A foolish, incapable, bad person who has these three things goes around broken and damaged. They're at fault, wise people criticize them, and they create a lot of bad karma."
+      }
+    ],
+    "open_questions": [
+      "\"Khataṁ upahataṁ attānaṁ pariharati\" is literally \"carries himself about dug up (or wounded) and damaged\". Khata can be taken as \"dug up, uprooted\" or as \"hurt, broken\". I chose \"goes around broken and damaged\", which fits the paired opposite akkhataṁ anupahataṁ.",
+      "\"Apuñña\" and \"puñña\" are rendered \"bad karma\" and \"good karma\". The Pāli words mean demerit and merit, not kamma itself. Is \"karma\" acceptable as a house word here?",
+      "\"Kusala\" is \"good\" in the second list, following the house words, while \"akusala\" is \"harmful\" in the first. \"Helpful\" would make the pair more exact, but reads less naturally with body, speech, and mind.",
+      "The Pāli gives no speaker or setting. The talk opens directly with the address to the monks, so no \"The Buddha said\" line was added. Should one be supplied to match the other short talks?",
+      "In 'khataṁ upahataṁ attānaṁ pariharati' the object is 'attānaṁ' (himself): the person keeps or carries himself in a broken, damaged state. Is 'goes around broken and damaged' close enough, or should the wording show that they do this to themselves, as the title does?",
+      "'Apuñña' and 'puñña' are given as 'bad karma' and 'good karma'. Is that the wording the site wants for demerit and merit everywhere?"
+    ]
+  }
+}

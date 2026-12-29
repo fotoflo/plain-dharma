@@ -1,0 +1,67 @@
+{
+  "uid": "sn22.24",
+  "status": "AI draft, not reviewed",
+  "title": "What You Need to Do to End Suffering",
+  "subtitle": "The Buddha names five things to know, understand, and give up. Told in plain modern English.",
+  "pali_name": "Abhijānasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "freedom",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:58:45.148Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0751,
+    "output_tokens": 1558
+  },
+  "passages": [
+    {
+      "from": "sn22.24:1.1",
+      "to": "sn22.24:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthinidānaṁ.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn22.24:1.2",
+      "to": "sn22.24:1.6",
+      "en": "\"Monks, if you don't know the body directly, don't fully understand it, don't lose your desire for it, and don't give it up, you can't end suffering.\n\n\"It's the same with feelings, with perceptions, with impulses, and with awareness. If you don't know them directly, don't fully understand them, don't lose your desire for them, and don't give them up, you can't end suffering.",
+      "pali": "“Rūpaṁ, bhikkhave, anabhijānaṁ aparijānaṁ avirājayaṁ appajahaṁ abhabbo dukkhakkhayāya; vedanaṁ anabhijānaṁ aparijānaṁ avirājayaṁ appajahaṁ abhabbo dukkhakkhayāya; saññaṁ anabhijānaṁ … saṅkhāre anabhijānaṁ aparijānaṁ avirājayaṁ appajahaṁ abhabbo dukkhakkhayāya; viññāṇaṁ anabhijānaṁ aparijānaṁ avirājayaṁ appajahaṁ abhabbo dukkhakkhayāya.",
+      "sujato": "“Mendicants, without directly knowing and completely understanding form, without dispassion for it and giving it up, you can’t end suffering. Without directly knowing and completely understanding feeling … perception … choices … consciousness, without dispassion for it and giving it up, you can’t end suffering."
+    },
+    {
+      "from": "sn22.24:1.7",
+      "to": "sn22.24:1.11",
+      "en": "\"But if you know the body directly, fully understand it, lose your desire for it, and give it up, you can end suffering.\n\n\"It's the same with feelings, with perceptions, with impulses, and with awareness. If you know them directly, fully understand them, lose your desire for them, and give them up, you can end suffering.\"\n\n*(These five are often called the Five Aggregates: the things we take to be ourselves.)*",
+      "pali": "Rūpañca kho, bhikkhave, abhijānaṁ parijānaṁ virājayaṁ pajahaṁ bhabbo dukkhakkhayāya; vedanaṁ abhijānaṁ … saññaṁ … saṅkhāre … viññāṇaṁ abhijānaṁ parijānaṁ virājayaṁ pajahaṁ bhabbo dukkhakkhayāyā”ti.",
+      "sujato": "By directly knowing and completely understanding form, having dispassion for it and giving it up, you can end suffering. By directly knowing and completely understanding feeling … perception … choices … consciousness, having dispassion for it and giving it up, you can end suffering.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn22.24:1.12",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "virājayaṁ / avirājayaṁ (1.2-1.11): rendered as losing or not losing desire for each thing, taking the verb as 'becoming dispassionate towards'. It could also be read causatively, as 'making it fade away'.",
+      "1.1 only says 'Sāvatthinidānaṁ' (set at Sāvatthī). The Buddha as speaker, and the monks as audience, are supplied from the standard opening and from 'bhikkhave' in 1.2.",
+      "The closing italic note on the Five Aggregates is an editorial addition, not in the Pāli.",
+      "virājayaṁ (1.2-1.11) is rendered 'lose your desire for it'. This is the usual sense (becoming dispassionate toward it), but the form is causative and could be read more literally as 'making passion for it fade'. Is the plain wording close enough?",
+      "The closing note explains the five as 'the things we take to be ourselves'. That matches the site's Not-Self talk, but this sutta does not say it. Should the note keep the explanation or give only the traditional name?"
+    ]
+  }
+}

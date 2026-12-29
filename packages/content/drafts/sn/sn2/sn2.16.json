@@ -1,0 +1,76 @@
+{
+  "uid": "sn2.16",
+  "status": "AI draft, not reviewed",
+  "title": "As If Your Head Were on Fire",
+  "subtitle": "A young god and the Buddha trade verses on what a monk most urgently needs to let go of. Told in plain modern English.",
+  "pali_name": "Vāsudattasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "desire",
+    "not-self",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:53:39.170Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0781,
+    "output_tokens": 1996
+  },
+  "passages": [
+    {
+      "from": "sn2.16:1.1",
+      "to": "sn2.16:1.1",
+      "en": "Standing respectfully to one side, a young god named Vāsudatta spoke this verse in front of the Buddha:",
+      "pali": "Ekamantaṁ ṭhito kho vāsudatto devaputto bhagavato santike imaṁ gāthaṁ abhāsi:",
+      "sujato": "Standing to one side, the godling Vāsudatta spoke this verse in the Buddha’s presence:"
+    },
+    {
+      "from": "sn2.16:2.1",
+      "to": "sn2.16:2.4",
+      "en": "> \"As if a spear had struck him,  \n> as if his head were on fire,  \n> a monk should wander, staying mindful,  \n> to let go of desire for pleasure.\"",
+      "pali": "“Sattiyā viya omaṭṭho, ḍayhamānova matthake; Kāmarāgappahānāya, sato bhikkhu paribbaje”ti.",
+      "sujato": "“Like they’re struck by a sword, like their head was on fire, a mendicant should wander mindful, to give up sensual desire.”"
+    },
+    {
+      "from": "sn2.16:3.1",
+      "to": "sn2.16:3.4",
+      "en": "The Buddha answered:\n\n> \"As if a spear had struck him,  \n> as if his head were on fire,  \n> a monk should wander, staying mindful,  \n> to let go of the belief in a self.\"\n\n*(The Pāli word is sakkāyadiṭṭhi: taking the body, feelings, perceptions, impulses, or awareness to be who you are.)*",
+      "pali": "“Sattiyā viya omaṭṭho, ḍayhamānova matthake; Sakkāyadiṭṭhippahānāya, sato bhikkhu paribbaje”ti.",
+      "sujato": "“Like they’re struck by a sword, like their head was on fire, a mendicant should wander mindful, to give up substantialist view.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn2.16:2.1",
+        "problem": "\"Set out\" says the monk should start on a journey, but the verb means to wander, that is, to live the wandering life of a monk.",
+        "pali": "sato bhikkhu paribbaje",
+        "before": "> \"As if a spear had struck him,  \n> as if his head were on fire,  \n> a monk should set out, staying mindful,  \n> to let go of desire for pleasure.\""
+      },
+      {
+        "from": "sn2.16:3.1",
+        "problem": "The same mistake as in the first verse: \"set out\" means to start a journey, where the Pāli says to wander.",
+        "pali": "sato bhikkhu paribbaje",
+        "before": "The Buddha answered:\n\n> \"As if a spear had struck him,  \n> as if his head were on fire,  \n> a monk should set out, staying mindful,  \n> to let go of the belief in a self.\"\n\n*(The Pāli word is sakkāyadiṭṭhi: taking the body, feelings, perceptions, impulses, or awareness to be who you are.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli does not name the speaker of the second verse. \"The Buddha answered\" is added for clarity, based on the usual pattern in this collection and the parallel verses at SN 1.21, where the second verse is taken as the Buddha's reply. Should the attribution stay in the text?",
+      "Satti can mean a spear or a sword/knife. \"Spear\" is used here; Sujato has \"sword\".",
+      "Sakkāyadiṭṭhi is rendered \"the belief in a self\", following the standard explanation of it as identifying the five khandhas with a self. Sujato has \"substantialist view\".",
+      "Paribbaje literally means to wander, as a homeless monk does. \"Set out\" keeps the movement and the urgency, but \"wander\" would be more literal.",
+      "The Pāli given here does not name the speaker of the second verse. \"The Buddha answered\" is inferred from the closed quotation (ti) after the first verse and the usual pattern of these exchanges. Should the speaker line stay?",
+      "Satti can mean a spear or a bladed weapon such as a sword or knife. The draft's \"spear\" is well supported and has been kept, but Sujato has \"sword\". Which should the site use?"
+    ]
+  }
+}

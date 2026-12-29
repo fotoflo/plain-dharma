@@ -1,0 +1,70 @@
+{
+  "uid": "sn10.11",
+  "status": "AI draft, not reviewed",
+  "title": "A Robe for Cīrā",
+  "subtitle": "A man gives a nun a robe, and a spirit goes through the streets praising him for it. Told in plain modern English.",
+  "pali_name": "Cīrāsutta",
+  "category": "Everyday life",
+  "tags": [
+    "generosity",
+    "karma",
+    "women"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:24:50.290Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0783,
+    "output_tokens": 1897
+  },
+  "passages": [
+    {
+      "from": "sn10.11:1.1",
+      "to": "sn10.11:1.2",
+      "en": "The Buddha was staying near Rājagaha, in the Bamboo Grove, at a place where people fed the squirrels.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā rājagahe viharati veḷuvane kalandakanivāpe.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Rājagaha in the Bamboo Grove, the squirrels’ feeding ground."
+    },
+    {
+      "from": "sn10.11:1.3",
+      "to": "sn10.11:1.3",
+      "en": "At that time, one of his lay followers gave a robe to a nun named Cīrā.",
+      "pali": "Tena kho pana samayena aññataro upāsako cīrāya bhikkhuniyā cīvaraṁ adāsi.",
+      "sujato": "Now at that time a certain lay follower gave a robe to the nun Cīrā."
+    },
+    {
+      "from": "sn10.11:1.4",
+      "to": "sn10.11:1.4",
+      "en": "There was a spirit who had deep faith in Cīrā. He went through Rājagaha, from street to street and from square to square, and spoke this verse:",
+      "pali": "Atha kho cīrāya bhikkhuniyā abhippasanno yakkho rājagahe rathikāya rathikaṁ siṅghāṭakena siṅghāṭakaṁ upasaṅkamitvā tāyaṁ velāyaṁ imaṁ gāthaṁ abhāsi:",
+      "sujato": "Then a native spirit was so devoted to Cīrā that he went from street to street and from square to square, and on that occasion recited these verses:"
+    },
+    {
+      "from": "sn10.11:2.1",
+      "to": "sn10.11:2.4",
+      "en": "> \"He's made so much merit!  \n> How wise he is, this follower  \n> who gave a robe to Cīrā,  \n> a woman set free from every tie.\"\n\n*(Merit is the good that comes back to you, in this life and in later ones, from the good you do.)*",
+      "pali": "“Puññaṁ vata pasavi bahuṁ, Sappañño vatāyaṁ upāsako; Yo cīrāya adāsi cīvaraṁ, Sabbayogehi vippamuttiyā”ti.",
+      "sujato": "“O! He has made so much merit! That lay-follower is so very wise. He gave a robe to Cīrā, who is released from all yokes.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "sn10.11:2.4: \"yoga\" (yoke, bond) is rendered \"tie\". The term can refer to the set of four yokes (sensual desire, becoming, views, ignorance), but the verse says only \"all yokes\", so the set is not spelled out.",
+      "sn10.11:2.4: \"vippamuttiyā\" is read as a feminine dative describing Cīrā, the one who receives the robe, in agreement with Sujato. It does not describe the giver.",
+      "sn10.11:1.4: \"yakkha\" is translated \"spirit\". Please check this against the wording used in the other talks of this chapter.",
+      "sn10.11:2.1: \"puñña\" is kept as \"merit\" with a short note, since the house word list gives no plain equivalent.",
+      "sn10.11:2.4: \"sabbayogehi\" is literally \"from all yokes\", often taken as the set of four (sensual pleasure, continued existence, views, ignorance). The draft's \"every tie\" gives the sense but loses the yoke image, and it could blur with the \"ganthas\" (knots or ties) in the parallel verse about the nun Sukkā in SN 10.10. Should the two be worded differently across the pair?",
+      "sn10.11:2.4: \"vippamuttiyā\" is an unusual form. The draft reads it as describing Cīrā (\"to Cīrā, who is freed\"), which fits the dative \"cīrāya\" and is the best-supported reading. It could also be read as the noun \"vippamutti\", giving \"for release from all yokes\". Please confirm the reading."
+    ]
+  }
+}

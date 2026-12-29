@@ -1,0 +1,102 @@
+{
+  "uid": "an5.286",
+  "status": "AI draft, not reviewed",
+  "title": "Five Things That Take a Monk to Hell or Heaven",
+  "subtitle": "Five things that put a monk in hell, and how giving them up puts him in heaven. Told in plain modern English.",
+  "pali_name": "Bhikkhusutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "heaven and hell",
+    "karma",
+    "sex",
+    "alcohol",
+    "honesty"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:41:11.638Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0863,
+    "output_tokens": 2121
+  },
+  "passages": [
+    {
+      "from": "an5.286:1.1",
+      "to": "an5.286:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Monks, a monk who does five things ends up in hell, as surely as if he'd been carried there and put down. Which five?",
+      "pali": "“Pañcahi, bhikkhave, dhammehi samannāgato bhikkhu yathābhataṁ nikkhitto evaṁ niraye. Katamehi pañcahi?",
+      "sujato": "“Mendicants, a monk with five qualities is placed in hell as if delivered there. What five?"
+    },
+    {
+      "from": "an5.286:1.3",
+      "to": "an5.286:1.3",
+      "en": "1. He kills living beings.\n2. He steals.\n3. He has sex.\n4. He lies.\n5. He drinks alcohol, which makes people careless.",
+      "pali": "Pāṇātipātī hoti, adinnādāyī hoti, abrahmacārī hoti, musāvādī hoti, surāmerayamajjapamādaṭṭhāyī hoti.",
+      "sujato": "He kills living creatures, steals, has sex, lies, and consumes intoxicants of beer, wine, and liquor."
+    },
+    {
+      "from": "an5.286:1.4",
+      "to": "an5.286:1.4",
+      "en": "\"A monk who does these five things ends up in hell, as surely as if he'd been carried there and put down.",
+      "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgato bhikkhu yathābhataṁ nikkhitto evaṁ niraye.",
+      "sujato": "A monk with these five qualities is placed in hell as if delivered there."
+    },
+    {
+      "from": "an5.286:2.1",
+      "to": "an5.286:2.2",
+      "en": "\"A monk who lives by five things ends up in heaven, as surely as if he'd been carried there and put down. Which five?",
+      "pali": "Pañcahi, bhikkhave, dhammehi samannāgato bhikkhu yathābhataṁ nikkhitto evaṁ sagge. Katamehi pañcahi?",
+      "sujato": "A monk with five qualities is placed in heaven as if delivered there. What five?"
+    },
+    {
+      "from": "an5.286:2.3",
+      "to": "an5.286:2.3",
+      "en": "1. He doesn't kill living beings.\n2. He doesn't steal.\n3. He doesn't have sex.\n4. He doesn't lie.\n5. He doesn't drink alcohol, which makes people careless.",
+      "pali": "Pāṇātipātā paṭivirato hoti, adinnādānā paṭivirato hoti, abrahmacariyā paṭivirato hoti, musāvādā paṭivirato hoti, surāmerayamajjapamādaṭṭhānā paṭivirato hoti.",
+      "sujato": "He doesn’t kill living creatures, steal, have sex, lie, or consume intoxicants of beer, wine, and liquor."
+    },
+    {
+      "from": "an5.286:2.4",
+      "to": "an5.286:2.4",
+      "en": "\"A monk who lives by these five things ends up in heaven, as surely as if he'd been carried there and put down.\"",
+      "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgato bhikkhu yathābhataṁ nikkhitto evaṁ sagge”ti.",
+      "sujato": "A monk with these five qualities is placed in heaven as if delivered there.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.286:2.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.286:2.1",
+        "problem": "\"Other\" is not in the Pāli, and \"does five things\" misfits a list made up entirely of things he refrains from.",
+        "pali": "Pañcahi, bhikkhave, dhammehi samannāgato bhikkhu",
+        "before": "\"A monk who does five other things ends up in heaven, as surely as if he'd been carried there and put down. Which five?"
+      },
+      {
+        "from": "an5.286:2.4",
+        "problem": "\"Does these five things\" reads wrongly straight after five things he doesn't do; the Pāli says he has these five qualities, and the wording should match the opening of this half.",
+        "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgato bhikkhu",
+        "before": "\"A monk who does these five things ends up in heaven, as surely as if he'd been carried there and put down.\""
+      }
+    ],
+    "open_questions": [
+      "yathābhataṁ nikkhitto (1.1, 1.4, 2.1, 2.4): literally 'put down as if carried [there]'. I took it as an image of certainty and added 'as surely as' to make that clear. Sujato has 'placed in hell as if delivered there'. The Pāli does not state the certainty outright.",
+      "surāmerayamajjapamādaṭṭhāyī (1.3, 2.3): the compound can mean drink that is a basis for carelessness, or being careless because of drink. I chose the first. 'Alcohol' covers surā, meraya and majja together, which Sujato lists as beer, wine and liquor. Majja may be a wider word for intoxicants, so you may prefer 'alcohol and drugs', as in the published 'Trades'.",
+      "The opening line 'The Buddha said to the monks' is not in the segments given. I added it to match the published talks and to show who is speaking, since the Pāli starts directly with his words.",
+      "surāmerayamajjapamādaṭṭhāna: the draft takes it as alcohol, which is a basis for carelessness. Should majja be read more widely, as \"alcohol and drugs\", to match the published talk Trades (AN 5.177)?"
+    ]
+  }
+}

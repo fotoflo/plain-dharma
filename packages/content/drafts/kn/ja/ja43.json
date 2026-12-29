@@ -1,0 +1,52 @@
+{
+  "uid": "ja43",
+  "status": "AI draft, not reviewed",
+  "title": "Veḷuka's Father",
+  "subtitle": "A short verse from the stories of the Buddha's past lives, about a man who wouldn't listen to good advice. Told in plain modern English.",
+  "pali_name": "3. Veḷukajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:30:31.047Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0752,
+    "output_tokens": 2155
+  },
+  "passages": [
+    {
+      "from": "ja43:1.1",
+      "to": "ja43:1.4",
+      "en": "> \"When someone wants the best for you,  \n> and gives you advice because they care,  \n> if you don't do as they say,  \n> you'll end up lying dead,  \n> like Veḷuka's father.\"\n\n*(The verse doesn't say who Veḷuka was. In the old commentary's story, he was a poisonous snake kept in a piece of bamboo. The man who kept him was nicknamed \"Veḷuka's father.\" His teacher warned him to get rid of the snake, but he wouldn't, and it bit him and killed him.)*",
+      "pali": "“Yo atthakāmassa hitānukampino, Ovajjamāno na karoti sāsanaṁ; Evaṁ so nihato seti, Veḷukassa yathā pitā”ti.",
+      "sujato": "One who does not follow advice when instructed by an ally who wants to help, ends up destroyed like the pole acrobat’s father."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja43:2.1",
+      "pali": "Veḷukajātakaṁ tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Veḷukassa (1.4): Sujato takes this as 'the pole acrobat'. I kept it as a name, Veḷuka ('Bamboo'), following the traditional commentary, where it is a pet viper kept in a bamboo joint and its keeper is called 'Veḷuka's father'. The verse alone does not settle it.",
+      "nihato seti (1.3): literally 'lies struck down'. I used 'lying dead', which fits the commentary's story. It could also be read more broadly as 'ruined' or 'destroyed', as Sujato does.",
+      "The italic note draws on the commentary's prose story, which is not in the segments supplied. Please confirm that you want it, since without it the reader has no way to know who Veḷuka's father was.",
+      "The verse is in the third person ('one who does not follow...'). I used 'you' because it states a general rule.",
+      "In ja43:1.4, \"Veḷukassa yathā pitā\" is read in the draft as a proper name, \"Veḷuka's father\", following the commentary's story of the snake kept in bamboo. Sujato takes veḷuka as a pole acrobat (\"the pole acrobat's father\"). The Pāli grammar allows either, since the word comes from veḷu, bamboo. The commentary supports the draft, but a Pāli reader should confirm the choice.",
+      "In ja43:1.3, \"nihato seti\" is literally \"lies struck down\" or \"lies slain\". The draft's \"end up lying dead\" fits the commentary's story, while Sujato's \"ends up destroyed\" leaves room for a figurative sense. Should the general rule be stated as literal death?"
+    ]
+  }
+}

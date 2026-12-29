@@ -1,0 +1,88 @@
+{
+  "uid": "an3.131",
+  "status": "AI draft, not reviewed",
+  "title": "Three Things Kept Hidden, Three Things That Shine",
+  "subtitle": "A very short talk on what goes under cover and what shines out in the open. Told in plain modern English.",
+  "pali_name": "Paṭicchannasutta",
+  "category": "Questions and debates",
+  "tags": [
+    "belief",
+    "teachers",
+    "women"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:47:43.023Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0921,
+    "output_tokens": 2296
+  },
+  "passages": [
+    {
+      "from": "an3.131:1.1",
+      "to": "an3.131:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Monks, three things are carried along under cover, not in the open. Which three?",
+      "pali": "“Tīṇimāni, bhikkhave, paṭicchannāni āvahanti, no vivaṭāni. Katamāni tīṇi?",
+      "sujato": "“Mendicants, three things are conveyed under cover, not in the open. What three?"
+    },
+    {
+      "from": "an3.131:1.3",
+      "to": "an3.131:1.5",
+      "en": "1. \"Women are carried along under cover, not in the open.\n2. \"The sacred chants of the brahmins are carried along under cover, not in the open.\n3. \"Wrong views are carried along under cover, not in the open.",
+      "pali": "Mātugāmo, bhikkhave, paṭicchanno āvahati, no vivaṭo; brāhmaṇānaṁ, bhikkhave, mantā paṭicchannā āvahanti, no vivaṭā; micchādiṭṭhi, bhikkhave, paṭicchannā āvahati, no vivaṭā.",
+      "sujato": "Ladies are conveyed for marriage with a veil, not unveiled. Hymns of the brahmins are conveyed under cover, not openly. Wrong view is conveyed under cover, not in the open."
+    },
+    {
+      "from": "an3.131:1.6",
+      "to": "an3.131:1.6",
+      "en": "\"Those are the three things that are carried along under cover, not in the open.",
+      "pali": "Imāni kho, bhikkhave, tīṇi paṭicchannāni āvahanti, no vivaṭāni.",
+      "sujato": "These three things are conveyed under cover, not in the open."
+    },
+    {
+      "from": "an3.131:2.1",
+      "to": "an3.131:2.2",
+      "en": "\"And three things shine in the open, not under cover. Which three?",
+      "pali": "Tīṇimāni, bhikkhave, vivaṭāni virocanti, no paṭicchannāni. Katamāni tīṇi?",
+      "sujato": "Three things dazzle in the open, not under cover. What three?"
+    },
+    {
+      "from": "an3.131:2.3",
+      "to": "an3.131:2.5",
+      "en": "1. \"The moon shines in the open, not under cover.\n2. \"The sun shines in the open, not under cover.\n3. \"The teaching and training that a Buddha has made known shine in the open, not under cover.",
+      "pali": "Candamaṇḍalaṁ, bhikkhave, vivaṭaṁ virocati, no paṭicchannaṁ; sūriyamaṇḍalaṁ, bhikkhave, vivaṭaṁ virocati, no paṭicchannaṁ; tathāgatappavedito dhammavinayo, bhikkhave, vivaṭo virocati, no paṭicchanno.",
+      "sujato": "The moon dazzles in the open, not under cover. The sun dazzles in the open, not under cover. The teaching and training proclaimed by a Realized One dazzle in the open, not under cover."
+    },
+    {
+      "from": "an3.131:2.6",
+      "to": "an3.131:2.6",
+      "en": "\"Those are the three things that shine in the open, not under cover.\"\n\n*(The original says \"the Tathāgata,\" the Buddha's name for himself and for every Buddha: someone who finds the way when no one else knows it, and teaches it.)*",
+      "pali": "Imāni kho, bhikkhave, tīṇi vivaṭāni virocanti, no paṭicchannānī”ti.",
+      "sujato": "These three things dazzle in the open, not under cover.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.131:2.7",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.1-1.6: āvahati normally means 'brings' or 'conveys', and the verb is active with no object, so its exact sense here is unclear. I read it as 'are carried along', close to Sujato's 'are conveyed'. Another possible reading is that these things work, or have their effect, when hidden.",
+      "1.3: Sujato takes the line about women (mātugāmo) as a bride conveyed to her marriage in a veil, since āvahati and related words can refer to bringing home a bride. The Pāli here doesn't mention marriage or a veil, only 'covered, not uncovered', so I left both out. Should a note mention the marriage reading?",
+      "1.1 and 2.1: The Pāli gives no setting or speaker. I added 'The Buddha said to the monks:' to match the published short talks.",
+      "What does āvahati / āvahanti mean here (1.1-1.6)? The draft's \"carried along\" is literal and works for all three items, but it is a little vague in English. With mātugāmo it may refer to a bride being brought in marriage under a veil (compare āvāha, and Sujato's reading), to women travelling covered, or to dealings with women being carried on in secret. The Pāli does not say which, so the draft leaves it open. A Pāli reader should decide whether to keep that or choose a more specific sense.",
+      "The note on \"the Tathāgata\" sits after the closing line (2.6), although the word itself is in 2.5. This keeps the Buddha's speech unbroken, but an editor may prefer it directly after the list."
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "uid": "an4.25",
+  "status": "AI draft, not reviewed",
+  "title": "What the Holy Life Is For",
+  "subtitle": "The Buddha tells his monks the wrong reasons and the right reasons to live as they do. Told in plain modern English.",
+  "pali_name": "Brahmacariyasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "freedom",
+    "pride",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:56:37.553Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0977,
+    "output_tokens": 2697
+  },
+  "passages": [
+    {
+      "from": "an4.25:1.1",
+      "to": "an4.25:1.1",
+      "en": "The Buddha said to the monks:\n\n\"Monks, we don't live this holy life to fool people or to sweet-talk them. We don't live it to get things, honor, and fame, or to win arguments. And we don't live it thinking, 'I want people to know who I am.'",
+      "pali": "“Nayidaṁ, bhikkhave, brahmacariyaṁ vussati janakuhanatthaṁ, na janalapanatthaṁ, na lābhasakkārasilokānisaṁsatthaṁ, na itivādappamokkhānisaṁsatthaṁ, na ‘iti maṁ jano jānātū’ti.",
+      "sujato": "“Mendicants, this spiritual life is not lived for the sake of fawning or flattering people, nor for the benefit of possessions, honor, or popularity, nor for the benefit of winning debates, nor thinking, ‘So let people know about me!’"
+    },
+    {
+      "from": "an4.25:1.2",
+      "to": "an4.25:1.2",
+      "en": "\"We live this holy life to practice restraint, to give things up, to let desire fade away, and to bring suffering to an end.",
+      "pali": "Atha kho idaṁ, bhikkhave, brahmacariyaṁ vussati saṁvaratthaṁ pahānatthaṁ virāgatthaṁ nirodhatthanti.",
+      "sujato": "This spiritual life is lived for the sake of restraint, giving up, fading away, and cessation."
+    },
+    {
+      "from": "an4.25:2.1",
+      "to": "an4.25:2.6",
+      "en": "> \"For restraint and for giving up,  \n> a holy life that doesn't rest on hearsay:  \n> this is what the Buddha taught,  \n> and it leads right into nirvana.  \n> This is the path that great people,  \n> the great sages, have followed.",
+      "pali": "Saṁvaratthaṁ pahānatthaṁ, brahmacariyaṁ anītihaṁ; Adesayi so bhagavā, nibbānogadhagāminaṁ; Esa maggo mahantehi, anuyāto mahesibhi.",
+      "sujato": "The Buddha taught the spiritual life not because of legends, but for the sake of restraint and giving up, and because its objective is extinguishment. This is the path followed by the big-hearted, the great seers."
+    },
+    {
+      "from": "an4.25:3.1",
+      "to": "an4.25:3.4",
+      "en": "> \"Those who practice it  \n> the way the Buddha taught it  \n> will put an end to suffering,  \n> doing what their teacher asks.\"",
+      "pali": "Ye ca taṁ paṭipajjanti, yathā buddhena desitaṁ; Dukkhassantaṁ karissanti, satthusāsanakārino”ti.",
+      "sujato": "Those who practice it as it was taught by the Buddha, doing the Teacher’s bidding, make an end of suffering.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.25:3.5",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.1 itivādappamokkhānisaṁsatthaṁ: the compound is disputed. It can mean winning debates (as Sujato takes it) or getting free of other people's criticism. I chose \"to win arguments\".",
+      "1.2 virāga and nirodha have no stated object in the Pāli. I supplied \"desire\" and \"suffering\" so the line makes sense to a new reader. A barer version would be \"for fading away and for ending\".",
+      "2.2 anītihaṁ: read as \"not based on hearsay\", describing the holy life as something you can know for yourself. Sujato has \"not because of legends\".",
+      "2.4 nibbānogadhagāminaṁ: ogadha can suggest plunging into nirvana or having it as a firm footing or goal. I chose \"leads right into nirvana\".",
+      "2.6 mahesi: explained either as \"great sage/seer\" or as \"seeker of the great\". I chose \"great sages\".",
+      "The opening line \"The Buddha said to the monks\" is not in the segments given. It follows the published talks and is supported by the address \"bhikkhave\".",
+      "1.2: virāgatthaṁ and nirodhatthaṁ have no stated object in the Pāli. The draft supplies 'desire' and 'suffering'. This fits the usual sense and the closing verse (dukkhassantaṁ karissanti), but a Pāli reader should confirm that supplying them is acceptable.",
+      "1.1: itivādappamokkhānisaṁsatthaṁ is read here as winning arguments. It can also be taken as freeing oneself from other people's criticism, or as rebutting their doctrines. Is 'to win arguments' the best choice?",
+      "1.1: 'iti maṁ jano jānātu' is literally 'let people know me thus', which may mean being known as a certain kind of person (for example, as holy) and not just being known. Is 'I want people to know who I am' close enough?",
+      "2.2: anītihaṁ is read as 'not resting on hearsay', describing the holy life itself. Sujato takes it as 'not because of legends', a reason for teaching it. The draft's reading follows the grammar, but the word is rare and worth confirming."
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "uid": "an4.239",
+  "status": "AI draft, not reviewed",
+  "title": "Four Things That Lead to Hell or Heaven",
+  "subtitle": "The Buddha names four things that take a person to hell, and four that take a person to heaven. Told in plain modern English.",
+  "pali_name": "Sāvajjasutta",
+  "category": "Life and death",
+  "tags": [
+    "heaven and hell",
+    "karma",
+    "speech"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:22:46.281Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0634,
+    "output_tokens": 1152
+  },
+  "passages": [
+    {
+      "from": "an4.239:1.1",
+      "to": "an4.239:1.4",
+      "en": "The Buddha said to the monks:\n\n\"Someone with four things ends up in hell, as surely as if they'd been carried there and put down. Which four?\n\n1. They do things that deserve blame.\n2. They say things that deserve blame.\n3. They think things that deserve blame.\n4. They hold views that deserve blame.\n\n\"Someone with these four things ends up in hell, as surely as if they'd been carried there and put down.",
+      "pali": "“Catūhi, bhikkhave, dhammehi samannāgato yathābhataṁ nikkhitto evaṁ niraye. Katamehi catūhi? Sāvajjena kāyakammena, sāvajjena vacīkammena, sāvajjena manokammena, sāvajjāya diṭṭhiyā— imehi kho, bhikkhave, catūhi dhammehi samannāgato yathābhataṁ nikkhitto evaṁ niraye.",
+      "sujato": "“Mendicants, someone with four qualities is placed in hell as if delivered there. What four? Blameworthy deeds by way of body, speech, and mind, and blameworthy view. Someone with these four qualities is placed in hell as if delivered there."
+    },
+    {
+      "from": "an4.239:2.1",
+      "to": "an4.239:2.4",
+      "en": "\"Someone with four things ends up in heaven, as surely as if they'd been carried there and put down. Which four?\n\n1. What they do is blameless.\n2. What they say is blameless.\n3. What they think is blameless.\n4. The views they hold are blameless.\n\n\"Someone with these four things ends up in heaven, as surely as if they'd been carried there and put down.\"",
+      "pali": "Catūhi, bhikkhave, dhammehi samannāgato yathābhataṁ nikkhitto evaṁ sagge. Katamehi catūhi? Anavajjena kāyakammena, anavajjena vacīkammena, anavajjena manokammena, anavajjāya diṭṭhiyā— imehi kho, bhikkhave, catūhi dhammehi samannāgato yathābhataṁ nikkhitto evaṁ sagge”ti.",
+      "sujato": "Someone with four qualities is placed in heaven as if delivered there. What four? Blameless deeds by way of body, speech, and mind, and blameless view. Someone with these four qualities is placed in heaven as if delivered there.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.239:2.5",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "yathābhataṁ nikkhitto (1.1, 1.4, 2.1, 2.4) literally means 'put down as if carried [there]'. I read it as an image of certainty and added 'as surely as' to make that clear. Sujato has 'placed in hell as if delivered there'.",
+      "The opening line 'The Buddha said to the monks' is not in the segments. It is supplied from the vocative 'bhikkhave' and the usual setting, as in the published talks.",
+      "yathābhataṁ nikkhitto evaṁ niraye / sagge: the idiom is terse, literally \"as if brought and put down, so in hell / heaven\". The draft takes it as a picture of certainty (\"as surely as if they'd been carried there and put down\"). \"Surely\" is an interpretation, though a well-supported one. Is it acceptable?"
+    ]
+  }
+}

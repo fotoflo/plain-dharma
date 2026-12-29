@@ -1,0 +1,62 @@
+{
+  "uid": "thag2.9",
+  "status": "AI draft, not reviewed",
+  "title": "Gotama Sleeps at Ease",
+  "subtitle": "A short poem by a senior monk named Gotama (not the Buddha) about women, desire, and being free. Told in plain modern English.",
+  "pali_name": "Gotamattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "women",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:13:49.638Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0757,
+    "output_tokens": 2012
+  },
+  "passages": [
+    {
+      "from": "thag2.9:1.1",
+      "to": "thag2.9:1.4",
+      "en": "> \"Wise men sleep happily  \n> when they aren't tied to women,  \n> who must always be guarded,  \n> and in whom truth is very hard to find.",
+      "pali": "“Sukhaṁ supanti munayo, ye itthīsu na bajjhare; Sadā ve rakkhitabbāsu, yāsu saccaṁ sudullabhaṁ.",
+      "sujato": "Sages sleep at ease when they’re not bound to women. For the truth is hard to find among them and one must always be guarded."
+    },
+    {
+      "from": "thag2.9:2.1",
+      "to": "thag2.9:2.4",
+      "en": "> \"Desire, we have killed you.  \n> We owe you nothing now.  \n> Now we go to nirvana,  \n> and whoever goes there doesn't grieve.\"",
+      "pali": "Vadhaṁ carimha te kāma, anaṇā dāni te mayaṁ; Gacchāma dāni nibbānaṁ, yattha gantvā na socatī”ti.",
+      "sujato": "Sensual pleasure, you’ve been slain! We’re not in your debt any more. Now we go to extinguishment, where there is no sorrow."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.9:2.5",
+      "pali": "… Gotamo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.3 rakkhitabbāsu: this is a feminine locative plural agreeing with itthīsu, so I read it as describing the women: they 'must always be guarded'. Sujato takes it as the monk's need to be guarded around them. The grammar favors the first reading, but the sense 'to be guarded against' is possible.",
+      "2.1 kāma: this can mean desire itself or the pleasures desired. I chose 'Desire' because the poem speaks to it directly as an enemy killed and a creditor paid off. Sujato has pleasure.",
+      "2.1-2.3 The verbs and pronoun are plural ('we'). This may be a poetic plural for the one speaker, but I kept 'we' as in the Pāli.",
+      "The subtitle says this Gotama is not the Buddha. That rests on the poem's place among the verses of the senior monks and on its title, not on the verses themselves.",
+      "1:1.3 `sadā ve rakkhitabbāsu` (locative plural, agreeing with `itthīsu`): the draft reads it as women 'who must always be guarded', which is the plain grammatical sense. It could also be taken as women one must always be on guard against, which is closer to Sujato's 'one must always be guarded'. A Pāli reader should confirm which is meant.",
+      "2:2.1 `kāma` is a singular vocative. The draft has 'Desire', but it can also mean sensual pleasure, the thing desired. 'Desire' fits the image of killing it and owing it nothing, but the choice should be confirmed.",
+      "The title 'Gotama Sleeps at Ease' is outside the passages, so it is not corrected above. It echoes Sujato's 'sleep at ease', many readers will take 'Gotama' to be the Buddha, and the poem says that sages sleep happily, not that Gotama does. Consider a title such as 'Desire, We Have Killed You'."
+    ]
+  }
+}

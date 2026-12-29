@@ -1,0 +1,67 @@
+{
+  "uid": "an10.147",
+  "status": "AI draft, not reviewed",
+  "title": "The True Teaching and the False One",
+  "subtitle": "The Buddha lists ten things that make up the true teaching, and their ten opposites. Told in plain modern English.",
+  "pali_name": "Saddhammasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:55:39.698Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0732,
+    "output_tokens": 1656
+  },
+  "passages": [
+    {
+      "from": "an10.147:1.1",
+      "to": "an10.147:1.2",
+      "en": "\"Monks, I'll teach you what the true teaching is, and what it isn't. Listen closely, and I'll tell you.",
+      "pali": "“Saddhammañca vo, bhikkhave, dhammaṁ desessāmi asaddhammañca. Taṁ suṇātha …pe…",
+      "sujato": "“I will teach you what is the true teaching and what is not the true teaching. …"
+    },
+    {
+      "from": "an10.147:1.3",
+      "to": "an10.147:1.5",
+      "en": "\"What isn't the true teaching?\n\n1. Seeing things wrongly\n2. Living with the wrong intention\n3. Speaking wrongly\n4. Acting wrongly\n5. Earning a living the wrong way\n6. Making the wrong kind of effort\n7. Being mindful in the wrong way\n8. Focusing in the wrong way\n9. Wrong knowledge\n10. Wrong freedom\n\n\"That's what isn't the true teaching.",
+      "pali": "katamo ca, bhikkhave, asaddhammo? Micchādiṭṭhi …pe… micchāvimutti— ayaṁ vuccati, bhikkhave, asaddhammo.",
+      "sujato": "And what is not the true teaching? Wrong view, wrong purpose, wrong speech, wrong action, wrong livelihood, wrong effort, wrong mindfulness, wrong immersion, wrong knowledge, and wrong freedom. This is called what is not the true teaching."
+    },
+    {
+      "from": "an10.147:1.6",
+      "to": "an10.147:1.8",
+      "en": "\"And what is the true teaching?\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n9. Right knowledge\n10. Right freedom\n\n\"That's what the true teaching is.\"\n\n*(The first eight are often called the Noble Eightfold Path. In the original, all ten begin with the word \"right,\" and their opposites with the word \"wrong.\")*",
+      "pali": "Katamo ca, bhikkhave, saddhammo? Sammādiṭṭhi …pe… sammāvimutti— ayaṁ vuccati, bhikkhave, saddhammo”ti.",
+      "sujato": "And what is the true teaching? Right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, right immersion, right knowledge, and right freedom. This is called the true teaching.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.147:1.9",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli abbreviates both lists (…pe…), giving only the first and last items. The eight in between are filled in from the standard list of ten used throughout this part of the Aṅguttara Nikāya.",
+      "The opening is also abbreviated after 'Taṁ suṇātha' (listen to this). It is completed from the stock phrase 'listen and pay close attention, I will speak'. The monks' usual reply is not in the text given, so it is not added.",
+      "Asaddhamma can mean 'what is not the true teaching' or, more strongly, 'a false or bad teaching'. The body uses the first and the title uses 'the False One' for short. Should the title be softened to match?",
+      "The house words for the eightfold path do not show the exact sammā/micchā (right/wrong) pairing, so a closing note states it. The talk does not explain 'right knowledge' and 'right freedom', so they are left unexplained.",
+      "The title calls asaddhamma \"the False One\", while the body says \"what isn't the true teaching\". The Pāli is a plain negative (a-saddhamma), so a human may want to decide whether \"false\" is acceptable in the title."
+    ]
+  }
+}

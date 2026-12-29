@@ -1,0 +1,67 @@
+{
+  "uid": "sn34.18",
+  "status": "AI draft, not reviewed",
+  "title": "Getting into Deep Focus and Keeping at It",
+  "subtitle": "The Buddha describes four kinds of meditators, by how well they enter deep focus and whether they keep working at it. Told in plain modern English.",
+  "pali_name": "Samāpattimūlakasātaccasutta",
+  "category": "Meditation",
+  "tags": [
+    "focus",
+    "meditation",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:44:44.869Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0654,
+    "output_tokens": 1399
+  },
+  "passages": [
+    {
+      "from": "sn34.18:1.1",
+      "to": "sn34.18:1.3",
+      "en": "At Sāvatthī, the Buddha said to the monks:\n\n\"There are four kinds of meditators. Which four?",
+      "pali": "Sāvatthinidānaṁ. “Cattārome, bhikkhave, jhāyī. Katame cattāro?",
+      "sujato": "At Sāvatthī. “Mendicants, there are these four meditators. What four?"
+    },
+    {
+      "from": "sn34.18:1.4",
+      "to": "sn34.18:1.7",
+      "en": "1. \"One meditator is good at entering deep focus, but doesn't keep working at it.\n2. \"Another keeps working at deep focus, but isn't good at entering it.\n3. \"Another isn't good at entering deep focus, and doesn't keep working at it either.\n4. \"And another is good at entering deep focus, and keeps working at it too.\"",
+      "pali": "Idha, bhikkhave, ekacco jhāyī samādhismiṁ samāpattikusalo hoti, na samādhismiṁ sātaccakārī. Idha pana, bhikkhave, ekacco jhāyī samādhismiṁ sātaccakārī hoti, na samādhismiṁ samāpattikusalo. Idha pana, bhikkhave, ekacco jhāyī neva samādhismiṁ samāpattikusalo hoti, na ca samādhismiṁ sātaccakārī. Idha pana, bhikkhave, ekacco jhāyī samādhismiṁ samāpattikusalo ca hoti, samādhismiṁ sātaccakārī ca.",
+      "sujato": "One meditator is skilled in entering immersion but not in practicing persistently for it. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn34.18:1.8",
+      "pali": "Tatra …pe…"
+    },
+    {
+      "id": "sn34.18:1.9",
+      "pali": "pavaro cā”ti."
+    },
+    {
+      "id": "sn34.18:1.10",
+      "pali": "Aṭṭhārasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The segments end at the fourth meditator. Other talks in this collection (such as SN 34.1) go on to call the fourth meditator the best of the four, with a simile about milk, curds, butter and ghee. That ending may be meant here but abbreviated. I did not add it, because it is not in the Pāli supplied. Should a note mention it?",
+      "'Sātaccakārī' means someone who acts persistently or continuously. I took it as keeping up the work of deep focus (samādhi), in line with Sujato's 'practicing persistently for it'. It could also be read as staying in deep focus without a break.",
+      "'Samādhi' is given as 'deep focus', to match the house wording 'focusing deeply'. Sujato has 'immersion'.",
+      "The Pāli given here stops after the fourth meditator. The first talk in this collection (SN 34.1) goes on to say that the one with both skills is the best of the four, and adds a comparison with milk, curds, butter and ghee. Should a human check whether that ending is meant to be understood here too? The draft rightly does not add it, since it is not in the segments supplied."
+    ]
+  }
+}

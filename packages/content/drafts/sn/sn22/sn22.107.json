@@ -1,0 +1,67 @@
+{
+  "uid": "sn22.107",
+  "status": "AI draft, not reviewed",
+  "title": "Who Counts as a Real Holy Man",
+  "subtitle": "The Buddha says what holy men and brahmins have to understand to deserve the name. Told in plain modern English.",
+  "pali_name": "Samaṇasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "freedom",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:12:56.357Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.088,
+    "output_tokens": 2497
+  },
+  "passages": [
+    {
+      "from": "sn22.107:1.1",
+      "to": "sn22.107:1.4",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, there are five things people cling to. Which five?\n\n1. The body\n2. Feelings\n3. Perceptions\n4. Impulses\n5. Awareness\n\n*(These are often called the Five Aggregates.)*",
+      "pali": "Sāvatthinidānaṁ. “Pañcime, bhikkhave, upādānakkhandhā. Katame pañca? Seyyathidaṁ—rūpupādānakkhandho …pe… viññāṇupādānakkhandho.",
+      "sujato": "At Sāvatthī. “Mendicants, there are these five grasping aggregates. What five? That is, the grasping aggregates of form, feeling, perception, choices, and consciousness."
+    },
+    {
+      "from": "sn22.107:1.5",
+      "to": "sn22.107:1.5",
+      "en": "\"Some holy men and brahmins don't truly understand these five: what's enjoyable about them, what's wrong with them, and the way out of them. I don't count them as real holy men or real brahmins. They haven't reached the goal of that life, or come to know it for themselves, here and now.",
+      "pali": "Ye hi keci, bhikkhave, samaṇā vā brāhmaṇā vā imesaṁ pañcannaṁ upādānakkhandhānaṁ assādañca ādīnavañca nissaraṇañca yathābhūtaṁ nappajānanti …pe…",
+      "sujato": "There are ascetics and brahmins who don’t truly understand these five grasping aggregates’ gratification, drawback, and escape …"
+    },
+    {
+      "from": "sn22.107:1.6",
+      "to": "sn22.107:1.6",
+      "en": "\"But some holy men and brahmins do truly understand these five: what's enjoyable about them, what's wrong with them, and the way out of them. I do count them as real holy men and real brahmins. They've reached the goal of that life, and they live in it, knowing it for themselves, here and now.\"",
+      "pali": "pajānanti, sayaṁ abhiññā sacchikatvā upasampajja viharantī”ti.",
+      "sujato": "There are ascetics and brahmins who do truly understand …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn22.107:1.7",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli abbreviates most of 1.5 and 1.6 (…pe…). I filled the gap from the standard full passage used elsewhere in the Saṁyutta Nikāya: those who don't understand are not accepted as true samaṇas and brahmins and have not realized the goal of that life, while those who do understand are accepted and have realized it. Please check that you're happy with the restored wording.",
+      "'Samaṇa' is translated 'holy man', following the published talks. The Pāli title is just 'Samaṇasutta', so the English title describes the content and is not a literal translation.",
+      "'Upādānakkhandha' is translated 'things people cling to'. The compound can also be read as the aggregates that are fuel for clinging or that come from clinging.",
+      "The Pāli abbreviates with …pe… in 1.5 and at the start of 1.6. The draft fills this in from the stock passage found in parallel suttas (na me te … samaṇesu vā samaṇasammatā brāhmaṇesu vā brāhmaṇasammatā, na ca pana te āyasmanto sāmaññatthaṁ vā brahmaññatthaṁ vā diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharanti). Please confirm that this is the intended expansion here.",
+      "In that stock passage, sāmaññatthaṁ vā brahmaññatthaṁ vā names two goals, that of the holy man's life and that of the brahmin's life. The draft merges them as \"the goal of that life\". Is that close enough, or should both be named?"
+    ]
+  }
+}

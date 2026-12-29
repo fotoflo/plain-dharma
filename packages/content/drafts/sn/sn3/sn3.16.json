@@ -1,0 +1,92 @@
+{
+  "uid": "sn3.16",
+  "status": "AI draft, not reviewed",
+  "title": "When the King's Daughter Was Born",
+  "subtitle": "A king is unhappy to hear that his new baby is a girl, and the Buddha answers him in verse. Told in plain modern English.",
+  "pali_name": "Mallikāsutta",
+  "category": "Everyday life",
+  "tags": [
+    "women",
+    "family",
+    "kings",
+    "marriage"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:00:05.624Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1093,
+    "output_tokens": 3157
+  },
+  "passages": [
+    {
+      "from": "sn3.16:1.1",
+      "to": "sn3.16:1.2",
+      "en": "This happened at Sāvatthī. King Pasenadi of Kosala went to see the Buddha, bowed, and sat down respectfully to one side.",
+      "pali": "Sāvatthinidānaṁ. Atha kho rājā pasenadi kosalo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi.",
+      "sujato": "At Sāvatthī. Then King Pasenadi of Kosala went up to the Buddha, bowed, and sat down to one side."
+    },
+    {
+      "from": "sn3.16:1.3",
+      "to": "sn3.16:1.5",
+      "en": "Then a man came up to the king and whispered in his ear, \"Your Majesty, Queen Mallikā has given birth to a daughter.\"\n\nWhen the king heard this, he was unhappy.",
+      "pali": "Atha kho aññataro puriso yena rājā pasenadi kosalo tenupasaṅkami; upasaṅkamitvā rañño pasenadissa kosalassa upakaṇṇake ārocesi: “mallikā, deva, devī dhītaraṁ vijātā”ti. Evaṁ vutte, rājā pasenadi kosalo anattamano ahosi.",
+      "sujato": "Then a man went up to the king and whispered in his ear, “Your Majesty, Queen Mallikā has given birth to a daughter.” When this was said, King Pasenadi was disappointed."
+    },
+    {
+      "from": "sn3.16:2.1",
+      "to": "sn3.16:2.1",
+      "en": "The Buddha saw that he was unhappy, and spoke these verses:",
+      "pali": "Atha kho bhagavā rājānaṁ pasenadiṁ kosalaṁ anattamanataṁ viditvā tāyaṁ velāyaṁ imā gāthāyo abhāsi:",
+      "sujato": "Then, knowing that King Pasenadi was disappointed, on that occasion the Buddha recited these verses:"
+    },
+    {
+      "from": "sn3.16:3.1",
+      "to": "sn3.16:3.4",
+      "en": "> \"A woman too, ruler of the people,  \n> can be better than a man:  \n> wise and good, devoted to her husband,  \n> honoring his mother like a god.",
+      "pali": "“Itthīpi hi ekacciyā, seyyā posa janādhipa; Medhāvinī sīlavatī, sassudevā patibbatā.",
+      "sujato": "“Well, some women are better than men, O ruler of the people. Wise and virtuous, a devoted wife whose mother-in-law is her queen."
+    },
+    {
+      "from": "sn3.16:4.1",
+      "to": "sn3.16:4.4",
+      "en": "> \"The son born to her, lord of the land,  \n> becomes a hero.  \n> The son of a blessed woman like that  \n> may even rule a kingdom.\"",
+      "pali": "Tassā yo jāyati poso, sūro hoti disampati; Tādisā subhagiyā putto, rajjampi anusāsatī”ti.",
+      "sujato": "And when she has a son, he becomes a hero, O lord of the land. The son of such a blessed lady may even rule the realm.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn3.16:3.1",
+        "problem": "The draft starts with plural \"some women\" and then switches to \"her husband\", which doesn't fit together, and it drops the \"pi\" (\"a woman too\"); the Pāli is singular throughout.",
+        "pali": "Itthīpi hi ekacciyā, seyyā ... Medhāvinī sīlavatī, sassudevā patibbatā",
+        "before": "> \"Some women, ruler of the people,  \n> are better than a man:  \n> wise and good, devoted to her husband,  \n> honoring his mother like a god."
+      },
+      {
+        "from": "sn3.16:4.1",
+        "problem": "\"Becomes a hero, lord of the land\" reads as if the son becomes lord of the land, but here the Buddha is most likely addressing the king, as with \"ruler of the people\" in the verse before.",
+        "pali": "Tassā yo jāyati poso, sūro hoti disampati",
+        "before": "> \"The son born to her  \n> becomes a hero, lord of the land.  \n> The son of a blessed woman like that  \n> may even rule a kingdom.\""
+      }
+    ],
+    "open_questions": [
+      "3.2 `posa`: I read it as the comparison, \"better than a man\", as Sujato does. The commentary takes it as a command, \"raise her\", which would give \"Some women are better, ruler of the people, so raise her.\"",
+      "3.4 `sassudevā`: literally \"having her mother-in-law as a god\". I kept \"like a god\", where Sujato has \"her queen\". `Deva` can also be used of royalty.",
+      "4.2 `disampati`: I read it as addressed to the king, parallel to `janādhipa` in 3.2. It could also describe the son, \"a hero, a lord of the land\". The English line could be heard either way, so an editor may want \"becomes a hero, O lord of the land\".",
+      "4.3 `subhagiyā`: I read it as \"blessed\" or \"fortunate\" woman. Another reading takes it as \"good wife\" (`subhariyā`).",
+      "3.2 \"posa\": it is read here as \"than a man\" (as if posā), which fits \"seyyā\". It could also be an imperative, \"raise her, ruler of the people\". Which reading should the site follow?",
+      "4.2 \"disampati\": it is taken here as addressing the king, parallel to \"janādhipa\". The form could also be nominative, making the son \"a hero, a lord of the land\". Please confirm.",
+      "4.3 \"subhagiyā\" (\"blessed, fortunate woman\"): some editions may read a form meaning \"good wife\" instead. Please check the variants."
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "uid": "thag4.6",
+  "status": "AI draft, not reviewed",
+  "title": "Senaka Is Set Free",
+  "subtitle": "A monk named Senaka remembers the spring festival where he saw the Buddha teaching. Told in plain modern English.",
+  "pali_name": "Senakattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:16:57.826Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0946,
+    "output_tokens": 2521
+  },
+  "passages": [
+    {
+      "from": "thag4.6:1.1",
+      "to": "thag4.6:1.4",
+      "en": "> How good it was for me  \n> that I came to Gayā, to the spring festival,  \n> and saw the Buddha, fully awakened,  \n> giving the highest teaching.",
+      "pali": "“Svāgataṁ vata me āsi, gayāyaṁ gayaphagguyā; Yaṁ addasāsiṁ sambuddhaṁ, desentaṁ dhammamuttamaṁ.",
+      "sujato": "It was so welcome for me during the Gayā spring festival to see the Awakened One teaching the supreme Dhamma."
+    },
+    {
+      "from": "thag4.6:2.1",
+      "to": "thag4.6:2.4",
+      "en": "> He shone with a great light. He taught a community,  \n> a guide who had reached the very top.  \n> In all the world, with all its gods,  \n> he was the victor, and no one could see as he saw.",
+      "pali": "Mahappabhaṁ gaṇācariyaṁ, aggapattaṁ vināyakaṁ; Sadevakassa lokassa, jinaṁ atuladassanaṁ.",
+      "sujato": "He was glorious, the tutor of a community, a leader who had realized the highest. In all the world with its gods, he was the victor of unequaled vision."
+    },
+    {
+      "from": "thag4.6:3.1",
+      "to": "thag4.6:3.4",
+      "en": "> A great bull elephant, a mighty hero,  \n> blazing bright, with nothing impure in him.  \n> Everything that stains the mind had ended in him,  \n> this teacher with nothing to fear from anywhere.",
+      "pali": "Mahānāgaṁ mahāvīraṁ, mahājutimanāsavaṁ; Sabbāsavaparikkhīṇaṁ, satthāramakutobhayaṁ.",
+      "sujato": "A great giant, a great hero, a great light free of defilement. With the utter ending of all defilements, the Teacher fears nothing from any quarter."
+    },
+    {
+      "from": "thag4.6:4.1",
+      "to": "thag4.6:4.4",
+      "en": "> For so long I had been stained,  \n> tied up in the ropes of my views.  \n> Then the Buddha set me free, me, Senaka,  \n> from every knot.",
+      "pali": "Cirasaṅkiliṭṭhaṁ vata maṁ, diṭṭhisandānabandhitaṁ; Vimocayi so bhagavā, sabbaganthehi senakan”ti.",
+      "sujato": "For a long time, sadly, I was corrupted, fettered by the bond of wrong view. That Blessed One, Senaka, released me from all ties."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag4.6:4.5",
+      "pali": "… Senako thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag4.6:3.1",
+        "problem": "The first line nearly repeats Sujato's \"A great giant, a great hero\", and \"giant\" reads as a literal giant and loses the image in nāga, a great elephant, used in praise of a powerful person.",
+        "pali": "Mahānāgaṁ mahāvīraṁ",
+        "before": "> A mighty giant, a great hero,  \n> blazing bright, with nothing impure in him.  \n> Everything that stains the mind had ended in him,  \n> this teacher with nothing to fear from anywhere."
+      }
+    ],
+    "open_questions": [
+      "1.2 gayāyaṁ gayaphagguyā: taken as the festival held at Gayā in the spring month of Phagguna. The Pāli doesn't use a separate word for 'festival'; that comes from the traditional explanation, and Sujato reads it the same way.",
+      "2.4 atuladassanaṁ: could mean 'of unequaled vision' (how he sees) or 'unequaled to look at' (how he appears). I followed the first, as Sujato does.",
+      "3.1 mahānāgaṁ: nāga can mean a great elephant, a serpent spirit, or a mighty being. 'Mighty giant' keeps the sense of power but loses the animal image.",
+      "3.2-3.3 anāsava / āsava: there is no exact plain word. I used 'nothing impure in him' and 'everything that stains the mind'. The Pāli of 4.1 (saṅkiliṭṭha, 'stained') is a different word, so the echo of 'stain' in English is not in the original.",
+      "4.2 diṭṭhi: the Pāli says only 'views'. Sujato has 'wrong view', which is implied. I kept 'my views'.",
+      "3.1 mahānāgaṁ: nāga can mean a bull elephant, a serpent being, or a mighty person in general. The correction uses the elephant; should the image stay, or be a plainer phrase such as \"a mighty being\"?",
+      "2.4 atuladassanaṁ: the draft takes this as the Buddha's unequaled vision, as Sujato does. It could also mean that the sight of him was unequaled, which would fit Senaka's joy at seeing him. Which is better?",
+      "2.3 sadevakassa lokassa: the draft joins \"the world with its gods\" to \"victor\" in the next line. It could also go with \"guide\" in the line before (the guide of the world with its gods). Is the draft's choice right?"
+    ]
+  }
+}

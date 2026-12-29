@@ -1,0 +1,61 @@
+{
+  "uid": "an1.378-393",
+  "status": "AI draft, not reviewed",
+  "title": "Sixteen Things Worth Having",
+  "subtitle": "A short list of things that are good for a monk to have, from living in the forest to good health. Told in plain modern English.",
+  "pali_name": "28. Pasādakaradhammavagga",
+  "category": "Monks and nuns",
+  "tags": [
+    "simple living",
+    "community"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:55:27.080Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0894,
+    "output_tokens": 2462
+  },
+  "passages": [
+    {
+      "from": "an1.378:1.1",
+      "to": "an1.393:1.1",
+      "en": "The Buddha said to the monks:\n\n\"Monks, each of these is certainly a good thing to have:\n\n1. Living in the forest\n2. Eating only the food you're given when you go out to collect it\n3. Wearing robes made from rags\n4. Owning just three robes\n5. Giving talks on the teaching\n6. Knowing the monks' rules by heart\n7. Having learned a lot\n8. Having the standing of a senior monk\n9. Carrying yourself well\n10. Having good followers\n11. Having many followers\n12. Coming from a good family\n13. Being good-looking\n14. Speaking well\n15. Wanting little\n16. Being healthy\"",
+      "pali": "“Addhamidaṁ, bhikkhave, lābhānaṁ yadidaṁ āraññikattaṁ …pe… piṇḍapātikattaṁ … paṁsukūlikattaṁ … tecīvarikattaṁ … dhammakathikattaṁ … vinayadharattaṁ … bāhusaccaṁ … thāvareyyaṁ … ākappasampadā … parivārasampadā … mahāparivāratā … kolaputti … vaṇṇapokkharatā … kalyāṇavākkaraṇatā … appicchatā … appābādhatā”ti.",
+      "sujato": "“Mendicants, this is definitely something worth having, that is, living in the wilderness … eating only almsfood … wearing rag robes … having just three robes … teaching Dhamma … memorizing the monastic law … being very learned … being respected … being well-mannered … having a following … having a large following … coming from a good family … being handsome … being one who enunciates well … having few wishes … being healthy.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an1.393:1.2",
+      "pali": "(Soḷasa pasādakaradhammā niṭṭhitā.)"
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an1.378:1.1",
+        "problem": "Item 5, \"Being a teacher of the teaching\", is clumsy English and repeats itself; the Pāli means someone who gives talks on the teaching.",
+        "pali": "dhammakathikattaṁ",
+        "before": "The Buddha said to the monks:\n\n\"Monks, each of these is certainly a good thing to have:\n\n1. Living in the forest\n2. Eating only the food you're given when you go out to collect it\n3. Wearing robes made from rags\n4. Owning just three robes\n5. Being a teacher of the teaching\n6. Knowing the monks' rules by heart\n7. Having learned a lot\n8. Having the standing of a senior monk\n9. Carrying yourself well\n10. Having good followers\n11. Having many followers\n12. Coming from a good family\n13. Being good-looking\n14. Speaking well\n15. Wanting little\n16. Being healthy\""
+      }
+    ],
+    "open_questions": [
+      "an1.378: \"addhamidaṁ lābhānaṁ\" is an unusual phrase. I read \"addhaṁ\" as \"certainly\", so each item is \"certainly one of the gains\", which agrees with Sujato. The word can also mean \"half\", but that fits poorly here.",
+      "an1.378-393: The Pāli says the opening sentence once, abbreviates it with …pe…, and then gives only the name of each item. I put them in one numbered list under a single opening line. The numbers, and the count of sixteen in the title, are not in the Pāli.",
+      "an1.385: \"thāvareyyaṁ\" is related to words for being firm or long established, and to being an elder. I chose \"the standing of a senior monk\". Sujato has \"being respected\".",
+      "an1.387: \"parivārasampadā\" is literally \"excellence of following\". I took it as the quality of the followers, to keep it distinct from the next item, \"mahāparivāratā\", which is about their number. Sujato has \"having a following\".",
+      "an1.391: \"kalyāṇavākkaraṇatā\" can point to clear pronunciation, a pleasant voice, or good speaking in general. I used \"speaking well\" to cover these. Sujato has \"enunciates well\".",
+      "thāvareyyaṁ (an1.385): the draft takes it as the standing of a senior monk, while Sujato has \"being respected\". Seniority fits the word's link with thera/thāvara, but a Pāli reader should confirm.",
+      "parivārasampadā (an1.387): is this having good followers (quality), as in the draft, or simply having a following, as in Sujato? The next item, mahāparivāratā, covers number, which favours quality here."
+    ]
+  }
+}

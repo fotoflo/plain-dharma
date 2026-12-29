@@ -1,0 +1,85 @@
+{
+  "uid": "sn34.53-54",
+  "status": "AI draft, not reviewed",
+  "title": "Careful and Persistent Meditators",
+  "subtitle": "Two short talks, each comparing four kinds of meditators and saying which one is best. Told in plain modern English.",
+  "pali_name": "Sakkaccamūlakasātaccakārīsuttadukādi",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "focus",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:46:31.784Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1165,
+    "output_tokens": 3716
+  },
+  "passages": [
+    {
+      "from": "sn34.53:1.1",
+      "to": "sn34.53:1.1",
+      "heading": "Careful and Persistent",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"There are four kinds of meditators. Which four?",
+      "pali": "Sāvatthinidānaṁ …",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn34.53:1.2",
+      "to": "sn34.53:1.5",
+      "en": "1. \"One works carefully at focusing deeply, but doesn't keep at it.\n2. \"One keeps at it, but doesn't work at it carefully.\n3. \"One doesn't work at it carefully, and doesn't keep at it either.\n4. \"One works at it carefully, and also keeps at it.",
+      "pali": "“samādhismiṁ sakkaccakārī hoti, na samādhismiṁ sātaccakārī … samādhismiṁ sātaccakārī hoti, na samādhismiṁ sakkaccakārī … neva samādhismiṁ sakkaccakārī hoti, na ca samādhismiṁ sātaccakārī … samādhismiṁ sakkaccakārī ca hoti, samādhismiṁ sātaccakārī ca.",
+      "sujato": "“One meditator is skilled in practicing carefully for immersion but not in practicing persistently for it. …”"
+    },
+    {
+      "from": "sn34.53:1.6",
+      "to": "sn34.53:1.8",
+      "en": "\"Of these four, the meditator who works carefully at focusing deeply, and also keeps at it, is the first, the best, the leading one, the highest, and the finest.\n\n\"A cow gives milk. Milk is made into curds, curds into butter, butter into ghee, and ghee into the cream of the ghee, which people call the best of them all. In the same way, the meditator who does both is the first, the best, the leading one, the highest, and the finest of the four.\"",
+      "pali": "Tatra, bhikkhave, yvāyaṁ …pe… uttamo ca pavaro cā”ti. Tepaññāsamaṁ.",
+      "sujato": ""
+    },
+    {
+      "from": "sn34.54:1.1",
+      "to": "sn34.54:1.1",
+      "heading": "Careful and Doing What Helps",
+      "en": "\"There are four kinds of meditators. Which four?\n\n1. \"One works carefully at focusing deeply, but doesn't do what helps it.\n2. \"One does what helps it, but doesn't work at it carefully.\n3. \"One doesn't work at it carefully, and doesn't do what helps it either.\n4. \"One works at it carefully, and also does what helps it.\n\n\"Of these four, the one who does both is the first, the best, the leading one, the highest, and the finest, just as the cream of the ghee is the best of all that comes from a cow's milk.\"",
+      "pali": "“Samādhismiṁ sakkaccakārī hoti, na samādhismiṁ sappāyakārī …pe….",
+      "sujato": "“One meditator is skilled in practicing carefully for immersion but not in doing what’s conducive to it. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn34.54:1.2",
+      "pali": "Catupaññāsamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn34.53:1.6",
+        "problem": "The cow-to-ghee sentence follows Sujato's standard wording almost word for word, and \"from milk comes curds\" is ungrammatical; the meaning is right, so only the wording changes.",
+        "pali": "Tatra, bhikkhave, yvāyaṁ …pe… (standing for the simile given in full at the start of this collection: gavā khīraṁ, khīramhā dadhi, dadhimhā navanītaṁ, navanītamhā sappi, sappimhā sappimaṇḍo)",
+        "before": "\"Of these four, the meditator who works carefully at focusing deeply, and also keeps at it, is the first, the best, the leading one, the highest, and the finest.\n\n\"From a cow comes milk, from milk comes curds, from curds comes butter, from butter comes ghee, and from ghee comes the cream of the ghee. That is said to be the best of them all. In the same way, the meditator who does both is the first, the best, the leading one, the highest, and the finest of the four.\""
+      }
+    ],
+    "open_questions": [
+      "Both talks are heavily abbreviated in the Pāli. The opening (\"There are four kinds of meditators\"), the full ranking, and the simile of milk, curds, butter, ghee and cream of ghee are filled in from memory of the standard pattern of this collection (as in SN 34.1), which was not among the supplied segments. Please check them against that text.",
+      "The word mokkho, in the abbreviated list of praise, usually suggests 'release', but here it is read as 'foremost' (like pāmokkha) and translated 'the leading one'.",
+      "Samādhi is translated 'focusing deeply', following the house wording for the last step of the eightfold path. Sujato has 'immersion'.",
+      "Sappāyakārī is read as 'doing what helps' focusing deeply. The Pāli here doesn't say what those helpful things are.",
+      "Segment sn34.53:1.8 (Tepaññāsamaṁ, 'the fifty-third') is only a counting line, so it is covered in the range but not translated in the text.",
+      "The opening (\"There are four kinds of meditators\"), the five words of praise and the cow simile are abbreviated in the Pāli here and filled in from the first talk of this collection (SN 34.1). Is it right to give them in full in SN 34.53 and shorten them in SN 34.54?",
+      "In the full formula, the third word of praise appears as \"mokkho\" in some editions and \"pāmokkho\" in others. The draft's \"the leading one\" follows the sense of \"pāmokkho\". Is that the preferred reading?"
+    ]
+  }
+}

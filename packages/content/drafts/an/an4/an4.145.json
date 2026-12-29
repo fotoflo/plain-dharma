@@ -1,0 +1,55 @@
+{
+  "uid": "an4.145",
+  "status": "AI draft, not reviewed",
+  "title": "Four Lamps",
+  "subtitle": "The Buddha names four lamps and says which one is best. Told in plain modern English.",
+  "pali_name": "Pajjotasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:16:14.561Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.05,
+    "output_tokens": 831
+  },
+  "passages": [
+    {
+      "from": "an4.145:1.1",
+      "to": "an4.145:1.3",
+      "en": "\"Monks, there are four lamps. Which four?\n\n1. The lamp of the moon\n2. The lamp of the sun\n3. The lamp of fire\n4. The lamp of wisdom",
+      "pali": "“Cattārome, bhikkhave, pajjotā. Katame cattāro? Candapajjoto, sūriyapajjoto, aggipajjoto, paññāpajjoto—",
+      "sujato": "“Mendicants, there are these four lamps. What four? The lamps of the moon, sun, fire, and wisdom."
+    },
+    {
+      "from": "an4.145:1.4",
+      "to": "an4.145:1.5",
+      "en": "\"Those are the four lamps. And of these four, the best is the lamp of wisdom.\"",
+      "pali": "Ime kho, bhikkhave, cattāro pajjotā. Etadaggaṁ, bhikkhave, imesaṁ catunnaṁ pajjotānaṁ yadidaṁ paññāpajjoto”ti.",
+      "sujato": "These are the four lamps. The best of these four lamps is the lamp of wisdom.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.145:1.6",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Pajjota can mean a lamp or, more broadly, a light or radiance. \"Lamp\" is used here because this chapter has a run of near-identical talks using different words for light (ābhā, pabhā, āloka, obhāsa, pajjota), and \"lamp\" keeps this one distinct. The English should stay consistent across that set.",
+      "The Pāli given here doesn't name the speaker in the text itself. The subtitle names the Buddha, based on the address to the monks and the usual setting of these talks; no \"The Buddha said\" line was added to the translation."
+    ]
+  }
+}

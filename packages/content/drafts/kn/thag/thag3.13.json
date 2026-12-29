@@ -1,0 +1,70 @@
+{
+  "uid": "thag3.13",
+  "status": "AI draft, not reviewed",
+  "title": "Abhibhūta Calls His Family Together",
+  "subtitle": "A senior monk's short poem to his relatives about birth, death, and the end of suffering. Told in plain modern English.",
+  "pali_name": "Abhibhūtattheragāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "rebirth",
+    "effort",
+    "suffering",
+    "death",
+    "family"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:16:23.114Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0669,
+    "output_tokens": 1371
+  },
+  "passages": [
+    {
+      "from": "thag3.13:1.1",
+      "to": "thag3.13:1.4",
+      "en": "> \"Listen, all my relatives,  \n> everyone who has gathered here.  \n> I'm going to give you the teaching:  \n> being born again and again is suffering.",
+      "pali": "“Suṇātha ñātayo sabbe, yāvantettha samāgatā; Dhammaṁ vo desayissāmi, dukkhā jāti punappunaṁ.",
+      "sujato": "Listen up, all my relatives, those who have gathered here: I’ll teach you Dhamma! Painful is birth again and again."
+    },
+    {
+      "from": "thag3.13:2.1",
+      "to": "thag3.13:2.4",
+      "en": "> \"Get started! Go forward!  \n> Give yourselves to what the Buddha taught.  \n> Scatter the army of Death,  \n> as an elephant scatters a hut made of reeds.",
+      "pali": "Ārambhatha nikkamatha, Yuñjatha buddhasāsane; Dhunātha maccuno senaṁ, Naḷāgāraṁva kuñjaro.",
+      "sujato": "Rouse yourselves, try harder! Devote yourselves to the instructions of the Buddha! Crush the army of death, as an elephant a hut of reeds."
+    },
+    {
+      "from": "thag3.13:3.1",
+      "to": "thag3.13:3.4",
+      "en": "> \"Whoever lives with care  \n> in this teaching and training  \n> will leave behind the round of birth after birth  \n> and put an end to suffering.\"",
+      "pali": "Yo imasmiṁ dhammavinaye, appamatto vihassati; Pahāya jātisaṁsāraṁ, dukkhassantaṁ karissatī”ti.",
+      "sujato": "Whoever shall meditate diligently in this teaching and training, giving up transmigration, will make an end to suffering."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag3.13:3.5",
+      "pali": "… Abhibhūto thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.4: dukkhā is an adjective describing jāti, so 'being born again and again is painful' is also possible. I used the house word 'suffering', which also links it to dukkhassa in 3.4.",
+      "2.1: nikkamatha can mean 'make an effort' or, more literally, 'go forth', which could hint at leaving home. I chose 'Go forward', in the sense of making an effort, because it is paired with ārambhatha.",
+      "2.3: dhunātha literally means 'shake off' or 'shake'. I used 'scatter' to fit both the army and the reed hut; Sujato has 'crush'.",
+      "3.2: appamatto vihassati is literally 'will live carefully, without negligence'. Sujato reads vihassati as 'meditate'; I kept the broader 'lives'.",
+      "The Pāli verses do not name the speaker. Abhibhūta's name comes only from the title line, and 'senior monk' from the collection's title.",
+      "The title says Abhibhūta 'calls his family together', but the Pāli only says the relatives have gathered (yāvantettha samāgatā), not that he summoned them. Should it be something like 'Abhibhūta Speaks to His Family'?"
+    ]
+  }
+}

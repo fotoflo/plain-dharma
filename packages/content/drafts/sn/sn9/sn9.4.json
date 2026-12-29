@@ -1,0 +1,84 @@
+{
+  "uid": "sn9.4",
+  "status": "AI draft, not reviewed",
+  "title": "The Empty Seats",
+  "subtitle": "A forest god cries when the monks move on, and another god says where they went. Told in plain modern English.",
+  "pali_name": "Sambahulasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "simple living",
+    "community",
+    "grief",
+    "gods"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:21:13.254Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0943,
+    "output_tokens": 2489
+  },
+  "passages": [
+    {
+      "from": "sn9.4:1.1",
+      "to": "sn9.4:1.3",
+      "en": "Once, a number of monks were staying in a forest in the land of Kosala. When they had finished the three months of the rainy season retreat, they set out wandering.\n\nThe god who lived in that forest couldn't see the monks anymore. Crying, the god spoke this verse:",
+      "pali": "Ekaṁ samayaṁ sambahulā bhikkhū kosalesu viharanti aññatarasmiṁ vanasaṇḍe. Atha kho te bhikkhū vassaṁvuṭṭhā temāsaccayena cārikaṁ pakkamiṁsu. Atha kho yā tasmiṁ vanasaṇḍe adhivatthā devatā te bhikkhū apassantī paridevamānā tāyaṁ velāyaṁ imaṁ gāthaṁ abhāsi:",
+      "sujato": "At one time several mendicants were staying in the land of the Kosalans in a certain forest grove. Then after completing the three months of the rainy season residence, those mendicants set out wandering. Not seeing those mendicants, the deity haunting that forest cried. And on that occasion they spoke this verse:"
+    },
+    {
+      "from": "sn9.4:2.1",
+      "to": "sn9.4:2.4",
+      "en": "> \"Something like unhappiness comes to me today,  \n> when I see so many empty seats.  \n> They were wonderful speakers, and they had learned so much.  \n> Where have they gone, these followers of Gotama?\"",
+      "pali": "“Arati viya mejja khāyati, Bahuke disvāna vivitte āsane; Te cittakathā bahussutā, Kome gotamasāvakā gatā”ti.",
+      "sujato": "“Dissatisfaction, <j>it seems to me today, seeing so many vacated seats. They were so learned, such brilliant speakers! Where have these disciples of Gotama gone?”"
+    },
+    {
+      "from": "sn9.4:3.1",
+      "to": "sn9.4:3.1",
+      "en": "Another god answered with this verse:",
+      "pali": "Evaṁ vutte, aññatarā devatā taṁ devataṁ gāthāya paccabhāsi:",
+      "sujato": "When they had spoken, another deity replied with this verse:"
+    },
+    {
+      "from": "sn9.4:4.1",
+      "to": "sn9.4:4.4",
+      "en": "> \"Gone to Magadha, gone to Kosala,  \n> and some to the land of the Vajjis.  \n> Like deer that roam with nothing holding them,  \n> the monks live without a home.\"",
+      "pali": "“Māgadhaṁ gatā kosalaṁ gatā, Ekacciyā pana vajjibhūmiyā; Magā viya asaṅgacārino, Aniketā viharanti bhikkhavo”ti.",
+      "sujato": "“They’ve gone to Magadha, they’ve gone to Kosala, and some are in the Vajjian lands. Like deer that wander free of ties, the mendicants live with no abode.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn9.4:2.1",
+        "problem": "\"It looks to me like discontent\" is stiff and leaves the reader unsure what \"it\" is or who is unhappy, and \"spoke so brilliantly\" echoes Sujato's \"such brilliant speakers\".",
+        "pali": "Arati viya mejja khāyati; cittakathā bahussutā",
+        "before": "> \"Today it looks to me like discontent,  \n> when I see so many empty seats.  \n> They spoke so brilliantly, they had learned so much.  \n> Where have they gone, these followers of Gotama?\""
+      },
+      {
+        "from": "sn9.4:4.1",
+        "problem": "The first line is word for word Sujato's and the second nearly so, and \"with nothing to tie them\" is awkward English.",
+        "pali": "Māgadhaṁ gatā kosalaṁ gatā, ekacciyā pana vajjibhūmiyā; magā viya asaṅgacārino",
+        "before": "> \"They've gone to Magadha, they've gone to Kosala,  \n> and some are in the land of the Vajjis.  \n> Like deer that roam with nothing to tie them,  \n> the monks live without a home.\""
+      }
+    ],
+    "open_questions": [
+      "2.1 \"Arati viya mejja khāyati\": the line does not say whose discontent (arati) this is. It could be the god's own sadness at the empty seats, or the monks' discontent with the place, which the god supposes made them leave. The translation leaves it open, as the Pāli does.",
+      "4.3 \"Magā viya\": some editions and translators may read this as \"makkaṭā viya\" (like monkeys) or take maga as wild animals in general. The given text has magā, translated here as \"deer\".",
+      "4.1 \"Kosalaṁ gatā\": the monks were already staying in Kosala, so this presumably means other parts of Kosala. The translation keeps the plain wording and does not explain it.",
+      "1.3 \"devatā\" is grammatically feminine but does not settle the god's sex. The translation says \"god\" and avoids he or she.",
+      "2.1 \"Arati viya mejja khāyati\": is the arati the god's own unhappiness at seeing the empty seats (the reading chosen here), or does the god mean that the monks seem to have left because they were discontented?",
+      "4.1 says some monks have gone to Kosala, though 1.1 already places the forest in Kosala. It presumably means other parts of Kosala. Should this be left as it is, without a note?"
+    ]
+  }
+}

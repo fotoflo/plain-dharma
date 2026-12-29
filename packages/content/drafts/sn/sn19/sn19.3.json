@@ -1,0 +1,74 @@
+{
+  "uid": "sn19.3",
+  "status": "AI draft, not reviewed",
+  "title": "The Flying Piece of Flesh",
+  "subtitle": "Moggallāna sees a strange being in the air, and the Buddha says who it used to be. Told in plain modern English.",
+  "pali_name": "Piṇḍasutta",
+  "category": "Life and death",
+  "tags": [
+    "karma",
+    "rebirth",
+    "heaven and hell",
+    "violence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:47:57.575Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1233,
+    "output_tokens": 4332
+  },
+  "passages": [
+    {
+      "from": "sn19.3:1.1",
+      "to": "sn19.3:1.3",
+      "en": "Moggallāna said to Lakkhaṇa, another monk, in front of the Buddha:\n\n\"My friend, when I was coming down from Vulture's Peak, I saw a piece of flesh moving through the air. Vultures, crows, and hawks kept flying after it, tearing at it and ripping it apart, while it cried out in pain.\n\n\"I thought, 'How strange! How amazing! To think there could be a being like that, a spirit like that, a life like that!'\"\n\nThen the Buddha said to the monks:\n\n\"There are students of mine who can really see and know, since one of them can see something like this for himself. I saw that being before, too, but I didn't talk about it. If I had, others wouldn't have believed me, and that would have brought them harm and suffering for a long time.",
+      "pali": "“Idhāhaṁ, āvuso, gijjhakūṭā pabbatā orohanto addasaṁ maṁsapiṇḍaṁ vehāsaṁ gacchantaṁ. Tamenaṁ gijjhāpi kākāpi kulalāpi anupatitvā anupatitvā vitacchenti virājenti. Sā sudaṁ aṭṭassaraṁ karoti …pe…",
+      "sujato": "“Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a piece of flesh flying through the air. Vultures, crows, and hawks kept chasing it, pecking and clawing as it screeched in pain. …” …"
+    },
+    {
+      "from": "sn19.3:1.4",
+      "to": "sn19.3:1.4",
+      "en": "\"Monks, that being used to be a bird hunter, right here in Rājagaha. Because of what he did, he burned in hell for many years, for many hundreds of thousands of years. Now, with what's left of the result of those same actions, he is living this kind of life.\"",
+      "pali": "eso, bhikkhave, satto imasmiṁyeva rājagahe sākuṇiko ahosi …pe….",
+      "sujato": "“That being used to be a bird hunter right here in Rājagaha. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn19.3:1.5",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn19.3:1.1",
+        "problem": "\"Just now, my friend, as I was coming down\" follows Sujato's wording and gives a time the Pāli does not (idha is only \"here\", and in the full story in SN 19.1 the walk for food comes in between), and the Buddha's opening words belong here, under the …pe… that closes 1.3.",
+        "pali": "Idhāhaṁ, āvuso, gijjhakūṭā pabbatā orohanto addasaṁ; Sā sudaṁ aṭṭassaraṁ karoti …pe…",
+        "before": "Moggallāna said to Lakkhaṇa, another monk, in front of the Buddha:\n\n\"Just now, my friend, as I was coming down from Vulture's Peak, I saw a piece of flesh moving through the air. Vultures, crows, and hawks kept flying after it, tearing at it and ripping it apart, while it cried out in pain.\n\n\"I thought, 'How strange! How amazing! To think there could be a being like that, a spirit like that, a life like that!'\""
+      },
+      {
+        "from": "sn19.3:1.4",
+        "problem": "The Buddha's opening words were placed here, but the Pāli of this segment starts at \"eso, bhikkhave, satto\"; they now sit in the passage before, under its …pe….",
+        "pali": "eso, bhikkhave, satto imasmiṁyeva rājagahe sākuṇiko ahosi …pe…",
+        "before": "Then the Buddha said to the monks:\n\n\"There are students of mine who can really see and know, since one of them can see something like this for himself. I saw that being before, too, but I didn't talk about it. If I had, others wouldn't have believed me, and that would have brought them harm and suffering for a long time.\n\n\"Monks, that being used to be a bird hunter, right here in Rājagaha. Because of what he did, he burned in hell for many years, for many hundreds of thousands of years. Now, with what's left of the result of those same actions, he is living this kind of life.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is heavily abbreviated (…pe…). The speakers' names, Moggallāna's amazement, the Buddha's opening remarks, and the hell passage are filled in from the full pattern in SN 19.1, which was not included in the source given. They should be checked against that text.",
+      "The opening scene of SN 19.1 (Moggallāna smiles on the way down, and Lakkhaṇa asks him why once they are with the Buddha) is not marked by an abbreviation here, so it is reduced to a short line saying who is speaking. Should it be told in full so this talk stands alone?",
+      "The verbs vitacchenti and virājenti vary between editions, and their exact sense is uncertain. They are taken here as tearing at the flesh and ripping it apart; Sujato has pecking and clawing.",
+      "The abbreviated parts (…pe…) are filled in from SN 19.1, including the speakers, Moggallāna's reaction, the Buddha's opening words, and the time in hell. Please check them against the full Pāli there.",
+      "In SN 19.1 the time in hell is described with paccitvā, literally \"cooked\" or \"boiled\", also taken more loosely as \"tormented\". Is \"burned\" the best plain word?"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "uid": "thag2.16",
+  "status": "AI draft, not reviewed",
+  "title": "The Woman and the Broken Skull",
+  "subtitle": "A short poem by the monk Mahākāḷa, about a woman taking a dead body apart and what it taught him. Told in plain modern English.",
+  "pali_name": "Mahākāḷattheragāthā",
+  "category": "Life and death",
+  "tags": [
+    "death",
+    "body",
+    "rebirth",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:14:09.358Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0884,
+    "output_tokens": 2515
+  },
+  "passages": [
+    {
+      "from": "thag2.16:1.1",
+      "to": "thag2.16:1.5",
+      "en": "> A big black woman, who looks like a crow,  \n> has broken off a thigh, and then the other thigh,  \n> has broken off an arm, and then the other arm,  \n> has broken open the head, like a bowl of curds,  \n> and sits there, with the pieces laid out together.",
+      "pali": "“Kāḷī itthī brahatī dhaṅkarūpā, Satthiñca bhetvā aparañca satthiṁ; Bāhañca bhetvā aparañca bāhaṁ, Sīsañca bhetvā dadhithālakaṁva; Esā nisinnā abhisandahitvā.",
+      "sujato": "There’s a big black woman who looks like a crow. She broke off thigh-bones, first one then another; she broke off arm-bones, first one then another; she broke off a skull like a curd-bowl, and then arranged them and sat nearby."
+    },
+    {
+      "from": "thag2.16:2.1",
+      "to": "thag2.16:2.4",
+      "en": "> The fool who doesn't understand, and makes things to cling to,  \n> comes to suffering again and again.  \n> So if you understand, don't make things to cling to.  \n> May I never again lie with my skull broken!",
+      "pali": "Yo ve avidvā upadhiṁ karoti, Punappunaṁ dukkhamupeti mando; Tasmā pajānaṁ upadhiṁ na kayirā, Māhaṁ puna bhinnasiro sayissan”ti.",
+      "sujato": "When an ignorant person builds up attachments, that dullard returns to suffering again and again. So let one who understands <j>not build up attachments: may I never again lie with a broken skull!"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.16:2.5",
+      "pali": "… Mahākāḷo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.16:2.1",
+        "problem": "\"Builds up attachments\" and \"don't build up attachments\" repeat Sujato's phrasing in abstract wording, and \"like that\" in the last line is not in the Pāli.",
+        "pali": "upadhiṁ karoti; upadhiṁ na kayirā; Māhaṁ puna bhinnasiro sayissaṁ",
+        "before": "> The fool who doesn't understand, and builds up attachments,  \n> comes back to suffering again and again.  \n> So if you understand, don't build up attachments.  \n> May I never lie like that again, with my skull broken!"
+      }
+    ],
+    "open_questions": [
+      "Kāḷī (1.1) can be the woman's name or simply mean 'black'. The commentary allows both. I followed 'black', as Sujato does; the alternative is 'Kāḷī, a big woman who looks like a crow'.",
+      "The verse never says outright that the bones come from a corpse or that the scene is a charnel ground. That setting comes from the commentary, where the woman tends the cremation ground and sets out the body parts for the monk to meditate on. I left it out of the verse, but the subtitle mentions a dead body. A short italic note could be added if readers need the setting.",
+      "dadhithālakaṁva (1.4), 'like a bowl of curds': the comparison may be to the shape of the skull or to its contents showing like curds. The wording leaves both open.",
+      "abhisandahitvā (1.5) could mean she laid the pieces out together or fitted them back together. I chose 'laid out together'.",
+      "upadhi (2.1, 2.3) is translated as 'attachments'. It can also mean the things a person acquires and holds on to, or the basis for being born again.",
+      "1.1 Kāḷī: is this the woman's name (Kāḷī, a cremation-ground worker, as the commentary tradition is usually read) or a description, \"black\"? The draft takes it as a description, as Sujato does.",
+      "1.5 abhisandahitvā: does she lay the broken pieces out together, or put them back together as a body? The draft's \"laid out together\" follows the first reading.",
+      "2.1 and 2.3 upadhi: it can mean clinging itself or the things clung to that form the basis for rebirth. \"Things to cling to\" is a plain compromise; please confirm it."
+    ]
+  }
+}

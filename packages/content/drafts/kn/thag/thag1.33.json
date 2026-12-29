@@ -1,0 +1,62 @@
+{
+  "uid": "thag1.33",
+  "status": "AI draft, not reviewed",
+  "title": "Like an Only Child",
+  "subtitle": "A four-line poem by a senior monk named Sopāka, on being good to every living being. Told in plain modern English.",
+  "pali_name": "Sopākattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "kindness",
+    "compassion",
+    "family"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:09:46.691Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0679,
+    "output_tokens": 1836
+  },
+  "passages": [
+    {
+      "from": "thag1.33:1.1",
+      "to": "thag1.33:1.4",
+      "en": "> \"Think how good you would be  \n> to an only child you love.  \n> Be good like that to all living beings,  \n> everywhere.\"",
+      "pali": "“Yathāpi ekaputtasmiṁ, piyasmiṁ kusalī siyā; Evaṁ sabbesu pāṇesu, sabbattha kusalo siyā”ti.",
+      "sujato": "Just as a mother would be good to her beloved only child; so, to creatures all and everywhere, let one be good."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.33:1.5",
+      "pali": "… Sopāko thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.33:1.1",
+        "problem": "The draft names \"a mother\", but the Pāli has no word for mother; it follows Sujato's reading of kusalī, which can simply mean \"someone who is good\".",
+        "pali": "Yathāpi ekaputtasmiṁ, piyasmiṁ kusalī siyā",
+        "before": "> \"Think how good a mother would be  \n> to the one child she has and loves.  \n> Be good like that to all living beings,  \n> everywhere.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli has no word for 'mother'. She is implied by the feminine form kusalī ('good', of a woman) alongside ekaputta ('only child' or 'only son'). Sujato reads it the same way.",
+      "Ekaputta can mean 'only son' or 'only child'. I chose 'child', since the point of the comparison is that there is only one.",
+      "Kusala can mean 'good' or 'skilled'. With the locative (toward a child, toward living beings), 'good to' fits best.",
+      "Sabbattha ('everywhere') could mean 'in every place' or 'in every way, in all circumstances'. I took it as place.",
+      "The last line is a third-person optative ('one should be good'). I used 'be good', as the style guide asks for direct address in general rules.",
+      "Is kusalī in 1.2 feminine (\"a good woman\", so a mother, as Sujato takes it) or the masculine of kusalin (\"one who is good\", with no parent named)? The correction leaves the person unnamed. If the feminine reading is preferred, \"a mother\" can go back in.",
+      "Should ekaputta be \"only child\" or \"only son\"? The word putta is literally \"son\" but is also used for a child in general. \"Only child\" is kept here."
+    ]
+  }
+}

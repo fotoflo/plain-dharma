@@ -1,0 +1,54 @@
+{
+  "uid": "thag1.115",
+  "status": "AI draft, not reviewed",
+  "title": "Left Behind by the Mountain",
+  "subtitle": "A four-line verse by the monk Mahānāma about falling short of a mountain. Told in plain modern English.",
+  "pali_name": "Mahānāmattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "nature"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:13:17.687Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0816,
+    "output_tokens": 2519
+  },
+  "passages": [
+    {
+      "from": "thag1.115:1.1",
+      "to": "thag1.115:1.4",
+      "en": "> \"Here you are, left behind by the mountain  \n> with all its kutaja and frankincense trees,  \n> left behind by Mount Nesādaka,  \n> the famous one, with its cover of trees.\"",
+      "pali": "“Esāvahiyyase pabbatena, Bahukuṭajasallakikena; Nesādakena girinā, Yasassinā paricchadenā”ti.",
+      "sujato": "By Mount Nesādaka, with its famous covering of abundant shrubs and trees, you’re found deficient."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.115:1.5",
+      "pali": "… Mahānāmo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "avahiyyase (1.1) is passive: 'you are left behind', 'abandoned' or 'fall short'. I kept 'left behind by the mountain', close to the instrumental pabbatena. Sujato has 'you're found deficient'. The verse doesn't explain in what way.",
+      "The verse doesn't say who 'you' is. As I recall it, the commentary has Mahānāma speaking to himself in despair on the mountain, about to throw himself off because he couldn't overcome his desires, and then becoming fully awakened. I haven't checked the commentary here, and I left the story out because it isn't in the verse. An editor may want a short note, since the verse is hard to follow without it.",
+      "bahukuṭajasallakikena (1.2) names two plants: kuṭaja (a flowering medicinal tree or shrub) and sallakī (usually identified as Indian frankincense, Boswellia). Sujato generalises to 'shrubs and trees'. I kept the names, but the exact species are uncertain.",
+      "yasassinā paricchadena (1.4) can mean 'with its famous covering' (Sujato) or 'famous, and with a covering', with 'famous' describing the mountain. I took the second. The Pāli says only 'covering'; 'of trees' is drawn from line 1.2.",
+      "avahiyyase (1.1) is a passive form, literally 'you are left behind' or 'abandoned' by the mountain. The draft keeps this literal sense, while Sujato and others read it as 'found wanting' or 'found deficient'. Should the verse itself say 'falling short', as the subtitle does, or keep 'left behind'?",
+      "The verse does not say who is being spoken to. The commentarial tradition takes it as Mahānāma scolding himself. Should a short note say so, marked as coming from the commentary?",
+      "paricchadena (1.4) means only 'covering'. The draft's 'cover of trees' spells out what the covering is, which fits the trees named in 1.2 but is an inference. Is that acceptable, or should it be just 'covering'?",
+      "bahukuṭajasallakikena (1.2) says the kuṭaja and sallakī trees are many. The draft's 'all its' suggests this loosely. Would 'its many' be better, and should 'kutaja' be spelled 'kuṭaja'?"
+    ]
+  }
+}

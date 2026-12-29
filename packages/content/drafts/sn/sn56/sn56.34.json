@@ -1,0 +1,87 @@
+{
+  "uid": "sn56.34",
+  "status": "AI draft, not reviewed",
+  "title": "If Your Clothes Were on Fire",
+  "subtitle": "The Buddha tells his monks what is more urgent than putting out a fire on their own heads. Told in plain modern English.",
+  "pali_name": "Celasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "effort",
+    "suffering",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:39:21.186Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0944,
+    "output_tokens": 2479
+  },
+  "passages": [
+    {
+      "from": "sn56.34:1.1",
+      "to": "sn56.34:1.1",
+      "en": "\"Monks,\" said the Buddha, \"if your clothes or your head were on fire, what should you do?\"",
+      "pali": "“Āditte, bhikkhave, cele vā sīse vā kimassa karaṇīyan”ti?",
+      "sujato": "“Mendicants, if your clothes or head were on fire, what would you do about it?”"
+    },
+    {
+      "from": "sn56.34:1.2",
+      "to": "sn56.34:1.2",
+      "en": "\"Sir, if our clothes or our head were on fire, we should bring tremendous eagerness, effort, drive, and energy to putting the fire out, without giving up, staying mindful and fully aware.\"",
+      "pali": "“Āditte, bhante, cele vā sīse vā, tasseva celassa vā sīsassa vā nibbāpanāya adhimatto chando ca vāyāmo ca ussāho ca ussoḷhī ca appaṭivānī ca sati ca sampajaññañca karaṇīyan”ti.",
+      "sujato": "“Sir, if our clothes or head were on fire, we’d apply extraordinary enthusiasm, effort, zeal, vigor, perseverance, mindfulness, and situational awareness in order to extinguish it.”"
+    },
+    {
+      "from": "sn56.34:2.1",
+      "to": "sn56.34:2.3",
+      "en": "\"Monks, if you haven't yet understood the four noble truths, you should leave your burning clothes or your burning head alone and pay no attention to the fire. Bring tremendous eagerness, effort, drive, and energy to understanding those four truths as they really are, without giving up, staying mindful and fully aware.\n\n\"Which four?\n\n1. The noble truth of suffering\n2. The noble truth of where suffering comes from\n3. The noble truth of how suffering ends\n4. The noble truth of the way that leads to its end",
+      "pali": "“Ādittaṁ, bhikkhave, celaṁ vā sīsaṁ vā ajjhupekkhitvā amanasikaritvā anabhisametānaṁ catunnaṁ ariyasaccānaṁ yathābhūtaṁ abhisamayāya adhimatto chando ca vāyāmo ca ussāho ca ussoḷhī ca appaṭivānī ca sati ca sampajaññañca karaṇīyaṁ. Katamesaṁ catunnaṁ? Dukkhassa ariyasaccassa …pe… dukkhanirodhagāminiyā paṭipadāya ariyasaccassa.",
+      "sujato": "“Mendicants, so long as you have not encompassed the four noble truths, regard your burning head or clothes with equanimity, ignore them, and apply extraordinary enthusiasm, effort, zeal, vigor, perseverance, mindfulness, and situational awareness to truly comprehending the four noble truths. What four? The noble truths of suffering, its origin, its cessation, and the path."
+    },
+    {
+      "from": "sn56.34:3.1",
+      "to": "sn56.34:3.1",
+      "en": "\"So, monks, work at seeing this: 'This is suffering.' Work at seeing this: 'This is where suffering comes from.' Work at seeing this: 'This is how suffering ends.' And work at seeing this: 'This is the way that leads to the end of suffering.'\"",
+      "pali": "Tasmātiha, bhikkhave, ‘idaṁ dukkhan’ti yogo karaṇīyo …pe… ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti yogo karaṇīyo”ti.",
+      "sujato": "That’s why you should practice meditation …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.34:3.2",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn56.34:1.2",
+        "problem": "\"Determination\" misses chando, which is the wish or eagerness to do it, and \"put everything into\" is an extra phrase on top of what adhimatto (\"tremendous\") already says.",
+        "pali": "adhimatto chando ca vāyāmo ca ussāho ca ussoḷhī ca",
+        "before": "\"Sir, if our clothes or our head were on fire, we should put everything into putting the fire out: tremendous determination, effort, drive, and energy, without giving up, staying mindful and fully aware.\""
+      },
+      {
+        "from": "sn56.34:2.1",
+        "problem": "The same list has the same two faults here: \"determination\" for chando, and the added \"put everything into\"; the wording must also keep matching the monks' answer.",
+        "pali": "abhisamayāya adhimatto chando ca vāyāmo ca ussāho ca ussoḷhī ca",
+        "before": "\"Monks, if you haven't yet understood the four noble truths, you should leave your burning clothes or your burning head alone and pay no attention to the fire. Put everything into understanding those four truths as they really are: tremendous determination, effort, drive, and energy, without giving up, staying mindful and fully aware.\n\n\"Which four?\n\n1. The noble truth of suffering\n2. The noble truth of where suffering comes from\n3. The noble truth of how suffering ends\n4. The noble truth of the way that leads to its end"
+      }
+    ],
+    "open_questions": [
+      "\"Yogo karaṇīyo\" (3.1) literally means \"an effort (or application) should be made.\" Sujato takes yoga here as meditation practice. I used \"work at seeing this,\" which keeps the sense of effort without naming meditation; \"seeing\" is supplied to make the quoted truths work in English.",
+      "\"Ajjhupekkhitvā amanasikaritvā\" (2.1) could be read as a literal instruction to ignore the fire or as a concession (\"you might even ignore it\"). I kept the direct instruction, as the grammar suggests and as Sujato does.",
+      "The Pāli doesn't name the speaker in this talk. \"Said the Buddha\" is supplied from the standard setting of the collection.",
+      "The Pāli abbreviates the second and third truths in 2.3 and 3.1 (…pe…). They are filled in from the standard formula.",
+      "In 3.1, yogo karaṇīyo is given as \"work at seeing this\", taking yoga as effort or application. Sujato takes it as \"practice meditation\". Should the plain wording point to meditation?"
+    ]
+  }
+}

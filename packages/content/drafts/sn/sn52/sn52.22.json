@@ -1,0 +1,59 @@
+{
+  "uid": "sn52.22",
+  "status": "AI draft, not reviewed",
+  "title": "Remembering Past Lives",
+  "subtitle": "The monk Anuruddha says how he came to remember his many past lives. Told in plain modern English.",
+  "pali_name": "Pubbenivāsasutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "mindfulness",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:15:25.505Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0851,
+    "output_tokens": 2600
+  },
+  "passages": [
+    {
+      "from": "sn52.22:1.1",
+      "to": "sn52.22:1.1",
+      "en": "\"Friends, I've developed these four ways of staying mindful, and practiced them again and again. Because of that, I remember my many past lives.\n\n\"I remember one life, two lives, and on up to a hundred, a thousand, a hundred thousand lives, through many ages of the world ending and beginning again. I remember: 'There, that was my name, my family, and how I looked. That was the food I ate, the pleasure and pain I felt, and how long I lived. When I died there, I was reborn somewhere else. There too, I had a name, a family, and a life like that. When I died there, I was reborn here.'\n\n\"That's how I remember my many past lives, with all their features and details.\"\n\n*(The four ways are watching the body, feelings, the mind, and the contents of experience. They're often called the Four Foundations of Mindfulness.)*",
+      "pali": "“Imesañca panāhaṁ, āvuso, catunnaṁ satipaṭṭhānānaṁ bhāvitattā bahulīkatattā anekavihitaṁ pubbenivāsaṁ anussarāmi, seyyathidaṁ—ekampi jātiṁ dvepi jātiyo …pe… iti sākāraṁ sauddesaṁ anekavihitaṁ pubbenivāsaṁ anussarāmī”ti.",
+      "sujato": "“… And it’s because of developing and cultivating these four kinds of mindfulness meditation that I recollect my many kinds of past lives, with features and details.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn52.22:1.2",
+      "pali": "Dvādasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn52.22:1.1",
+        "problem": "In filling out the abbreviated passage, the draft drops the last number in the count (a hundred thousand lives) and blurs the final step, so that \"until I was reborn here\" hangs on \"I remember\" instead of saying that he died in that next life and was then reborn here.",
+        "pali": "…pe… (standing for the stock passage: jātisatampi jātisahassampi jātisatasahassampi … tatrāpāsiṁ evaṁnāmo … so tato cuto idhūpapanno)",
+        "before": "\"Friends, I've developed these four ways of staying mindful, and practiced them again and again. Because of that, I remember my many past lives.\n\n\"I remember one life, two lives, and on through hundreds and thousands of lives, through many ages of the world ending and beginning again. I remember: 'There, that was my name, my family, and how I looked. That was the food I ate, the pleasure and pain I felt, and how long I lived. When I died there, I was reborn somewhere else.' And I remember the same things about that life, until I was reborn here.\n\n\"That's how I remember my many past lives, with all their features and details.\"\n\n*(The four ways are watching the body, feelings, the mind, and the contents of experience. They're often called the Four Foundations of Mindfulness.)*"
+      }
+    ],
+    "open_questions": [
+      "The segment does not name the speaker. Anuruddha is taken from the setting of this collection (SN 52, the Anuruddha Saṁyutta), and he is named only in the subtitle. Should the talk itself have an opening line naming him?",
+      "The Pāli abbreviates the past-lives passage with …pe…. The second paragraph fills it in, slightly condensed, from the standard passage found in full elsewhere in the canon. Is that the right amount, or should it be shorter?",
+      "The Pāli says only 'these four' satipaṭṭhānas, without listing them, because they were described earlier in the collection. The closing italic note names them. 'Contents of experience' for dhammā follows the published mindfulness talk, though the meaning of dhammā here is debated.",
+      "The Pāli here abbreviates after \"one life, two lives\" (…pe…). The middle paragraph is filled in from the stock passage on remembering past lives found elsewhere in the canon, not from words printed in this segment. Should the published version keep the full expansion or a shorter one?"
+    ]
+  }
+}

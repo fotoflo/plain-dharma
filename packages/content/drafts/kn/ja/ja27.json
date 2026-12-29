@@ -1,0 +1,51 @@
+{
+  "uid": "ja27",
+  "status": "AI draft, not reviewed",
+  "title": "The Elephant Who Loved a Dog",
+  "subtitle": "A short verse from the stories of past lives, about an elephant who won't eat and the dog he grew to love. Told in plain modern English.",
+  "pali_name": "7. Abhiṇhajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "friendship"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:29:49.098Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.074,
+    "output_tokens": 2114
+  },
+  "passages": [
+    {
+      "from": "ja27:1.1",
+      "to": "ja27:1.4",
+      "en": "> \"He can't take a mouthful of food,  \n> or a ball of rice, or grass, or be rubbed down.  \n> I think it's from seeing the dog so often:  \n> the elephant came to love him.\"",
+      "pali": "“Nālaṁ kabaḷaṁ padātave, Na ca piṇḍaṁ na kuse na ghaṁsituṁ; Maññāmi abhiṇhadassanā, Nāgo snehamakāsi kukkure”ti.",
+      "sujato": "It’s not enough to give him a morsel, a bite, some grass, or a rubbing-down. I think by seeing the dog often, the elephant grew fond of him."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja27:2.1",
+      "pali": "Abhiṇhajātakaṁ sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Line 1.1, 'nālaṁ ... padātave': I read this as 'he is not able to take', with padātave standing for pa-ādātave ('to take'), as I recall the traditional commentary explaining it. The elephant is off his food and can't bear being rubbed down. Sujato reads it as 'to give': it's not enough to give him these things. I worked from memory of the commentary, so please check it.",
+      "Line 1.2, 'piṇḍaṁ': literally a lump or ball of food. I wrote 'ball of rice', since rice is the usual food meant, but the verse doesn't name it.",
+      "The verse doesn't say who is speaking or why the elephant won't eat. In the commentary's prose story, the dog has been taken away, and the Buddha-to-be, then a king's minister, explains the elephant's grief to the king. That prose isn't in the segments given, so I left it out. You may want a short note on the page, because the verse is hard to follow alone.",
+      "ja27:1.1 \"Nālaṁ kabaḷaṁ padātave\": the draft reads padātave as \"to take\" (pa + ādātave) and nālaṁ as \"not able\", which is how the Jātaka commentary explains it, so the elephant can't take food. Sujato reads it as \"to give\", so it's not enough to give him a morsel. The draft's reading is well supported, but someone who reads Pāli should confirm the choice.",
+      "ja27:1.2 \"piṇḍaṁ\": the word only means a lump or ball of food. \"A ball of rice\" follows the commentary's gloss (bhattapiṇḍa). Confirm that this is acceptable in the verse."
+    ]
+  }
+}

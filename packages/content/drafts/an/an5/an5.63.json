@@ -1,0 +1,75 @@
+{
+  "uid": "an5.63",
+  "status": "AI draft, not reviewed",
+  "title": "Five Ways to Grow",
+  "subtitle": "The Buddha lists five ways a follower grows and makes the best use of this life. Told in plain modern English.",
+  "pali_name": "Paṭhamavaḍḍhisutta",
+  "category": "Working with your mind",
+  "tags": [
+    "faith",
+    "generosity",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:29:10.810Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0783,
+    "output_tokens": 1848
+  },
+  "passages": [
+    {
+      "from": "an5.63:1.1",
+      "to": "an5.63:1.2",
+      "en": "The Buddha said to the monks:\n\n\"When a noble follower grows in five ways, he grows in a noble way. He takes what really matters, and what is best, from this bodily life. Which five?",
+      "pali": "“Pañcahi, bhikkhave, vaḍḍhīhi vaḍḍhamāno ariyasāvako ariyāya vaḍḍhiyā vaḍḍhati, sārādāyī ca hoti varādāyī ca kāyassa. Katamāhi pañcahi?",
+      "sujato": "“Mendicants, a male noble disciple who grows in five ways grows nobly, taking on what is essential and excellent in this life. What five?"
+    },
+    {
+      "from": "an5.63:1.3",
+      "to": "an5.63:1.3",
+      "en": "1. He grows in **faith**.\n2. He grows in **good conduct**.\n3. He grows in **learning**.\n4. He grows in **generosity**.\n5. He grows in **wisdom**.",
+      "pali": "Saddhāya vaḍḍhati, sīlena vaḍḍhati, sutena vaḍḍhati, cāgena vaḍḍhati, paññāya vaḍḍhati—",
+      "sujato": "He grows in faith, ethics, learning, generosity, and wisdom."
+    },
+    {
+      "from": "an5.63:1.4",
+      "to": "an5.63:1.4",
+      "en": "\"When a noble follower grows in these five ways, he grows in a noble way. He takes what really matters, and what is best, from this bodily life.",
+      "pali": "imāhi kho, bhikkhave, pañcahi vaḍḍhīhi vaḍḍhamāno ariyasāvako ariyāya vaḍḍhiyā vaḍḍhati, sārādāyī ca hoti varādāyī ca kāyassā”ti.",
+      "sujato": "A male noble disciple who grows in these five ways grows nobly, taking on what is essential and excellent in this life."
+    },
+    {
+      "from": "an5.63:2.1",
+      "to": "an5.63:2.4",
+      "en": "> \"Someone who grows in faith and good conduct,  \n> in wisdom, and in both giving and learning,  \n> a good person like that, who sees clearly,  \n> takes for himself, right here, what really matters.\"",
+      "pali": "“Saddhāya sīlena ca yo pavaḍḍhati, Paññāya cāgena sutena cūbhayaṁ; So tādiso sappuriso vicakkhaṇo, Ādīyatī sāramidheva attano”ti.",
+      "sujato": "He who grows in faith and ethics, wisdom, and both generosity and learning— a good man such as he sees clearly, and takes on what is essential for himself in this life.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.63:2.5",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.1 and 1.4, kāyassa: literally 'of the body'. It is read here as the life lived in this body, so 'from this bodily life'. Sujato has 'in this life'.",
+      "1.1, ariyasāvako: this can mean 'noble follower' or 'follower of the noble ones'. 'Noble follower' was chosen. The word is masculine, and Sujato marks this with 'male noble disciple', perhaps because a parallel talk covers women followers. The draft shows it only through 'he'.",
+      "2.2, cūbhayaṁ ('and both'): the grammar is loose. It is taken with generosity and learning, as Sujato does, but it could be a looser link across the whole list.",
+      "The source segments have no opening line saying who is speaking. 'The Buddha said to the monks' was added to match the published talks, based on 'bhikkhave' in 1.1.",
+      "an5.63:1.1 and 1.4: `sārādāyī ca hoti varādāyī ca kāyassa` literally says he takes the essence and the best 'of the body'. The draft reads this as 'from this bodily life', supported by `idheva` in the verse (2.4). Is that the best reading, or should 'body' be plainer?",
+      "an5.63:2.2: the verse uses the same word, `cāga`, as the list in 1.3, but the draft has 'generosity' in the list and 'giving' in the verse. The meaning is right either way. Should the two match?"
+    ]
+  }
+}

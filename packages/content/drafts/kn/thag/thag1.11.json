@@ -1,0 +1,61 @@
+{
+  "uid": "thag1.11",
+  "status": "AI draft, not reviewed",
+  "title": "Full of Joy",
+  "subtitle": "A short poem by the monk Cūḷavaccha on where joy in the teaching can lead. Told in plain modern English.",
+  "pali_name": "Cūḷavacchattheragāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "happiness",
+    "peace",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:08:35.314Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0643,
+    "output_tokens": 1644
+  },
+  "passages": [
+    {
+      "from": "thag1.11:1.1",
+      "to": "thag1.11:1.4",
+      "en": "> \"A monk who is full of joy  \n> in the teaching the Buddha gave  \n> will reach the place of peace,  \n> the stilling of all that's been built up, which is happiness.\"",
+      "pali": "“Pāmojjabahulo bhikkhu, dhamme buddhappavedite; Adhigacche padaṁ santaṁ, saṅkhārūpasamaṁ sukhan”ti.",
+      "sujato": "A monk full of joy in the teaching proclaimed by the Buddha would realize the peaceful state, the blissful stilling of conditions."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.11:1.5",
+      "pali": "… Cūḷavaccho thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.11:1.1",
+        "problem": "The last line is awkward and makes happiness something that comes when things go still, while the Pāli says the stilling itself is the happiness; \"would reach\" also reads stiffly with no \"if\".",
+        "pali": "Adhigacche padaṁ santaṁ, saṅkhārūpasamaṁ sukhaṁ",
+        "before": "> \"A monk who is full of joy  \n> in the teaching the Buddha gave  \n> would reach the place of peace,  \n> the happiness when all that's been built up goes still.\""
+      }
+    ],
+    "open_questions": [
+      "saṅkhārūpasamaṁ (1.4): saṅkhārā here is taken broadly, as everything put together by causes, not only the 'impulses' of the five khandhas. So the house word 'impulses' is not used, and 'all that's been built up' is a plain-English choice that could be reviewed.",
+      "dhamme buddhappavedite (1.2): the locative is read with pāmojjabahulo, as joy in the teaching. It could also be read more loosely as a monk living under the Buddha's teaching who is full of joy.",
+      "adhigacche (1.3) is optative. It is translated 'would reach'; 'can reach' or 'will reach' are also possible.",
+      "padaṁ santaṁ (1.3): pada can mean 'place' or 'state'. 'Place of peace' is meant as a figure of speech for nirvana, which the verse does not name.",
+      "Saṅkhārā in saṅkhārūpasama is taken broadly, as everything put together by causes (\"all that's been built up\"), not as the house word \"impulses\" used for the fourth khandha. Is that the best plain wording here?",
+      "Sukhaṁ is read as standing alongside saṅkhārūpasamaṁ (the stilling is itself happiness). It could also be read as an adjective, \"the happy stilling\". The sense is close either way."
+    ]
+  }
+}

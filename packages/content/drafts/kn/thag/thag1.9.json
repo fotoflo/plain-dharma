@@ -1,0 +1,61 @@
+{
+  "uid": "thag1.9",
+  "status": "AI draft, not reviewed",
+  "title": "Pilindavaccha: I Came to the Best",
+  "subtitle": "A senior monk looks back, in four lines, on the choice he made. Told in plain modern English.",
+  "pali_name": "Pilindavacchattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "faith",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:08:32.297Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0751,
+    "output_tokens": 2078
+  },
+  "passages": [
+    {
+      "from": "thag1.9:1.1",
+      "to": "thag1.9:1.4",
+      "en": "> \"It was good that I came, not bad.  \n> It wasn't bad advice for me.  \n> Of the teachings that were clearly laid out,  \n> I came to the best.\"",
+      "pali": "“Svāgataṁ na durāgataṁ, Nayidaṁ dumantitaṁ mama; Saṁvibhattesu dhammesu, Yaṁ seṭṭhaṁ tadupāgamin”ti.",
+      "sujato": "It was welcome, not unwelcome, the advice I got was good. Of the well-explained teachings, I arrived at the best."
+    },
+    {
+      "from": "thag1.9:1.5",
+      "to": "thag1.9:1.5",
+      "en": "That's the verse spoken by the senior monk Pilindavaccha.",
+      "pali": "Itthaṁ sudaṁ āyasmā pilindavaccho thero gāthaṁ abhāsitthāti.",
+      "sujato": "That is how this verse was recited by the senior venerable Pilindavaccha."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.9:1.1",
+        "problem": "\"All\" and \"each set out in turn\" add a completeness and a sequence that the Pāli does not have (it says only that the teachings were well divided or laid out), and \"The advice I got\" repeats Sujato's wording.",
+        "pali": "Saṁvibhattesu dhammesu; Nayidaṁ dumantitaṁ mama",
+        "before": "> \"It was good that I came, not bad.  \n> The advice I got wasn't wrong.  \n> Of all the teachings, each set out in turn,  \n> I came to the best.\""
+      }
+    ],
+    "open_questions": [
+      "1.1: svāgataṁ / na durāgataṁ can mean 'welcome, not unwelcome' (Sujato) or 'well come, not badly come'. I took it as Pilindavaccha's own coming, which fits 'upāgamiṁ' in the last line.",
+      "1.2: dumantitaṁ mama can mean advice given to him (Sujato) or his own thinking and decision ('I didn't decide badly'). I followed the first. The Pāli is negative ('not badly advised'), so I kept it negative.",
+      "1.3: saṁvibhattesu dhammesu can mean teachings that are 'well explained' (Sujato) or 'divided up, sorted out'. I used 'each set out in turn'. Dhammesu could also mean 'things' in general rather than teachings.",
+      "1.2: \"dumantitaṁ mama\" can mean advice given to Pilindavaccha (\"it wasn't bad advice for me\") or his own thinking (\"I didn't decide badly\"). The corrected passage keeps the advice reading, as Sujato does. Which should we print?",
+      "1.3: \"saṁvibhattesu dhammesu\" could mean teachings that are well explained or analysed, or teachings (or things) divided up and shared out among people. The corrected passage uses \"clearly laid out\". Is that the best reading?"
+    ]
+  }
+}

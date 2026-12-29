@@ -1,0 +1,111 @@
+{
+  "uid": "an7.84",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Ways to Settle a Dispute",
+  "subtitle": "The Buddha lists seven ways for monks to settle disputes and charges of breaking the rules. Told in plain modern English.",
+  "pali_name": "Adhikaraṇasamathasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "conflict"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:57:08.024Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0892,
+    "output_tokens": 2572
+  },
+  "passages": [
+    {
+      "from": "an7.84:1.1",
+      "to": "an7.84:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are seven ways to settle and calm any issue that comes up. Which seven?",
+      "pali": "“Sattime, bhikkhave, adhikaraṇasamathā dhammā uppannuppannānaṁ adhikaraṇānaṁ samathāya vūpasamāya. Katame satta?",
+      "sujato": "“Mendicants, there are these seven principles for settling any disciplinary issues that might arise. What seven?"
+    },
+    {
+      "from": "an7.84:1.3",
+      "to": "an7.84:1.3",
+      "en": "1. \"Settle it face to face.\n2. \"Clear someone because he remembers clearly.\n3. \"Clear someone because he was insane then and no longer is.\n4. \"Act on what someone admits.\n5. \"Go with the majority.\n6. \"Give a further penalty to someone who has behaved especially badly.\n7. \"Cover it over, as if with grass.",
+      "pali": "Sammukhāvinayo dātabbo, sativinayo dātabbo, amūḷhavinayo dātabbo, paṭiññātakaraṇaṁ dātabbaṁ, yebhuyyasikā dātabbā, tassapāpiyasikā dātabbā, tiṇavatthārako dātabbo.",
+      "sujato": "Resolution face-to-face to be applied. Resolution through recollection to be granted. Resolution because of past insanity to be granted. Acting according to what has been admitted. Majority decision. Further penalty. Covering over as if with grass."
+    },
+    {
+      "from": "an7.84:1.4",
+      "to": "an7.84:1.4",
+      "en": "\"Those are the seven ways to settle and calm any issue that comes up.\"\n\n*(These are procedures from the monks' own code of rules, where each one is explained in full. An \"issue\" here means a dispute, an accusation, an offense, or community business.)*",
+      "pali": "Ime kho, bhikkhave, satta adhikaraṇasamathā dhammā uppannuppannānaṁ adhikaraṇānaṁ samathāya vūpasamāyā”ti.",
+      "sujato": "These are the seven principles for settling any disciplinary issues that might arise.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.84:1.5",
+      "pali": "Dasamaṁ."
+    },
+    {
+      "id": "an7.84:1.6",
+      "pali": "Vinayavaggo aṭṭhamo."
+    },
+    {
+      "id": "an7.84:2.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "an7.84:2.1",
+      "pali": "Caturo vinayadharā,"
+    },
+    {
+      "id": "an7.84:2.2",
+      "pali": "caturo ceva sobhanā;"
+    },
+    {
+      "id": "an7.84:2.3",
+      "pali": "Sāsanaṁ adhikaraṇa—"
+    },
+    {
+      "id": "an7.84:2.4",
+      "pali": "samathenaṭṭhame dasāti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an7.84:1.1",
+        "problem": "\"Legal issue\" is stiff and suggests courts and state law, while the Pāli means a matter the monks' community has to settle; \"Monks\" also repeats the line before it.",
+        "pali": "uppannuppannānaṁ adhikaraṇānaṁ samathāya vūpasamāya",
+        "before": "The Buddha said to the monks:\n\n\"Monks, there are seven ways to settle and calm any legal issue that comes up. Which seven?"
+      },
+      {
+        "from": "an7.84:1.3",
+        "problem": "Item 6 read as the ordinary penalty for any bad conduct, but this is a special procedure against someone whose behavior is especially bad.",
+        "pali": "tassapāpiyasikā dātabbā",
+        "before": "1. \"Settle it face to face.\n2. \"Clear someone because he remembers clearly.\n3. \"Clear someone because he was insane then and no longer is.\n4. \"Act on what someone admits.\n5. \"Go with the majority.\n6. \"Give the penalty for someone's bad conduct.\n7. \"Cover it over, as if with grass."
+      },
+      {
+        "from": "an7.84:1.4",
+        "problem": "\"Legal issue\" is stiff and misleading here too, and the closing line and note need to match the opening.",
+        "pali": "uppannuppannānaṁ adhikaraṇānaṁ samathāya vūpasamāyā",
+        "before": "\"Those are the seven ways to settle and calm any legal issue that comes up.\"\n\n*(These are procedures from the monks' own code of rules, where each one is explained in full. A \"legal issue\" here means a dispute, an accusation, an offense, or community business.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli only names the seven procedures. The wording of items 2, 3, 6 and 7 relies on how the Vinaya explains them (Cullavagga, Samathakkhandhaka): sativinaya clears a monk whose memory of his conduct is clear when he is wrongly accused; amūḷhavinaya clears one who was insane at the time and has recovered.",
+      "Tassapāpiyasikā is a difficult term. It is read here as a penalty for the person's bad conduct, in the Vinaya given to someone who keeps changing his story when questioned. Sujato has 'Further penalty'. Some may prefer a wording that brings out the evasiveness.",
+      "Tiṇavatthāraka, 'covering over with grass', is left as an image. In the Vinaya, it means both sides of a quarrel make a general confession of lesser offenses without going into every detail. Should a note explain this?",
+      "Adhikaraṇa is translated 'legal issue' because it covers four things in the Vinaya: disputes, accusations, offenses and community business. The title and subtitle use 'dispute' as a simpler but narrower word.",
+      "The source has no opening narration. 'The Buddha said to the monks' was added to identify the speaker, following the published talks 'Trades' and 'Eight Excuses to Lie Down'.",
+      "Tassapāpiyasikā (item 6): the name says only something like \"because of his being very bad\". In the Vinaya it is used against a monk who dodges questions, contradicts himself or lies when questioned about an offense. Should the item or the note say so?",
+      "Sativinaya (item 2): in the Vinaya this clears a monk who is accused without grounds and whose memory and mindfulness are fully reliable. Is \"because he remembers clearly\" enough, or should it say that he is innocent?"
+    ]
+  }
+}

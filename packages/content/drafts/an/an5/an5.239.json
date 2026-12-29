@@ -1,0 +1,112 @@
+{
+  "uid": "an5.239",
+  "status": "AI draft, not reviewed",
+  "title": "The Stingy Monk",
+  "subtitle": "Five things that take a monk living in a monastery to hell, and five that take him to heaven. Told in plain modern English.",
+  "pali_name": "Paṭhamamacchariyasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "greed",
+    "generosity",
+    "heaven and hell",
+    "community",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:40:11.853Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0969,
+    "output_tokens": 2453
+  },
+  "passages": [
+    {
+      "from": "an5.239:1.1",
+      "to": "an5.239:1.2",
+      "en": "The Buddha said to the monks:\n\n\"When a monk who lives in a monastery has five qualities, he ends up in hell, as surely as if he'd been carried off and put there. Which five?",
+      "pali": "“Pañcahi, bhikkhave, dhammehi samannāgato āvāsiko bhikkhu yathābhataṁ nikkhitto evaṁ niraye. Katamehi pañcahi?",
+      "sujato": "“Mendicants, a resident mendicant with five qualities is placed in hell as if delivered there. What five?"
+    },
+    {
+      "from": "an5.239:1.3",
+      "to": "an5.239:1.7",
+      "en": "1. \"He's stingy about the monastery.\n2. \"He's stingy about the families who support him.\n3. \"He's stingy about the things he's given.\n4. \"He's stingy about praise.\n5. \"He wastes gifts that people gave out of faith.",
+      "pali": "Āvāsamaccharī hoti; kulamaccharī hoti; lābhamaccharī hoti; vaṇṇamaccharī hoti; saddhādeyyaṁ vinipāteti.",
+      "sujato": "They’re stingy regarding monasteries, families, material things, and praise. And they waste a gift given in faith."
+    },
+    {
+      "from": "an5.239:1.8",
+      "to": "an5.239:1.8",
+      "en": "\"A monk living in a monastery who has these five qualities ends up in hell, as surely as if he'd been carried off and put there.",
+      "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgato āvāsiko bhikkhu yathābhataṁ nikkhitto evaṁ niraye.",
+      "sujato": "A resident mendicant with these five qualities is placed in hell as if delivered there."
+    },
+    {
+      "from": "an5.239:2.1",
+      "to": "an5.239:2.2",
+      "heading": "The Way to Heaven",
+      "en": "\"When a monk who lives in a monastery has five qualities, he ends up in heaven, as surely as if he'd been carried off and put there. Which five?",
+      "pali": "Pañcahi, bhikkhave, dhammehi samannāgato āvāsiko bhikkhu yathābhataṁ nikkhitto evaṁ sagge. Katamehi pañcahi?",
+      "sujato": "A resident mendicant with five qualities is placed in heaven as if delivered there. What five?"
+    },
+    {
+      "from": "an5.239:2.3",
+      "to": "an5.239:2.7",
+      "en": "1. \"He isn't stingy about the monastery.\n2. \"He isn't stingy about the families who support him.\n3. \"He isn't stingy about the things he's given.\n4. \"He isn't stingy about praise.\n5. \"He doesn't waste gifts that people gave out of faith.",
+      "pali": "Na āvāsamaccharī hoti; na kulamaccharī hoti; na lābhamaccharī hoti; na vaṇṇamaccharī hoti; saddhādeyyaṁ na vinipāteti.",
+      "sujato": "They’re not stingy regarding monasteries, families, material things, and praise. And they don’t waste a gift given in faith."
+    },
+    {
+      "from": "an5.239:2.8",
+      "to": "an5.239:2.8",
+      "en": "\"A monk living in a monastery who has these five qualities ends up in heaven, as surely as if he'd been carried off and put there.\"",
+      "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgato āvāsiko bhikkhu yathābhataṁ nikkhitto evaṁ sagge”ti.",
+      "sujato": "A resident mendicant with these five qualities is placed in heaven as if delivered there.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.239:2.9",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.239:1.3",
+        "problem": "The Pāli says only \"stingy about families\"; the draft makes them supporters of the monastery, but the point is a monk being possessive of the families who support him.",
+        "pali": "kulamaccharī hoti",
+        "before": "1. \"He's stingy about the monastery.\n2. \"He's stingy about the families who support it.\n3. \"He's stingy about the things he's given.\n4. \"He's stingy about praise.\n5. \"He wastes gifts that people gave out of faith."
+      },
+      {
+        "from": "an5.239:2.1",
+        "problem": "\"Other\" is not in the Pāli, and it misleads, since these five are the exact opposites of the first five.",
+        "pali": "Pañcahi, bhikkhave, dhammehi samannāgato",
+        "before": "\"When a monk who lives in a monastery has five other qualities, he ends up in heaven, as surely as if he'd been carried off and put there. Which five?"
+      },
+      {
+        "from": "an5.239:2.3",
+        "problem": "As in the first list, the draft makes the families supporters of the monastery instead of the families who support the monk.",
+        "pali": "na kulamaccharī hoti",
+        "before": "1. \"He isn't stingy about the monastery.\n2. \"He isn't stingy about the families who support it.\n3. \"He isn't stingy about the things he's given.\n4. \"He isn't stingy about praise.\n5. \"He doesn't waste gifts that people gave out of faith."
+      }
+    ],
+    "open_questions": [
+      "The opening line 'The Buddha said to the monks' is not in the given segments. It is supplied from the address 'bhikkhave' and the standard setting, to match the other published talks.",
+      "yathābhataṁ nikkhitto: literally 'put down as if carried (there)'. I took it as an image of certainty, and 'as surely as' makes that explicit. Sujato has 'placed in hell as if delivered there'.",
+      "kulamaccharī: the Pāli says only 'stingy about families'. 'Who support it' is added so a new reader knows these are the lay families who give to the monks. The stinginess is usually understood as not wanting to share them with other monks.",
+      "vaṇṇamaccharī: vaṇṇa can mean praise, beauty or social class. I followed 'praise', as Sujato does. The Pāli does not say whether he begrudges praise given to others or wants it all for himself, so the English leaves that open.",
+      "saddhādeyyaṁ vinipāteti: literally 'makes a gift of faith fall' or 'go to ruin'. I followed 'wastes'. In the monastic rules it can mean misusing such gifts, for example by handing them on to the wrong people.",
+      "kulamaccharī: the Pāli says only \"stingy about families\". Is the short gloss \"who support him\" acceptable, or should it be left as bare \"families\"?",
+      "vaṇṇamaccharī: vaṇṇa can mean praise or beauty. \"Praise\" is the usual reading here, but should the text make clear that he begrudges praise given to others?"
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "uid": "sn2.28",
+  "status": "AI draft, not reviewed",
+  "title": "Four Wheels and Nine Doors",
+  "subtitle": "A young god named Nandivisāla asks the Buddha a riddle about the body and how to get free. Told in plain modern English.",
+  "pali_name": "Nandivisālasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "freedom",
+    "greed",
+    "body"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:56:06.394Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1035,
+    "output_tokens": 3237
+  },
+  "passages": [
+    {
+      "from": "sn2.28:1.1",
+      "to": "sn2.28:1.1",
+      "en": "Standing respectfully to one side, a young god named Nandivisāla spoke to the Buddha in verse:",
+      "pali": "Ekamantaṁ ṭhito kho nandivisālo devaputto bhagavantaṁ gāthāya ajjhabhāsi:",
+      "sujato": "Standing to one side, the godling Nandivisāla addressed the Buddha in verse:"
+    },
+    {
+      "from": "sn2.28:2.1",
+      "to": "sn2.28:2.4",
+      "en": "> \"It has four wheels and nine doors.  \n> It's full, and tied up with greed.  \n> It was born out of mud.  \n> Great hero, how will it get away?\"\n\n*(The riddle is about the body. The four wheels are usually explained as walking, standing, sitting, and lying down. The nine doors are its openings: eyes, ears, nostrils, mouth, and the two below.)*",
+      "pali": "“Catucakkaṁ navadvāraṁ, puṇṇaṁ lobhena saṁyutaṁ; Paṅkajātaṁ mahāvīra, kathaṁ yātrā bhavissatī”ti.",
+      "sujato": "“Four are its wheels, and nine its doors; it’s stuffed full, bound with greed, and born from a bog. Great hero, how will I keep going?”"
+    },
+    {
+      "from": "sn2.28:3.1",
+      "to": "sn2.28:3.4",
+      "en": "The Buddha answered:\n\n> \"Cut the strap and the harness,  \n> cut bad desire and greed,  \n> and pull up craving by the roots.  \n> That's how it will get away.\"",
+      "pali": "“Chetvā naddhiṁ varattañca, icchālobhañca pāpakaṁ; Samūlaṁ taṇhamabbuyha, evaṁ yātrā bhavissatī”ti.",
+      "sujato": "“Having cut the strap and harness— wicked desire and greed— and having plucked out craving, root and all: that’s how you will keep going.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn2.28:2.1",
+        "problem": "\"Ever\" adds a note of despair that is not in the Pāli, and \"tied to greed\" makes greed the thing it is tied to, when greed is what binds it.",
+        "pali": "lobhena saṁyutaṁ (instrumental: bound with greed); kathaṁ yātrā bhavissati",
+        "before": "> \"It has four wheels and nine doors.  \n> It's filled up, and tied to greed.  \n> It was born out of mud.  \n> Great hero, how will it ever get away?\"\n\n*(The riddle is about the body. The four wheels are usually explained as walking, standing, sitting, and lying down. The nine doors are its openings: eyes, ears, nostrils, mouth, and the two below.)*"
+      },
+      {
+        "from": "sn2.28:3.1",
+        "problem": "\"Craving, root and all\" is Sujato's own phrasing, so it needs fresh wording.",
+        "pali": "Samūlaṁ taṇhamabbuyha",
+        "before": "The Buddha answered:\n\n> \"Cut the strap and the harness,  \n> cut bad desire and greed,  \n> and pull up craving, root and all.  \n> That's how it will get away.\""
+      }
+    ],
+    "open_questions": [
+      "yātrā (2.4, 3.4) can mean 'keeping going' (Sujato) or 'getting out, escape'. I followed the commentary, which takes it as getting free, and this fits the answer about cutting straps and uprooting craving. The Pāli names no subject: 'it' (the vehicle, meaning the body) is supplied, where Sujato supplies 'I' and 'you'.",
+      "puṇṇaṁ (2.2) says only 'full'. The commentary says full of impurities. Lobhena could go with 'full' as well as 'tied' ('full of greed, tied up'). I took it with saṁyutaṁ, as Sujato does.",
+      "paṅkajātaṁ (2.3) is read as 'born from mud'. The commentary explains the mud as the mother's womb; it could also mean 'become muddy'.",
+      "naddhi and varatta (3.1) are literally a strap and a harness or thong. The commentary reads them as resentment and the other defilements. I left the image unexplained. It is also possible to read 'desire and greed' as explaining the strap and harness, as Sujato's dashes suggest.",
+      "The italic note explaining the riddle comes from the traditional commentary, not from the sutta itself. The subtitle also relies on that reading. Please confirm you want the note.",
+      "The words 'The Buddha answered' are added to show the change of speaker, which the Pāli marks only with quotation endings.",
+      "yātrā (2.4, 3.4) literally means a going or journey. The draft follows the commentary, which takes it as getting out of or free from the body; Sujato reads it as \"keep going\". Should \"get away\" stand? The Pāli names no subject, so \"it\" (the body) is also a choice, and \"how will we get away?\" is possible.",
+      "puṇṇaṁ (2.2) does not say in the verse what the body is full of. The commentary says impurities, but the word could also be read with lobhena, \"full of greed\". The translation leaves it open: should the note mention the commentary's reading?",
+      "In 3.1-3.2, are the strap and harness images for the desire and greed named in the next line, as Sujato's dashes suggest, or separate things to cut, as the commentary takes them? The translation lists them side by side."
+    ]
+  }
+}

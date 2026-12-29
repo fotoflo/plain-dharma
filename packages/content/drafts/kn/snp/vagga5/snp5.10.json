@@ -1,0 +1,92 @@
+{
+  "uid": "snp5.10",
+  "status": "AI draft, not reviewed",
+  "title": "Todeyya's Questions",
+  "subtitle": "Todeyya asks the Buddha what freedom is like for someone with no craving left. Told in plain modern English.",
+  "pali_name": "Todeyyamāṇavapucchā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "craving",
+    "desire",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:04:03.939Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1062,
+    "output_tokens": 2930
+  },
+  "passages": [
+    {
+      "from": "snp5.10:1.1",
+      "to": "snp5.10:1.5",
+      "en": "Todeyya asked:\n\n> \"Say no desire for pleasure lives in someone,  \n> and there's no craving in them,  \n> and they've crossed over doubt.  \n> What kind of freedom is there for them?\"",
+      "pali": "“Yasmiṁ kāmā na vasanti, (iccāyasmā todeyyo) Taṇhā yassa na vijjati; Kathaṅkathā ca yo tiṇṇo, Vimokkho tassa kīdiso”.",
+      "sujato": "“In whom sensual pleasures do not dwell,” said Venerable Todeyya, “and for whom there is no craving, and who has crossed over indecision— of what kind is their liberation?”"
+    },
+    {
+      "from": "snp5.10:2.1",
+      "to": "snp5.10:2.5",
+      "en": "The Buddha answered:\n\n> \"If no desire for pleasure lives in someone,  \n> and there's no craving in them,  \n> and they've crossed over doubt,  \n> they're already free. There's no other freedom beyond that.\"",
+      "pali": "“Yasmiṁ kāmā na vasanti, (todeyyāti bhagavā) Taṇhā yassa na vijjati; Kathaṅkathā ca yo tiṇṇo, Vimokkho tassa nāparo”.",
+      "sujato": "“In whom sensual pleasures do not dwell,” replied the Buddha, “and for whom there is no craving, and who has crossed over indecision— there is no liberation that is further.”"
+    },
+    {
+      "from": "snp5.10:3.1",
+      "to": "snp5.10:3.4",
+      "en": "Todeyya asked:\n\n> \"Are they free of longing, or do they still long for things?  \n> Do they have wisdom, or are they still putting it together?  \n> Sakyan, you who see everything, explain this to me,  \n> so I can know what a sage is.\"\n\n*(The Buddha was born into a people called the Sakyans.)*",
+      "pali": "“Nirāsaso so uda āsasāno, Paññāṇavā so uda paññakappī; Muniṁ ahaṁ sakka yathā vijaññaṁ, Taṁ me viyācikkha samantacakkhu”.",
+      "sujato": "“Are they free of hope, <j>or are they still in need of hope? Do they possess wisdom, <j>or are they still forming wisdom? O Sakyan, elucidate the sage to me, so that I may understand, All-seer.”"
+    },
+    {
+      "from": "snp5.10:4.1",
+      "to": "snp5.10:4.4",
+      "en": "The Buddha answered:\n\n> \"They're free of longing. They don't still long for things.  \n> They have wisdom. They aren't still putting it together.  \n> That, Todeyya, is how to know a sage:  \n> someone who owns nothing,  \n> and isn't attached to pleasure or to existence.\"",
+      "pali": "“Nirāsaso so na ca āsasāno, Paññāṇavā so na ca paññakappī; Evampi todeyya muniṁ vijāna, Akiñcanaṁ kāmabhave asattan”ti.",
+      "sujato": "“They are free of hope, <j>they are not in need of hope. They possess wisdom, <j>they are not still forming wisdom. That, Todeyya, is how to understand a sage, one who has nothing, unattached to sensual life.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "snp5.10:4.5",
+      "pali": "Todeyyamāṇavapucchā navamā."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "snp5.10:2.1",
+        "problem": "\"There is no further freedom for them\" can be read as saying they get no more freedom, when the Pāli says there is no other freedom beyond the one they already have.",
+        "pali": "Vimokkho tassa nāparo",
+        "before": "The Buddha answered:\n\n> \"If no desire for pleasure lives in someone,  \n> and there's no craving in them,  \n> and they've crossed over doubt,  \n> there is no further freedom for them.\""
+      },
+      {
+        "from": "snp5.10:3.1",
+        "problem": "\"When I see one\" is added, and it turns a request to understand what a sage is into a request for a way to spot one.",
+        "pali": "Muniṁ ahaṁ sakka yathā vijaññaṁ",
+        "before": "Todeyya asked:\n\n> \"Are they free of longing, or do they still long for things?  \n> Do they have wisdom, or are they still putting it together?  \n> Sakyan, you who see everything, explain this to me,  \n> so I can know a sage when I see one.\"\n\n*(The Buddha was born into a people called the Sakyans.)*"
+      }
+    ],
+    "open_questions": [
+      "1.1 and 2.1, kāmā: the word can mean pleasures themselves or the desire for them. Since they are said to 'live in' a person, I used 'desire for pleasure'. Sujato has 'sensual pleasures'.",
+      "2.5, vimokkho tassa nāparo: I read this as 'there is no further freedom for them', meaning nothing beyond this is left to reach. It could also be read as 'their freedom is nothing other than this'.",
+      "3.1 and 4.1, nirāsaso / āsasāno: these can be rendered as hope or longing. I chose 'longing' because the verses are about craving, and 'free of hope' could sound like despair in English. Sujato has 'hope'.",
+      "3.2 and 4.2, paññakappī: a rare and disputed word. I followed the sense 'still forming wisdom', as Sujato does. The old commentary (Niddesa) instead takes it as someone who uses their knowledge to build up constructions of craving or views.",
+      "4.4, kāmabhave: I read this as a pair, 'pleasure and existence', as the Niddesa does. Sujato takes it as one idea, 'sensual life', meaning existence in the realm of the senses.",
+      "4.4, akiñcanaṁ: literally 'having nothing'. I used 'owns nothing', but the sense may be wider than possessions. The Niddesa explains it as having no greed, hatred, delusion and the like.",
+      "3.2 and 4.2, paññakappī: the draft takes it as someone still forming or working up wisdom. The old commentary (Niddesa) reads it as someone who uses their knowledge to construct craving and views. Is \"still putting it together\" the best plain reading?",
+      "4.4, kāmabhave: the draft reads it as two things, \"pleasure\" and \"existence\", as the Niddesa does. It can also be read as one, \"existence in the realm of pleasure\" (Sujato: \"sensual life\"). Which should stand?",
+      "1.1 and 2.1, kāmā: this can mean desires for pleasure or the pleasures themselves. The draft chooses desire, which fits \"live in someone\". Is that preferred here?"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "uid": "sn15.16",
+  "status": "AI draft, not reviewed",
+  "title": "Everyone Has Been Your Brother",
+  "subtitle": "A very short talk on how long we have been dying and being born again. Told in plain modern English.",
+  "pali_name": "Bhātusutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "family",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:36:59.766Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.2576,
+    "output_tokens": 2751
+  },
+  "passages": [
+    {
+      "from": "sn15.16:1.1",
+      "to": "sn15.16:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthiyaṁ viharati …pe…",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn15.16:1.2",
+      "to": "sn15.16:1.2",
+      "en": "\"Monks, it's hard to find a living being who hasn't been your brother at some time in this long, long past.\n\n\"Why? Because no one can find where this round of birth and death began. No first point can be seen, when living beings, blocked by not understanding and tied down by craving, started wandering from life to life.\n\n\"For all that time you have gone through suffering, sharp pain, and ruin, and you have filled the cemeteries.",
+      "pali": "“na so, bhikkhave, satto sulabharūpo yo nabhātābhūtapubbo …pe…",
+      "sujato": "“It’s not easy to find a sentient being who in all this long time has not previously been your brother. …"
+    },
+    {
+      "from": "sn15.16:1.3",
+      "to": "sn15.16:1.3",
+      "en": "\"That's enough, monks, to make you weary of everything that comes from causes. It's enough to make you lose your desire for it, and enough to make you free.\"",
+      "pali": "alaṁ vimuccitun”ti.",
+      "sujato": "This is quite enough for you to become disillusioned, dispassionate, and freed regarding all conditions.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn15.16:1.4",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn15.16:1.2",
+        "problem": "The list \"suffering, agony, and disaster\" is the same as Sujato's wording for this stock passage, which the guide says not to reuse; the meaning was right.",
+        "pali": "…pe… (standing for the stock passage: dukkhaṁ paccanubhūtaṁ tibbaṁ paccanubhūtaṁ byasanaṁ paccanubhūtaṁ kaṭasī vaḍḍhitā)",
+        "before": "\"Monks, it's hard to find a living being who hasn't been your brother at some time in this long, long past.\n\n\"Why? Because no one can find where this round of birth and death began. No first point can be seen, when living beings, blocked by not understanding and tied down by craving, started wandering from life to life.\n\n\"For all that time you have known suffering, agony, and disaster, and you have filled the cemeteries."
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is heavily abbreviated (…pe…). The missing middle and the start of the closing line have been filled in from the standard wording of this chapter, as in the nearby talk on mothers (SN 15.14). Please check them against that text.",
+      "The opening gives only 'staying at Sāvatthī …pe…'. The monks are named as listeners because the Buddha addresses them (bhikkhave). Jeta's Grove is not mentioned in the abbreviated text, so it was left out.",
+      "'Saṅkhārā' in the filled-in closing line (sabbasaṅkhāresu) is taken in its broad sense, everything that comes from causes, not as 'impulses', the house word for the khandha.",
+      "The title \"Everyone Has Been Your Brother\" is a little stronger than the Pāli, which says such a being is \"not easy to find\" (na sulabharūpo), not that there is none. Would \"Hard to Find Someone Who Hasn't Been Your Brother\" be better?",
+      "The Pāli given here abbreviates with …pe…, so the passage about no first point, craving, and the cemeteries is filled in from the full wording earlier in this chapter (such as SN 15.14). I checked it from memory of that stock passage, so please compare it with the full text.",
+      "The word anamatagga in the abbreviated passage is debated: \"without a findable beginning\" or \"with an unthinkable beginning\". The draft follows the first, which fits the next line, pubbā koṭi na paññāyati."
+    ]
+  }
+}

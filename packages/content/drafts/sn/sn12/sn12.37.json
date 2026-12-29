@@ -1,0 +1,87 @@
+{
+  "uid": "sn12.37",
+  "status": "AI draft, not reviewed",
+  "title": "This Body Isn't Yours",
+  "subtitle": "The Buddha says the body belongs to no one, and shows what to look at instead. Told in plain modern English.",
+  "pali_name": "Natumhasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "not-self",
+    "cause and effect",
+    "body",
+    "karma",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:37:57.182Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1106,
+    "output_tokens": 3074
+  },
+  "passages": [
+    {
+      "from": "sn12.37:1.1",
+      "to": "sn12.37:1.3",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"This body isn't yours, and it isn't anyone else's either. See it as old karma: something put together, brought about by intention, and there to be felt.",
+      "pali": "Sāvatthiyaṁ viharati. “Nāyaṁ, bhikkhave, kāyo tumhākaṁ napi aññesaṁ. Purāṇamidaṁ, bhikkhave, kammaṁ abhisaṅkhataṁ abhisañcetayitaṁ vedaniyaṁ daṭṭhabbaṁ.",
+      "sujato": "At Sāvatthī. “Mendicants, this body doesn’t belong to you or to anyone else. It’s old deeds, and should be seen as produced by choices and intentions, as something to be felt."
+    },
+    {
+      "from": "sn12.37:2.1",
+      "to": "sn12.37:2.3",
+      "en": "\"A student of the noble ones, who has learned the teaching, looks carefully, and in the right way, at how one thing arises from another:\n\n\"'When this is here, that comes to be. When this arises, that arises. When this isn't here, that doesn't come to be. When this ends, that ends.\n\n*(This is often called Dependent Origination.)*",
+      "pali": "Tatra kho, bhikkhave, sutavā ariyasāvako paṭiccasamuppādaññeva sādhukaṁ yoniso manasi karoti: ‘iti imasmiṁ sati idaṁ hoti, imassuppādā idaṁ uppajjati; imasmiṁ asati idaṁ na hoti, imassa nirodhā idaṁ nirujjhati, yadidaṁ—",
+      "sujato": "A learned noble disciple carefully and rationally applies the mind to dependent origination itself: ‘So, when this exists, this comes to be; due to the arising of this, this arises. When this doesn’t exist, this doesn’t come to be; due to the cessation of this, this ceases. That is:"
+    },
+    {
+      "from": "sn12.37:2.4",
+      "to": "sn12.37:2.6",
+      "en": "\"'It goes like this. Not understanding how things really are leads to **acting on intentions**.\n\n\"'That leads to **consciousness**, the knowing in seeing, hearing, and thinking.\n\n\"'Consciousness leads to a **mind and body**.\n\n\"'A mind and body lead to the **six senses**: sight, hearing, smell, taste, touch, and the mind.\n\n\"'The senses lead to **contact** with the world.\n\n\"'Contact leads to **feelings**.\n\n\"'Feelings lead to **craving**.\n\n\"'Craving leads to **clinging**.\n\n\"'Clinging leads to **momentum** toward another life.\n\n\"'That momentum leads to **birth**.\n\n\"'And birth leads to **aging and death**, along with grief, pain, and despair.\n\n\"'That is how all this suffering comes about.",
+      "pali": "avijjāpaccayā saṅkhārā; saṅkhārapaccayā viññāṇaṁ …pe… evametassa kevalassa dukkhakkhandhassa samudayo hoti.",
+      "sujato": "Ignorance is a requirement for choices. Choices are a requirement for consciousness. … That is how this entire mass of suffering originates."
+    },
+    {
+      "from": "sn12.37:2.7",
+      "to": "sn12.37:2.9",
+      "en": "\"'But when that misunderstanding fades away and ends completely, acting on intentions ends. When that ends, consciousness ends. When consciousness ends, mind and body end. Then the six senses end, then contact, then feelings, then craving, then clinging, then the momentum toward another life, and then birth. When birth ends, aging and death end, along with grief, pain, and despair.\n\n\"'That is how all this suffering ends.'\"",
+      "pali": "Avijjāya tveva asesavirāganirodhā saṅkhāranirodho; saṅkhāranirodhā viññāṇanirodho …pe… evametassa kevalassa dukkhakkhandhassa nirodho hotī’”ti.",
+      "sujato": "When ignorance fades away and ceases with no residue left behind, choices cease. When choices cease, consciousness ceases. … That is how this entire mass of suffering ceases.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn12.37:2.10",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn12.37:1.1",
+        "problem": "\"Put together by past actions\" adds an agent the Pāli does not state: the body is itself called old karma, and is simply \"put together\"; the opening also says \"monks\" twice in a row.",
+        "pali": "Purāṇamidaṁ, bhikkhave, kammaṁ abhisaṅkhataṁ abhisañcetayitaṁ vedaniyaṁ daṭṭhabbaṁ",
+        "before": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, this body isn't yours, and it isn't anyone else's either. See it as old karma: something put together by past actions, brought about by intention, and there to be felt."
+      }
+    ],
+    "open_questions": [
+      "1.3 purāṇamidaṁ kammaṁ: the Pāli says the body \"is\" old karma. The commentary takes this to mean the body is produced by old karma, not that it is literally karma. The draft keeps \"see it as old karma\" and lets the next words carry the sense of being produced.",
+      "1.3 \"karma\" is used for kammaṁ because \"old actions\" reads oddly of a body. It is not on the house word list, so please confirm it.",
+      "1.3 abhisaṅkhataṁ abhisañcetayitaṁ vedaniyaṁ: \"by past actions\" fills in what the body is put together by, taken from purāṇaṁ kammaṁ. Vedaniyaṁ could mean \"to be felt\" or, following the commentary, \"a basis for feeling\". The draft uses \"there to be felt\".",
+      "2.2-2.3 the Pāli uses forms of \"this\" for both sides (imasmiṁ sati idaṁ hoti). The draft uses \"this\" and \"that\" so the two sides are easy to tell apart.",
+      "2.4 saṅkhārā in this chain is rendered \"acting on intentions\", which differs from the house word \"impulses\" for the khandha and from the wording in the published Kaccāna and Kassapa talks.",
+      "2.5 and 2.8 the Pāli abbreviates the chain with …pe…. The missing links are filled in from the standard twelve-part formula, with \"grief, pain, and despair\" shortening the usual longer list, as in the published talks.",
+      "1.3: The Pāli calls the body itself \"old karma\" (purāṇaṁ kammaṁ). The commentary takes this to mean that the body is produced by old karma. Should the text stay literal, or should a short note give the commentary's reading?",
+      "1.3: \"vedaniyaṁ\" can mean that the body is something to be felt, or that it is a basis for feeling. \"There to be felt\" follows the first reading. Is that the better choice?",
+      "2.4: \"Acting on intentions\" for saṅkhārā differs from the published talks (\"we act on what we want\"). Which wording should be the standard one in the chain of causes?"
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "uid": "an9.60",
+  "status": "AI draft, not reviewed",
+  "title": "What \"Ending\" Means",
+  "subtitle": "One monk asks another what the Buddha meant by \"ending,\" and the answer goes through nine stages of stillness. Told in plain modern English.",
+  "pali_name": "Nirodhasutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "focus",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:43:27.421Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1334,
+    "output_tokens": 5035
+  },
+  "passages": [
+    {
+      "from": "an9.60:1.1",
+      "to": "an9.60:1.1",
+      "en": "\"Friend, people talk about 'ending.' What did the Buddha say ending is?\"\n\n\"Friend, a monk goes into deep stillness, one stage at a time:\n\n1. He is away from the pleasures of the senses and away from bad states of mind. He enters the first stage and stays there. It has the joy and happiness that come from being apart from those things, and the mind is still thinking and exploring.\n2. In the second stage, the thinking and exploring go quiet. He's confident and his mind is unified, with the joy and happiness that come from stillness.\n3. In the third stage, the joy fades. He's balanced, mindful, and aware, and he feels happiness in his body. The noble ones say of this, 'Balanced and mindful, he lives happily.'\n4. In the fourth stage, pleasure and pain are gone, and the happiness and sadness he had before have ended. There's no pleasure or pain, only pure balance and mindfulness.\n5. He goes completely beyond perceptions of physical form. Perceptions of things pressing on the senses end, and he pays no attention to perceptions of difference. Seeing that 'space is infinite,' he stays in infinite space.\n6. He goes completely beyond that. Seeing that 'awareness is infinite,' he stays in infinite awareness.\n7. He goes completely beyond that. Seeing that 'there is nothing,' he stays in nothingness.\n8. He goes completely beyond that, and stays where there is neither perception nor non-perception.\n\n\"The Buddha called each of these ending, in a limited sense.\n\n\"Then, in the ninth stage, the monk goes completely beyond even that. He enters the ending of perception and feeling, and stays there. He sees with wisdom, and everything that polluted his mind is gone. This is what the Buddha called ending in the full sense.\"\n\n*(The original gives only the opening words. The rest is filled in from the matching talks around it.)*",
+      "pali": "“‘Nirodho, nirodho’ti, āvuso, vuccati ….",
+      "sujato": "“Reverend, they speak of ‘cessation’. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an9.60:1.2",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an9.60:1.1",
+        "problem": "The list numbers were one behind the stages they describe (item 1 was \"the second stage\"), and the filled-in formula dropped distinct steps: what the noble ones say of the third stage, the earlier happiness and sadness ending in the fourth, and the fading of perceptions and the thoughts \"space is infinite,\" \"awareness is infinite,\" and \"there is nothing\" in the formless stages.",
+        "pali": "‘Nirodho, nirodho’ti, āvuso, vuccati …. (The ellipsis stands for the standard formula, not printed in this segment: yaṃ taṃ ariyā ācikkhanti ‘upekkhako satimā sukhavihārī’ti; pubbeva somanassadomanassānaṃ atthaṅgamā; paṭighasaññānaṃ atthaṅgamā nānattasaññānaṃ amanasikārā ‘ananto ākāso’ti; ‘anantaṃ viññāṇan’ti; ‘natthi kiñcī’ti.)",
+        "before": "\"Friend, people talk about 'ending.' What did the Buddha say ending is?\"\n\n\"Friend, take a monk who is away from the pleasures of the senses and away from bad states of mind. He enters the first stage of deep stillness and stays there. It has joy and happiness that come from being apart from those things, and the mind is still thinking and exploring. The Buddha called this ending, in a limited sense.\n\n\"Then he goes further, one stage at a time:\n\n1. In the second stage, the thinking and exploring go quiet. He's confident and his mind is unified, with joy and happiness that come from stillness.\n2. In the third stage, the joy fades. He's balanced, mindful, and aware, and he feels happiness in his body.\n3. In the fourth stage, pleasure and pain are gone. There's only pure balance and mindfulness.\n4. He goes completely beyond perceptions of physical form, and stays in infinite space.\n5. He goes completely beyond that, and stays in infinite awareness.\n6. He goes completely beyond that, and stays in nothingness.\n7. He goes completely beyond that, and stays where there is neither perception nor non-perception.\n\n\"The Buddha called each of these ending too, in a limited sense.\n\n\"Then the monk goes completely beyond even that. He enters the ending of perception and feeling, and stays there. He sees with wisdom, and everything that polluted his mind is gone. This is what the Buddha called ending in the full sense.\"\n\n*(The original gives only the opening words. The rest is filled in from the matching talks around it.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is only the opening phrase followed by an ellipsis. Everything after the first sentence is supplied from the pattern of the neighbouring talks in AN 9 (such as AN 9.52 and AN 9.61), from memory because their text was not provided. Please check it against them, or cut the passage back to the opening if you prefer not to expand.",
+      "The segment names no speakers. Earlier talks in this series are between Udāyī and Ānanda, and they may be meant here too, but I left them unnamed. 'One monk asks another' in the subtitle rests on the address 'āvuso' and on that series.",
+      "'Nirodha' is rendered 'ending' to match the published talks. 'Cessation' is the usual technical term.",
+      "'Pariyāyena' and 'nippariyāyena', in the supplied text, are rendered 'in a limited sense' and 'in the full sense'. They could also be read as 'in a qualified way' and 'without qualification'.",
+      "'Āsavā', in the supplied text, is rendered 'everything that polluted his mind'. The house word list has no term for it.",
+      "The Pāli here is only the opening words, ‘Nirodho, nirodho’ti, āvuso, vuccati …. The question, the nine stages and the closing line are all supplied from the neighbouring talks (compare AN 9.61). Should the full version be published, or a very short one that points to the matching talk?",
+      "The supplied text rests on pariyāyena and nippariyāyena in the neighbouring talks, given here as \"in a limited sense\" and \"in the full sense.\" Is that the best plain wording for the pair?",
+      "In the supplied formula for infinite space, paṭighasaññā is given as \"perceptions of things pressing on the senses.\" Is that reading, sense impact rather than aversion, the one to keep?"
+    ]
+  }
+}

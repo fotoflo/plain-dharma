@@ -1,0 +1,83 @@
+{
+  "uid": "an3.49",
+  "status": "AI draft, not reviewed",
+  "title": "Three Times to Try Hard",
+  "subtitle": "Three things that call for real effort, from stopping bad states of mind to bearing terrible pain. Told in plain modern English.",
+  "pali_name": "Ātappakaraṇīyasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "effort",
+    "pain",
+    "mindfulness",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T21:11:06.714Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0834,
+    "output_tokens": 1901
+  },
+  "passages": [
+    {
+      "from": "an3.49:1.1",
+      "to": "an3.49:1.2",
+      "en": "\"Monks, there are three times when you should try hard. Which three?",
+      "pali": "“Tīhi, bhikkhave, ṭhānehi ātappaṁ karaṇīyaṁ. Katamehi tīhi?",
+      "sujato": "“In three situations, mendicants, you should be keen. What three?"
+    },
+    {
+      "from": "an3.49:1.3",
+      "to": "an3.49:1.3",
+      "en": "1. \"Try hard to keep bad, harmful states of mind from arising when they haven't arisen yet.\n2. \"Try hard to make good states of mind arise when they haven't arisen yet.\n3. \"Try hard to bear physical pain when it has arisen: pain that is intense, harsh, sharp, unpleasant, unwelcome, even deadly.",
+      "pali": "Anuppannānaṁ pāpakānaṁ akusalānaṁ dhammānaṁ anuppādāya ātappaṁ karaṇīyaṁ, anuppannānaṁ kusalānaṁ dhammānaṁ uppādāya ātappaṁ karaṇīyaṁ, uppannānaṁ sārīrikānaṁ vedanānaṁ dukkhānaṁ tibbānaṁ kharānaṁ kaṭukānaṁ asātānaṁ amanāpānaṁ pāṇaharānaṁ adhivāsanāya ātappaṁ karaṇīyaṁ.",
+      "sujato": "You should be keen to prevent bad, unskillful qualities from arising. You should be keen to give rise to skillful qualities. And you should be keen to endure physical pain—sharp, severe, acute, unpleasant, disagreeable, life-threatening."
+    },
+    {
+      "from": "an3.49:1.4",
+      "to": "an3.49:1.4",
+      "en": "\"Those are the three times when you should try hard.",
+      "pali": "Imehi tīhi, bhikkhave, ṭhānehi ātappaṁ karaṇīyaṁ.",
+      "sujato": "In these three situations, you should be keen."
+    },
+    {
+      "from": "an3.49:2.1",
+      "to": "an3.49:2.2",
+      "en": "\"When a monk tries hard in all three of these ways, he's called a monk who tries hard, who is wise and mindful, so that he puts an end to suffering in the right way.\"",
+      "pali": "Yato kho, bhikkhave, bhikkhu anuppannānaṁ pāpakānaṁ akusalānaṁ dhammānaṁ anuppādāya ātappaṁ karoti, anuppannānaṁ kusalānaṁ dhammānaṁ uppādāya ātappaṁ karoti, uppannānaṁ sārīrikānaṁ vedanānaṁ dukkhānaṁ tibbānaṁ kharānaṁ kaṭukānaṁ asātānaṁ amanāpānaṁ pāṇaharānaṁ adhivāsanāya ātappaṁ karoti. Ayaṁ vuccati, bhikkhave, bhikkhu ātāpī nipako sato sammā dukkhassa antakiriyāyā”ti.",
+      "sujato": "It’s a mendicant who is keen to prevent bad, unskillful qualities from arising. They’re keen to give rise to skillful qualities. And they’re keen to endure physical pain—sharp, severe, acute, unpleasant, disagreeable, life-threatening. This is called a mendicant who is keen, alert, and mindful so as to rightly make an end of suffering.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.49:2.3",
+      "pali": "Dasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an3.49:2.1",
+        "problem": "\"Completely\" mistranslates sammā, which means rightly or in the right way, and \"determined\" hides that ātāpī picks up the same word as the \"trying hard\" (ātappa) that runs through the whole talk.",
+        "pali": "bhikkhu ātāpī nipako sato sammā dukkhassa antakiriyāya",
+        "before": "\"When a monk tries hard in all three of these ways, he's called a monk who is determined, wise, and mindful, so that he completely puts an end to suffering.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli names no speaker or place. The talk is left as direct speech to the monks, without adding 'The Buddha said'. Should the site add its usual opening line?",
+      "'Dhammānaṁ' in 1.3 is translated 'states of mind'. The word is broader and could also be 'qualities' or 'things'.",
+      "'Sammā dukkhassa antakiriyāya' in 2.2 is a dative of purpose: 'for rightly making an end of suffering'. 'Sammā' is taken as 'completely', but it could be 'rightly', as Sujato has it.",
+      "'Nipako' in 2.2 is translated 'wise', in its usual sense of prudent or discerning. Sujato has 'alert'.",
+      "In 2.2, should sammā be read with antakiriyāya as \"rightly\" (in the right way), as corrected here, or can it carry the sense \"completely\", as the draft had it?",
+      "In 2.2, nipako can mean wise, prudent or alert. The draft's \"wise\" is kept; is that the best plain word here?"
+    ]
+  }
+}

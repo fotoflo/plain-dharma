@@ -1,0 +1,81 @@
+{
+  "uid": "sn9.12",
+  "status": "AI draft, not reviewed",
+  "title": "The Forest at Noon",
+  "subtitle": "Two short verses about the sound of a great forest at midday, one hearing fear in it and one hearing delight. Told in plain modern English.",
+  "pali_name": "Majjhanhikasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "fear",
+    "nature",
+    "solitude"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:22:46.692Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0954,
+    "output_tokens": 2790
+  },
+  "passages": [
+    {
+      "from": "sn9.12:1.1",
+      "to": "sn9.12:1.2",
+      "en": "A monk was once staying in a forest in Kosala. A god who lived in that forest went up to him and spoke this verse:",
+      "pali": "Ekaṁ samayaṁ aññataro bhikkhu kosalesu viharati aññatarasmiṁ vanasaṇḍe. Atha kho tasmiṁ vanasaṇḍe adhivatthā devatā yena so bhikkhu tenupasaṅkami; upasaṅkamitvā tassa bhikkhuno santike imaṁ gāthaṁ abhāsi:",
+      "sujato": "At one time one of the mendicants was staying in the land of the Kosalans in a certain forest grove. The deity haunting that forest approached that mendicant and spoke this verse in their presence:"
+    },
+    {
+      "from": "sn9.12:2.1",
+      "to": "sn9.12:2.4",
+      "en": "> \"At the hour of noon,  \n> with the birds all resting quietly,  \n> the great forest hums.  \n> To me, that feels frightening.\"",
+      "pali": "“Ṭhite majjhanhike kāle, sannisīvesu pakkhisu; Saṇateva brahāraññaṁ, taṁ bhayaṁ paṭibhāti maṁ.",
+      "sujato": "“In the still of high noon, when the birds have settled down, the mighty forest itself resounds— that strikes me as so scary!”"
+    },
+    {
+      "from": "sn9.12:3.1",
+      "to": "sn9.12:3.4",
+      "en": "> \"At the hour of noon,  \n> with the birds all resting quietly,  \n> the great forest hums.  \n> To me, that feels delightful.\"",
+      "pali": "Ṭhite majjhanhike kāle, sannisīvesu pakkhisu; Saṇateva brahāraññaṁ, sā rati paṭibhāti man”ti.",
+      "sujato": "“In the still of high noon, when the birds have settled down, the mighty forest itself resounds— that strikes me as so delightful!”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn9.12:1.1",
+        "problem": "\"In the land of the Kosalans\" is Sujato's phrase word for word, and it is stiffer than the plain place name.",
+        "pali": "kosalesu viharati aññatarasmiṁ vanasaṇḍe",
+        "before": "A monk was once staying in a forest in the land of the Kosalans. A god who lived in that forest went up to him and spoke this verse:"
+      },
+      {
+        "from": "sn9.12:2.1",
+        "problem": "The line \"when the birds have settled down\" is copied word for word from Sujato.",
+        "pali": "sannisīvesu pakkhisu",
+        "before": "> \"At the hour of noon,  \n> when the birds have settled down,  \n> the great forest hums.  \n> To me, that feels frightening.\""
+      },
+      {
+        "from": "sn9.12:3.1",
+        "problem": "The line \"when the birds have settled down\" is copied word for word from Sujato, and it must match the first verse.",
+        "pali": "sannisīvesu pakkhisu",
+        "before": "> \"At the hour of noon,  \n> when the birds have settled down,  \n> the great forest hums.  \n> To me, that feels delightful.\""
+      }
+    ],
+    "open_questions": [
+      "Who speaks the second verse? The Pāli doesn't say. It reads most naturally as the monk's reply, and Sujato also punctuates it as a separate speech. But the text introduces only the god's verse, and the closing quotation marker (ti) comes only at the very end. The draft gives the second verse its own quotation marks and does not name a speaker. Should a short note say that it is probably the monk's answer?",
+      "Saṇateva (2.3, 3.3) can be read as saṇate + eva (the forest really does sound) or saṇate + iva (it seems to sound). The draft follows the first reading, as Sujato does. The verb covers a range of sounds, and \"hums\" is a choice for a low, general noise at midday.",
+      "Devatā (1.2) does not show whether the being is male or female. The draft says \"a god\", to match the house style of keeping gods as gods. \"Spirit\" would also fit a being who lives in a forest.",
+      "Who speaks the second verse? The Pāli names no new speaker, and in the text given here one pair of quote marks runs over both verses (it opens at 2.1 and closes only at 3.4), which would make both the god's words. Sujato closes and reopens the quotes, which suggests the monk is answering, as the Buddha answers a god in the similar exchange at SN 1.15. The draft also uses separate quotes but does not say who replies. A Pāli reader should decide whether to add a line such as \"The monk answered:\" or a short note.",
+      "Saṇateva can be read as saṇati + eva (the forest really does sound) or saṇati + iva (it seems to sound). The draft's \"hums\" follows the first reading. Should it be kept?"
+    ]
+  }
+}

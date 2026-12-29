@@ -1,0 +1,83 @@
+{
+  "uid": "iti3",
+  "status": "AI draft, not reviewed",
+  "title": "Give Up Confusion",
+  "subtitle": "The Buddha names one thing to give up, and makes a promise to anyone who does. Told in plain modern English.",
+  "pali_name": "Mohasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "rebirth",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:20:42.873Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0799,
+    "output_tokens": 1810
+  },
+  "passages": [
+    {
+      "from": "iti3:1.1",
+      "to": "iti3:1.1",
+      "en": "This was said by the Buddha, the awakened one. That's what I heard.",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti3:2.1",
+      "to": "iti3:2.5",
+      "en": "\"Monks, give up one thing, and I guarantee that you'll be non-returners. Which one thing? Confusion. Give up that one thing, monks, and I guarantee that you'll be non-returners.\"\n\n*(A non-returner is someone who will never be born in this world again. It's the last stage before full awakening.)*",
+      "pali": "“Ekadhammaṁ, bhikkhave, pajahatha; ahaṁ vo pāṭibhogo anāgāmitāya. Katamaṁ ekadhammaṁ? Mohaṁ, bhikkhave, ekadhammaṁ pajahatha; ahaṁ vo pāṭibhogo anāgāmitāyā”ti.",
+      "sujato": "“Mendicants, give up one thing and I guarantee you non-return. What one thing? Delusion is the one thing. Give it up, and I guarantee you non-return.”"
+    },
+    {
+      "from": "iti3:2.6",
+      "to": "iti3:2.7",
+      "en": "That's what the Buddha said. And about this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti3:3.1",
+      "to": "iti3:3.6",
+      "en": "> \"Lost in confusion,  \n> beings go to a bad rebirth.  \n> Those who see deeply  \n> fully understand that confusion  \n> and give it up.  \n> Once they've given it up,  \n> they never come back  \n> to this world again.\"",
+      "pali": "“Yena mohena mūḷhāse, sattā gacchanti duggatiṁ; Taṁ mohaṁ sammadaññāya, pajahanti vipassino; Pahāya na punāyanti, imaṁ lokaṁ kudācanan”ti.",
+      "sujato": "“When overcome by delusion beings go to a bad place. Having rightly understood that delusion, the discerning give it up. Once they’ve given it up, they never return to this world.”"
+    },
+    {
+      "from": "iti3:4.1",
+      "to": "iti3:4.1",
+      "en": "This too was said by the Buddha. That's what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti3:4.2",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "\"Arahatā\" (1.1) is given as \"the awakened one\". It literally means \"the worthy one\" or \"perfected one\", and the house list has no set word for it. Check that this matches the other Itivuttaka talks.",
+      "\"Moha\" is given as \"confusion\", following the published talks. The usual translation is \"delusion\".",
+      "\"Duggatiṁ\" (3.2) literally means \"a bad destination\". It is given as \"a bad rebirth\", since the word refers to where beings are reborn.",
+      "\"Vipassino\" (3.4) is given as \"those who see deeply\". It could also mean people who practice insight meditation (vipassanā) in particular.",
+      "\"Tatthetaṁ iti vuccati\" (2.7) literally means \"on this, it is said\". The word \"verse\" was added to introduce the lines that follow. The Pāli doesn't say outright who speaks them, though the closing line credits the Buddha.",
+      "iti3:1.1: \"arahatā\" (the arahant, the worthy or perfected one) is given as \"the awakened one\", but the house list uses \"awakened\" for bodhi. The published talks do use \"fully awakened\" for arahants, so it may stand. Whichever wording is chosen should be the same across all the Itivuttaka talks.",
+      "iti3:3.3: \"sammadaññāya\" is given as \"fully understand\". \"Sammā\" can mean \"rightly\" or \"completely\", so \"rightly understand\" is also possible."
+    ]
+  }
+}

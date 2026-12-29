@@ -1,0 +1,74 @@
+{
+  "uid": "sn50.23-34",
+  "status": "AI draft, not reviewed",
+  "title": "Twelve Talks on the Five Powers",
+  "subtitle": "A chapter the original shortens to one line, with a short verse listing its twelve talks. Told in plain modern English.",
+  "pali_name": "Balakaraṇīyavagga",
+  "category": "Working with your mind",
+  "tags": [
+    "effort",
+    "faith",
+    "mindfulness",
+    "focus",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:05:05.488Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0937,
+    "output_tokens": 2950
+  },
+  "passages": [
+    {
+      "from": "sn50.23-34:1.1",
+      "to": "sn50.23-34:1.1",
+      "en": "(The chapter on work that takes strength should be told in full here.)\n\n*(The original doesn't write the talks out. The same twelve are told earlier in this collection about the eightfold path. Here they are about the five powers: faith, energy, mindfulness, stillness, and wisdom.)*",
+      "pali": "(Balakaraṇīyavaggo vitthāretabbo.)",
+      "sujato": "(Tell in full as in the chapter on hard work at SN 45.149–160.)"
+    },
+    {
+      "from": "sn50.23-34:2.0",
+      "to": "sn50.23-34:2.4",
+      "heading": "The Twelve Talks",
+      "en": "Here is the verse that lists them:\n\n> Strength, a seed, and a dragon,  \n> a tree, a pot, a spike of grain,  \n> the sky, and two about clouds,  \n> a boat, visitors, and a river.",
+      "pali": "Tassuddānaṁ Balaṁ bījañca nāgo ca, rukkho kumbhena sūkiyā; Ākāsena ca dve meghā, nāvā āgantukā nadīti.",
+      "sujato": "Hard work, seeds, and dragons, a tree, a pot, and a spike, the atmosphere, and two on clouds, a ship, a guest house, and a river."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn50.23-34:1.1",
+        "problem": "\"The chapter on hard work\" takes over Sujato's title and loses the word \"strength\" (bala), and the note says the original gives only this instruction although a verse follows.",
+        "pali": "Balakaraṇīyavaggo vitthāretabbo",
+        "before": "(The chapter on hard work should be told in full here.)\n\n*(The original gives only this instruction. The same twelve talks are told earlier in this collection about the eightfold path. Here they are about the five powers: faith, energy, mindfulness, stillness, and wisdom.)*"
+      },
+      {
+        "from": "sn50.23-34:2.0",
+        "problem": "The first line, \"Hard work, seeds, and dragons,\" is Sujato's line word for word, and balaṁ means \"strength\"; the seed and the nāga are also singular in the Pāli.",
+        "pali": "Balaṁ bījañca nāgo ca",
+        "before": "Here is the verse that lists them:\n\n> Hard work, seeds, and dragons,  \n> a tree, a pot, a spike of grain,  \n> the sky, and two about clouds,  \n> a ship, visitors, and a river."
+      }
+    ],
+    "open_questions": [
+      "The Pāli gives only an instruction to tell the chapter in full. I kept it as an instruction and explained it in a note, and did not write out the twelve talks. They could be built from SN 45.149-160, with the five powers in place of the eightfold path. Should the site do that, or link to those talks?",
+      "The note naming the five powers and pointing to the earlier chapter is not in these segments. It rests on the subject of this section (SN 50, on the powers) and the parallel chapter SN 45.149-160.",
+      "'Nāgo' can mean a dragon-like serpent, an elephant, or a cobra. I chose 'dragons' because the matching talk, SN 45.151, has nāgas growing in the Himalayas and making their way down to the ocean.",
+      "'Sūkiyā' is a rare word. I took it as a spike of rice or barley, following the simile in the matching talk, SN 45.154.",
+      "'Āgantukā' literally means visitors or newcomers. Sujato has 'a guest house', after the simile in the matching talk, SN 45.159. I kept the literal word.",
+      "nāgo: \"dragon\" is used here, but nāgas are serpent beings, so \"serpent\" is also possible. The choice should match the full version of the talk at SN 45.151.",
+      "āgantukā literally means \"visitors\" or \"guests\", while the talk it points to (SN 45.159) is about a guest house. Should the verse keep the literal word or name the guest house?",
+      "balakaraṇīya is translated here as \"work that takes strength\". The chapter title should match whatever is used for SN 45.149–160."
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "uid": "ja7",
+  "status": "AI draft, not reviewed",
+  "title": "The Wood Gatherer",
+  "subtitle": "A son asks the king, his father, to take care of him, in a single verse from the stories of past lives. Told in plain modern English.",
+  "pali_name": "7. Kaṭṭhahārijātaka",
+  "category": "Everyday life",
+  "tags": [
+    "family",
+    "kings"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:28:45.901Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0598,
+    "output_tokens": 1440
+  },
+  "passages": [
+    {
+      "from": "ja7:1.1",
+      "to": "ja7:1.4",
+      "en": "> \"Great king, I am your son.  \n> Ruler of the people, take care of me.  \n> The king takes care even of other people,  \n> so why not his own child?\"",
+      "pali": "“Putto tyāhaṁ mahārāja, tvaṁ maṁ posa janādhipa; Aññepi devo poseti, kiñca devo sakaṁ pajan”ti.",
+      "sujato": "I am your son, Great King! Provide for me, ruler of the people. The king provides for others, what then of his own offspring?"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja7:2.1",
+      "pali": "Kaṭṭhahārijātakaṁ sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja7:1.1",
+        "problem": "\"Takes care of others too\" sounds as if the king already takes care of his son and adds others, but \"pi\" here means \"even others\", which sets up the contrast with his own child.",
+        "pali": "Aññepi devo poseti, kiñca devo sakaṁ pajaṁ",
+        "before": "> \"Great king, I am your son.  \n> Ruler of the people, take care of me.  \n> The king takes care of others too,  \n> so why not his own child?\""
+      }
+    ],
+    "open_questions": [
+      "The source gives only the verse. The story around it (a king, a woman gathering wood, and the son he doesn't admit is his) comes from the later commentary, so it is left out of the translation. Should the page add a short note about it? The title makes little sense without the story.",
+      "The verse doesn't name its speaker. The commentary says it is the boy, the Buddha in a past life. Only what the verse itself shows, a son speaking to his father the king, is used in the subtitle.",
+      "\"Kiñca\" in the last line is read as a rhetorical question: if the king looks after others, how much more should he look after his own child? It is translated as \"so why not his own child?\" Sujato takes it in much the same way.",
+      "\"Pajaṁ\" can mean one child or offspring in general. \"Child\" was chosen because the speaker is talking about himself.",
+      "\"Deva\" (literally \"god\") is used here as a respectful title for a king, so it is translated as \"the king\".",
+      "In ja7:1.4, \"kiñca\" can be read as a reproach (\"so why not his own child?\") or as \"how much more his own child!\" The draft's reproachful question is kept; a Pāli reader should confirm it."
+    ]
+  }
+}

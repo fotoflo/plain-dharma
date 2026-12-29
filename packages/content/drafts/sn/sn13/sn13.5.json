@@ -1,0 +1,79 @@
+{
+  "uid": "sn13.5",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Little Balls and the Whole Earth",
+  "subtitle": "The Buddha compares the suffering that's over with the little that's left, for someone who has seen the truth. Told in plain modern English.",
+  "pali_name": "Pathavīsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "freedom",
+    "wisdom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:46:41.066Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1029,
+    "output_tokens": 3014
+  },
+  "passages": [
+    {
+      "from": "sn13.5:1.1",
+      "to": "sn13.5:1.4",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, imagine a man puts seven little balls, each the size of a jujube seed, down on the great earth. What do you think? Which is more: the seven little balls he put down, or the great earth?\"",
+      "pali": "Sāvatthiyaṁ viharati. “Seyyathāpi, bhikkhave, puriso mahāpathaviyā satta kolaṭṭhimattiyo guḷikā upanikkhipeyya. Taṁ kiṁ maññatha, bhikkhave, katamaṁ nu kho bahutaraṁ, yā vā satta kolaṭṭhimattiyo guḷikā upanikkhittā yā vā mahāpathavī”ti?",
+      "sujato": "At Sāvatthī. “Mendicants, suppose a person was to place seven clay balls the size of jujube seeds on the great earth. What do you think, mendicants? Which is more: the seven clay balls the size of jujube seeds, or the great earth?”"
+    },
+    {
+      "from": "sn13.5:2.1",
+      "to": "sn13.5:2.3",
+      "en": "\"The great earth is much more, sir. The seven little balls are tiny. Next to the great earth, they don't come to a hundredth of it, or a thousandth, or even a hundred-thousandth.\"",
+      "pali": "“Etadeva, bhante, bahutaraṁ, yadidaṁ mahāpathavī; appamattikā satta kolaṭṭhimattiyo guḷikā upanikkhittā. Neva satimaṁ kalaṁ upenti na sahassimaṁ kalaṁ upenti na satasahassimaṁ kalaṁ upenti mahāpathaviṁ upanidhāya satta kolaṭṭhimattiyo guḷikā upanikkhittā”ti.",
+      "sujato": "“Sir, the great earth is certainly more. The seven clay balls the size of jujube seeds are tiny. Compared to the great earth, it’s not nearly a hundredth, a thousandth, or a hundred thousandth part.”"
+    },
+    {
+      "from": "sn13.5:2.4",
+      "to": "sn13.5:2.4",
+      "en": "\"It's the same, monks, for a noble disciple, someone who sees clearly and has understood the truth. The suffering that's over and done with is much more, and what's left is tiny. What's left is seven more lives at most. Next to all the suffering that's gone, that doesn't come to a hundredth of it, or a thousandth, or even a hundred-thousandth.\n\n\"That's how much good it does to understand the teaching, monks. That's how much good it does to gain the eye that sees it.\"\n\n*(This person is often called a stream-enterer: someone who has reached the first stage of awakening.)*",
+      "pali": "“Evameva kho, bhikkhave …pe…",
+      "sujato": "“In the same way, for a noble disciple, the suffering that’s over and done with is more …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn13.5:2.5",
+      "pali": "dhammacakkhupaṭilābho”ti."
+    },
+    {
+      "id": "sn13.5:2.6",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn13.5:2.4",
+        "problem": "\"There are seven more lives at most\" stands alone as a loose remark, but in the full wording that …pe… stands for, the seven lives at most are the very suffering that is left and being measured, which is what the seven balls stand for.",
+        "pali": "…pe… (full wording in SN 13.1: purimaṁ dukkhakkhandhaṁ parikkhīṇaṁ pariyādiṇṇaṁ upanidhāya yadidaṁ sattakkhattuṁparamatā)",
+        "before": "\"It's the same, monks, for a noble disciple, someone who sees clearly and has understood the truth. The suffering that's over and done with is much more, and what's left is tiny. Next to all the suffering that's gone, what's left doesn't come to a hundredth of it, or a thousandth, or even a hundred-thousandth. There are seven more lives at most.\n\n\"That's how much good it does to understand the teaching, monks. That's how much good it does to gain the eye that sees it.\"\n\n*(This person is often called a stream-enterer: someone who has reached the first stage of awakening.)*"
+      }
+    ],
+    "open_questions": [
+      "2.4: The Pāli breaks off at \"Evameva kho, bhikkhave …pe…\". The ending is filled in from memory of the full version in SN 13.1 (the noble disciple, the suffering that is used up, the \"seven times at most\", and the closing lines on dhammābhisamaya and dhammacakkhu). That text wasn't supplied here, so please check the wording against SN 13.1.",
+      "1.2: \"Guḷikā\" just means little balls or pellets. Sujato has \"clay balls\", but the Pāli here doesn't name the material, so \"clay\" is left out.",
+      "1.2: \"Kolaṭṭhi\" is the stone or seed of the jujube fruit. \"Jujube seed\" is kept, though some readers may not know the fruit.",
+      "2.4: The closing note on the stream-enterer is an added explanation. The Pāli doesn't use that term here, but \"seven times at most\" is the standard description of one.",
+      "The Pāli of 2.4 is cut short with …pe…, and the draft fills it in from the first talk of this chapter (SN 13.1). I checked that wording from memory, since it isn't in the supplied segments. Please confirm it against the SN 13.1 text, including the closing lines on dhammābhisamayo and dhammacakkhupaṭilābho."
+    ]
+  }
+}

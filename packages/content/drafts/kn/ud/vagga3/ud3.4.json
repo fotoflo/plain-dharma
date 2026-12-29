@@ -1,0 +1,81 @@
+{
+  "uid": "ud3.4",
+  "status": "AI draft, not reviewed",
+  "title": "Steady as a Mountain",
+  "subtitle": "The Buddha sees Sāriputta sitting in meditation and speaks a short verse. Told in plain modern English.",
+  "pali_name": "Sāriputtasutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "peace",
+    "mindfulness",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:09:45.241Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0798,
+    "output_tokens": 1874
+  },
+  "passages": [
+    {
+      "from": "ud3.4:1.1",
+      "to": "ud3.4:1.2",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery given by Anāthapiṇḍika.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery."
+    },
+    {
+      "from": "ud3.4:1.3",
+      "to": "ud3.4:1.4",
+      "en": "Sāriputta, one of his leading monks, was sitting not far from him. His legs were crossed, his body was straight, and he had set up his mindfulness in front of him. The Buddha saw him sitting there like that.",
+      "pali": "Tena kho pana samayena āyasmā sāriputto bhagavato avidūre nisinno hoti pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya parimukhaṁ satiṁ upaṭṭhapetvā. Addasā kho bhagavā āyasmantaṁ sāriputtaṁ avidūre nisinnaṁ pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya parimukhaṁ satiṁ upaṭṭhapetvā.",
+      "sujato": "Now at that time Venerable Sāriputta was sitting not far from the Buddha, cross-legged, his body set straight, and mindfulness brought to the present. The Buddha saw him meditating there."
+    },
+    {
+      "from": "ud3.4:2.1",
+      "to": "ud3.4:2.1",
+      "en": "The Buddha understood what this meant, and he was moved to speak this verse:",
+      "pali": "Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi:",
+      "sujato": "Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment:"
+    },
+    {
+      "from": "ud3.4:3.1",
+      "to": "ud3.4:3.4",
+      "en": "> \"A mountain of solid rock  \n> stands firm and doesn't move.  \n> So too, when confusion has ended,  \n> a monk, like a mountain, doesn't shake.\"",
+      "pali": "“Yathāpi pabbato selo, acalo suppatiṭṭhito; Evaṁ mohakkhayā bhikkhu, pabbatova na vedhatī”ti.",
+      "sujato": "“As a rocky mountain is unwavering and well grounded, so when delusion ends, a monk, like a mountain, doesn’t tremble.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud3.4:3.5",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ud3.4:1.3",
+        "problem": "\"Mindful of what was right in front of him\" makes the things in front of Sāriputta the object of his mindfulness, but the Pāli says he had set up mindfulness itself in front of him.",
+        "pali": "parimukhaṁ satiṁ upaṭṭhapetvā",
+        "before": "Sāriputta, one of his leading monks, was sitting not far from him. His legs were crossed, his body was straight, and he was mindful of what was right in front of him. The Buddha saw him sitting there like that."
+      }
+    ],
+    "open_questions": [
+      "1.3 parimukhaṁ satiṁ upaṭṭhapetvā: parimukhaṁ is literally 'around the mouth' or 'in front', and its exact sense is disputed (a spot near the mouth or nose, in front of one, or simply present). I chose 'mindful of what was right in front of him', in line with the published mindfulness talk.",
+      "3.3 mohakkhayā: this is an ablative, 'from the ending of confusion', so it can be read as causal ('because confusion has ended') or temporal. I used 'when confusion has ended'. 'Confusion' for moha follows the published talks.",
+      "1.2 and 1.3: 'given by' Anāthapiṇḍika and 'one of his leading monks' are short identifications from common knowledge. The Pāli says only 'Anāthapiṇḍika's monastery' and 'Venerable Sāriputta'.",
+      "parimukhaṁ (1.3, 1.4) is disputed: it may mean literally 'in front', 'around the mouth or face' (as a place to attend to the breath), or 'to the fore', meaning foremost in the mind. The correction keeps the literal 'in front of him'. Should the site use one fixed wording for this stock phrase?"
+    ]
+  }
+}

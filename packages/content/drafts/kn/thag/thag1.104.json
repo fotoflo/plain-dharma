@@ -1,0 +1,60 @@
+{
+  "uid": "thag1.104",
+  "status": "AI draft, not reviewed",
+  "title": "Light as Cotton on the Wind",
+  "subtitle": "A short poem by a monk named Khitaka about how joy makes his body feel. Told in plain modern English.",
+  "pali_name": "Khitakattheragāthā",
+  "category": "Meditation",
+  "tags": [
+    "happiness",
+    "body",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:12:40.478Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0556,
+    "output_tokens": 1211
+  },
+  "passages": [
+    {
+      "from": "thag1.104:1.1",
+      "to": "thag1.104:1.4",
+      "en": "> \"How light my body is,  \n> touched by great joy and happiness!  \n> Like cotton blown by the wind,  \n> my body seems to float.\"",
+      "pali": "“Lahuko vata me kāyo, Phuṭṭho ca pītisukhena vipulena; Tūlamiva eritaṁ mālutena, Pilavatīva me kāyo”ti.",
+      "sujato": "Hey! My body is light, full of so much rapture and happiness. My body feels like it’s floating, like cotton in a gale."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.104:1.5",
+      "pali": "… Khitako thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.104:1.1",
+        "problem": "\"Beyond measure\" overstates vipulena, which means abundant or great, not measureless (that would be appamāṇa), and \"a tuft of\" is not in the Pāli.",
+        "pali": "Phuṭṭho ca pītisukhena vipulena; Tūlamiva eritaṁ mālutena",
+        "before": "> \"How light my body is,  \n> touched by joy and happiness beyond measure!  \n> Like a tuft of cotton blown by the wind,  \n> my body seems to float.\""
+      }
+    ],
+    "open_questions": [
+      "Pilavati (1.4) can mean float, drift or leap. I chose 'float', which fits the cotton image and agrees with Sujato.",
+      "Pītisukha (1.2) can be read as 'joy and happiness' or as 'the happiness of joy'. I took it as a pair, as Sujato does.",
+      "Vipulena (1.2) means abundant or vast. 'Beyond measure' is slightly stronger than the literal sense; 'vast joy and happiness' is a closer alternative.",
+      "The verse itself doesn't name its speaker. Khitaka's name comes only from the title line, so it appears only in the subtitle.",
+      "Should phuṭṭho in 1.2 be read literally as \"touched\", or as \"filled\" or \"pervaded\" (as if phuṭa), as in the stock descriptions of joy and happiness spreading through the body in deep meditation? The translation keeps \"touched\"."
+    ]
+  }
+}

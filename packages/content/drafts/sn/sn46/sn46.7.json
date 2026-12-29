@@ -1,0 +1,78 @@
+{
+  "uid": "sn46.7",
+  "status": "AI draft, not reviewed",
+  "title": "Like Rafters Leaning to the Peak",
+  "subtitle": "The Buddha compares a monk who practices the seven qualities of awakening to the rafters of a peaked roof. Told in plain modern English.",
+  "pali_name": "Kūṭāgārasutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "mindfulness",
+    "focus",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:31:49.062Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.087,
+    "output_tokens": 2129
+  },
+  "passages": [
+    {
+      "from": "sn46.7:1.1",
+      "to": "sn46.7:1.2",
+      "en": "\"Monks, think of a house with a peaked roof. All its rafters, every one of them, lean toward the peak, slope toward the peak, and point toward the peak.\n\n\"In the same way, a monk who develops the seven qualities of awakening, and practices them again and again, leans toward nirvana, slopes toward nirvana, and points toward nirvana.",
+      "pali": "“Seyyathāpi, bhikkhave, kūṭāgārassa yā kāci gopānasiyo, sabbā tā kūṭaninnā kūṭapoṇā kūṭapabbhārā; evameva kho, bhikkhave, bhikkhu satta bojjhaṅge bhāvento satta bojjhaṅge bahulīkaronto nibbānaninno hoti nibbānapoṇo nibbānapabbhāro.",
+      "sujato": "“Mendicants, the rafters of a bungalow all slant, slope, and incline to the peak. In the same way, a mendicant who develops and cultivates the seven awakening factors slants, slopes, and inclines to extinguishment."
+    },
+    {
+      "from": "sn46.7:2.1",
+      "to": "sn46.7:2.3",
+      "en": "\"And how does he do that? He develops these seven:\n\n1. Staying mindful\n2. Looking closely into the teaching\n3. Energy\n4. Joy\n5. Calm\n6. Deep focus\n7. Balance\n\n\"Each one, as he develops it, rests on seclusion, on the fading away of wanting, and on ending. And each one ripens into letting go.\n\n*(These are often called the Seven Factors of Awakening.)*",
+      "pali": "Kathañca, bhikkhave, bhikkhu satta bojjhaṅge bhāvento satta bojjhaṅge bahulīkaronto nibbānaninno hoti nibbānapoṇo nibbānapabbhāro? Idha, bhikkhave, bhikkhu satisambojjhaṅgaṁ bhāveti vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ …pe… upekkhāsambojjhaṅgaṁ bhāveti vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ.",
+      "sujato": "And how does a mendicant who develops the seven awakening factors slant, slope, and incline to extinguishment? It’s when a mendicant develops the awakening factors of mindfulness, investigation of principles, energy, rapture, tranquility, immersion, and equanimity, which rely on seclusion, fading away, and cessation, and ripen as letting go."
+    },
+    {
+      "from": "sn46.7:2.4",
+      "to": "sn46.7:2.4",
+      "en": "\"That's how a monk who develops the seven qualities of awakening, and practices them again and again, leans toward nirvana, slopes toward nirvana, and points toward nirvana.\"",
+      "pali": "Evaṁ kho, bhikkhave, bhikkhu satta bojjhaṅge bhāvento satta bojjhaṅge bahulīkaronto nibbānaninno hoti nibbānapoṇo nibbānapabbhāro”ti.",
+      "sujato": "That’s how a mendicant who develops and cultivates the seven awakening factors slants, slopes, and inclines to extinguishment.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn46.7:2.5",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn46.7:2.1",
+        "problem": "\"Stepping back\" loses the meaning of viveka (seclusion, being apart), and the sentence \"with the support of stepping back, of wanting fading away, and of ending\" is stiff and hard to follow on a first reading.",
+        "pali": "vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ",
+        "before": "\"And how does he do that? He develops these seven:\n\n1. Staying mindful\n2. Looking closely into the teaching\n3. Energy\n4. Joy\n5. Calm\n6. Deep focus\n7. Balance\n\n\"He develops each one with the support of stepping back, of wanting fading away, and of ending, and each one ripens into letting go.\n\n*(These are often called the Seven Factors of Awakening.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli names only the first and last of the seven qualities (mindfulness and balance) and abbreviates the rest with …pe…. The five in between are filled in from the standard list, as Sujato also does.",
+      "Dhammavicaya, the second quality, is only implied here by the abbreviation. It can mean looking into the teaching or looking into things as they are experienced (Sujato: 'investigation of principles'). I chose 'looking closely into the teaching'.",
+      "Viveka, virāga and nirodha have no stated object in the Pāli. 'Stepping back' stands for viveka (seclusion, separation). 'Wanting fading away' takes virāga as the fading of desire, though it could be fading away more generally. 'Ending' is left without an object, as in the Pāli.",
+      "Vossagga is rendered 'letting go'. Some readers take vossaggapariṇāmi as 'ending in release' or 'maturing in relinquishment'.",
+      "A kūṭāgāra is a building with a peaked roof, sometimes a grand hall or an upper room. I used 'a house with a peaked roof' because the simile depends only on the rafters meeting at the peak.",
+      "In vivekanissita, is viveka best read here as physical seclusion, as the mind being apart from harmful states, or as both? \"Seclusion\" leaves this open.",
+      "Nirodha has no stated object in the Pāli. Should \"ending\" stay bare, or be spelled out as the ending of suffering?",
+      "The second factor, dhammavicaya, is hidden by the …pe… in this text. Does dhamma there mean the teaching, as in the draft, or mental qualities and phenomena more broadly?"
+    ]
+  }
+}

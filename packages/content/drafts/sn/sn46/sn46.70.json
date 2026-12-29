@@ -1,0 +1,60 @@
+{
+  "uid": "sn46.70",
+  "status": "AI draft, not reviewed",
+  "title": "Finding No Delight in the World",
+  "subtitle": "A very short talk on what comes from seeing nothing in the whole world to delight in. Told in plain modern English.",
+  "pali_name": "Anabhiratisutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:41:08.727Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0859,
+    "output_tokens": 2759
+  },
+  "passages": [
+    {
+      "from": "sn46.70:1.1",
+      "to": "sn46.70:1.1",
+      "en": "The Buddha said to the monks:\n\n\"Seeing nothing to delight in anywhere in the world: when you develop this way of seeing and practice it often, it bears great fruit and does great good.\n\n\"How do you develop it to get that great fruit and great good? You develop it together with each of the seven things that lead to awakening:\n\n1. Mindfulness\n2. Looking into the teaching\n3. Energy\n4. Joy\n5. Calm\n6. Stillness of mind\n7. Balance\n\n\"You develop each one relying on seclusion, on fading away, and on ending, and it ripens in letting go. That's how this way of seeing bears great fruit and does great good.\"",
+      "pali": "“Sabbaloke anabhiratisaññā, bhikkhave …pe…”",
+      "sujato": "“Mendicants, when the perception of dissatisfaction with the whole world is developed and cultivated it’s very fruitful and beneficial. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn46.70:1.2",
+      "pali": "catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn46.70:1.1",
+        "problem": "The draft opens with a command, \"Learn to see...\", but the Pāli only states what this perception does when it is developed; \"How do you develop it so that it does?\" is also stiff.",
+        "pali": "Sabbaloke anabhiratisaññā, bhikkhave …pe… (filled in from the pattern in SN 46.57: bhāvitā bahulīkatā mahapphalā hoti mahānisaṁsā)",
+        "before": "The Buddha said to the monks:\n\n\"Learn to see the whole world as nothing to delight in. When you develop this way of seeing and practice it often, it bears great fruit and does great good.\n\n\"How do you develop it so that it does? You develop it together with each of the seven things that lead to awakening:\n\n1. Mindfulness\n2. Looking into the teaching\n3. Energy\n4. Joy\n5. Calm\n6. Stillness of mind\n7. Balance\n\n\"You develop each one relying on seclusion, on fading away, and on ending, and it ripens in letting go. That's how this way of seeing bears great fruit and does great good.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli gives only the topic, 'perception of non-delight in the whole world, monks', and then …pe…. The rest is filled in from the pattern used across this series (in full at SN 46.57 and SN 46.76). Please check that you want this much restored, as Sujato's English stops after 'very fruitful and beneficial'.",
+      "The full pattern also has further rounds: that the practice leads to one of two results (full awakening in this life or, if something is still held on to, non-return), and that it leads to great good, great safety from what binds us, great stirring of the heart, and great ease. These are left out here because the Pāli of this talk doesn't spell them out. Should they be added?",
+      "Anabhirati is translated as finding nothing 'to delight in'. Sujato has 'dissatisfaction'. The word literally means not delighting, and 'dissatisfaction' could suggest ordinary discontent.",
+      "The speaker line 'The Buddha said to the monks' is supplied from the address 'bhikkhave' and the setting of the collection. It isn't in the segment.",
+      "The Pāli here is only a title phrase and …pe…, so everything after the opening words is filled in from the pattern in SN 46.57. That talk also goes on to say that the practice leads to one of two fruits (full awakening in this life or, if something is left over, non-return), and to great benefit, safety, a sense of urgency, and living at ease. Should those sections be filled in here too, or is the opening section enough?",
+      "Is \"seeing nothing to delight in\" the best plain wording for anabhiratisaññā, or should it describe the person's own lack of delight (\"the perception of not delighting in the whole world\")?"
+    ]
+  }
+}

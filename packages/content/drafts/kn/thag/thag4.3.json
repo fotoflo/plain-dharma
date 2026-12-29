@@ -1,0 +1,73 @@
+{
+  "uid": "thag4.3",
+  "status": "AI draft, not reviewed",
+  "title": "Sabhiya on Quarrels and Respect",
+  "subtitle": "Four short verses by the monk Sabhiya on death, quarrels, careless practice, and respect. Told in plain modern English.",
+  "pali_name": "Sabhiyattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "conflict",
+    "death",
+    "community"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:16:45.208Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0857,
+    "output_tokens": 2140
+  },
+  "passages": [
+    {
+      "from": "thag4.3:1.1",
+      "to": "thag4.3:1.4",
+      "en": "> \"Other people don't understand  \n> that all of us here must die.  \n> But some people do understand it,  \n> and that settles their quarrels.",
+      "pali": "“Pare ca na vijānanti, mayamettha yamāmase; Ye ca tattha vijānanti, tato sammanti medhagā.",
+      "sujato": "When others do not understand, let us, who do understand this, restrain ourselves in this regard; for that is how conflicts are laid to rest."
+    },
+    {
+      "from": "thag4.3:2.1",
+      "to": "thag4.3:2.4",
+      "en": "> \"When those who don't understand  \n> carry on as if they'll never die,  \n> those who understand the teaching  \n> are like healthy people among the sick.",
+      "pali": "Yadā ca avijānantā, iriyantyamarā viya; Vijānanti ca ye dhammaṁ, āturesu anāturā.",
+      "sujato": "And when those who don’t understand behave as though they were immortal, those who understand the Dhamma are like the healthy among the sick."
+    },
+    {
+      "from": "thag4.3:3.1",
+      "to": "thag4.3:3.4",
+      "en": "> \"Anything done carelessly,  \n> any religious practice that's tainted,  \n> any holy life that raises suspicion:  \n> none of these bears much fruit.",
+      "pali": "Yaṁ kiñci sithilaṁ kammaṁ, saṅkiliṭṭhañca yaṁ vataṁ; Saṅkassaraṁ brahmacariyaṁ, na taṁ hoti mahapphalaṁ.",
+      "sujato": "Any lax act, any corrupt observance, or suspicious spiritual life, is not very fruitful."
+    },
+    {
+      "from": "thag4.3:4.1",
+      "to": "thag4.3:4.4",
+      "en": "> \"If you have no respect  \n> for those who share the holy life with you,  \n> you're as far from the true teaching  \n> as the sky is from the earth.\"",
+      "pali": "Yassa sabrahmacārīsu, gāravo nūpalabbhati; Ārakā hoti saddhammā, nabhaṁ puthaviyā yathā”ti.",
+      "sujato": "Whoever has no respect for their spiritual companions is as far from true Dhamma as the firmament from the earth."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag4.3:4.5",
+      "pali": "… Sabhiyo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.2 yamāmase: this verse is also Dhammapada 6. The draft follows the traditional commentary, which takes the word as 'we come to an end', that is, we die. This fits 'as if they'll never die' in 2.2. Sujato takes it as 'let us restrain ourselves', which is also possible from the verb yam. On that reading, the first lines would be: 'Others don't understand that we should hold ourselves back here.'",
+      "1.1-1.2: the draft takes 'mayamettha yamāmase' as what the others fail to understand. Sujato takes it as a separate statement about 'us', in contrast to the others.",
+      "1.2 yamāmase (the same verse as Dhammapada 6): the draft follows the commentary's reading, 'we come to an end, we die', which also fits 'as if they'll never die' (amarā viya) in the next verse. Sujato takes it as 'let us restrain ourselves'. A Pāli reader should confirm the choice.",
+      "3.3 saṅkassaraṁ: the draft takes it as 'raising suspicion', the usual reading. The derivation is uncertain, and it may instead mean a holy life recalled or carried on with doubt and misgiving."
+    ]
+  }
+}

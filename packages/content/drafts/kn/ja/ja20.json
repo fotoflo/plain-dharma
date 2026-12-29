@@ -1,0 +1,76 @@
+{
+  "uid": "ja20",
+  "status": "AI draft, not reviewed",
+  "title": "Drinking Through a Reed",
+  "subtitle": "A four-line verse about footprints that go down to the water and never come back up. Told in plain modern English.",
+  "pali_name": "10. Naḷapānajātaka",
+  "category": "The Buddha and his students",
+  "tags": [
+    "wisdom",
+    "violence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:29:25.111Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0621,
+    "output_tokens": 1555
+  },
+  "passages": [
+    {
+      "from": "ja20:1.1",
+      "to": "ja20:1.4",
+      "en": "> \"I saw no footprints coming up.  \n> I saw footprints going down.  \n> We'll drink the water through a reed.  \n> You're not going to kill me.\"",
+      "pali": "“Disvā padamanuttiṇṇaṁ, Disvānotaritaṁ padaṁ; Naḷena vāriṁ pissāma, Neva maṁ tvaṁ vadhissasī”ti.",
+      "sujato": "Seeing footprints go down into the water, and none that return, we shall drink water through a reed: no way shall you kill me."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja20:2.1",
+      "pali": "Naḷapānajātakaṁ dasamaṁ."
+    },
+    {
+      "id": "ja20:2.2",
+      "pali": "Sīlavaggo dutiyo."
+    },
+    {
+      "id": "ja20:3.1",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "ja20:4.1",
+      "pali": "Atha lakkhaṇa sākha dhiratthu puna,"
+    },
+    {
+      "id": "ja20:4.2",
+      "pali": "Na kiratthi rasehi kharādiyā;"
+    },
+    {
+      "id": "ja20:4.3",
+      "pali": "Atibhoti vara māluta pāṇa,"
+    },
+    {
+      "id": "ja20:4.4",
+      "pali": "Muccena naḷaavhayanena bhavanti dasāti."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The verse doesn't name the speaker or the listener. In the traditional commentary's story, the Buddha-to-be, born as a monkey king, says this to a water demon that eats anyone who steps into its pond. That story isn't in the segments, so I left it out. Do you want a short italic note giving it? Without one, readers won't know who 'you' is.",
+      "The word 'water' appears only in the third line. The Pāli of the first two lines says just that footprints go down and none come up. I kept that order, while Sujato puts the footprints going down first and adds the water there.",
+      "The Pāli moves from 'we' (pissāma, 'we'll drink') to 'me' (maṁ, 'kill me'). I kept the shift: the speaker seems to talk for a group, then for himself.",
+      "The verse doesn't say who is speaking or who 'you' (tvaṁ) is. In the traditional prose story, the speaker is the Buddha in a past life as a monkey king, talking to a water demon. Should an italic note say so, or should the verse stand alone as it does now?",
+      "The Pāli has no stated subject for 'disvā' (having seen), and then moves from 'we' (pissāma) to 'me' (maṁ). The draft uses 'I saw', which fits the traditional story, but 'we saw' is also possible grammatically. Is 'I' the right choice?"
+    ]
+  }
+}

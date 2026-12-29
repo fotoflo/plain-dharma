@@ -1,0 +1,73 @@
+{
+  "uid": "an10.31",
+  "status": "AI draft, not reviewed",
+  "title": "Ten Reasons for the Rules",
+  "subtitle": "A monk named Upāli asks the Buddha why he made rules for his followers. Told in plain modern English.",
+  "pali_name": "Upālisutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "faith"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:47:03.264Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0902,
+    "output_tokens": 2195
+  },
+  "passages": [
+    {
+      "from": "an10.31:1.1",
+      "to": "an10.31:1.2",
+      "en": "A monk named Upāli went to see the Buddha. He bowed, sat down respectfully to one side, and asked:\n\n\"Sir, how many reasons did the Buddha have for making training rules for his followers and reciting the monks' code?\"\n\n*(The original says \"the Tathāgata,\" the Buddha's name for himself and for every Buddha. The code is the Pātimokkha, the list of rules that monks and nuns live by.)*",
+      "pali": "Atha kho āyasmā upāli yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho āyasmā upāli bhagavantaṁ etadavoca: “kati nu kho, bhante, atthavase paṭicca tathāgatena sāvakānaṁ sikkhāpadaṁ paññattaṁ, pātimokkhaṁ uddiṭṭhan”ti?",
+      "sujato": "Then Venerable Upāli went up to the Buddha, bowed, sat down to one side, and said to him: “Sir, for how many reasons did the Realized One lay down training rules for his disciples and recite the monastic code?”"
+    },
+    {
+      "from": "an10.31:2.1",
+      "to": "an10.31:2.3",
+      "en": "\"The Buddha had ten reasons, Upāli, for making training rules for his followers and reciting the monks' code. Which ten?\n\n1. For the good of the community\n2. For the comfort of the community\n3. To keep troublemakers in check\n4. So that well-behaved monks can live in comfort\n5. To hold back harmful influences in this life\n6. To ward off harmful influences in lives to come\n7. To inspire confidence in people who don't have it\n8. To strengthen the confidence of people who do\n9. So that the true teaching lasts\n10. To support the training",
+      "pali": "“Dasa kho, upāli, atthavase paṭicca tathāgatena sāvakānaṁ sikkhāpadaṁ paññattaṁ, pātimokkhaṁ uddiṭṭhaṁ. Katame dasa? Saṅghasuṭṭhutāya, saṅghaphāsutāya, dummaṅkūnaṁ puggalānaṁ niggahāya, pesalānaṁ bhikkhūnaṁ phāsuvihārāya, diṭṭhadhammikānaṁ āsavānaṁ saṁvarāya, samparāyikānaṁ āsavānaṁ paṭighātāya, appasannānaṁ pasādāya, pasannānaṁ bhiyyobhāvāya, saddhammaṭṭhitiyā, vinayānuggahāya—",
+      "sujato": "“Upāli, the Realized One laid down training rules for his disciples and recited the monastic code for ten reasons. What ten? For the well-being of the Saṅgha and for the comfort of the Saṅgha. For keeping difficult individuals in check and for the comfort of good-hearted mendicants. For restraining defilements that affect this life and protecting against defilements that affect lives to come. For inspiring confidence in those without it, and increasing confidence in those who have it. For the continuation of the true teaching and the support of the training."
+    },
+    {
+      "from": "an10.31:2.4",
+      "to": "an10.31:2.4",
+      "en": "\"Those are the ten reasons, Upāli, why the Buddha made training rules for his followers and recited the monks' code.\"",
+      "pali": "ime kho, upāli, dasa atthavase paṭicca tathāgatena sāvakānaṁ sikkhāpadaṁ paññattaṁ, pātimokkhaṁ uddiṭṭhan”ti.",
+      "sujato": "The Realized One laid down training rules for his disciples and recited the monastic code for these ten reasons.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.31:2.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.31:2.1",
+        "problem": "In items 5 and 6, \"corruptions\" is stiff, scholarly English that a reader new to Buddhism would not follow the first time.",
+        "pali": "diṭṭhadhammikānaṁ āsavānaṁ saṁvarāya, samparāyikānaṁ āsavānaṁ paṭighātāya",
+        "before": "\"The Buddha had ten reasons, Upāli, for making training rules for his followers and reciting the monks' code. Which ten?\n\n1. For the good of the community\n2. For the comfort of the community\n3. To keep troublemakers in check\n4. So that well-behaved monks can live in comfort\n5. To hold back the corruptions that affect this life\n6. To ward off the corruptions that affect lives to come\n7. To inspire confidence in people who don't have it\n8. To strengthen the confidence of people who do\n9. So that the true teaching lasts\n10. To support the training"
+      }
+    ],
+    "open_questions": [
+      "Saṅghasuṭṭhutāya (2.3): literally 'for the excellence of the Saṅgha'. The commentary links it to the community agreeing to the rules by saying 'suṭṭhu' ('very good'). I followed the broader reading, 'for the good of the community'.",
+      "Āsavānaṁ (2.3): there is no house word for āsava. I used 'corruptions'. In this context the commentary takes those of this life as harms such as punishment, blame and regret, and those of lives to come as suffering in bad rebirths, so 'troubles' is also possible.",
+      "Vinayānuggahāya (2.3): vinaya can mean the training in general or the monastic discipline in particular. I used 'the training'; 'the discipline' would be narrower.",
+      "Dummaṅkūnaṁ (2.3): literally people who are hard to embarrass, or shameless. I used 'troublemakers', which loses the hint of shamelessness.",
+      "In items 5 and 6, does āsava have its usual sense of inner corruptions of the mind, or the wider sense the commentary gives here: troubles such as punishment, blame and remorse in this life, and suffering in lives to come? \"Harmful influences\" is meant to leave room for both."
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "uid": "an5.224",
+  "status": "AI draft, not reviewed",
+  "title": "Staying Too Long",
+  "subtitle": "Five things that go wrong when a monk stays too long in one place, and five good things about not overstaying. Told in plain modern English.",
+  "pali_name": "Maccharīsutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "greed",
+    "community",
+    "generosity"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:39:13.319Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0679,
+    "output_tokens": 1437
+  },
+  "passages": [
+    {
+      "from": "an5.224:1.1",
+      "to": "an5.224:1.4",
+      "en": "The Buddha said to the monks:\n\n\"Monks, there are five dangers in staying too long in one place. Which five?\n\n1. You get stingy about the place where you live.\n2. You get stingy about the families who support you.\n3. You get stingy about the things you're given.\n4. You get stingy about praise.\n5. You get stingy about the teaching.\n\n\"Those are the five dangers in staying too long.",
+      "pali": "“Pañcime, bhikkhave, ādīnavā atinivāse. Katame pañca? Āvāsamaccharī hoti, kulamaccharī hoti, lābhamaccharī hoti, vaṇṇamaccharī hoti, dhammamaccharī hoti. Ime kho, bhikkhave, pañca ādīnavā atinivāse.",
+      "sujato": "“Mendicants, there are these five drawbacks of overstaying. What five? You become stingy with dwellings, families, material things, praise, and the teaching. These are the five drawbacks of overstaying."
+    },
+    {
+      "from": "an5.224:2.1",
+      "to": "an5.224:2.4",
+      "en": "\"And there are five good things about staying for a reasonable time. Which five?\n\n1. You don't get stingy about the place where you live.\n2. You don't get stingy about the families who support you.\n3. You don't get stingy about the things you're given.\n4. You don't get stingy about praise.\n5. You don't get stingy about the teaching.\n\n\"Those are the five good things about staying for a reasonable time.\"",
+      "pali": "Pañcime, bhikkhave, ānisaṁsā samavatthavāse. Katame pañca? Na āvāsamaccharī hoti, na kulamaccharī hoti, na lābhamaccharī hoti, na vaṇṇamaccharī hoti, na dhammamaccharī hoti. Ime kho, bhikkhave, pañca ānisaṁsā samavatthavāse”ti.",
+      "sujato": "There are these five benefits of staying for a reasonable length of time. What five? You’re not stingy with dwellings, families, material things, praise, and the teaching. These are the five benefits of staying for a reasonable length of time.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.224:2.5",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli has no opening narration. \"The Buddha said to the monks\" is added to identify the speaker, as in the published talks \"Trades\" and \"Eight Excuses to Lie Down\".",
+      "kulamacchariya is literally just stinginess about families. \"Who support you\" is added so a new reader knows which families are meant: the lay households a monk relies on, which he doesn't want to share with other monks.",
+      "vaṇṇa can mean praise or beauty (appearance). \"Praise\" is chosen, in agreement with Sujato, as the best fit for a monk who resents others being praised.",
+      "samavatthavāsa is a rare term. It is read here as staying for a balanced or reasonable length of time, the opposite of atinivāsa (overstaying), in agreement with Sujato.",
+      "samavatthavāse (2.1, 2.4) is a rare word. The draft takes it as staying for a balanced, reasonable time, as the opposite of atinivāse. Please confirm that this is the best reading.",
+      "vaṇṇamaccharī (1.3, 2.3): vaṇṇa can mean praise or beauty/appearance. The draft has 'praise', which fits the usual reading of this list as not wanting others to be praised. Please confirm that 'stingy about praise' makes this clear enough.",
+      "kulamaccharī (1.3, 2.3) says only 'families'. The draft's 'who support you' is a small clarification based on the monastic setting. Please confirm that it is acceptable."
+    ]
+  }
+}

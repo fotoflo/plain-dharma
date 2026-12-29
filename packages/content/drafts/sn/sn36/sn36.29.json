@@ -1,0 +1,71 @@
+{
+  "uid": "sn36.29",
+  "status": "AI draft, not reviewed",
+  "title": "Holy Men Who Understand Feelings",
+  "subtitle": "The Buddha says which holy men and brahmins he counts as worthy of the name. Told in plain modern English.",
+  "pali_name": "Tatiyasamaṇabrāhmaṇasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "cause and effect"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:54:30.003Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0812,
+    "output_tokens": 2361
+  },
+  "passages": [
+    {
+      "from": "sn36.29:1.1",
+      "to": "sn36.29:1.1",
+      "en": "The Buddha said to the monks:\n\n\"There are holy men and brahmins who don't understand feelings. They don't understand where feelings come from, how they end, or the way that leads to their ending. I don't count them as true holy men or true brahmins. They haven't reached the goal of being a holy man or a brahmin. They don't know it for themselves, experience it, and live in it, in this very life.",
+      "pali": "“Ye hi keci, bhikkhave, samaṇā vā brāhmaṇā vā vedanaṁ nappajānanti, vedanāsamudayaṁ nappajānanti, vedanānirodhaṁ nappajānanti, vedanānirodhagāminiṁ paṭipadaṁ nappajānanti …pe…",
+      "sujato": "“Mendicants, there are ascetics and brahmins who don’t understand feeling, its origin, its cessation, and the practice that leads to its cessation. …"
+    },
+    {
+      "from": "sn36.29:1.2",
+      "to": "sn36.29:1.2",
+      "en": "\"But there are holy men and brahmins who do understand feelings. They understand where feelings come from, how they end, and the way that leads to their ending. I count them as true holy men and true brahmins. They have reached the goal of being a holy man or a brahmin. They know it for themselves, experience it, and live in it, in this very life.\"",
+      "pali": "pajānanti …pe… sayaṁ abhiññā sacchikatvā upasampajja viharantī”ti.",
+      "sujato": "There are ascetics and brahmins who do understand …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn36.29:1.3",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn36.29:1.1",
+        "problem": "The last sentence is stiff and hard to follow (\"they don't live having known it and experienced it\"), and \"the goal of that life\" blurs the two goals named in the full formula, the holy man's and the brahmin's.",
+        "pali": "…pe… (standard formula: na ca pana te āyasmanto sāmaññatthaṁ vā brahmaññatthaṁ vā diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharanti)",
+        "before": "The Buddha said to the monks:\n\n\"There are holy men and brahmins who don't understand feelings. They don't understand where feelings come from, how they end, or the way that leads to their ending. I don't count them as true holy men or true brahmins. They haven't reached the goal of that life, and they don't live having known it and experienced it for themselves, in this very life."
+      },
+      {
+        "from": "sn36.29:1.2",
+        "problem": "The last sentence has the same stiff wording and the same blurring of the two goals, and it should mirror the first passage.",
+        "pali": "sayaṁ abhiññā sacchikatvā upasampajja viharantī",
+        "before": "\"But there are holy men and brahmins who do understand feelings. They understand where feelings come from, how they end, and the way that leads to their ending. I count them as true holy men and true brahmins. They have reached the goal of that life, and they live having known it and experienced it for themselves, in this very life.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli abbreviates both halves (…pe…). I filled them in from the stock passage used for holy men and brahmins elsewhere in the Saṁyutta Nikāya: they are not (or are) counted as true holy men and brahmins, and have not (or have) reached the goal of that life. Please check this against the full wording in the preceding talks, SN 36.27 and 36.28.",
+      "The full formula names two goals, that of the holy life (sāmaññattha) and that of the brahmin life (brahmaññattha). I merged them as 'the goal of that life'. Should they be kept separate?",
+      "'Samaṇa' is given as 'holy men', following the published talks. The Pāli grammar is masculine, but the word can cover ascetics in general.",
+      "The Pāli here is heavily abbreviated (…pe…). The lines about who counts as a true holy man or brahmin, and about reaching the goal, are filled in from the standard formula used in parallel talks such as SN 12.13. Please confirm that this is the intended expansion."
+    ]
+  }
+}

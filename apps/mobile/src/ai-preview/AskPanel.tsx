@@ -159,7 +159,7 @@ export function AskPanel({
         );
       })}
       <AskField
-        placeholder={talk.length > 0 ? "Ask a follow-up" : "Ask your own question"}
+        placeholder={talk.length > 0 ? "Ask a follow-up" : "Or ask your own"}
         waiting={waiting}
         onAsk={(q) => void send(q, talk)}
         background={page ? palette.sheet : palette.bg}

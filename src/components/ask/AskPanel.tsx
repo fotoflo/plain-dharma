@@ -156,7 +156,7 @@ export function AskPanel({
       })}
 
       <AskField
-        placeholder={count > 0 ? "Ask a follow-up" : "Ask your own question"}
+        placeholder={count > 0 ? "Ask a follow-up" : "Or ask your own"}
         waiting={waiting}
         onAsk={(q) => void send(q, talk)}
       />

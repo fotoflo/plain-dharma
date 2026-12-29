@@ -573,6 +573,11 @@ See [more-tab-refactor.md](./more-tab-refactor.md) for details.
 - **Build & updates panel** (`src/components/DebugInfo.tsx`, in the More tab):
   reports app/build version, channel, the riding OTA (id or "embedded") + bundle
   date, and Check/Download buttons via `expo-updates` `useUpdates()`.
+- **Update now screen** (`src/components/UpdateScreen.tsx`, when to show it in `src/lib/update.ts`): covers the
+  app once an update has downloaded. It only comes up just after the app opens, on Home, Read, Listen or More,
+  and never while audio is playing or a talk is being recorded. "Later" hides it for that update, which then
+  installs the next time the app starts fresh. An app left open also looks for updates when you come back to it.
+  It can't offer a new App Store version, only updates over the air.
 
 ## App Store release workflow
 

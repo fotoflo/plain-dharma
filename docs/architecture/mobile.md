@@ -89,10 +89,14 @@ unchanged. Home lists the extra talks under the six (English copy, as on the web
 
 ## Screens
 
-- **One "•••" menu per page** (`components/TalkMenu.tsx`): the talk's name, Listen,
-  Share this talk, My notes, Narrate this talk, then the text settings
-  (`TextSettings.tsx`). It works out its rows from the talk, so every page shows the
-  same ones. On the Read tab it is for the talk on screen. Nothing floats over the text.
+- **One "•••" menu for every talk and sutta** (`components/TalkMenu.tsx`): its name, Ask about
+  this talk, Listen, Narrate this talk, Share this talk, My notes, then the text settings
+  (`TextSettings.tsx`). It works out its rows from the slug or uid, so every page shows the
+  same ones. Listen is missing where there is no audio (all but the six), My notes on Bhikkhu
+  Sujato's suttas (they can't take notes yet), and Narrate on the four that are too long to
+  send (`narration.md`). On the Read tab it is for the talk on screen. Nothing floats over the
+  text. The AI preview's draft reader has its own menu.
+- **Ask about this talk** is also a button right after the text (`components/AskTalk.tsx`).
 - **Sheets** (`components/Sheet.tsx`): every menu and the player use `Sheet` +
   `useSheet()`. iOS can't present a second modal while the first is closing, so
   anything that opens the share sheet, an alert or another sheet goes through
@@ -127,9 +131,9 @@ unchanged. Home lists the extra talks under the six (English copy, as on the web
 ### AI preview (hidden)
 
 `src/ai-preview/` has the screens for sutta search, AI drafts beside the Pāli,
-funding a human review, Ask about this talk, and the Ask tab. `flag.ts` needs both a
+funding a human review, and everything for Ask. `flag.ts` needs both a
 dev build and `EXPO_PUBLIC_AI_PREVIEW=1`, so no store, TestFlight or OTA build can show them,
-except the Ask tab, which is for everyone (below):
+except Ask, which is for everyone (below):
 
 ```bash
 cd apps/mobile && EXPO_PUBLIC_AI_PREVIEW=1 npx expo start --dev-client --clear
@@ -148,16 +152,17 @@ cd apps/mobile && EXPO_PUBLIC_AI_PREVIEW=1 npx expo start --dev-client --clear
   `ASK_RELAY_USER` secret, which is what really decides.
 - **Quotes never leave the app.** Our own talks open on their page. Any other sutta opens in `app/sutta/[uid].tsx`,
   which gets the text from the `sutta` function and needs a connection the first time.
-- **Ask about a passage** (`PassageSheet.tsx`) is live too, from Ask on the bar over selected text. The
-  function takes one question of up to 500 characters, so the reader's question goes first, then the
+- **Ask about this talk** (`AskSheet.tsx`) sends the slug or uid as `about`, and the answer comes from
+  that sutta only. A quote from it is shown on the page behind the sheet.
+- **Ask about a passage** is the same sheet, from Ask on the bar over selected text, and it searches all the
+  suttas. The function takes one question of up to 500 characters, so the reader's question goes first, then the
   talk's name and the passage, cut short if it doesn't fit.
 - When no answer comes, the app always adds where to get help, for someone in danger. The function
   also answers with that alone when the question sounds like it (`_shared/help.ts`).
 - A reply without an answer is shown whole with nothing under it, because it may be
   telling someone in danger to get help.
 - `findPassage.ts` finds a quote on the talk's page by its letters only.
-- **Everything else is sample data.** Ask about this talk waits for the function to take a
-  single talk. No money moves.
+- **Everything else is sample data.** No money moves.
 
 With it on, the Read tab is the search. Without it, it is all six talks on one page.
 Real drafts come from `feat/draft-suttas`. Apple requires in-app purchase for

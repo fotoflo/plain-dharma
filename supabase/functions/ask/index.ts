@@ -1,5 +1,6 @@
-// Answers a reader's question from the suttas: { question, earlier?, reader?, engine? } in,
+// Answers a reader's question from the suttas: { question, earlier?, about?, reader?, engine? } in,
 // { answered, answer, passages } out. `earlier` is the conversation so far, kept by the app only. `reader` is a random id the app makes and keeps.
+// `about` is the talk or sutta the reader has open: the answer then comes from that one only.
 // Questions are not stored or logged.
 //
 // Puku answers (PUKU_API_KEY). The signed-in account ASK_RELAY_USER can pick "claude" as the
@@ -11,8 +12,8 @@
 // Callers have no account, so deploy without the JWT check:
 //   supabase functions deploy ask --no-verify-jwt
 
-import { type Answer, checked, NO_ANSWER, prompt, SCHEMA, SYSTEM, toShow } from "../_shared/answer.ts";
-import { findPassages, questionIn } from "../_shared/find.ts";
+import { type Answer, checked, NO_ANSWER, prompt, SCHEMA, SYSTEM } from "../_shared/answer.ts";
+import { passagesFor, questionIn } from "../_shared/find.ts";
 import { help, mayBeInDanger, wasInDanger } from "../_shared/help.ts";
 import { askPuku } from "../_shared/puku.ts";
 import { isOwner, relay } from "../_shared/relay.ts";
@@ -26,7 +27,7 @@ const setting = (name: string, fallback: number) => {
 };
 
 serve(async (req) => {
-  const { question, earlier, reader, engine } = await questionIn(req);
+  const { question, earlier, reader, engine, about: sutta } = await questionIn(req);
   if (!question) return json({ error: "Ask a question" }, 400);
   const pukuKey = Deno.env.get("PUKU_API_KEY");
   // A saved key doesn't open Ask to readers: ASK_OPEN does. The relay is never open.
@@ -42,12 +43,12 @@ serve(async (req) => {
   // The AI declined, or nothing it quoted was real: that isn't an answer either.
   const send = (a: Answer) => json(a.answer === NO_ANSWER && danger ? help(question) : a);
 
-  const shown = toShow(await findPassages(question, earlier));
+  const { shown, about } = await passagesFor(question, earlier, sutta);
   if (!shown.length) return send({ answered: false, answer: NO_ANSWER, passages: [] });
 
   if (owner && (engine === "claude" || !pukuKey)) {
     const model = "claude-opus-5-6";
-    const r = await relay({ model, effort: "low", system: SYSTEM, schema: SCHEMA, prompt: prompt(question, shown, earlier, danger) });
+    const r = await relay({ model, effort: "low", system: SYSTEM, schema: SCHEMA, prompt: prompt(question, shown, earlier, danger, about) });
     const answer = "error" in r ? null : checked(r.output, shown);
     await record("claude on the Mac", model, tokens("error" in r ? null : r.usage), answer);
     return answer ? send(answer) : without({ error: "error" in r ? r.error : "That didn't work. Try again.", limit: "relay" }, 429);
@@ -77,6 +78,7 @@ serve(async (req) => {
     shown,
     earlier,
     danger,
+    about,
   );
   const answer = r.failure ? null : checked(r.output, shown);
   await record("puku", r.model, r.used, answer);

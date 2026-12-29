@@ -108,6 +108,8 @@ export async function askSuttas(
   signal: AbortSignal,
   /** Only for the owner: everyone else gets Puku. */
   engine?: Engine,
+  /** A talk's slug or a sutta's uid, to answer from that one only. */
+  about?: string,
 ): Promise<Answer | Trouble> {
   if (!SUPABASE_URL) return NOT_READY;
   track("ask", undefined, engine ?? "puku");
@@ -128,7 +130,7 @@ export async function askSuttas(
         "Content-Type": "application/json",
         ...(token && { Authorization: `Bearer ${token}` }),
       },
-      body: JSON.stringify({ question, earlier, reader: await readerId(), engine }),
+      body: JSON.stringify({ question, earlier, reader: await readerId(), engine, about }),
       signal: stop.signal,
     });
     const body = await res.json().catch(() => null);

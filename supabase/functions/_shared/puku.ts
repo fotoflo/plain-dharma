@@ -1,15 +1,15 @@
 // Answers through Puku, whose API has the form of Anthropic's Messages API.
 // Used by `ask` when PUKU_API_KEY is set, and by scripts/try-puku.ts.
 
-import { prompt, SCHEMA, SYSTEM, type Passage, type Turn } from "./answer.ts";
+import { type About, prompt, SCHEMA, SYSTEM, type Passage, type Turn } from "./answer.ts";
 import { type Tokens, tokens } from "./usage.ts";
 
 export type PukuReply = { output?: unknown; failure?: string; model: string; used: Tokens };
 
 // The rules go in the user turn, not in `system`: Puku's gateway has dropped that field
 // without an error (September 2026), and these rules cover readers in danger.
-const text = (question: string, shown: Passage[], earlier: Turn[], danger: boolean) =>
-  `<instructions>\n${SYSTEM}\n\nReply with one JSON object and nothing else, in this form:\n${JSON.stringify(SCHEMA)}\n</instructions>\n\n${prompt(question, shown, earlier, danger)}`;
+const text = (question: string, shown: Passage[], earlier: Turn[], danger: boolean, about?: About) =>
+  `<instructions>\n${SYSTEM}\n\nReply with one JSON object and nothing else, in this form:\n${JSON.stringify(SCHEMA)}\n</instructions>\n\n${prompt(question, shown, earlier, danger, about)}`;
 
 /** The object in a reply, with or without a code fence around it. */
 function object(reply: string): unknown {
@@ -23,6 +23,7 @@ export async function askPuku(
   shown: Passage[],
   earlier: Turn[] = [],
   danger = false,
+  about?: About,
 ): Promise<PukuReply> {
   let failure = "";
   const used: Tokens = { in: null, out: null }; // both tries together
@@ -35,7 +36,7 @@ export async function askPuku(
           model,
           max_tokens: 4000,
           output_config: { effort: "low", format: { type: "json_schema", schema: SCHEMA } },
-          messages: [{ role: "user", content: text(question, shown, earlier, danger) }],
+          messages: [{ role: "user", content: text(question, shown, earlier, danger, about) }],
         }),
         signal: AbortSignal.timeout(50_000),
       });

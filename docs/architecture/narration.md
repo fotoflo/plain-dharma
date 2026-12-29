@@ -1,15 +1,26 @@
 # Reader narration
 
-*Last updated: 27 Dec 2026*
+*Last updated: 29 Dec 2026*
 
 Readers record a talk in the app and send it to Alex. Why, and what comes next: [the plan](../plans/narrators.md).
 
 ## Flow
 
-1. ••• → **Narrate this talk** → `apps/mobile/src/app/narrate/[slug].tsx`. Only talks in `NARRATABLE` (`packages/content/narration.ts`) show the row.
+1. ••• → **Narrate this talk** → `apps/mobile/src/app/narrate/[slug].tsx`. Every talk and sutta has the row, for every reader, beside Listen where there is audio.
 2. Recording: a new file at every section break, with a time mark at each paragraph. **Go back** drops the unfinished paragraph and reads the one before it again, carrying on from there. The earlier reading stays as an older take, and the newest is chosen.
 3. Send: `narration-submit` checks the details and returns upload links, the phone uploads, `narration-complete` confirms every file and emails Alex and the narrator.
 4. Status is then `sent` in `public.narrations`. Nothing in the app plays it. Publishing an approved reading is not built yet.
+
+## What can be recorded
+
+- **The six core talks**, in English and Chinese, and **the extra talks**, in English. The words come from the app.
+- **Any other sutta**, in Bhikkhu Sujato's words (CC0), by its uid. The `sutta` function sends the text, and a copy is kept in the recording folder so a reader can carry on without a connection. It has no headings, so `buildTextScript` cuts it into sections of about 8,000 characters.
+- **Not the AI drafts** nobody has reviewed: no reader sees them, and the `sutta` function never sends one.
+- **Not DN 1, 2, 16 and 33.** `canNarrate` stops at 60,000 characters, about 70 minutes, because the server takes 200 MB at a time (about 100 minutes).
+
+`TALKS` in `rules.ts` must list every published talk. `pnpm check-narration` fails if it doesn't. After adding one, deploy `narration-submit` before the app.
+
+**Room:** a minute is about 1.9 MB, and the server takes no more once storage reaches 950 MB. On 29 December 2026 storage held 732 MB, so there was room for about 113 minutes from all readers together. 502 MB of it is the bucket `assets`, the old copies of files the site now serves from Cloudflare.
 
 ## Files
 

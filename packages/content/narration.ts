@@ -9,9 +9,17 @@
 
 import { DROPS, PREFACE } from "./drops";
 import { getMeta, type Locale, type SuttaSlug } from "./index";
+import { getMoreSutta, isMoreSuttaSlug, type MoreSuttaSlug } from "./more";
 
-/** Talks open for narration. The rest follow once one has been finished. */
-export const NARRATABLE: readonly SuttaSlug[] = ["first-talk"];
+/**
+ * The longest text we take a reading of. The server takes 200 MB in one go, about 100
+ * minutes at the app's quality, and this is about 70 to read, so some room is left for
+ * stumbles. Four suttas are longer: DN 1, 2, 16 and 33.
+ */
+const MAX_CHARACTERS = 60_000;
+
+export const canNarrate = (paragraphs: readonly string[]) =>
+  paragraphs.reduce((n, p) => n + p.length, 0) <= MAX_CHARACTERS;
 
 /** Changes whenever the release wording on the Send screen changes. */
 export const RELEASE_VERSION = "2026-12-25";
@@ -87,20 +95,61 @@ function blocksOf(markdown: string): { text: string; heading?: boolean }[] {
 /**
  * Everything a narrator reads for one talk. `markdown` is the sutta body with
  * its frontmatter and pause markers already removed (each app loads its own).
+ * The extra talks are in English only, and have no closing line.
  */
 export function buildNarrationScript(
   locale: Locale,
-  slug: SuttaSlug,
+  slug: SuttaSlug | MoreSuttaSlug,
   markdown: string,
 ): NarrationSection[] {
+  if (isMoreSuttaSlug(slug)) {
+    const { title, subtitle, paliName } = getMoreSutta(slug);
+    // Each point of a numbered list is a paragraph: some of them are long.
+    const body = markdown.replace(/\n(?=\d+\. )/g, "\n\n");
+    return bodySections({ title, subtitle, name: paliName }, body);
+  }
   const meta = getMeta(locale, slug);
+  const name = meta.kicker_override ?? meta.pali_name;
+  const [title, ...body] = bodySections({ title: meta.title, subtitle: meta.subtitle, name }, markdown);
+  return [
+    title,
+    ...(slug === "first-talk" ? [section("preface", blocksOf(PREFACE[locale]))] : []),
+    ...body,
+    section("drop", [{ text: DROPS[locale][slug] }]),
+  ];
+}
+
+/** About ten minutes of reading. The recorder starts a new file for each section. */
+const PART_CHARACTERS = 8_000;
+
+/**
+ * The same for a sutta we haven't put in our own words. Its text has no headings, so it
+ * is cut by length. Paragraphs count through the whole text, so moving a cut loses no takes.
+ */
+export function buildTextScript(title: string, paragraphs: readonly string[]): NarrationSection[] {
+  const out: NarrationSection[] = [section("title", [{ text: title, heading: true }])];
+  let room = 0;
+  paragraphs.forEach((text, i) => {
+    if (room <= 0) {
+      out.push({ id: i === 0 ? "opening" : `part-${out.length}`, paragraphs: [] });
+      room = PART_CHARACTERS;
+    }
+    out[out.length - 1].paragraphs.push({ id: `text/${i}`, text, hash: textHash(text) });
+    room -= text.length;
+  });
+  return out;
+}
+
+/** The title and the text, in sections by heading. */
+function bodySections(
+  meta: { title: string; subtitle: string; name: string },
+  markdown: string,
+): NarrationSection[] {
   const title = section("title", [{ text: meta.title, heading: true }, { text: meta.subtitle }]);
   // The traditional name, as the pages show it. It was added after people had
   // begun recording, so it has an id of its own and the subtitle keeps title/1.
-  const name = meta.kicker_override ?? meta.pali_name;
-  title.paragraphs.splice(1, 0, { id: "title/name", text: name, hash: textHash(name) });
+  title.paragraphs.splice(1, 0, { id: "title/name", text: meta.name, hash: textHash(meta.name) });
   const out: NarrationSection[] = [title];
-  if (slug === "first-talk") out.push(section("preface", blocksOf(PREFACE[locale])));
   const [opening, ...rest] = markdown.split(/^## /m);
   if (opening.trim()) out.push(section("opening", blocksOf(opening)));
   for (const part of rest) {
@@ -113,7 +162,6 @@ export function buildNarrationScript(
       ]),
     );
   }
-  out.push(section("drop", [{ text: DROPS[locale][slug] }]));
   return out;
 }
 
@@ -134,7 +182,8 @@ export type Take = {
 export type NarrationProject = {
   version: 1;
   locale: Locale;
-  slug: SuttaSlug;
+  /** A talk's slug, or the uid of a sutta we haven't put in our own words: "sn7.21". */
+  slug: string;
   files: RecordedFile[];
   takes: Take[];
   /** paragraph id → take id */
@@ -144,7 +193,7 @@ export type NarrationProject = {
   sentAt?: string;
 };
 
-export function emptyProject(locale: Locale, slug: SuttaSlug): NarrationProject {
+export function emptyProject(locale: Locale, slug: string): NarrationProject {
   return { version: 1, locale, slug, files: [], takes: [], chosen: {} };
 }
 

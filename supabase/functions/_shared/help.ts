@@ -22,12 +22,34 @@ const DANGER = new RegExp(
   "i",
 );
 
-export const mayBeInDanger = (question: string): boolean => DANGER.test(question.replace(/[‘’]/g, "'").replace(/\s+/g, " "));
+const even = (t: string) => t.replace(/[‘’]/g, "'").replace(/\s+/g, " ");
+export const mayBeInDanger = (question: string): boolean => DANGER.test(even(question));
+
+// Wider than DANGER, and only about money and the daily stop: someone who may be having a hard
+// time isn't stopped or shown a price. A false match costs a few free answers.
+const HARD_TIME = new RegExp(
+  [
+    "hopeless", "worthless", "helpless", "\\bdespair", "depress", "suffer(?:ing)? so much", "\\banxiety", "\\bpanic", "trauma", "\\bptsd\\b",
+    "\\b(?:grie(?:f|v)|mourn|bereave|funeral|miscarr|stillb)", "passed away", "\\b(?:cancer|terminal(?:ly)?|dying|hospice)\\b",
+    "\\b(?:my|our) [^.?!]{0,30}\\b(?:died|dead|death|left me)\\b", "\\b(?:i|i'm|me|my)\\b[^.?!]{0,30}\\b(?:die|death|dead)\\b", "\\blost my\\b",
+    "\\b(?:can'?t|cannot|can not) (?:cope|take|bear|stand|stop crying|do this|breathe|sleep|carry on)\\b", "\\b(?:give|giving|given) up\\b", "\\bfalling apart\\b", "\\bcrying\\b",
+    "\\b(?:hate|hating|hurts?) (?:myself|my life|so much)\\b", "\\b(?:so|all|completely|feel|feeling|i'm|am) (?:alone|lonely|empty|numb|broken|lost|trapped|ashamed)\\b", "\\blonel",
+    "\\b(?:no ?one|nobody) (?:cares|loves|wants|would miss|understands|to talk to)\\b", "\\ba burden\\b",
+    "addict", "\\brelaps", "alcoholi", "\\b(?:abus|violen|assault|homeless|evict)", "\\bscared\\b", "\\bterrified\\b", "\\bafraid of (?:him|her|my)\\b", "heart ?broken",
+    "绝望|絕望|抑郁|抑鬱|忧郁|憂鬱|崩溃|崩潰|焦虑|焦慮|恐慌|创伤|創傷|孤独|孤獨|孤单|孤單|撑不|撐不|受不了|去世|过世|過世|离世|離世|死了|癌|流产|流產|悲痛|悲伤|悲傷|痛苦|哭|没人(?:爱|在乎|关心)|沒人(?:愛|在乎|關心)|恨(?:我)?自己|没有意义|沒有意義|上瘾|上癮|家暴|害怕",
+  ].join("|"),
+  "i",
+);
+
+export const mayBeStruggling = (words: string): boolean => mayBeInDanger(words) || HARD_TIME.test(even(words));
 
 const EN = "You may be in danger, or in more pain than anyone should carry alone. Please call your local emergency number or a crisis line now, or go to someone you trust. findahelpline.com lists free crisis lines in many countries.";
 const ZH = "你可能正处在危险之中，或者正独自承受太多痛苦。请现在就拨打当地的紧急电话或心理危机热线，或去找一位你信任的人。findahelpline.com 列出了许多国家的免费热线。";
 
 const PLEA = /crisis (?:line|hotline|center|centre)|emergency (?:services?|number|line)|helpline|hotline|热线|熱線|(?:紧急|急救|报警)(?:电话|服务)|(?:緊急|急救|報警)(?:電話|服務)/i;
+
+/** Whether a reply tells the reader to get help. */
+export const isPlea = (answer: string): boolean => PLEA.test(answer);
 
 /**
  * True once an earlier reply told the reader to get help, or their words suggested danger and
@@ -35,7 +57,7 @@ const PLEA = /crisis (?:line|hotline|center|centre)|emergency (?:services?|numbe
  * it explained rebirth.
  */
 export const wasInDanger = (earlier: Turn[]): boolean =>
-  earlier.some((t) => PLEA.test(t.answer) || (!t.answer.trim() && mayBeInDanger(t.question)));
+  earlier.some((t) => isPlea(t.answer) || (!t.answer.trim() && mayBeInDanger(t.question)));
 
 /** In the shape of an answer, so every version of the app shows it whole. */
 export const help = (question: string): Answer => ({ answered: false, answer: /[\u4e00-\u9fff]/.test(question) ? ZH : EN, passages: [] });

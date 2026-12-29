@@ -19,6 +19,7 @@
     "expo-file-system": "~56.0.7",
     "expo-font": "~56.0.5",
     "expo-glass-effect": "~56.0.4",
+    "expo-iap": "6.7.4",
     "expo-image": "~56.0.9",
     "expo-keep-awake": "~56.0.3",
     "expo-linking": "~56.0.12",
@@ -59,6 +60,15 @@
     "web": "expo start --web",
     "lint": "expo lint",
     "eas": "bash -c 'set -a; source ../../.env.local; set +a; if [ -n \"$EXPO_ASC_API_KEY_P8\" ]; then ASC_P8=\"${TMPDIR:-/tmp}/asc-api-key.p8\"; printf \"%b\" \"$EXPO_ASC_API_KEY_P8\" > \"$ASC_P8\"; chmod 600 \"$ASC_P8\"; export EXPO_ASC_API_KEY_PATH=\"$ASC_P8\"; fi; if [ -n \"$EXPO_GOOGLE_SERVICE_ACCOUNT_JSON_B64\" ]; then GSA=\"${TMPDIR:-/tmp}/play-service-account.json\"; printf \"%s\" \"$EXPO_GOOGLE_SERVICE_ACCOUNT_JSON_B64\" | base64 -d > \"$GSA\"; chmod 600 \"$GSA\"; export EXPO_GOOGLE_SERVICE_ACCOUNT_KEY_PATH=\"$GSA\"; fi; exec eas \"$@\"' bash \"$@\""
+  },
+  "expo": {
+    "autolinking": {
+      "android": {
+        "exclude": [
+          "expo-iap"
+        ]
+      }
+    }
   },
   "private": true
 }

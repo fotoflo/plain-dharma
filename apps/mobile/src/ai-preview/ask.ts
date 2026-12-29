@@ -14,6 +14,7 @@ import { getSupabase, SUPABASE_URL } from "@/lib/supabase";
 import { track } from "@/lib/telemetry";
 
 import type { Engine } from "./EngineSwitch";
+import { collect, letGo, newTicket, tellMeLater, waitingNow } from "./waiting";
 
 export type AnswerPassage = {
   quote: string;
@@ -101,6 +102,28 @@ export function placeOf({ talk, uid, find }: AnswerPassage): Href | null {
 const NOT_READY: Trouble = { trouble: "Ask isn't ready yet. Please come back later.", retry: false };
 const FAILED: Trouble = { trouble: "Something went wrong, so there's no answer.", retry: true };
 
+/** What `ask` sent, for the screen. Null if it isn't an answer. */
+function toAnswer(body: unknown): Answer | null {
+  const a = body as { answered?: unknown; answer?: unknown; passages?: unknown } | null;
+  if (typeof a?.answer !== "string" || !Array.isArray(a.passages)) return null;
+  return {
+    answered: a.answered === true,
+    answer: a.answer,
+    passages: (a.passages as Cited[]).map(toPassage),
+  };
+}
+
+let asking = 0;
+/** True while a page is open that will show the answer itself. */
+export const isAsking = () => asking > 0;
+
+/** The question a reader left the app on, and its answer, once. Null if there isn't one. */
+export async function askedEarlier(): Promise<{ question: string; reply: Answer } | null> {
+  const waiting = isAsking() ? null : await waitingNow();
+  const reply = waiting && toAnswer(await collect(waiting));
+  return reply && { question: waiting.question, reply };
+}
+
 /** Never throws. Stopping it with `signal` gives a Trouble nobody needs to see. */
 export async function askSuttas(
   question: string,
@@ -113,6 +136,12 @@ export async function askSuttas(
 ): Promise<Answer | Trouble> {
   if (!SUPABASE_URL) return NOT_READY;
   track("ask", undefined, engine ?? "puku");
+  const ticket = newTicket();
+  const at = Date.now();
+  if (ticket) void tellMeLater(ticket, question);
+  asking++;
+  // Once there is a reply. Without one, the answer may still be fetched when they are back online.
+  let settled = false;
   const stop = new AbortController();
   const onAbort = () => stop.abort();
   signal.addEventListener("abort", onAbort);
@@ -130,26 +159,29 @@ export async function askSuttas(
         "Content-Type": "application/json",
         ...(token && { Authorization: `Bearer ${token}` }),
       },
-      body: JSON.stringify({ question, earlier, reader: await readerId(), engine, about }),
+      body: JSON.stringify({ question, earlier, reader: await readerId(), engine, about, ticket }),
       signal: stop.signal,
     });
     const body = await res.json().catch(() => null);
+    settled = true;
     if (res.status === 429 && typeof body?.error === "string") {
       return { trouble: body.error, retry: false };
     }
     // Supabase sends its own 503 when a function won't start.
     if (res.status === 503 && typeof body?.error === "string") return NOT_READY;
-    if (!res.ok || typeof body?.answer !== "string" || !Array.isArray(body.passages)) return FAILED;
-    return {
-      answered: body.answered === true,
-      answer: body.answer,
-      passages: (body.passages as Cited[]).map(toPassage),
-    };
+    return (res.ok && toAnswer(body)) || FAILED;
   } catch {
+    // The phone hangs up soon after they leave the app. The server may have kept the answer.
+    if (ticket && !signal.aborted && (await waitingNow())?.ticket === ticket) {
+      const kept = toAnswer(await collect({ ticket, question, at }, signal));
+      if (kept) return kept;
+    }
     return late
       ? { trouble: "That took too long, so there's no answer.", retry: true }
       : { trouble: "Couldn't reach Ask. Check your internet connection.", retry: true };
   } finally {
+    asking--;
+    if (ticket && (settled || signal.aborted)) void letGo(ticket);
     clearTimeout(timer);
     signal.removeEventListener("abort", onAbort);
   }

@@ -153,12 +153,16 @@ function reschedule(time: ReminderTime | null, words: Wording) {
 }
 
 Notifications.setNotificationHandler({
-  handleNotification: async () => ({
-    shouldShowBanner: true,
-    shouldShowList: true,
-    shouldPlaySound: false,
-    shouldSetBadge: false,
-  }),
+  handleNotification: async ({ request }) => {
+    // An answer that is ready shows up on the page by itself if the app is open.
+    const show = request.content.data?.answer !== true;
+    return {
+      shouldShowBanner: show,
+      shouldShowList: show,
+      shouldPlaySound: false,
+      shouldSetBadge: false,
+    };
+  },
 });
 
 /** Keeps the schedule full, and opens the talk a tapped notification is for. */

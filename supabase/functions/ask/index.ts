@@ -1,7 +1,8 @@
 // Answers a reader's question from the suttas: { question, earlier?, about?, reader?, engine? } in,
 // { answered, answer, passages } out. `earlier` is the conversation so far, kept by the app only. `reader` is a random id the app makes and keeps.
 // `about` is the talk or sutta the reader has open: the answer then comes from that one only.
-// Questions are not stored or logged.
+// Questions are not stored or logged. With a `ticket`, the answer may be kept for a reader who has left
+// the app (_shared/waiting.ts).
 //
 // Puku answers (PUKU_API_KEY). The signed-in account ASK_RELAY_USER can pick "claude" as the
 // `engine` instead, which is Claude Code on Alex's own computer (relay.ts). Nobody else's
@@ -20,6 +21,9 @@ import { isOwner, relay } from "../_shared/relay.ts";
 import { admin, json, serve, sha256 } from "../_shared/server.ts";
 import { record } from "../_shared/tokens.ts";
 import { tokens } from "../_shared/usage.ts";
+import { keepFor } from "../_shared/waiting.ts";
+
+declare const EdgeRuntime: { waitUntil(work: Promise<unknown>): void };
 
 const setting = (name: string, fallback: number) => {
   const n = Number(Deno.env.get(name) ?? fallback);
@@ -27,7 +31,19 @@ const setting = (name: string, fallback: number) => {
 };
 
 serve(async (req) => {
-  const { question, earlier, reader, engine, about: sutta } = await questionIn(req);
+  const asked = await questionIn(req);
+  const reply = answer(req, asked).catch((err) => {
+    console.error(err);
+    return json({ error: "Something went wrong" }, 500);
+  });
+  // Carries on when the reader's phone has hung up.
+  const { ticket } = asked;
+  if (ticket) EdgeRuntime.waitUntil(reply.then((r) => keepFor(ticket, r.clone())));
+  return await reply;
+});
+
+async function answer(req: Request, asked: Awaited<ReturnType<typeof questionIn>>): Promise<Response> {
+  const { question, earlier, reader, engine, about: sutta } = asked;
   if (!question) return json({ error: "Ask a question" }, 400);
   const pukuKey = Deno.env.get("PUKU_API_KEY");
   // A saved key doesn't open Ask to readers: ASK_OPEN does. The relay is never open.
@@ -49,9 +65,9 @@ serve(async (req) => {
   if (owner && (engine === "claude" || !pukuKey)) {
     const model = "claude-opus-5-6";
     const r = await relay({ model, effort: "low", system: SYSTEM, schema: SCHEMA, prompt: prompt(question, shown, earlier, danger, about) });
-    const answer = "error" in r ? null : checked(r.output, shown);
-    await record("claude on the Mac", model, tokens("error" in r ? null : r.usage), answer);
-    return answer ? send(answer) : without({ error: "error" in r ? r.error : "That didn't work. Try again.", limit: "relay" }, 429);
+    const written = "error" in r ? null : checked(r.output, shown);
+    await record("claude on the Mac", model, tokens("error" in r ? null : r.usage), written);
+    return written ? send(written) : without({ error: "error" in r ? r.error : "That didn't work. Try again.", limit: "relay" }, 429);
   }
 
   // Limits, but not on Alex's own questions. Hashed with a secret, and deleted after a day.
@@ -80,9 +96,9 @@ serve(async (req) => {
     danger,
     about,
   );
-  const answer = r.failure ? null : checked(r.output, shown);
-  await record("puku", r.model, r.used, answer);
-  if (answer) return send(answer);
+  const written = r.failure ? null : checked(r.output, shown);
+  await record("puku", r.model, r.used, written);
+  if (written) return send(written);
   console.error("no usable answer from Puku:", r.failure);
   return without({ error: "Something went wrong" }, 500);
-});
+}

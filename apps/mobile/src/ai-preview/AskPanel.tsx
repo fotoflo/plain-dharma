@@ -38,6 +38,7 @@ export function AskPanel({
   from,
   note,
   page = false,
+  start,
   scroller,
   top = 0,
   extra,
@@ -57,6 +58,8 @@ export function AskPanel({
   note: string;
   /** On a tab, not in a sheet. */
   page?: boolean;
+  /** A question already answered, to open on. */
+  start?: { question: string; reply: Answer };
   /** The ScrollView it is in, to bring a new question to the top. */
   scroller: RefObject<ScrollView | null>;
   /** Room to leave above that question. */
@@ -68,7 +71,7 @@ export function AskPanel({
   onLeave?: () => void;
 }) {
   const { palette } = useTheme();
-  const [talk, setTalk] = useState<Exchange[]>([]);
+  const [talk, setTalk] = useState<Exchange[]>(start ? [start] : []);
   const asking = useRef<AbortController | null>(null);
   useEffect(() => () => asking.current?.abort(), []);
   const waiting = talk.at(-1)?.reply === null;

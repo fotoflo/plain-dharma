@@ -21,7 +21,7 @@ const OUT_DIR = "/tmp/pd-book";
 const OUT_PATH = join(OUT_DIR, "book-raw.png");
 
 const COVER_URL =
-  "https://ffoiltrarbdbibmymlqm.supabase.co/storage/v1/object/public/assets/downloads/plain-dharma-cover.jpg";
+  "https://assets.plaindharma.com/downloads/plain-dharma-cover.jpg";
 
 // Google's image-preview model name churns — try a few in order.
 const MODEL_CANDIDATES = [

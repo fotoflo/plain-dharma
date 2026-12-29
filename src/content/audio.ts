@@ -3,7 +3,7 @@
 // The platform-agnostic audio types and the URL helper live in the workspace package. This file adds
 // the web-only piece: reading the per-sutta manifest.json off disk at build
 // time (the manifests stay in git — only the mp3s are offsite). Each section's
-// file/fileFast is resolved to its absolute Supabase CDN URL via the shared
+// file/fileFast is resolved to its absolute asset CDN URL via the shared
 // getAudioFileUrl, which also applies content-hash cache-busting from the
 // version map. Mobile fetches the same manifests over HTTP and resolves URLs
 // the same way.

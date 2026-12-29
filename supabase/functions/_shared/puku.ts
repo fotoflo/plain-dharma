@@ -8,8 +8,8 @@ export type PukuReply = { output?: unknown; failure?: string; model: string; use
 
 // The rules go in the user turn, not in `system`: Puku's gateway has dropped that field
 // without an error (September 2026), and these rules cover readers in danger.
-const text = (question: string, shown: Passage[], earlier: Turn[]) =>
-  `<instructions>\n${SYSTEM}\n\nReply with one JSON object and nothing else, in this form:\n${JSON.stringify(SCHEMA)}\n</instructions>\n\n${prompt(question, shown, earlier)}`;
+const text = (question: string, shown: Passage[], earlier: Turn[], danger: boolean) =>
+  `<instructions>\n${SYSTEM}\n\nReply with one JSON object and nothing else, in this form:\n${JSON.stringify(SCHEMA)}\n</instructions>\n\n${prompt(question, shown, earlier, danger)}`;
 
 /** The object in a reply, with or without a code fence around it. */
 function object(reply: string): unknown {
@@ -22,6 +22,7 @@ export async function askPuku(
   question: string,
   shown: Passage[],
   earlier: Turn[] = [],
+  danger = false,
 ): Promise<PukuReply> {
   let failure = "";
   const used: Tokens = { in: null, out: null }; // both tries together
@@ -34,7 +35,7 @@ export async function askPuku(
           model,
           max_tokens: 4000,
           output_config: { effort: "low", format: { type: "json_schema", schema: SCHEMA } },
-          messages: [{ role: "user", content: text(question, shown, earlier) }],
+          messages: [{ role: "user", content: text(question, shown, earlier, danger) }],
         }),
         signal: AbortSignal.timeout(50_000),
       });

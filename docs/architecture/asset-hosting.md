@@ -1,10 +1,11 @@
-# Asset hosting (offsite media on Supabase Storage) — Plain Dharma
+# Asset hosting (offsite media on Cloudflare R2) — Plain Dharma
 
-*Last updated: 2026-07-25*
+*Last updated: 2026-12-28*
 
 The heavy binary assets — audio mp3s, illustrations, and download bundles — are
 **not committed to git** and **not served from Vercel `/public`**. They live in
-a public **Supabase Storage** bucket + CDN and are referenced by URL.
+a public **Cloudflare R2** bucket and are referenced by URL. R2 charges nothing for
+egress, which is why they moved there from Supabase Storage.
 
 ## Why
 
@@ -24,9 +25,8 @@ The split is **metadata in git, binaries on the CDN**:
 
 ## Where things are
 
-- **Project / bucket:** Supabase project `ffoiltrarbdbibmymlqm`, public bucket
-  `assets`. Public base URL:
-  `https://ffoiltrarbdbibmymlqm.supabase.co/storage/v1/object/public/assets`
+- **Bucket:** Cloudflare R2 bucket `plain-dharma-assets`. Public base URL:
+  `https://assets.plaindharma.com`
 - **Bucket layout mirrors the old `/public` paths 1:1:** `audio/<locale>/<slug>/<file>.mp3`,
   `illustrations/<slug>.png` + `<slug>-dark.png` (dark-mode variant), `downloads/<file>`.
 - **Shorts:** rendered in `~/.weft/show/quote-shorts` (`publish.js` copies them into
@@ -37,8 +37,11 @@ The split is **metadata in git, binaries on the CDN**:
   `audio-masters/` (raw un-stretched ElevenLabs output — `backup-audio-masters.ts`)
   and `archive/` (superseded takes, pacing experiments, older book builds —
   `publish-archive.ts`). See [The archive](#the-archive-superseded-takes).
-- (A separate **private** bucket `audio-archive` still holds pre-regen audio
-  backups — see `scripts/backup-audio-to-supabase.ts`. Unrelated to serving.)
+- (A separate **private** bucket `plain-dharma-audio-archive` holds audio backups —
+  see `scripts/backup-audio-to-supabase.ts` and `scripts/archive-audio-takes.ts`.
+  Unrelated to serving.)
+- **Script client:** every script goes through `scripts/lib/r2.ts` (bucket names, key
+  mapping, content types). Some script filenames still say `supabase`; they write to R2.
 
 ## The one resolver: `packages/content/assets.ts`
 
@@ -48,8 +51,8 @@ Platform-agnostic (web + mobile both use it):
   the hardcoded public URL above (not a secret).
 - `assetUrl(relPath)` — absolute CDN URL, cache-busted with `?v=<hash>` from the
   version map. Use for media shown/played in-page (`<img>`, `<audio>`, `<Image>`).
-- `assetDownloadUrl(relPath)` — adds Supabase's `download` flag
-  (`Content-Disposition: attachment`). Use for save-as links — the HTML
+- `assetDownloadUrl(relPath)` — adds a `download` query flag, which a Cloudflare
+  Transform Rule turns into `Content-Disposition: attachment` (see below). Use for save-as links — the HTML
   `download` attribute is ignored cross-origin.
 - `assetSize(relPath)` / `hasAsset(relPath)` — byte size / existence from the
   version map (no local file needed; powers `/remix` size labels + the dark-art
@@ -57,6 +60,46 @@ Platform-agnostic (web + mobile both use it):
 
 `asset-version.json` maps `"<key>": { "v": "<8-char sha>", "bytes": <n> }`. It is
 **generated** by the upload script and **committed**.
+
+## Cloudflare setup (one time)
+
+The scripts' key only reads and writes objects, so this is done in the Cloudflare
+dashboard. All of it must be in place **before** a build that uses the new address
+is deployed:
+
+1. **Custom domain.** `plaindharma.com` must be a zone in the same Cloudflare
+   account. Then connect `assets.plaindharma.com` to the `plain-dharma-assets`
+   bucket (R2 → bucket → Settings → Custom Domains). Never connect one to
+   `plain-dharma-audio-archive`.
+2. **CORS** on `plain-dharma-assets`. The zip buttons on `/assets` fetch files from
+   the browser, and Supabase allowed any origin:
+
+   ```json
+   [{ "AllowedOrigins": ["*"], "AllowedMethods": ["GET", "HEAD"], "MaxAgeSeconds": 3600 }]
+   ```
+
+   Set this before the domain takes traffic. Files cached earlier keep responses
+   without CORS headers until the hostname's cache is purged.
+3. **Response header Transform Rule**, for `assetDownloadUrl`. R2 has no equivalent
+   of Supabase's `download` flag:
+   - When: `(http.host eq "assets.plaindharma.com" and has_key(http.request.uri.args, "download"))`
+   - Then: set static `Content-Disposition` to `attachment`
+
+Check it with:
+
+```
+curl -sI 'https://assets.plaindharma.com/downloads/plain-dharma.pdf?v=x&download' | grep -i content-disposition
+curl -sI -H 'Origin: https://plaindharma.com' 'https://assets.plaindharma.com/downloads/plain-dharma.pdf' | grep -i access-control
+```
+
+## The old Supabase bucket must stay up
+
+Everything was copied from Supabase Storage (project `ffoiltrarbdbibmymlqm`, buckets
+`assets` and `audio-archive`) to R2 on 2026-12-28, under the same keys. **App Store
+version 1.0.1 still loads files directly from the public Supabase `assets` bucket**,
+so don't delete it or make it private while people use that version. The scripts no
+longer write there: media published from now on doesn't reach 1.0.1, and an
+`audio/**/manifest.json` changed on R2 isn't changed for it either.
 
 ## Publishing workflow
 
@@ -69,10 +112,10 @@ pnpm upload-assets          # uploads everything to the bucket, writes asset-ver
 # then commit the updated asset-version.json
 ```
 
-`pnpm upload-assets` (`scripts/upload-assets-to-supabase.ts`) needs a
-**`SUPABASE_SECRET_KEY`** (`sb_secret_…`) in `.env.local` — only for uploading;
-reading the public bucket needs no key. Get one at
-`https://supabase.com/dashboard/project/ffoiltrarbdbibmymlqm/settings/api-keys`.
+`pnpm upload-assets` (`scripts/upload-assets-to-supabase.ts`) needs
+**`R2_ACCESS_KEY_ID`** and **`R2_SECRET_ACCESS_KEY`** in `.env.local` — only for
+uploading; reading public files needs no key. Create the key in the Cloudflare
+dashboard (R2 → API tokens) with Object Read & Write on the two buckets.
 
 ### Surgical manifest-only upload (when relabeling chapters, etc.)
 
@@ -140,8 +183,8 @@ The damage wasn't obvious, because it was split:
 - ASCII-named tracks (`00-title.mp3`, `01-opening.mp3`, `99-drop.mp3`) kept
   working — `assetUrl` falls back to an un-versioned URL when a path isn't in
   the map, and their bucket key equals their path.
-- The **18 Chinese-named section tracks did not.** Supabase rejects non-ASCII
-  object keys, so those are stored as `<sha1>.mp3` and the original-name → key
+- The **18 Chinese-named section tracks did not.** Supabase rejected non-ASCII
+  object keys, so those are stored (on R2 too) as `<sha1>.mp3` and the original-name → key
   mapping exists *only* in the map's `key` field. With the entry gone, `assetUrl`
   emitted the raw Chinese path and the CDN returned **400** — on the website and
   in the mobile app, for the body of every Mandarin sutta.
@@ -234,12 +277,12 @@ Illustrations show **both variants side by side** — 6 cards, each with the lig
 
 Each accordion — supergroup *and* group — offers a zip of everything inside it, built **in the browser**:
 
-- The bucket serves `access-control-allow-origin: *`, so the page can fetch its own objects.
+- The bucket's CORS policy allows any origin, so the page can fetch its own objects.
 - [`client-zip`](https://github.com/Touffy/client-zip) streams them into a zip with no compression pass (mp3s don't compress anyway).
 - With the File System Access API the zip streams straight to disk; otherwise it falls back to a Blob + anchor.
 - The save picker is opened **inside the click handler**, before any fetching, or browsers reject it as not user-initiated.
 
-Pre-building these server-side would have roughly **doubled bucket storage** (~270 MB of zips over a ~413 MB bucket, against a 1 GB free tier) to serve files most visitors never take. Zipping client-side costs nothing but a ~3 KB dependency.
+Pre-building these server-side would have roughly **doubled bucket storage** to serve files most visitors never take. Zipping client-side costs nothing but a ~3 KB dependency.
 
 Paths share their leading directory stripped, so a group zip opens as `first-talk/01-opening.mp3`. A whole-book zip spans `downloads/`, `audio/`, and `archive/`, which share no prefix, so those keep full paths. Groups of one file get no button — the file already has its own download link.
 
@@ -262,5 +305,4 @@ and are served by Vercel. `images.localPatterns` still lists `/logo/**`.
 - The existing ~441 MB of git history is **not** rewritten — only future commits
   stay lean (`.gitignore` + `git rm --cached`). To reclaim it, run
   git-filter-repo/BFG manually when no other worktrees are active, then force-push.
-- If Supabase egress (free tier ~5 GB/mo) becomes the bottleneck, the resolver is
-  the single seam to repoint at Cloudflare R2 (zero egress) — change `ASSET_BASE`.
+- Removing the Supabase copies, once nobody is on app version 1.0.1.

@@ -1,6 +1,6 @@
 /**
  * Reconcile packages/content/asset-version.json with what's ACTUALLY in the
- * public `assets` bucket. The map — not the local disk — is what `assetUrl()`
+ * public R2 bucket (`plain-dharma-assets`). The map — not the local disk — is what `assetUrl()`
  * reads, so any bucket object missing from it is unreachable or mis-addressed.
  *
  * Why this exists: `upload-assets` used to rebuild the map purely from files
@@ -8,7 +8,7 @@
  * longer existed locally, so a routine `pnpm upload-assets` silently dropped
  * every zh mp3 entry. ASCII-named tracks survived on assetUrl's un-versioned
  * fallback, but the 18 Chinese-named ones are stored under hashed ASCII bucket
- * keys (Supabase rejects non-ASCII keys) and the `key` mapping lives ONLY in the
+ * keys (Supabase, the original host, rejected non-ASCII keys) and the `key` mapping lives ONLY in the
  * map — so they 400'd on the site and in the mobile app until this ran.
  *
  * What it does (read-only against the bucket — it never uploads or deletes):
@@ -24,64 +24,24 @@
  *   pnpm sync-version-map --dry-run    # report only, write nothing
  */
 
-import { createClient } from "@supabase/supabase-js";
-import { createHash } from "node:crypto";
 import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 
+import {
+  ASSETS_BUCKET as BUCKET,
+  bucketKeyFor,
+  getObject,
+  listKeys,
+  versionHash,
+  type VersionEntry,
+} from "./lib/r2";
+
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const VERSION_MAP_PATH = join(ROOT, "packages/content/asset-version.json");
 const AUDIO_DIR = join(ROOT, "public", "audio");
-const BUCKET = "assets";
 const PRUNE = process.argv.includes("--prune");
 const DRY = process.argv.includes("--dry-run");
-
-const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
-const key = process.env.SUPABASE_SECRET_KEY ?? process.env.SUPABASE_SERVICE_ROLE_KEY;
-if (!url || !key) {
-  console.error(
-    "ERROR: need NEXT_PUBLIC_SUPABASE_URL and SUPABASE_SECRET_KEY " +
-      "(or SUPABASE_SERVICE_ROLE_KEY) in .env.local."
-  );
-  process.exit(1);
-}
-const supabase = createClient(url, key, { auth: { persistSession: false } });
-
-type VersionEntry = { v: string; bytes: number; key?: string };
-
-/** Same hashing rule as upload-assets-to-supabase.ts — must stay in sync. */
-function bucketKeyFor(relKey: string): string {
-  return relKey
-    .split("/")
-    .map((seg) => {
-      if (/^[A-Za-z0-9._-]+$/.test(seg)) return seg;
-      const dot = seg.lastIndexOf(".");
-      const ext = dot >= 0 && /^\.[A-Za-z0-9]+$/.test(seg.slice(dot)) ? seg.slice(dot) : "";
-      return createHash("sha1").update(seg).digest("hex").slice(0, 16) + ext;
-    })
-    .join("/");
-}
-
-/** Every object key in the bucket. */
-async function listBucket(prefix = "", out: string[] = []): Promise<string[]> {
-  let offset = 0;
-  for (;;) {
-    const { data, error } = await supabase.storage
-      .from(BUCKET)
-      .list(prefix, { limit: 1000, offset });
-    if (error) throw new Error(`${prefix}: ${error.message}`);
-    if (!data?.length) break;
-    for (const e of data) {
-      const p = prefix ? `${prefix}/${e.name}` : e.name;
-      if (e.id === null) await listBucket(p, out);
-      else if (e.name !== ".DS_Store") out.push(p);
-    }
-    if (data.length < 1000) break;
-    offset += data.length;
-  }
-  return out;
-}
 
 /**
  * Build bucketKey → original path for every audio file the committed manifests
@@ -134,7 +94,7 @@ async function main(): Promise<void> {
   const map: Record<string, VersionEntry> = JSON.parse(
     readFileSync(VERSION_MAP_PATH, "utf8")
   );
-  const objects = await listBucket();
+  const objects = await listKeys(BUCKET);
   const live = manifestAudio();
 
   // Every bucket key the map currently addresses.
@@ -170,18 +130,17 @@ async function main(): Promise<void> {
   let added = 0;
   let unnamed = 0;
   for (const objKey of missing) {
-    const { data, error } = await supabase.storage.from(BUCKET).download(objKey);
-    if (error || !data) {
-      console.error(`  ✗ ${objKey}: ${error?.message ?? "no data"}`);
+    const buf = await getObject(BUCKET, objKey);
+    if (!buf) {
+      console.error(`  ✗ ${objKey}: not found`);
       continue;
     }
-    const buf = Buffer.from(await data.arrayBuffer());
     // Prefer the true (possibly non-ASCII) path so callers can address it the
     // way manifests name it; fall back to the raw key.
     const path = live.get(objKey) ?? objKey;
     if (path === objKey && objKey !== bucketKeyFor(objKey)) unnamed += 1;
     map[path] = {
-      v: createHash("sha256").update(buf).digest("hex").slice(0, 8),
+      v: versionHash(buf),
       bytes: buf.length,
       ...(path !== objKey ? { key: objKey } : {}),
     };

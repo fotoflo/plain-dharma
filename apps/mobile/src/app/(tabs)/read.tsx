@@ -11,7 +11,7 @@ import { DecorativeBackground } from "@/components/DecorativeBackground";
 import { MarkdownRenderer } from "@/components/MarkdownRenderer";
 import { ScreenHeader } from "@/components/ScreenHeader";
 import { useSheet } from "@/components/Sheet";
-import { TalkMenu } from "@/components/TalkMenu";
+import { TalkMenu, type TalkSheet } from "@/components/TalkMenu";
 import { getSuttaMarkdown } from "@/content/markdown";
 import { useLocale, useZhConvert } from "@/i18n/LocaleContext";
 import { useTabBarInset, useTabBarScroll } from "@/navigation/TabBar";
@@ -35,7 +35,7 @@ export default function ReadScreen() {
 function ReadAllSix() {
   const { theme, palette } = useTheme();
   const { contrast, font } = useReadingPrefs();
-  const menu = useSheet<"menu">();
+  const menu = useSheet<TalkSheet>();
   const router = useRouter();
   // The menu acts on the talk on screen, found when it opens.
   const [talk, setTalk] = useState<SuttaSlug>(SUTTAS[0]);
@@ -148,7 +148,7 @@ function ReadAllSix() {
       </ScrollView>
       <TalkMenu
         sheet={menu}
-        slug={talk}
+        id={talk}
         onNotes={() => router.push({ pathname: "/[slug]", params: { slug: talk, notes: "1" } })}
       />
     </View>

@@ -20,11 +20,10 @@ import { ScrollView } from "react-native-gesture-handler";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { AskSheet } from "@/ai-preview/AskSheet";
-import { PassageSheet } from "@/ai-preview/PassageSheet";
 import { findPassage, type Passage } from "@/ai-preview/findPassage";
-import { AI_PREVIEW } from "@/ai-preview/flag";
 import { useAudio } from "@/audio/AudioProvider";
 import { talkMinutes } from "@/audio/manifest";
+import { AskTalk } from "@/components/AskTalk";
 import { DecorativeBackground } from "@/components/DecorativeBackground";
 import { MoreSuttaFooter } from "@/components/MoreSuttaFooter";
 import { PlayerBar } from "@/components/player/PlayerBar";
@@ -34,7 +33,7 @@ import { ScreenHeader } from "@/components/ScreenHeader";
 import { useSheet } from "@/components/Sheet";
 import { SuttaEnd } from "@/components/SuttaEnd";
 import { SourcePeek } from "@/components/SourcePeek";
-import { TalkMenu } from "@/components/TalkMenu";
+import { TalkMenu, type TalkSheet } from "@/components/TalkMenu";
 import { Txt } from "@/components/Txt";
 import { getSuttaMarkdown, splitSections, type ContentSection } from "@/content/markdown";
 import { getTalkHeader, isTalkSlug } from "@/content/talk";
@@ -104,7 +103,7 @@ function Reader() {
   const s = useStrings().app;
   const { current } = useAudio();
   const listen = useListen();
-  const menu = useSheet<"menu">();
+  const menu = useSheet<TalkSheet>();
 
   const scrollRef = useRef<ScrollView>(null);
   const positions = useRef<Record<string, number>>({});
@@ -119,8 +118,7 @@ function Reader() {
 
   // The words a reader is asking about, kept while the sheet closes.
   const [askAbout, setAskAbout] = useState({ passage: "", visible: false });
-  // The ask sheet (AI preview only), and the passage an answer pointed to.
-  const [asking, setAsking] = useState(false);
+  // The passage an answer pointed to.
   const [picked, setPicked] = useState<Passage | null>(null);
 
   // Global "all notes" list (every mark across all suttas), reachable from the
@@ -318,8 +316,9 @@ function Reader() {
   const meta = getTalkHeader(locale, slug);
   const minutes = coreSlug ? talkMinutes(locale, coreSlug) : null;
 
-  const showPassage = (p: Passage) => {
-    setAsking(false);
+  const showPassage = (words: string) => {
+    const p = findPassage(contentSections, words);
+    if (!p) return;
     setPicked(p);
     const { [p.sectionId]: y = 0 } = positions.current;
     const { [p.sectionId]: height = 0 } = heights.current;
@@ -415,6 +414,8 @@ function Reader() {
           );
         })}
 
+        <AskTalk onPress={() => menu.open("ask")} />
+
         <SuttaEnd id={slug} topics={topicsOf(slug)} onLayout={reading.onEndLayout} />
 
         {daily ? <ReminderRow /> : null}
@@ -443,37 +444,21 @@ function Reader() {
 
       <PlayerBar bottomInset={insets.bottom} />
 
-      <PassageSheet
+      <AskSheet
         visible={askAbout.visible}
         passage={askAbout.passage}
-        slug={slug}
+        id={slug}
         onClose={() => setAskAbout((a) => ({ ...a, visible: false }))}
-        onPassage={(words) => {
-          setAskAbout((a) => ({ ...a, visible: false }));
-          const p = findPassage(contentSections, words);
-          if (p) showPassage(p);
-        }}
+        onPassage={showPassage}
       />
 
       <TalkMenu
         sheet={menu}
-        slug={slug}
+        id={slug}
         at={at}
         onNotes={() => mn.setPanelOpen(true)}
-        onAsk={() => setAsking(true)}
+        onPassage={showPassage}
       />
-
-      {AI_PREVIEW ? (
-        <AskSheet
-          visible={asking}
-          slug={slug}
-          onClose={() => setAsking(false)}
-          onPassage={(fragment) => {
-            const p = findPassage(contentSections, fragment);
-            if (p) showPassage(p);
-          }}
-        />
-      ) : null}
 
       <MarginNotesPanel
         visible={mn.panelOpen}

@@ -10,9 +10,12 @@ import { StatusBar } from "expo-status-bar";
 import { useEffect } from "react";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 
+import { isAsking } from "@/ai-preview/ask";
+import { useAnswerReady } from "@/ai-preview/waiting";
 import { AudioProvider } from "@/audio/AudioProvider";
 import { DownloadsProvider } from "@/audio/DownloadsProvider";
 import { PlayerProvider } from "@/components/player/PlayerSheet";
+import { UpdateScreen } from "@/components/UpdateScreen";
 import { LocaleProvider } from "@/i18n/LocaleContext";
 import { useReadingReminder } from "@/lib/reminder";
 import { startTelemetry } from "@/lib/telemetry";
@@ -29,6 +32,7 @@ function Navigator() {
   // Fire GA4 screen_view on every expo-router navigation (prod only).
   useScreenTracking();
   useReadingReminder();
+  useAnswerReady(isAsking);
   return (
     <>
       <StatusBar style={theme === "dark" ? "light" : "dark"} />
@@ -42,6 +46,7 @@ function Navigator() {
           animation: "slide_from_right",
         }}
       />
+      <UpdateScreen />
     </>
   );
 }

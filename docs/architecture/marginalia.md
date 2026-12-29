@@ -37,7 +37,7 @@ Marks are client-supplied UUIDs; the same `id` identifies a passage in the DOM, 
 | `src/lib/supabase.ts` | Browser Supabase client: lazy singleton, implicit auth flow |
 | `src/app/layout.tsx` | Mounts `<Marginalia />` once globally; wraps main content in `<main data-mn-scope>` |
 | `src/app/globals.css` | `.dharma-mark`, `.dharma-mark-note`, `.dharma-mark-flash` classes; `--color-highlight` tokens (light/dark) |
-| `src/components/ReadingControls.tsx`, `FloatingAudioPlayer.tsx` | Tagged `data-mn-ui` so their text is non-annotatable |
+| `src/components/ReadingControls.tsx`, `player/`, `talk/TalkMenu.tsx`, `Sheet.tsx` | Tagged `data-mn-ui` so their text is non-annotatable |
 
 ## Data flow
 
@@ -78,7 +78,7 @@ Share dialog generates `?h=<encoded-selector>`. On page load:
 
 **Owner-only RLS is the anti-pattern vector.** The `marginalia` table has strict `auth.uid() = user_id` checks on all operations. An unsigned-out reader (no `auth.uid()`) cannot read, insert, update, or delete any row — the table is inert without authentication, exactly as intended. This is the *only* database table in a site that is otherwise static/no-auth/no-middleware.
 
-**Reading surface gating.** `Marginalia.tsx` returns `null` (no-op) on non-reading pages (home, /about, /contribute, /download, glossary, etc.). It only activates on per-sutta pages (`/[slug]` where slug ∈ `SUTTAS`) or `/read`. The `pageKeyFromPath` utility strips locale prefixes so a passage retains the same key across all languages.
+**Reading surface gating.** `Marginalia.tsx` returns `null` (no-op) on non-reading pages (home, /about, /contribute, /download, glossary, etc.). It only activates on a talk's page (the six at `/[slug]`, the others under `/path` and `/more-suttas`, all keyed by the talk's slug) or `/read`. "My notes" in the "•••" menu opens the panel through the `pd-open-notes` event. The `pageKeyFromPath` utility strips locale prefixes so a passage retains the same key across all languages.
 
 **Scope is `<main data-mn-scope>`.** The root container for selection and anchoring is the `<main>` tag in `layout.tsx`. On per-sutta pages, this is the sutta content; on `/read`, it's all six concatenated texts. Per-sutta slug is derived from the nearest `<section id>` ancestor (typically the sutta wrapper). On `/read`, all marks are scoped to the page-level anchor, but `MarginNotesPanel` filters by locale and lists them separately.
 
@@ -92,7 +92,7 @@ Share dialog generates `?h=<encoded-selector>`. On page load:
 
 **Optional persistence request.** `requestPersistence()` is called on first mount to ask the browser to exempt margin-notes storage from eviction under Intelligent Tracking Prevention (Safari) or other quota-pressure scenarios. It's best-effort; failures are silent.
 
-**Non-annotatable UI regions.** Text in `ReadingControls` and `FloatingAudioPlayer` is tagged `data-mn-ui` so the selection listener skips ranges that start or end within these elements. This prevents users from accidentally selecting "Slower" / "Faster" / "Read Aloud" UI text as part of a sutta passage.
+**Non-annotatable UI regions.** Text in `ReadingControls`, the player and the "•••" menu is tagged `data-mn-ui` so the selection listener skips ranges that start or end within these elements. This prevents users from accidentally selecting "Slower" / "Faster" / "Read Aloud" UI text as part of a sutta passage.
 
 ## Schema
 

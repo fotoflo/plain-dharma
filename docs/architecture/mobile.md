@@ -71,7 +71,7 @@ styled from the theme tokens + reading prefs (mirrors `.prose-dharma`).
 
 ### More suttas in the app
 
-The reader (`[slug].tsx`) opens any `TalkSlug` (`src/content/talk.ts`): the six
+The reader (`[slug].tsx`) opens any `TalkSlug` (`packages/content/talk.ts`): the six
 core talks or a "More sutta". The extra ones have no Chinese, audio, illustration
 or source alignment, so on those pages:
 
@@ -89,10 +89,14 @@ unchanged. Home lists the extra talks under the six (English copy, as on the web
 
 ## Screens
 
-- **One "•••" menu per page** (`components/TalkMenu.tsx`): the talk's name, Listen,
-  Share this talk, My notes, Narrate this talk, then the text settings
-  (`TextSettings.tsx`). It works out its rows from the talk, so every page shows the
-  same ones. On the Read tab it is for the talk on screen. Nothing floats over the text.
+- **One "•••" menu for every talk and sutta** (`components/TalkMenu.tsx`): its name, Ask about
+  this talk, Listen, Narrate this talk, Share this talk, My notes, then the text settings
+  (`TextSettings.tsx`). It works out its rows from the slug or uid, so every page shows the
+  same ones. Listen is missing where there is no audio (all but the six), My notes on Bhikkhu
+  Sujato's suttas (they can't take notes yet), and Narrate on the four that are too long to
+  send (`narration.md`). On the Read tab it is for the talk on screen. Nothing floats over the
+  text. The AI preview's draft reader has its own menu.
+- **Ask about this talk** is also a button right after the text (`components/AskTalk.tsx`).
 - **Sheets** (`components/Sheet.tsx`): every menu and the player use `Sheet` +
   `useSheet()`. iOS can't present a second modal while the first is closing, so
   anything that opens the share sheet, an alert or another sheet goes through
@@ -104,12 +108,12 @@ unchanged. Home lists the extra talks under the six (English copy, as on the web
   reading counts when the reader scrolls to the end by hand and has had the page open
   for at least a third of a normal reading time. Following the audio doesn't count.
   Carrying on part-way is the same reading; going back to the top starts another.
-- **Topics** (`content/topics.ts`): one category and a few tags per talk, from
+- **Topics** (`packages/content/topics.ts`, shared with the website): one category and a few tags per talk, from
   `packages/content/sutta-tags.json`. `scripts/draft-suttas.ts tag` (on
   `feat/draft-suttas`) writes that file, so change the lists there. A new tag needs its
   Chinese name in `topics.ts`. `/topic/<name>` lists the talks; a category and a tag can
   differ only by a capital ("Meditation", "meditation").
-- **Daily reading** (`content/readings.ts`): one whole talk a day, the same for everyone, by
+- **Daily reading** (`packages/content/readings.ts`, shared with the website): one whole talk a day, the same for everyone, by
   calendar date. It goes round `SUTTAS` and then `MORE_SUTTAS`, so a new talk joins as soon as
   it is published (that shifts the order once). Chinese readers get the six core talks. The
   card and the notification show the talk's title and teaser, never a passage, so they make
@@ -117,8 +121,9 @@ unchanged. Home lists the extra talks under the six (English copy, as on the web
 - **Daily reminder** (`lib/reminder.ts`, `components/ReminderSheet.tsx`): local
   notifications, no account or server. iOS keeps 64 pending per app, so the next 60 days
   are scheduled and topped up each time the app opens. Permission is asked for only by
-  the button in the sheet. `plugins/local-notifications-only.js` removes the remote-push
-  entitlement that expo-notifications adds; keep it listed before that plugin.
+  the button in the sheet. The app also has Apple's push permission (`aps-environment`,
+  from build 28), for notifications sent from a server. Nothing sends any yet, and the app
+  doesn't ask Apple for a push token.
   `expo-notifications` is pinned to 56.0.15, the version that shares our
   `expo-constants`; later ones install a second copy. Raise it with the next Expo update.
 - **Tabs:** Home, Read, Listen, Ask, More. Listen is the player's contents list as a page
@@ -127,9 +132,9 @@ unchanged. Home lists the extra talks under the six (English copy, as on the web
 ### AI preview (hidden)
 
 `src/ai-preview/` has the screens for sutta search, AI drafts beside the Pāli,
-funding a human review, Ask about this talk, and the Ask tab. `flag.ts` needs both a
+funding a human review, and everything for Ask. `flag.ts` needs both a
 dev build and `EXPO_PUBLIC_AI_PREVIEW=1`, so no store, TestFlight or OTA build can show them,
-except the Ask tab, which is for everyone (below):
+except Ask, which is for everyone (below):
 
 ```bash
 cd apps/mobile && EXPO_PUBLIC_AI_PREVIEW=1 npx expo start --dev-client --clear
@@ -148,16 +153,17 @@ cd apps/mobile && EXPO_PUBLIC_AI_PREVIEW=1 npx expo start --dev-client --clear
   `ASK_RELAY_USER` secret, which is what really decides.
 - **Quotes never leave the app.** Our own talks open on their page. Any other sutta opens in `app/sutta/[uid].tsx`,
   which gets the text from the `sutta` function and needs a connection the first time.
-- **Ask about a passage** (`PassageSheet.tsx`) is live too, from Ask on the bar over selected text. The
-  function takes one question of up to 500 characters, so the reader's question goes first, then the
+- **Ask about this talk** (`AskSheet.tsx`) sends the slug or uid as `about`, and the answer comes from
+  that sutta only. A quote from it is shown on the page behind the sheet.
+- **Ask about a passage** is the same sheet, from Ask on the bar over selected text, and it searches all the
+  suttas. The function takes one question of up to 500 characters, so the reader's question goes first, then the
   talk's name and the passage, cut short if it doesn't fit.
 - When no answer comes, the app always adds where to get help, for someone in danger. The function
   also answers with that alone when the question sounds like it (`_shared/help.ts`).
 - A reply without an answer is shown whole with nothing under it, because it may be
   telling someone in danger to get help.
 - `findPassage.ts` finds a quote on the talk's page by its letters only.
-- **Everything else is sample data.** Ask about this talk waits for the function to take a
-  single talk. No money moves.
+- **Everything else is sample data.** No money moves.
 
 With it on, the Read tab is the search. Without it, it is all six talks on one page.
 Real drafts come from `feat/draft-suttas`. Apple requires in-app purchase for
@@ -567,6 +573,11 @@ See [more-tab-refactor.md](./more-tab-refactor.md) for details.
 - **Build & updates panel** (`src/components/DebugInfo.tsx`, in the More tab):
   reports app/build version, channel, the riding OTA (id or "embedded") + bundle
   date, and Check/Download buttons via `expo-updates` `useUpdates()`.
+- **Update now screen** (`src/components/UpdateScreen.tsx`, when to show it in `src/lib/update.ts`): covers the
+  app once an update has downloaded. It only comes up just after the app opens, on Home, Read, Listen or More,
+  and never while audio is playing or a talk is being recorded. "Later" hides it for that update, which then
+  installs the next time the app starts fresh. An app left open also looks for updates when you come back to it.
+  It can't offer a new App Store version, only updates over the air.
 
 ## App Store release workflow
 

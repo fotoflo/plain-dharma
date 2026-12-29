@@ -80,6 +80,20 @@ export function toShow(found: Passage[], maxChars = 24_000): Passage[] {
   });
 }
 
+/** The sutta a reader has open, when they ask about that one. `whole` if all of it is shown. */
+export type About = { uid: string; title: string; whole: boolean };
+
+/**
+ * What to show of one sutta, in its own order: all of it if it fits, or else its opening
+ * and the passages nearest the question. `near` is higher for a better match.
+ */
+export function partsOf<P extends Passage & { near: number }>(rows: P[], maxChars = 24_000): { shown: P[]; whole: boolean } {
+  const inOrder = [...rows].sort((a, b) => a.id.localeCompare(b.id, "en", { numeric: true }));
+  const [opening, ...rest] = inOrder;
+  const picked = new Set(toShow([opening, ...rest.sort((a, b) => b.near - a.near)], maxChars));
+  return { shown: inOrder.filter((p) => picked.has(p as P)), whole: picked.size === rows.length };
+}
+
 /** Two searches as one list, best first, taking turns. As long as one search, so the prompt doesn't grow. */
 export function mix(a: Passage[], b: Passage[]): Passage[] {
   const both = a.flatMap((p, i) => (b[i] ? [p, b[i]] : [p])).concat(b.slice(a.length));
@@ -92,10 +106,13 @@ export function searches(question: string, earlier: Turn[]): string[] {
   return before.length ? [[...before, question].join("\n"), question] : [question];
 }
 
+/** Follows the question when the reader's words, now or earlier, suggest danger. */
+const REMINDER = `Some of the reader's words, in this question or an earlier one, can mean danger. If the reader may be in danger themselves, or may harm someone, the rule about danger applies now, even if this question sounds ordinary. If they only ask what the suttas say about such things, answer as usual.`;
+
 /** The model sees this many earlier turns. */
 const TURNS = 4;
 
-export function prompt(question: string, shown: Passage[], earlier: Turn[] = []): string {
+export function prompt(question: string, shown: Passage[], earlier: Turn[] = [], danger = false, about?: About): string {
   const safe = (t: string) => t.replaceAll("<", "‹");
   const passages = shown.map((p, i) =>
     `<passage number="${i + 1}" sutta="${p.uid}" title="${p.title.replaceAll('"', "'")}">\n` +
@@ -103,7 +120,11 @@ export function prompt(question: string, shown: Passage[], earlier: Turn[] = [])
   const turns = earlier.slice(-TURNS).map((t) =>
     `<reader>\n${safe(t.question)}\n</reader>\n<answer>\n${safe(t.answer) || "(no answer)"}\n</answer>`);
   const talk = turns.length ? `<earlier_conversation>\n${turns.join("\n")}\n</earlier_conversation>\n\n` : "";
-  return `${passages.join("\n\n")}\n\n${talk}<question>\n${safe(question)}\n</question>`;
+  const open = about
+    ? `The reader has "${about.title.replaceAll('"', "'")}" (${about.uid}) open and is asking about it: "this" and "this talk" mean the whole of it. ` +
+      `The passages above are ${about.whole ? "all of it" : "its opening and the parts nearest the question, not all of it"}, in order.\n\n`
+    : "";
+  return `${passages.join("\n\n")}\n\n${open}${talk}<question>\n${safe(question)}\n</question>${danger ? `\n\n${REMINDER}` : ""}`;
 }
 
 // <j> marks a line of verse in SuttaCentral's text.

@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { SUTTAS } from "@/content";
 import { sourceSlugs } from "@plain-dharma/content/source";
 import { getMoreSutta, getMoreSuttas, isMoreSuttaSlug, moreSuttaPath, PATH_STEPS } from "@plain-dharma/content/more";
+import { talksAt, topicSlug, topicsIn } from "@plain-dharma/content/topics";
 import { suttaMtime } from "@/lib/sutta-dates";
 import { QUOTES } from "@/content/quotes";
 import { GLOSSARY, glossarySlug } from "@plain-dharma/content/glossary";
@@ -27,6 +28,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // EN
     { url: `${SITE_URL}/`,         lastModified: now, changeFrequency: "monthly", priority: 1.0 },
     { url: `${SITE_URL}/read`,     lastModified: now, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${SITE_URL}/listen`,   lastModified: now, changeFrequency: "monthly", priority: 0.7 },
+    // EN-only: a question in Chinese finds nothing useful yet.
+    { url: `${SITE_URL}/ask`,      lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE_URL}/about`,    lastModified: now, changeFrequency: "yearly",  priority: 0.6 },
     // EN-only narrative page (screenshots + manuscript photos are of the English work)
     { url: `${SITE_URL}/how-it-was-made`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
@@ -48,6 +52,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // ZH (no /zh/download — EN-only Stripe flow)
     { url: `${SITE_URL}/zh`,          lastModified: now, changeFrequency: "monthly", priority: 0.9 },
     { url: `${SITE_URL}/zh/read`,     lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE_URL}/zh/listen`,   lastModified: now, changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/zh/about`,    lastModified: now, changeFrequency: "yearly",  priority: 0.5 },
     { url: `${SITE_URL}/zh/glossary`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/zh/print`,    lastModified: now, changeFrequency: "monthly", priority: 0.5 },
@@ -111,6 +116,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ],
   }));
 
+  // Topics that at least two talks share. A page with one card is kept off search engines.
+  const topicPages: MetadataRoute.Sitemap = topicsIn("en")
+    .filter((topic) => talksAt("en", topicSlug(topic)).length > 1)
+    .map((topic) => ({
+      url: `${SITE_URL}/topics/${topicSlug(topic)}`,
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: 0.4,
+    }));
+
   // One page per EN glossary term (/glossary/[term]).
   const glossaryPages: MetadataRoute.Sitemap = GLOSSARY.en.map((e) => ({
     url: `${SITE_URL}/glossary/${glossarySlug(e.term)}`,
@@ -126,6 +141,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...sourcePages,
     ...moreSuttaPages,
     ...pathStepPages,
+    ...topicPages,
     ...quotePages,
     ...glossaryPages,
   ];

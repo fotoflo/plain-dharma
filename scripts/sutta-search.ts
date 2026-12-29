@@ -204,6 +204,8 @@ const TESTS: [string, string[]][] = [
   ["How do I raise my children well?", ["dn31", "an2.32-41", "an2.31-32", "an4.63", "an3.31", "iti74", "an5.39", "an4.53"]],
   ["Is it wrong to kill animals?", ["mn55", "an4.99", "mn135", "an8.39", "an8.40", "snp2.14", "sn42.8", "mn51", "sn3.9", "snp2.7", "an10.176", "an10.211", "dhp129-145", "an5.178", "an5.174", "an4.261", "an8.42", "an8.43"]],
   ["I can't stop worrying about the future", ["mn131", "mn132", "mn133", "mn134", "sn1.10", "mn2"]],
+  // A sample question on the Ask screen: it should find the talks on craving.
+  ["Why does wanting things hurt?", ["sn56.11", "mn9", "dn22", "mn141", "sn12.43", "dn15"]],
 ];
 const PALI_TESTS: [string, string][] = [
   ["What does dukkha mean?", "dukkh"], ["anatta", "anatt"], ["What did the Buddha say about mettā?", "mett"],

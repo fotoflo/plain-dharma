@@ -1,29 +1,34 @@
-import { isSuttaSlug, getMeta, type Locale, type SuttaSlug } from "@plain-dharma/content";
+import type { Locale } from "@plain-dharma/content";
+import { isMoreSuttaSlug } from "@plain-dharma/content/more";
 import {
   addRecording,
   allParagraphs,
   buildNarrationScript,
+  buildTextScript,
+  canNarrate,
   chooseTake,
   chosenTake,
   emptyProject,
-  NARRATABLE,
   progress,
   readingOrder,
   type NarrationProject,
+  type NarrationSection,
 } from "@plain-dharma/content/narration";
 import { getRecordingPermissionsAsync, requestRecordingPermissionsAsync } from "expo-audio";
-import { Redirect, useLocalSearchParams } from "expo-router";
+import { Redirect, useLocalSearchParams, type Href } from "expo-router";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { Alert, Linking, ScrollView, StyleSheet, View } from "react-native";
+import { ActivityIndicator, Alert, Linking, ScrollView, StyleSheet, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
+import { fetchSutta, type SuttaText } from "@/ai-preview/suttaText";
 import { DecorativeBackground } from "@/components/DecorativeBackground";
 import { ScreenHeader } from "@/components/ScreenHeader";
 import { Sheet, SheetRow, SolidButton, useSheet } from "@/components/Sheet";
 import { SubScreen } from "@/components/SubScreen";
 import { Txt } from "@/components/Txt";
 import { getSuttaMarkdown } from "@/content/markdown";
-import { useLocale, useZhConvert } from "@/i18n/LocaleContext";
+import { getTalkHeader, isTalkSlug, type TalkSlug } from "@/content/talk";
+import { EnglishOnly, useLocale, useZhConvert } from "@/i18n/LocaleContext";
 import { useStrings } from "@/i18n/strings";
 import { logEvent } from "@/lib/analytics";
 import { ReadingView } from "@/narration/ReadingView";
@@ -33,6 +38,8 @@ import {
   adoptRecording,
   deleteProject,
   discardRecording,
+  keepText,
+  keptText,
   loadProject,
   recordingFile,
   saveProject,
@@ -48,26 +55,113 @@ import {
 import { useTakePlayer } from "@/narration/useTakePlayer";
 
 export default function NarrateScreen() {
+  // A talk's slug, or the uid of a sutta we haven't put in our own words.
   const { slug } = useLocalSearchParams<{ slug: string }>();
+  if (!slug) return <Redirect href="/" />;
+  if (!isTalkSlug(slug)) {
+    return (
+      <EnglishOnly>
+        <NarrateText uid={slug} />
+      </EnglishOnly>
+    );
+  }
+  if (isMoreSuttaSlug(slug)) {
+    return (
+      <EnglishOnly>
+        <NarrateTalk slug={slug} />
+      </EnglishOnly>
+    );
+  }
+  return <NarrateTalk slug={slug} />;
+}
+
+function NarrateTalk({ slug }: { slug: TalkSlug }) {
   const { locale } = useLocale();
-  if (!slug || !isSuttaSlug(slug) || !NARRATABLE.includes(slug)) return <Redirect href="/" />;
-  // Keyed, so switching language starts from that language's own recordings.
-  return <Narrate key={`${locale}/${slug}`} locale={locale} slug={slug} />;
+  const script = useMemo(
+    () => buildNarrationScript(locale, slug, getSuttaMarkdown(locale, slug)),
+    [locale, slug],
+  );
+  return (
+    // Keyed, so switching language starts from that language's own recordings.
+    <Narrate
+      key={`${locale}/${slug}`}
+      locale={locale}
+      slug={slug}
+      title={getTalkHeader(locale, slug).title}
+      script={script}
+      page={`/${slug}` as Href}
+    />
+  );
+}
+
+/** Gets the words first: ours are in the app, and these aren't. */
+function NarrateText({ uid }: { uid: string }) {
+  const { palette } = useTheme();
+  const s = useStrings().app;
+  const [text, setText] = useState<SuttaText | null | undefined>(undefined);
+  useEffect(() => {
+    let gone = false;
+    void (async () => {
+      const fresh = await fetchSutta(uid);
+      const words = fresh ?? (await keptText(uid));
+      if (gone) return;
+      if (fresh) keepText(uid, fresh);
+      setText(words);
+    })();
+    return () => {
+      gone = true;
+    };
+  }, [uid]);
+  const script = useMemo(() => (text ? buildTextScript(text.title, text.paragraphs) : null), [text]);
+
+  if (text && !canNarrate(text.paragraphs)) return <Redirect href="/" />;
+  if (!text || !script) {
+    return (
+      <View style={{ flex: 1, backgroundColor: palette.bg }}>
+        <ScreenHeader back={s.back} />
+        <View style={styles.page}>
+          {text === null ? (
+            <Body>Couldn’t open this sutta. Check your internet connection.</Body>
+          ) : (
+            <ActivityIndicator color={palette.accent} />
+          )}
+        </View>
+      </View>
+    );
+  }
+  return (
+    <Narrate
+      locale="en"
+      slug={uid}
+      title={text.title}
+      script={script}
+      page={{ pathname: "/sutta/[uid]", params: { uid } }}
+    />
+  );
 }
 
 type Mode = "overview" | "check" | "send";
 
-function Narrate({ locale, slug }: { locale: Locale; slug: SuttaSlug }) {
+function Narrate({
+  locale,
+  slug,
+  title: name,
+  script,
+  page,
+}: {
+  locale: Locale;
+  slug: string;
+  title: string;
+  script: NarrationSection[];
+  /** Where the text is, for going back from a cold start. */
+  page: Href;
+}) {
   const strings = useStrings();
   const s = strings.narrate;
   const { palette } = useTheme();
   const insets = useSafeAreaInsets();
   const menu = useSheet<"menu">();
   const { toDisplay } = useZhConvert();
-  const script = useMemo(
-    () => buildNarrationScript(locale, slug, getSuttaMarkdown(locale, slug)),
-    [locale, slug],
-  );
   const everyLine = useMemo<Line[]>(
     () => script.flatMap((x) => x.paragraphs.map((paragraph) => ({ sectionId: x.id, paragraph }))),
     [script],
@@ -156,7 +250,7 @@ function Narrate({ locale, slug }: { locale: Locale; slug: SuttaSlug }) {
     }
   };
 
-  const title = toDisplay(getMeta(locale, slug).title);
+  const title = toDisplay(name);
   const back = `← ${title}`;
   if (!project) {
     return (
@@ -212,7 +306,7 @@ function Narrate({ locale, slug }: { locale: Locale; slug: SuttaSlug }) {
   return (
     <View style={{ flex: 1, backgroundColor: palette.bg }}>
       <DecorativeBackground />
-      <ScreenHeader back={title} backTo={`/${slug}`} onMenu={() => menu.open("menu")} />
+      <ScreenHeader back={title} backTo={page} onMenu={() => menu.open("menu")} />
       <ScrollView contentContainerStyle={styles.page}>
         <Txt size={32} leading={1.15} bold accessibilityRole="header">
           {s.entry}

@@ -30,15 +30,15 @@ const nextConfig: NextConfig = {
     "*.ngrok-free.app",
   ],
   images: {
-    // Illustrations now live in the public Supabase Storage bucket (see
+    // Illustrations now live in the public Cloudflare R2 bucket (see
     // packages/content/assets.ts), so <Image> loads them cross-origin. /logo
     // stays a local asset.
     localPatterns: [{ pathname: "/logo/**" }],
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "ffoiltrarbdbibmymlqm.supabase.co",
-        pathname: "/storage/v1/object/public/assets/**",
+        hostname: "assets.plaindharma.com",
+        pathname: "/**",
       },
     ],
   },
@@ -53,14 +53,13 @@ const nextConfig: NextConfig = {
       },
     ];
   },
-  // Back-compat: the heavy assets moved to the Supabase CDN, but already-shipped
+  // Back-compat: the heavy assets moved to the asset CDN (Cloudflare R2), but already-shipped
   // mobile builds (and old shared/email links) still request them from
   // plaindharma.com. Permanently redirect those legacy paths to the bucket so
   // nothing 404s and the bandwidth lands on the CDN, not Vercel. New web/mobile
   // code links the CDN directly via assetUrl, so these only fire for old URLs.
   async redirects() {
-    const CDN =
-      "https://ffoiltrarbdbibmymlqm.supabase.co/storage/v1/object/public/assets";
+    const CDN = "https://assets.plaindharma.com";
     const assets = ["audio", "illustrations", "downloads"].map((dir) => ({
       source: `/${dir}/:path*`,
       destination: `${CDN}/${dir}/:path*`,

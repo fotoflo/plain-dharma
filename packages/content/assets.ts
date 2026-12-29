@@ -1,6 +1,6 @@
 // Platform-agnostic resolver for the heavy binary assets (audio mp3s,
 // illustrations, download bundles). These no longer live in git / on Vercel —
-// they're served from a public Supabase Storage bucket + CDN. Both web and
+// they're served from a public Cloudflare R2 bucket. Both web and
 // mobile build the same URLs through here so there's a single source of truth.
 //
 // Small metadata (audio manifest.json, the text .mdx + zip) stays in the repo;
@@ -18,18 +18,16 @@ export type AssetVersionEntry = {
   v: string;
   bytes: number;
   // ASCII bucket key, present only when the original path isn't ASCII-safe
-  // (e.g. Chinese narration filenames — Supabase rejects non-ASCII keys). When
+  // (e.g. Chinese narration filenames). When
   // set, the CDN URL uses this instead of the raw path. See the upload script.
   key?: string;
 };
 const VERSION_MAP = versionMap as Record<string, AssetVersionEntry>;
 
-// Public CDN base for the Supabase `assets` bucket. Not a secret (the same
-// project URL ships as NEXT_PUBLIC_/EXPO_PUBLIC_SUPABASE_URL already), so it's
-// safe to hardcode as the default; an env override lets us repoint without a
+// Public base for the R2 `plain-dharma-assets` bucket, on its custom domain. Not a
+// secret, so it's safe to hardcode as the default; an env override lets us repoint without a
 // code change. Web inlines NEXT_PUBLIC_*, mobile inlines EXPO_PUBLIC_*.
-const DEFAULT_ASSET_BASE =
-  "https://ffoiltrarbdbibmymlqm.supabase.co/storage/v1/object/public/assets";
+const DEFAULT_ASSET_BASE = "https://assets.plaindharma.com";
 
 function envBase(): string | undefined {
   // Guarded so a missing `process` (some RN contexts) can't throw.
@@ -83,8 +81,9 @@ export function assetUrl(relPath: string): string {
 /**
  * Like assetUrl, but forces a save-as instead of opening inline. The HTML
  * `download` attribute is ignored cross-origin (the CDN is a different origin),
- * so we use Supabase Storage's `download` flag, which sets
- * `Content-Disposition: attachment`. Use for book/zip downloads; use plain
+ * so we add a `download` query flag. R2 ignores it by itself: a Cloudflare Transform
+ * Rule on the assets host turns it into `Content-Disposition: attachment` (see
+ * docs/architecture/asset-hosting.md). Use for book/zip downloads; use plain
  * assetUrl for media played/shown in-page (audio, img).
  */
 export function assetDownloadUrl(relPath: string): string {

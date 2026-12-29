@@ -9,6 +9,10 @@ plaindharma.com/
 │
 ├── /                  Home — intro, 6 teachings listed, primary "Read all" CTA
 ├── /read              All six teachings on one long page with anchor nav
+├── /listen            The six talks to hear, one after another
+├── /ask               Questions answered from the suttas by AI (EN-only)
+├── /sutta?uid=        A sutta we haven't translated, opened from an answer (noindex)
+├── /topics/<topic>    The talks that share a category or tag
 ├── /about             About this version (license, who, why, sources)
 ├── /glossary          Key terms in plain English, with Pali / Sanskrit where it matters
 ├── /download          PDF / ePub / print-ready files (the dharma-gift hub)
@@ -49,6 +53,8 @@ Every page in the sitemap above is mirrored under each locale prefix, **except**
 ```
 /zh/                       Chinese home
 /zh/read                   Chinese all-teachings page
+/zh/listen                 Chinese listen page
+/zh/topics/<topic>         Topics of the six talks
 /zh/about                  Chinese about page
 /zh/glossary               Chinese glossary
 /zh/contribute             Chinese contribute page

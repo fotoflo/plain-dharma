@@ -148,10 +148,13 @@ export function rangeFromSelector(sel: AnnotationSelector, scope: HTMLElement): 
     const found = document.getElementById(sel.anchor);
     if (found && scope.contains(found)) root = found;
   }
-  const flat = flatten(root);
-  if (!flat.text) return null;
-
-  const qStart = findQuote(flat.text, sel);
+  let flat = flatten(root);
+  let qStart = findQuote(flat.text, sel);
+  // The app anchors to the section under a heading; here that id is on the heading alone.
+  if (qStart < 0 && root !== scope) {
+    flat = flatten(scope);
+    qStart = findQuote(flat.text, sel);
+  }
   if (qStart < 0) return null;
   const qEnd = qStart + sel.quote.length;
 

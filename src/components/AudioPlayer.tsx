@@ -6,13 +6,15 @@ import type { AudioManifest, AudioSection } from "@/content/audio";
 import type { Locale } from "@/content/index";
 import { getStrings } from "@plain-dharma/content/strings";
 
+/**
+ * A player inside a page, for the samples on /how-it-was-made. The talks themselves play in
+ * the site-wide player (player/Player.tsx).
+ */
 type Props = {
   manifest: AudioManifest;
   /** Base URL prefix, e.g. "/audio/en/first-talk" — the component appends "/filename.mp3" */
   audioBaseUrl: string;
   locale: Locale;
-  /** When it flips true, start playing the first section once (deep-link "?play"). */
-  autoPlay?: boolean;
   /** Shorter section list (max-h-80 vs the default 50vh) for inline embeds. */
   compact?: boolean;
 };
@@ -49,7 +51,7 @@ type Speed = "slow" | "fast";
 // wants it still looping tomorrow night, not to re-arm it every time.
 const LOOP_KEY = "pd-audio-loop";
 
-export function AudioPlayer({ manifest, audioBaseUrl, locale, autoPlay, compact }: Props) {
+export function AudioPlayer({ manifest, audioBaseUrl, locale, compact }: Props) {
   const s = getStrings(locale).audio;
   // Resolve a section to its mp3 URL for the given pace. A section's `file`
   // (slow) is usually a bare filename ("01-opening.mp3"), but the combined
@@ -365,18 +367,6 @@ export function AudioPlayer({ manifest, audioBaseUrl, locale, autoPlay, compact 
       audio.removeEventListener("ended", handleEnded);
     };
   }, [handleEnded, sectionUrl, speed, sections, fadeVolume]);
-
-  // Deep-link autoplay (e.g. /read?play=1): once `autoPlay` flips true, start
-  // the first section. Best-effort — if the browser blocks playback after the
-  // navigation (no carried-over user gesture), loadSection's .catch leaves the
-  // player open and paused with the play button ready. Guarded so it fires once.
-  const autoPlayedRef = useRef(false);
-  useEffect(() => {
-    if (autoPlay && !autoPlayedRef.current && audioRef.current) {
-      autoPlayedRef.current = true;
-      loadSection(currentIdx, true);
-    }
-  }, [autoPlay, loadSection, currentIdx]);
 
   // Keep the active section visible in the (possibly scrolled) section list.
   useEffect(() => {

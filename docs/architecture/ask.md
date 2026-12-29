@@ -8,7 +8,7 @@ A reader asks a question, the search finds the passages that fit, and an AI mode
 | `supabase/migrations/20261228000000_sutta_search.sql` | Table `sutta_passages` and function `search_suttas` |
 | `supabase/functions/sutta-search/` | `{ question }` in, `{ passages }` out. No key, no cost per call |
 | `supabase/functions/sutta/` | `{ uid }` in, that sutta's whole text out, put together from its passages. Never an AI draft |
-| `supabase/functions/ask/` | `{ question, earlier?, reader?, engine? }` in, an answer out. Needs an API key |
+| `supabase/functions/ask/` | `{ question, earlier?, reader?, engine?, about? }` in, an answer out. Needs an API key |
 | `supabase/functions/_shared/answer.ts` | The prompt, the answer's shape, and the check on its quotes |
 | `supabase/functions/_shared/puku.ts` | Sends the question to Puku and reads its reply |
 | `supabase/functions/_shared/tokens.ts` | Records the tokens each answer used |
@@ -38,7 +38,15 @@ Reply: `{ answered, answer, passages: [{ uid, title, quote, talk, link, source }
 - Errors: 400 no question, 429 limit reached (`limit` is `reader` or `everyone`), 503 no key yet or not open to this reader, 500 anything else. Each has a sentence in `error`.
 - We don't store or log questions. What Puku keeps is up to its Commercial Terms, not checked yet.
 
-`reader` is a random id the app makes once and keeps. Without it, everyone behind one internet address shares a limit.
+The website calls the same function from `src/lib/ask.ts` (`web-reader.md`), so its questions count toward the same 100 a day.
+
+`reader` is a random id the app or the browser makes once and keeps. Without it, everyone behind one internet address shares a limit.
+
+## Asking about one sutta
+
+The app sends `about`, a talk's slug or a sutta's uid, from the sutta the reader has open. `passagesFor` in `find.ts` then skips the search and takes that sutta's own passages: all of them up to 24,000 characters of English and Pāli, otherwise its opening and the parts nearest the question. 112 of the 4,168 suttas are longer than that. The prompt says which sutta is open, so "What is this about?" works. If there is no such sutta, it searches as usual.
+
+Putting the sutta's name in the question instead didn't work: 3 of 3 tries on 29 December 2026 got no answer. A function deployed before `about` existed ignores it, so deploy `ask` before an app that sends it.
 
 ## Follow-up questions
 
@@ -46,7 +54,7 @@ The app sends the conversation so far as `earlier: [{ question, answer }]`, with
 
 - **Search:** a follow-up is searched twice, once with the two questions before it and once alone in case the subject changed. The two lists take turns, up to the length of one.
 - **Prompt:** the last four turns go in, to understand the question only. The answer still has to rest on the passages.
-- **Danger:** the check in `help.ts` reads the reader's questions from up to 20 earlier turns.
+- **Danger:** the checks in `help.ts` read up to 20 earlier turns. See "Someone in danger".
 - **Limits:** every follow-up counts as a question. The prompt grows only by the earlier turns, usually 100 to 400 tokens on top of several thousand.
 
 `scripts/try-ask.ts --chat` tries a whole conversation.
@@ -75,6 +83,11 @@ Readers only ever get Puku. If Puku fails, they get no answer: nothing falls bac
 
 Puku is told to write only a plea to get help, with no teaching. When there is no answer to send (over a limit, Puku failed or declined), `_shared/help.ts` looks for words that suggest danger, in English and Chinese, and sends the same kind of plea in place of "Come back tomorrow". It can miss some, and other languages, so the app also adds a line on where to get help under every reply without an answer.
 
+In a conversation, the server doesn't rely on Puku to remember. On 28 December 2026 a test reader who had said they didn't want to be alive was told to get help, then asked "What does he say happens after?" and got an answer about rebirth. So:
+
+- Once an earlier reply told the reader to get help, every later reply in that conversation is the plea (`wasInDanger`), with no search and no AI. Closing the conversation starts fresh. It recognizes pleas in English and Chinese.
+- When the reader's words suggest danger, now or earlier, a reminder of the rule goes right after the question.
+
 ## Picking who answers
 
 For testing, the Ask tab has a switch, sent as `engine`. Only the account in `ASK_RELAY_USER` can pick:
@@ -91,6 +104,19 @@ node --env-file=.env.local scripts/ask-usage.mts
 ```
 
 Then open http://localhost:8017, on that computer only. The script reads the package from `~/dev/components`, where it was released in v0.12.0. No costs are shown: the Mac uses a subscription, and Puku has no known price. The counts for Claude include what Claude Code adds to each question.
+
+### Your answer is ready
+
+For a reader who leaves the app before the answer comes. iPhone only, from build 31, which has Apple's push permission.
+
+1. Sending a question also sends a random ticket, and asks for permission to notify if they've never been asked. The question goes whatever they say.
+2. If they allow it, `ask-answer` keeps a hash of the ticket and the phone's push address in `ask_waiting`.
+3. When the answer comes, `ask` waits 3 seconds. If the app hasn't said it has it, the answer goes in that row, the phone is told through Expo's push service, and the address is cleared.
+4. The app collects the answer once, and the row goes. An hourly job deletes anything left after 22 hours. The question is never in the table, only on the phone.
+
+If no answer could be written, there's no notification. A tapped notification opens the Ask tab with the question and its answer, but not the turns before it.
+
+Needs a push key from Apple, kept by Expo (`eas credentials`), the migration `20261229100000_ask_waiting.sql`, and `ask-answer` deployed before `ask`.
 
 After changing the function: `supabase functions deploy ask --no-verify-jwt`. The same goes for `sutta`.
 

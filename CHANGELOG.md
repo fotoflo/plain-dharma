@@ -7,6 +7,7 @@ Weft writes this file as cards ship; a version bump moves Unreleased under the n
 
 ### Added
 
+- **New sample questions on the Ask screen,** in the app and on the website, and the box now says "Ask Plain Dharma". `apps/mobile/src/app/(tabs)/ask.tsx`, `src/components/ask/AskPage.tsx`
 - **One ••• menu for every sutta in the app,** with Ask about this talk, Narrate this talk and Share, and Listen where there is audio. Anyone can now record any talk or sutta, except the four longest. `apps/mobile/src/components/TalkMenu.tsx`, `packages/content/narration.ts`
 - **Ask about this talk,** in that menu and as a button right after the text. AI answers from that sutta only, and tapping a quote shows it on the page. Needs the `ask` and `narration-submit` functions deployed first. `apps/mobile/src/ai-preview/AskSheet.tsx`, `supabase/functions/_shared/find.ts`
 - **Ask carries on a conversation.** Ask a follow-up, such as "What about at work?", and it knows what you were talking about. The conversation stays on screen until you close it and isn't saved. The line about Puku under the question box is gone. `apps/mobile/src/ai-preview/AskPanel.tsx`, `supabase/functions/_shared/answer.ts`

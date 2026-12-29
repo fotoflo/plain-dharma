@@ -12,9 +12,9 @@ import { useTabBarInset } from "@/navigation/TabBar";
 import { useTheme } from "@/theme/ThemeContext";
 
 const QUESTIONS = [
-  "How do I stop being angry?",
-  "Which kinds of business should I stay out of?",
-  "When is it right to tell someone a hard truth?",
+  "Why does wanting things hurt?",
+  "If my body isn't me, what am I?",
+  "How do I watch my breath?",
 ];
 
 /** Questions about all the suttas at once. Puku answers, and only the owner can pick Claude. */

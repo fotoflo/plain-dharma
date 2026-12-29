@@ -159,7 +159,7 @@ export function AskPanel({
         );
       })}
       <AskField
-        placeholder={talk.length > 0 ? "Ask a follow-up" : "Ask your own question"}
+        placeholder={talk.length > 0 ? "Ask a follow-up" : "Ask Plain Dharma"}
         waiting={waiting}
         onAsk={(q) => void send(q, talk)}
         background={page ? palette.sheet : palette.bg}
@@ -310,6 +310,8 @@ function AskField({
         // `text` can be a few letters behind fast typing.
         onSubmitEditing={(e) => send(e.nativeEvent.text)}
         placeholder={placeholder}
+        // The longest placeholder still fits at the largest text size.
+        maxFontSizeMultiplier={2.8}
         placeholderTextColor={`${palette.ink}99`}
         returnKeyType="send"
         maxLength={300}

@@ -24,5 +24,7 @@ export function withMeanings(question: string): string {
   for (const word of fold(question).split(/[^a-z]+/)) {
     for (const [pattern, meaning] of MEANS) if (pattern.test(word)) found.add(meaning);
   }
+  // "Wanting things", but not "wanting to help". Plain "want" is in too many other questions.
+  if (/\bwanting\b(?!\s+to\b)/.test(fold(question))) found.add("craving, the origin of suffering");
   return found.size ? `${question} (${[...found].join("; ")})` : question;
 }

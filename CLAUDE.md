@@ -93,7 +93,7 @@ Adding a new sutta = update `SUTTAS`, add to `SUTTA_META`/`SUTTA_DISPLAY`, drop 
 - `deployment.md` — Vercel project `fastmonitor/plain-dharma`, DNS, static-export compatibility
 - `narration.md` — readers recording talks in the app: takes, audio session, upload, storage alert
 - `ask.md` — the search over every sutta and the Ask tab's answers: index, live table, functions, daily limits, API key
-- `purchases.md` — buying through Apple in the iPhone app: not in use yet, how a purchase is checked, the rule about readers in distress
+- `purchases.md` — buying through Apple in the iPhone app (not on sale yet): the Supporter subscription, free codes, how a purchase is checked, the rule about readers in distress
 - `mobile.md` — React Native (Expo) app, pnpm monorepo (`apps/mobile` + `packages/content`), shared content, audio/offline
 
 `DESIGN_REVIEW.md` at the repo root is a code+rendered-asset review with measured WCAG contrast numbers and prioritized fixes — consult before changing palette tokens or the muted-ink scale.

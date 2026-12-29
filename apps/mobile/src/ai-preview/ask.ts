@@ -3,17 +3,20 @@
  * Puku or Claude answer from them. The function and its replies: docs/architecture/ask.md.
  *
  * It gets the question, the conversation so far and a random id for the daily limit. The id is only for this: it
- * isn't the analytics id. The owner's sign-in goes too, with their pick of who answers.
+ * isn't the analytics id. The owner's sign-in goes too, with their pick of who answers, and a
+ * Supporter's subscription, as Apple signed it.
  */
 
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import type { Href } from "expo-router";
 
 import { isTalkSlug, type TalkSlug } from "@/content/talk";
+import { supporterPass } from "@/lib/purchases";
 import { getSupabase, SUPABASE_URL } from "@/lib/supabase";
 import { track } from "@/lib/telemetry";
 
 import type { Engine } from "./EngineSwitch";
+import { isQuiet, mayFollow } from "./support";
 
 export type AnswerPassage = {
   quote: string;
@@ -27,7 +30,14 @@ export type AnswerPassage = {
   source?: string;
 };
 
-export type Answer = {
+type Said = {
+  /** False if the reader may be having a hard time. Missing if the server didn't say. */
+  calm?: boolean;
+  /** The Supporter card may follow, if the rest of the conversation allows it too. */
+  offer?: boolean;
+};
+
+export type Answer = Said & {
   /** False when the text doesn't answer, and when someone needs help, not suttas. */
   answered: boolean;
   /** Shown whole and as it came. */
@@ -41,7 +51,12 @@ export type Answer = {
 export type Turn = { question: string; answer: string };
 
 /** No answer came. `retry` if asking again could work. */
-export type Trouble = { trouble: string; retry: boolean };
+export type Trouble = Said & {
+  trouble: string;
+  retry: boolean;
+  /** The reader's own questions for today have run out. */
+  stop?: boolean;
+};
 
 type Cited = {
   uid: string;
@@ -99,7 +114,17 @@ export function placeOf({ talk, uid, find }: AnswerPassage): Href | null {
 }
 
 const NOT_READY: Trouble = { trouble: "Ask isn't ready yet. Please come back later.", retry: false };
+const UNCHECKED: Trouble = {
+  trouble:
+    "We couldn’t check your Supporter subscription. Try again, or write to hello@plaindharma.com.",
+  retry: true,
+};
 const FAILED: Trouble = { trouble: "Something went wrong, so there's no answer.", retry: true };
+
+async function withOffer<T extends Answer | Trouble>(reply: T, supporter: boolean): Promise<T> {
+  const offer = await mayFollow(reply);
+  return { ...reply, offer: offer && !supporter };
+}
 
 /** Never throws. Stopping it with `signal` gives a Trouble nobody needs to see. */
 export async function askSuttas(
@@ -122,27 +147,34 @@ export async function askSuttas(
   try {
     const session = engine && (await getSupabase()?.auth.getSession());
     const token = session?.data.session?.access_token;
+    const [pass, gentle] = await Promise.all([supporterPass(), isQuiet()]);
     const res = await fetch(`${SUPABASE_URL}/functions/v1/ask`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
         ...(token && { Authorization: `Bearer ${token}` }),
       },
-      body: JSON.stringify({ question, earlier, reader: await readerId(), engine }),
+      body: JSON.stringify({ question, earlier, reader: await readerId(), engine, pass, gentle }),
       signal: stop.signal,
     });
     const body = await res.json().catch(() => null);
     if (res.status === 429 && typeof body?.error === "string") {
-      return { trouble: body.error, retry: false };
+      const stop = body.limit === "reader";
+      if (stop && pass) return UNCHECKED;
+      return withOffer({ trouble: body.error, retry: false, stop, calm: body.calm }, !!pass);
     }
     // Supabase sends its own 503 when a function won't start.
     if (res.status === 503 && typeof body?.error === "string") return NOT_READY;
     if (!res.ok || typeof body?.answer !== "string" || !Array.isArray(body.passages)) return FAILED;
-    return {
-      answered: body.answered === true,
-      answer: body.answer,
-      passages: (body.passages as Cited[]).map(toPassage),
-    };
+    return withOffer(
+      {
+        answered: body.answered === true,
+        answer: body.answer,
+        passages: (body.passages as Cited[]).map(toPassage),
+        calm: body.calm,
+      },
+      !!pass,
+    );
   } catch {
     return late
       ? { trouble: "That took too long, so there's no answer.", retry: true }

@@ -23,6 +23,8 @@ export type Transaction = {
   signedDate: number;
   quantity?: number;
   revocationDate?: number;
+  /** Subscriptions only. */
+  expiresDate?: number;
 };
 
 /** Why a purchase isn't accepted: a code for logs and the app, never shown to a reader. */

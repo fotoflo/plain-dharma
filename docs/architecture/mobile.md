@@ -161,7 +161,7 @@ cd apps/mobile && EXPO_PUBLIC_AI_PREVIEW=1 npx expo start --dev-client --clear
 
 With it on, the Read tab is the search. Without it, it is all six talks on one page.
 Real drafts come from `feat/draft-suttas`. Apple requires in-app purchase for
-tips (App Review 3.1.1). The groundwork for that is in [purchases.md](./purchases.md); nothing is for sale.
+tips (App Review 3.1.1). That, and the Supporter subscription in Ask, are in [purchases.md](./purchases.md); nothing is for sale yet.
 
 ## Theme + reading prefs
 

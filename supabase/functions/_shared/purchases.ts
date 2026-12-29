@@ -7,7 +7,7 @@ import type { Gives } from "./products.ts";
 export type Row = {
   transaction_id: string;
   product: string;
-  what: Gives["what"];
+  what: Exclude<Gives["what"], "supporter">;
   amount: number;
   talk: string | null;
   buyer: string;
@@ -46,6 +46,8 @@ export async function check(
   if (t.revocationDate) throw new Refused("refunded");
   if (!Object.hasOwn(rules.products, t.productId)) throw new Refused("unknown product");
   const gives = rules.products[t.productId];
+  // Checked with each question instead, and never written down (supporter.ts).
+  if (gives.what === "supporter") throw new Refused("subscription");
   return {
     transaction_id: t.transactionId,
     product: t.productId,

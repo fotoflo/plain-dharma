@@ -4,7 +4,9 @@
 
 import { BasicConstraintsExtension, Extension, X509Certificate, X509CertificateGenerator } from "https://esm.sh/@peculiar/x509@1.14.3";
 import { APPLE_ROOT, signedByApple } from "./apple.ts";
+import { mayBeInDanger, mayBeStruggling } from "./help.ts";
 import { check, environments, type Rules } from "./purchases.ts";
+import { isSupporter } from "./supporter.ts";
 
 const P256 = { name: "ECDSA", namedCurve: "P-256", hash: "SHA-256" };
 const P384 = { name: "ECDSA", namedCurve: "P-384", hash: "SHA-384" };
@@ -61,6 +63,7 @@ const RULES: Rules = {
     "test.questions": { what: "questions", amount: 20 },
     "test.review": { what: "review", amount: 1 },
     "test.tip": { what: "tip", amount: 0 },
+    "test.supporter": { what: "supporter", amount: 0 },
   },
   environments: ["Production"],
   root: good.root,
@@ -134,6 +137,40 @@ Deno.test("Sandbox counts only when the setting says so, and Xcode never", async
   await refused("environment", tryIt(await good.sign({ environment: "Xcode" }), { environments: environments("Production,Sandbox,Xcode") }));
   same((await tryIt(await good.sign({ environment: "Sandbox" }), { environments: environments("Production, Sandbox") })).environment, "Sandbox");
   same(environments(""), []);
+});
+
+Deno.test("a running subscription is a Supporter, and nothing else is", async () => {
+  const pass = (over = {}) => good.sign({ productId: "test.supporter", expiresDate: NOW + DAY, ...over });
+  const is = async (p: unknown, rules: Partial<Rules> = {}) => isSupporter(p, { ...RULES, ...rules }, NOW);
+  same(await is(await pass()), true);
+  same(await is(await pass({ expiresDate: NOW - DAY / 2 })), true); // a late renewal
+  same(await is(await pass({ expiresDate: NOW - 2 * DAY })), false);
+  same(await is(await pass({ expiresDate: undefined })), false);
+  same(await is(await pass({ revocationDate: NOW })), false);
+  same(await is(await pass({ bundleId: "com.example.app" })), false);
+  same(await is(await pass({ productId: "test.tip" })), false);
+  same(await is(await pass({ productId: "constructor" })), false);
+  same(await is(await pass({ environment: "Sandbox" })), false);
+  same(await is(await pass({ environment: "Sandbox" }), { environments: ["Production", "Sandbox"] }), true);
+  same(await is(await pass(), { root: undefined }), false);
+  for (const junk of [undefined, null, "", "a.b.c", 5, {}, "x".repeat(20_001)]) same(await is(junk), false);
+});
+Deno.test("a subscription is never written down as a purchase", async () => {
+  await refused("subscription", tryIt(await good.sign({ productId: "test.supporter", expiresDate: NOW + DAY })));
+});
+Deno.test("who isn't stopped or shown a price", () => {
+  const hard = [
+    "I don't want to be alive", "I feel hopeless", "My mother died last week", "I can’t cope any more", "I'm so alone", "Nobody loves me",
+    "I was told I have cancer", "I lost my job", "How do I live with depression?", "what happens when I die", "I hate myself", "I keep relapsing",
+    "我很绝望", "我妈妈去世了", "我撑不下去了", "没人在乎我",
+  ];
+  const calm = [
+    "How do I stop being angry?", "Which kinds of business should I stay out of?", "When is it right to tell someone a hard truth?",
+    "What are the four noble truths?", "What about at work?", "Can I eat meat?", "What is right speech?", "How should I meditate?", "佛陀怎么说愤怒？",
+  ];
+  same(hard.filter((q) => !mayBeStruggling(q)), []);
+  same(calm.filter((q) => mayBeStruggling(q)), []);
+  same(calm.filter((q) => mayBeInDanger(q)), []);
 });
 
 // Apple's own certificates, public, from the tests of apple/app-store-server-library-node. There is

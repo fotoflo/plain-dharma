@@ -29,10 +29,11 @@ A reader asks a question, the search finds the passages that fit, and an AI mode
 
 ## The answers
 
-Reply: `{ answered, answer, passages: [{ uid, title, quote, talk, link, source }] }`, one to three passages.
+Reply: `{ answered, answer, passages: [{ uid, title, quote, talk, link, source }], calm }`, one to three passages.
 
 - `talk` is the slug when we have the talk. Otherwise the app opens the sutta by its `uid`, from the `sutta` function. `link`, to SuttaCentral, is only for app versions before that.
 - `source` is `published`, `sujato` or `draft`. Credit Bhikkhu Sujato beside a `sujato` quote.
+- `calm: false` means the reader may be having a hard time, so the app shows no price.
 - `answered: false` means the suttas found don't answer it. `answer` then says so.
 - A quote that isn't word for word in its passage is dropped, and an answer with no quote left is not shown.
 - Errors: 400 no question, 429 limit reached (`limit` is `reader` or `everyone`), 503 no key yet or not open to this reader, 500 anything else. Each has a sentence in `error`.
@@ -62,7 +63,7 @@ The app sends the conversation so far as `earlier: [{ question, answer }]`, with
 | `ASK_OPEN` | unset | `everyone` opens Ask to all readers. Until then only the account in `ASK_RELAY_USER` gets answers |
 | `ASK_KEEP_CHATS` | unset | `yes` keeps questions and answers (below) |
 
-Days are UTC. The limits don't apply to the account in `ASK_RELAY_USER`. Puku had published no price when this was written.
+Days are UTC. The limits don't apply to the account in `ASK_RELAY_USER` or to Supporters, and nobody who may be having a hard time is stopped at `ASK_PER_READER` ([purchases.md](./purchases.md)). Puku had published no price when this was written.
 
 ## Turning on the answers
 

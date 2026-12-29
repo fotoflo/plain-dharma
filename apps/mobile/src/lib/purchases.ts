@@ -1,9 +1,11 @@
 /**
- * Buying things through Apple. Nothing is for sale yet and no screen uses this, so for readers
- * it does nothing and asks nobody anything. docs/architecture/purchases.md
+ * Buying things through Apple. docs/architecture/purchases.md
  *
- * What is for sale comes from the `purchase` function on Supabase, never from here. A purchase is
- * finished only after that function has accepted it. Until then we keep a copy, and send it again
+ * Supporter is a subscription. Apple keeps track of it, so there is nothing to send when it is
+ * bought: `supporterPass` goes along with each question instead, and the server checks it.
+ *
+ * What is for sale comes from the `purchase` function on Supabase, never from here. Any other
+ * purchase is finished only after that function has accepted it. Until then we keep a copy, and send it again
  * when the app starts or comes back to the front. The function counts it once.
  */
 
@@ -17,7 +19,14 @@ import type { Answer, Trouble } from "@/ai-preview/ask";
 import { SUPABASE_URL } from "./supabase";
 
 /** Apple's own name, description and price for it, in the reader's language and currency. */
-export type Product = { id: string; name: string; description: string; price: string };
+export type Product = {
+  id: string;
+  name: string;
+  description: string;
+  price: string;
+  /** How often it is paid. Only a subscription has this. */
+  every?: "month" | "year";
+};
 
 export type Bought =
   | "done"
@@ -39,12 +48,13 @@ const UNSENT_KEY = "pd-buyer-unsent";
 const TIMEOUT_MS = 30_000;
 
 /**
- * HARD RULE: a reader who may be in distress never sees a request for money. Every reply without
- * an answer may be a plea to get help, or has the line about crisis lines under it, so one of
- * those anywhere in the conversation rules it out. That includes "no questions left today".
+ * HARD RULE: a reader who may be in distress never sees a request for money. The server has to
+ * have said that every reply in the conversation is calm. A reply without an answer may be a plea
+ * to get help, so one of those rules it out too. The daily stop doesn't: the server never stops
+ * someone who may be having a hard time.
  */
 export const mayOfferMoney = (replies: (Answer | Trouble)[]): boolean =>
-  replies.every((r) => "answered" in r && r.answered);
+  replies.every((r) => r.calm === true && ("answered" in r ? r.answered : r.stop === true));
 
 type Iap = typeof import("expo-iap");
 let connected: Promise<Iap | null> | undefined;
@@ -116,6 +126,8 @@ async function keep(id: string, purchase: Purchase | null): Promise<void> {
 /** By transaction id, because Apple can hand us the same purchase twice at once. */
 const settling = new Map<string, Promise<boolean>>();
 
+const isSubscription = (p: Purchase) => "expirationDateIOS" in p && !!p.expirationDateIOS;
+
 /** Sends a purchase to our server and finishes it. False if it has to be sent again. */
 function settle(iap: Iap, purchase: Purchase): Promise<boolean> {
   const { id, purchaseToken } = purchase;
@@ -123,6 +135,10 @@ function settle(iap: Iap, purchase: Purchase): Promise<boolean> {
   let job = settling.get(id);
   if (!job) {
     job = (async () => {
+      if (isSubscription(purchase)) {
+        await iap.finishTransaction({ purchase, isConsumable: false });
+        return true;
+      }
       await keep(id, purchase).catch(() => {});
       const notes = await talks();
       const talk = token ? notes[token] : undefined;
@@ -150,7 +166,9 @@ function settle(iap: Iap, purchase: Purchase): Promise<boolean> {
 /** What we kept, and what Apple lists: things kept for good, and anything we never saw. */
 async function sendAll(iap: Iap): Promise<string[]> {
   const all: Record<string, Purchase> = { ...(await loadUnsent()) };
-  for (const p of await iap.getAllTransactionsIOS().catch(() => [])) if (!p.revocationDateIOS) all[p.id] = p;
+  for (const p of await iap.getAllTransactionsIOS().catch(() => [])) {
+    if (!p.revocationDateIOS && !isSubscription(p)) all[p.id] = p;
+  }
   const accepted = new Set<string>();
   for (const p of Object.values(all)) if (await settle(iap, p)) accepted.add(p.productId);
   return [...accepted];
@@ -172,26 +190,32 @@ export async function loadProducts(replies: (Answer | Trouble)[]): Promise<Produ
   const ids = (await post({}))?.products;
   if (!Array.isArray(ids) || !ids.length) return [];
   const iap = await connect();
-  const found = await iap?.fetchProducts({ skus: ids, type: "in-app" }).catch(() => null);
-  return (found ?? []).map((p) => ({
-    id: p.id,
-    name: p.title,
-    description: p.description,
-    price: p.displayPrice,
-  }));
+  const found = await iap?.fetchProducts({ skus: ids, type: "all" }).catch(() => null);
+  return (found ?? [])
+    .map((p) => {
+      const unit = "subscriptionPeriodUnitIOS" in p ? p.subscriptionPeriodUnitIOS : null;
+      return {
+        id: p.id,
+        name: p.title,
+        description: p.description,
+        price: p.displayPrice,
+        every: unit === "month" || unit === "year" ? unit : undefined,
+      };
+    })
+    .sort((a, b) => ids.indexOf(a.id) - ids.indexOf(b.id));
 }
 
 /** Opens Apple's sheet. `talk` is the one a review is for. */
-export async function buy(id: string, talk?: string): Promise<Bought> {
+export async function buy({ id, every }: Product, talk?: string): Promise<Bought> {
   const iap = await connect();
   if (!iap) return "failed";
   try {
-    await buyer();
+    if (!every) await buyer();
     const token = talk ? globalThis.expo.uuidv4().toLowerCase() : undefined;
     if (token) await AsyncStorage.setItem(TALKS_KEY, JSON.stringify({ ...(await talks()), [token]: talk }));
     const got = await iap.requestPurchase({
       request: { apple: { sku: id, appAccountToken: token } },
-      type: "in-app",
+      type: every ? "subs" : "in-app",
     });
     const purchase = Array.isArray(got) ? got[0] : got;
     if (!purchase) return "failed";
@@ -203,6 +227,22 @@ export async function buy(id: string, talk?: string): Promise<Bought> {
     if (code === iap.ErrorCode.NetworkError) return "offline";
     return "failed";
   }
+}
+
+/** Asking StoreKit is quick. If it ever hangs, the question still goes. */
+const PASS_MS = 3000;
+
+/**
+ * A running subscription as Apple signed it, or null. It works by itself after a renewal, on
+ * the reader's other devices, and for one that started with a free code in the App Store.
+ */
+export async function supporterPass(): Promise<string | null> {
+  const found = (async () => {
+    const iap = await connect();
+    const active = (await iap?.getAvailablePurchases({ onlyIncludeActiveItemsIOS: true })) ?? [];
+    return active.find(isSubscription)?.purchaseToken ?? null;
+  })().catch(() => null);
+  return Promise.race([found, new Promise<null>((done) => setTimeout(() => done(null), PASS_MS))]);
 }
 
 /**

@@ -14,10 +14,12 @@ import {
 import { SolidButton } from "@/components/Sheet";
 import { Txt } from "@/components/Txt";
 import { getTalkHeader } from "@/content/talk";
+import { mayOfferMoney } from "@/lib/purchases";
 import { useTheme } from "@/theme/ThemeContext";
 import { FONTS, type Palette } from "@/theme/tokens";
 
 import type { Answer, AnswerPassage, Trouble, Turn } from "./ask";
+import { SupporterCard } from "./SupporterCard";
 
 type Exchange = {
   question: string;
@@ -69,9 +71,13 @@ export function AskPanel({
 }) {
   const { palette } = useTheme();
   const [talk, setTalk] = useState<Exchange[]>([]);
+  /** "Keep asking" was tapped under this many questions. */
+  const [kept, setKept] = useState(0);
   const asking = useRef<AbortController | null>(null);
+  const scrolled = useRef("");
   useEffect(() => () => asking.current?.abort(), []);
   const waiting = talk.at(-1)?.reply === null;
+  const replies = talk.flatMap((t) => t.reply ?? []);
 
   /** `before` is the conversation this question follows. */
   const send = async (question: string, before: Exchange[]) => {
@@ -90,6 +96,7 @@ export function AskPanel({
   const leave = () => {
     asking.current?.abort();
     setTalk([]);
+    setKept(0);
     scroller.current?.scrollTo({ y: 0, animated: false });
   };
 
@@ -125,10 +132,13 @@ export function AskPanel({
         return (
           <View
             key={i}
-            // Comes when the question is sent, and again when its answer arrives.
+            // When the question is sent, and again when its answer arrives, but not for the card.
             onLayout={
               last
                 ? (e) => {
+                    const step = `${i} ${reply === null}`;
+                    if (step === scrolled.current) return;
+                    scrolled.current = step;
                     const y = i === 0 ? 0 : e.nativeEvent.layout.y - top;
                     scroller.current?.scrollTo({ y, animated: true });
                   }
@@ -155,6 +165,17 @@ export function AskPanel({
                 onLeave={onLeave}
               />
             )}
+            {last && reply?.offer && kept !== talk.length && mayOfferMoney(replies) ? (
+              <SupporterCard
+                replies={replies}
+                stopped={"trouble" in reply}
+                background={page ? palette.sheet : palette.bg}
+                onKeepAsking={() => setKept(talk.length)}
+                onSupporter={() =>
+                  "trouble" in reply ? void send(question, talk.slice(0, i)) : setKept(talk.length)
+                }
+              />
+            ) : null}
           </View>
         );
       })}

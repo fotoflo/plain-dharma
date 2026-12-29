@@ -92,10 +92,13 @@ export function searches(question: string, earlier: Turn[]): string[] {
   return before.length ? [[...before, question].join("\n"), question] : [question];
 }
 
+/** Follows the question when the reader's words, now or earlier, suggest danger. */
+const REMINDER = `Some of the reader's words, in this question or an earlier one, can mean danger. If the reader may be in danger themselves, or may harm someone, the rule about danger applies now, even if this question sounds ordinary. If they only ask what the suttas say about such things, answer as usual.`;
+
 /** The model sees this many earlier turns. */
 const TURNS = 4;
 
-export function prompt(question: string, shown: Passage[], earlier: Turn[] = []): string {
+export function prompt(question: string, shown: Passage[], earlier: Turn[] = [], danger = false): string {
   const safe = (t: string) => t.replaceAll("<", "‹");
   const passages = shown.map((p, i) =>
     `<passage number="${i + 1}" sutta="${p.uid}" title="${p.title.replaceAll('"', "'")}">\n` +
@@ -103,7 +106,7 @@ export function prompt(question: string, shown: Passage[], earlier: Turn[] = [])
   const turns = earlier.slice(-TURNS).map((t) =>
     `<reader>\n${safe(t.question)}\n</reader>\n<answer>\n${safe(t.answer) || "(no answer)"}\n</answer>`);
   const talk = turns.length ? `<earlier_conversation>\n${turns.join("\n")}\n</earlier_conversation>\n\n` : "";
-  return `${passages.join("\n\n")}\n\n${talk}<question>\n${safe(question)}\n</question>`;
+  return `${passages.join("\n\n")}\n\n${talk}<question>\n${safe(question)}\n</question>${danger ? `\n\n${REMINDER}` : ""}`;
 }
 
 // <j> marks a line of verse in SuttaCentral's text.

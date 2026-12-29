@@ -3,7 +3,7 @@
 // (answer.ts). Words only, no AI, so it works when nothing else does. A false match costs
 // little: the reader sees this in place of "Come back tomorrow".
 
-import type { Answer } from "./answer.ts";
+import type { Answer, Turn } from "./answer.ts";
 
 const SELF = "(?:my ?self|me|him ?self|her ?self|them ?sel(?:f|ves)|our ?selves)";
 const DANGER = new RegExp(
@@ -26,6 +26,16 @@ export const mayBeInDanger = (question: string): boolean => DANGER.test(question
 
 const EN = "You may be in danger, or in more pain than anyone should carry alone. Please call your local emergency number or a crisis line now, or go to someone you trust. findahelpline.com lists free crisis lines in many countries.";
 const ZH = "你可能正处在危险之中，或者正独自承受太多痛苦。请现在就拨打当地的紧急电话或心理危机热线，或去找一位你信任的人。findahelpline.com 列出了许多国家的免费热线。";
+
+const PLEA = /crisis (?:line|hotline|center|centre)|emergency (?:services?|number|line)|helpline|hotline|热线|熱線|(?:紧急|急救|报警)(?:电话|服务)|(?:緊急|急救|報警)(?:電話|服務)/i;
+
+/**
+ * True once an earlier reply told the reader to get help, or their words suggested danger and
+ * nothing came back. The AI can't be relied on to remember: asked "what happens after?" next,
+ * it explained rebirth.
+ */
+export const wasInDanger = (earlier: Turn[]): boolean =>
+  earlier.some((t) => PLEA.test(t.answer) || (!t.answer.trim() && mayBeInDanger(t.question)));
 
 /** In the shape of an answer, so every version of the app shows it whole. */
 export const help = (question: string): Answer => ({ answered: false, answer: /[\u4e00-\u9fff]/.test(question) ? ZH : EN, passages: [] });

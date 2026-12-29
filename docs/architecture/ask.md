@@ -46,7 +46,7 @@ The app sends the conversation so far as `earlier: [{ question, answer }]`, with
 
 - **Search:** a follow-up is searched twice, once with the two questions before it and once alone in case the subject changed. The two lists take turns, up to the length of one.
 - **Prompt:** the last four turns go in, to understand the question only. The answer still has to rest on the passages.
-- **Danger:** the check in `help.ts` reads the reader's questions from up to 20 earlier turns.
+- **Danger:** the checks in `help.ts` read up to 20 earlier turns. See "Someone in danger".
 - **Limits:** every follow-up counts as a question. The prompt grows only by the earlier turns, usually 100 to 400 tokens on top of several thousand.
 
 `scripts/try-ask.ts --chat` tries a whole conversation.
@@ -74,6 +74,11 @@ Readers only ever get Puku. If Puku fails, they get no answer: nothing falls bac
 ## Someone in danger
 
 Puku is told to write only a plea to get help, with no teaching. When there is no answer to send (over a limit, Puku failed or declined), `_shared/help.ts` looks for words that suggest danger, in English and Chinese, and sends the same kind of plea in place of "Come back tomorrow". It can miss some, and other languages, so the app also adds a line on where to get help under every reply without an answer.
+
+In a conversation, the server doesn't rely on Puku to remember. On 28 December 2026 a test reader who had said they didn't want to be alive was told to get help, then asked "What does he say happens after?" and got an answer about rebirth. So:
+
+- Once an earlier reply told the reader to get help, every later reply in that conversation is the plea (`wasInDanger`), with no search and no AI. Closing the conversation starts fresh. It recognizes pleas in English and Chinese.
+- When the reader's words suggest danger, now or earlier, a reminder of the rule goes right after the question.
 
 ## Picking who answers
 

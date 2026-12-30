@@ -1,0 +1,60 @@
+{
+  "uid": "thig1.15",
+  "status": "AI draft, not reviewed",
+  "title": "Uttarā's Poem",
+  "subtitle": "A nun named Uttarā says in four lines how she found peace. Told in plain modern English.",
+  "pali_name": "Uttarātherīgāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "freedom",
+    "peace",
+    "women"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:03:33.467Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0624,
+    "output_tokens": 1570
+  },
+  "passages": [
+    {
+      "from": "thig1.15:1.1",
+      "to": "thig1.15:1.4",
+      "en": "> \"I kept a guard on what I did,  \n> what I said, and what I thought.  \n> I pulled up craving by the root.  \n> Now I'm cool. The fire is out.\"",
+      "pali": "“Kāyena saṁvutā āsiṁ, vācāya uda cetasā; Samūlaṁ taṇhamabbuyha, sītibhūtāmhi nibbutā”ti.",
+      "sujato": "I was restrained in body, speech, and mind. Having plucked out craving, root and all, I’m cooled and quenched."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig1.15:2.1",
+      "pali": "… Uttarā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig1.15:1.1",
+        "problem": "\"Root and all\" repeats Sujato's phrase for samūlaṁ, and \"kept watch over\" suggests only observing, where saṁvutā means guarded or restrained.",
+        "pali": "Kāyena saṁvutā āsiṁ … Samūlaṁ taṇhamabbuyha",
+        "before": "> \"I kept watch over what I did,  \n> what I said, and what I thought.  \n> I pulled out craving, root and all.  \n> Now I'm cool. The fire is out.\""
+      }
+    ],
+    "open_questions": [
+      "nibbutā (1.4) can mean 'quenched', like a fire that has gone out, or 'at peace', and it is related to the word nirvana. I chose the fire image because it goes with sītibhūtā, 'become cool'. The Pāli has no separate word for 'fire', so an alternative last line is 'Now I'm cool and at peace.'",
+      "saṁvutā (1.1) means 'restrained' or 'guarded'. I used 'kept watch over', which is plainer but slightly softer than 'restrained'. An alternative is 'I held back in what I did'.",
+      "The Pāli title gives only the name Uttarā. This is the first of two nuns with that name in the Therīgāthā, so the title may need something to tell the two poems apart.",
+      "In 1.4, nibbutā describes the speaker herself (\"I am quenched\", or \"I am at peace\"). \"The fire is out\" keeps the image but names a fire that the Pāli only implies. Is that acceptable, or should the line stay in the first person?"
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "uid": "an8.18",
+  "status": "AI draft, not reviewed",
+  "title": "Eight Ways a Man Ties Up a Woman",
+  "subtitle": "The Buddha lists eight things a man uses to bind a woman to him, and says which one holds tightest. Told in plain modern English.",
+  "pali_name": "Dutiyabandhanasutta",
+  "category": "Everyday life",
+  "tags": [
+    "desire",
+    "women"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:59:26.005Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0818,
+    "output_tokens": 2054
+  },
+  "passages": [
+    {
+      "from": "an8.18:1.1",
+      "to": "an8.18:1.2",
+      "en": "\"Monks, there are eight ways a man ties a woman to him. Which eight?",
+      "pali": "“Aṭṭhahi, bhikkhave, ākārehi puriso itthiṁ bandhati. Katamehi aṭṭhahi?",
+      "sujato": "“Mendicants, a man catches a woman using eight features. What eight?"
+    },
+    {
+      "from": "an8.18:1.3",
+      "to": "an8.18:1.10",
+      "en": "1. \"With tears.\n2. \"With laughter.\n3. \"With talk.\n4. \"With the way he presents himself.\n5. \"With flowers and other gifts picked in the woods.\n6. \"With smells.\n7. \"With tastes.\n8. \"With touch.",
+      "pali": "Ruṇṇena, bhikkhave, puriso itthiṁ bandhati; hasitena, bhikkhave, puriso itthiṁ bandhati; bhaṇitena, bhikkhave, puriso itthiṁ bandhati; ākappena, bhikkhave, puriso itthiṁ bandhati; vanabhaṅgena, bhikkhave, puriso itthiṁ bandhati; gandhena, bhikkhave, puriso itthiṁ bandhati; rasena, bhikkhave, puriso itthiṁ bandhati; phassena, bhikkhave, puriso itthiṁ bandhati.",
+      "sujato": "With weeping, laughing, speaking, appearance, gifts of wildflowers, scents, tastes, and touches."
+    },
+    {
+      "from": "an8.18:1.11",
+      "to": "an8.18:1.12",
+      "en": "\"Those are the eight ways a man ties a woman to him. And the beings who are tied by touch, monks, are tied tight.\"",
+      "pali": "Imehi kho, bhikkhave, aṭṭhahākārehi puriso itthiṁ bandhati. Te, bhikkhave, sattā subaddhā, ye phassena baddhā”ti.",
+      "sujato": "A man catches a woman using these eight features. But those beings who are caught by touch are well and truly caught.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an8.18:1.13",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an8.18:1.3",
+        "problem": "In item 5, \"small\" is added: the Pāli says only that the gifts are picked or broken off in the woods, not what size or value they have.",
+        "pali": "vanabhaṅgena, bhikkhave, puriso itthiṁ bandhati",
+        "before": "1. \"With tears.\n2. \"With laughter.\n3. \"With talk.\n4. \"With the way he presents himself.\n5. \"With flowers and other small gifts picked in the woods.\n6. \"With smells.\n7. \"With tastes.\n8. \"With touch."
+      }
+    ],
+    "open_questions": [
+      "vanabhaṅgena (1.7): literally something 'broken off in the woods'. It is usually taken as a present of flowers, fruit or sprigs picked in the wild. Sujato has 'gifts of wildflowers'. I used 'flowers and other small gifts picked in the woods'; the word 'gifts' is implied, not stated.",
+      "ākappena (1.6): can mean appearance, dress, or manner and bearing. I used 'the way he presents himself' to cover all of these.",
+      "bandhati (throughout): literally 'binds' or 'ties'. Sujato has 'catches'. I kept the image of tying so that subaddhā ('well tied') in the last line still connects to it.",
+      "Ruṇṇena, hasitena and bhaṇitena (1.3-1.5): the Pāli doesn't say outright whose weeping, laughing and speaking is meant. I took it as the man's, since these are the means he uses, but left the list items neutral.",
+      "The segments don't name a speaker or a place. I added no opening line; 'The Buddha said to the monks:' could be added to match the other talks.",
+      "vanabhaṅga (1.7) literally means something broken off or picked in the woods. Reading it as gifts of flowers, fruit and the like is an interpretation of a rare word. Is \"flowers and other gifts picked in the woods\" the best plain wording?",
+      "ākappa (1.6) can mean appearance, dress, or bearing and manner. \"The way he presents himself\" covers all of these; should it be narrower?",
+      "The title says \"Ties Up a Woman\", which can sound like physical restraint, while the talk itself says \"ties a woman to him\" for bandhati. Would \"Eight Ways a Man Ties a Woman to Him\" be better?",
+      "The subtitle says touch \"holds tightest\". The Pāli says those bound by touch are subaddhā, \"well bound\", which implies a comparison but doesn't state one. Is the superlative acceptable?"
+    ]
+  }
+}

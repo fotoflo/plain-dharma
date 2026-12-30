@@ -1,0 +1,62 @@
+{
+  "uid": "ja34",
+  "status": "AI draft, not reviewed",
+  "title": "The Fish Caught in the Net",
+  "subtitle": "A short verse from the stories of past lives, in which a netted fish says what really troubles him. Told in plain modern English.",
+  "pali_name": "4. Macchajātaka",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "worry",
+    "marriage"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:30:06.553Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0617,
+    "output_tokens": 1513
+  },
+  "passages": [
+    {
+      "from": "ja34:1.1",
+      "to": "ja34:1.4",
+      "en": "> \"The cold doesn't trouble me, and neither does the heat,  \n> or being trapped in this net.  \n> What troubles me is that my mate thinks,  \n> 'He's gone to another for pleasure.'\"",
+      "pali": "“Na maṁ sītaṁ na maṁ uṇhaṁ, na maṁ jālasmi bādhanaṁ; Yañca maṁ maññate macchī, aññaṁ so ratiyā gato”ti.",
+      "sujato": "It’s not the cold or heat for me, nor the being caught in the net; it’s that my lady, the fish, thinks of me, “He went for joy to another.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja34:2.1",
+      "pali": "Macchajātakaṁ catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja34:1.1",
+        "problem": "The draft puts the mate's thought in the future (\"will think\"), but the Pāli verb is present: she thinks this now, while he is in the net.",
+        "pali": "Yañca maṁ maññate macchī",
+        "before": "> \"The cold doesn't trouble me, and neither does the heat,  \n> or being trapped in this net.  \n> What troubles me is that my mate will think,  \n> 'He's gone to another for pleasure.'\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli verse does not name its speaker. The title (Macchajātaka) and the feminine 'macchī' point to a male fish caught in a net, and the traditional commentary's story agrees. The subtitle says this, but the verse itself has no added explanation.",
+      "The Pāli has no main verb for what the cold, heat and net do to him. 'Trouble' is supplied from the sense, and repeated in line 3 to complete 'yañca' ('but the fact that').",
+      "'Macchī' is literally 'female fish'. It is translated 'my mate' because her worry about another female implies it. 'Aññaṁ' is feminine here, so 'another' means another female fish.",
+      "'Ratiyā' could be read as 'for pleasure' or 'out of desire'. 'For pleasure' was chosen; both readings carry a sexual sense.",
+      "Only the verse was supplied. The background story is in the commentary, so readers may need a separate note if the site wants to give the context.",
+      "The Pāli has no verb for \"trouble\" in the verse. It is supplied from the sense of \"na maṁ ... bādhanaṁ\" and \"yañca maṁ\". Is \"trouble\" the best word to supply?",
+      "\"Macchī\" is literally just \"the female fish\". \"My mate\" is an inference from the context. Is that acceptable, or should the wording say she is a fish?"
+    ]
+  }
+}

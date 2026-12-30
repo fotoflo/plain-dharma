@@ -1,0 +1,74 @@
+{
+  "uid": "sn29.6",
+  "status": "AI draft, not reviewed",
+  "title": "Why Some Nāgas Born Without Parents Keep the Holy Day",
+  "subtitle": "A monk asks the Buddha why some serpent beings keep the holy day and stop guarding their bodies. Told in plain modern English.",
+  "pali_name": "Catutthauposathasutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "karma",
+    "heaven and hell"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:36:29.276Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.097,
+    "output_tokens": 2457
+  },
+  "passages": [
+    {
+      "from": "sn29.6:1.1",
+      "to": "sn29.6:1.3",
+      "en": "This talk took place at Sāvatthī. Sitting to one side, a monk asked the Buddha:\n\n\"Sir, some of the nāgas who simply appear, fully formed, when they're born keep the holy day and give up all concern for their bodies. What's the cause? What's the reason?\"\n\n*(Nāgas are powerful serpent beings, sometimes called dragons. The holy day, the uposatha, follows the phases of the moon. People keep it by living with extra restraint.)*",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho so bhikkhu bhagavantaṁ etadavoca: “ko nu kho, bhante, hetu, ko paccayo, yena m’idhekacce opapātikā nāgā uposathaṁ upavasanti vossaṭṭhakāyā ca bhavantī”ti?",
+      "sujato": "At Sāvatthī. Seated to one side, that mendicant said to the Buddha: “Sir, what is the cause, what is the reason why some spontaneously-born dragons keep the sabbath, having transformed their bodies?”"
+    },
+    {
+      "from": "sn29.6:2.1",
+      "to": "sn29.6:2.5",
+      "en": "\"Monk, some of these nāgas think, 'In the past we did both kinds of things, good and bad, with our bodies, our words, and our minds. Because we did both, when our bodies broke up, after death, we were reborn among the nāgas who simply appear.\n\n\"'If we do good today with our bodies, our words, and our minds, then when our bodies break up, after death, we could be reborn in a good place, in heaven. Come on, let's do good now with our bodies, our words, and our minds.'",
+      "pali": "“Idha, bhikkhu, ekaccānaṁ opapātikānaṁ nāgānaṁ evaṁ hoti: ‘mayaṁ kho pubbe kāyena dvayakārino ahumha, vācāya dvayakārino, manasā dvayakārino. Te mayaṁ kāyena dvayakārino, vācāya dvayakārino, manasā dvayakārino, kāyassa bhedā paraṁ maraṇā opapātikānaṁ nāgānaṁ sahabyataṁ upapannā. Sacajja mayaṁ kāyena sucaritaṁ careyyāma, vācāya … manasā sucaritaṁ careyyāma, evaṁ mayaṁ kāyassa bhedā paraṁ maraṇā sugatiṁ saggaṁ lokaṁ upapajjeyyāma. Handa mayaṁ etarahi kāyena sucaritaṁ carāma, vācāya … manasā sucaritaṁ carāmā’ti.",
+      "sujato": "“Mendicant, it’s when some spontaneously-born dragons think: ‘In the past we did both kinds of deeds by body, speech, and mind. When the body broke up, after death, we were reborn in the company of the spontaneously-born dragons. If today we do good things by body, speech, and mind, when the body breaks up, after death, we may be reborn in a good place, a heavenly realm. Come, let us do good things by way of body, speech, and mind.’"
+    },
+    {
+      "from": "sn29.6:2.6",
+      "to": "sn29.6:2.6",
+      "en": "\"That's the cause, monk. That's the reason some of the nāgas who simply appear when they're born keep the holy day and give up all concern for their bodies.\"",
+      "pali": "Ayaṁ kho, bhikkhu, hetu, ayaṁ paccayo, yena m’idhekacce opapātikā nāgā uposathaṁ upavasanti vossaṭṭhakāyā ca bhavantī”ti.",
+      "sujato": "This is the cause, this is the reason why some spontaneously-born dragons keep the sabbath, having transformed their bodies.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn29.6:2.7",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn29.6:2.1",
+        "problem": "The passage closes the Buddha's speech with a double quote mark, but he is still speaking in the next passage, so only the nāgas' thought should close here.",
+        "pali": "manasā sucaritaṁ carāmā’ti. Ayaṁ kho, bhikkhu, hetu, ayaṁ paccayo",
+        "before": "\"Monk, some of these nāgas think, 'In the past we did both kinds of things, good and bad, with our bodies, our words, and our minds. Because we did both, when our bodies broke up, after death, we were reborn among the nāgas who simply appear.\n\n\"'If we do good today with our bodies, our words, and our minds, then when our bodies break up, after death, we could be reborn in a good place, in heaven. Come on, let's do good now with our bodies, our words, and our minds.'"
+      }
+    ],
+    "open_questions": [
+      "vossaṭṭhakāyā (1.3, 2.6) literally means 'with bodies given up'. I followed the traditional commentary's sense, as I recall it: the nāgas stop worrying about their bodies, even at the risk of being caught by snake charmers. Sujato has 'having transformed their bodies'. Please check the commentary on SN 29.3, where the phrase first appears.",
+      "dvayakārino (2.2, 2.3) means 'doers of both'. The Pāli doesn't name the two kinds here. I added 'good and bad', which is the usual reading and fits the contrast with good conduct (sucarita) in 2.4.",
+      "opapātika (1.3 onward) means born spontaneously, without an egg or a womb. I used 'simply appear, fully formed, when they're born' and 'born without parents' in the title. Should this match a house wording across SN 29?",
+      "I kept 'nāgas' with a note, where Sujato has 'dragons', and used 'holy day' for uposatha, where he has 'sabbath'. Please confirm both as house words for the rest of the chapter.",
+      "vossaṭṭhakāyā (1.3, 2.6): the draft takes it as giving up concern for the body, which fits the literal sense 'with body relinquished'. Sujato reads it as 'having transformed their bodies'. A Pāli reader should confirm the choice."
+    ]
+  }
+}

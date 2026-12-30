@@ -1,0 +1,83 @@
+{
+  "uid": "sn33.6-10",
+  "status": "AI draft, not reviewed",
+  "title": "Not Seeing, and Where Views Come From",
+  "subtitle": "A wanderer named Vacchagotta asks the Buddha why people hold so many different views about the world. Told in plain modern English.",
+  "pali_name": "Rūpaadassanādisuttapañcaka",
+  "category": "Questions and debates",
+  "tags": [
+    "belief",
+    "wisdom",
+    "cause and effect"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:41:24.214Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1282,
+    "output_tokens": 4127
+  },
+  "passages": [
+    {
+      "from": "sn33.6-10:1.1",
+      "to": "sn33.6-10:1.2",
+      "en": "The Buddha was staying at Sāvatthī. Vacchagotta, a wanderer from another tradition, sat down to one side and asked him:",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho vacchagotto paribbājako bhagavantaṁ etadavoca:",
+      "sujato": "At Sāvatthī. Then the wanderer Vacchagotta said to the Buddha:"
+    },
+    {
+      "from": "sn33.6-10:1.3",
+      "to": "sn33.6-10:1.5",
+      "en": "\"Master Gotama, why do all these different views come up in the world? What causes them? People say:\n\n1. 'The world lasts forever.'\n2. 'The world doesn't last forever.'\n3. 'The world is finite.'\n4. 'The world is infinite.'\n5. 'The soul and the body are the same thing.'\n6. 'The soul is one thing and the body is another.'\n7. 'A Buddha exists after death.'\n8. 'A Buddha doesn't exist after death.'\n9. 'A Buddha both exists and doesn't exist after death.'\n10. 'A Buddha neither exists nor doesn't exist after death.'\"\n\n*(For \"a Buddha,\" the original says \"the Tathāgata,\" the Buddha's name for himself and for every Buddha.)*",
+      "pali": "“ko nu kho, bho gotama, hetu, ko paccayo, yānimāni anekavihitāni diṭṭhigatāni loke uppajjanti— sassato lokoti vā, asassato lokoti vā …pe… neva hoti na na hoti tathāgato paraṁ maraṇāti vā”ti?",
+      "sujato": "“What is the cause, worthy Gotama, what is the reason why these various misconceptions arise in the world? …”"
+    },
+    {
+      "from": "sn33.6-10:1.6",
+      "to": "sn33.6-10:1.7",
+      "en": "\"It's because people don't see the body, Vaccha. They don't see where it comes from, they don't see how it ends, and they don't see the way that leads to its ending. That's why all these different views come up in the world. That's what causes them.\"",
+      "pali": "“Rūpe kho, vaccha, adassanā …pe… rūpanirodhagāminiyā paṭipadāya adassanā …pe…",
+      "sujato": "“Vaccha, it is because of not seeing form …”"
+    },
+    {
+      "from": "sn33.6-10:1.8",
+      "to": "sn33.6-10:1.11",
+      "en": "Vacchagotta's question was answered in the same way for feelings, for perceptions, for impulses, and for awareness:\n\n\"It's because people don't see feelings, Vaccha. They don't see where feelings come from, how they end, or the way that leads to their ending.\n\n\"It's because people don't see perceptions, where they come from, how they end, or the way that leads to their ending.\n\n\"It's because people don't see impulses, Vaccha, or where they come from, how they end, or the way that leads to their ending.\n\n\"It's because people don't see awareness, Vaccha. They don't see where it comes from, how it ends, or the way that leads to its ending. That's why all these different views come up in the world. That's what causes them.\"",
+      "pali": "vedanāya … saññāya … saṅkhāresu kho, vaccha, adassanā …pe… viññāṇe kho, vaccha, adassanā …pe… viññāṇanirodhagāminiyā paṭipadāya adassanā …pe….",
+      "sujato": "“… feeling …” “… perception …” “… choices …” “… consciousness, its origin, its cessation, and the practice that leads to its cessation …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn33.6-10:1.12",
+      "pali": "Dasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn33.6-10:1.3",
+        "problem": "Views 3 and 4 ('has an end' / 'has no end') read as being about time, so they seem to repeat views 1 and 2; the abbreviated Pāli pair is about whether the world is finite or infinite.",
+        "pali": "sassato lokoti vā, asassato lokoti vā …pe… (the elided pair is antavā lokoti vā, anantavā lokoti vā)",
+        "before": "\"Master Gotama, why do all these different views come up in the world? What causes them? People say:\n\n1. 'The world lasts forever.'\n2. 'The world doesn't last forever.'\n3. 'The world has an end.'\n4. 'The world has no end.'\n5. 'The soul and the body are the same thing.'\n6. 'The soul is one thing and the body is another.'\n7. 'A Buddha exists after death.'\n8. 'A Buddha doesn't exist after death.'\n9. 'A Buddha both exists and doesn't exist after death.'\n10. 'A Buddha neither exists nor doesn't exist after death.'\"\n\n*(For \"a Buddha,\" the original says \"the Tathāgata,\" the Buddha's name for himself and for every Buddha.)*"
+      }
+    ],
+    "open_questions": [
+      "This text combines five short suttas (SN 33.6 to 33.10), one for each of the five khandhas. The Pāli abbreviates them into one exchange. The line introducing the last four answers is a bridge added to show this, and is not in the Pāli.",
+      "The Pāli gives only the first two views and the last one in full. The other seven are filled in from the standard list of ten. The missing parts of the answers (origin, ending, and the closing words about the cause) are filled in from the pattern of SN 33.1 to 33.5.",
+      "Rūpa is translated as \"the body\", following the house wording. It can also mean physical form in general, which is wider than one's own body.",
+      "\"Has an end\" and \"has no end\" translate antavā and anantavā, which are usually taken to mean finite and infinite in extent. The plain wording could be misheard as being about time, which the first two views already cover. An editor may prefer \"finite\" and \"infinite\".",
+      "Tathāgata in the last four views is translated as \"a Buddha\". Some commentaries take it here to mean a living being or a self in general.",
+      "SN 33.6-10 is five separate short talks, one for each of body, feelings, perceptions, impulses and awareness, and the Pāli here abbreviates them into one. The draft links them with 'Vacchagotta's question was answered in the same way for feelings...', which is not in the Pāli. Should the text say that he asked the question again each time, or is this neutral link enough?",
+      "Antavā / anantavā is taken here as finite or infinite in extent. Should the wording match how the same list of ten views is translated in other talks on the site?"
+    ]
+  }
+}

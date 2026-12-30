@@ -1,0 +1,77 @@
+{
+  "uid": "sn55.55",
+  "status": "AI draft, not reviewed",
+  "title": "Four Things That Lead to Stream-Entry",
+  "subtitle": "The Buddha names four things to practice to reach the first stage of awakening. Told in plain modern English.",
+  "pali_name": "Sotāpattiphalasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "friendship",
+    "teachers",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:33:02.672Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0798,
+    "output_tokens": 2206
+  },
+  "passages": [
+    {
+      "from": "sn55.55:1.1",
+      "to": "sn55.55:1.2",
+      "en": "\"Monks, there are four things that, if you develop them and practice them often, lead to experiencing the fruit of stream-entry for yourself.\n\n*(Stream-entry is the first of four stages of awakening. Someone who reaches it is sure to wake up fully.)*\n\n\"Which four?",
+      "pali": "“Cattārome, bhikkhave, dhammā bhāvitā bahulīkatā sotāpattiphalasacchikiriyāya saṁvattanti. Katame cattāro?",
+      "sujato": "“Mendicants, when four things are developed and cultivated they lead to the realization of the fruit of stream-entry. What four?"
+    },
+    {
+      "from": "sn55.55:1.3",
+      "to": "sn55.55:1.3",
+      "en": "1. Spending time with good people\n2. Hearing the true teaching\n3. Paying careful attention, in a way that gets to the root of things\n4. Practicing in line with the teaching",
+      "pali": "Sappurisasaṁsevo, saddhammassavanaṁ, yonisomanasikāro, dhammānudhammappaṭipatti—",
+      "sujato": "Associating with true persons, listening to the true teaching, rational application of mind, and practicing in line with the teaching."
+    },
+    {
+      "from": "sn55.55:1.4",
+      "to": "sn55.55:1.4",
+      "en": "\"Develop these four things and practice them often, and they lead to experiencing the fruit of stream-entry for yourself.\"",
+      "pali": "ime kho, bhikkhave, cattāro dhammā bhāvitā bahulīkatā sotāpattiphalasacchikiriyāya saṁvattantī”ti.",
+      "sujato": "When these four things are developed and cultivated they lead to the realization of the fruit of stream-entry.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn55.55:1.5",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn55.55:1.1",
+        "problem": "The draft splits one statement into two, saying the four things lead to stream-entry and then separately to its fruit, while the Pāli says only that they lead to realizing the fruit when developed and practiced often; the note also cuts the question off from the list that answers it.",
+        "pali": "Cattārome, bhikkhave, dhammā bhāvitā bahulīkatā sotāpattiphalasacchikiriyāya saṁvattanti. Katame cattāro?",
+        "before": "\"Monks, there are four things that lead to stream-entry. If you develop them and practice them often, you'll come to experience its fruit for yourself. Which four?\n\n*(Stream-entry is the first of four stages of awakening. Someone who reaches it is sure to wake up fully.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli yonisomanasikāra literally means attention 'by way of the source' or 'womb'. Sujato has 'rational application of mind'. I kept both senses, careful and going to the root, but 'careful attention' alone would be shorter.",
+      "Dhammānudhammappaṭipatti is read as 'practicing in line with the teaching', as Sujato does. Some take anudhamma as 'the lesser teachings that follow from the main one', or as practicing the teaching step by step.",
+      "Sappurisa ('true person') is given as 'good people'. In this setting it may mean more narrowly the noble ones, people who are already awakened to some degree.",
+      "The Pāli has no opening scene and doesn't name the speaker. The subtitle names the Buddha, as is usual for this collection, but nothing was added to the text itself.",
+      "The note explaining stream-entry is not in the Pāli of this talk. It draws on the standard account elsewhere in the same collection.",
+      "Yonisomanasikāra is given as 'paying careful attention, in a way that gets to the root of things'. This follows the literal sense of yoniso ('from the source'), but Sujato takes it as 'rational application of mind'. Is the root image wanted here, or would 'thinking things through carefully' be closer?",
+      "The Pāli says 'the fruit of stream-entry' (sotāpattiphala), which some traditions distinguish from the path to stream-entry. Should the note explain 'fruit', or is it enough to describe stream-entry as a stage?"
+    ]
+  }
+}

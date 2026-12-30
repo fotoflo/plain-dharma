@@ -1,0 +1,74 @@
+{
+  "uid": "sn34.11",
+  "status": "AI draft, not reviewed",
+  "title": "Getting into Deep Focus, and Staying There",
+  "subtitle": "The Buddha describes four kinds of meditators, and says which one is best. Told in plain modern English.",
+  "pali_name": "Samāpattimūlakaṭhitisutta",
+  "category": "Meditation",
+  "tags": [
+    "focus",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:44:04.518Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0695,
+    "output_tokens": 1445
+  },
+  "passages": [
+    {
+      "from": "sn34.11:1.1",
+      "to": "sn34.11:1.3",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, there are four kinds of meditators. Which four?",
+      "pali": "Sāvatthinidānaṁ. “Cattārome, bhikkhave, jhāyī. Katame cattāro?",
+      "sujato": "At Sāvatthī. “Mendicants, there are these four meditators. What four?"
+    },
+    {
+      "from": "sn34.11:1.4",
+      "to": "sn34.11:1.7",
+      "en": "1. \"One meditator is good at getting into deep focus, but not good at staying in it.\n2. \"Another is good at staying in deep focus, but not good at getting into it.\n3. \"Another is good at neither getting into deep focus nor staying in it.\n4. \"And another is good at both getting into deep focus and staying in it.",
+      "pali": "Idha, bhikkhave, ekacco jhāyī samādhismiṁ samāpattikusalo hoti, na samādhismiṁ ṭhitikusalo. Idha pana, bhikkhave, ekacco jhāyī samādhismiṁ ṭhitikusalo hoti, na samādhismiṁ samāpattikusalo. Idha pana, bhikkhave, ekacco jhāyī neva samādhismiṁ samāpattikusalo hoti, na ca samādhismiṁ ṭhitikusalo. Idha pana, bhikkhave, ekacco jhāyī samādhismiṁ samāpattikusalo ca hoti, samādhismiṁ ṭhitikusalo ca.",
+      "sujato": "One meditator is skilled in entering immersion but not in remaining in it. …”"
+    },
+    {
+      "from": "sn34.11:1.8",
+      "to": "sn34.11:1.8",
+      "en": "\"Of these four, the meditator who is good at both getting into deep focus and staying in it is the first, the best, the foremost, the highest, and the finest.\"",
+      "pali": "Tatra, bhikkhave, yvāyaṁ jhāyī samādhismiṁ samāpattikusalo ca hoti, samādhismiṁ ṭhitikusalo ca ayaṁ imesaṁ catunnaṁ jhāyīnaṁ aggo ca seṭṭho ca mokkho ca uttamo ca pavaro ca.",
+      "sujato": ""
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn34.11:1.9",
+      "pali": "Seyyathāpi, bhikkhave, gavā khīraṁ …pe…"
+    },
+    {
+      "id": "sn34.11:1.10",
+      "pali": "pavaro cā”ti."
+    },
+    {
+      "id": "sn34.11:1.11",
+      "pali": "Ekādasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "In 1.8, the Pāli has 'mokkho' in the list of praise words. Read literally it could suggest 'freedom', but in this stock list (aggo, seṭṭho, mokkho, uttamo, pavaro) it is best taken as 'foremost' (compare pāmokkha), so it is translated that way.",
+      "The Pāli here ends at 1.8 without the simile of milk, curds, butter and ghee that closes the first talk in this chapter (SN 34.1). Nothing has been added, but an editor may want to check whether the simile is meant to be understood here too.",
+      "Sujato's English abbreviates everything after the first meditator, so segments 1.5 to 1.8 were translated from the Pāli without his version as a check.",
+      "'Samādhi' is translated as 'deep focus', to match the house wording 'focusing deeply' for the last step of the eightfold path.",
+      "In 1.8, \"mokkho\" is read as \"foremost\" (the sense of pāmokkha, \"chief\"), which fits the row of near-synonyms aggo, seṭṭho, uttamo, pavaro. The word can also mean \"release\". Is \"foremost\" the right reading here?"
+    ]
+  }
+}

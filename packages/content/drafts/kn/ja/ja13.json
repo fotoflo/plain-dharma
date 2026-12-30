@@ -1,0 +1,62 @@
+{
+  "uid": "ja13",
+  "status": "AI draft, not reviewed",
+  "title": "The Arrow",
+  "subtitle": "A short verse from the stories of past lives, cursing an arrow, a country ruled by women, and those under women's control. Told in plain modern English.",
+  "pali_name": "3. Kaṇḍijātaka",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "women",
+    "violence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:29:09.875Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.081,
+    "output_tokens": 2407
+  },
+  "passages": [
+    {
+      "from": "ja13:1.1",
+      "to": "ja13:1.6",
+      "en": "> \"A curse on the man with the arrow,  \n> whose shots pierce deep!  \n> A curse on the country  \n> where a woman is in charge!  \n> And cursed too are those beings  \n> who fall under women's control.\"",
+      "pali": "“Dhiratthu kaṇḍinaṁ sallaṁ, purisaṁ gāḷhavedhinaṁ; Dhiratthu taṁ janapadaṁ, yatthitthī pariṇāyikā; Te cāpi dhikkitā sattā, ye itthīnaṁ vasaṅgatā”ti.",
+      "sujato": "Curse the dart, the arrow that deeply strikes a man. Curse the nation where women rule. Those creatures are cursed who fall to women’s sway."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja13:2.1",
+      "pali": "Kaṇḍijātakaṁ tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja13:1.1",
+        "problem": "The first curse falls on the man with the arrow who pierces deeply, because the masculine kaṇḍinaṁ and gāḷhavedhinaṁ agree with purisaṁ, but the draft makes the man the victim and also adds \"barbed\", which is not in the Pāli.",
+        "pali": "Dhiratthu kaṇḍinaṁ sallaṁ, purisaṁ gāḷhavedhinaṁ",
+        "before": "> \"A curse on the barbed arrow  \n> that cuts deep into a man!  \n> A curse on the country  \n> where a woman is in charge!  \n> And cursed too are those beings  \n> who fall under women's control.\""
+      }
+    ],
+    "open_questions": [
+      "Kaṇḍinaṁ sallaṁ (1.1): 'kaṇḍina' can be read as describing the arrow ('having a shaft or barb') or as a second word for it, as Sujato takes it ('the dart, the arrow'). I chose 'barbed arrow'. The commentary, as I recall it, also allows the reading 'the archer with his arrow'; this should be checked.",
+      "Purisaṁ gāḷhavedhinaṁ (1.2): I take gāḷhavedhinaṁ, 'deeply piercing', with the arrow and purisaṁ as the man it hits. The commentary may instead take purisaṁ as the man who shoots, giving 'the man who shoots deep'. The grammar allows both.",
+      "Pariṇāyikā (1.4) means a female leader or guide. I used 'in charge', which covers both ruling and leading.",
+      "Sattā (1.5) means living beings, not only men. In the traditional background story the one who falls under a female's control is a deer, so I kept 'beings'.",
+      "The source gives only the verse. The speaker and the background story (a stag killed because he followed a doe) come from the commentary, so they are left out. Readers may need a separate note for context.",
+      "Lines 1-2: is the curse on the archer or on the arrow? The masculine forms kaṇḍinaṁ and gāḷhavedhinaṁ fit purisaṁ (\"the man with the arrow, who pierces deep\"), and as I recall the Jātaka commentary reads it this way too. Sujato takes purisaṁ as the one who is struck (\"the arrow that deeply strikes a man\"). Please confirm the reading against the commentary.",
+      "If the archer reading is accepted, the subtitle also needs changing, since it says the verse curses \"an arrow\". Suggested: \"A short verse from the stories of past lives, cursing a man with an arrow, a country ruled by a woman, and those under women's control. Told in plain modern English.\" The title \"The Arrow\" can stay."
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "uid": "thag2.38",
+  "status": "AI draft, not reviewed",
+  "title": "Waiting for My Time",
+  "subtitle": "A short poem by a monk named Nisabha, on leaving home and facing life and death. Told in plain modern English.",
+  "pali_name": "Nisabhattheragāthā",
+  "category": "Life and death",
+  "tags": [
+    "death",
+    "mindfulness",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:15:08.335Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0709,
+    "output_tokens": 1795
+  },
+  "passages": [
+    {
+      "from": "thag2.38:1.1",
+      "to": "thag2.38:1.4",
+      "en": "> If you've given up the pleasures of the five senses,  \n> so lovely, so delightful to the mind,  \n> and left home out of faith,  \n> then put an end to suffering.",
+      "pali": "“Pañca kāmaguṇe hitvā, Piyarūpe manorame; Saddhāya gharā nikkhamma, Dukkhassantakaro bhave.",
+      "sujato": "One who’s given up the five sensual stimuli, so pleasing and delightful, and who’s left the home life out of faith— let them make an end to suffering!"
+    },
+    {
+      "from": "thag2.38:2.1",
+      "to": "thag2.38:2.4",
+      "en": "> I don't delight in death.  \n> I don't delight in life.  \n> I'm waiting for my time,  \n> fully aware and mindful.",
+      "pali": "Nābhinandāmi maraṇaṁ, nābhinandāmi jīvitaṁ; Kālañca paṭikaṅkhāmi, sampajāno patissato”ti.",
+      "sujato": "I don’t long for death; I don’t long for life; I await my time, aware and mindful."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.38:2.5",
+      "pali": "… Nisabho thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.38:2.1",
+        "problem": "The first two lines repeat Sujato's wording exactly (\"I don't long for death / I don't long for life\"), though the verb means to delight in or welcome, and the last line reverses the Pāli order of \"aware\" and \"mindful\".",
+        "pali": "Nābhinandāmi maraṇaṁ, nābhinandāmi jīvitaṁ; ... sampajāno patissato",
+        "before": "> I don't long for death.  \n> I don't long for life.  \n> I wait for my time,  \n> mindful and fully aware."
+      }
+    ],
+    "open_questions": [
+      "1.4: \"bhave\" is read as an optative verb (\"should be, let them be\") with \"dukkhassantakaro\", so the line urges the person to become one who ends suffering. It could also be taken as a statement of what such a person would become. The exhortation is the better-supported reading, and Sujato reads it the same way.",
+      "1.1-1.4: The Pāli is a general third-person statement. It is put as \"you\" here because it works as a general rule.",
+      "The Pāli verses do not name their speaker. The subtitle takes Nisabha from the title line (Nisabhattheragāthā).",
+      "In 2.1 and 2.2, should nābhinandāmi be \"I don't delight in\" (the basic sense of abhinandati, used in the correction) or \"I don't long for\" (Sujato's reading, and the draft's)? The same lines occur in other Theragāthā poems, so the choice should be consistent across them.",
+      "In 1.4, bhave is a third-person optative (\"one should be a maker of the end of suffering\"). The draft turns it into a direct \"you\" command, which the house style allows for general rules. Is that acceptable here, or should it stay in the third person?"
+    ]
+  }
+}

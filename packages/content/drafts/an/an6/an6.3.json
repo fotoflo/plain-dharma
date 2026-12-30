@@ -1,0 +1,80 @@
+{
+  "uid": "an6.3",
+  "status": "AI draft, not reviewed",
+  "title": "Six Qualities of a Monk Worth Giving To",
+  "subtitle": "The Buddha lists five strengths and the freedom that makes a monk worthy of gifts and respect. Told in plain modern English.",
+  "pali_name": "Indriyasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "freedom",
+    "faith",
+    "wisdom",
+    "mindfulness",
+    "generosity"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:41:54.452Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0909,
+    "output_tokens": 2513
+  },
+  "passages": [
+    {
+      "from": "an6.3:1.1",
+      "to": "an6.3:1.2",
+      "en": "The Buddha said to the monks:\n\n\"A monk with six qualities deserves offerings, deserves to be welcomed as a guest, deserves gifts, and deserves to be greeted with palms pressed together. He is the best field in the world for planting good deeds. Which six?",
+      "pali": "“Chahi, bhikkhave, dhammehi samannāgato bhikkhu āhuneyyo hoti …pe… anuttaraṁ puññakkhettaṁ lokassa. Katamehi chahi?",
+      "sujato": "“Mendicants, a mendicant with six qualities is worthy of offerings dedicated to the gods, worthy of hospitality, worthy of a religious donation, worthy of veneration with cupped palms, and is the supreme field of merit for the world. What six?"
+    },
+    {
+      "from": "an6.3:1.3",
+      "to": "an6.3:1.3",
+      "en": "1. He has the capacity for **faith**.\n2. He has the capacity for **energy**.\n3. He has the capacity for **mindfulness**.\n4. He has the capacity for **deep focus**.\n5. He has the capacity for **wisdom**.\n6. He has **freedom**: freedom of heart and freedom by wisdom. The poisons in his mind have ended, and he is free of them. He has come to know this freedom for himself, in this very life, and he lives in it.\n\n*(The first five are often called the Five Faculties.)*",
+      "pali": "Saddhindriyena, vīriyindriyena, satindriyena, samādhindriyena, paññindriyena, āsavānaṁ khayā anāsavaṁ cetovimuttiṁ paññāvimuttiṁ diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharati.",
+      "sujato": "The faculties of faith, energy, mindfulness, immersion, and wisdom. And they realize the undefiled freedom of heart and freedom by wisdom, and live having realized it with their own insight in this very life due to the ending of defilements."
+    },
+    {
+      "from": "an6.3:1.4",
+      "to": "an6.3:1.4",
+      "en": "\"A monk with these six qualities deserves offerings, deserves to be welcomed as a guest, deserves gifts, and deserves to be greeted with palms pressed together. He is the best field in the world for planting good deeds.\"",
+      "pali": "Imehi kho, bhikkhave, chahi dhammehi samannāgato bhikkhu āhuneyyo hoti pāhuneyyo dakkhiṇeyyo añjalikaraṇīyo anuttaraṁ puññakkhettaṁ lokassā”ti.",
+      "sujato": "A mendicant with these six qualities is worthy of offerings dedicated to the gods, worthy of hospitality, worthy of a religious donation, worthy of veneration with cupped palms, and is the supreme field of merit for the world.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.3:1.5",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an6.3:1.3",
+        "problem": "\"Strength\" translates bala, not indriya, and so hides the difference from the parallel talk on the strengths (AN 6.4); the draft also folds the two named freedoms, of heart and by wisdom, into one, and \"deep corruptions of the mind\" is stiff.",
+        "pali": "Saddhindriyena, vīriyindriyena, satindriyena, samādhindriyena, paññindriyena, āsavānaṁ khayā anāsavaṁ cetovimuttiṁ paññāvimuttiṁ",
+        "before": "1. He has the strength of **faith**.\n2. He has the strength of **energy**.\n3. He has the strength of **mindfulness**.\n4. He has the strength of **deep focus**.\n5. He has the strength of **wisdom**.\n6. He has **freedom**. The deep corruptions of the mind have ended, and his heart is free of them, freed by wisdom. He has known this for himself and experienced it in this very life, and he lives in it.\n\n*(The first five are often called the Five Faculties.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli has no opening narration here. 'The Buddha said to the monks' is supplied from the address 'bhikkhave', following the house style of the published talks.",
+      "'Indriya' (faculty) is given as 'strength'. The next talk in the collection covers the 'bala' (powers), which would more naturally be 'strengths', so the two need distinct wording if both are published. 'Ability' is an alternative here.",
+      "'Cetovimuttiṁ paññāvimuttiṁ' can be read as two freedoms (of heart, and by wisdom) or as two sides of one freedom. 'His heart is free of them, freed by wisdom' treats them as one; the count of six supports a single item, but the pair could be kept more explicit.",
+      "'Āsava' has no house word. 'Deep corruptions of the mind' is used here.",
+      "'Āhuneyyo' is translated simply as deserving 'offerings'. Sujato takes it as offerings dedicated to the gods, from the word's background in Vedic sacrifice, but the Pāli does not mention gods.",
+      "'Puññakkhetta' (field of merit) is unpacked as a 'field for planting good deeds'. The Pāli has only the field image; planting is implied.",
+      "The subtitle says \"five strengths\", but the Pāli here is indriya (faculties), not bala (strengths), which is the subject of AN 6.4. If the correction is accepted, the subtitle should change too, for example to \"five capacities\".",
+      "Is \"capacity for\" the best plain word for indriya across the site? It needs to stay distinct from the word used for bala.",
+      "Is \"poisons in his mind\" acceptable as the house wording for āsava (literally an outflow or influx)?"
+    ]
+  }
+}

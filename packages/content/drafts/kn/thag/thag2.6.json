@@ -1,0 +1,54 @@
+{
+  "uid": "thag2.6",
+  "status": "AI draft, not reviewed",
+  "title": "Meḷajina: No Doubt",
+  "subtitle": "A monk named Meḷajina remembers hearing the Buddha teach, and says he has no doubts. Told in plain modern English.",
+  "pali_name": "Meḷajinattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "faith",
+    "doubt",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:13:39.108Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0697,
+    "output_tokens": 1734
+  },
+  "passages": [
+    {
+      "from": "thag2.6:1.1",
+      "to": "thag2.6:2.4",
+      "en": "> \"Ever since I heard the teacher  \n> giving his teaching,  \n> I haven't known any doubt  \n> about him, the all-knowing, the undefeated,\n>\n> the caravan leader, the great hero,  \n> the very best of charioteers.  \n> About the path, or how to practice it,  \n> I have no doubt.\"",
+      "pali": "“Yadāhaṁ dhammamassosiṁ, bhāsamānassa satthuno; Na kaṅkhamabhijānāmi, sabbaññūaparājite. Satthavāhe mahāvīre, sārathīnaṁ varuttame; Magge paṭipadāyaṁ vā, kaṅkhā mayhaṁ na vijjatī”ti.",
+      "sujato": "When I heard the Teacher speaking Dhamma, I wasn’t aware of any doubt in the all-knowing, unconquered one, the caravan leader, the great hero, the most excellent of charioteers. I have no doubt in the path or practice."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.6:2.5",
+      "pali": "… Meḷajino thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.1: \"yadā\" can mean \"when\" (Sujato) or, with the present-tense \"abhijānāmi\" in 1.3, \"ever since\". The draft uses \"ever since\", because the doubt is described as absent up to now.",
+      "1.1-1.2: \"dhammaṁ ... bhāsamānassa satthuno\" could be hearing the teaching from the teacher as he spoke, or hearing him speak the teaching. The meaning is nearly the same, and the draft merges them.",
+      "2.2: \"sārathīnaṁ varuttame\" is literally \"best of charioteers\". It probably alludes to the Buddha as a trainer of people, but the draft keeps the image without explaining it.",
+      "2.3: \"magge paṭipadāyaṁ vā\" names two things, the path \"or\" the practice. The draft reads the second as the practice of that path, which is a slight interpretation.",
+      "1.1 and 1.3: \"yadā\" literally means \"when\", but the draft has \"Ever since\". The present tense \"abhijānāmi\" (\"I don't recall any doubt\") and \"na vijjati\" in 2.4 support a doubt-free state that continues to now, so the draft is defensible. Should it be the more literal \"When I heard the teacher\"?",
+      "2.3: \"magge paṭipadāyaṁ vā\" can be read as the path and the practice that leads to it, or as two near-synonyms for the way. The draft's \"the path, or how to practice it\" takes the first reading. Is that the best choice?"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "uid": "thag1.85",
+  "status": "AI draft, not reviewed",
+  "title": "Sunāga's Verse",
+  "subtitle": "A senior monk's four lines on the happiness that comes from knowing your mind and being alone. Told in plain modern English.",
+  "pali_name": "Sunāgattheragāthā",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "solitude",
+    "happiness",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:11:59.784Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0638,
+    "output_tokens": 1600
+  },
+  "passages": [
+    {
+      "from": "thag1.85:1.1",
+      "to": "thag1.85:1.4",
+      "en": "> \"Someone skilled at reading the signs of the mind,  \n> who has learned the taste of being alone,  \n> who meditates, wise and mindful,  \n> can find a happiness that doesn't come from worldly pleasures.\"",
+      "pali": "“Cittanimittassa kovido, Pavivekarasaṁ vijāniya; Jhāyaṁ nipako patissato, Adhigaccheyya sukhaṁ nirāmisan”ti.",
+      "sujato": "Skilled in the patterns of the mind, understanding the nectar of seclusion, practicing absorption, alert, mindful: such a person would realize pleasure not of the flesh."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.85:1.5",
+      "pali": "… Sunāgo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.85:1.1",
+        "problem": "\"Pleasures of the body\" is too narrow for nirāmisa, which means free of worldly bait, the pleasures of all the senses; and \"the mind and its signs\" splits one thing, skill in the mind's signs, into two.",
+        "pali": "Cittanimittassa kovido; sukhaṁ nirāmisaṁ",
+        "before": "> \"Someone who knows the mind and its signs well,  \n> who has learned the taste of being alone,  \n> who meditates, wise and mindful,  \n> can find a happiness that doesn't come from pleasures of the body.\""
+      }
+    ],
+    "open_questions": [
+      "Cittanimittassa (1.1): nimitta can mean a sign, a feature, or the object the mind settles on in meditation. The phrase could mean the mind's own signs and patterns, or knowing which sign to attend to and when, in training the mind. I chose \"the mind and its signs\" to stay close to the Pāli.",
+      "Nipako (1.3): I took this as \"wise\" or \"prudent\", its usual sense. Sujato has \"alert\".",
+      "Nirāmisaṁ (1.4): literally \"without bait\" or \"not of the flesh\", meaning happiness that doesn't depend on the pleasures of the senses. \"Pleasures of the body\" is a plain rendering; \"pleasures of the senses\" is a possible alternative.",
+      "Adhigaccheyya (1.4) is optative: \"can find\", \"would find\" or \"should find\" are all possible. I chose \"can find\".",
+      "Cittanimitta (1.1) can mean the signs that show what state the mind is in, and so when to rouse it or calm it, or the sign the mind takes up as its object in meditation. The corrected line follows the first reading. Should it stand?",
+      "Pavivekarasa (1.2): paviveka can mean being physically alone, or also the mind's withdrawal from distractions and harmful states. Is \"being alone\" wide enough?"
+    ]
+  }
+}

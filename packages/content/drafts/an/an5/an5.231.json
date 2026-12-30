@@ -1,0 +1,64 @@
+{
+  "uid": "an5.231",
+  "status": "AI draft, not reviewed",
+  "title": "A Resident Monk to Look Up To",
+  "subtitle": "Five things that make a monk who lives at a monastery worth looking up to, and five that don't. Told in plain modern English.",
+  "pali_name": "Āvāsikasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "solitude",
+    "speech",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:39:48.009Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0967,
+    "output_tokens": 2426
+  },
+  "passages": [
+    {
+      "from": "an5.231:1.1",
+      "to": "an5.231:1.8",
+      "en": "The Buddha said to the monks:\n\n\"When a monk who lives at a monastery has these five qualities, he isn't someone to look up to. Which five?\n\n1. \"He doesn't have good manners, and he doesn't do his duties well.\n2. \"He hasn't learned much of the teaching, and he doesn't remember what he's learned.\n3. \"He doesn't work at wearing away his faults, and he doesn't enjoy time alone in meditation.\n4. \"He isn't a good speaker, and he doesn't say things well.\n5. \"He's unwise, dull, and stupid.\n\n\"A resident monk with these five qualities isn't someone to look up to.",
+      "pali": "“Pañcahi, bhikkhave, dhammehi samannāgato āvāsiko bhikkhu abhāvanīyo hoti. Katamehi pañcahi? Na ākappasampanno hoti na vattasampanno; na bahussuto hoti na sutadharo; na paṭisallekhitā hoti na paṭisallānārāmo; na kalyāṇavāco hoti na kalyāṇavākkaraṇo; duppañño hoti jaḷo eḷamūgo. Imehi kho, bhikkhave, pañcahi dhammehi samannāgato āvāsiko bhikkhu abhāvanīyo hoti.",
+      "sujato": "“Mendicants, a resident mendicant with five qualities is not admirable. What five? They’re not accomplished in being well-mannered and doing their duties. They’re not very learned and don’t remember what they’ve learned. They’re not self-effacing and don’t enjoy self-effacement. They’re not a good speaker and do not enunciate well. They’re witless, dull, and idiotic. A resident mendicant with these five qualities is not admirable."
+    },
+    {
+      "from": "an5.231:2.1",
+      "to": "an5.231:2.8",
+      "en": "\"But when a resident monk has these five qualities, he is someone to look up to. Which five?\n\n1. \"He has good manners, and he does his duties well.\n2. \"He's learned a lot of the teaching, and he remembers what he's learned.\n3. \"He works at wearing away his faults, and he enjoys time alone in meditation.\n4. \"He's a good speaker, and he says things well.\n5. \"He's wise, and he isn't dull or stupid.\n\n\"A resident monk with these five qualities is someone to look up to.\"",
+      "pali": "Pañcahi, bhikkhave, dhammehi samannāgato āvāsiko bhikkhu bhāvanīyo hoti. Katamehi pañcahi? Ākappasampanno hoti vattasampanno; bahussuto hoti sutadharo; paṭisallekhitā hoti paṭisallānārāmo; kalyāṇavāco hoti kalyāṇavākkaraṇo; paññavā hoti ajaḷo aneḷamūgo. Imehi kho, bhikkhave, pañcahi dhammehi samannāgato āvāsiko bhikkhu bhāvanīyo hotī”ti.",
+      "sujato": "A resident mendicant with these five qualities is admirable. What five? They’re accomplished in being well-mannered and doing their duties. They’re very learned and remember what they’ve learned. They’re self-effacing and enjoy self-effacement. They’re a good speaker who enunciates well. They’re wise, bright, and clever. A resident mendicant with these five qualities is admirable.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.231:2.9",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.5 and 2.5: The Pāli given here reads paṭisallānārāmo, 'enjoying seclusion' or 'enjoying retreat'. Sujato has 'enjoy self-effacement', which seems to follow a reading built on sallekha, like the first word of the pair. I followed the Pāli as printed: 'enjoys time alone in meditation'.",
+      "1.5 and 2.5: paṭisallekhitā is a rare word. I took it from sallekha, scraping or wearing away, and supplied 'his faults' as what is worn away. It could also mean living austerely or being self-effacing.",
+      "1.1 and 2.1: bhāvanīya can mean 'to be esteemed' or 'to be developed'. I took it as 'esteemed', as Sujato does, and wrote 'someone to look up to'.",
+      "1.6 and 2.6: kalyāṇavāco and kalyāṇavākkaraṇo are close in meaning. The first is about good speech, and the second is about good delivery or pronunciation. 'Says things well' is meant to cover the second.",
+      "1.1: The Pāli has no opening line naming the speaker. I added 'The Buddha said to the monks:' to match the published talks, based on the address 'bhikkhave'.",
+      "1.5 and 2.5: paṭisallekhitā is a rare word. The draft takes it from sallekha, 'wearing away' (faults), while Sujato has 'self-effacing'. Is 'works at wearing away his faults' the best reading?",
+      "1.5 and 2.5: paṭisallānārāmo is read as enjoying seclusion ('time alone in meditation'), from paṭisallāna. Sujato's 'enjoy self-effacement' seems to follow a different reading, such as paṭisallekhanārāmo. Which reading should be followed?",
+      "1.6 and 2.6: kalyāṇavākkaraṇo may refer specifically to clear delivery or pronunciation, as distinct from kalyāṇavāco, good speech. Is 'says things well' specific enough?"
+    ]
+  }
+}

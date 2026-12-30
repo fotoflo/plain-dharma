@@ -1,0 +1,77 @@
+{
+  "uid": "an6.97",
+  "status": "AI draft, not reviewed",
+  "title": "Six Good Things About Entering the Stream",
+  "subtitle": "The Buddha lists six benefits of reaching the first stage of awakening. Told in plain modern English.",
+  "pali_name": "Ānisaṁsasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "wisdom",
+    "cause and effect",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:49:35.069Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0866,
+    "output_tokens": 2531
+  },
+  "passages": [
+    {
+      "from": "an6.97:1.1",
+      "to": "an6.97:1.2",
+      "en": "\"Monks, there are six benefits that come from entering the stream and knowing its fruit for yourself. Which six?\n\n*(\"Entering the stream\" is the first of four stages of awakening.)*",
+      "pali": "“Chayime, bhikkhave, ānisaṁsā sotāpattiphalasacchikiriyāya. Katame cha?",
+      "sujato": "“Mendicants, these are the six benefits of realizing the fruit of stream-entry. What six?"
+    },
+    {
+      "from": "an6.97:1.3",
+      "to": "an6.97:1.3",
+      "en": "1. \"Your place in the true teaching is certain.\n2. \"You can't fall back.\n3. \"Your suffering has a limit set on it.\n4. \"You have a knowledge that not everyone shares.\n5. \"You've clearly seen causes.\n6. \"And you've clearly seen the things that arise from causes.",
+      "pali": "Saddhammaniyato hoti, aparihānadhammo hoti, pariyantakatassa dukkhaṁ hoti, asādhāraṇena ñāṇena samannāgato hoti, hetu cassa sudiṭṭho, hetusamuppannā ca dhammā.",
+      "sujato": "You’re bound for the true teaching. You’re not liable to decline. You suffer only for a limited period. You have distinct knowledge. You’ve clearly seen causes and the phenomena that arise from causes."
+    },
+    {
+      "from": "an6.97:1.4",
+      "to": "an6.97:1.4",
+      "en": "\"Those are the six benefits that come from entering the stream and knowing its fruit for yourself.\"",
+      "pali": "Ime kho, bhikkhave, cha ānisaṁsā sotāpattiphalasacchikiriyāyā”ti.",
+      "sujato": "These are the six benefits of realizing the fruit of stream-entry.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.97:1.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an6.97:1.3",
+        "problem": "\"Set on course\" loses the certainty of niyata (fixed, assured), and \"most people\" adds a headcount where the Pāli only says the knowledge is not common to all.",
+        "pali": "Saddhammaniyato hoti ... asādhāraṇena ñāṇena samannāgato hoti",
+        "before": "1. \"You're set on course in the true teaching.\n2. \"You can't fall back.\n3. \"Your suffering has a limit set on it.\n4. \"You have a knowledge that most people don't share.\n5. \"You've clearly seen causes.\n6. \"And you've clearly seen the things that arise from causes."
+      }
+    ],
+    "open_questions": [
+      "pariyantakatassa dukkhaṁ hoti: read as 'for one who has set a limit, there is suffering (only within that limit)', so suffering is bounded. Some editions read 'dukkhaṁ na hoti' ('there is no suffering'), which would change the point. The text given here, without 'na', is followed.",
+      "asādhāraṇena ñāṇena: literally 'knowledge not held in common'. The text doesn't say with whom it isn't shared. 'Most people' takes this as ordinary people who haven't entered the stream.",
+      "The count of six depends on treating 'hetu cassa sudiṭṭho' (causes clearly seen) and 'hetusamuppannā ca dhammā' (things arisen from causes) as two separate items, since the Pāli runs them together in one phrase.",
+      "saddhammaniyato: could mean 'certain to reach the true teaching' or 'fixed, settled in the true teaching'. 'Set on course in the true teaching' tries to keep both.",
+      "Item 3: some editions may read \"pariyantakatassa dukkhaṁ na hoti\" (with \"na\") instead of \"pariyantakatassa dukkhaṁ hoti\". The draft follows the text given here, that suffering is limited. Please check the variant.",
+      "Item 1: \"saddhammaniyato\" can be taken as fixed in the true teaching or as bound for it (Sujato). The correction uses the first sense. Please confirm.",
+      "Item 4: \"asādhāraṇa\" does not say who lacks this knowledge. It is usually understood as not shared with ordinary, unawakened people. Should a note say so?"
+    ]
+  }
+}

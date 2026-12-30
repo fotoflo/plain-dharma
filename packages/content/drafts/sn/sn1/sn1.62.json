@@ -1,0 +1,65 @@
+{
+  "uid": "sn1.62",
+  "status": "AI draft, not reviewed",
+  "title": "What Leads the World",
+  "subtitle": "A short riddle in verse about the one thing that everything follows, and its answer. Told in plain modern English.",
+  "pali_name": "Cittasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "cause and effect"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:48:54.427Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0659,
+    "output_tokens": 1592
+  },
+  "passages": [
+    {
+      "from": "sn1.62:1.1",
+      "to": "sn1.62:1.4",
+      "en": "> \"What is the world led by?  \n> What pulls it this way and that?  \n> What is the one thing  \n> that has power over everything?\"",
+      "pali": "“Kenassu nīyati loko, kenassu parikassati; Kissassu ekadhammassa, sabbeva vasamanvagū”ti.",
+      "sujato": "“What leads the world on? What drags it around? What is the one thing that has everything under its sway?”"
+    },
+    {
+      "from": "sn1.62:2.1",
+      "to": "sn1.62:2.4",
+      "en": "> \"The world is led by the mind.  \n> The mind pulls it this way and that.  \n> The mind is the one thing  \n> that has power over everything.\"",
+      "pali": "“Cittena nīyati loko, cittena parikassati; Cittassa ekadhammassa, sabbeva vasamanvagū”ti.",
+      "sujato": "“The mind leads the world on. The mind drags it around. Mind is the one thing that has everything under its sway.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.62:1.1",
+        "problem": "\"Whose power everything follows\" is a stiff word-for-word rendering that is hard to follow on first reading; the Pāli idiom means that all have come under its power.",
+        "pali": "sabbeva vasamanvagū",
+        "before": "> \"What is the world led by?  \n> What pulls it this way and that?  \n> What is the one thing  \n> whose power everything follows?\""
+      },
+      {
+        "from": "sn1.62:2.1",
+        "problem": "The same stiff phrase, \"whose power everything follows\", is repeated in the answer and should match the reworded question.",
+        "pali": "sabbeva vasamanvagū",
+        "before": "> \"The world is led by the mind.  \n> The mind pulls it this way and that.  \n> The mind is the one thing  \n> whose power everything follows.\""
+      }
+    ],
+    "open_questions": [
+      "The segments given don't name the speakers. In this part of the Saṁyutta Nikāya (the Devatāsaṁyutta), a god usually asks and the Buddha answers. I left the speakers unnamed because the Pāli here doesn't state them. Should the page add a note saying who is speaking?",
+      "\"Parikassati\" can mean dragged around or dragged away. I read \"pari-\" as \"around\" and wrote \"pulls it this way and that\".",
+      "\"Sabbeva\" can be read as \"everything\" or as \"all\" in the sense of all beings. I chose \"everything\", which keeps the wider sense.",
+      "In 1.4 and 2.4, \"sabbeva\" (sabbe eva) can be read as \"all beings, everyone\" or more loosely as \"everything\". The draft's \"everything\" is kept here; should it be \"everyone\"?"
+    ]
+  }
+}

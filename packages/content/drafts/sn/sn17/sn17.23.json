@@ -1,0 +1,86 @@
+{
+  "uid": "sn17.23",
+  "status": "AI draft, not reviewed",
+  "title": "A Mother's Wish for Her Only Son",
+  "subtitle": "What a faithful mother should ask of her only son, and why fame is a danger to a monk still in training. Told in plain modern English.",
+  "pali_name": "Ekaputtakasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "family",
+    "greed"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:43:25.495Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.112,
+    "output_tokens": 3106
+  },
+  "passages": [
+    {
+      "from": "sn17.23:1.1",
+      "to": "sn17.23:1.2",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, gain, honor, and fame are brutal. They're bitter and harsh, and they get in the way of reaching the highest safety, freedom from everything that ties us down.",
+      "pali": "Sāvatthiyaṁ viharati. “Dāruṇo, bhikkhave, lābhasakkārasiloko …pe…",
+      "sujato": "At Sāvatthī. “Possessions, honor, and popularity are grim …"
+    },
+    {
+      "from": "sn17.23:1.3",
+      "to": "sn17.23:1.5",
+      "en": "\"Suppose a laywoman with faith has an only son, and she loves him dearly. If she wanted to ask the right thing of him, she'd say, 'Dear, be like Citta the householder and Hatthaka of Āḷavī.'\n\n\"Those two are the standard, the measure, for my followers who are laymen: Citta the householder and Hatthaka of Āḷavī.",
+      "pali": "saddhā, bhikkhave, upāsikā ekaputtakaṁ piyaṁ manāpaṁ evaṁ sammā āyācamānā āyāceyya: ‘tādiso, tāta, bhavāhi yādiso citto ca gahapati hatthako ca āḷavako’ti. Esā, bhikkhave, tulā etaṁ pamāṇaṁ mama sāvakānaṁ upāsakānaṁ, yadidaṁ citto ca gahapati hatthako ca āḷavako.",
+      "sujato": "A faithful laywoman with a dear and beloved only son would rightly appeal to him, ‘My darling, please be like the householder Citta and Hatthaka of Āḷavī.’ These are a standard and a measure for my male lay disciples, that is, the householder Citta and Hatthaka of Āḷavī."
+    },
+    {
+      "from": "sn17.23:1.6",
+      "to": "sn17.23:1.8",
+      "en": "\"She'd say, 'But if you leave home to become a monk, dear, be like Sāriputta and Moggallāna.'\n\n\"Those two are the standard, the measure, for my followers who are monks: Sāriputta and Moggallāna.",
+      "pali": "Sace kho tvaṁ, tāta, agārasmā anagāriyaṁ pabbajasi; tādiso, tāta, bhavāhi yādisā sāriputtamoggallānāti. Esā, bhikkhave, tulā etaṁ pamāṇaṁ mama sāvakānaṁ bhikkhūnaṁ, yadidaṁ sāriputtamoggalānā.",
+      "sujato": "‘But my darling, if you go forth from the lay life to homelessness, please be like Sāriputta and Moggallāna.’ These are a standard and a measure for my monk disciples, that is, Sāriputta and Moggallāna."
+    },
+    {
+      "from": "sn17.23:1.9",
+      "to": "sn17.23:1.11",
+      "en": "\"And she'd say, 'Dear, while you're still in training and haven't reached what your heart is set on, may gain, honor, and fame not come to you.'\n\n\"If they do come to a monk who's still in training and hasn't reached what his heart is set on, they get in his way.\n\n\"That's how brutal gain, honor, and fame are. So train yourselves like this: 'When gain, honor, and fame come to us, we'll let them go. We won't let them take over our minds.'\"",
+      "pali": "Mā ca kho tvaṁ, tāta, sekhaṁ appattamānasaṁ lābhasakkārasiloko anupāpuṇātūti. Tañce, bhikkhave, bhikkhuṁ sekhaṁ appattamānasaṁ lābhasakkārasiloko anupāpuṇāti, so tassa hoti antarāyāya. Evaṁ dāruṇo kho, bhikkhave, lābhasakkārasiloko …pe…",
+      "sujato": "‘And my darling, may you not come into possessions, honor, and popularity while you’re still a trainee and haven’t achieved your heart’s desire.’ If a trainee who hasn’t achieved their heart’s desire comes into possessions, honor, and popularity it’s an obstacle for them. So grim are possessions, honor, and popularity. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn17.23:1.12",
+      "pali": "evañhi vo, bhikkhave, sikkhitabban”ti."
+    },
+    {
+      "id": "sn17.23:1.13",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn17.23:1.1",
+        "problem": "The key term lābhasakkārasiloko is worded as \"getting things, being honored, and being famous\" here but as \"gain, honor, and fame\" in the last passage, so the reader can miss that the talk opens and closes on the same three things.",
+        "pali": "Dāruṇo, bhikkhave, lābhasakkārasiloko (1.2); Evaṁ dāruṇo kho, bhikkhave, lābhasakkārasiloko (1.11)",
+        "before": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, getting things, being honored, and being famous are brutal. They're bitter and harsh, and they get in the way of reaching the highest safety, freedom from everything that ties us down."
+      }
+    ],
+    "open_questions": [
+      "1.2 and 1.11 are abbreviated (…pe…) in the Pāli. I filled them in from the stock opening and closing used in the other talks of this chapter (SN 17): 'bitter, harsh, an obstacle to reaching the supreme safety from bondage', and the closing instruction to give up gain, honor, and fame when they arise. Please check the wording against SN 17.1.",
+      "1.2: yogakkhema is rendered 'safety, freedom from everything that ties us down', following the usual reading 'safety from the yokes'. Some scholars prefer a more general sense of security or well-being.",
+      "1.9–1.10: appattamānasa is read as 'hasn't reached what his heart is set on', meaning the final goal of full awakening. The Pāli is literally 'with mind's aim not attained'.",
+      "1.5 and 1.8: the lines about the standard and measure are taken as the Buddha's own comments ('my followers'), interrupting the mother's words, as in Sujato.",
+      "The Pāli abbreviates at 1.2 and 1.11 (…pe…). The draft fills these in from the stock passage in the first talk of this collection (SN 17.1): \"bitter, harsh, an obstacle to reaching the highest safety\" and the closing \"train yourselves like this.\" Please confirm that full expansion is wanted here.",
+      "The lines beginning \"Esā, bhikkhave, tulā\" (1.5 and 1.8) are addressed to the monks, so the draft takes them as the Buddha's own comments between the mother's words. Please confirm that the speech breaks are placed correctly.",
+      "\"Appattamānasa\" (1.9 and 1.10) is translated as not having reached \"what your heart is set on.\" It is a set phrase for a trainee who has not yet become fully awakened. Should an italic note say so?"
+    ]
+  }
+}

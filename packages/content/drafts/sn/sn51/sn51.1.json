@@ -1,0 +1,77 @@
+{
+  "uid": "sn51.1",
+  "status": "AI draft, not reviewed",
+  "title": "From This Shore to the Far Shore",
+  "subtitle": "Four bases of psychic power that take you across to the far shore. Told in plain modern English.",
+  "pali_name": "Apārasutta",
+  "category": "Meditation",
+  "tags": [
+    "focus",
+    "effort",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:06:00.711Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0864,
+    "output_tokens": 2279
+  },
+  "passages": [
+    {
+      "from": "sn51.1:1.1",
+      "to": "sn51.1:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are four bases of psychic power. When you develop them and practice them often, they take you from this shore to the far shore. Which four?",
+      "pali": "“Cattārome, bhikkhave, iddhipādā bhāvitā bahulīkatā apārā pāraṁ gamanāya saṁvattanti. Katame cattāro?",
+      "sujato": "“Mendicants, when these four bases of psychic power are developed and cultivated they lead to going from the near shore to the far shore. What four?"
+    },
+    {
+      "from": "sn51.1:1.3",
+      "to": "sn51.1:1.6",
+      "en": "1. \"A monk develops the basis of psychic power that combines strong effort with the deep focus that comes from **eagerness**.\n2. \"He develops the basis of psychic power that combines strong effort with the deep focus that comes from **energy**.\n3. \"He develops the basis of psychic power that combines strong effort with the deep focus that comes from **mind**.\n4. \"He develops the basis of psychic power that combines strong effort with the deep focus that comes from **investigation**.",
+      "pali": "Idha, bhikkhave, bhikkhu chandasamādhippadhānasaṅkhārasamannāgataṁ iddhipādaṁ bhāveti, vīriyasamādhippadhānasaṅkhārasamannāgataṁ iddhipādaṁ bhāveti, cittasamādhippadhānasaṅkhārasamannāgataṁ iddhipādaṁ bhāveti, vīmaṁsāsamādhippadhānasaṅkhārasamannāgataṁ iddhipādaṁ bhāveti.",
+      "sujato": "It’s when a mendicant develops the basis of psychic power that has immersion due to enthusiasm, and active effort. They develop the basis of psychic power that has immersion due to energy, and active effort. They develop the basis of psychic power that has immersion due to mental development, and active effort. They develop the basis of psychic power that has immersion due to inquiry, and active effort."
+    },
+    {
+      "from": "sn51.1:1.7",
+      "to": "sn51.1:1.7",
+      "en": "\"When you develop these four bases of psychic power and practice them often, they take you from this shore to the far shore.\"",
+      "pali": "Ime kho, bhikkhave, cattāro iddhipādā bhāvitā bahulīkatā apārā pāraṁ gamanāya saṁvattantī”ti.",
+      "sujato": "When these four bases of psychic power are developed and cultivated they lead to going from the near shore to the far shore.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn51.1:1.8",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn51.1:1.3",
+        "problem": "\"Desire to practice\" adds an object the Pāli does not state, \"active effort\" is Sujato's phrase, and the stacked \"that has deep focus that comes from\" is stiff and hard to follow.",
+        "pali": "chandasamādhippadhānasaṅkhārasamannāgataṁ iddhipādaṁ bhāveti",
+        "before": "1. \"A monk develops the basis of psychic power that has deep focus that comes from **desire** to practice, together with active effort.\n2. \"He develops the basis of psychic power that has deep focus that comes from **energy**, together with active effort.\n3. \"He develops the basis of psychic power that has deep focus that comes from **mind**, together with active effort.\n4. \"He develops the basis of psychic power that has deep focus that comes from **investigation**, together with active effort."
+      }
+    ],
+    "open_questions": [
+      "The Pāli does not name the speaker. \"The Buddha said to the monks\" is supplied from the address \"bhikkhave\" and the convention of the collection.",
+      "chanda (1.3) is rendered \"desire to practice\". The Pāli has only \"chanda\" (desire, enthusiasm); \"to practice\" is added so it isn't confused with craving. Is that acceptable, or would \"enthusiasm\" be better?",
+      "citta (1.5) is rendered simply \"mind\". Sujato takes it as \"mental development\"; others read it as intent or dedication of mind. The Pāli here does not explain it.",
+      "padhānasaṅkhāra (1.3-1.6) is read as \"active effort\", in line with SN 51.13, where it is explained as the four right efforts. Others translate it as \"volitional formations of striving\".",
+      "\"The far shore\" is left unexplained because this text does not explain it. It is a common image for nirvana; an italic note could say so.",
+      "1.3: chanda is a good kind of wanting here. Is \"eagerness\" the best plain word, or would \"desire\" be better, even though the site mostly uses wanting and desire for something to let go of?",
+      "1.5: citta is left as the bare word \"mind\", because the Pāli does not say what about the mind produces the focus. Sujato takes it as \"mental development\"; others read it as intentness or strength of mind. Should the translation choose one?",
+      "1.3-1.6: padhānasaṅkhāra literally means something like \"formations of striving\". Is \"strong effort\" enough, or should saṅkhāra be brought out?"
+    ]
+  }
+}

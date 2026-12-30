@@ -1,0 +1,73 @@
+{
+  "uid": "sn23.7",
+  "status": "AI draft, not reviewed",
+  "title": "Entering the Stream",
+  "subtitle": "The Buddha tells a monk named Rādha what someone understands when they're sure to wake up. Told in plain modern English.",
+  "pali_name": "Sotāpannasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "freedom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:20:40.818Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0773,
+    "output_tokens": 1873
+  },
+  "passages": [
+    {
+      "from": "sn23.7:1.1",
+      "to": "sn23.7:1.2",
+      "en": "This happened at Sāvatthī. A monk named Rādha was sitting respectfully to one side, and the Buddha said to him:",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinnaṁ kho āyasmantaṁ rādhaṁ bhagavā etadavoca:",
+      "sujato": "At Sāvatthī. When Venerable Rādha was seated to one side, the Buddha said to him:"
+    },
+    {
+      "from": "sn23.7:1.3",
+      "to": "sn23.7:1.5",
+      "en": "\"Rādha, there are five things people cling to. Which five?\n\n1. The body\n2. Feelings\n3. Perceptions\n4. Impulses\n5. Awareness",
+      "pali": "“pañcime, rādha, upādānakkhandhā. Katame pañca? Rūpupādānakkhandho …pe… viññāṇupādānakkhandho.",
+      "sujato": "“Rādha, there are these five grasping aggregates. What five? The grasping aggregates of form, feeling, perception, choices, and consciousness."
+    },
+    {
+      "from": "sn23.7:1.6",
+      "to": "sn23.7:1.7",
+      "en": "\"Take a noble disciple who sees these five things as they really are: how they arise, how they pass away, what's enjoyable about them, what's wrong with them, and how to be free of them.\n\n\"That noble disciple, Rādha, is called someone who has entered the stream. They can't fall into the lower worlds. They're certain to wake up, and that's where they're headed.\"\n\n*(\"Entering the stream\" is the first of four stages of awakening. The lower worlds are the bad places to be reborn, such as hell.)*",
+      "pali": "Yato kho, rādha, ariyasāvako imesaṁ pañcannaṁ upādānakkhandhānaṁ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṁ pajānāti— ayaṁ vuccati, rādha, ariyasāvako sotāpanno avinipātadhammo niyato sambodhiparāyano”ti.",
+      "sujato": "When a noble disciple truly understands these five grasping aggregates’ origin, disappearance, gratification, drawback, and escape, they’re called a noble disciple who is a stream-enterer, not liable to be reborn in the underworld, assured, destined for awakening.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn23.7:1.8",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn23.7:1.6",
+        "problem": "\"Noble disciple who truly understands these five\" repeats Sujato's wording and blurs yathābhūtaṁ, which means understanding them as they really are.",
+        "pali": "yathābhūtaṁ pajānāti",
+        "before": "\"Take a noble disciple who truly understands these five things: how they arise, how they pass away, what's enjoyable about them, what's wrong with them, and how to be free of them.\n\n\"That noble disciple, Rādha, is called someone who has entered the stream. They can't fall into the lower worlds. They're certain to wake up, and that's where they're headed.\"\n\n*(\"Entering the stream\" is the first of four stages of awakening. The lower worlds are the bad places to be reborn, such as hell.)*"
+      }
+    ],
+    "open_questions": [
+      "\"Upādānakkhandha\" is given as \"things people cling to\". The compound can also mean the aggregates that come from clinging, or that fuel it. The plain wording picks the most common reading.",
+      "\"Niyato sambodhiparāyano\" is two terms: \"assured\" (fixed in destiny) and \"destined for awakening\". The draft joins them as \"certain to wake up, and that's where they're headed\". Some readers take \"niyato\" as fixed on the right path, not as certainty of awakening itself.",
+      "\"Avinipātadhammo\" literally means not subject to falling to ruin. The draft follows the traditional reading, that it means rebirth in the lower worlds, and explains this in the closing note.",
+      "\"Ariyasāvaka\" is given as \"noble disciple\", since the house word list has no entry for it. It could also mean \"disciple of the noble ones\"."
+    ]
+  }
+}

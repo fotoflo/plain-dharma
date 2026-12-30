@@ -1,0 +1,60 @@
+{
+  "uid": "sn22.109",
+  "status": "AI draft, not reviewed",
+  "title": "Someone Who Has Entered the Stream",
+  "subtitle": "What a person has to understand to be sure of waking up. Told in plain modern English.",
+  "pali_name": "Sotāpannasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "freedom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:12:59.423Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0706,
+    "output_tokens": 1615
+  },
+  "passages": [
+    {
+      "from": "sn22.109:1.1",
+      "to": "sn22.109:1.4",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, there are five things people cling to. Which five?\n\n1. The body\n2. Feelings\n3. Perceptions\n4. Impulses\n5. Awareness",
+      "pali": "Sāvatthinidānaṁ. “Pañcime, bhikkhave, upādānakkhandhā. Katame pañca? Seyyathidaṁ—rūpupādānakkhandho …pe… viññāṇupādānakkhandho.",
+      "sujato": "At Sāvatthī. “Mendicants, there are these five grasping aggregates. What five? That is, the grasping aggregates of form, feeling, perception, choices, and consciousness."
+    },
+    {
+      "from": "sn22.109:1.5",
+      "to": "sn22.109:1.6",
+      "en": "\"A time comes when a noble disciple truly understands these five things. They know how each one arises and how it passes away. They know what's enjoyable about it, what's wrong with it, and how to get free of it.\n\n\"That noble disciple is called someone who has entered the stream. They can't fall into the lower worlds anymore. Their course is set, and they're headed for awakening.\"\n\n*(The stream is the eightfold path, which carries a person to nirvana. The lower worlds are bad places to be reborn, such as hell. \"Stream-enterer\" is the usual name for someone at this first stage of awakening.)*",
+      "pali": "Yato kho, bhikkhave, ariyasāvako imesaṁ pañcannaṁ upādānakkhandhānaṁ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṁ pajānāti. Ayaṁ vuccati, bhikkhave, ariyasāvako sotāpanno avinipātadhammo niyato sambodhiparāyano”ti.",
+      "sujato": "A noble disciple comes to truly understand these five grasping aggregates’ origin, disappearance, gratification, drawback, and escape. Such a noble disciple is called a stream-enterer, not liable to be reborn in the underworld, assured, destined for awakening.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn22.109:1.7",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "upādānakkhandhā (1.2): rendered as 'things people cling to'. The compound can also mean the aggregates that come from clinging or that fuel it. The plain wording picks the most common reading.",
+      "avinipātadhammo (1.6): the Pāli says only 'not liable to fall to ruin'. I followed the traditional reading, that this means rebirth in the lower realms, and explained it in the note.",
+      "ariyasāvako (1.5): kept as 'noble disciple', since the house word list has no plain equivalent. It could also mean 'disciple of the noble ones'.",
+      "The setting (1.1) is only 'At Sāvatthī' in the Pāli. 'The Buddha was staying' and 'he said to the monks' are filled in from the standard opening that this abbreviates.",
+      "1.5–1.6: \"noble disciple\" for ariyasāvako is accurate, but it is the standard scholarly phrase. Should the site settle on a plainer house wording, such as \"a noble student of the Buddha\"?"
+    ]
+  }
+}

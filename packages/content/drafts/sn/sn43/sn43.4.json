@@ -1,0 +1,62 @@
+{
+  "uid": "sn43.4",
+  "status": "AI draft, not reviewed",
+  "title": "Three Kinds of Deep Focus",
+  "subtitle": "The Buddha names three kinds of deep focus that lead to what nothing has made. Told in plain modern English.",
+  "pali_name": "Suññatasamādhisutta",
+  "category": "Meditation",
+  "tags": [
+    "focus",
+    "meditation",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:10:19.437Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.095,
+    "output_tokens": 3107
+  },
+  "passages": [
+    {
+      "from": "sn43.4:1.1",
+      "to": "sn43.4:1.1",
+      "en": "\"Monks, what is the path that leads to what isn't made by causes?\"\n\n*(This is often called the Unconditioned. In the first talk of this set, the Buddha says what it is: the end of wanting, hatred, and confusion.)*",
+      "pali": "“Katamo ca, bhikkhave, asaṅkhatagāmimaggo?",
+      "sujato": "“And what is the path that leads to the unconditioned?"
+    },
+    {
+      "from": "sn43.4:1.2",
+      "to": "sn43.4:1.2",
+      "en": "\"There are three kinds of deep focus:\n\n1. Deep focus that is empty\n2. Deep focus that has no signs\n3. Deep focus that isn't directed at anything\n\n\"This is called the path that leads to what isn't made by causes.\n\n\"So I have taught you what isn't made by causes, and I have taught you the path that leads there. What a teacher should do for his students, out of care for them, I have done for you.\n\n\"Here are the roots of trees. Here are empty huts. Meditate. Don't put it off, or you'll regret it later. That's my advice to you.\"",
+      "pali": "Suññato samādhi, animitto samādhi, appaṇihito samādhi—ayaṁ vuccati, bhikkhave, asaṅkhatagāmimaggo …pe….",
+      "sujato": "Emptiness immersion; signless immersion; undirected immersion. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn43.4:1.3",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli breaks off with …pe… after 'the path that leads to the unconditioned'. The closing lines (what has been taught, the teacher's duty, the roots of trees, the advice to meditate) are filled in from the first talk of the set, SN 43.1. Please confirm you want them written out here.",
+      "This talk also starts partway through the pattern: the opening promise to teach the unconditioned and the path, and the definition of the unconditioned, are left out of the Pāli without a mark. The definition is given only in a note, taken from SN 43.1. Should the missing opening be restored in full?",
+      "'Asaṅkhata' is translated as 'what isn't made by causes', with 'the Unconditioned' given in the note. More literally it is 'not put together' or 'not constructed'. The wording should match across all the talks in SN 43.",
+      "The talk doesn't explain the three kinds of focus (suññata, animitta, appaṇihita), so they are kept literal. 'Signs' (nimitta) are the features the mind picks out and recognizes things by. 'Appaṇihita' can mean 'undirected' or 'without wishing for anything'; 'undirected' was chosen. A reader may need a note, but one would go beyond this text.",
+      "Suññato, animitto and appaṇihito samādhi are listed without any explanation here. The draft keeps them literal ('empty', 'no signs', 'isn't directed at anything'). Should a short note say what a 'sign' (nimitta) is, and is 'focus that is empty' better than 'focus on emptiness'?",
+      "Asaṅkhata is given as 'what isn't made by causes' in the talk but as 'what nothing has made' in the subtitle. Both are defensible, but one wording should probably be chosen and used across all the talks in SN 43.",
+      "The closing lines (what a teacher should do, the roots of trees, the empty huts) are filled in from SN 43.1 where the Pāli here has only …pe…. Please confirm that this full ending is wanted in each short talk of the set."
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "uid": "thag1.42",
+  "status": "AI draft, not reviewed",
+  "title": "Stay Mindful, Someone Sharp Is Here",
+  "subtitle": "A short poem by Revata of the Acacia Wood, one of the Buddha's senior monks, calling on three people to be mindful. Told in plain modern English.",
+  "pali_name": "Khadiravaniyattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "mindfulness",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:10:20.322Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0795,
+    "output_tokens": 2421
+  },
+  "passages": [
+    {
+      "from": "thag1.42:1.1",
+      "to": "thag1.42:1.3",
+      "en": "> \"Cālā, Upacālā, Sīsūpacālā,  \n> stay mindful!  \n> Someone has come to you who is like an archer  \n> who can hit a single hair.\"",
+      "pali": "“Cāle upacāle sīsūpacāle (…), Patissatā nu kho viharatha; Āgato vo vālaṁ viya vedhī”ti.",
+      "sujato": "Cālā, Upacālā, Sīsupacālā— meditate mindfully! I’ve come to you like a hair-splitter."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.42:1.4",
+      "pali": "… Khadiravaniyo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Who has come (1.3)? The Pāli 'āgato vo' names no subject. Sujato takes it as the speaker, Revata ('I've come to you'). As I recall it, the traditional commentary takes it as Sāriputta arriving on a visit. I kept it open with 'someone'. The commentary was not available to check here.",
+      "Statement or question (1.2)? 'Nu kho' often marks a question, which would give 'Are you staying mindful?' I followed the command reading, as Sujato does.",
+      "Who are the three? The names have feminine-looking endings and match nuns known from other texts, but as I recall, the commentary says they are Revata's young nephews. The translation doesn't say, and the subtitle says only 'three people'.",
+      "'Vālaṁ viya vedhī' is literally 'like a hair-piercer'. I spelled out the image as an archer who can hit a single hair, a sign of a very sharp mind. The word 'archer' is implied, not stated.",
+      "The Pāli has an empty bracket '(…)' in 1.1, which may mark a textual gap or variant. Nothing was added for it.",
+      "1.3: \"āgato\" has no stated subject. The draft's \"Someone has come to you\" fits the commentary, as I recall it, where Revata is warning his young nephews that their uncle Sāriputta has arrived. Sujato reads it as Revata speaking of himself (\"I've come to you\"). Should the third person stand?",
+      "1.2: \"patissatā nu kho viharatha\" can be read as a command (\"stay mindful!\") or, because of \"nu kho\", as a question (\"are you staying mindful?\"). The draft and Sujato both take it as a command. Is that the best reading?",
+      "1.1: The names have feminine endings and match those of Sāriputta's sisters, who became nuns. As I recall it, the commentary says the people addressed here are their sons, young novices who went by the same names. The subtitle's neutral \"three people\" avoids the issue. Should it say who they are?"
+    ]
+  }
+}

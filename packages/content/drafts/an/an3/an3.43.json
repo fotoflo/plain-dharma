@@ -1,0 +1,89 @@
+{
+  "uid": "an3.43",
+  "status": "AI draft, not reviewed",
+  "title": "Three Good Reasons to Teach",
+  "subtitle": "The Buddha gives three reasons, each one enough, for teaching other people. Told in plain modern English.",
+  "pali_name": "Atthavasasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "teachers",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T21:10:15.703Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0812,
+    "output_tokens": 2174
+  },
+  "passages": [
+    {
+      "from": "an3.43:1.1",
+      "to": "an3.43:1.2",
+      "en": "The Buddha said to the monks:\n\n\"If you see these three benefits, that's reason enough to share the teaching with others. Which three?",
+      "pali": "“Tayo, bhikkhave, atthavase sampassamānena alameva paresaṁ dhammaṁ desetuṁ. Katame tayo?",
+      "sujato": "“Mendicants, taking three reasons into consideration provides quite enough motivation to teach Dhamma to another. What three?"
+    },
+    {
+      "from": "an3.43:1.3",
+      "to": "an3.43:1.5",
+      "en": "1. \"The person teaching comes to know the meaning and the teaching first-hand.\n2. \"The person listening comes to know the meaning and the teaching first-hand.\n3. \"The person teaching and the person listening both come to know the meaning and the teaching first-hand.",
+      "pali": "Yo dhammaṁ deseti so atthappaṭisaṁvedī ca hoti dhammappaṭisaṁvedī ca. Yo dhammaṁ suṇāti so atthappaṭisaṁvedī ca hoti dhammappaṭisaṁvedī ca. Yo ceva dhammaṁ deseti yo ca dhammaṁ suṇāti ubho atthappaṭisaṁvedino ca honti dhammappaṭisaṁvedino ca.",
+      "sujato": "When the teacher understands the meaning and the teaching. When the audience understands the meaning and the teaching. When both the teacher and the audience understand the meaning and the teaching."
+    },
+    {
+      "from": "an3.43:1.6",
+      "to": "an3.43:1.6",
+      "en": "\"If you see these three benefits, that's reason enough to share the teaching with others.\"",
+      "pali": "Ime kho, bhikkhave, tayo atthavase sampassamānena alameva paresaṁ dhammaṁ desetun”ti.",
+      "sujato": "Taking these three reasons into consideration provides quite enough motivation to teach Dhamma to another.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.43:1.7",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an3.43:1.1",
+        "problem": "\"Teach others\" drops the object dhammaṁ, so it could mean teaching anything, and \"the teaching\" in the list then has nothing to refer back to.",
+        "pali": "alameva paresaṁ dhammaṁ desetuṁ",
+        "before": "The Buddha said to the monks:\n\n\"If you see these three benefits, that's reason enough to teach others. Which three?"
+      },
+      {
+        "from": "an3.43:1.3",
+        "problem": "\"Experiences the meaning, and experiences the teaching\" is stiff, word-for-word English that a new reader won't follow; the sense is knowing both first-hand.",
+        "pali": "atthappaṭisaṁvedī ca hoti dhammappaṭisaṁvedī ca",
+        "before": "1. \"The person teaching experiences the meaning, and experiences the teaching.\n2. \"The person listening experiences the meaning, and experiences the teaching.\n3. \"The person teaching and the person listening both experience the meaning, and both experience the teaching."
+      },
+      {
+        "from": "an3.43:1.6",
+        "problem": "\"Teach others\" again drops the object dhammaṁ, and the closing line should match the opening one.",
+        "pali": "alameva paresaṁ dhammaṁ desetun”ti",
+        "before": "\"If you see these three benefits, that's reason enough to teach others.\""
+      }
+    ],
+    "open_questions": [
+      "The subtitle says 'each one enough', but the Pāli can also be read as all three benefits together being enough. The body text leaves this open; the subtitle could be changed to 'The Buddha gives three reasons for teaching other people.'",
+      "atthavasa can mean 'reason' or 'benefit'. I used 'benefits' for the three things seen and 'reason enough' for alameva, so both senses show. Sujato has 'reasons'.",
+      "paṭisaṁvedī literally means 'experiencing' or 'feeling'. Sujato has 'understands'. I kept 'experiences' as closer to the Pāli, though 'understands' would read more easily.",
+      "attha is taken as 'meaning', paired with dhamma as 'the teaching'. It can also mean 'benefit' or 'goal'.",
+      "The opening line 'The Buddha said to the monks' is not in the given segments. It is supplied from the address 'bhikkhave', as in the published talks.",
+      "The subtitle says \"each one enough\", but the Pāli (tayo atthavase sampassamānena alameva) says only that seeing the three is enough, not that each is enough alone. Suggested subtitle: \"The Buddha gives three reasons for sharing the teaching with other people. Told in plain modern English.\"",
+      "Paṭisaṁvedī literally means \"experiencing\" or \"feeling\". Is \"comes to know first-hand\" the best plain rendering here, or is \"understands\" enough?",
+      "In the pair attha and dhamma, dhamma is taken as \"the teaching\" and attha as its \"meaning\". Attha could also be read as \"goal\" or \"benefit\". Is \"meaning\" right here?",
+      "Atthavasa can mean \"reason\" or \"benefit\". The passages say \"benefits\" while the title and subtitle say \"reasons\". Should they match?"
+    ]
+  }
+}

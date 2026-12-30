@@ -1,0 +1,88 @@
+{
+  "uid": "ud1.5",
+  "status": "AI draft, not reviewed",
+  "title": "Who Is a Brahmin?",
+  "subtitle": "The Buddha sees ten of his monks coming and calls them brahmins, and another monk asks what he means. Told in plain modern English.",
+  "pali_name": "Brāhmaṇasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:06:38.933Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1085,
+    "output_tokens": 2903
+  },
+  "passages": [
+    {
+      "from": "ud1.5:1.1",
+      "to": "ud1.5:1.3",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery Anāthapiṇḍika had given. Ten of his monks came to see him: Sāriputta, Mahāmoggallāna, Mahākassapa, Mahākaccāna, Mahākoṭṭhika, Mahākappina, Mahācunda, Anuruddha, Revata, and Nanda.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena āyasmā ca sāriputto āyasmā ca mahāmoggallāno āyasmā ca mahākassapo āyasmā ca mahākaccāno āyasmā ca mahākoṭṭhiko āyasmā ca mahākappino āyasmā ca mahācundo āyasmā ca anuruddho āyasmā ca revato āyasmā ca nando yena bhagavā tenupasaṅkamiṁsu.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Now at that time a number of senior monks approached the Buddha—the venerables Sāriputta, Mahāmoggallāna, Mahākassapa, Mahākaccāna, Mahākoṭṭhita, Mahākappina, Mahācunda, Anuruddha, Revata, and Nanda."
+    },
+    {
+      "from": "ud1.5:2.1",
+      "to": "ud1.5:2.4",
+      "en": "The Buddha saw them coming in the distance, and he said to the monks:\n\n\"Monks, here come brahmins! Here come brahmins!\"",
+      "pali": "Addasā kho bhagavā te āyasmante dūratova āgacchante; disvāna bhikkhū āmantesi: “ete, bhikkhave, brāhmaṇā āgacchanti; ete, bhikkhave, brāhmaṇā āgacchantī”ti.",
+      "sujato": "The Buddha saw them coming off in the distance, and addressed the mendicants: “These, mendicants, are brahmins coming! These are brahmins coming!”"
+    },
+    {
+      "from": "ud1.5:2.5",
+      "to": "ud1.5:2.6",
+      "en": "One of the monks had been born a brahmin. When he heard this, he asked the Buddha:\n\n\"Sir, when can you call someone a brahmin? And what qualities make a person one?\"\n\n*(Brahmins were the priestly class. People were born into it.)*",
+      "pali": "Evaṁ vutte, aññataro brāhmaṇajātiko bhikkhu bhagavantaṁ etadavoca: “kittāvatā nu kho, bhante, brāhmaṇo hoti, katame ca pana brāhmaṇakaraṇā dhammā”ti?",
+      "sujato": "When he said this, a certain mendicant who was brahmin by birth asked the Buddha, “Sir, how do you define a brahmin? And what are the things that make one a brahmin?”"
+    },
+    {
+      "from": "ud1.5:3.1",
+      "to": "ud1.5:4.4",
+      "en": "The Buddha understood what this meant, and he spoke these lines from the heart:\n\n> \"Those who have pushed out everything bad in them,  \n> who live always mindful,  \n> their chains gone, awakened:  \n> they are the real brahmins in this world.\"",
+      "pali": "Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Bāhitvā pāpake dhamme, ye caranti sadā satā; Khīṇasaṁyojanā buddhā, te ve lokasmi brāhmaṇā”ti.",
+      "sujato": "Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment: “Having banished bad qualities, those who live always mindful, with fetters ended, awakened, they are the world’s true brahmins.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud1.5:4.5",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ud1.5:1.1",
+        "problem": "\"Senior\" is not in the Pāli, which only gives each monk the respectful title āyasmā; the word was carried over from Sujato's \"senior monks\".",
+        "pali": "āyasmā ca sāriputto āyasmā ca mahāmoggallāno … yena bhagavā tenupasaṅkamiṁsu",
+        "before": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery Anāthapiṇḍika had given. Ten senior monks came to see him: Sāriputta, Mahāmoggallāna, Mahākassapa, Mahākaccāna, Mahākoṭṭhika, Mahākappina, Mahācunda, Anuruddha, Revata, and Nanda."
+      },
+      {
+        "from": "ud1.5:2.5",
+        "problem": "The monk asks two different things, at what point someone counts as a brahmin and which qualities make them one, but the draft turned both into \"what makes someone a brahmin\".",
+        "pali": "kittāvatā nu kho, bhante, brāhmaṇo hoti, katame ca pana brāhmaṇakaraṇā dhammā",
+        "before": "One of the monks had been born a brahmin. When he heard this, he asked the Buddha:\n\n\"Sir, what makes someone a brahmin? And what qualities make a person one?\"\n\n*(Brahmins were the priestly class. People were brahmins by birth.)*"
+      }
+    ],
+    "open_questions": [
+      "1.3: The Pāli here reads Mahākoṭṭhika, while Sujato has Mahākoṭṭhita, a variant spelling of the same name. I kept the form in the Pāli supplied.",
+      "1.3: The Pāli lists ten monks, each with the respectful title āyasmā, but gives no number and does not say 'senior'. 'Ten senior monks' is a count plus a rendering of that title.",
+      "4.1: Bāhitvā ('having pushed out') is a play on the sound of brāhmaṇa. The pun is lost in plain English.",
+      "4.3: Buddhā is plural and describes these monks, so it is translated 'awakened', not 'Buddhas'.",
+      "4.4: 've' is an emphatic particle ('indeed'). I rendered it as 'real', in line with Sujato's 'true'.",
+      "The list of monks may differ between editions of the Pāli, especially the last names (some may read Ānanda, or include Devadatta, where this text ends with Nanda). The draft follows the text given here, with ten names; a Pāli reader should check the variants, since the subtitle and first passage both say \"ten\".",
+      "The verse plays on the sound of bāhitvā (\"having pushed out\") and brāhmaṇa, a traditional wordplay that explains why pushing out what is bad makes someone a brahmin. It is lost in English. Should a short italic note mention it?"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "uid": "an5.243",
+  "status": "AI draft, not reviewed",
+  "title": "What Bad Speech Does to You",
+  "subtitle": "Five things that go wrong when you use words badly, and five that go right when you use them well. Told in plain modern English.",
+  "pali_name": "Paṭhamavacīduccaritasutta",
+  "category": "Everyday life",
+  "tags": [
+    "speech",
+    "karma",
+    "heaven and hell",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:40:21.643Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0777,
+    "output_tokens": 2318
+  },
+  "passages": [
+    {
+      "from": "an5.243:1.1",
+      "to": "an5.243:1.1",
+      "en": "The Buddha said to the monks:\n\n\"There are five dangers in bad speech. Which five?\n\n1. You blame yourself.\n2. Wise people look into what you've done, and they criticize you.\n3. You get a bad name.\n4. You die confused.\n5. When your body breaks up, after death, you're reborn in a bad place, a place of misery, in hell.\n\n\"Those are the five dangers in bad speech.\n\n\"And there are five benefits in good speech. Which five?\n\n1. You don't blame yourself.\n2. Wise people look into what you've done, and they praise you.\n3. You get a good name.\n4. You die with a clear mind.\n5. When your body breaks up, after death, you're reborn in a good place, in heaven.\n\n\"Those are the five benefits in good speech.\"",
+      "pali": "“Pañcime, bhikkhave, ādīnavā vacīduccarite …pe… ānisaṁsā vacīsucarite …pe….",
+      "sujato": "“Mendicants, there are these five drawbacks in bad verbal conduct … benefits in good verbal conduct …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.243:1.2",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli here is only a stub with two …pe… marks. The two lists of five are filled in from the first talk of the same chapter (AN 5.241), whose pattern this talk follows. That text was not supplied, so the lists were restored from memory and should be checked against AN 5.241.",
+      "The source has no opening line naming the speaker. \"The Buddha said to the monks\" is supplied from the address \"bhikkhave\", as in the other short talks.",
+      "\"Anuvicca viññū garahanti / pasaṁsanti\" (in the restored text) is read as wise people criticizing or praising after looking into the matter. \"What you've done\" is supplied as the object, and here it means how you have spoken.",
+      "The Pāli here is abbreviated (…pe…) and does not list the five dangers or five benefits. The draft fills them in, apparently from AN 5.241 (attāpi attānaṁ upavadati; anuvicca viññū garahanti; pāpako kittisaddo abbhuggacchati; sammūḷho kālaṁ karoti; nirayaṁ upapajjati). I matched them from memory, since AN 5.241 was not supplied. Please confirm that this is the list meant, and not the variant in AN 5.245, whose last two items are about leaving the true teaching and settling in a false one.",
+      "In the filled-in fifth danger, the stock phrase has four terms (apāyaṁ duggatiṁ vinipātaṁ nirayaṁ), and the draft gives three: 'a bad place, a place of misery, in hell'. The terms are near-synonyms, so I left it. Should all four be kept, to match other talks on the site?",
+      "The subtitle's 'use words badly' could be read as poor grammar or clumsy wording, where vacīduccarita means wrong conduct in speech. Consider 'when you speak in harmful ways, and five that go right when you speak in good ways'."
+    ]
+  }
+}

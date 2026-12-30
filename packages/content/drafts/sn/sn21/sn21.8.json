@@ -1,0 +1,83 @@
+{
+  "uid": "sn21.8",
+  "status": "AI draft, not reviewed",
+  "title": "Nanda's Nice Robes",
+  "subtitle": "The Buddha's cousin turns up in pressed robes and eye makeup, and the Buddha tells him how a monk should live. Told in plain modern English.",
+  "pali_name": "Nandasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "simple living",
+    "desire",
+    "solitude"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:54:27.585Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0973,
+    "output_tokens": 2293
+  },
+  "passages": [
+    {
+      "from": "sn21.8:1.1",
+      "to": "sn21.8:1.2",
+      "en": "The Buddha was staying at Sāvatthī. One day a monk named Nanda, the Buddha's cousin on his mother's side, put on robes that had been pressed smooth on every side. He put makeup on his eyes, picked up a shiny bowl, and went to see the Buddha. He bowed and sat down respectfully to one side. The Buddha said to him:",
+      "pali": "Sāvatthiyaṁ viharati. Atha kho āyasmā nando bhagavato mātucchāputto ākoṭitapaccākoṭitāni cīvarāni pārupitvā akkhīni añjetvā acchaṁ pattaṁ gahetvā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinnaṁ kho āyasmantaṁ nandaṁ bhagavā etadavoca:",
+      "sujato": "At Sāvatthī. Then Venerable Nanda—the Buddha’s cousin on his mother’s side—dressed in nicely pressed and ironed robes, applied eyeshadow, and took a glazed bowl. He went to the Buddha, bowed, and sat down to one side. The Buddha said to him:"
+    },
+    {
+      "from": "sn21.8:1.3",
+      "to": "sn21.8:1.4",
+      "en": "\"Nanda, you're from a good family, and you left home out of faith to become a monk. It isn't right for you to wear robes pressed smooth on every side, put makeup on your eyes, and carry a shiny bowl.\n\n\"What's right for you is to live in the forest, eat only the food you collect on your rounds, wear robes made from rags, and live without longing for pleasures.\"",
+      "pali": "“na kho te taṁ, nanda, patirūpaṁ kulaputtassa saddhā agārasmā anagāriyaṁ pabbajitassa, yaṁ tvaṁ ākoṭitapaccākoṭitāni cīvarāni pārupeyyāsi, akkhīni ca añjeyyāsi, acchañca pattaṁ dhāreyyāsi. Etaṁ kho te, nanda, patirūpaṁ kulaputtassa saddhā agārasmā anagāriyaṁ pabbajitassa, yaṁ tvaṁ āraññiko ca assasi, piṇḍapātiko ca paṁsukūliko ca kāmesu ca anapekkho vihareyyāsī”ti.",
+      "sujato": "“Nanda, as a gentleman who has gone forth out of faith from the lay life to homelessness, it’s not appropriate for you to dress in nicely pressed and ironed robes, apply eyeshadow, and carry a glazed bowl. It’s appropriate for you to stay in the wilderness, eat only almsfood, wear rag robes, and live without concern for sensual pleasures.”"
+    },
+    {
+      "from": "sn21.8:1.5",
+      "to": "sn21.8:2.4",
+      "en": "That's what the Buddha said. Then the Buddha, the Teacher, went on:\n\n> \"When will I see Nanda  \n> living in the forest, in robes made from rags,  \n> getting by on bits of food gathered from people he doesn't know,  \n> with no longing for pleasures?\"",
+      "pali": "Idamavoca bhagavā …pe… satthā: “Kadāhaṁ nandaṁ passeyyaṁ, āraññaṁ paṁsukūlikaṁ; Aññātuñchena yāpentaṁ, kāmesu anapekkhinan”ti.",
+      "sujato": "That is what the Buddha said. Then the Holy One, the Teacher, went on to say: “When will I see Nanda in the wilderness, wearing rag robes, feeding on scraps offered by strangers, unconcerned for sensual pleasures?”"
+    },
+    {
+      "from": "sn21.8:3.1",
+      "to": "sn21.8:3.1",
+      "en": "Some time later, Nanda did live in the forest. He ate only the food he collected on his rounds, wore robes made from rags, and lived without longing for pleasures.",
+      "pali": "Atha kho āyasmā nando aparena samayena āraññiko ca piṇḍapātiko ca paṁsukūliko ca kāmesu ca anapekkho vihāsīti.",
+      "sujato": "Then some time later Venerable Nanda stayed in the wilderness, ate only almsfood, wore rag robes, and lived without concern for sensual pleasures."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn21.8:3.2",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn21.8:1.5",
+        "problem": "\"Scraps from strangers\" echoes Sujato's \"scraps offered by strangers\" and loses the sense of gathering in uñcha, and \"Then he, the Teacher, went on\" is stiff.",
+        "pali": "Aññātuñchena yāpentaṁ; satthā",
+        "before": "That's what the Buddha said. Then he, the Teacher, went on:\n\n> \"When will I see Nanda  \n> living in the forest, in robes made from rags,  \n> getting by on scraps from strangers,  \n> with no longing for pleasures?\""
+      }
+    ],
+    "open_questions": [
+      "ākoṭitapaccākoṭitāni (1.2, 1.3) literally means 'beaten and beaten again', of cloth pounded smooth on one side and then the other. I used 'pressed smooth on every side'; Sujato has 'pressed and ironed'.",
+      "acchaṁ pattaṁ (1.2, 1.3) is literally a 'clear' or 'bright' bowl. I used 'shiny'; Sujato takes it as 'glazed'.",
+      "akkhīni añjetvā (1.2) means putting añjana (a collyrium or kohl) on the eyes. It could also be used as medicine, but the context points to vanity, so I used 'makeup'.",
+      "mātucchāputto (1.2) means 'son of the mother's sister'. Tradition says this Nanda was also the Buddha's half-brother, since both had the same father. The text doesn't say so, so I left it out.",
+      "aññātuñchena (2.3) can mean scraps gathered from strangers, or gathered while being unknown oneself. I followed the first reading, as Sujato does.",
+      "aññātuñchena (2.3): does aññāta mean that the givers are strangers to the monk, or that the monk himself goes unrecognised (or that the food is whatever unknown bits turn up)? The correction takes it as people he doesn't know.",
+      "akkhīni añjetvā (1.2, 1.3): the verb covers any eye ointment or kohl. The setting suggests it is for looks, so \"makeup\" is kept, but a Pāli reader may want to confirm it."
+    ]
+  }
+}

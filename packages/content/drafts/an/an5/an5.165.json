@@ -1,0 +1,80 @@
+{
+  "uid": "an5.165",
+  "status": "AI draft, not reviewed",
+  "title": "Five Reasons People Ask Questions",
+  "subtitle": "Sāriputta, one of the Buddha's leading students, lists five reasons for asking someone a question, and says which one is his. Told in plain modern English.",
+  "pali_name": "Pañhapucchāsutta",
+  "category": "Questions and debates",
+  "tags": [
+    "speech",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:35:19.837Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0856,
+    "output_tokens": 2013
+  },
+  "passages": [
+    {
+      "from": "an5.165:1.1",
+      "to": "an5.165:1.2",
+      "en": "Sāriputta said to the monks:\n\n\"Friends, whenever anyone asks someone else a question, it's for one of five reasons. Which five?",
+      "pali": "Tatra kho āyasmā sāriputto bhikkhū āmantesi …pe… “yo hi koci, āvuso, paraṁ pañhaṁ pucchati, sabbo so pañcahi ṭhānehi, etesaṁ vā aññatarena. Katamehi pañcahi?",
+      "sujato": "There Venerable Sāriputta addressed the mendicants: … “Whoever asks a question of another, does so for one or other of these five reasons. What five?"
+    },
+    {
+      "from": "an5.165:1.3",
+      "to": "an5.165:1.4",
+      "en": "1. \"They ask because they're dull and foolish.\n2. \"They ask because they have bad desires and are driven by what they want.\n3. \"They ask because they look down on the other person.\n4. \"They ask because they want to understand.\n5. \"Or they ask with this in mind: 'If he answers my question correctly, good. If he doesn't, I'll give him the correct answer.'",
+      "pali": "Mandattā momūhattā paraṁ pañhaṁ pucchati, pāpiccho icchāpakato paraṁ pañhaṁ pucchati, paribhavaṁ paraṁ pañhaṁ pucchati, aññātukāmo paraṁ pañhaṁ pucchati, atha vā panevaṁcitto paraṁ pañhaṁ pucchati: ‘sace me pañhaṁ puṭṭho sammadeva byākarissati iccetaṁ kusalaṁ, no ce me pañhaṁ puṭṭho sammadeva byākarissati ahamassa sammadeva byākarissāmī’ti.",
+      "sujato": "Someone asks a question of another from stupidity and folly. Or they ask from corrupt wishes, being of wishful temperament. Or they ask in order to disparage. Or they ask wanting to understand. Or they ask with the thought, ‘If they correctly answer the question I ask it’s good. If not, I’ll correctly answer it for them.’"
+    },
+    {
+      "from": "an5.165:1.5",
+      "to": "an5.165:1.5",
+      "en": "\"Whenever anyone asks someone else a question, it's for one of these five reasons.",
+      "pali": "Yo hi koci, āvuso, paraṁ pañhaṁ pucchati, sabbo so imehi pañcahi ṭhānehi, etesaṁ vā aññatarena.",
+      "sujato": "Whoever asks a question of another, does so for one or other of these five reasons."
+    },
+    {
+      "from": "an5.165:1.6",
+      "to": "an5.165:1.7",
+      "en": "\"As for me, friends, when I ask someone a question, I have this in mind: 'If he answers my question correctly, good. If he doesn't, I'll give him the correct answer.'\"",
+      "pali": "Ahaṁ kho panāvuso, evaṁcitto paraṁ pañhaṁ pucchāmi: ‘sace me pañhaṁ puṭṭho sammadeva byākarissati iccetaṁ kusalaṁ, no ce me pañhaṁ puṭṭho sammadeva byākarissati, ahamassa sammadeva byākarissāmī’”ti.",
+      "sujato": "As for myself, I ask with the thought, ‘If they correctly answer the question I ask it’s good. If not, I’ll correctly answer it for them.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.165:1.8",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.165:1.3",
+        "problem": "\"Slow and confused\" softens the first reason and makes it sound like an ordinary, honest reason to ask, when the Pāli names dullness and deep foolishness as a fault, separate from wanting to understand.",
+        "pali": "Mandattā momūhattā paraṁ pañhaṁ pucchati",
+        "before": "1. \"They ask because they're slow and confused.\n2. \"They ask because they have bad desires and are driven by what they want.\n3. \"They ask because they look down on the other person.\n4. \"They ask because they want to understand.\n5. \"Or they ask with this in mind: 'If he answers my question correctly, good. If he doesn't, I'll give him the correct answer.'"
+      }
+    ],
+    "open_questions": [
+      "1.1: The Pāli abbreviates the opening (…pe…). This is probably the stock exchange in which Sāriputta calls 'Friends, monks!' and they reply 'Friend.' It is left out here because the source doesn't spell it out.",
+      "1.1: 'pañcahi ṭhānehi, etesaṁ vā aññatarena' literally means 'for five reasons, or for one or other of them', which could allow for more than one reason at once. It is translated simply as 'for one of five reasons', in line with Sujato.",
+      "1.3: 'pāpiccho icchāpakato' is read as 'having bad desires and driven by what they want'. In other suttas pāpiccha often means wanting to be admired for qualities one doesn't have, so the point may be asking in order to impress. The Pāli here doesn't say so, and the wording is left general.",
+      "1.3: 'paribhavaṁ' is read as asking out of contempt for the other person. Sujato takes it as purpose: asking in order to disparage. The two are close, and the Pāli could support either.",
+      "1.3 paribhavaṁ: is the asker's contempt the motive (\"because they look down on the other person\", as in the draft), or is the aim to put the other person down by asking (\"to disparage\", as Sujato has it)? The draft's reading fits the form as a present participle, so it was kept."
+    ]
+  }
+}

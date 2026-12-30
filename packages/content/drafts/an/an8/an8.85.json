@@ -1,0 +1,105 @@
+{
+  "uid": "an8.85",
+  "status": "AI draft, not reviewed",
+  "title": "Eight Names for the Buddha",
+  "subtitle": "The Buddha lists eight names that can be used for him, then says in verse what he has done. Told in plain modern English.",
+  "pali_name": "Samaṇasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:37:44.442Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1503,
+    "output_tokens": 4866
+  },
+  "passages": [
+    {
+      "from": "an8.85:1.1",
+      "to": "an8.85:1.8",
+      "en": "The Buddha said to the monks:\n\n\"Each of these is a name for the Tathāgata, who is perfected and fully awakened:\n\n1. 'Holy man'\n2. 'Brahmin'\n3. 'Master of knowledge'\n4. 'Doctor'\n5. 'Stainless'\n6. 'Spotless'\n7. 'The one who knows'\n8. 'The one who is free'\n\n*(\"The Tathāgata\" is the Buddha's name for himself and for every Buddha: someone who finds the way when no one else knows it, and teaches it. Brahmins were the priests of the time.)*",
+      "pali": "“‘Samaṇo’ti, bhikkhave, tathāgatassetaṁ adhivacanaṁ arahato sammāsambuddhassa. ‘Brāhmaṇo’ti, bhikkhave, tathāgatassetaṁ adhivacanaṁ arahato sammāsambuddhassa. ‘Vedagū’ti, bhikkhave, tathāgatassetaṁ adhivacanaṁ arahato sammāsambuddhassa. ‘Bhisakko’ti, bhikkhave, tathāgatassetaṁ adhivacanaṁ arahato sammāsambuddhassa. ‘Nimmalo’ti, bhikkhave, tathāgatassetaṁ adhivacanaṁ arahato sammāsambuddhassa. ‘Vimalo’ti, bhikkhave, tathāgatassetaṁ adhivacanaṁ arahato sammāsambuddhassa. ‘Ñāṇī’ti, bhikkhave, tathāgatassetaṁ adhivacanaṁ arahato sammāsambuddhassa. ‘Vimutto’ti, bhikkhave, tathāgatassetaṁ adhivacanaṁ arahato sammāsambuddhassāti.",
+      "sujato": "“‘Ascetic’ is a term for the Realized One, the perfected one, the fully awakened Buddha. ‘Brahmin’, ‘Knowledge Master’, ‘Healer’, ‘Unstained’, ‘Immaculate’, ‘Knower’, and ‘Freed’ are terms for the Realized One, the perfected one, the fully awakened Buddha."
+    },
+    {
+      "from": "an8.85:2.1",
+      "to": "an8.85:2.4",
+      "en": "> \"The highest there is: a holy man should reach it,  \n> a brahmin who has lived the holy life.  \n> A master of knowledge should reach it,  \n> a doctor.",
+      "pali": "Yaṁ samaṇena pattabbaṁ, brāhmaṇena vusīmatā; Yaṁ vedagunā pattabbaṁ, bhisakkena anuttaraṁ.",
+      "sujato": "The supreme should be attained by an ascetic, a brahmin who has lived the life; it should be attained by a knowledge master, a healer."
+    },
+    {
+      "from": "an8.85:3.1",
+      "to": "an8.85:3.4",
+      "en": "> \"The highest there is: the stainless one should reach it,  \n> the spotless one, who is pure.  \n> The one who knows should reach it,  \n> the one who is free.",
+      "pali": "Yaṁ nimmalena pattabbaṁ, vimalena sucīmatā; Yaṁ ñāṇinā ca pattabbaṁ, vimuttena anuttaraṁ.",
+      "sujato": "The supreme should be attained by the unstained, stainless and pure; it should be attained by a knower, who is free."
+    },
+    {
+      "from": "an8.85:4.1",
+      "to": "an8.85:4.4",
+      "en": "> \"I have won the battle.  \n> I am free, and I free others from what binds them.  \n> I'm a great elephant, perfectly tamed.  \n> My training is complete, and I've reached nirvana.\"",
+      "pali": "Sohaṁ vijitasaṅgāmo, mutto mocemi bandhanā; Nāgomhi paramadanto, asekho parinibbuto”ti.",
+      "sujato": "I am victorious in battle! Released, I release others from their chains. I am a giant completely tamed, an adept, I am quenched.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an8.85:4.5",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an8.85:1.1",
+        "problem": "\"The perfected one, the fully awakened Buddha\" is Sujato's wording word for word, and \"said to the monks: 'Monks\" says the same thing twice.",
+        "pali": "tathāgatassetaṁ adhivacanaṁ arahato sammāsambuddhassa",
+        "before": "The Buddha said to the monks:\n\n\"Monks, each of these is a name for the Tathāgata, the perfected one, the fully awakened Buddha:\n\n1. 'Holy man'\n2. 'Brahmin'\n3. 'Master of knowledge'\n4. 'Doctor'\n5. 'Stainless'\n6. 'Spotless'\n7. 'The one who knows'\n8. 'The one who is free'\n\n*(\"The Tathāgata\" is the Buddha's name for himself and for every Buddha: someone who finds the way when no one else knows it, and teaches it. Brahmins were the priests of the time.)*"
+      },
+      {
+        "from": "an8.85:2.1",
+        "problem": "The verse is one long fragment whose point comes only in the last words, with \"a doctor\" left dangling, so a reader can't follow it the first time.",
+        "pali": "Yaṁ samaṇena pattabbaṁ … bhisakkena anuttaraṁ",
+        "before": "> \"What a holy man should reach,  \n> a brahmin who has lived the holy life,  \n> what a master of knowledge should reach,  \n> a doctor: the highest there is."
+      },
+      {
+        "from": "an8.85:3.1",
+        "problem": "\"The spotless and the pure\" sounds like two groups of people, but the Pāli is singular and \"pure\" describes the spotless one; the verse is also a hard-to-follow fragment like the one before.",
+        "pali": "nimmalena pattabbaṁ, vimalena sucīmatā",
+        "before": "> \"What the stainless should reach,  \n> the spotless and the pure,  \n> what the one who knows should reach,  \n> the one who is free: the highest there is."
+      },
+      {
+        "from": "an8.85:4.1",
+        "problem": "\"Free myself\" can be misread as a command or as freeing himself, and \"others from their chains\" repeats Sujato's phrase.",
+        "pali": "mutto mocemi bandhanā",
+        "before": "> \"I have won the battle.  \n> Free myself, I free others from their chains.  \n> I'm a great elephant, perfectly tamed.  \n> My training is complete, and I've reached nirvana.\""
+      }
+    ],
+    "open_questions": [
+      "1.1: samaṇa is given as 'holy man', matching the published talks, since the style guide avoids churchy terms and 'seeker' would wrongly suggest the Buddha is still searching. Sujato has 'ascetic'.",
+      "1.3: vedagū can be heard as 'master of the Vedas' (a brahmin's title) or 'one who has reached the end of knowledge'. 'Master of knowledge' keeps the general sense but loses the echo of the Vedas.",
+      "2.2: vusīmatā is read as 'who has lived the (holy) life'. Some take vusīmant as 'having mastery' or 'self-controlled'.",
+      "2.1 to 4.1: the verses say 'what should be reached ... the highest' (yaṁ ... anuttaraṁ) and then turn to 'I' (sohaṁ) without saying outright that the Buddha reached it. The link is implied, so the translation leaves it unstated.",
+      "4.3: nāga can mean a great elephant, a serpent spirit or a mighty being. 'Great elephant' is chosen because of 'tamed' (danta). Sujato has 'giant'.",
+      "4.4: parinibbuto means 'fully quenched'. It is given as 'I've reached nirvana' to follow the house word. It refers here to the living Buddha, not to his death.",
+      "The opening line 'The Buddha said to the monks' is not in the supplied Pāli. It is added as in the published talks, based on the address 'bhikkhave' (monks).",
+      "4.1 Sohaṁ: does \"so\" point back to the verses before (\"I am that one, the one who has reached it\"), or is it only emphatic? The translation leaves the link unstated.",
+      "2.2 vusīmatā: taken as \"who has lived the holy life\" (as if from vusita). Some read it as \"who has mastery\" (vasīmatā).",
+      "4.3 Nāgo: taken as a great elephant because of \"tamed\" (danto). The word can also mean a mighty serpent or a great being.",
+      "1.3 Vedagū: \"master of knowledge\" loses the play on the brahmin title \"master of the Vedas\" and is close to Sujato's \"Knowledge Master\". Is another wording better, here and in 2.3?",
+      "4.4 parinibbuto: rendered \"I've reached nirvana\", said by the living Buddha. Would \"fully quenched\" or \"completely at peace\" be better?"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "ja59",
+  "status": "AI draft, not reviewed",
+  "title": "Don't Drum Too Much",
+  "subtitle": "A four-line verse about a drummer who overdid it, from the stories of the Buddha's past lives. Told in plain modern English.",
+  "pali_name": "9. Bherivādakajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "effort",
+    "money"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:31:06.578Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0638,
+    "output_tokens": 1636
+  },
+  "passages": [
+    {
+      "from": "ja59:1.1",
+      "to": "ja59:1.4",
+      "en": "> \"Drum, drum, but don't drum too much.  \n> Drumming too much is bad.  \n> By drumming, a hundred was won.  \n> By drumming too much, it was lost.\"",
+      "pali": "“Dhame dhame nātidhame, atidhantañhi pāpakaṁ; Dhantena hi sataṁ laddhaṁ, atidhantena nāsitan”ti.",
+      "sujato": "Blow, blow, don’t overblow, for overblowing is bad. By blowing a hundred was gained, by overblowing it was lost."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja59:2.1",
+      "pali": "Bherivādakajātakaṁ navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The verb dhamati usually means 'to blow', as with a horn or conch, and Sujato translates it that way. The title (Bherivādaka, 'drummer') is about a drum, and the traditional commentary, as I recall it, explains the verb here as beating a drum. I chose 'drum'. Please check this against the commentary.",
+      "The Pāli says only 'a hundred' (sataṁ), without saying a hundred of what. The commentary's story takes it as money. I left it as 'a hundred' and added nothing.",
+      "The source given is only the verse. The background story, which says who is speaking and how the hundred was lost, is in the commentary. I left it out, so a reader may want a separate editor's note.",
+      "The verb dhamati literally means 'blow', and Sujato translates it that way. The draft's 'drum' follows the traditional story for this verse (Bherivādaka Jātaka, the drummer), while the next story, ja60, is the one about a conch blower. 'Drum' looks right here, but the verse itself never names the instrument, so a Pāli reader should confirm the choice.",
+      "The Pāli says only sataṁ, 'a hundred', without saying a hundred of what. The traditional story implies money earned by drumming. The draft leaves it open as 'a hundred', which is faithful, but an editor may want a short italic note so readers aren't puzzled.",
+      "Laddhaṁ means 'got' or 'gained'. The draft's 'won' is acceptable, but could suggest a contest; 'earned' or 'gained' are alternatives if an editor prefers."
+    ]
+  }
+}

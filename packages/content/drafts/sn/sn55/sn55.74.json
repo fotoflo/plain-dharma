@@ -1,0 +1,79 @@
+{
+  "uid": "sn55.74",
+  "status": "AI draft, not reviewed",
+  "title": "Four Things That Lead to Wisdom That Cuts Through",
+  "subtitle": "The Buddha names four things that lead to a wisdom that cuts right through. Told in plain modern English.",
+  "pali_name": "Nibbedhikapaññāsutta",
+  "category": "Working with your mind",
+  "tags": [
+    "wisdom",
+    "friendship",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:35:21.299Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.105,
+    "output_tokens": 3159
+  },
+  "passages": [
+    {
+      "from": "sn55.74:1.1",
+      "to": "sn55.74:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are four things that lead to wisdom that cuts right through, if you develop them and practice them often. Which four?",
+      "pali": "“… Nibbedhikapaññatāya saṁvattanti. Katame cattāro?",
+      "sujato": "“Mendicants, when four things are developed and cultivated they lead to penetrating wisdom. What four?"
+    },
+    {
+      "from": "sn55.74:1.3",
+      "to": "sn55.74:1.3",
+      "en": "1. Spending time with good people\n2. Hearing the true teaching\n3. Thinking about things carefully, in the right way\n4. Practicing the way the teaching tells you to",
+      "pali": "Sappurisasaṁsevo, saddhammassavanaṁ, yonisomanasikāro, dhammānudhammappaṭipatti—",
+      "sujato": "Associating with true persons, listening to the true teaching, rational application of mind, and practicing in line with the teaching."
+    },
+    {
+      "from": "sn55.74:1.4",
+      "to": "sn55.74:1.6",
+      "en": "\"Develop these four things and practice them often, and they lead to wisdom that cuts right through.\"",
+      "pali": "ime kho, bhikkhave, cattāro dhammā bhāvitā bahulīkatā nibbedhikapaññatāya saṁvattantī”ti. Terasamaṁ. Mahāpaññavaggo sattamo.",
+      "sujato": "When these four things are developed and cultivated they lead to penetrating wisdom.”"
+    },
+    {
+      "from": "sn55.74:2.0",
+      "to": "sn55.74:2.5",
+      "en": "*(This is the last talk in a chapter on great wisdom. The chapter closes with a verse listing its talks by the kind of wisdom each one names: great, wide, abundant, deep, careful, vast, plentiful, fast, light, joyful, swift, sharp, and cutting through. It also ends the collection of talks on stream-entry, the eleventh in its section.)*",
+      "pali": "Tassuddānaṁ Mahā puthu vipula gambhīraṁ, Appamatta bhūri bāhullaṁ; Sīgha lahu hāsa javana, Tikkha nibbedhikāya cāti. Sotāpattisaṁyuttaṁ ekādasamaṁ.",
+      "sujato": "The Linked Discourses on Stream-Entry, the eleventh section."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn55.74:1.3",
+        "problem": "Items 2 and 4 repeat Sujato's wording word for word (\"listening to the true teaching\", \"practicing in line with the teaching\"); the meaning was right, but the phrasing should be our own.",
+        "pali": "saddhammassavanaṁ ... dhammānudhammappaṭipatti",
+        "before": "1. Spending time with good people\n2. Listening to the true teaching\n3. Thinking about things carefully, in the right way\n4. Practicing in line with the teaching"
+      }
+    ],
+    "open_questions": [
+      "1.1: The Pāli abbreviates the opening (\"…\"). It is filled in from the closing line (1.4) and the parallel talks in this chapter. \"The Buddha said to the monks\" is supplied the same way, from \"bhikkhave\" in 1.4.",
+      "1.1: \"Nibbedhika\" means piercing or penetrating. \"Cuts right through\" keeps the image, but the text here doesn't say what is pierced. Other texts and the commentaries speak of piercing the mass of greed, hatred, and delusion.",
+      "1.3: \"Yonisomanasikāra\" is literally attention that goes to the source, or is properly directed. \"Thinking about things carefully, in the right way\" is a plain approximation.",
+      "2.1-2.4: The closing verse is an editorial index of the chapter's talks, not the Buddha's words, so it is given as a note. \"Appamatta\" in 2.2 is unclear: it can mean \"careful\" (not negligent), as given here, but the matching talk title may instead be read as \"asāmanta\" (unequalled, or not near) or \"appamāṇa\" (limitless). Please check it against the title of the fifth or sixth talk in the chapter.",
+      "2.1-2.4: \"Hāsa\" is taken as \"joyful\", the usual reading, though some render it \"laughing\".",
+      "1.5-1.6 and 2.5: The talk number (thirteenth), chapter number (seventh), and section colophon are editorial. The first two are left out of the wording. Decide whether the closing note should appear on the published page at all.",
+      "In the closing verse (2.2), \"appamatta\" is translated \"careful\" (a + pamatta, not careless). It could also be read as appa + matta, \"small in measure\", and editions may differ on this word in the matching talk earlier in the chapter. Is \"careful\" the right reading for this kind of wisdom?",
+      "Does the closing note belong in the published talk? Segments 1.5 to 2.5 are only the talk number, the chapter title, a verse index and the collection title, not words of the Buddha. The note also uses \"stream-entry\" without explaining it."
+    ]
+  }
+}

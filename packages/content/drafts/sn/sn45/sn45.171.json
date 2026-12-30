@@ -1,0 +1,83 @@
+{
+  "uid": "sn45.171",
+  "status": "AI draft, not reviewed",
+  "title": "Four Floods",
+  "subtitle": "The Buddha names four floods, and the path to practice to be rid of them. Told in plain modern English.",
+  "pali_name": "Oghasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "craving",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:29:31.171Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1238,
+    "output_tokens": 4236
+  },
+  "passages": [
+    {
+      "from": "sn45.171:1.1",
+      "to": "sn45.171:1.3",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, there are four floods. Which four?",
+      "pali": "Sāvatthinidānaṁ. “Cattārome, bhikkhave, oghā. Katame cattāro?",
+      "sujato": "At Sāvatthī. “Mendicants, there are these four floods. What four?"
+    },
+    {
+      "from": "sn45.171:1.4",
+      "to": "sn45.171:1.5",
+      "en": "1. The flood of **wanting pleasure**\n2. The flood of **wanting to go on existing**\n3. The flood of **views**\n4. The flood of **not understanding**\n\n\"Those are the four floods.",
+      "pali": "Kāmogho, bhavogho, diṭṭhogho, avijjogho— ime kho, bhikkhave, cattāro oghā.",
+      "sujato": "The floods of sensuality, desire to be reborn, views, and ignorance. These are the four floods."
+    },
+    {
+      "from": "sn45.171:1.6",
+      "to": "sn45.171:1.6",
+      "en": "\"To know these four floods directly, to understand them completely, to wear them away, and to let them go, develop the noble eightfold path.",
+      "pali": "Imesaṁ kho, bhikkhave, catunnaṁ oghānaṁ abhiññāya pariññāya parikkhayāya pahānāya …pe… ayaṁ ariyo aṭṭhaṅgiko maggo bhāvetabbo”ti.",
+      "sujato": "The noble eightfold path should be developed for the direct knowledge, complete understanding, finishing, and giving up of these four floods.”"
+    },
+    {
+      "from": "sn45.171:1.7",
+      "to": "sn45.171:1.7",
+      "en": "\"What is that path? It's seeing clearly, living with intention, speaking honestly, acting decently, earning a living that does no harm, making steady effort, staying mindful, and focusing deeply.\n\n\"A monk develops each of these by relying on seclusion, on fading away, and on ending, and each one matures into letting go. He develops each one so that it ends with wanting, hatred, and confusion removed. He develops each one so that it plunges into the deathless, heads for the deathless, and ends in the deathless. He develops each one so that it tilts, bends, and leans toward nirvana.\n\n\"To know the four floods directly, to understand them completely, to wear them away, and to let them go, this is the noble eightfold path to develop.\"",
+      "pali": "(Yathā esanā, evaṁ vitthāretabbaṁ.)",
+      "sujato": "(Tell in full as in the section on searches.)"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn45.171:1.8",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn45.171:1.7",
+        "problem": "The filled-in passage cuts the three-part phrase about the deathless down to one part, and \"with the support of seclusion\" and \"slants, slopes, and leans\" follow Sujato's stock wording too closely.",
+        "pali": "(Yathā esanā, evaṁ vitthāretabbaṁ.) The esanā pattern it points to has: vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ; amatogadhaṁ amataparāyanaṁ amatapariyosānaṁ; nibbānaninnaṁ nibbānapoṇaṁ nibbānapabbhāraṁ",
+        "before": "\"What is that path? It's seeing clearly, living with intention, speaking honestly, acting decently, earning a living that does no harm, making steady effort, staying mindful, and focusing deeply.\n\n\"A monk develops each of these with the support of seclusion, fading away, and ending, and each one ripens in letting go. He develops each one so that it ends with wanting, hatred, and confusion removed. He develops each one so that it ends in the deathless. He develops each one so that it slants, slopes, and leans toward nirvana.\n\n\"To know the four floods directly, to understand them completely, to wear them away, and to let them go, this is the noble eightfold path to develop.\""
+      }
+    ],
+    "open_questions": [
+      "Segment 1.7 is an editorial note to the reciter: 'Tell in full as in the section on searches' (SN 45.161 onward). Its wording was not supplied, so I filled it in, in short form, from the standard pattern: the eight steps and the four ways of developing them. Please check this against SN 45.161. If you want only what is printed here, cut the text of that passage and close the quotation at the end of 1.6.",
+      "Bhavogha is literally 'the flood of existence' or 'becoming'. I took it as wanting to go on existing, in line with bhavataṇhā; Sujato has 'desire to be reborn'. Kāmogha could likewise mean pleasures themselves as well as the wanting of them.",
+      "Diṭṭhogha is just 'the flood of views'. I left it bare: the Pāli here doesn't say 'wrong views', though that is usually how it is understood.",
+      "The Pāli of this talk only says to fill in the text as in the section on searches (SN 45.161 onward). That section was not among the segments supplied, so the formulas in the last passage, including the Pāli quoted in the correction, are from memory and should be checked against it.",
+      "Should the published version include all four ways of developing the path (seclusion, removal of wanting, the deathless, nirvana), or only the first, with the rest left to the section on searches?",
+      "Bhavogho is literally the flood of existence or becoming. The draft reads it as wanting to go on existing, close to Sujato's \"desire to be reborn\". Is it right to spell out the wanting, or should it be \"the flood of existence\"?",
+      "Amatogadha is read here as \"plunges into the deathless\". Some take ogadha as having a footing or being grounded in it. Which is better?"
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "uid": "thag1.30",
+  "status": "AI draft, not reviewed",
+  "title": "Uttiya Gets Sick",
+  "subtitle": "A short poem by a monk named Uttiya about what being sick reminded him to do. Told in plain modern English.",
+  "pali_name": "Uttiyattheragāthā",
+  "category": "Life and death",
+  "tags": [
+    "sickness",
+    "mindfulness",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:09:29.027Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0546,
+    "output_tokens": 1183
+  },
+  "passages": [
+    {
+      "from": "thag1.30:1.1",
+      "to": "thag1.30:1.4",
+      "en": "> \"When sickness came to me,  \n> I became mindful.  \n> Sickness has come to me.  \n> It's time for me not to be careless.\"",
+      "pali": "“Ābādhe me samuppanne, sati me udapajjatha; Ābādho me samuppanno, kālo me nappamajjitun”ti.",
+      "sujato": "When I was ill in the past, mindfulness arose in me. Now I am ill once more— it’s time for me to be heedful."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.30:1.5",
+      "pali": "… Uttiyo thero …"
+    },
+    {
+      "id": "thag1.30:1.6",
+      "pali": "vaggo tatiyo."
+    },
+    {
+      "id": "thag1.30:2.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "thag1.30:2.1",
+      "pali": "Nigrodho cittako thero,"
+    },
+    {
+      "id": "thag1.30:2.2",
+      "pali": "gosālathero sugandho;"
+    },
+    {
+      "id": "thag1.30:2.3",
+      "pali": "Nandiyo abhayo thero,"
+    },
+    {
+      "id": "thag1.30:2.4",
+      "pali": "thero lomasakaṅgiyo;"
+    },
+    {
+      "id": "thag1.30:2.5",
+      "pali": "Jambugāmikaputto ca,"
+    },
+    {
+      "id": "thag1.30:2.6",
+      "pali": "hārito uttiyo isīti."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Lines 1 and 3 (ābādhe me samuppanne / ābādho me samuppanno): Sujato reads two illnesses, one in the past and one now. The Pāli has no word for 'in the past' or 'once more'. It can equally describe a single illness: sickness came, mindfulness arose, and the third line is the thought that came with it. The draft adds neither 'before' nor 'again', so both readings stay open.",
+      "Line 2 (sati me udapajjatha): sati can mean mindfulness or remembering. The draft uses 'I became mindful', in line with the house wording 'staying mindful'. 'I remembered' or 'the thought came to me' is also possible, with lines 3 and 4 as what he remembered.",
+      "The verse does not name its speaker. 'Uttiya' in the title and subtitle comes from the Pāli title line (Uttiyattheragāthā). Sujato marks him as the first of more than one Uttiya in the collection.",
+      "Do lines 1 and 3 describe one sickness or two? Sujato has a past illness and a new one ('in the past', 'once more'), but the Pāli has no word for either. It can also be read as one sickness, with lines 3 and 4 as the thought that came to Uttiya when he became mindful. The draft leaves this open, which seems right."
+    ]
+  }
+}

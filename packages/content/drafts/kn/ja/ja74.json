@@ -1,0 +1,53 @@
+{
+  "uid": "ja74",
+  "status": "AI draft, not reviewed",
+  "title": "Trees That Stand Together",
+  "subtitle": "A four-line verse from the stories of the Buddha's past lives, about why it's good to have plenty of family. Told in plain modern English.",
+  "pali_name": "4. Rukkhadhammajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "family",
+    "community",
+    "nature"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:31:42.678Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0516,
+    "output_tokens": 1023
+  },
+  "passages": [
+    {
+      "from": "ja74:1.1",
+      "to": "ja74:1.4",
+      "en": "> \"It's good to have many relatives.  \n> That's true even for trees in the forest.  \n> When a tree stands alone, the wind blows it down,  \n> even a giant, a lord of the forest.\"",
+      "pali": "“Sādhū sambahulā ñātī, api rukkhā araññajā; Vāto vahati ekaṭṭhaṁ, brahantampi vanappatin”ti.",
+      "sujato": "It is well for the many relatives, the trees born in the forest. The wind sweeps off one standing alone, even the enormous lord of the forest."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja74:2.1",
+      "pali": "Rukkhadhammajātakaṁ catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The first line can be read as 'many relatives are a good thing' (the reading used here, with 'api' as 'even for trees') or, as Sujato takes it, as being about the trees themselves: it is good for relatives to be many. The point is the same either way.",
+      "'Vahati' literally means 'carries'. With wind and a lone tree it is taken here as 'blows down'; Sujato has 'sweeps off'.",
+      "'Vanappati' (literally 'lord of the forest') is also an ordinary word for a very large forest tree. The translation gives both senses: 'a giant, a lord of the forest'.",
+      "The source given is only the verse. The background story and the speaker come from the commentary, so they are not included or named in the text. The quotation marks follow the Pāli, which marks the verse as speech.",
+      "ja74:1.4: vanappati literally means 'lord of the forest' but is also an ordinary word for a large forest tree. The draft keeps the literal image, 'a giant, a lord of the forest'. Should it stay, or would 'even a huge forest tree' be plainer?"
+    ]
+  }
+}

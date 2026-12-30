@@ -1,0 +1,53 @@
+{
+  "uid": "thag1.59",
+  "status": "AI draft, not reviewed",
+  "title": "Kosalavihārin's Hut in the Forest",
+  "subtitle": "A monk describes his life in four short lines. Told in plain modern English.",
+  "pali_name": "Kosalavihārittheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "faith",
+    "simple living",
+    "solitude",
+    "mindfulness",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:10:54.101Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0555,
+    "output_tokens": 1217
+  },
+  "passages": [
+    {
+      "from": "thag1.59:1.1",
+      "to": "thag1.59:1.4",
+      "en": "> \"Faith led me to leave home and become a monk.  \n> A hut was made for me in the forest.  \n> I'm careful, and I practice hard,  \n> clearly aware and mindful.\"",
+      "pali": "“Saddhāyāhaṁ pabbajito, araññe me kuṭikā katā; Appamatto ca ātāpī, sampajāno patissato”ti.",
+      "sujato": "I went forth out of faith and built a hut in the wilderness. I’m heedful, ardent, aware, and mindful."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.59:1.5",
+      "pali": "… Kosalavihāritthero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "In 1.2, \"me kuṭikā katā\" can mean \"a hut was made by me\" or \"a hut was made for me\", since \"me\" can be instrumental or dative/genitive. Sujato takes it as the monk building it himself. The draft uses \"for me\"; if you prefer the other reading, the line would be \"I made myself a hut in the forest.\"",
+      "The verse itself doesn't name the speaker. The name Kosalavihārin in the title comes from the Pāli title line, Kosalavihārittheragāthā.",
+      "In 1.2, \"araññe me kuṭikā katā\", \"me\" can mean \"by me\" (\"I built a hut\", as Sujato takes it) or \"for me\" (\"a hut was made for me\", as in the draft). The grammar allows both, so a Pāli reader should confirm which to print, ideally after checking the commentary's background story."
+    ]
+  }
+}

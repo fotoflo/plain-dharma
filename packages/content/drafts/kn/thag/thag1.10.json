@@ -1,0 +1,99 @@
+{
+  "uid": "thag1.10",
+  "status": "AI draft, not reviewed",
+  "title": "Longing for Nothing, Here or Beyond",
+  "subtitle": "A short verse by the senior monk Puṇṇamāsa about someone who has let go of this world and the next. Told in plain modern English.",
+  "pali_name": "Puṇṇamāsattheragāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "freedom",
+    "peace",
+    "impermanence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:08:42.824Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0806,
+    "output_tokens": 2321
+  },
+  "passages": [
+    {
+      "from": "thag1.10:1.1",
+      "to": "thag1.10:1.4",
+      "en": "> He has given up longing for this world or the next,  \n> the one who has reached the end of knowledge, calm, in control of himself.  \n> Among all things, nothing sticks to him.  \n> Someone like that would know how the world arises and passes away.",
+      "pali": "“Vihari apekkhaṁ idha vā huraṁ vā, Yo vedagū samito yatatto; Sabbesu dhammesu anūpalitto, Lokassa jaññā udayabbayañcā”ti.",
+      "sujato": "A knowledge master, peaceful and self-controlled, is rid of concern for this world and the world beyond. Unsullied in the midst of all things, they’d know the arising and passing of the world."
+    },
+    {
+      "from": "thag1.10:1.5",
+      "to": "thag1.10:1.5",
+      "en": "That is the verse spoken by the senior monk Puṇṇamāsa.",
+      "pali": "Itthaṁ sudaṁ āyasmā puṇṇamāso thero gāthaṁ abhāsitthāti.",
+      "sujato": "That is how this verse was recited by the senior venerable Puṇṇamāsa."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.10:1.6",
+      "pali": "vaggo paṭhamo."
+    },
+    {
+      "id": "thag1.10:2.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "thag1.10:2.1",
+      "pali": "Subhūti koṭṭhiko thero,"
+    },
+    {
+      "id": "thag1.10:2.2",
+      "pali": "kaṅkhārevatasammato;"
+    },
+    {
+      "id": "thag1.10:2.3",
+      "pali": "Mantāṇiputto dabbo ca,"
+    },
+    {
+      "id": "thag1.10:2.4",
+      "pali": "sītavaniyo ca bhalliyo;"
+    },
+    {
+      "id": "thag1.10:2.5",
+      "pali": "Vīro pilindavaccho ca,"
+    },
+    {
+      "id": "thag1.10:2.6",
+      "pali": "puṇṇamāso tamonudoti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.10:1.1",
+        "problem": "\"Peaceful and self-controlled\" is Sujato's exact wording and \"mastered knowledge\" closely echoes his \"knowledge master\", while the bare \"He would know\" reads as stiff, unfinished English.",
+        "pali": "Yo vedagū samito yatatto; Lokassa jaññā udayabbayañca",
+        "before": "> He has given up longing for this world or the next,  \n> the one who has mastered knowledge, peaceful and self-controlled.  \n> Among all things, nothing sticks to him.  \n> He would know how the world arises and passes away."
+      }
+    ],
+    "open_questions": [
+      "1.1 \"vihari\": the form is unusual. It could look like a form of viharati (\"lives, dwells\"), but with \"apekkhaṁ\" as its object it is best read as \"removed, got rid of\", as Sujato also takes it. The draft follows that reading.",
+      "1.1 \"apekkhaṁ\": this can mean longing, expectation, or concern. The draft uses \"longing\"; Sujato has \"concern\".",
+      "1.1 \"idha vā huraṁ vā\": literally \"here or beyond\". The draft takes this as this world and the next, as Sujato does.",
+      "1.4 \"jaññā\": this is an optative, \"would know\" or \"could know\". The draft keeps \"would know\", though the sense may be close to a plain \"knows\".",
+      "1.2 \"yo\": the verse describes \"the one who\" in general, with a masculine form. The draft uses \"he\"; Sujato uses \"they\". The verse does not say outright that Puṇṇamāsa means himself.",
+      "Line 1.1, \"vihari\": the draft follows the reading \"removed, put away\" (longing), which Sujato's \"is rid of\" also supports. The form looks like it could come from viharati, \"to live or dwell\". Please confirm the \"put away\" reading.",
+      "Line 1.4, \"jaññā\" is optative: should it be \"would know\", as here, or a more general \"can know\" or \"knows\"?",
+      "Line 1.2, \"vedagū\": is \"reached the end of knowledge\" the best plain wording for this term, which plays on the brahmin title for a master of the Vedas?"
+    ]
+  }
+}

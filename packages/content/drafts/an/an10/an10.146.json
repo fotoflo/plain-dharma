@@ -1,0 +1,73 @@
+{
+  "uid": "an10.146",
+  "status": "AI draft, not reviewed",
+  "title": "The Dark Path and the Bright Path",
+  "subtitle": "The Buddha names the ten steps of a dark path and the ten steps of a bright one. Told in plain modern English.",
+  "pali_name": "Kaṇhamaggasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:55:39.566Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0769,
+    "output_tokens": 1854
+  },
+  "passages": [
+    {
+      "from": "an10.146:1.1",
+      "to": "an10.146:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Monks, I'll teach you the dark path and the bright path. Listen and pay close attention, and I'll tell you.",
+      "pali": "“Kaṇhamaggañca vo, bhikkhave, dhammaṁ desessāmi sukkamaggañca. Taṁ suṇātha …pe…",
+      "sujato": "“I will teach you the dark path and the bright path. …"
+    },
+    {
+      "from": "an10.146:1.3",
+      "to": "an10.146:1.5",
+      "en": "\"What is the dark path?\n\n1. Seeing wrongly\n2. Living with wrong intention\n3. Speaking wrongly\n4. Acting wrongly\n5. Earning a living the wrong way\n6. Making the wrong effort\n7. Being mindful in the wrong way\n8. Focusing in the wrong way\n9. Wrong knowledge\n10. Wrong freedom\n\n\"This is called the dark path.",
+      "pali": "katamo ca, bhikkhave, kaṇhamaggo? Micchādiṭṭhi …pe… micchāvimutti— ayaṁ vuccati, bhikkhave, kaṇhamaggo.",
+      "sujato": "And what is the dark path? Wrong view, wrong purpose, wrong speech, wrong action, wrong livelihood, wrong effort, wrong mindfulness, wrong immersion, wrong knowledge, and wrong freedom. This is called the dark path."
+    },
+    {
+      "from": "an10.146:1.6",
+      "to": "an10.146:1.8",
+      "en": "\"And what is the bright path?\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n9. Right knowledge\n10. Right freedom\n\n\"This is called the bright path.\"\n\n*(The first eight are often called the Noble Eightfold Path.)*",
+      "pali": "Katamo ca, bhikkhave, sukkamaggo? Sammādiṭṭhi …pe… sammāvimutti— ayaṁ vuccati, bhikkhave, sukkamaggo”ti.",
+      "sujato": "And what is the bright path? Right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, right immersion, right knowledge, and right freedom. This is called the bright path.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.146:1.9",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.146:1.1",
+        "problem": "The quotation is closed although the Buddha keeps speaking in the next passage, and the abbreviated call to listen is cut to one word instead of being finished in plain words.",
+        "pali": "Taṁ suṇātha …pe… (in full: taṁ suṇātha, sādhukaṁ manasi karotha, bhāsissāmi)",
+        "before": "The Buddha said to the monks:\n\n\"Monks, I'll teach you the dark path and the bright path. Listen.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli shortens both lists to their first and last items (micchādiṭṭhi …pe… micchāvimutti, sammādiṭṭhi …pe… sammāvimutti). The eight middle items are filled in from the standard list of ten, as Sujato also does.",
+      "The Pāli opens directly with the Buddha's words to the monks. 'The Buddha said to the monks' was added to show who is speaking, as in the published talks.",
+      "In 1.2 the Pāli is cut off after 'Listen' (suṇātha …pe…). The usual full formula adds 'pay close attention, I will speak' and the monks' reply. Only the word that is actually there was translated. Should the full formula be restored?",
+      "The house words for the eightfold path don't use 'right', so the exact Pāli pairing of micchā (wrong) and sammā (right) shows less plainly in items 1 to 8 than in 9 and 10. Would you rather have 'wrong' and 'right' throughout?"
+    ]
+  }
+}

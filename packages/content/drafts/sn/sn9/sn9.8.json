@@ -1,0 +1,78 @@
+{
+  "uid": "sn9.8",
+  "status": "AI draft, not reviewed",
+  "title": "The Monk and the Lady of the House",
+  "subtitle": "A forest god takes the shape of a housewife to shake up a monk who has grown too close to her family. Told in plain modern English.",
+  "pali_name": "Kulagharaṇīsutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "speech",
+    "patience",
+    "fear"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:22:19.188Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1271,
+    "output_tokens": 3961
+  },
+  "passages": [
+    {
+      "from": "sn9.8:1.1",
+      "to": "sn9.8:1.3",
+      "en": "Once, a monk was staying in a forest in the land of the Kosalans. At that time he had become far too involved with a certain family.\n\nA god who lived in that forest cared about the monk and wanted what was good for him. Wanting to shake him up, the god took on the appearance of the lady of that family's house, went up to him, and spoke to him in verse:",
+      "pali": "Ekaṁ samayaṁ aññataro bhikkhu kosalesu viharati aññatarasmiṁ vanasaṇḍe. Tena kho pana samayena so bhikkhu aññatarasmiṁ kule ativelaṁ ajjhogāḷhappatto viharati. Atha kho yā tasmiṁ vanasaṇḍe adhivatthā devatā tassa bhikkhuno anukampikā atthakāmā taṁ bhikkhuṁ saṁvejetukāmā yā tasmiṁ kule kulagharaṇī, tassā vaṇṇaṁ abhinimminitvā yena so bhikkhu tenupasaṅkami; upasaṅkamitvā taṁ bhikkhuṁ gāthāya ajjhabhāsi:",
+      "sujato": "At one time one of the monks was staying in the land of the Kosalans in a certain forest grove. Now at that time that monk had become too closely involved in the affairs of a certain family. The deity haunting that forest had sympathy for that monk, wanting what’s best for him. So, wanting to stir him up, they manifested in the appearance of the mistress of that family, approached the monk, and addressed him in verse:"
+    },
+    {
+      "from": "sn9.8:2.1",
+      "to": "sn9.8:2.4",
+      "en": "> \"On the riverbanks and in the rest houses,  \n> in the meeting halls and on the streets,  \n> people get together and talk:  \n> what is there between me and you?\"",
+      "pali": "“Nadītīresu saṇṭhāne, sabhāsu rathiyāsu ca; Janā saṅgamma mantenti, mañca tañca kimantaran”ti.",
+      "sujato": "“At river banks and guest houses, hotels and highways, people gather to gossip about what’s going on between you and me.”"
+    },
+    {
+      "from": "sn9.8:3.1",
+      "to": "sn9.8:4.4",
+      "en": "The monk answered:\n\n> \"There's a lot of unfriendly talk,  \n> and someone who practices hard has to put up with it.  \n> You shouldn't let it upset you,  \n> because that isn't what makes a person impure.\n>\n> \"But if you're frightened by sounds,  \n> like a swift deer in the woods,  \n> people say you have an unsteady mind,  \n> and your training won't go well.\"",
+      "pali": "“Bahūhi saddā paccūhā, khamitabbā tapassinā; Na tena maṅku hotabbaṁ, na hi tena kilissati. Yo ca saddaparittāsī, vane vātamigo yathā; Lahucittoti taṁ āhu, nāssa sampajjate vatan”ti.",
+      "sujato": "“There are many sounds echoing that a fervent ascetic must endure. They ought not be dismayed by that, for that’s not what defiles you. If you’re startled by every little sound, like a wind-deer in the wood, they’ll call you ‘flighty minded’; and your practice won’t succeed.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn9.8:2.1",
+        "problem": "The last line invents a quotation about 'her and him' and adds an explanation, 'They mean me and you', where the Pāli has only one short question about 'me and you'.",
+        "pali": "mañca tañca kimantaran",
+        "before": "> \"On the riverbanks and in the rest houses,  \n> in the meeting halls and on the streets,  \n> people get together and talk:  \n> 'What's going on between her and him?' They mean me and you.\""
+      },
+      {
+        "from": "sn9.8:3.1",
+        "problem": "The last verse follows Sujato's wording ('every ... sound', 'flighty', and 'your practice won't succeed' word for word), and 'every' is not in the Pāli.",
+        "pali": "Yo ca saddaparittāsī ... Lahucittoti taṁ āhu, nāssa sampajjate vatan",
+        "before": "The monk answered:\n\n> \"There's a lot of unfriendly talk,  \n> and someone who practices hard has to put up with it.  \n> You shouldn't let it upset you,  \n> because that isn't what makes a person impure.\n>\n> \"But if you're frightened by every sound,  \n> like a swift deer in the woods,  \n> people say you have a flighty mind,  \n> and your practice won't succeed.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli doesn't name the speaker of the last two verses. The quotation marks show a change of speaker after the first verse, so I added \"The monk answered.\" Please confirm this attribution.",
+      "`paccūhā` (3.1) is read here as \"hostile, adverse\", so the line is about unfriendly talk. Sujato takes it as sounds \"echoing\". `saddā` means both sounds and talk, so the link between \"talk\" in the first of these verses and \"sound\" in the second is less visible in English.",
+      "`mañca tañca kimantaraṁ` (2.4) is literally \"what is between me and you?\" I put the gossip in the third person and added \"They mean me and you\" to keep the Pāli's pronouns and make the line clear.",
+      "`vātamiga` (4.2) is literally \"wind-deer\". I took it as a fast deer or antelope and wrote \"swift deer\"; the exact animal is uncertain.",
+      "`ativelaṁ ajjhogāḷhappatto` (1.2) could stress spending too much time with the family or being too deeply involved with them. \"Far too involved\" leaves this open, and the Pāli doesn't say that there was an affair.",
+      "The Pāli does not name the speaker of the last two verses (3.1–4.4). The draft gives them to the monk, which fits the break in the quotation and the sense of a reply. Should 'The monk answered' stand without a note?",
+      "In 3.1, 'saddā paccūhā' is literally something like 'sounds that are obstacles' or 'contrary sounds'. The draft reads this as 'unfriendly talk', which fits the gossip in the verse before. Is that better than the more literal 'unpleasant sounds', which would link more clearly to 'sounds' in 4.1?",
+      "In 4.2, 'vātamiga' is literally 'wind-deer'. It may be the name of a kind of antelope or a way of saying the deer is as swift as the wind. Is 'swift deer' the best choice?"
+    ]
+  }
+}

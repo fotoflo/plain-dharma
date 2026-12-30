@@ -1,0 +1,85 @@
+{
+  "uid": "sn23.4",
+  "status": "AI draft, not reviewed",
+  "title": "What Needs to Be Fully Understood",
+  "subtitle": "The Buddha tells a monk named Rādha what to understand, what understanding it means, and who has done it. Told in plain modern English.",
+  "pali_name": "Pariññeyyasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:20:15.542Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0906,
+    "output_tokens": 1956
+  },
+  "passages": [
+    {
+      "from": "sn23.4:1.1",
+      "to": "sn23.4:1.2",
+      "en": "The Buddha was staying at Sāvatthī when a monk named Rādha came to see him. Rādha bowed and sat down respectfully to one side, and the Buddha said to him:",
+      "pali": "Sāvatthinidānaṁ. Āyasmā rādho yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinnaṁ kho āyasmantaṁ rādhaṁ bhagavā etadavoca:",
+      "sujato": "At Sāvatthī. Venerable Rādha went up to the Buddha, bowed, and sat down to one side. The Buddha said to him:"
+    },
+    {
+      "from": "sn23.4:2.1",
+      "to": "sn23.4:2.4",
+      "en": "\"Rādha, I'll teach you about the things that need to be fully understood, what full understanding is, and the person who has fully understood. Listen and pay close attention, and I'll tell you.\"\n\n\"Yes, sir,\" said Rādha.\n\nThe Buddha said:",
+      "pali": "“Pariññeyye ca, rādha, dhamme desessāmi pariññañca pariññātāviṁ puggalañca. Taṁ suṇāhi, sādhukaṁ manasi karohi; bhāsissāmī”ti. “Evaṁ, bhante”ti kho āyasmā rādho bhagavato paccassosi. Bhagavā etadavoca:",
+      "sujato": "“Rādha, I will teach you the things that should be completely understood, complete understanding, and the individual who has completely understood. Listen and apply your mind well, I will speak.” “Yes, sir,” Rādha replied. The Buddha said this:"
+    },
+    {
+      "from": "sn23.4:2.5",
+      "to": "sn23.4:2.7",
+      "en": "\"What are the things that need to be fully understood, Rādha?\n\n1. The **body** needs to be fully understood.\n2. **Feelings** need to be fully understood.\n3. **Perceptions** need to be fully understood.\n4. **Impulses** need to be fully understood.\n5. **Awareness** needs to be fully understood.\n\n\"These are called the things that need to be fully understood.",
+      "pali": "“katame ca, rādha, pariññeyyā dhammā? Rūpaṁ kho, rādha, pariññeyyo dhammo, vedanā pariññeyyo dhammo, saññā pariññeyyo dhammo, saṅkhārā pariññeyyo dhammo, viññāṇaṁ pariññeyyo dhammo. Ime vuccanti, rādha, pariññeyyā dhammā.",
+      "sujato": "“And what things should be completely understood? Form, feeling, perception, choices, and consciousness. These are called the things that should be completely understood."
+    },
+    {
+      "from": "sn23.4:2.8",
+      "to": "sn23.4:2.10",
+      "en": "\"And what is full understanding, Rādha? It's the end of wanting, the end of hatred, and the end of confusion. This is called full understanding.",
+      "pali": "Katamā ca, rādha, pariññā? Yo kho, rādha, rāgakkhayo dosakkhayo mohakkhayo— ayaṁ vuccati, rādha, pariññā.",
+      "sujato": "And what is complete understanding? The ending of greed, hate, and delusion. This is called complete understanding."
+    },
+    {
+      "from": "sn23.4:2.11",
+      "to": "sn23.4:2.14",
+      "en": "\"And who is the person who has fully understood, Rādha? You should say, 'Someone fully awakened': a monk with such-and-such a name, from such-and-such a clan. This is called the person who has fully understood.\"\n\n*(The original word for \"someone fully awakened\" is \"arahant.\")*",
+      "pali": "Katamo ca, rādha, pariññātāvī puggalo? ‘Arahā’tissa vacanīyaṁ. Yvāyaṁ āyasmā evaṁnāmo evaṅgotto— ayaṁ vuccati, rādha, pariññātāvī puggalo”ti.",
+      "sujato": "And what is the individual who has completely understood? It should be said: a perfected one, the venerable of such name and such clan. This is called the individual who has completely understood.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn23.4:2.15",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn23.4:2.11",
+        "problem": "\"This monk, with this name, from this clan\" sounds as if one particular monk is being pointed out, when the Pāli uses a placeholder (\"of such a name, of such a clan\"), and the note doesn't say which words \"arahant\" stands for.",
+        "pali": "‘Arahā’tissa vacanīyaṁ. Yvāyaṁ āyasmā evaṁnāmo evaṅgotto",
+        "before": "\"And who is the person who has fully understood, Rādha? You should say, 'Someone fully awakened': this monk, with this name, from this clan. This is called the person who has fully understood.\"\n\n*(The original word here is \"arahant.\")*"
+      }
+    ],
+    "open_questions": [
+      "2.13: \"Yvāyaṁ āyasmā evaṁnāmo evaṅgotto\" is a fill-in formula (\"the venerable of such-and-such a name and clan\"). I read it as pointing to any actual arahant, and rendered it \"this monk, with this name, from this clan\". \"Āyasmā\" is a respectful title for a monk, so \"monk\" is an inference from usage.",
+      "2.12: \"Arahā\" is rendered \"someone fully awakened\", following the published Kassapa talk (\"had become fully awakened\"), with a note giving the original term. Sujato has \"a perfected one\". Check that this is the preferred house wording for arahant.",
+      "2.9: \"rāga\" is rendered \"wanting\" to match the published talks' wanting, hatred and confusion. It could also be \"greed\" or \"passion\"."
+    ]
+  }
+}

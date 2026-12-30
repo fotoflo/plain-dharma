@@ -1,0 +1,65 @@
+{
+  "uid": "thig1.16",
+  "status": "AI draft, not reviewed",
+  "title": "Sleep Well, Old Woman",
+  "subtitle": "A four-line poem linked to Sumanā, who became a nun late in life. Told in plain modern English.",
+  "pali_name": "Vuḍḍhapabbajitasumanātherīgāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "aging",
+    "craving",
+    "peace",
+    "women"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:03:39.758Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.07,
+    "output_tokens": 1928
+  },
+  "passages": [
+    {
+      "from": "thig1.16:1.1",
+      "to": "thig1.16:1.4",
+      "en": "> \"Sleep happily, old woman,  \n> wrapped in the cloth you made,  \n> because your wanting has gone quiet.  \n> You've grown cool. You've reached nirvana.\"",
+      "pali": "“Sukhaṁ tvaṁ vuḍḍhike sehi, katvā coḷena pārutā; Upasanto hi te rāgo, sītibhūtāsi nibbutā”ti.",
+      "sujato": "Sleep softly, old lady, wrapped in the cloth you sewed yourself; for your desire has been quelled, you’re cooled and quenched."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig1.16:2.1",
+      "pali": "… Sumanā vuḍḍhapabbajitā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig1.16:1.1",
+        "problem": "The draft drops \"hi\" (because), which gives the reason she can rest, turns \"nibbutā\" (gone out, quenched, the word behind nirvana) into a vague \"free\", and narrows \"coḷena\" (cloth) to \"robe\".",
+        "pali": "coḷena pārutā; Upasanto hi te rāgo, sītibhūtāsi nibbutā",
+        "before": "> \"Lie down and be at ease, old woman,  \n> wrapped in the robe you made.  \n> Your wanting has gone quiet.  \n> You've grown cool. You are free.\""
+      }
+    ],
+    "open_questions": [
+      "The verse does not say who is speaking. The commentary takes it as the Buddha's words to Sumanā, which she later repeated as her own. The translation leaves the speaker unnamed.",
+      "\"Nibbutā\" literally means quenched or gone out, like a fire, and is related to the word nirvana. \"You are free\" is plain but loses the fire image, though \"cool\" keeps part of it. \"Your fire is out\" would be closer, but could be misread as a loss of spirit.",
+      "\"Katvā coḷena pārutā\" is literally \"having made [it], wrapped in cloth\". The object of \"made\" is unstated. I follow the usual reading that she made the robe herself from pieces of cloth.",
+      "\"Sehi\" can mean \"lie down\" or \"sleep\". The title uses \"sleep\" and the verse uses \"lie down\", so you may want to pick one.",
+      "\"Rāga\" is rendered as \"wanting\", to match the published talks. It could also be \"desire\" or \"passion\".",
+      "\"Nibbutā\" literally means \"gone out\" or \"quenched\", like a fire, and it follows \"sītibhūtā\" (grown cool). The correction says \"You've reached nirvana\" to keep the doctrine clear. Would \"your fire has gone out\" be better, to keep the image?",
+      "\"Katvā coḷena pārutā\" is terse: \"katvā\" (having made) has no stated object. The correction takes it as the cloth she made herself. Is that the best reading?",
+      "The verse does not say who is speaking. The commentary tradition treats it as the Buddha's words to Sumanā, but the text here only shows that someone is addressing her. Should the page say so in a note?"
+    ]
+  }
+}

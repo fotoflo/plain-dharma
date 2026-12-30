@@ -1,0 +1,51 @@
+{
+  "uid": "thag1.73",
+  "status": "AI draft, not reviewed",
+  "title": "Why Māṇava Left Home",
+  "subtitle": "A short poem by a monk named Māṇava about the three sights that made him leave home. Told in plain modern English.",
+  "pali_name": "Māṇavattheragāthā",
+  "category": "Life and death",
+  "tags": [
+    "death",
+    "aging",
+    "sickness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:11:33.127Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0536,
+    "output_tokens": 1069
+  },
+  "passages": [
+    {
+      "from": "thag1.73:1.1",
+      "to": "thag1.73:1.4",
+      "en": "> I saw someone old, and someone in pain, struck by sickness.  \n> I saw someone dead, whose life had run out.  \n> So I left home and became a monk,  \n> and gave up the pleasures that delight the mind.",
+      "pali": "“Jiṇṇañca disvā dukhitañca byādhitaṁ, Matañca disvā gatamāyusaṅkhayaṁ; Tato ahaṁ nikkhamitūna pabbajiṁ, Pahāya kāmāni manoramānī”ti.",
+      "sujato": "Seeing an old person, and one suffering from disease, and a corpse come to the end of life, I went forth, becoming a wanderer, and giving up the pleasures of the senses."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.73:1.5",
+      "pali": "… Māṇavo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "In line 1, 'dukhitañca byādhitaṁ' is read as one person, in pain and sick, following Sujato. The syntax could also allow 'dukhita' (suffering) to be a separate person, but the usual set of old age, sickness and death supports three sights.",
+      "'Kāmāni manoramānī' is translated as 'the pleasures that delight the mind'. Kāmāni can mean either the pleasures themselves or the things that give pleasure. Sujato's 'pleasures of the senses' does not translate manorama ('delighting the mind') separately.",
+      "The verse does not name its speaker. The name Māṇava in the title and subtitle comes from the Pāli title line, Māṇavattheragāthā."
+    ]
+  }
+}

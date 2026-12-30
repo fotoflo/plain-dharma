@@ -1,0 +1,101 @@
+{
+  "uid": "cp32",
+  "status": "AI draft, not reviewed",
+  "title": "The King Who Kept His Promise to a Man-Eater",
+  "subtitle": "The Buddha remembers a past life as King Sutasoma, who gave his word to the man who meant to kill him. Told in plain modern English.",
+  "pali_name": "Sutasomacariya",
+  "category": "The Buddha and his students",
+  "tags": [
+    "honesty",
+    "kings",
+    "death",
+    "violence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:28:17.844Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1223,
+    "output_tokens": 3479
+  },
+  "passages": [
+    {
+      "from": "cp32:1.1",
+      "to": "cp32:1.4",
+      "en": "> \"Another time, when I was Sutasoma,  \n> a king who ruled the land,  \n> a man-eater caught me,  \n> and I remembered my promise to a brahmin.",
+      "pali": "“Punāparaṁ yadā homi, sutasomo mahīpati; Gahito porisādena, brāhmaṇe saṅgaraṁ sariṁ.",
+      "sujato": "“Then again when I was Sutasoma, Lord of the Earth, captured by a cannibal I remembered my promise to a brahmin."
+    },
+    {
+      "from": "cp32:2.1",
+      "to": "cp32:2.4",
+      "en": "> \"He had taken a hundred men of the ruling class  \n> and strung them up through the palms of their hands.  \n> He left them there to wither,  \n> and he brought me to be sacrificed.",
+      "pali": "Khattiyānaṁ ekasataṁ, āvuṇitvā karattale; Etesaṁ pamilāpetvā, yaññatthe upanayī mamaṁ.",
+      "sujato": "A hundred aristocrat warriors he strung up by their hands. Having drained their blood, he brought me for sacrifice."
+    },
+    {
+      "from": "cp32:3.1",
+      "to": "cp32:3.4",
+      "en": "> \"The man-eater asked me,  \n> 'Do you want me to let you go?  \n> I'll do as you wish,  \n> if you'll come back to me.'",
+      "pali": "Apucchi maṁ porisādo, ‘kiṁ tvaṁ icchasi nissajaṁ; Yathāmati te kāhāmi, yadi me tvaṁ punehisi’.",
+      "sujato": "The cannibal asked me, ‘What do you wish for—release? I shall act as you think, so long as you will return.’"
+    },
+    {
+      "from": "cp32:4.1",
+      "to": "cp32:4.4",
+      "en": "> \"I gave him my word  \n> that I'd come back at dawn.  \n> I went to my lovely city,  \n> and then I handed over my kingdom.",
+      "pali": "Tassa paṭissuṇitvāna, paṇhe āgamanaṁ mama; Upagantvā puraṁ rammaṁ, rajjaṁ niyyādayiṁ tadā.",
+      "sujato": "I promised him that I would return at dawn. I went to the delightful city and then renounced kingship."
+    },
+    {
+      "from": "cp32:5.1",
+      "to": "cp32:5.4",
+      "en": "> \"I remembered the way of good people,  \n> the ancient way the Buddhas had followed.  \n> I gave money to the brahmin,  \n> and I went back to the man-eater.",
+      "pali": "Anussaritvā sataṁ dhammaṁ, pubbakaṁ jinasevitaṁ; Brāhmaṇassa dhanaṁ datvā, porisādaṁ upāgamiṁ.",
+      "sujato": "Recollecting the true Dhamma, fostered by former Victors, I gave money to the brahmin, and returned to the cannibal."
+    },
+    {
+      "from": "cp32:6.1",
+      "to": "cp32:6.6",
+      "en": "> \"I had no doubt about it,  \n> whether he would kill me or not.  \n> To keep my words true,  \n> I went to give up my life.  \n> No one equals me in truth.  \n> This is my perfection of truth.\"\n\n*(The perfections are the good qualities the Buddha built up over many lives before he woke up. Truth is one of them.)*",
+      "pali": "Natthi me saṁsayo tattha, Ghātayissati vā na vā; Saccavācānurakkhanto, Jīvitaṁ cajitumupāgamiṁ; Saccena me samo natthi, Esā me saccapāramī”ti.",
+      "sujato": "I had no doubt that he was going to kill me. Protecting my truthful speech, I went to give up my life. There is no one to equal my truthfulness: this is my perfection of truth.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "cp32:7.1",
+      "pali": "Sutasomacariyaṁ dvādasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "cp32:5.1",
+        "problem": "\"His money\" suggests the money already belonged to the brahmin or was owed to him, but the Pāli only says the king gave him money.",
+        "pali": "Brāhmaṇassa dhanaṁ datvā",
+        "before": "> \"I remembered the way of good people,  \n> the ancient way the Buddhas had followed.  \n> I gave the brahmin his money,  \n> and I went back to the man-eater."
+      }
+    ],
+    "open_questions": [
+      "cp32:2.1: ekasataṁ can mean 'one hundred' or 'a hundred and one'. I used 'a hundred', as Sujato does.",
+      "cp32:2.2: āvuṇitvā karattale is read as strung up through the palms, since the verb is used for threading or piercing. Sujato has 'strung up by their hands'.",
+      "cp32:2.3: pamilāpetvā literally means 'having made them wither'. Sujato takes this as draining their blood. I kept the literal sense, since the Pāli doesn't mention blood.",
+      "cp32:3.2: nissajaṁ is grammatically difficult. I read the line as 'Do you want to be released?', which agrees with Sujato's sense.",
+      "cp32:5.1: sataṁ dhammaṁ could be 'the way of good people' or 'the true teaching'. I took sataṁ as the genitive plural, 'of the good'. Sujato has 'the true Dhamma'.",
+      "cp32:5.2: jina ('victor') is rendered as 'Buddhas', its usual reference here. The image of victory is lost.",
+      "cp32:6.1-6.2: the Pāli says 'I had no doubt there, whether he will kill or not'. This may mean he was certain he would be killed (Sujato), or that the question did not make him waver. I kept the wording open.",
+      "cp32:2.1 ekasataṁ: this can mean \"a hundred\" or \"a hundred and one\", as it is often taken in the Jātaka stories. The draft follows \"a hundred\", as Sujato does.",
+      "cp32:2.3 pamilāpetvā literally means \"having made them wither\". The draft keeps the withering, while Sujato has their blood being drained. Should the plain sense stand?",
+      "cp32:6.1-6.2 Natthi me saṁsayo tattha, ghātayissati vā na vā: the draft reads this as the king having no doubt or wavering over whether he would be killed or not. Sujato reads it as certainty that he would be killed. The words \"vā na vā\" (\"or not\") favour the draft, but a Pāli reader should confirm."
+    ]
+  }
+}

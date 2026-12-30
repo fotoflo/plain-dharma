@@ -1,0 +1,85 @@
+{
+  "uid": "an8.5",
+  "status": "AI draft, not reviewed",
+  "title": "Eight Things That Come and Go",
+  "subtitle": "The four pairs of ups and downs that everyone in the world goes through, and how a wise person meets them. Told in plain modern English.",
+  "pali_name": "Paṭhamalokadhammasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "impermanence",
+    "peace",
+    "wisdom",
+    "mindfulness",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:58:24.883Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0973,
+    "output_tokens": 2461
+  },
+  "passages": [
+    {
+      "from": "an8.5:1.1",
+      "to": "an8.5:1.4",
+      "en": "\"Monks, eight things in life keep circling around the world, and the world keeps circling around them. Which eight?\n\n1. Gain\n2. Loss\n3. Fame\n4. Disgrace\n5. Blame\n6. Praise\n7. Pleasure\n8. Pain\n\n\"These eight things keep circling around the world, and the world keeps circling around them.",
+      "pali": "“Aṭṭhime, bhikkhave, lokadhammā lokaṁ anuparivattanti, loko ca aṭṭha lokadhamme anuparivattati. Katame aṭṭha? Lābho ca, alābho ca, yaso ca, ayaso ca, nindā ca, pasaṁsā ca, sukhañca, dukkhañca. Ime kho, bhikkhave, aṭṭha lokadhammā lokaṁ anuparivattanti, loko ca ime aṭṭha lokadhamme anuparivattatīti.",
+      "sujato": "“Mendicants, the eight worldly conditions revolve around the world, and the world revolves around the eight worldly conditions. What eight? Gain and loss, fame and disgrace, blame and praise, pleasure and pain. These eight worldly conditions revolve around the world, and the world revolves around these eight worldly conditions."
+    },
+    {
+      "from": "an8.5:2.1",
+      "to": "an8.5:2.4",
+      "en": "> \"Gain and loss, fame and disgrace,  \n> blame and praise, pleasure and pain:  \n> in human life, these things don't last.  \n> They're not forever. They're bound to change.",
+      "pali": "Lābho alābho ca yasāyaso ca, Nindā pasaṁsā ca sukhaṁ dukhañca; Ete aniccā manujesu dhammā, Asassatā vipariṇāmadhammā.",
+      "sujato": "Gain and loss, fame and disgrace, blame and praise, and pleasure and pain. These qualities among mankind are impermanent, transient, and perishable."
+    },
+    {
+      "from": "an8.5:3.1",
+      "to": "an8.5:3.4",
+      "en": "> \"Someone wise and mindful knows them  \n> and sees that they're bound to change.  \n> The things they like don't shake their mind.  \n> The things they don't like stir up no anger.",
+      "pali": "Ete ca ñatvā satimā sumedho, Avekkhati vipariṇāmadhamme; Iṭṭhassa dhammā na mathenti cittaṁ, Aniṭṭhato no paṭighātameti.",
+      "sujato": "An intelligent and mindful person knows these things, seeing that they’re perishable. Desirable things don’t disturb their mind, nor are they repelled by the undesirable."
+    },
+    {
+      "from": "an8.5:4.1",
+      "to": "an8.5:4.4",
+      "en": "> \"They're no longer for things or against them:  \n> both are scattered, ended, gone.  \n> They know the place without dust or sorrow.  \n> They understand rightly. They've gone beyond becoming.\"",
+      "pali": "Tassānurodhā atha vā virodhā, Vidhūpitā atthaṅgatā na santi; Padañca ñatvā virajaṁ asokaṁ, Sammappajānāti bhavassa pāragū”ti.",
+      "sujato": "Both favoring and opposing are cleared and disappeared, they are no more. Knowing the stainless, sorrowless state, they who have gone beyond rebirth <j>understand rightly.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an8.5:4.5",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an8.5:4.1",
+        "problem": "The draft drops \"tassa\" (\"his/their\"), so the first two lines read as a general claim that liking and opposing are gone, when the Pāli says this only of the wise person; \"all\" before \"becoming\" is also added.",
+        "pali": "Tassānurodhā atha vā virodhā, vidhūpitā atthaṅgatā na santi; ... bhavassa pāragū",
+        "before": "> \"Being for things, being against them:  \n> both are scattered, ended, gone.  \n> They know the place without dust or sorrow.  \n> They understand rightly. They've gone beyond all becoming.\""
+      }
+    ],
+    "open_questions": [
+      "1.1 lokadhammā (\"worldly conditions\") has no natural plain equivalent. I used \"things in life\" in the prose, since the segment itself says how they relate to the world.",
+      "1.1 anuparivattati can mean \"revolve around\" or \"follow along after\". I took it as circling, in both directions, which agrees with Sujato.",
+      "3.4 paṭighātameti: paṭighāta can mean repulsion, resistance or anger. I chose \"stir up no anger\"; \"they don't push away what they don't like\" is also possible.",
+      "4.3 pada (\"state\" or \"place\") refers to nirvana, though the Pāli doesn't name it. I kept \"the place without dust or sorrow\" and did not add a note.",
+      "4.4 bhavassa pāragū: bhava is \"becoming\" or continued existence. Sujato has \"rebirth\". I used \"becoming\" to match the wording in the published talks.",
+      "The source gives no opening scene and doesn't name the speaker, so none was added. The published talk may want \"The Buddha said to the monks:\" as in Eight Excuses to Lie Down.",
+      "an8.5:4.4: \"bhavassa pāragū\" is literally \"gone to the far shore of becoming (or existence)\". \"Gone beyond becoming\" matches the house phrase \"no more becoming\", but would \"gone beyond being reborn\" be clearer to a new reader without narrowing bhava too much?"
+    ]
+  }
+}

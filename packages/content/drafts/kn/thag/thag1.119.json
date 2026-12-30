@@ -1,0 +1,55 @@
+{
+  "uid": "thag1.119",
+  "status": "AI draft, not reviewed",
+  "title": "Go and Meditate, Gotama",
+  "subtitle": "A short poem by the monk Vajjiputta, telling another monk to leave the chatter and meditate. Told in plain modern English.",
+  "pali_name": "Vajjiputtattheragāthā",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "effort",
+    "solitude"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:13:22.625Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0706,
+    "output_tokens": 1895
+  },
+  "passages": [
+    {
+      "from": "thag1.119:1.1",
+      "to": "thag1.119:1.4",
+      "en": "> \"Go into the thicket, to the foot of a tree,  \n> and place nirvana in your heart.  \n> Meditate, Gotama, and don't be careless.  \n> What good will this chatter do you?\"\n\n*(\"Gotama\" here isn't the Buddha. It's traditionally taken to be Ānanda, his cousin and attendant, who had the same family name.)*",
+      "pali": "“Rukkhamūlagahanaṁ pasakkiya, Nibbānaṁ hadayasmiṁ opiya; Jhāya gotama mā ca pamādo, Kiṁ te biḷibiḷikā karissatī”ti.",
+      "sujato": "You’ve left for the jungle, the root of a tree, having laid extinguishment in your heart. Meditate, Gotama, don’t be negligent! What use is this hullabaloo to you?"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.119:1.5",
+      "pali": "… Vajjiputto thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The verse only says \"Gotama\". That this means Ānanda comes from the commentarial tradition and from the parallel verse in SN 9.5, where a deity speaks it to Ānanda. The note and the subtitle's \"another monk\" depend on this.",
+      "\"Pasakkiya\" and \"opiya\" are read as absolutives (\"having gone into\", \"having placed\") that share the force of the command \"jhāya\" (\"meditate\"), so they are translated as instructions. Sujato takes them as things already done: \"You've left for the jungle... having laid extinguishment in your heart.\"",
+      "\"Biḷibiḷikā\" is a rare word that imitates the sound of babble. It is translated as \"chatter\"; it could also mean fuss or commotion. Tradition links it to Ānanda spending his time talking with laypeople.",
+      "\"Nibbānaṁ hadayasmiṁ opiya\" is kept literal as \"place nirvana in your heart\". It probably means setting the heart on nirvana as the goal, not having already reached it.",
+      "1.1-1.2: 'pasakkiya' and 'opiya' are absolutives ('having gone into', 'having placed'). The draft reads them as part of the command that follows ('Go into the thicket... place nirvana in your heart'), while Sujato takes them as already done ('You've left for the jungle'). The draft's reading is well supported by the imperative 'jhāya', but a Pāli reader may want to confirm it.",
+      "1.4: 'biḷibiḷikā' is a rare, sound-imitating word. 'Chatter' fits the traditional explanation that Ānanda was spending his time talking with lay people, but it could also mean fuss or commotion more generally.",
+      "The verse itself only says 'Gotama'. That this is Ānanda comes from the commentary and from the parallel in SN 9.5, where a deity speaks the same verse to Ānanda. The note says 'traditionally taken to be', which seems right; decide whether the parallel should be mentioned."
+    ]
+  }
+}

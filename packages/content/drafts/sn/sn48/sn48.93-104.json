@@ -1,0 +1,75 @@
+{
+  "uid": "sn48.93-104",
+  "status": "AI draft, not reviewed",
+  "title": "Twelve Talks on Work That Takes Strength",
+  "subtitle": "A one-line instruction to tell twelve talks in full, and a short verse listing them. Told in plain modern English.",
+  "pali_name": "Balakaraṇīyavagga",
+  "category": "Working with your mind",
+  "tags": [
+    "effort",
+    "faith",
+    "mindfulness",
+    "focus",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:02:26.773Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0985,
+    "output_tokens": 3169
+  },
+  "passages": [
+    {
+      "from": "sn48.93-104:1.1",
+      "to": "sn48.93-104:1.1",
+      "en": "(The chapter on work that takes strength should be told here in full.)\n\n*(The original doesn't write these twelve talks out here. The full pattern is in an earlier chapter with the same name, SN 45.149-160, where the subject is the eightfold path. This part of the collection is about five abilities to build in yourself, often called the Five Faculties: faith, energy, mindfulness, stillness, and wisdom.)*",
+      "pali": "(Balakaraṇīyavaggo vitthāretabbo.)",
+      "sujato": "(Tell in full as in the chapter on hard work at SN 45.149–160.)"
+    },
+    {
+      "from": "sn48.93-104:2.0",
+      "to": "sn48.93-104:2.4",
+      "heading": "The List of Talks",
+      "en": "Here is the verse that lists them:\n\n> Strength, seeds, and dragons,  \n> a tree, a pot, and a spike of grain,  \n> the sky, and two about clouds,  \n> a ship, visitors, and a river.",
+      "pali": "Tassuddānaṁ Balaṁ bījañca nāgo ca, rukkho kumbhena sūkiyā; Ākāsena ca dve meghā, nāvā āgantukā nadīti.",
+      "sujato": "Hard work, seeds, and dragons, a tree, a pot, and a spike, the atmosphere, and two on clouds, a ship, a guest house, and a river."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn48.93-104:1.1",
+        "problem": "The note calls the subject \"five strengths of mind\", which confuses the five faculties (indriya), the subject of SN 48, with the five powers or strengths (bala), which have their own collection at SN 50; next to a chapter named for \"strength\" this misleads the reader.",
+        "pali": "Balakaraṇīyavaggo vitthāretabbo (in the Indriyasaṁyutta, SN 48; the balas are SN 50)",
+        "before": "(The chapter on work that takes strength should be told here in full.)\n\n*(The original doesn't write these twelve talks out here. The full pattern is in an earlier chapter with the same name, SN 45.149-160, where the subject is the eightfold path. This part of the collection is about five strengths of mind: faith, energy, mindfulness, stillness, and wisdom.)*"
+      },
+      {
+        "from": "sn48.93-104:2.0",
+        "problem": "The last line repeats Sujato's wording exactly, and \"a guest house\" is his expansion: the Pāli word here means visitors or guests.",
+        "pali": "nāvā āgantukā nadīti",
+        "before": "Here is the verse that lists them:\n\n> Strength, seeds, and dragons,  \n> a tree, a pot, and a spike of grain,  \n> the sky, and two about clouds,  \n> a ship, a guest house, and a river."
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is only an instruction to expand the chapter, plus a summary verse. I have not written out the twelve talks. Should Plain Dharma publish this as a stub, link it to SN 45.149-160, or skip it?",
+      "The italic note naming SN 45.149-160 and the five faculties (indriya) is editorial. The reference comes from Sujato's version, and the five faculties come from this collection's subject (Indriya Saṁyutta), not from these segments. Please check that you want it, and that 'strengths of mind' won't be confused with the five powers (bala).",
+      "'Balakaraṇīya' is literally 'to be done with strength'. I used 'work that takes strength' for the chapter and 'strength' for 'bala' in the verse, where Sujato has 'hard work' for both.",
+      "'Sūkiyā' is taken as the sharp spike or beard of rice or barley, following the simile in the parallel chapter. 'Of grain' is added so that it isn't read as a metal spike.",
+      "'Nāga' can mean a dragon-like serpent, an elephant, or a great being. 'Dragons' follows the parallel talk, where nāgas grow in the mountains and go down to the ocean. The Pāli in the verse is singular.",
+      "'Āgantukā' literally means 'visitors'. I used 'guest house' because the parallel talk is about a guest house where people come to stay from every direction.",
+      "Should nāga in the verse stay \"dragons\" (also Sujato's choice), or be \"serpents\" or \"nāgas\"? It should match whatever is used for the talk it points to, SN 45.151.",
+      "āgantukā literally means visitors, but the talk it points to (SN 45.159) is built on the image of a guest house. Is \"visitors\" or \"a guest house\" better as the label here?",
+      "What should the house word for indriya (the five faculties) be, so that it stays distinct from bala (the five powers) across SN 48 and SN 50?"
+    ]
+  }
+}

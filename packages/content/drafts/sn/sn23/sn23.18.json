@@ -1,0 +1,69 @@
+{
+  "uid": "sn23.18",
+  "status": "AI draft, not reviewed",
+  "title": "Not Yours by Nature",
+  "subtitle": "A monk named Rādha asks the Buddha which things are not self by nature. Told in plain modern English.",
+  "pali_name": "Anattadhammasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "not-self",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:21:58.895Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0803,
+    "output_tokens": 2097
+  },
+  "passages": [
+    {
+      "from": "sn23.18:1.1",
+      "to": "sn23.18:1.4",
+      "en": "The Buddha was staying at Sāvatthī. A monk named Rādha sat down to one side and asked him:\n\n\"Sir, people talk about things that are 'not self by nature.' What is it that's not self by nature?\"",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho āyasmā rādho bhagavantaṁ etadavoca: “‘anattadhammo, anattadhammo’ti, bhante, vuccati. Katamo nu kho, bhante, anattadhammo”ti?",
+      "sujato": "At Sāvatthī. Seated to one side, Venerable Rādha said to the Buddha: “Sir, they speak of having ‘not-self nature’. What has a nature of not-self?”"
+    },
+    {
+      "from": "sn23.18:1.5",
+      "to": "sn23.18:1.5",
+      "en": "\"The body is not self by nature, Rādha. Feelings are not self by nature. Perceptions are not self by nature. Impulses are not self by nature. Awareness is not self by nature.\"\n\n*(These five are often called the Five Aggregates.)*",
+      "pali": "“Rūpaṁ kho, rādha, anattadhammo, vedanā anattadhammo, saññā anattadhammo, saṅkhārā anattadhammo, viññāṇaṁ anattadhammo.",
+      "sujato": "“Rādha, form, feeling, perception, choices, and consciousness have a nature of not-self."
+    },
+    {
+      "from": "sn23.18:1.6",
+      "to": "sn23.18:1.7",
+      "en": "\"When a well-taught student of the noble ones sees this, they lose interest in the body, in feelings, in perceptions, in impulses, and in awareness. Losing interest, their desire fades away. When it fades, they're free. And when they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "Evaṁ passaṁ …pe… nāparaṁ itthattāyāti pajānātī”ti.",
+      "sujato": "Seeing this … They understand: ‘… there is nothing further for this place.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn23.18:1.8",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Anattadhammo can be read as 'having the nature of not-self' or as 'a not-self thing'. I followed the first, which matches Sujato and the parallel talks in this chapter (such as those on what is impermanent by nature).",
+      "Segments 1.6 and 1.7 are abbreviated in the Pāli (…pe…). I filled them in from the standard passage: the well-taught noble disciple loses interest in each of the five, desire fades, the mind is freed, and they know it is freed.",
+      "Nibbindati is given as 'lose interest in'. It is often translated as 'become disillusioned with' or 'be repelled by', which are stronger.",
+      "Nāparaṁ itthattāya literally means something like 'nothing further for this state of existence'. I used the wording of the published talks, 'there is no more becoming'.",
+      "The title 'Not Yours by Nature' is a plain paraphrase. The Pāli title is closer to 'Not Self by Nature', which may be preferred if a more literal title is wanted.",
+      "The title 'Not Yours by Nature' says 'not yours', but the Pāli here says only anattadhammo, 'not self by nature'. 'Not mine' (netaṁ mama) is a separate phrase that does not appear in this talk. Would 'Not Self by Nature' be a more exact title?",
+      "anattadhammo can be read as 'having the nature of not-self' (the draft's reading, and Sujato's) or as 'a thing that is not self'. The draft's reading is well supported by the parallel compounds in this chapter, such as khayadhammo and vayadhammo, but a Pāli reader may want to confirm it.",
+      "The Pāli at 1.6 is abbreviated (…pe…). The draft fills it in with the standard passage (sutavā ariyasāvako … nibbindati … virajjati … vimuccati). Is 'lose interest in' strong enough for nibbindati, which can also mean being disenchanted with or weary of something?"
+    ]
+  }
+}

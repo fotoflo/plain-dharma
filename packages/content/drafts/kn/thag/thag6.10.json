@@ -1,0 +1,102 @@
+{
+  "uid": "thag6.10",
+  "status": "AI draft, not reviewed",
+  "title": "Sumana, the Seven-Year-Old Novice",
+  "subtitle": "A young novice remembers the day he fetched water from a faraway lake, and what the Buddha said when he saw him. Told in plain modern English.",
+  "pali_name": "Sumanattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "teachers",
+    "peace"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:18:38.905Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1056,
+    "output_tokens": 2738
+  },
+  "passages": [
+    {
+      "from": "thag6.10:1.1",
+      "to": "thag6.10:1.4",
+      "en": "> \"I was seven years old,  \n> and I'd only just become a novice,  \n> when I used my psychic powers to defeat  \n> the serpent king, whose own powers were great.",
+      "pali": "“Yadā navo pabbajito, jātiyā sattavassiko; Iddhiyā abhibhotvāna, pannagindaṁ mahiddhikaṁ.",
+      "sujato": "I was only seven years old and had just gone forth when I overcame the mighty serpent king with my psychic powers."
+    },
+    {
+      "from": "thag6.10:2.1",
+      "to": "thag6.10:2.4",
+      "en": "> \"I was bringing water for my teacher  \n> from the great lake Anotatta.  \n> The Buddha saw me,  \n> and this is what he said:",
+      "pali": "Upajjhāyassa udakaṁ, anotattā mahāsarā; Āharāmi tato disvā, maṁ satthā etadabravi”.",
+      "sujato": "I brought water for my mentor from the great lake Anotatta. When he saw me, my teacher declared:"
+    },
+    {
+      "from": "thag6.10:3.1",
+      "to": "thag6.10:3.4",
+      "en": "> \"'Sāriputta, look at this  \n> little boy coming,  \n> carrying a pot of water,  \n> his mind perfectly still within.",
+      "pali": "“Sāriputta imaṁ passa, āgacchantaṁ kumārakaṁ; Udakakumbhamādāya, ajjhattaṁ susamāhitaṁ.",
+      "sujato": "“Sāriputta, see this young boy coming, carrying a water pot, serene inside himself."
+    },
+    {
+      "from": "thag6.10:4.1",
+      "to": "thag6.10:4.4",
+      "en": "> \"'The way he behaves inspires trust,  \n> and he carries himself beautifully.  \n> He is Anuruddha's novice,  \n> and he's confident in his psychic powers.",
+      "pali": "Pāsādikena vattena, kalyāṇairiyāpatho; Sāmaṇeronuruddhassa, iddhiyā ca visārado.",
+      "sujato": "His conduct inspires confidence, he is of lovely deportment: he is Anuruddha’s novice, self-assured in psychic powers."
+    },
+    {
+      "from": "thag6.10:5.1",
+      "to": "thag6.10:5.4",
+      "en": "> \"'A thoroughbred, made one by a thoroughbred.  \n> A good person, made good by a good person.  \n> Anuruddha guided him and trained him,  \n> and Anuruddha's own task is done.",
+      "pali": "Ājānīyena ājañño, sādhunā sādhukārito; Vinīto anuruddhena, katakiccena sikkhito.",
+      "sujato": "Made a thoroughbred by a thoroughbred, made good by the good, educated and trained by Anuruddha, who has completed his task."
+    },
+    {
+      "from": "thag6.10:6.1",
+      "to": "thag6.10:6.4",
+      "en": "> \"'He has reached the highest peace.  \n> He has seen for himself what can't be shaken.  \n> This novice, Sumana, wishes:  \n> \"May no one know about me.\"'\"",
+      "pali": "So patvā paramaṁ santiṁ, sacchikatvā akuppataṁ; Sāmaṇero sa sumano, mā maṁ jaññāti icchatī”ti.",
+      "sujato": "Having attained ultimate peace and witnessed the unshakable, that novice Sumana has the wish: ‘May no one find me out!’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag6.10:6.5",
+      "pali": "… Sumano thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag6.10:1.1",
+        "problem": "\"Mighty\" (also Sujato's word) hides that the serpent king has great psychic powers too, which the Pāli marks by using the same word, iddhi, for both of them.",
+        "pali": "Iddhiyā abhibhotvāna, pannagindaṁ mahiddhikaṁ",
+        "before": "> \"I was seven years old,  \n> and I'd only just become a novice,  \n> when I used my psychic powers to defeat  \n> the mighty king of the serpents."
+      },
+      {
+        "from": "thag6.10:6.1",
+        "problem": "\"And now\" and \"one\" are not in the Pāli, which only says that the novice Sumana wishes not to be known.",
+        "pali": "Sāmaṇero sa sumano, mā maṁ jaññāti icchati",
+        "before": "> \"'He has reached the highest peace.  \n> He has seen for himself what can't be shaken.  \n> And now this novice, Sumana, has one wish:  \n> \"Don't let anyone know about me.\"'\""
+      }
+    ],
+    "open_questions": [
+      "1.1: 'pabbajito' only says he had gone forth. I wrote 'become a novice' because 4.3 and 6.3 call him a sāmaṇera.",
+      "2.1 and 2.4: The Pāli uses two different words, 'upajjhāya' (his mentor, Anuruddha) and 'satthā' (the Teacher). I took 'satthā' as the Buddha, its usual meaning, and named him so the two aren't confused.",
+      "2.3: 'disvā' has no stated subject or object. I read it, as Sujato does, as the Buddha seeing Sumana.",
+      "5.4: 'katakiccena' (one whose task is done) is instrumental, so I took it as describing Anuruddha, not Sumana.",
+      "6.4: 'mā maṁ jaññā' is literally 'may he/one not know me'. I read it as a wish that nobody find out what he has attained, but the verse doesn't spell out what is to stay unknown.",
+      "6.4 mā maṁ jaññā: the verse doesn't say what Sumana wants kept unknown. It could be his attainment, his powers, or himself in general. The translation leaves it open. Should a note say more?",
+      "The subtitle calls Anotatta \"faraway\", which the verses don't say. Keep it as common knowledge about the lake, or change it to \"a great lake\" (mahāsarā)?"
+    ]
+  }
+}

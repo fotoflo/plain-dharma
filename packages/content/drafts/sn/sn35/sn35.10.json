@@ -1,0 +1,81 @@
+{
+  "uid": "sn35.10",
+  "status": "AI draft, not reviewed",
+  "title": "Sights, Sounds, and Thoughts Don't Last",
+  "subtitle": "A very short talk on how to treat what you sense and think, in the past, the future, and right now. Told in plain modern English.",
+  "pali_name": "Bāhirāniccātītānāgatasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:47:43.490Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0918,
+    "output_tokens": 2479
+  },
+  "passages": [
+    {
+      "from": "sn35.10:1.1",
+      "to": "sn35.10:1.5",
+      "en": "\"Monks, the sights of the past and the future don't last, to say nothing of the sights of right now.\n\n\"A well-taught student of the noble ones sees this. So they don't long for sights from the past, and they don't look forward with delight to sights in the future. As for the sights of right now, they practice to grow tired of them, to let the wanting for them fade, and to bring them to an end.",
+      "pali": "“Rūpā, bhikkhave, aniccā atītānāgatā; ko pana vādo paccuppannānaṁ. Evaṁ passaṁ, bhikkhave, sutavā ariyasāvako atītesu rūpesu anapekkho hoti; anāgate rūpe nābhinandati; paccuppannānaṁ rūpānaṁ nibbidāya virāgāya nirodhāya paṭipanno hoti.",
+      "sujato": "“Mendicants, sights of the past and future are impermanent, let alone the present. …”"
+    },
+    {
+      "from": "sn35.10:1.6",
+      "to": "sn35.10:1.9",
+      "en": "\"It's the same with sounds, smells, tastes, and the things you touch.",
+      "pali": "Saddā … gandhā … rasā … phoṭṭhabbā …",
+      "sujato": ""
+    },
+    {
+      "from": "sn35.10:1.10",
+      "to": "sn35.10:1.14",
+      "en": "\"And it's the same with the things that come to mind. Those of the past and the future don't last, to say nothing of those of right now.\n\n\"A well-taught student of the noble ones sees this. So they don't long for things that came to mind in the past, and they don't look forward with delight to those in the future. As for the things that come to mind right now, they practice to grow tired of them, to let the wanting for them fade, and to bring them to an end.\"",
+      "pali": "dhammā aniccā atītānāgatā; ko pana vādo paccuppannānaṁ. Evaṁ passaṁ, bhikkhave, sutavā ariyasāvako atītesu dhammesu anapekkho hoti; anāgate dhamme nābhinandati; paccuppannānaṁ dhammānaṁ nibbidāya virāgāya nirodhāya paṭipanno hotī”ti.",
+      "sujato": ""
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn35.10:1.15",
+      "pali": "Dasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn35.10:1.1",
+        "problem": "\"They don't care about sights from the past\" sounds like plain indifference, but the Pāli says the student has no longing for or attachment to them.",
+        "pali": "atītesu rūpesu anapekkho hoti (apekkhā: longing, attachment)",
+        "before": "\"Monks, the sights of the past and the future don't last, to say nothing of the sights of right now.\n\n\"A well-taught student of the noble ones sees this. So they don't care about sights from the past, and they don't look forward with delight to sights in the future. As for the sights of right now, they practice to grow tired of them, to let the wanting for them fade, and to bring them to an end."
+      },
+      {
+        "from": "sn35.10:1.10",
+        "problem": "\"They don't care about things that came to mind in the past\" has the same fault: the Pāli means having no longing for them, not being indifferent.",
+        "pali": "atītesu dhammesu anapekkho hoti (apekkhā: longing, attachment)",
+        "before": "\"And it's the same with the things that come to mind. Those of the past and the future don't last, to say nothing of those of right now.\n\n\"A well-taught student of the noble ones sees this. So they don't care about things that came to mind in the past, and they don't look forward with delight to those in the future. As for the things that come to mind right now, they practice to grow tired of them, to let the wanting for them fade, and to bring them to an end.\""
+      }
+    ],
+    "open_questions": [
+      "\"Dhammā\" (1.10-1.14) is the object of the mind, the sixth in the set after sights, sounds, smells, tastes, and touches. I used \"things that come to mind\" in the text and \"Thoughts\" in the title. The Pāli term is wider than thoughts alone.",
+      "\"Virāga\" (1.5, 1.14) can mean fading away or dispassion. I read it as the wanting for these things fading. The Pāli says only \"for the virāga of present sights\", so \"wanting\" is supplied.",
+      "\"Anapekkho\" (1.3, 1.12) means without longing, concern, or attachment. I used \"don't care about\", which should be read as not being attached to past sights, not as being careless.",
+      "\"Aniccā\" is given as \"don't last\". An editor may prefer \"are always changing\" or \"impermanent\" for consistency with other talks.",
+      "The Pāli names no speaker or place. The talk opens directly with the address to the monks, so I added no \"The Buddha said\" line. An editor may want one, as in other short talks.",
+      "In paccuppannānaṁ rūpānaṁ nibbidāya virāgāya nirodhāya, the draft takes nirodha as the ending of the sights themselves, which follows the grammar. Should the wording stay that literal, or does it need a short note so readers don't take it to mean shutting out sights?",
+      "Dhammā, as the sixth sense object, is given as \"the things that come to mind\". Is that broad enough for everything the mind can know, or does it sound limited to passing thoughts?"
+    ]
+  }
+}

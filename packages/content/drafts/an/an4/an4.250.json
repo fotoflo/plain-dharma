@@ -1,0 +1,79 @@
+{
+  "uid": "an4.250",
+  "status": "AI draft, not reviewed",
+  "title": "Four Ignoble Ways of Speaking",
+  "subtitle": "The Buddha lists four ways of claiming what you haven't experienced. Told in plain modern English.",
+  "pali_name": "Paṭhamavohārasutta",
+  "category": "Everyday life",
+  "tags": [
+    "honesty",
+    "speech"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:23:27.725Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0629,
+    "output_tokens": 1487
+  },
+  "passages": [
+    {
+      "from": "an4.250:1.1",
+      "to": "an4.250:1.2",
+      "en": "\"Monks, there are four ways of speaking that aren't noble. Which four?",
+      "pali": "“Cattārome, bhikkhave, anariyavohārā. Katame cattāro?",
+      "sujato": "“Mendicants, there are these four ignoble expressions. What four?"
+    },
+    {
+      "from": "an4.250:1.3",
+      "to": "an4.250:1.3",
+      "en": "1. Saying you've seen something when you haven't seen it\n2. Saying you've heard something when you haven't heard it\n3. Saying you've sensed something when you haven't sensed it\n4. Saying you know something when you don't know it",
+      "pali": "Adiṭṭhe diṭṭhavāditā, asute sutavāditā, amute mutavāditā, aviññāte viññātavāditā—",
+      "sujato": "Saying you’ve seen, heard, thought, or known something, but you haven’t."
+    },
+    {
+      "from": "an4.250:1.4",
+      "to": "an4.250:1.4",
+      "en": "\"Those, monks, are the four ways of speaking that aren't noble.\"",
+      "pali": "Ime kho, bhikkhave, cattāro anariyavohārā”ti.",
+      "sujato": "These are the four ignoble expressions.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.250:1.5",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.250:1.1",
+        "problem": "\"Ignoble\" is stiff, scholarly English and is also Sujato's word; the Pāli just says \"not noble\".",
+        "pali": "cattārome, bhikkhave, anariyavohārā",
+        "before": "\"Monks, there are four ignoble ways of speaking. Which four?"
+      },
+      {
+        "from": "an4.250:1.4",
+        "problem": "\"Ignoble\" is stiff and is Sujato's word, and the closing line must match the opening one.",
+        "pali": "Ime kho, bhikkhave, cattāro anariyavohārā",
+        "before": "\"Those are the four ignoble ways of speaking.\""
+      }
+    ],
+    "open_questions": [
+      "Muta (1.3): Sujato has \"thought\". The commentarial tradition takes it as what is sensed by smell, taste and touch, alongside the seen, the heard and what is known by the mind. I followed that with \"sensed\". \"Thought\" is the main alternative.",
+      "Anariya (1.1, 1.4): I kept \"ignoble\" because the Pāli is the opposite of ariya, \"noble\". \"Dishonorable\" would be a plainer choice, but it loses the link to \"noble\".",
+      "The Pāli segments given name no speaker outside the quotation, so I added no \"The Buddha said to the monks\" line. The published short talks do open that way, so an editor may want to add it.",
+      "The title also uses \"Ignoble\" and should change to match the corrected passages, for example \"Four Ways of Speaking That Aren't Noble\" or \"Four False Claims\".",
+      "Muta (an4.250:1.3) is kept as \"sensed\", following the traditional explanation that it covers smell, taste and touch; Sujato takes it as \"thought\". A Pāli reader should confirm the choice and keep it the same in the neighbouring talks that use this set of four."
+    ]
+  }
+}

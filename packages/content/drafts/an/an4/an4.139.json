@@ -1,0 +1,114 @@
+{
+  "uid": "an4.139",
+  "status": "AI draft, not reviewed",
+  "title": "Four Kinds of Teachers",
+  "subtitle": "Some teachers say a little and some say a lot, and not all of them speak to the point. Told in plain modern English.",
+  "pali_name": "Dhammakathikasutta",
+  "category": "Questions and debates",
+  "tags": [
+    "teachers",
+    "speech"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:15:52.141Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1076,
+    "output_tokens": 2853
+  },
+  "passages": [
+    {
+      "from": "an4.139:1.1",
+      "to": "an4.139:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are four kinds of people who give talks on the teaching. Which four?",
+      "pali": "“Cattārome, bhikkhave, dhammakathikā. Katame cattāro?",
+      "sujato": "“Mendicants, there are these four Dhamma speakers. What four?"
+    },
+    {
+      "from": "an4.139:1.3",
+      "to": "an4.139:1.5",
+      "en": "1. \"One speaker says a little, and it's not to the point. His listeners can't tell what's to the point and what isn't. To listeners like that, a speaker like that counts as someone who gives talks on the teaching.",
+      "pali": "Idha, bhikkhave, ekacco dhammakathiko appañca bhāsati asahitañca; parisā cassa na kusalā hoti sahitāsahitassa. Evarūpo, bhikkhave, dhammakathiko evarūpāya parisāya dhammakathikotveva saṅkhaṁ gacchati.",
+      "sujato": "One Dhamma speaker speaks little and off topic. And their assembly can’t tell what’s on topic and what’s off topic. Such an assembly regards such a Dhamma speaker simply as a Dhamma speaker."
+    },
+    {
+      "from": "an4.139:2.1",
+      "to": "an4.139:2.3",
+      "en": "2. \"Another speaker says a little, and it's to the point. His listeners can tell what's to the point and what isn't. To listeners like that, a speaker like that counts as someone who gives talks on the teaching.",
+      "pali": "Idha pana, bhikkhave, ekacco dhammakathiko appañca bhāsati sahitañca; parisā cassa kusalā hoti sahitāsahitassa. Evarūpo, bhikkhave, dhammakathiko evarūpāya parisāya dhammakathikotveva saṅkhaṁ gacchati.",
+      "sujato": "One Dhamma speaker speaks little but stays on topic. And their assembly can tell what’s on topic and what’s off topic. Such an assembly regards such a Dhamma speaker simply as a Dhamma speaker."
+    },
+    {
+      "from": "an4.139:3.1",
+      "to": "an4.139:3.3",
+      "en": "3. \"Another speaker says a lot, and it's not to the point. His listeners can't tell what's to the point and what isn't. To listeners like that, a speaker like that counts as someone who gives talks on the teaching.",
+      "pali": "Idha pana, bhikkhave, ekacco dhammakathiko bahuñca bhāsati asahitañca; parisā cassa na kusalā hoti sahitāsahitassa. Evarūpo, bhikkhave, dhammakathiko evarūpāya parisāya dhammakathikotveva saṅkhaṁ gacchati.",
+      "sujato": "One Dhamma speaker speaks much but off topic. And their assembly can’t tell what’s on topic and what’s off topic. Such an assembly regards such a Dhamma speaker simply as a Dhamma speaker."
+    },
+    {
+      "from": "an4.139:4.1",
+      "to": "an4.139:4.3",
+      "en": "4. \"Another speaker says a lot, and it's to the point. His listeners can tell what's to the point and what isn't. To listeners like that, a speaker like that counts as someone who gives talks on the teaching.",
+      "pali": "Idha pana, bhikkhave, ekacco dhammakathiko bahuñca bhāsati sahitañca; parisā cassa kusalā hoti sahitāsahitassa. Evarūpo, bhikkhave, dhammakathiko evarūpāya parisāya dhammakathikotveva saṅkhaṁ gacchati.",
+      "sujato": "One Dhamma speaker speaks much and stays on topic. And their assembly can tell what’s on topic and what’s off topic. Such an assembly regards such a Dhamma speaker simply as a Dhamma speaker."
+    },
+    {
+      "from": "an4.139:4.4",
+      "to": "an4.139:4.4",
+      "en": "\"Those are the four kinds of people who give talks on the teaching.\"",
+      "pali": "Ime kho, bhikkhave, cattāro dhammakathikā”ti.",
+      "sujato": "These are the four Dhamma speakers.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.139:4.5",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.139:1.3",
+        "problem": "\"Counts as a teacher\" swaps in a different word where the Pāli repeats the same one, so the speaker seems to be promoted to something new.",
+        "pali": "dhammakathiko evarūpāya parisāya dhammakathikotveva saṅkhaṁ gacchati",
+        "before": "1. \"One speaker says a little, and it's not to the point. His listeners can't tell what's to the point and what isn't. To listeners like that, a speaker like that counts as a teacher."
+      },
+      {
+        "from": "an4.139:2.1",
+        "problem": "\"Counts as a teacher\" swaps in a different word where the Pāli repeats the same one, dhammakathika.",
+        "pali": "dhammakathiko evarūpāya parisāya dhammakathikotveva saṅkhaṁ gacchati",
+        "before": "2. \"Another speaker says a little, and it's to the point. His listeners can tell what's to the point and what isn't. To listeners like that, a speaker like that counts as a teacher."
+      },
+      {
+        "from": "an4.139:3.1",
+        "problem": "\"Counts as a teacher\" swaps in a different word where the Pāli repeats the same one, dhammakathika.",
+        "pali": "dhammakathiko evarūpāya parisāya dhammakathikotveva saṅkhaṁ gacchati",
+        "before": "3. \"Another speaker says a lot, and it's not to the point. His listeners can't tell what's to the point and what isn't. To listeners like that, a speaker like that counts as a teacher."
+      },
+      {
+        "from": "an4.139:4.1",
+        "problem": "\"Counts as a teacher\" swaps in a different word where the Pāli repeats the same one, dhammakathika.",
+        "pali": "dhammakathiko evarūpāya parisāya dhammakathikotveva saṅkhaṁ gacchati",
+        "before": "4. \"Another speaker says a lot, and it's to the point. His listeners can tell what's to the point and what isn't. To listeners like that, a speaker like that counts as a teacher."
+      }
+    ],
+    "open_questions": [
+      "sahita / asahita (1.3 and throughout): the word can mean connected, coherent, meaningful or relevant. Sujato has 'on topic / off topic'. I chose 'to the point / not to the point', which covers both relevance and meaning.",
+      "dhammakathikotveva saṅkhaṁ gacchati (1.5 and parallels): literally 'is reckoned as just a Dhamma speaker' by or for such an assembly. I read it as saying that each audience accepts its own kind of speaker as a teacher. The eva could also be read as 'simply' or 'only', as Sujato takes it.",
+      "dhammakathika is literally 'one who talks on the Dhamma'. I used 'people who give talks on the teaching', 'speaker' and 'teacher' for this one Pāli term, to keep the English natural.",
+      "The opening line 'The Buddha said to the monks' is not in the Pāli segments. It is supplied from the address 'bhikkhave', following the style of the published talks.",
+      "The title \"Four Kinds of Teachers\" and the subtitle's \"Some teachers\" use \"teacher\" for dhammakathika, which means someone who gives talks on the teaching. Should they say \"speakers\" instead, for example \"Four Kinds of Speakers\"?",
+      "Sahita / asahita is rendered \"to the point\" / \"not to the point\". It could also mean coherent or connected with what is meaningful. Is \"to the point\" the best choice?",
+      "Does the emphatic eva in dhammakathikotveva carry a limiting sense (\"simply\" or \"only\" counts as a speaker) that should be shown in English, or is it just part of the idiom for \"counts as\"?"
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "uid": "sn2.22",
+  "status": "AI draft, not reviewed",
+  "title": "The Cart Driver Who Left the Good Road",
+  "subtitle": "A young god named Khema recites verses to the Buddha about actions you regret and actions you don't. Told in plain modern English.",
+  "pali_name": "Khemasutta",
+  "category": "Life and death",
+  "tags": [
+    "karma",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:54:45.726Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1222,
+    "output_tokens": 3461
+  },
+  "passages": [
+    {
+      "from": "sn2.22:1.1",
+      "to": "sn2.22:1.1",
+      "en": "A young god named Khema stood to one side and recited these verses in front of the Buddha:",
+      "pali": "Ekamantaṁ ṭhito kho khemo devaputto bhagavato santike imā gāthāyo abhāsi:",
+      "sujato": "Standing to one side, the godling Khema recited these verses in the Buddha’s presence:"
+    },
+    {
+      "from": "sn2.22:2.1",
+      "to": "sn2.22:2.4",
+      "en": "> \"Fools with no sense go through life  \n> as their own enemy,  \n> doing bad things  \n> that bear bitter fruit.",
+      "pali": "“Caranti bālā dummedhā, amitteneva attanā; Karontā pāpakaṁ kammaṁ, yaṁ hoti kaṭukapphalaṁ.",
+      "sujato": "“Fools and simpletons behave like their own worst enemies, doing wicked deeds that ripen as bitter fruit."
+    },
+    {
+      "from": "sn2.22:3.1",
+      "to": "sn2.22:3.4",
+      "en": "> \"An action isn't good  \n> if you regret it once it's done,  \n> and you meet its result  \n> crying, with tears on your face.",
+      "pali": "Na taṁ kammaṁ kataṁ sādhu, yaṁ katvā anutappati; Yassa assumukho rodaṁ, vipākaṁ paṭisevati.",
+      "sujato": "It’s not good to do a deed that plagues you later on, for which you weep and wail, as its effect stays with you."
+    },
+    {
+      "from": "sn2.22:4.1",
+      "to": "sn2.22:4.4",
+      "en": "> \"An action is good  \n> if you don't regret it once it's done,  \n> and you meet its result  \n> glad and happy at heart.",
+      "pali": "Tañca kammaṁ kataṁ sādhu, yaṁ katvā nānutappati; Yassa patīto sumano, vipākaṁ paṭisevati.",
+      "sujato": "It is good to do a deed that doesn’t plague you later on, that gladdens and cheers, as its effect stays with you.”"
+    },
+    {
+      "from": "sn2.22:5.1",
+      "to": "sn2.22:5.4",
+      "en": "> \"Do ahead of time  \n> what you know is good for you.  \n> Don't think the way the cart driver did.  \n> Be wise, think it through, and make the effort.",
+      "pali": "Paṭikacceva taṁ kayirā, yaṁ jaññā hitamattano; Na sākaṭikacintāya, mantā dhīro parakkame.",
+      "sujato": "“As a precaution, you should do what you know is for your own welfare. A thinker, an attentive one would not proceed thinking like the cart driver."
+    },
+    {
+      "from": "sn2.22:6.1",
+      "to": "sn2.22:6.4",
+      "en": "> \"He left the main road,  \n> smooth and even,  \n> and took a rough one.  \n> Now his axle is broken, and he broods.",
+      "pali": "Yathā sākaṭiko maṭṭhaṁ, samaṁ hitvā mahāpathaṁ; Visamaṁ maggamāruyha, akkhacchinnova jhāyati.",
+      "sujato": "Suppose a cart driver leaves the highway, so even and well compacted. They enter upon a rough road, and fret as soon as their axle is broken."
+    },
+    {
+      "from": "sn2.22:7.1",
+      "to": "sn2.22:7.4",
+      "en": "> \"It's the same with a fool who leaves what's right  \n> and follows what's wrong.  \n> He falls into the mouth of death  \n> and broods, like the driver with the broken axle.\"",
+      "pali": "Evaṁ dhammā apakkamma, adhammamanuvattiya; Mando maccumukhaṁ patto, akkhacchinnova jhāyatī”ti.",
+      "sujato": "So too, a dullard leaves the good to follow what’s against the good. Fallen in the jaws of death, they fret like one whose axle is broken.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn2.22:5.1",
+        "problem": "The last two lines turned advice about what a wise person should do into a flat statement, and 'The wise think, and press on, but don't think like the cart driver' is muddled and can be misread as an order not to think.",
+        "pali": "Na sākaṭikacintāya, mantā dhīro parakkame (parakkame is optative: the wise person should make the effort)",
+        "before": "> \"So do ahead of time  \n> what you know is good for you.  \n> The wise think, and press on,  \n> but don't think like the cart driver."
+      },
+      {
+        "from": "sn2.22:6.1",
+        "problem": "'He sits' is added: the Pāli says only that he broods, with his axle broken.",
+        "pali": "akkhacchinnova jhāyati",
+        "before": "> \"He left the main road,  \n> smooth and even,  \n> and took a rough one.  \n> Now his axle is broken, and he sits and broods."
+      }
+    ],
+    "open_questions": [
+      "Who speaks the last three verses (5.1 to 7.4)? The Pāli given here runs all six verses as one quotation, with nothing to mark a new speaker, so I kept Khema speaking throughout. Sujato closes the quotation after 4.4 and opens a new one at 5.1, which suggests a reply, presumably from the Buddha. The first three verses also appear in the Dhammapada (66 to 68), where they are treated as the Buddha's words.",
+      "5.4 'mantā dhīro parakkame': 'mantā' can be read as 'having thought it over' or as 'a thinker'. I took it as wise people thinking and then pressing on. I also took the 'na' in 5.3 with the cart driver's way of thinking, so the wise do make an effort, but not with his mindset. Sujato applies the negative to the whole action: they would not proceed thinking like the cart driver.",
+      "7.1 to 7.2 'dhammā' and 'adhammaṁ': translated as 'what's right' and 'what's wrong', because the verses are about good and bad actions. 'Dhammā' could also mean the teaching.",
+      "6.4 and 7.4 'jhāyati': taken as 'broods', which fits the regret in the earlier verses. The same form can also mean 'meditates' or 'burns', but neither fits here.",
+      "Who speaks the verses from 5.1 on? The Pāli names only Khema and marks no change of speaker, and its closing 'ti' comes only at 7.4, so the draft gives him every verse. Sujato's punctuation closes the quotation after 4.4 and opens a new one at 5.1, which may mean that the Buddha replies there. A Pāli reader should check the commentary and decide whether to add a note.",
+      "In 5.4, mantā can be read as 'having thought' or as 'with wisdom'. The corrected passage covers both with 'Be wise, think it through'. Is that acceptable?"
+    ]
+  }
+}

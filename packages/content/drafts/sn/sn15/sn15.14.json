@@ -1,0 +1,69 @@
+{
+  "uid": "sn15.14",
+  "status": "AI draft, not reviewed",
+  "title": "Everyone Has Been Your Mother",
+  "subtitle": "The Buddha on how long we've been going from life to life. Told in plain modern English.",
+  "pali_name": "Mātusutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "family",
+    "suffering",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:36:38.613Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.2544,
+    "output_tokens": 2273
+  },
+  "passages": [
+    {
+      "from": "sn15.14:1.1",
+      "to": "sn15.14:1.2",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, this wandering from life to life has no beginning that anyone can find. No first point can be seen, where living beings started wandering on, blocked by not understanding and tied down by craving.",
+      "pali": "Sāvatthiyaṁ viharati. “Anamataggoyaṁ, bhikkhave, saṁsāro …pe…",
+      "sujato": "At Sāvatthī. “Mendicants, this transmigration has no known beginning. …"
+    },
+    {
+      "from": "sn15.14:1.3",
+      "to": "sn15.14:1.3",
+      "en": "\"In all this long time, it's not easy to find a living being who hasn't been your mother before.",
+      "pali": "na so, bhikkhave, satto sulabharūpo yo namātābhūtapubbo iminā dīghena addhunā.",
+      "sujato": "It’s not easy to find a sentient being who in all this long time has not previously been your mother."
+    },
+    {
+      "from": "sn15.14:1.4",
+      "to": "sn15.14:1.6",
+      "en": "\"Why is that? Because this wandering from life to life has no beginning that anyone can find. No first point can be seen, where living beings started wandering on, blocked by not understanding and tied down by craving. For all that long time you've been going through suffering, agony, and disaster, and filling the cemeteries.\n\n\"That's enough, monks, to make you disenchanted with everything that's made by causes. It's enough to make you let go of wanting it. It's enough to make you free.\"",
+      "pali": "Taṁ kissa hetu? Anamataggoyaṁ, bhikkhave, saṁsāro …pe… alaṁ vimuccitun”ti.",
+      "sujato": "Why is that? This transmigration has no known beginning. … This is quite enough for you to become disillusioned, dispassionate, and freed regarding all conditions.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn15.14:1.7",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli abbreviates with …pe… in 1.2 and 1.5. I filled in the stock passage from the start of this collection (SN 15.1): no first point is seen, beings are blocked by ignorance and tied by craving, they have long gone through suffering, agony and disaster and swelled the cemeteries, and this is enough to turn away from all conditions. Should the full wording stay, or be cut shorter?",
+      "Anamatagga is of disputed origin. I followed the usual sense, 'with no known beginning', which the stock line 'no first point is seen' supports. It says that no beginning can be found, which is not quite the same as saying there was none.",
+      "Saṅkhārā in the abbreviated closing line means all conditioned things here, so I used 'everything that's made by causes' and not the house word 'impulses', which is for the fourth of the five khandhas.",
+      "The Pāli here abbreviates twice (…pe…). The draft fills the gaps from the full formula in SN 15.1: no first point can be seen, then the long suffering and filled cemeteries, then 'enough to be freed'. Confirm that the last gap is meant to include the 'evaṁ dīgharattaṁ … kaṭasī vaḍḍhitā' lines.",
+      "'Anamatagga' is a disputed word: 'without a beginning that can be found' or 'with an unthinkable beginning'. The draft takes the first, which the next line of the formula (pubbā koṭi na paññāyati) supports.",
+      "In the full formula, 'sabbasaṅkhāresu' (all conditioned things) goes with all three verbs: nibbindituṁ, virajjituṁ, vimuccituṁ. The draft ends with a plain 'make you free'. Decide whether it should say 'free of it', and whether 'disenchanted with everything that's made by causes' is plain enough. Any change should be made in all the SN 15 talks that share this ending."
+    ]
+  }
+}

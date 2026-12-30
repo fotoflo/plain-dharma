@@ -1,0 +1,86 @@
+{
+  "uid": "cp24",
+  "status": "AI draft, not reviewed",
+  "title": "The Family That Went to Live in the Forest",
+  "subtitle": "The Buddha remembers a past life, when he turned down marriage and pleasure and his whole family left home with him. Told in plain modern English.",
+  "pali_name": "Bhisacariya",
+  "category": "The Buddha and his students",
+  "tags": [
+    "simple living",
+    "family",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:27:42.509Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1413,
+    "output_tokens": 4151
+  },
+  "passages": [
+    {
+      "from": "cp24:1.1",
+      "to": "cp24:2.4",
+      "en": "> \"Another time, I was living  \n> in the finest of cities, the capital of Kāsi.  \n> One sister and seven brothers  \n> were born in a family of learned brahmins.\n>\n> \"I was the firstborn of them all,  \n> with a pure sense of shame about doing wrong.  \n> I saw danger in going on from life to life,  \n> and my joy was in giving up the worldly life.",
+      "pali": "“Punāparaṁ yadā homi, kāsīnaṁ puravaruttame; Bhaginī ca bhātaro satta, nibbattā sotthiye kule. Etesaṁ pubbajo āsiṁ, hirīsukkamupāgato; Bhavaṁ disvāna bhayato, nekkhammābhirato ahaṁ.",
+      "sujato": "“Then again when I was in the capital citadel of Kāsi, a sister and seven brothers were born in a learned family. I was the first-born of them all, furnishing with pure conscience. Seeing rebirth as fearful, I longed for renunciation."
+    },
+    {
+      "from": "cp24:3.1",
+      "to": "cp24:4.4",
+      "en": "> \"My mother and father sent my friends to me,  \n> and they were all of one mind.  \n> They urged me to enjoy life's pleasures.  \n> 'Carry on the family line,' they said.\n>\n> \"What they told me  \n> about the happiness of life at home  \n> was hard for me to bear,  \n> like a red-hot plow blade.",
+      "pali": "Mātāpitūhi pahitā, sahāyā ekamānasā; Kāmehi maṁ nimantenti, ‘kulavaṁsaṁ dharehi’ti. Yaṁ tesaṁ vacanaṁ vuttaṁ, gihīdhamme sukhāvahaṁ; Taṁ me ahosi kaṭhinaṁ, tattaphālasamaṁ viya.",
+      "sujato": "Sent for by my mother and father, my friends with one mind invited me to enjoy sensual pleasures, saying: ‘Maintain the family lineage.’ The words they said about the ways a householder can find happiness, were hard for me to hear, like a heated ploughshare."
+    },
+    {
+      "from": "cp24:5.1",
+      "to": "cp24:6.4",
+      "en": "> \"When I turned it all down,  \n> they asked me what I wanted:  \n> 'What is it you wish for, friend,  \n> if you won't enjoy these pleasures?'\n>\n> \"They wished me well, and I wanted what was good.  \n> So this is what I told them:  \n> 'I don't want to live as a householder.  \n> My joy is in giving up the worldly life.'",
+      "pali": "Te maṁ tadā ukkhipantaṁ, pucchiṁsu patthitaṁ mama; ‘Kiṁ tvaṁ patthayase samma, yadi kāme na bhuñjasi’. Tesāhaṁ evamavacaṁ, atthakāmo hitesinaṁ; ‘Nāhaṁ patthemi gihībhāvaṁ, nekkhammābhirato ahaṁ’.",
+      "sujato": "When I turned down their proposal, they asked me what I wished for: ‘My dear, what is it that you wish, since you do not long for sensual pleasures?’ I spoke to my beneficiaries, wanting what is best. ‘I wish not for the householder’s state, I long for renunciation.’"
+    },
+    {
+      "from": "cp24:7.1",
+      "to": "cp24:8.4",
+      "en": "> \"When they'd heard what I had to say,  \n> they told my father and mother.  \n> My parents said,  \n> 'Then let's all leave home for the holy life!'\n>\n> \"Both my mother and my father,  \n> my sister and the seven brothers:  \n> we threw away wealth beyond measure  \n> and went into the great forest.\"",
+      "pali": "Te mayhaṁ vacanaṁ sutvā, pitu mātu ca sāvayuṁ; Mātāpitā evamāhu, ‘sabbeva pabbajāma bho’. Ubho mātāpitā mayhaṁ, bhaginī ca satta bhātaro; Amitadhanaṁ chaḍḍayitvā, pāvisimhā mahāvanan”ti.",
+      "sujato": "Hearing my words, they told my mother and father. My parents said this: ‘Sirs, let all of us go forth!’ So both my mother and father, sister and seven brothers, discarding countless riches, entered the great forest.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "cp24:9.1",
+      "pali": "Bhisacariyaṁ catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "cp24:1.1",
+        "problem": "\"A clear, bright sense of right and wrong\" turns hirī, shame at doing wrong, into a general moral sense, and \"again and again\" is not in the Pāli.",
+        "pali": "hirīsukkamupāgato; Bhavaṁ disvāna bhayato",
+        "before": "> \"Another time, I was living  \n> in the finest of cities, the capital of Kāsi.  \n> One sister and seven brothers  \n> were born in a family of learned brahmins.\n>\n> \"I was the firstborn of them all,  \n> with a clear, bright sense of right and wrong.  \n> I saw the danger in being born again and again,  \n> and my joy was in giving up the worldly life."
+      }
+    ],
+    "open_questions": [
+      "1.3 and 8.2: It is unclear whether the 'seven brothers' include the speaker. Line 2.1 ('the firstborn of them all') and the related Jātaka story (Ja 488) suggest he is one of the seven. The translation says 'the seven brothers' in 8.2 to leave this open.",
+      "1.4: 'sotthiya' is taken as a brahmin learned in the Vedas, so 'a family of learned brahmins'. Sujato has only 'a learned family'.",
+      "2.2: 'hirīsukka' is literally the 'bright' or 'pure' quality of conscience (hirī, a sense of shame about doing wrong). It is rendered 'a clear, bright sense of right and wrong'.",
+      "6.2: 'atthakāmo hitesinaṁ' is read as the speaker wanting what is good, and the friends being those who wished him well. Whose good he wants is not stated.",
+      "Title: the Pāli title, Bhisacariya, refers to lotus stalks, which this poem never mentions. They come from the related Jātaka story, so the title here describes what happens in the poem instead.",
+      "Subtitle: 'marriage' is an inference from 'carry on the family line' (3.4) and may be better cut, since the poem doesn't name it.",
+      "The subtitle says he turned down marriage. The Pāli only mentions pleasures (kāmehi) and carrying on the family line (kulavaṁsaṁ dharehi), so marriage is implied but never stated. Should the subtitle say \"turned down pleasure and family life\" instead?",
+      "Do the \"seven brothers\" (bhātaro satta, satta bhātaro) include the speaker? The related Bhisa Jātaka story seems to count seven sons in all, with him as the eldest. The draft's wording leaves this open.",
+      "In 7.4 the parents' address \"bho\" (\"sirs\") is left out. It is unclear whether they are speaking to the friends or to their children. Should it be kept?",
+      "In 2.3, bhava can mean existence in general or rebirth in particular. The correction uses \"going on from life to life\"."
+    ]
+  }
+}

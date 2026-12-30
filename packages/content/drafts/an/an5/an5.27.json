@@ -1,0 +1,78 @@
+{
+  "uid": "an5.27",
+  "status": "AI draft, not reviewed",
+  "title": "Five Things You'll Know from Deep Focus",
+  "subtitle": "The Buddha lists five things you come to know for yourself when you develop focus without limits. Told in plain modern English.",
+  "pali_name": "Samādhisutta",
+  "category": "Meditation",
+  "tags": [
+    "focus",
+    "meditation",
+    "mindfulness",
+    "happiness",
+    "peace"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:26:24.087Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0967,
+    "output_tokens": 2484
+  },
+  "passages": [
+    {
+      "from": "an5.27:1.1",
+      "to": "an5.27:1.3",
+      "en": "The Buddha said to the monks:\n\n\"Monks, develop deep focus that has no limits. Do it wisely and mindfully. When you do, five things become clear to you, and you know them for yourself. Which five?",
+      "pali": "“Samādhiṁ, bhikkhave, bhāvetha appamāṇaṁ nipakā patissatā. Samādhiṁ, bhikkhave, bhāvayataṁ appamāṇaṁ nipakānaṁ patissatānaṁ pañca ñāṇāni paccattaññeva uppajjanti. Katamāni pañca?",
+      "sujato": "“Mendicants, develop limitless immersion, alert and mindful. When you develop limitless immersion, alert and mindful, five knowledges arise for you personally. What five?"
+    },
+    {
+      "from": "an5.27:1.4",
+      "to": "an5.27:1.8",
+      "en": "1. \"You know for yourself: 'This deep focus feels happy now, and it brings happiness in the future.'\n2. \"You know for yourself: 'This deep focus is noble, and it isn't tied to worldly pleasures.'\n3. \"You know for yourself: 'This deep focus isn't something bad people practice.'\n4. \"You know for yourself: 'This deep focus is peaceful and excellent. It comes from growing fully calm and bringing the mind together as one. It doesn't depend on straining to push things down and block them out.'\n5. \"You know for yourself: 'I go into this deep focus mindfully, and I come out of it mindfully.'",
+      "pali": "‘Ayaṁ samādhi paccuppannasukho ceva āyatiñca sukhavipāko’ti paccattaññeva ñāṇaṁ uppajjati, ‘ayaṁ samādhi ariyo nirāmiso’ti paccattaññeva ñāṇaṁ uppajjati, ‘ayaṁ samādhi akāpurisasevito’ti paccattaññeva ñāṇaṁ uppajjati, ‘ayaṁ samādhi santo paṇīto paṭippassaddhaladdho ekodibhāvādhigato, na sasaṅkhāraniggayhavāritagato’ti paccattaññeva ñāṇaṁ uppajjati, ‘sato kho panāhaṁ imaṁ samāpajjāmi sato vuṭṭhahāmī’ti paccattaññeva ñāṇaṁ uppajjati.",
+      "sujato": "‘This immersion is blissful now, and results in bliss in the future.’ … ‘This immersion is noble and not of the flesh.’ … ‘This immersion is not cultivated by reprobates.’ … ‘This immersion is peaceful and sublime and tranquil and unified, not held in place by forceful suppression.’ … ‘I mindfully enter into and emerge from this immersion.’ …"
+    },
+    {
+      "from": "an5.27:2.1",
+      "to": "an5.27:2.2",
+      "en": "\"So develop deep focus that has no limits, wisely and mindfully. When you do, these five things become clear to you, and you know them for yourself.\"",
+      "pali": "Samādhiṁ, bhikkhave, bhāvetha appamāṇaṁ nipakā patissatā. Samādhiṁ, bhikkhave, bhāvayataṁ appamāṇaṁ nipakānaṁ patissatānaṁ imāni pañca ñāṇāni paccattaññeva uppajjantī”ti.",
+      "sujato": "Develop limitless immersion, alert and mindful. When you develop limitless immersion, alert and mindful, these five knowledges arise for you personally.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.27:2.3",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.27:1.4",
+        "problem": "In item 1, \"This deep focus is happy now\" is unnatural English, since focus can't be happy (the Pāli says it is pleasant now and results in happiness later), and in item 4 \"isn't held in place by force\" follows Sujato's \"not held in place by forceful suppression\" too closely.",
+        "pali": "paccuppannasukho ceva āyatiñca sukhavipāko; na sasaṅkhāraniggayhavāritagato",
+        "before": "1. \"You know for yourself: 'This deep focus is happy now, and it leads to happiness in the future.'\n2. \"You know for yourself: 'This deep focus is noble, and it isn't tied to worldly pleasures.'\n3. \"You know for yourself: 'This deep focus isn't something bad people practice.'\n4. \"You know for yourself: 'This deep focus is peaceful and excellent. It comes from growing fully calm and bringing the mind together as one. It isn't held in place by force, by pushing things down and blocking them out.'\n5. \"You know for yourself: 'I go into this deep focus mindfully, and I come out of it mindfully.'"
+      }
+    ],
+    "open_questions": [
+      "1.1: The Pāli has no opening line naming the speaker. 'The Buddha said to the monks' was added to match the published talks (as in 'Trades'); the address 'bhikkhave' supports it.",
+      "1.1: 'Appamāṇa' (limitless) may point to the four 'limitless' meditations, such as boundless goodwill, or to focus beyond the world, as the commentary takes it. The translation leaves it open as 'no limits'.",
+      "1.5: 'Nirāmisa' is literally 'without flesh' or 'without bait'. It is rendered as 'isn't tied to worldly pleasures'.",
+      "1.6: 'Akāpurisasevita' is read as 'not practiced by bad people' (a-kāpurisa-sevita). It could also be read as 'practiced by people who are not bad', and the commentary explains it as practiced by great people such as the Buddhas.",
+      "1.7: The reading and meaning of 'na sasaṅkhāraniggayhavāritagato' are uncertain, and editions vary (vāritagata, vāritavata, vārivāvata). It is taken as focus not held in place by deliberate effort that suppresses and blocks.",
+      "an5.27:1.7: the compound sasaṅkhāraniggayhavāritagato is difficult and has variant readings (such as -vāritavato). The draft takes it as focus that does not depend on effortful suppressing and blocking. Is that the best reading?",
+      "an5.27:1.6: akāpurisasevito is taken as \"not practiced by bad people\". Kāpurisa can also mean a low or contemptible person, and the commentary may take the phrase as pointing to great people such as the Buddhas. Is \"bad people\" the right plain wording?"
+    ]
+  }
+}

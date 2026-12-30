@@ -1,0 +1,72 @@
+{
+  "uid": "sn26.9",
+  "status": "AI draft, not reviewed",
+  "title": "The Six Elements",
+  "subtitle": "The Buddha says that when earth, water, fire, air, space, and awareness arise, suffering arises, and when they end, it ends. Told in plain modern English.",
+  "pali_name": "Dhātusutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "cause and effect"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:32:31.839Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0828,
+    "output_tokens": 1914
+  },
+  "passages": [
+    {
+      "from": "sn26.9:1.1",
+      "to": "sn26.9:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthinidānaṁ.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn26.9:1.2",
+      "to": "sn26.9:1.7",
+      "en": "\"When the element of earth arises, continues, comes into being, and appears, that is suffering arising, diseases continuing, and aging and death appearing.\n\n\"The same is true of the element of water, the element of fire, the element of air, and the element of space.\n\n\"And it's true of the element of awareness. When it arises, continues, comes into being, and appears, that is suffering arising, diseases continuing, and aging and death appearing.",
+      "pali": "“Yo kho, bhikkhave, pathavīdhātuyā uppādo ṭhiti abhinibbatti pātubhāvo …pe… jarāmaraṇassa pātubhāvo; yo āpodhātuyā … yo tejodhātuyā … yo vāyodhātuyā … yo ākāsadhātuyā … yo viññāṇadhātuyā uppādo ṭhiti abhinibbatti pātubhāvo, dukkhasseso uppādo, rogānaṁ ṭhiti, jarāmaraṇassa pātubhāvo.",
+      "sujato": "“Mendicants, the arising, continuation, and manifestation and regeneration of the earth element, the water element, the fire element, the air element, the space element, and the consciousness element is the arising of suffering, the continuation of diseases, and the manifestation of old age and death."
+    },
+    {
+      "from": "sn26.9:1.8",
+      "to": "sn26.9:1.13",
+      "en": "\"But when the element of earth ends, settles down, and disappears, that is suffering ending, diseases settling down, and aging and death disappearing.\n\n\"The same is true of the element of water, the element of fire, the element of air, and the element of space.\n\n\"And it's true of the element of awareness. When it ends, settles down, and disappears, that is suffering ending, diseases settling down, and aging and death disappearing.\"",
+      "pali": "Yo ca kho, bhikkhave, pathavīdhātuyā nirodho …pe… jarāmaraṇassa atthaṅgamo; yo āpodhātuyā nirodho … yo tejodhātuyā nirodho … yo vāyodhātuyā nirodho … yo ākāsadhātuyā nirodho … yo viññāṇadhātuyā nirodho vūpasamo atthaṅgamo, dukkhasseso nirodho, rogānaṁ vūpasamo, jarāmaraṇassa atthaṅgamo”ti.",
+      "sujato": "The cessation of the earth element, the water element, the fire element, the air element, the space element, and the consciousness element is the cessation of suffering, the settling of diseases, and the disappearance of old age and death.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn26.9:1.14",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn26.9:1.2",
+        "problem": "\"Is reborn\" is too narrow for abhinibbatti, which here means being produced or coming into being, and it makes the text claim that earth, water and space are reborn like living beings.",
+        "pali": "uppādo ṭhiti abhinibbatti pātubhāvo",
+        "before": "\"When the element of earth arises, continues, is reborn, and appears, that is suffering arising, diseases continuing, and aging and death appearing.\n\n\"The same is true of the element of water, the element of fire, the element of air, and the element of space.\n\n\"And it's true of the element of awareness. When it arises, continues, is reborn, and appears, that is suffering arising, diseases continuing, and aging and death appearing."
+      }
+    ],
+    "open_questions": [
+      "abhinibbatti (1.2, 1.7) is translated 'is reborn'. It can mean rebirth or, more generally, being produced. Sujato has 'regeneration'. 'Is produced' would be the more neutral choice if 'reborn' sounds odd of earth or water.",
+      "viññāṇadhātu is translated 'the element of awareness', following the house word for viññāṇa as one of the five khandhas. The published talks on dependent arising use 'consciousness' for the same Pāli word, so you may want to choose one.",
+      "The Pāli gives only 'Sāvatthinidānaṁ' (set at Sāvatthī). 'The Buddha was staying' and 'he said to the monks' are filled in from the standard opening and from the address 'bhikkhave' in 1.2.",
+      "Abhinibbatti can mean simply production or coming into being, but it is also used of rebirth (as in the standard definition of birth, jāti). The correction uses \"comes into being\" because the subject is an element, not a person. Should a sense of rebirth be kept here? Whatever is chosen should match the other talks in SN 26, which use the same formula."
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "uid": "an8.27",
+  "status": "AI draft, not reviewed",
+  "title": "Eight Kinds of Power",
+  "subtitle": "The Buddha lists eight kinds of people and the power each one has. Told in plain modern English.",
+  "pali_name": "Paṭhamabalasutta",
+  "category": "Everyday life",
+  "tags": [
+    "patience",
+    "wisdom",
+    "anger",
+    "women",
+    "kings"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T01:00:06.055Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0666,
+    "output_tokens": 1545
+  },
+  "passages": [
+    {
+      "from": "an8.27:1.1",
+      "to": "an8.27:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are eight powers. Which eight?",
+      "pali": "“Aṭṭhimāni, bhikkhave, balāni. Katamāni aṭṭha?",
+      "sujato": "“Mendicants, there are these eight powers. What eight?"
+    },
+    {
+      "from": "an8.27:1.3",
+      "to": "an8.27:1.3",
+      "en": "1. \"The power of children is crying.\n2. \"The power of women is anger.\n3. \"The power of robbers is weapons.\n4. \"The power of kings is being in charge.\n5. \"The power of fools is complaining.\n6. \"The power of wise people is getting others to understand.\n7. \"The power of people who have learned a lot is thinking things over.\n8. \"The power of holy men and brahmins is patience.",
+      "pali": "Ruṇṇabalā, bhikkhave, dārakā, kodhabalā mātugāmā, āvudhabalā corā, issariyabalā rājāno, ujjhattibalā bālā, nijjhattibalā paṇḍitā, paṭisaṅkhānabalā bahussutā, khantibalā samaṇabrāhmaṇā—",
+      "sujato": "Crying is the power of babies. Anger is the power of ladies. Weapons are the power of bandits. Authority is the power of rulers. Complaining is the power of fools. Reason is the power of the astute. Reflection is the power of the learned. Patience is the power of ascetics and brahmins."
+    },
+    {
+      "from": "an8.27:1.4",
+      "to": "an8.27:1.4",
+      "en": "\"Those are the eight powers.\"",
+      "pali": "imāni kho, bhikkhave, aṭṭha balānī”ti.",
+      "sujato": "These are the eight powers.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an8.27:1.5",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "ujjhattibalā / nijjhattibalā (1.3): the two words are a rhyming pair. Ujjhatti is finding fault or complaining. Nijjhatti can mean persuading or winning someone over, or one's own careful consideration. I chose 'getting others to understand', which also keeps it distinct from paṭisaṅkhāna ('thinking things over') in the next item. Sujato has 'reason'.",
+      "mātugāmā (1.3): this is the ordinary word for women in general, so I used 'women' and left the line as blunt as the Pāli. Sujato has 'ladies'.",
+      "dārakā (1.3): the word covers young children generally, so I used 'children'. Sujato has 'babies'.",
+      "The opening line 'The Buddha said to the monks' is not in the segments. It is supplied from the address 'bhikkhave' and follows the published talks.",
+      "an8.27:1.3, nijjhattibalā paṇḍitā: nijjhatti can mean getting others to see or accept something (from nijjhāpeti, 'to make understand, win over'), or one's own careful consideration. The draft takes the first sense, which pairs well with ujjhatti (complaining) and stays distinct from paṭisaṅkhāna (thinking things over) in the next item. Sujato has 'reason'. A Pāli reader should confirm the choice."
+    ]
+  }
+}

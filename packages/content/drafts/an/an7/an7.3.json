@@ -1,0 +1,84 @@
+{
+  "uid": "an7.3",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Powers",
+  "subtitle": "The Buddha names seven powers that help a monk live happily, then puts them into a short poem. Told in plain modern English.",
+  "pali_name": "Saṅkhittabalasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "faith",
+    "effort",
+    "mindfulness",
+    "focus",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:50:54.790Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0861,
+    "output_tokens": 2018
+  },
+  "passages": [
+    {
+      "from": "an7.3:1.1",
+      "to": "an7.3:1.4",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery given by Anāthapiṇḍika, and he said to the monks:\n\n\"Monks, there are seven powers. Which seven?",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme …pe… sattimāni, bhikkhave, balāni. Katamāni satta?",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. … “Mendicants, there are these seven powers. What seven?"
+    },
+    {
+      "from": "an7.3:1.5",
+      "to": "an7.3:1.6",
+      "en": "1. The power of faith\n2. The power of energy\n3. The power of shame about doing wrong\n4. The power of fear of doing wrong\n5. The power of mindfulness\n6. The power of deep focus\n7. The power of wisdom\n\n\"Those are the seven powers.",
+      "pali": "Saddhābalaṁ, vīriyabalaṁ, hirībalaṁ, ottappabalaṁ, satibalaṁ, samādhibalaṁ, paññābalaṁ. Imāni kho, bhikkhave, satta balānīti.",
+      "sujato": "The powers of faith, energy, conscience, prudence, mindfulness, immersion, and wisdom. These are the seven powers."
+    },
+    {
+      "from": "an7.3:2.1",
+      "to": "an7.3:2.6",
+      "en": "> \"The power of faith, and energy,  \n> the powers of shame and fear of doing wrong,  \n> the power of mindfulness, and deep focus,  \n> and wisdom, the seventh power:  \n> strong in these,  \n> a wise monk lives happily.",
+      "pali": "Saddhābalaṁ vīriyañca, hirī ottappiyaṁ balaṁ; Satibalaṁ samādhi ca, paññā ve sattamaṁ balaṁ; Etehi balavā bhikkhu, sukhaṁ jīvati paṇḍito.",
+      "sujato": "The powers are faith and energy, conscience and prudence, mindfulness and immersion, and wisdom as the seventh power. Empowered by these, an astute mendicant lives happily."
+    },
+    {
+      "from": "an7.3:3.1",
+      "to": "an7.3:3.4",
+      "en": "> \"He should look into the teaching carefully,  \n> and with wisdom he sees clearly what it means.  \n> Like a lamp going out,  \n> his mind is set free.\"",
+      "pali": "Yoniso vicine dhammaṁ, paññāyatthaṁ vipassati; Pajjotasseva nibbānaṁ, vimokkho hoti cetaso”ti.",
+      "sujato": "They should examine the teaching rationally, discerning the meaning with wisdom. The liberation of their heart is like a lamp going out.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.3:3.5",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an7.3:2.1",
+        "problem": "The draft makes \"is wise\" a second claim about the monk, but in the Pāli \"wise\" describes the monk and the only thing said of him is that he lives happily.",
+        "pali": "Etehi balavā bhikkhu, sukhaṁ jīvati paṇḍito",
+        "before": "> \"The power of faith, and energy,  \n> the powers of shame and fear of doing wrong,  \n> the power of mindfulness, and deep focus,  \n> and wisdom, the seventh power:  \n> a monk who is strong in these  \n> is wise, and lives happily."
+      }
+    ],
+    "open_questions": [
+      "3.1 vicine: read as an optative, 'should look into'. The next verb, vipassati, is a plain present, so the verse could also be read as describing what such a monk does: 'he looks into the teaching carefully'.",
+      "3.1 dhammaṁ: taken as the Buddha's teaching. It could also mean things or experience in general, or the truth.",
+      "3.3 nibbānaṁ: translated as the lamp 'going out', its literal sense in the simile. The same word is nirvana, and the Pāli plays on both meanings, which the English loses.",
+      "1.5 hirī and ottappa: given as 'shame about doing wrong' and 'fear of doing wrong'. Ottappa is often explained as fear of blame or of the results of bad actions, but this short talk doesn't define either word.",
+      "3.1 dhammaṁ: the draft takes it as \"the teaching\", as Sujato does. It could also mean things or phenomena as they are investigated (compare dhammavicaya). Is \"the teaching\" the right choice here?",
+      "3.3 nibbānaṁ: here it is the going out of a lamp, used as a simile for the freeing of the mind, but it is also the word for nirvana. Should a short italic note point out the double meaning, or is the plain image enough?"
+    ]
+  }
+}

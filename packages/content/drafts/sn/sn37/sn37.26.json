@@ -1,0 +1,62 @@
+{
+  "uid": "sn37.26",
+  "status": "AI draft, not reviewed",
+  "title": "Five Powers of a Woman",
+  "subtitle": "The Buddha lists five powers that let a woman run her home and overrule her husband. Told in plain modern English.",
+  "pali_name": "Pasayhasutta",
+  "category": "Everyday life",
+  "tags": [
+    "women",
+    "marriage",
+    "family"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:57:36.087Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0604,
+    "output_tokens": 1300
+  },
+  "passages": [
+    {
+      "from": "sn37.26:1.1",
+      "to": "sn37.26:1.4",
+      "en": "\"Monks, a woman has five powers. Which five?\n\n1. Beauty\n2. Wealth\n3. Relatives\n4. Children\n5. Good conduct\n\n\"Those are a woman's five powers.",
+      "pali": "“Pañcimāni, bhikkhave, mātugāmassa balāni. Katamāni pañca? Rūpabalaṁ, bhogabalaṁ, ñātibalaṁ, puttabalaṁ, sīlabalaṁ— imāni kho, bhikkhave, pañca mātugāmassa balāni.",
+      "sujato": "“Mendicants, there are these five powers of a lady. What five? Attractiveness, wealth, relatives, children, and ethical behavior. These are the five powers of a lady."
+    },
+    {
+      "from": "sn37.26:1.5",
+      "to": "sn37.26:1.5",
+      "en": "\"A woman who has these five powers lives at home with the upper hand over her husband.\"",
+      "pali": "Imehi kho, bhikkhave, pañcahi balehi samannāgato mātugāmo sāmikaṁ pasayha agāraṁ ajjhāvasatī”ti.",
+      "sujato": "A lady living at home with these five powers has her husband under her thumb.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn37.26:1.6",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "\"Pasayha\" (1.5) literally means \"having overpowered\" or \"by force\". I read it with \"sāmikaṁ\" (husband) as its object: she lives at home having overpowered him. \"The upper hand\" may be slightly milder than the Pāli.",
+      "\"Ajjhāvasati\" (1.5) can mean simply living in a house or being in charge of it. The passage uses the plain sense, \"lives at home\"; the subtitle's \"run her home\" leans on the second sense and could be changed to match.",
+      "\"Putta\" in \"puttabala\" (1.3) can mean sons in particular or children in general. I chose \"children\", but in that society the power may have come mainly from having sons.",
+      "The Pāli names no speaker or place. The talk opens directly with the words to the monks, so I added no opening line; the subtitle names the Buddha as the speaker, following the usual understanding of this collection.",
+      "\"Puttabalaṁ\" (1.3): putta can mean sons in particular or children in general. The draft has \"Children\"; should it be \"Sons\", given the social setting?",
+      "\"Sāmikaṁ pasayha\" (1.5): pasayha literally means \"having overpowered\" or \"by force\". Is \"with the upper hand over her husband\" strong enough, or should it be something like \"overpowers her husband\"?",
+      "\"Agāraṁ ajjhāvasati\" (1.5) can mean simply living at home or being in charge of the household. The passage says \"lives at home\" while the subtitle says \"run her home\"; a Pāli reader may want to choose one sense for both."
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "uid": "sn1.42",
+  "status": "AI draft, not reviewed",
+  "title": "What Are You Really Giving?",
+  "subtitle": "A short exchange in verse about what each kind of gift gives. Told in plain modern English.",
+  "pali_name": "Kiṁdadasutta",
+  "category": "Everyday life",
+  "tags": [
+    "generosity"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:46:23.421Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0967,
+    "output_tokens": 2803
+  },
+  "passages": [
+    {
+      "from": "sn1.42:1.1",
+      "to": "sn1.42:1.6",
+      "en": "> \"What can you give that gives strength?  \n> What can you give that gives beauty?  \n> What can you give that gives happiness?  \n> What can you give that gives sight?  \n> And who is the one who gives everything?  \n> I'm asking you. Please tell me.\"",
+      "pali": "“Kiṁdado balado hoti, kiṁdado hoti vaṇṇado; Kiṁdado sukhado hoti, kiṁdado hoti cakkhudo; Ko ca sabbadado hoti, taṁ me akkhāhi pucchito”ti.",
+      "sujato": "“Giving what do you give strength? Giving what do you give beauty? Giving what do you give happiness? Giving what do you give vision? And who is the giver of all? Please answer my question.”"
+    },
+    {
+      "from": "sn1.42:2.1",
+      "to": "sn1.42:2.4",
+      "en": "> \"Give food, and you give strength.  \n> Give clothes, and you give beauty.  \n> Give a vehicle, and you give happiness.  \n> Give a lamp, and you give sight.",
+      "pali": "“Annado balado hoti, vatthado hoti vaṇṇado; Yānado sukhado hoti, dīpado hoti cakkhudo.",
+      "sujato": "“Giving food you give strength. Giving clothes you give beauty. Giving a vehicle you give happiness. Giving a lamp you give vision."
+    },
+    {
+      "from": "sn1.42:3.1",
+      "to": "sn1.42:3.4",
+      "en": "> \"And the one who gives everything  \n> is the one who gives a place to live.  \n> And the one who gives what is beyond death  \n> is the one who guides people in the teaching.\"",
+      "pali": "So ca sabbadado hoti, yo dadāti upassayaṁ; Amataṁ dado ca so hoti, yo dhammamanusāsatī”ti.",
+      "sujato": "And the giver of all is the one who gives monastic quarters. But one who teaches the Dhamma gives the gift of freedom from death.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.42:1.1",
+        "problem": "The Pāli asks which gift makes you a giver of strength, but \"What do you give when you give strength?\" turns this around and sounds as if it asks what strength amounts to.",
+        "pali": "Kiṁdado balado hoti",
+        "before": "> \"What do you give when you give strength?  \n> What do you give when you give beauty?  \n> What do you give when you give happiness?  \n> What do you give when you give sight?  \n> And who is the one who gives everything?  \n> I'm asking you. Please tell me.\""
+      },
+      {
+        "from": "sn1.42:2.1",
+        "problem": "\"Give a ride\" means giving someone a lift, but the Pāli is about giving the vehicle itself, a thing like the food, clothes and lamp.",
+        "pali": "Yānado sukhado hoti",
+        "before": "> \"Give food, and you give strength.  \n> Give clothes, and you give beauty.  \n> Give a ride, and you give happiness.  \n> Give a lamp, and you give sight."
+      },
+      {
+        "from": "sn1.42:3.1",
+        "problem": "\"Teaches the teaching\" is clumsy, and the last two lines follow Sujato's reversed order and his \"But\", where the Pāli names the gift first and then the giver, joined by \"ca\" (and) just like the line before.",
+        "pali": "Amataṁ dado ca so hoti, yo dhammamanusāsati",
+        "before": "> \"And the one who gives everything  \n> is the one who gives a place to live.  \n> But the one who teaches the teaching  \n> gives what is beyond death.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli of this text names no speakers. By the convention of this collection (Devatāsaṁyutta), a god asks and the Buddha answers. I left the speakers unnamed in the translation and did not add a note; you may want one.",
+      "1.1-1.4: \"kiṁdado balado hoti\" is literally \"giving what is one a giver of strength?\" I turned it into \"What do you give when you give strength?\" to read naturally.",
+      "2.3: \"yāna\" is a vehicle or any means of travel. \"A ride\" is plainer but could suggest a single lift; \"a vehicle\" is the more literal choice.",
+      "3.2: \"upassaya\" is a dwelling or shelter, often lodging for monks and nuns. Sujato has \"monastic quarters\". The verse does not say who it is for, so I used \"a place to live\".",
+      "3.3: \"amataṁ dado\" is literally \"giver of the deathless\", a term for nirvana. I used \"what is beyond death\"; Sujato has \"freedom from death\". The particle \"ca\" can mean \"and\" or \"but\"; I read it as a contrast, as Sujato does.",
+      "upassaya (3.2) can mean any dwelling or shelter, or specifically a place for monks and nuns to live, as Sujato takes it. The draft's \"a place to live\" leaves this open. Should it be narrowed?",
+      "amata (3.3) is literally \"the deathless\", a name for nirvana. Is \"what is beyond death\" clear enough, or should an italic note say that it means nirvana?",
+      "The \"ca\" in 3.3 can be read as a plain \"and\" or as a contrast (\"but\"), which would set the gift of the teaching above the gift of \"everything\". I chose \"and\". Is the contrast intended?",
+      "The source segments don't name the speakers. In this part of the collection a god usually asks and the Buddha answers. Should the page say so, for example in the subtitle?",
+      "The title \"What Are You Really Giving?\" adds a \"really\" that is not in the Pāli. A plainer title such as \"What Each Gift Gives\" may fit better."
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "uid": "thag1.60",
+  "status": "AI draft, not reviewed",
+  "title": "What Sīvali Went into His Hut For",
+  "subtitle": "A short poem by Sīvali, one of the Buddha's senior monks, about getting what he set out to find. Told in plain modern English.",
+  "pali_name": "Sīvalittheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "freedom",
+    "pride",
+    "solitude"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:11:01.532Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0695,
+    "output_tokens": 1892
+  },
+  "passages": [
+    {
+      "from": "thag1.60:1.1",
+      "to": "thag1.60:1.4",
+      "en": "> What I hoped for has come true,  \n> the reason I went into this hut.  \n> I was looking for knowledge and freedom,  \n> letting go of the pride that lay deep within me.",
+      "pali": "“Te me ijjhiṁsu saṅkappā, yadattho pāvisiṁ kuṭiṁ; Vijjāvimuttiṁ paccesaṁ, mānānusayamujjahan”ti.",
+      "sujato": "My wishes—the purpose I had for entering this hut—came true. Seeking knowledge and liberation, I gave up the tendency to conceit."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.60:1.5",
+      "pali": "… Sīvalitthero …"
+    },
+    {
+      "id": "thag1.60:1.6",
+      "pali": "vaggo chaṭṭho."
+    },
+    {
+      "id": "thag1.60:2.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "thag1.60:2.1",
+      "pali": "Godhiko ca subāhu ca,"
+    },
+    {
+      "id": "thag1.60:2.2",
+      "pali": "valliyo uttiyo isi;"
+    },
+    {
+      "id": "thag1.60:2.3",
+      "pali": "Añjanavaniyo thero,"
+    },
+    {
+      "id": "thag1.60:2.4",
+      "pali": "duve kuṭivihārino;"
+    },
+    {
+      "id": "thag1.60:2.5",
+      "pali": "Ramaṇīyakuṭiko ca,"
+    },
+    {
+      "id": "thag1.60:2.6",
+      "pali": "kosalavhayasīvalīti."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.3 paccesaṁ: this can be read as 'seeking' (a present participle, as Sujato takes it) or as a finite verb from pacceti, 'I would reach' or 'I shall reach'. I followed 'seeking', which fits the first two lines: he is describing the aim he had when he went into the hut.",
+      "1.4 ujjahaṁ is grammatically a present participle, 'giving up', so I wrote 'letting go of' alongside the search. Sujato makes it a completed act, 'I gave up'. The first line does say that his wishes were fulfilled.",
+      "1.4 mānānusaya is the underlying tendency to māna, usually translated 'conceit'. Māna includes any measuring of oneself against others, as better, equal or worse. 'Pride that lay deep within me' is plainer but a little narrower.",
+      "1.2 kuṭiṁ has no 'this' or 'the' in the Pāli. I wrote 'this hut', which assumes he is still in it or near it.",
+      "1.3 `paccesaṁ` can be read as past (\"I was looking for\", as in the draft and Sujato) or as future (\"I will reach knowledge and freedom\"). The past reading fits `ijjhiṁsu` (\"have come true\") in 1.1, but a Pāli reader should confirm it.",
+      "1.4 `ujjahaṁ` looks like a present participle (\"letting go of\", as in the draft), while Sujato translates it as a finished act (\"I gave up\"). Should the last line say outright that the pride is gone?"
+    ]
+  }
+}

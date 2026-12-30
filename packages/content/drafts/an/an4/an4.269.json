@@ -1,0 +1,60 @@
+{
+  "uid": "an4.269",
+  "status": "AI draft, not reviewed",
+  "title": "Harsh Speech",
+  "subtitle": "Four ways of taking part in harsh speech, four ways of staying out of it, and where each one leads. Told in plain modern English.",
+  "pali_name": "Pharusavācāsutta",
+  "category": "Everyday life",
+  "tags": [
+    "speech",
+    "heaven and hell",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:24:38.060Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0671,
+    "output_tokens": 1628
+  },
+  "passages": [
+    {
+      "from": "an4.269:1.1",
+      "to": "an4.269:1.1",
+      "en": "The Buddha said to the monks:\n\n\"Someone who does four things ends up in hell, as surely as if they'd been carried there and put down. Which four?\n\n1. They speak harshly themselves.\n2. They encourage others to speak harshly.\n3. They approve of harsh speech.\n4. They praise harsh speech.\n\n\"Someone who does these four things ends up in hell, as surely as if they'd been carried there and put down.",
+      "pali": "…pe… Attanā ca pharusavāco hoti, parañca pharusāya vācāya samādapeti, pharusāya vācāya ca samanuñño hoti, pharusāya vācāya ca vaṇṇaṁ bhāsati …pe….",
+      "sujato": "“… They themselves speak harshly …"
+    },
+    {
+      "from": "an4.269:2.1",
+      "to": "an4.269:2.1",
+      "en": "\"Someone who does four other things ends up in heaven, as surely as if they'd been carried there and put down. Which four?\n\n1. They don't speak harshly themselves.\n2. They encourage others not to speak harshly.\n3. They approve of not speaking harshly.\n4. They praise not speaking harshly.\n\n\"Someone who does these four things ends up in heaven, as surely as if they'd been carried there and put down.\"",
+      "pali": "Attanā ca pharusāya vācāya paṭivirato hoti, parañca pharusāya vācāya veramaṇiyā samādapeti, pharusāya vācāya veramaṇiyā ca samanuñño hoti, pharusāya vācāya veramaṇiyā ca vaṇṇaṁ bhāsati—imehi kho …pe….",
+      "sujato": "… They don’t themselves speak harshly …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.269:2.2",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli here abbreviates the opening and closing of each half (…pe…). I filled them in from memory of the full pattern in the first talk of this chapter, AN 4.264 (yathābhataṁ nikkhitto evaṁ niraye / evaṁ sagge), which was not in the source supplied. Please check the hell and heaven lines, and the setting with the Buddha speaking to the monks, against that talk.",
+      "Yathābhataṁ nikkhitto is a compressed idiom, literally something like 'put down as if carried'. I took it to mean that the result is certain, as if the person had been carried there and put down.",
+      "Samanuñño can mean approving of something or consenting to it. I chose 'approve of', which keeps it distinct from praising it out loud (vaṇṇaṁ bhāsati).",
+      "The Pāli here abbreviates the opening and closing with …pe…. The draft fills in the hell and heaven frame from the first talk of this series (AN 4.264: catūhi, bhikkhave, dhammehi samannāgato yathābhataṁ nikkhitto evaṁ niraye / evaṁ sagge). Please confirm that this frame, including the address to the monks, is the right one to restore.",
+      "Yathābhataṁ nikkhitto is read as 'as surely as if they'd been carried there and put down'. The phrase is terse, and some take it as 'dropped there as if carried off'. Please confirm the preferred wording, and use it throughout the series."
+    ]
+  }
+}

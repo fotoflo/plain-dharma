@@ -1,0 +1,68 @@
+{
+  "uid": "thag2.15",
+  "status": "AI draft, not reviewed",
+  "title": "People Hurt People",
+  "subtitle": "A short poem by the monk Sabbamitta about leaving people behind. Told in plain modern English.",
+  "pali_name": "Sabbamittattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "solitude",
+    "conflict"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:14:07.821Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0836,
+    "output_tokens": 2457
+  },
+  "passages": [
+    {
+      "from": "thag2.15:1.1",
+      "to": "thag2.15:1.4",
+      "en": "> \"People are tied to people.  \n> People lean on people.  \n> People get hurt by people,  \n> and people hurt people.",
+      "pali": "“Jano janamhi sambaddho, janamevassito jano; Jano janena heṭhīyati, heṭheti ca jano janaṁ.",
+      "sujato": "People are attached to people; people depend on people; people are hurt by people; and people hurt people."
+    },
+    {
+      "from": "thag2.15:2.1",
+      "to": "thag2.15:2.4",
+      "en": "> \"So what use are people,  \n> or the children of people?  \n> I'll leave those people and go,  \n> the ones who have hurt many people.\"",
+      "pali": "Ko hi tassa janenattho, janena janitena vā; Janaṁ ohāya gacchaṁ taṁ, heṭhayitvā bahuṁ janan”ti.",
+      "sujato": "So what’s the point of people, or those born of people? Go, abandon these people, who’ve hurt so many people."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.15:2.5",
+      "pali": "… Sabbamitto thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.15:2.1",
+        "problem": "The last line repeats Sujato's \"who've hurt so many people\" almost word for word, and its \"so\" is not in the Pāli, which says only \"many people\"; \"these\" is also better as \"those\" for taṁ.",
+        "pali": "Janaṁ ohāya gacchaṁ taṁ, heṭhayitvā bahuṁ janaṁ",
+        "before": "> \"So what use are people,  \n> or the children of people?  \n> I'll go, and leave these people behind,  \n> who have hurt so many people.\""
+      }
+    ],
+    "open_questions": [
+      "2.3: 'gacchaṁ' is read here as first person, 'I'll go', so Sabbamitta is stating his own decision. Sujato takes the line as a command, 'Go'. It could also be a present participle, 'going'.",
+      "2.4: 'heṭhayitvā' (having hurt) is read as describing the people being left behind, as Sujato also takes it. By strict grammar it could share its subject with 'gacchaṁ', giving 'having hurt many people, I'll go'.",
+      "2.1: 'tassa' could mean 'to him' or 'to such a person' ('what use are people to him?'). It is left general here because the verse doesn't say who is meant.",
+      "2.2: 'janena janitena' is literally 'a person born of a person'. It is translated as 'the children of people', but it could be broader: anyone, or anything, that people produce.",
+      "2.3 gacchaṁ: it can be read as first person (\"I'll go\") or as a present participle (\"going\"), while Sujato translates it as a command (\"Go\"). The first person is kept here. Is that the best reading?",
+      "2.4 heṭhayitvā: by ordinary grammar this absolutive would share its subject with the one who leaves (\"having hurt many people, I'll go\"). The draft and Sujato both apply it to the people left behind, which fits the sense of the poem. Should that reading stand?",
+      "2.1-2.2 tassa and janitena: tassa (\"for him\" or \"of that\") is left untranslated, and janitena could mean a person's children or, more broadly, whatever people produce. Is \"the children of people\" the right choice, and should tassa be shown?"
+    ]
+  }
+}

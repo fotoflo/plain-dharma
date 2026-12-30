@@ -1,0 +1,57 @@
+{
+  "uid": "sn1.54",
+  "status": "AI draft, not reviewed",
+  "title": "What People Rest On",
+  "subtitle": "A god asks the Buddha three short questions, about people, friendship, and what keeps living things alive. Told in plain modern English.",
+  "pali_name": "Vatthusutta",
+  "category": "Everyday life",
+  "tags": [
+    "family",
+    "marriage",
+    "friendship",
+    "nature"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:48:07.925Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0625,
+    "output_tokens": 1366
+  },
+  "passages": [
+    {
+      "from": "sn1.54:1.1",
+      "to": "sn1.54:1.4",
+      "en": "> \"What do human beings rest on?  \n> What's the best friend to have in this world?  \n> What keeps them alive, all the beings  \n> that depend on the earth?\"",
+      "pali": "“Kiṁsu vatthu manussānaṁ, kiṁsūdha paramo sakhā; Kiṁsu bhūtā upajīvanti, ye pāṇā pathavissitā”ti.",
+      "sujato": "“What is the site for human beings? What is the best comrade here? By what do the creatures who live off the earth sustain their life?”"
+    },
+    {
+      "from": "sn1.54:2.1",
+      "to": "sn1.54:2.4",
+      "en": "> \"Human beings rest on their children.  \n> A wife is the best friend to have.  \n> Rain keeps them alive, all the beings  \n> that depend on the earth.\"",
+      "pali": "“Puttā vatthu manussānaṁ, bhariyā ca paramo sakhā; Vuṭṭhiṁ bhūtā upajīvanti, ye pāṇā pathavissitā”ti.",
+      "sujato": "“Children are the site for human beings. A wife is the best comrade. The creatures who live off the earth sustain their life by rain.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "vatthu (1.1, 2.1) literally means ground, site or foundation. I read it as what people rest on or are supported by, which suits children as support for their parents. Sujato keeps the literal 'site'.",
+      "puttā (2.1) can mean 'sons' or 'children'. I chose 'children', as Sujato does, but 'sons' is possible.",
+      "The Pāli given here doesn't name the speakers. The subtitle identifies them as a god and the Buddha because this text belongs to the Devatāsaṁyutta, the collection of exchanges with deities. The verses themselves add no speaker labels. Should the page have a short line introducing them?",
+      "`vatthu` (1.1, 2.1) can mean ground, site, basis or support. The draft's 'rest on' takes it as support, which fits the context, but a Pāli reader should confirm it.",
+      "`puttā` (2.1) can mean 'sons' or, more broadly, 'children'. The draft uses 'children'. Should the narrower sense be mentioned?",
+      "The verses don't name the speakers. The subtitle's 'A god asks the Buddha' relies on the setting of this collection (the Devatāsaṁyutta), not on the segments given. Is the subtitle enough to show who asks and who answers?"
+    ]
+  }
+}

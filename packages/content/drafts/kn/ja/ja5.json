@@ -1,0 +1,61 @@
+{
+  "uid": "ja5",
+  "status": "AI draft, not reviewed",
+  "title": "What Is a Cup of Rice Worth?",
+  "subtitle": "A short verse about paying for horses with a cup of rice, from the stories of the Buddha's past lives. Told in plain modern English.",
+  "pali_name": "5. Taṇḍulanāḷijātaka",
+  "category": "Everyday life",
+  "tags": [
+    "money",
+    "kings"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:28:43.880Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0743,
+    "output_tokens": 2111
+  },
+  "passages": [
+    {
+      "from": "ja5:1.1",
+      "to": "ja5:1.2",
+      "en": "> \"What is a cup of rice worth,  \n> when it's the price of horses? Tell us, king.\"",
+      "pali": "“Kimagghati taṇḍulanāḷikāyaṁ, Assāna mūlāya vadehi rāja;",
+      "sujato": "“Speak, O King: what value has a cup of rice for the pricing of horses?”"
+    },
+    {
+      "from": "ja5:1.3",
+      "to": "ja5:1.4",
+      "en": "> \"All of Varanasi, inside and out:  \n> that's what this cup of rice is worth.\"",
+      "pali": "Bārāṇasiṁ santarabāhirantaṁ, Ayamagghati taṇḍulanāḷikā”ti.",
+      "sujato": "“He values a cup of rice at Varanasi with its suburbs!”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja5:2.1",
+      "pali": "Taṇḍulanāḷijātakaṁ pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli names no speakers and puts all four lines inside one pair of quote marks. I split them into a question and an answer, as the sense suggests and as Sujato does. Who gives the answer (the king or his valuer) is known only from the commentary's story, so the translation leaves it open.",
+      "In lines 3 and 4, Sujato has 'He values a cup of rice at Varanasi.' I read 'ayaṁ' with 'taṇḍulanāḷikā' ('this cup of rice') as the subject of 'agghati' ('is worth'), with Varanasi as the value. That gives 'this cup of rice is worth Varanasi.'",
+      "'Santarabāhirantaṁ' is literally 'with its inside and outside.' Sujato takes it as the city with its suburbs. I kept the literal pair, 'inside and out.'",
+      "A 'nāḷikā' is a small measure, traditionally a tube-shaped one. 'Cup' is an approximation.",
+      "The verse makes little sense without the background story, which is in the commentary and not in the segments supplied. Should the page carry a short italic note giving that story, marked as coming from the commentary?",
+      "Who speaks the last two lines? The Pāli has no speaker marks and closes the quotation only at the end (\"taṇḍulanāḷikā\"ti). The draft splits the verse into a question to the king and an answer, which fits the sense, but the verse doesn't say whether the answer comes from the king, his price-setter, or the questioner. Sujato's \"He values\" treats it as a report about someone else's valuation. Check this against the commentary's story.",
+      "The first two lines can be read as asking what the cup of rice is worth given that it is the price of the horses (\"assāna mūlāya\"), as in the draft, or what it is worth for pricing horses, as in Sujato. The draft's reading fits the answer better, but a Pāli reader should confirm it."
+    ]
+  }
+}

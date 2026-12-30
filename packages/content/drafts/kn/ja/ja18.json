@@ -1,0 +1,62 @@
+{
+  "uid": "ja18",
+  "status": "AI draft, not reviewed",
+  "title": "If Living Beings Only Knew",
+  "subtitle": "A short verse on birth, suffering, and why no one should kill, from the story of the Feast for the Dead. Told in plain modern English.",
+  "pali_name": "8. Matakabhattajātaka",
+  "category": "Life and death",
+  "tags": [
+    "violence",
+    "karma",
+    "rebirth",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:29:23.710Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0726,
+    "output_tokens": 2076
+  },
+  "passages": [
+    {
+      "from": "ja18:1.1",
+      "to": "ja18:1.4",
+      "en": "> \"If living beings knew this,  \n> that being born and coming to be is suffering,  \n> no living being would kill another,  \n> because the one who kills will grieve.\"",
+      "pali": "“Evañce sattā jāneyyuṁ, dukkhāyaṁ jātisambhavo; Na pāṇo pāṇinaṁ haññe, pāṇaghātī hi socatī”ti.",
+      "sujato": "If beings only knew how this suffering is created by birth, no creature would kill another, for the slayer of creatures grieves."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja18:2.1",
+      "pali": "Matakabhattajātakaṁ aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja18:1.1",
+        "problem": "\"Comes to grief\" is an English idiom for meeting with disaster, but the Pāli says the killer grieves; \"like this\" also attaches evaṁ to being born when it belongs with knowing, and \"If living beings only knew\" follows Sujato's wording, with an \"only\" that is not in the Pāli.",
+        "pali": "Evañce sattā jāneyyuṁ, dukkhāyaṁ jātisambhavo ... pāṇaghātī hi socati",
+        "before": "> \"If living beings only knew  \n> that being born like this is suffering,  \n> no living being would kill another,  \n> because the one who kills comes to grief.\""
+      }
+    ],
+    "open_questions": [
+      "ja18:1.2: I read dukkhāyaṁ as dukkhā + ayaṁ, with jātisambhavo as the subject: 'this coming into being through birth is suffering.' Sujato has suffering being created by birth. The grammar favours calling the birth itself suffering, but the compound jātisambhavo is loose enough that his reading should be checked.",
+      "ja18:1.4: socati means 'grieves' or 'sorrows.' The verse doesn't say when or why. The traditional commentary explains it as the killer suffering for the act in later lives. 'Comes to grief' could also be heard as simply 'ends badly'; 'the one who kills will grieve' is a more literal alternative.",
+      "The segments contain only the verse, with no speaker or setting. The background story (a goat about to be killed for a feast for the dead, with the verse spoken by a tree god) is in the prose commentary, so I left it out. Would an editor's note help readers here?",
+      "jātisambhavo (1.2): is it a pair, \"birth and coming to be\", as the correction takes it, or a single idea, \"arising through birth\"? Sujato reads it differently again, with suffering created by birth. The grammar (dukkho ayaṁ) supports calling the birth itself suffering.",
+      "socati (1.4) is present tense, \"grieves\". The correction uses \"will grieve\" as a general truth about what follows from killing. Should it stay strictly present?",
+      "The title \"If Living Beings Only Knew\" also echoes Sujato's first line and adds \"only\". Consider something like \"Why No One Should Kill\"."
+    ]
+  }
+}

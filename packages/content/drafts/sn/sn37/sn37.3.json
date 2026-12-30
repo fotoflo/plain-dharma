@@ -1,0 +1,101 @@
+{
+  "uid": "sn37.3",
+  "status": "AI draft, not reviewed",
+  "title": "Five Kinds of Suffering Only Women Have",
+  "subtitle": "The Buddha lists five kinds of suffering that women go through and men don't. Told in plain modern English.",
+  "pali_name": "Āveṇikadukkhasutta",
+  "category": "Everyday life",
+  "tags": [
+    "women",
+    "suffering",
+    "marriage",
+    "family"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:55:06.545Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0812,
+    "output_tokens": 1450
+  },
+  "passages": [
+    {
+      "from": "sn37.3:1.1",
+      "to": "sn37.3:1.2",
+      "en": "\"Monks, there are five kinds of suffering that belong only to women. Women go through them, and men don't. Which five?",
+      "pali": "“Pañcimāni, bhikkhave, mātugāmassa āveṇikāni dukkhāni, yāni mātugāmo paccanubhoti, aññatreva purisehi. Katamāni pañca?",
+      "sujato": "“Mendicants, there are these five kinds of suffering that particularly apply to ladies. They’re undergone by ladies and not by men. What five?"
+    },
+    {
+      "from": "sn37.3:1.3",
+      "to": "sn37.3:1.4",
+      "en": "1. \"A woman goes to live with her husband's family while she's still young, and she's separated from her own relatives. This is the first kind of suffering that women go through and men don't.",
+      "pali": "Idha, bhikkhave, mātugāmo daharova samāno patikulaṁ gacchati, ñātakehi vinā hoti. Idaṁ, bhikkhave, mātugāmassa paṭhamaṁ āveṇikaṁ dukkhaṁ, yaṁ mātugāmo paccanubhoti, aññatreva purisehi.",
+      "sujato": "Firstly, a lady, while still young, goes to live with her husband’s family and is separated from her relatives. This is the first kind of suffering that particularly applies to ladies."
+    },
+    {
+      "from": "sn37.3:1.5",
+      "to": "sn37.3:1.6",
+      "en": "2. \"A woman has periods. This is the second.",
+      "pali": "Puna caparaṁ, bhikkhave, mātugāmo utunī hoti. Idaṁ, bhikkhave, mātugāmassa dutiyaṁ āveṇikaṁ dukkhaṁ, yaṁ mātugāmo paccanubhoti, aññatreva purisehi.",
+      "sujato": "Furthermore, a lady undergoes the menstrual cycle. This is the second kind of suffering that particularly applies to ladies."
+    },
+    {
+      "from": "sn37.3:1.7",
+      "to": "sn37.3:1.8",
+      "en": "3. \"A woman gets pregnant. This is the third.",
+      "pali": "Puna caparaṁ, bhikkhave, mātugāmo gabbhinī hoti. Idaṁ, bhikkhave, mātugāmassa tatiyaṁ āveṇikaṁ dukkhaṁ, yaṁ mātugāmo paccanubhoti, aññatreva purisehi.",
+      "sujato": "Furthermore, a lady undergoes pregnancy. This is the third kind of suffering that particularly applies to ladies."
+    },
+    {
+      "from": "sn37.3:1.9",
+      "to": "sn37.3:1.10",
+      "en": "4. \"A woman gives birth. This is the fourth.",
+      "pali": "Puna caparaṁ, bhikkhave, mātugāmo vijāyati. Idaṁ, bhikkhave, mātugāmassa catutthaṁ āveṇikaṁ dukkhaṁ, yaṁ mātugāmo paccanubhoti, aññatreva purisehi.",
+      "sujato": "Furthermore, a lady gives birth. This is the fourth kind of suffering that particularly applies to ladies."
+    },
+    {
+      "from": "sn37.3:1.11",
+      "to": "sn37.3:1.12",
+      "en": "5. \"A woman goes into the service of a man. This is the fifth.",
+      "pali": "Puna caparaṁ, bhikkhave, mātugāmo purisassa pāricariyaṁ upeti. Idaṁ kho, bhikkhave, mātugāmassa pañcamaṁ āveṇikaṁ dukkhaṁ, yaṁ mātugāmo paccanubhoti, aññatreva purisehi.",
+      "sujato": "Furthermore, a lady provides services for a man. This is the fifth kind of suffering that particularly applies to ladies."
+    },
+    {
+      "from": "sn37.3:1.13",
+      "to": "sn37.3:1.13",
+      "en": "\"Those are the five kinds of suffering that belong only to women. Women go through them, and men don't.\"",
+      "pali": "Imāni kho, bhikkhave, pañca mātugāmassa āveṇikāni dukkhāni, yāni mātugāmo paccanubhoti, aññatreva purisehī”ti.",
+      "sujato": "These are the five kinds of suffering that particularly apply to ladies. They’re undergone by ladies and not by men.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn37.3:1.14",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn37.3:1.11",
+        "problem": "\"Has to\" adds a statement of compulsion that the Pāli does not make; it only says that she enters into serving a man.",
+        "pali": "mātugāmo purisassa pāricariyaṁ upeti",
+        "before": "5. \"A woman has to serve a man. This is the fifth."
+      }
+    ],
+    "open_questions": [
+      "1.11 purisassa pāricariyaṁ upeti: literally 'enters into the service of a man' or 'comes to wait on a man'. It most likely means a wife serving her husband, but the Pāli says only 'a man', so the translation does too. 'Has to' brings out that this is listed as a suffering; the Pāli has a plain present tense. Should it be the more literal 'A woman serves a man'?",
+      "1.1 āveṇika: 'particular to' or 'peculiar to'. Rendered 'belong only to women' because the Pāli adds aññatreva purisehi, 'apart from men'.",
+      "In 1.11, does \"purisassa pāricariyaṁ upeti\" mean waiting on a man in general, a wife's service to her husband, or does it include sexual service? The Pāli says only \"a man\" (purisa), not \"husband\", so the correction leaves it open."
+    ]
+  }
+}

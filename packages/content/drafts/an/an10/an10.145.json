@@ -1,0 +1,81 @@
+{
+  "uid": "an10.145",
+  "status": "AI draft, not reviewed",
+  "title": "The Noble Path and the Ignoble Path",
+  "subtitle": "The Buddha lists the ten parts of the noble path, and the ten parts of its opposite. Told in plain modern English.",
+  "pali_name": "Ariyamaggasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:55:42.546Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0887,
+    "output_tokens": 2428
+  },
+  "passages": [
+    {
+      "from": "an10.145:1.1",
+      "to": "an10.145:1.2",
+      "en": "The Buddha said to the monks:\n\n\"I'll teach you about the noble path and the path that isn't noble. Listen and pay close attention.",
+      "pali": "“Ariyamaggañca vo, bhikkhave, dhammaṁ desessāmi anariyamaggañca. Taṁ suṇātha …pe…",
+      "sujato": "“I will teach you the noble path and the ignoble path. …"
+    },
+    {
+      "from": "an10.145:1.3",
+      "to": "an10.145:1.5",
+      "en": "\"What is the path that isn't noble?\n\n1. Seeing things wrongly\n2. Living with the wrong intentions\n3. Speaking wrongly\n4. Acting wrongly\n5. Earning a living in a wrong way\n6. Making the wrong kind of effort\n7. Being mindful in the wrong way\n8. Focusing in the wrong way\n9. Wrong knowledge\n10. Wrong freedom\n\n\"This is called the path that isn't noble.",
+      "pali": "katamo ca, bhikkhave, anariyo maggo? Micchādiṭṭhi …pe… micchāvimutti— ayaṁ vuccati, bhikkhave, anariyo maggo.",
+      "sujato": "And what is the ignoble path? Wrong view, wrong purpose, wrong speech, wrong action, wrong livelihood, wrong effort, wrong mindfulness, wrong immersion, wrong knowledge, and wrong freedom. This is called the ignoble path."
+    },
+    {
+      "from": "an10.145:1.6",
+      "to": "an10.145:1.8",
+      "en": "\"And what is the noble path?\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n9. Right knowledge\n10. Right freedom\n\n\"This is called the noble path.\"\n\n*(The first eight are often called the Noble Eightfold Path: Right View, Right Intention, Right Speech, Right Action, Right Livelihood, Right Effort, Right Mindfulness, and Right Concentration.)*",
+      "pali": "Katamo ca, bhikkhave, ariyo maggo? Sammādiṭṭhi …pe… sammāvimutti— ayaṁ vuccati, bhikkhave, ariyo maggo”ti.",
+      "sujato": "And what is the noble path? Right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, right immersion, right knowledge, and right freedom. This is called the noble path.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.145:1.9",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.145:1.1",
+        "problem": "The quotation is closed after \"Listen\" although the Buddha keeps speaking, \"ignoble\" is a stiff word that follows Sujato's phrasing, and the abbreviated call to listen is cut to one bare word.",
+        "pali": "Ariyamaggañca vo, bhikkhave, dhammaṁ desessāmi anariyamaggañca. Taṁ suṇātha …pe…",
+        "before": "The Buddha said to the monks:\n\n\"I'll teach you the noble path and the ignoble path. Listen.\""
+      },
+      {
+        "from": "an10.145:1.3",
+        "problem": "\"Ignoble\" is not an everyday word, and items 3, 4 and 6 to 8 use stock labels close to Sujato's instead of plain wording that mirrors the matching items in the noble path list.",
+        "pali": "katamo ca, bhikkhave, anariyo maggo? Micchādiṭṭhi …pe… micchāvimutti— ayaṁ vuccati, bhikkhave, anariyo maggo.",
+        "before": "\"What is the ignoble path?\n\n1. Seeing wrongly\n2. Living with wrong intention\n3. Wrong speech\n4. Wrong action\n5. Earning a living in a wrong way\n6. Wrong effort\n7. Wrong mindfulness\n8. Wrong focus\n9. Wrong knowledge\n10. Wrong freedom\n\n\"This is called the ignoble path."
+      }
+    ],
+    "open_questions": [
+      "The Pāli shortens both lists with …pe…, giving only the first and last items. The eight in between are filled in from the standard list of ten, as Sujato does.",
+      "The Pāli never names the speaker. \"The Buddha said to the monks\" is supplied from the address 'bhikkhave' and the usual setting of these talks.",
+      "The Pāli has matching pairs, micchā- and sammā- (wrong and right). The house words for the eightfold path don't show 'right' in items 1 to 8, so the closing note gives the traditional names. Should the good list say 'right' throughout, to mirror the wrong one?",
+      "'Taṁ suṇātha …pe…' is abbreviated. The full formula usually continues 'pay close attention, I will speak', and the monks reply. Only 'Listen' is translated here.",
+      "The title still says \"the Ignoble Path\". If the corrected passages are accepted, should it change to match, for example \"The Noble Path and the One That Isn't\"?",
+      "Items 9 and 10 (sammāñāṇa and sammāvimutti, with their micchā- opposites) are kept as \"right/wrong knowledge\" and \"right/wrong freedom\" because the text does not explain them. Is there a preferred house wording for these two?"
+    ]
+  }
+}

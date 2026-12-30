@@ -1,0 +1,59 @@
+{
+  "uid": "sn11.21",
+  "status": "AI draft, not reviewed",
+  "title": "The One Thing Worth Killing",
+  "subtitle": "The lord of the gods asks the Buddha if there's anything he'd approve of killing. Told in plain modern English.",
+  "pali_name": "Chetvāsutta",
+  "category": "Working with your mind",
+  "tags": [
+    "anger",
+    "peace"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:29:03.109Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0767,
+    "output_tokens": 1685
+  },
+  "passages": [
+    {
+      "from": "sn11.21:1.1",
+      "to": "sn11.21:1.3",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove. Sakka, the lord of the gods, came to see him. He bowed, stood to one side, and spoke to the Buddha in verse:",
+      "pali": "Sāvatthiyaṁ jetavane. Atha kho sakko devānamindo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ aṭṭhāsi. Ekamantaṁ ṭhito kho sakko devānamindo bhagavantaṁ gāthāya ajjhabhāsi:",
+      "sujato": "Near Sāvatthī in Jeta’s Grove. And then Sakka, lord of gods, went up to the Buddha, bowed, stood to one side, and addressed him in verse:"
+    },
+    {
+      "from": "sn11.21:2.1",
+      "to": "sn11.21:2.4",
+      "en": "> \"What do you cut down to sleep in peace?  \n> What do you cut down to grieve no more?  \n> What is the one thing, Gotama,  \n> that you'd be glad to see killed?\"",
+      "pali": "“Kiṁsu chetvā sukhaṁ seti, kiṁsu chetvā na socati; Kissassu ekadhammassa, vadhaṁ rocesi gotamā”ti.",
+      "sujato": "“When what is slain do you sleep at ease? When what is slain is there no sorrow? What is the one thing whose killing you approve?”"
+    },
+    {
+      "from": "sn11.21:3.1",
+      "to": "sn11.21:3.6",
+      "en": "> \"Cut down anger, and you sleep in peace.  \n> Cut down anger, and you grieve no more.  \n> Anger has a poisoned root  \n> and a honeyed tip, Vāsava.  \n> The noble ones praise the killing of it,  \n> for once it's cut down, you grieve no more.\"\n\n*(Vāsava is another name for Sakka.)*",
+      "pali": "“Kodhaṁ chetvā sukhaṁ seti, kodhaṁ chetvā na socati; Kodhassa visamūlassa, madhuraggassa vāsava; Vadhaṁ ariyā pasaṁsanti, tañhi chetvā na socatī”ti.",
+      "sujato": "“When anger’s slain you sleep at ease. When anger’s slain there is no sorrow. Anger has a poisonous root and a sweet tip, O Vāsava. The noble ones praise its killing, for when it’s slain there is no sorrow.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Chetvā (2.1-2.2, 3.1-3.2, 3.6): the text here reads chetvā, 'having cut', while some editions and parallel verses read jhatvā or ghatvā, 'having killed' or 'having burned'. I followed the given text with 'cut down', which also suits the root and tip image and the word vadha, 'killing'.",
+      "Madhuragga (3.4), 'honeyed tip': the Pāli says only that the tip is sweet. The commentary explains the sweetness as the pleasure of hitting back at someone. I left this unexplained, since the verse doesn't say it.",
+      "Ariyā (3.5) is given as 'the noble ones'. There is no house word for it, so you may prefer something plainer, such as 'awakened people', though that would narrow the meaning."
+    ]
+  }
+}

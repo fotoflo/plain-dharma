@@ -1,0 +1,77 @@
+{
+  "uid": "thag2.22",
+  "status": "AI draft, not reviewed",
+  "title": "King Panāda's Golden Post",
+  "subtitle": "A short poem by the monk Bhaddaji about a king and his huge golden post. Told in plain modern English.",
+  "pali_name": "Bhaddajittheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "kings",
+    "gods"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:14:46.544Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1105,
+    "output_tokens": 3731
+  },
+  "passages": [
+    {
+      "from": "thag2.22:1.1",
+      "to": "thag2.22:1.4",
+      "en": "> That king was called Panāda,  \n> and his sacrificial post was made of gold.  \n> It was sixteen measures wide  \n> and, they say, a thousand high.",
+      "pali": "“Panādo nāma so rājā, yassa yūpo suvaṇṇayo; Tiriyaṁ soḷasubbedho, ubbhamāhu sahassadhā.",
+      "sujato": "There was a king named Panāda who had a sacrificial post all golden. Its height was sixteen times its width, and the top was a thousandfold."
+    },
+    {
+      "from": "thag2.22:2.1",
+      "to": "thag2.22:2.4",
+      "en": "> It had a thousand sections and a hundred ball-shaped ornaments.  \n> It was hung with flags, and all of it was gold.  \n> The gandhabbas danced there,  \n> six thousand of them, in seven groups.\n\n*(Gandhabbas are the musicians of the gods.)*",
+      "pali": "Sahassakaṇḍo satageṇḍu, dhajālu haritāmayo; Anaccuṁ tattha gandhabbā, chasahassāni sattadhā”ti.",
+      "sujato": "It had a thousand panels and a hundred ball-caps, all adorned with banners, and made of sun gold. There danced the centaurs, numbering seven times six thousand."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.22:2.5",
+      "pali": "… Bhaddajitthero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.22:1.1",
+        "problem": "The first line repeats Sujato's wording exactly and loses \"so\" (\"that king\"), and \"a thousand to the top\" does not clearly say that this is the height.",
+        "pali": "Panādo nāma so rājā; ubbhamāhu sahassadhā",
+        "before": "> There was a king named Panāda  \n> whose sacrificial post was made of gold.  \n> It measured sixteen across,  \n> and a thousand, they say, to the top."
+      },
+      {
+        "from": "thag2.22:2.1",
+        "problem": "\"Seven groups of six thousand\" makes 42,000 dancers, but the Pāli most naturally says six thousand, divided seven ways.",
+        "pali": "chasahassāni sattadhā",
+        "before": "> It had a thousand sections and a hundred ball-shaped ornaments.  \n> It was hung with flags, and all of it was gold.  \n> The gandhabbas danced there,  \n> seven groups of six thousand.\n\n*(Gandhabbas are the musicians of the gods.)*"
+      }
+    ],
+    "open_questions": [
+      "yūpo (1.2) normally means a sacrificial post, and Sujato takes it that way. The commentary explains it as a palace, which would suit the dancers and would make the 'thousand sections' into storeys. I kept the ordinary meaning of the word.",
+      "tiriyaṁ soḷasubbedho, ubbhamāhu sahassadhā (1.3-1.4): the Pāli names no clear unit. The commentary understands arrow-shots: sixteen wide and a thousand high. Sujato instead reads the height as sixteen times the width. I followed the commentary's width-and-height contrast but left the unit unstated.",
+      "sahassakaṇḍo and satageṇḍu (2.1) are obscure. kaṇḍa could mean sections, panels, storeys or arrow-lengths, and geṇḍu seems to mean a ball, probably a ball-shaped ornament or finial.",
+      "haritāmayo (2.2) could suggest something green or yellow. I took it as gold, in line with suvaṇṇayo in the first verse and with Sujato.",
+      "chasahassāni sattadhā (2.4) is read as six thousand in each of seven groups, 42,000 in all. It could also mean six thousand divided into seven groups.",
+      "The commentary says Bhaddaji was himself King Panāda in a past life. The verses don't say so, so it is left out of the translation. You may want to mention it in a separate introduction.",
+      "chasahassāni sattadhā: is it six thousand dancers in seven groups, as the wording most naturally reads and as I recall the commentary taking it, or seven times six thousand, as Sujato has it? The correction uses the first.",
+      "tiriyaṁ soḷasubbedho / ubbhamāhu sahassadhā: the verse gives no unit. As I recall, the commentary supplies arrow-shots, while Sujato reads the first line as height being sixteen times the width. The correction says only \"measures\". Should a note give the unit?",
+      "yūpo: the literal meaning is a sacrificial post, but the commentary, as I recall, takes it as Panāda's palace, which would make the \"thousand sections\" (sahassakaṇḍo) its storeys. Should a note mention this?",
+      "The verse does not say why Bhaddaji speaks of this king. The commentarial tradition says Bhaddaji was Panāda in a past life. Should a note say so, marked as coming from the commentary?"
+    ]
+  }
+}

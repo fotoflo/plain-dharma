@@ -1,0 +1,72 @@
+{
+  "uid": "sn48.5",
+  "status": "AI draft, not reviewed",
+  "title": "Five Strengths and a Fully Awakened Monk",
+  "subtitle": "The Buddha names five abilities of the mind, and says what a monk must understand about them to be free. Told in plain modern English.",
+  "pali_name": "Dutiyaarahantasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "wisdom",
+    "faith",
+    "effort",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:52:32.822Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0781,
+    "output_tokens": 1913
+  },
+  "passages": [
+    {
+      "from": "sn48.5:1.1",
+      "to": "sn48.5:1.3",
+      "en": "The Buddha said to the monks:\n\n\"Monks, there are these five strengths. Which five?\n\n1. Faith\n2. Energy\n3. Mindfulness\n4. Deep focus\n5. Wisdom\n\n*(These are often called the Five Faculties.)*",
+      "pali": "“Pañcimāni, bhikkhave, indriyāni. Katamāni pañca? Saddhindriyaṁ, vīriyindriyaṁ, satindriyaṁ, samādhindriyaṁ, paññindriyaṁ.",
+      "sujato": "“Mendicants, there are these five faculties. What five? The faculties of faith, energy, mindfulness, immersion, and wisdom."
+    },
+    {
+      "from": "sn48.5:1.4",
+      "to": "sn48.5:1.4",
+      "en": "\"Take a monk who has understood these five strengths as they really are: how they arise, how they pass away, what's enjoyable about them, what's wrong with them, and how to be free of them. Having understood this, he no longer clings, and he is free.",
+      "pali": "Yato kho, bhikkhave, bhikkhu imesaṁ pañcannaṁ indriyānaṁ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṁ viditvā anupādāvimutto hoti—",
+      "sujato": "A mendicant comes to be freed by not grasping after truly understanding these five faculties’ origin, disappearance, gratification, drawback, and escape."
+    },
+    {
+      "from": "sn48.5:1.5",
+      "to": "sn48.5:1.5",
+      "en": "\"That monk is called fully awakened. Everything that clouded his mind has ended. He has lived the holy life and done what had to be done. He has put down the burden and reached his own true goal. He has completely ended what chained him to being born again, and he is free through perfect understanding.\"\n\n*(The original word for someone fully awakened is \"arahant.\")*",
+      "pali": "ayaṁ vuccati, bhikkhave, bhikkhu arahaṁ khīṇāsavo vusitavā katakaraṇīyo ohitabhāro anuppattasadattho parikkhīṇabhavasaṁyojano sammadaññāvimutto”ti.",
+      "sujato": "Such a mendicant is called a perfected one, with defilements ended, who has completed the spiritual journey, done what had to be done, laid down the burden, achieved their heart’s goal, utterly ended the fetter of continued existence, and is rightly freed through enlightenment.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn48.5:1.6",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "\"Strengths\" for indriya: the usual word is \"faculties\", which is less plain. The five powers (bala) are a separate term with the same five members, so if those talks are translated too, a different word will be needed for one of them.",
+      "The Pāli given here has no opening scene or speaker. \"The Buddha said to the monks\" was added to match the published talks; the address \"bhikkhave\" supports it.",
+      "anupādāvimutto can be read as \"freed by not clinging\" or \"freed, without clinging\". The draft says he no longer clings and is free, which leaves the exact link between the two open.",
+      "sadattha is read as \"his own goal\" (sa + attha, with a linking d). It can also be read as \"the true goal\" (sat + attha). \"His own true goal\" covers both.",
+      "āsava (in khīṇāsavo) has no house word. The draft uses \"everything that clouded his mind\"; please confirm or choose a standard wording for the site.",
+      "\"Strengths\" is used for indriya (title, 1.1 and 1.4), but it is also the natural plain word for bala, the separate set of five powers with the same names. Should indriya be \"abilities\" (as the subtitle already says) or another word, so the two sets stay distinct across the site?",
+      "In 1.5, \"what chained him to being born again\" renders parikkhīṇabhavasaṁyojano. Bhava is existence or becoming, which is wider than rebirth. Is the narrower wording acceptable, or would \"what chained him to existence\" be better?",
+      "In 1.5, \"Everything that clouded his mind has ended\" renders khīṇāsavo. Is \"clouded\" the right plain image for āsava (literally inflows or outflows), and should it be the house wording wherever this stock passage appears?"
+    ]
+  }
+}

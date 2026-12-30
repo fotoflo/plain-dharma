@@ -1,0 +1,62 @@
+{
+  "uid": "thag2.43",
+  "status": "AI draft, not reviewed",
+  "title": "Like Well-Trained Horses",
+  "subtitle": "A short poem by the monk Brahmāli, who asks a question and answers it himself. Told in plain modern English.",
+  "pali_name": "Brahmālittheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "peace",
+    "pride",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:15:26.751Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0733,
+    "output_tokens": 1869
+  },
+  "passages": [
+    {
+      "from": "thag2.43:1.1",
+      "to": "thag2.43:1.4",
+      "en": "> \"Whose senses have grown calm,  \n> like horses a driver has trained well?  \n> Who has given up pride, with nothing left that clouds the mind?  \n> Who is so steady that even the gods long to be like him?",
+      "pali": "“Kassindriyāni samathaṅgatāni, Assā yathā sārathinā sudantā; Pahīnamānassa anāsavassa, Devāpi kassa pihayanti tādinoti.",
+      "sujato": "Whose faculties have become serene, like horses tamed by a charioteer? With conceit and defilements given up, who is such as envied by even the gods?"
+    },
+    {
+      "from": "thag2.43:2.1",
+      "to": "thag2.43:2.4",
+      "en": "> \"My senses have grown calm,  \n> like horses a driver has trained well.  \n> I have given up pride, with nothing left that clouds the mind.  \n> I am so steady that even the gods long to be like me.\"",
+      "pali": "Mayhindriyāni samathaṅgatāni, Assā yathā sārathinā sudantā; Pahīnamānassa anāsavassa, Devāpi mayhaṁ pihayanti tādino”ti.",
+      "sujato": "My faculties have become serene, like horses tamed by a charioteer. With conceit and defilements given up, I am such as envied by even the gods."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.43:2.5",
+      "pali": "… Brahmāli thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "tādino (1.4, 2.4): literally 'such', a word for an awakened person who stays the same whatever happens. I followed that traditional sense with 'steady'; Sujato keeps 'such'.",
+      "pihayanti (1.4, 2.4): can mean 'envy', 'long for' or 'hold dear'. I chose 'long to be like'; 'even the gods hold him dear' is also possible.",
+      "anāsavassa (1.3, 2.3): literally 'without āsavas' (outflows or taints). The house list has no word for this, so I used 'nothing left that clouds the mind'. Please check it against other talks for consistency.",
+      "The Pāli verses do not name the speaker. Brahmāli comes from the title, and I treated both verses as his, with the first as a question he answers in the second.",
+      "1.4 and 2.4, tādino: the word literally means 'such' or 'like that', and is used of an awakened person who stays unshaken. The draft's 'so steady that even the gods...' makes steadiness the reason for the gods' longing, while the Pāli simply sets tādino beside the other qualities. Is that link acceptable, or would 'Who is that steady one even the gods envy?' be better?",
+      "1.4 and 2.4, pihayanti: the verb can mean 'envy' or 'long for, hold dear'. The draft's 'long to be like' takes the first sense in a gentle form. Is that best, or should it be plain 'envy'?",
+      "1.3 and 2.3, anāsavassa: 'nothing left that clouds the mind' is a plain paraphrase of 'without āsavas', a standard description of a fully awakened person. Does it match how the site renders āsava in other talks?"
+    ]
+  }
+}

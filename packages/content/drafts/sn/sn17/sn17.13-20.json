@@ -1,0 +1,112 @@
+{
+  "uid": "sn17.13-20",
+  "status": "AI draft, not reviewed",
+  "title": "Not Even for a Hundred Bars of Gold",
+  "subtitle": "Eight very short talks, alike except for the prize named in each, on how fame and gain can make an honest monk lie. Told in plain modern English.",
+  "pali_name": "Suvaṇṇanikkhasuttādiaṭṭhaka",
+  "category": "Working with your mind",
+  "tags": [
+    "honesty",
+    "greed",
+    "speech"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:42:56.052Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1236,
+    "output_tokens": 3850
+  },
+  "passages": [
+    {
+      "from": "sn17.13-20:1.1",
+      "to": "sn17.13-20:1.1",
+      "en": "The Buddha was staying at Sāvatthī.",
+      "pali": "Sāvatthiyaṁ viharati.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn17.13-20:1.2",
+      "to": "sn17.13-20:1.10",
+      "en": "\"Monks,\" he said, \"sometimes I read a person's mind with my own, and I know: 'This monk wouldn't tell a lie on purpose, not even for:\n\n1. a bar of gold\n2. a hundred bars of gold\n3. a bar of the finest gold\n4. a hundred bars of the finest gold\n5. the whole earth filled with gold\n6. any little material gain\n7. his own life\n8. the most beautiful woman in the land.'\n\n*(These are eight separate talks. Each one names just one of these, and the rest of the words are the same.)*",
+      "pali": "“Idhāhaṁ, bhikkhave, ekaccaṁ puggalaṁ evaṁ cetasā ceto paricca pajānāmi: ‘na cāyamāyasmā suvaṇṇanikkhassāpi hetu …pe… suvaṇṇanikkhasatassāpi hetu … siṅgīnikkhassāpi hetu … siṅgīnikkhasatassāpi hetu … pathaviyāpi jātarūpaparipūrāya hetu … āmisakiñcikkhahetupi … jīvitahetupi … janapadakalyāṇiyāpi hetu sampajānamusā bhāseyyā’ti.",
+      "sujato": "“Mendicants, when I’ve comprehended the mind of a certain individual, I understand: ‘This venerable would not tell a deliberate lie even for the sake of a gold ingot.’ …” “‘… for the sake of a hundred gold ingots.’ …” “‘… for the sake of a mountain of gold.’ …” “‘… for the sake of a hundred mountains of gold.’ …” “‘… for the sake of the whole earth full of gold.’ …” “‘… for any kind of material reward.’ …” “‘… for the sake of life.’ …” “‘… for the sake of the finest lady in the land.’"
+    },
+    {
+      "from": "sn17.13-20:1.11",
+      "to": "sn17.13-20:1.11",
+      "en": "\"But some time later, I see him telling a lie on purpose, because gain, honor, and fame have overpowered him and taken over his mind.",
+      "pali": "Tamenaṁ passāmi aparena samayena lābhasakkārasilokena abhibhūtaṁ pariyādiṇṇacittaṁ sampajānamusā bhāsantaṁ.",
+      "sujato": "But some time later I see them tell a deliberate lie because their mind is overcome and overwhelmed by possessions, honor, and popularity."
+    },
+    {
+      "from": "sn17.13-20:1.12",
+      "to": "sn17.13-20:1.12",
+      "en": "\"That's how cruel gain, honor, and fame are, monks. They're bitter and harsh, and they stand in the way of reaching the highest safety. So train yourselves like this: 'When gain, honor, and fame come to us, we'll let them go. We won't let them take over our minds.' That's how you should train.\"",
+      "pali": "Evaṁ dāruṇo kho, bhikkhave, lābhasakkārasiloko …pe…",
+      "sujato": "So grim are possessions, honor, and popularity. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn17.13-20:1.13",
+      "pali": "evañhi vo, bhikkhave, sikkhitabban”ti."
+    },
+    {
+      "id": "sn17.13-20:1.14",
+      "pali": "Dasamaṁ."
+    },
+    {
+      "id": "sn17.13-20:1.15",
+      "pali": "Dutiyo vaggo."
+    },
+    {
+      "id": "sn17.13-20:2.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "sn17.13-20:2.1",
+      "pali": "Dve pāti dve suvaṇṇā ca,"
+    },
+    {
+      "id": "sn17.13-20:2.2",
+      "pali": "Siṅgīhi apare duve;"
+    },
+    {
+      "id": "sn17.13-20:2.3",
+      "pali": "Pathavī kiñcikkhajīvitaṁ,"
+    },
+    {
+      "id": "sn17.13-20:2.4",
+      "pali": "Janapadakalyāṇiyā dasāti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn17.13-20:1.2",
+        "problem": "Merging the eight talks into one list with \"any of these\" makes it sound as if one monk would refuse all eight prizes, when each talk names only one; the double quote also closes at the end of the list although the Buddha is still speaking in the next passage.",
+        "pali": "ekaccaṁ puggalaṁ … ‘na cāyamāyasmā suvaṇṇanikkhassāpi hetu …pe… suvaṇṇanikkhasatassāpi hetu … janapadakalyāṇiyāpi hetu sampajānamusā bhāseyyā’ti. Tamenaṁ passāmi …",
+        "before": "\"Monks,\" he said, \"sometimes I read a person's mind with my own, and I know: 'This monk wouldn't tell a lie on purpose, not even for any of these:\n\n1. a bar of gold\n2. a hundred bars of gold\n3. a bar of the finest gold\n4. a hundred bars of the finest gold\n5. the whole earth filled with gold\n6. any little material gain\n7. his own life\n8. the most beautiful woman in the land.'"
+      }
+    ],
+    "open_questions": [
+      "Siṅgīnikkha (1.5-1.6): Sujato has 'mountain of gold'. I read siṅgī as a name for an especially fine kind of gold and nikkha as the same ingot or weight as in 1.3, so 'a bar of the finest gold'. Please check this against the commentary.",
+      "This source combines eight separate suttas (SN 17.13-20), one for each prize. I merged them into one talk with a numbered list. Should the page say so in a note as well as in the subtitle?",
+      "The Pāli abbreviates the ending (1.12, …pe…). I filled it in from the standard closing formula used elsewhere in SN 17, from memory. Please check it against the full text in SN 17.1.",
+      "Āmisakiñcikkhahetu (1.8): I took kiñcikkha as 'some little thing', giving 'any little material gain'. Sujato has 'any kind of material reward'.",
+      "Jīvitahetu (1.9) is literally 'for the sake of life'. I took it as the monk's own life.",
+      "siṅgīnikkha (1.5-1.6): the draft takes siṅgī as an especially fine kind of gold, so \"a bar of the finest gold\". Sujato has \"a mountain of gold\". The draft's reading looks better supported, but a Pāli reader should confirm it.",
+      "nikkha (1.3-1.6) can be a weight of gold, a coin or an ornament. Is \"bar\" the best plain word for it?",
+      "The closing passage (1.12) fills in the …pe… from the standard ending of the other talks in this chapter (kaṭuko pharuso antarāyiko … evañhi vo, bhikkhave, sikkhitabbaṁ). That text isn't in the segments supplied, so please confirm the full ending is meant here."
+    ]
+  }
+}

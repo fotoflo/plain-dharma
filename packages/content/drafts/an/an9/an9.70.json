@@ -1,0 +1,71 @@
+{
+  "uid": "an9.70",
+  "status": "AI draft, not reviewed",
+  "title": "Five Higher Chains",
+  "subtitle": "The Buddha names five higher chains that hold people back, and the four ways of staying mindful that break them. Told in plain modern English.",
+  "pali_name": "Uddhambhāgiyasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "mindfulness",
+    "pride",
+    "rebirth",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:44:00.518Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1041,
+    "output_tokens": 3341
+  },
+  "passages": [
+    {
+      "from": "an9.70:1.1",
+      "to": "an9.70:1.4",
+      "en": "The Buddha said to the monks:\n\n\"There are five higher chains. Which five?\n\n1. Desire for rebirth in the world of pure form\n2. Desire for rebirth in the formless world\n3. Pride\n4. Restlessness\n5. Not understanding how things really are\n\n\"Those are the five higher chains.\n\n*(These are often called the Five Higher Fetters. The world of pure form and the formless world are the higher heavens, where people can be reborn through deep meditation.)*",
+      "pali": "“Pañcimāni, bhikkhave, uddhambhāgiyāni saṁyojanāni. Katamāni pañca? Rūparāgo, arūparāgo, māno, uddhaccaṁ, avijjā— imāni kho, bhikkhave, pañcuddhambhāgiyāni saṁyojanāni.",
+      "sujato": "“Mendicants, there are five higher fetters. What five? Desire for rebirth in the realm of luminous form, desire for rebirth in the formless realm, conceit, restlessness, and ignorance. These are the five higher fetters."
+    },
+    {
+      "from": "an9.70:2.1",
+      "to": "an9.70:2.1",
+      "en": "\"To let go of these five higher chains, develop the four ways of staying mindful. Which four?\n\n1. Watch the **body** as just body.\n2. Watch **feelings** as just feelings.\n3. Watch the **mind** as just mind.\n4. Watch the **contents of experience** as just what they are.\n\n\"In each case, keep making a steady effort, clearly aware and mindful, with wanting and sadness about the world put aside.\n\n\"To let go of the five higher chains, develop these four ways of staying mindful.\"",
+      "pali": "Imesaṁ kho, bhikkhave, pañcannaṁ uddhambhāgiyānaṁ saṁyojanānaṁ pahānāya …pe… ime cattāro satipaṭṭhānā bhāvetabbā”ti.",
+      "sujato": "To give up these five higher fetters you should develop the four kinds of mindfulness meditation. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an9.70:2.2",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an9.70:2.1",
+        "problem": "The passage tells the listener directly what to do (\"Watch the body\") and then switches to describing \"a monk\" in the next sentence, so it is unclear that the effort, awareness and mindfulness belong to the same person doing the watching.",
+        "pali": "…pe… ime cattāro satipaṭṭhānā bhāvetabbā (the abbreviated text, given in full earlier in this chapter, has one subject throughout: bhikkhu kāye kāyānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṁ)",
+        "before": "\"To let go of these five higher chains, develop the four ways of staying mindful. Which four?\n\n1. Watch the **body** as just body.\n2. Watch **feelings** as just feelings.\n3. Watch the **mind** as just mind.\n4. Watch the **contents of experience** as just what they are.\n\n\"In each case, a monk makes a steady effort, clearly aware and mindful, having put aside wanting and sadness about the world.\n\n\"To let go of the five higher chains, develop these four ways of staying mindful.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli abbreviates the four satipaṭṭhānas with …pe… in 2.1. I filled them in from the standard formula used in the full suttas of this chapter. Should the published version keep this expansion?",
+      "Rūparāga and arūparāga literally mean 'desire for form' and 'desire for the formless'. I followed the usual reading, also Sujato's, that they mean desire for rebirth in those realms. They can also be taken to include attachment to the matching meditation states.",
+      "The source segments have no opening narration. I added 'The Buddha said to the monks:' to show the speaker, as in 'Eight Excuses to Lie Down'.",
+      "'Chains' is used for saṁyojana (fetters), matching 'you've broken the chains' in 'How to Stop Bad Thoughts'. 'Contents of experience' for dhammā follows the published mindfulness talk, though the meaning of dhammā here is debated.",
+      "Rūparāgo and arūparāgo literally mean only 'desire for form' and 'desire for the formless'. The draft, like Sujato, takes them as desire for rebirth in those worlds. They can also cover attachment to the matching states of deep meditation. Should the list or the note mention that?",
+      "The Pāli abbreviates the four satipaṭṭhānas with …pe…. The draft fills them in from the standard formula used earlier in this chapter. Is that full expansion wanted here, or a shorter version?",
+      "Vineyya in the abbreviated formula can mean 'having put aside' or 'putting aside' wanting and sadness about the world. The wording here treats it as already put aside."
+    ]
+  }
+}

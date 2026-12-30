@@ -1,0 +1,56 @@
+{
+  "uid": "thig1.6",
+  "status": "AI draft, not reviewed",
+  "title": "Dhīrā's Poem",
+  "subtitle": "Four lines urging a nun named Dhīrā on to nirvana. Told in plain modern English.",
+  "pali_name": "Dhīrātherīgāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "peace",
+    "happiness",
+    "women"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:03:10.099Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0615,
+    "output_tokens": 1512
+  },
+  "passages": [
+    {
+      "from": "thig1.6:1.1",
+      "to": "thig1.6:1.4",
+      "en": "> \"Dhīrā, reach the ending,  \n> the happiness of perceptions gone quiet.  \n> Make nirvana yours,  \n> the unsurpassed safety, free from all that ties you down.\"",
+      "pali": "“Dhīre nirodhaṁ phusehi, Saññāvūpasamaṁ sukhaṁ; Ārādhayāhi nibbānaṁ, Yogakkhemamanuttaran”ti.",
+      "sujato": "Dhīrā, touch cessation, the blissful settling of perception. Win extinguishment, the supreme sanctuary from the yoke."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig1.6:2.1",
+      "pali": "… Dhīrā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Speaker: the verse addresses Dhīrā by name and ends with the quotation marker 'ti', but the text given does not say who is speaking. The commentarial tradition generally treats verses of this kind as the Buddha's words to the nun, later repeated by her. The translation leaves the speaker unnamed.",
+      "'Nirodhaṁ phusehi' is literally 'touch cessation'. 'Nirodha' could mean the ending of suffering (nirvana) or the meditative attainment in which perception and feeling stop. 'The ending' is left unspecified, as in the Pāli.",
+      "'Saññāvūpasamaṁ sukhaṁ' can be read as 'the stilling of perception, which is happiness' or 'the happy stilling of perception'. Both words are taken as describing 'nirodhaṁ'.",
+      "'Yogakkhema' is read as safety or rest from the yokes (yoga), the ties that bind a person to rebirth. 'Free from all that ties you down' spells out the yoke image in plain words.",
+      "nirodhaṁ (1.1) has no object in the Pāli: it doesn't say what ends. The draft keeps this open with \"the ending\". Is that clear enough for a new reader, or should it be spelled out (for example, the ending of suffering), even though the verse doesn't say so?",
+      "saññāvūpasamaṁ sukhaṁ (1.2) can be read as the stilling of perceptions, which is happiness, or as the happy stilling of perceptions. It may point to the meditative state where perception and feeling stop, or to nirvana itself. The draft's \"the happiness of perceptions gone quiet\" fits either reading. Is that the best choice?",
+      "Dhīre (1.1) is the nun's name, but it also means steady or wise, so the verse probably plays on it. Should a short italic note mention this?"
+    ]
+  }
+}

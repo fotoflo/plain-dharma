@@ -1,0 +1,62 @@
+{
+  "uid": "thag1.98",
+  "status": "AI draft, not reviewed",
+  "title": "Abhaya's Poem: Caught by a Sight",
+  "subtitle": "A short poem by a monk named Abhaya, on what happens when you see something you like and lose your mindfulness. Told in plain modern English.",
+  "pali_name": "Abhayattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "mindfulness",
+    "craving",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:12:24.453Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0667,
+    "output_tokens": 1654
+  },
+  "passages": [
+    {
+      "from": "thag1.98:1.1",
+      "to": "thag1.98:1.6",
+      "en": "> You see something, and your mindfulness is gone  \n> as you dwell on what's lovely about it.  \n> You feel it with a mind gripped by wanting,  \n> and you go on holding tight to it.  \n> The poisons in your mind grow stronger,  \n> and they lead to the root of another life.",
+      "pali": "“Rūpaṁ disvā sati muṭṭhā, Piyaṁ nimittaṁ manasikaroto; Sārattacitto vedeti, Tañca ajjhosa tiṭṭhati; Tassa vaḍḍhanti āsavā, Bhavamūlopagāmino”ti.",
+      "sujato": "When you see a sight, mindfulness is lost as you focus on a pleasant feature. Experiencing it with a mind full of desire, you keep clinging to it. Your defilements grow, leading to the root of rebirth."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.98:1.7",
+      "pali": "… Abhayo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.98:1.1",
+        "problem": "\"With a mind full of desire\" is Sujato's exact wording, and \"because\" states a cause where the Pāli only has a participle (\"as you attend to\").",
+        "pali": "Piyaṁ nimittaṁ manasikaroto; Sārattacitto vedeti",
+        "before": "> You see something, and your mindfulness is gone,  \n> because you're dwelling on what's lovely about it.  \n> You feel it with a mind full of desire,  \n> and you go on holding tight to it.  \n> The poisons in your mind grow stronger,  \n> and they lead to the root of another life."
+      }
+    ],
+    "open_questions": [
+      "bhavamūlopagāmino (1.6): this could mean the āsavas 'lead to the root of existence' or 'go to becoming, the root (of saṃsāra)'. I followed the first, which matches Sujato. 'Another life' is a plain rendering of bhava, which is more literally 'existence' or 'becoming'.",
+      "āsavā (1.5): there is no house word for this term. I used 'the poisons in your mind'; the literal sense is closer to 'inflows' or 'outflows'. Please confirm or choose a standard wording for use across the talks.",
+      "The Pāli speaks of an unnamed person in the third person ('for him, the āsavas grow'). I used the general 'you', as the style guide allows.",
+      "Several monks in the Theragāthā are called Abhaya. The source lines given here don't say whether this one is the Prince Abhaya of MN 58, so the subtitle only calls him a monk named Abhaya.",
+      "Bhavamūlopagāmino: bhava is 'becoming' or 'existence', and the compound can be read as the āsavas leading to the root of existence, or as leading to existence by way of its root. 'The root of another life' follows the first reading and takes bhava as rebirth. Is that the best choice?",
+      "Āsavā is given as 'the poisons in your mind'. The house word list has no term for it, so a reader of Pāli should confirm this one and use it consistently across the talks."
+    ]
+  }
+}

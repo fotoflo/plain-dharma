@@ -1,0 +1,98 @@
+{
+  "uid": "an10.112",
+  "status": "AI draft, not reviewed",
+  "title": "Ten Qualities of Someone Who Has Finished Training",
+  "subtitle": "A short list of what belongs to a person with nothing left to learn. Told in plain modern English.",
+  "pali_name": "Dutiyaasekhasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "freedom",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:53:51.490Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0769,
+    "output_tokens": 2031
+  },
+  "passages": [
+    {
+      "from": "an10.112:1.1",
+      "to": "an10.112:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are ten qualities that belong to someone who has finished the training. Which ten?",
+      "pali": "“Dasayime, bhikkhave, asekhiyā dhammā. Katame dasa?",
+      "sujato": "“Mendicants, there are ten qualities of an adept. What ten?"
+    },
+    {
+      "from": "an10.112:1.3",
+      "to": "an10.112:1.3",
+      "en": "\"In someone who has finished the training, you find:\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n9. Knowing rightly\n10. Being rightly free",
+      "pali": "Asekhā sammādiṭṭhi, asekho sammāsaṅkappo, asekhā sammāvācā, asekho sammākammanto, asekho sammāājīvo, asekho sammāvāyāmo, asekhā sammāsati, asekho sammāsamādhi, asekhaṁ sammāñāṇaṁ, asekhā sammāvimutti—",
+      "sujato": "An adept’s right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, right immersion, right knowledge, and right freedom."
+    },
+    {
+      "from": "an10.112:1.4",
+      "to": "an10.112:1.4",
+      "en": "\"These are the ten qualities that belong to someone who has finished the training.\"\n\n*(The original word is \"asekha,\" someone with nothing left to train in: a fully awakened person. The first eight qualities are the Noble Eightfold Path.)*",
+      "pali": "ime kho, bhikkhave, dasa asekhiyā dhammā”ti.",
+      "sujato": "These are the ten qualities of an adept.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.112:1.5",
+      "pali": "Dvādasamaṁ."
+    },
+    {
+      "id": "an10.112:1.6",
+      "pali": "Samaṇasaññāvaggo paṭhamo."
+    },
+    {
+      "id": "an10.112:2.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "an10.112:2.1",
+      "pali": "Saññā bojjhaṅgā micchattaṁ,"
+    },
+    {
+      "id": "an10.112:2.2",
+      "pali": "bījaṁ vijjāya nijjaraṁ;"
+    },
+    {
+      "id": "an10.112:2.3",
+      "pali": "Dhovanaṁ tikicchā vamanaṁ,"
+    },
+    {
+      "id": "an10.112:2.4",
+      "pali": "niddhamanaṁ dve asekhāti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.112:1.3",
+        "problem": "The \"as they do\" tacked onto every item is stiff and has no clear person to refer to, and a stray quote mark opens only the first item; saying once that all ten belong to someone who has finished the training keeps the repeated asekha and reads plainly.",
+        "pali": "Asekhā sammādiṭṭhi, asekho sammāsaṅkappo … asekhaṁ sammāñāṇaṁ, asekhā sammāvimutti",
+        "before": "1. \"Seeing clearly, as someone who has finished the training does\n2. Living with intention, as they do\n3. Speaking honestly, as they do\n4. Acting decently, as they do\n5. Earning a living that does no harm, as they do\n6. Making steady effort, as they do\n7. Staying mindful, as they do\n8. Focusing deeply, as they do\n9. Knowing rightly, as they do\n10. Being truly free, as they are"
+      }
+    ],
+    "open_questions": [
+      "\"Asekha\" (literally \"not a trainee\") is translated as \"someone who has finished the training\", following the usual understanding that it means an arahant. Sujato has \"adept\".",
+      "The Pāli repeats \"asekha\" with each of the ten items. The list keeps this with a short \"as they do\". It could be dropped if it reads as too heavy, since the opening and closing lines already say whose qualities these are.",
+      "There are no house words for sammāñāṇa and sammāvimutti. \"Knowing rightly\" and \"being truly free\" are used here and should be matched in other talks that have the tenfold list.",
+      "The Pāli segments give no speaker or setting. \"The Buddha said to the monks\" is supplied from the address \"bhikkhave\", as in the published talks from the same collection.",
+      "Items 9 and 10 (sammāñāṇa, sammāvimutti) have no house wording. Are \"knowing rightly\" and \"being rightly free\" the best plain choices, or would \"truly\" be better for sammā in both?"
+    ]
+  }
+}

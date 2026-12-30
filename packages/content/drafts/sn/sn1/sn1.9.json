@@ -1,0 +1,79 @@
+{
+  "uid": "sn1.9",
+  "status": "AI draft, not reviewed",
+  "title": "Too Proud to Cross Over",
+  "subtitle": "A god and the Buddha trade verses about pride, living alone in the forest, and getting beyond death. Told in plain modern English.",
+  "pali_name": "Mānakāmasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "pride",
+    "solitude",
+    "focus",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:40:31.678Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0865,
+    "output_tokens": 2365
+  },
+  "passages": [
+    {
+      "from": "sn1.9:1.1",
+      "to": "sn1.9:1.2",
+      "en": "The Buddha was staying at Sāvatthī. A god came to see him, stood to one side, and spoke this verse:",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ ṭhitā kho sā devatā bhagavato santike imaṁ gāthaṁ abhāsi:",
+      "sujato": "At Sāvatthī. Standing to one side, that deity spoke this verse in the Buddha’s presence:"
+    },
+    {
+      "from": "sn1.9:2.1",
+      "to": "sn1.9:2.4",
+      "en": "> \"If you love your pride, there's no taming you.  \n> If your mind isn't still, you can't be a sage.  \n> Living alone in the forest, but careless,  \n> you can't cross over, beyond the realm of Death.\"",
+      "pali": "“Na mānakāmassa damo idhatthi, Na monamatthi asamāhitassa; Eko araññe viharaṁ pamatto, Na maccudheyyassa tareyya pāran”ti.",
+      "sujato": "“One fond of conceit can’t be tamed, no sage is lacking immersion. Living negligent alone in the wilderness, they can’t cross beyond Death’s dominion.”"
+    },
+    {
+      "from": "sn1.9:3.1",
+      "to": "sn1.9:3.4",
+      "en": "The Buddha replied:\n\n> \"If you've given up pride, and your mind is completely still,  \n> if your mind is good, and you're free in every way,  \n> living alone in the forest, and careful,  \n> you can cross over, beyond the realm of Death.\"",
+      "pali": "“Mānaṁ pahāya susamāhitatto, Sucetaso sabbadhi vippamutto; Eko araññe viharaṁ appamatto, Sa maccudheyyassa tareyya pāran”ti.",
+      "sujato": "“Having given up conceit, serene within oneself, with a good heart, everywhere free; living diligent alone in the wilderness, they cross beyond Death’s dominion.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.9:2.1",
+        "problem": "The first line follows Sujato's \"One fond of conceit can't be tamed\" almost word for word.",
+        "pali": "Na mānakāmassa damo idhatthi",
+        "before": "> \"If you're fond of pride, you can't be tamed.  \n> If your mind isn't still, you can't be a sage.  \n> Living alone in the forest, but careless,  \n> you can't cross over, beyond the realm of Death.\""
+      },
+      {
+        "from": "sn1.9:3.1",
+        "problem": "\"Quite still\" can be read as only fairly still, which weakens the Pāli's \"well stilled\", and \"with a good heart\" is Sujato's exact phrase.",
+        "pali": "susamāhitatto, Sucetaso",
+        "before": "The Buddha replied:\n\n> \"With pride given up, and your mind quite still,  \n> with a good heart, free in every way,  \n> living alone in the forest, and careful,  \n> you can cross over, beyond the realm of Death.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli does not name the speaker of the second verse. It is given to the Buddha here, as the pattern of these exchanges and the closing and opening quotation marks suggest. \"The Buddha replied\" is added to make that clear.",
+      "The Pāli says only that the god stood to one side and spoke in the Buddha's presence. \"Came to see him\" is filled in from the standard opening of the neighbouring talks, which is abbreviated here.",
+      "\"Mona\" (2.2) means the state or wisdom of a sage, and is also linked with silence. It is translated here as being a sage. The line literally says there is no sagehood for someone whose mind isn't settled.",
+      "\"Susamāhitatto\" (3.1) is read as \"with oneself, or one's mind, well settled\", matching \"asamāhitassa\" in 2.2. Sujato has \"serene within oneself\".",
+      "\"Sabbadhi vippamutto\" (3.2) can mean free everywhere or free in every respect. \"Free in every way\" was chosen.",
+      "The Pāli does not name the speaker of the second verse. The draft gives it to the Buddha, which is the usual reading; please confirm that stating it outright is fine.",
+      "\"Maccudheyyassa pāraṁ\" is literally \"the far shore of Death's realm\". Is \"beyond the realm of Death\" enough, or should the image of the far shore be kept?",
+      "\"Sabbadhi vippamutto\" can mean free everywhere or free in every respect. The draft's \"free in every way\" takes the second sense; is that the better choice?"
+    ]
+  }
+}

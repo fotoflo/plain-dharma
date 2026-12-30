@@ -1,0 +1,68 @@
+{
+  "uid": "thag2.26",
+  "status": "AI draft, not reviewed",
+  "title": "The Mirror of the Teaching",
+  "subtitle": "A short poem by a monk named Puṇṇamāsa, on looking closely at his own body. Told in plain modern English.",
+  "pali_name": "Puṇṇamāsattheragāthā",
+  "category": "Meditation",
+  "tags": [
+    "body",
+    "meditation",
+    "not-self"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:14:31.462Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0732,
+    "output_tokens": 1863
+  },
+  "passages": [
+    {
+      "from": "thag2.26:1.1",
+      "to": "thag2.26:1.4",
+      "en": "> I let go of the five things that block the mind,  \n> to reach safety, free from all that ties us down.  \n> I picked up the teaching as a mirror,  \n> to know and see myself.\n\n*(The five are usually listed as wanting, ill will, dullness and drowsiness, restlessness and worry, and doubt. They're often called the Five Hindrances.)*",
+      "pali": "“Pañca nīvaraṇe hitvā, yogakkhemassa pattiyā; Dhammādāsaṁ gahetvāna, ñāṇadassanamattano.",
+      "sujato": "I gave up the five hindrances for the sake of sanctuary from the yoke. I took Dhamma as a mirror for knowing and seeing myself."
+    },
+    {
+      "from": "thag2.26:2.1",
+      "to": "thag2.26:2.4",
+      "en": "> I looked this body over,  \n> all of it, inside and out.  \n> In myself and outside myself,  \n> I saw that the body was empty.",
+      "pali": "Paccavekkhiṁ imaṁ kāyaṁ, sabbaṁ santarabāhiraṁ; Ajjhattañca bahiddhā ca, tuccho kāyo adissathā”ti.",
+      "sujato": "I examined this body, all of it, inside and out. Internally and externally my body appeared hollow."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.26:2.5",
+      "pali": "… Puṇṇamāso thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.26:2.1",
+        "problem": "\"Beyond myself\" blurs the plain inside/outside pair and suggests going past the self, and \"was seen to be empty\" is stiff.",
+        "pali": "Ajjhattañca bahiddhā ca, tuccho kāyo adissatha",
+        "before": "> I looked this body over,  \n> all of it, inside and out.  \n> In myself and beyond myself,  \n> the body was seen to be empty."
+      }
+    ],
+    "open_questions": [
+      "1.4 ñāṇadassanamattano: attano can mean knowing and seeing 'of myself' (the self as what is seen in the mirror) or 'my own' knowing and seeing. I chose 'to know and see myself', which fits the mirror image and agrees with Sujato.",
+      "2.3 ajjhattañca bahiddhā ca: this may mean one's own body and other people's bodies, as the phrase is often explained in mindfulness practice, or the inside and outside of one body. Since 2.2 already says 'inside and out' (santarabāhiraṁ), I chose 'in myself and beyond myself'. Sujato has 'Internally and externally my body'; the Pāli has only 'the body', with no 'my'.",
+      "2.4 tuccho: 'empty', 'hollow' or 'vain'. I used 'empty', without adding what it is empty of.",
+      "1.2 yogakkhema: literally safety or rest from the yoke or bonds, a term for nirvana. I put it in plain words as 'safety, free from all that ties us down' and did not name nirvana, since the verse does not.",
+      "In 2.3, does \"ajjhattañca bahiddhā ca\" mean his own body and other people's bodies, or the inside and outside of his own body? The corrected wording leans toward the first, since 2.2 (santarabāhiraṁ) already covers the inside and outside of this body.",
+      "In 1.4, \"ñāṇadassanamattano\" is read as knowing and seeing himself. It could also be taken as a mirror for gaining his own knowledge and vision. The draft's reading is kept."
+    ]
+  }
+}

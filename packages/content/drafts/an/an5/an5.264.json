@@ -1,0 +1,70 @@
+{
+  "uid": "an5.264",
+  "status": "AI draft, not reviewed",
+  "title": "Five Things to Give Up Before Deep Stillness",
+  "subtitle": "The Buddha names four ways of being stingy, plus ingratitude, that keep a monk out of the first stage of deep meditation. Told in plain modern English.",
+  "pali_name": "Aparapaṭhamajhānasutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "greed",
+    "gratitude",
+    "generosity",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:41:07.971Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0774,
+    "output_tokens": 1749
+  },
+  "passages": [
+    {
+      "from": "an5.264:1.1",
+      "to": "an5.264:1.4",
+      "en": "The Buddha said to the monks:\n\n\"There are five things you have to give up. If you don't, you can't enter the first stage of deep stillness and stay there. Which five?\n\n1. Being stingy about the place where you live\n2. Being stingy about the families who support you\n3. Being stingy about the things you're given\n4. Being stingy about praise\n5. Being ungrateful, and not showing thanks for what's been done for you\n\n\"If you don't give up these five things, you can't enter the first stage of deep stillness and stay there.\n\n*(This stage is often called the first jhāna, or the first absorption.)*",
+      "pali": "“Pañcime, bhikkhave, dhamme appahāya abhabbo paṭhamaṁ jhānaṁ upasampajja viharituṁ. Katame pañca? Āvāsamacchariyaṁ, kulamacchariyaṁ, lābhamacchariyaṁ, vaṇṇamacchariyaṁ, akataññutaṁ akataveditaṁ. Ime kho, bhikkhave, pañca dhamme appahāya abhabbo paṭhamaṁ jhānaṁ upasampajja viharituṁ.",
+      "sujato": "“Mendicants, without giving up these five qualities you can’t enter and remain in the first absorption. What five? Stinginess with dwellings, families, material things, praise, and lack of gratitude and thankfulness. Without giving up these five qualities you can’t enter and remain in the first absorption."
+    },
+    {
+      "from": "an5.264:2.1",
+      "to": "an5.264:2.4",
+      "en": "\"But if you give up five things, you can enter the first stage of deep stillness and stay there. Which five? The same five: being stingy about the place where you live, about the families who support you, about the things you're given, and about praise, and being ungrateful and not showing thanks for what's been done for you.\n\n\"Once you give up these five things, you can enter the first stage of deep stillness and stay there.\"",
+      "pali": "Pañcime, bhikkhave, dhamme pahāya bhabbo paṭhamaṁ jhānaṁ upasampajja viharituṁ. Katame pañca? Āvāsamacchariyaṁ, kulamacchariyaṁ, lābhamacchariyaṁ, vaṇṇamacchariyaṁ, akataññutaṁ akataveditaṁ. Ime kho, bhikkhave, pañca dhamme pahāya bhabbo paṭhamaṁ jhānaṁ upasampajja viharitun”ti.",
+      "sujato": "But after giving up these five qualities you can enter and remain in the first absorption. What five? Stinginess with dwellings, families, material things, praise, and lack of gratitude and thankfulness. After giving up these five qualities you can enter and remain in the first absorption.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.264:2.5",
+      "pali": "Cuddasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.264:2.1",
+        "problem": "The opening sentence is ungrammatical and hard to follow (\"five things that, once you give them up, you can enter\"), so it fails the read-aloud test.",
+        "pali": "Pañcime, bhikkhave, dhamme pahāya bhabbo paṭhamaṁ jhānaṁ upasampajja viharituṁ.",
+        "before": "\"There are five things that, once you give them up, you can enter the first stage of deep stillness and stay there. Which five? The same five: being stingy about the place where you live, about the families who support you, about the things you're given, and about praise, and being ungrateful and not showing thanks.\n\n\"Once you give up these five things, you can enter the first stage of deep stillness and stay there.\""
+      }
+    ],
+    "open_questions": [
+      "Vaṇṇamacchariya: vaṇṇa can mean praise, reputation, beauty or social class. I followed the reading 'praise', as Sujato does. The Pāli here doesn't say whether this means begrudging praise to others or wanting it all for yourself, so the English leaves it open.",
+      "Kulamacchariya is literally just 'stinginess about families'. I added 'who support you' because these are the lay families a monk depends on for food and other needs, and the bare phrase would puzzle a new reader.",
+      "Akataññutaṁ akataveditaṁ is counted as one item, the fifth. I took the first word as not feeling gratitude and the second as not acknowledging or showing it.",
+      "The Pāli has no opening narration. 'The Buddha said to the monks' is added from the address 'bhikkhave', as in the published talks.",
+      "Paṭhama jhāna is given as 'the first stage of deep stillness', based on 'deep stillness' in 'Two Kinds of Thought'. Please confirm this as the house wording for the jhānas.",
+      "Vaṇṇamacchariya is taken here as stinginess about praise. Vaṇṇa can also mean beauty or good appearance, and the commentaries mention both senses. Should \"praise\" stand?"
+    ]
+  }
+}

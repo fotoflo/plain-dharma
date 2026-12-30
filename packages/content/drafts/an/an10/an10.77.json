@@ -1,0 +1,62 @@
+{
+  "uid": "an10.77",
+  "status": "AI draft, not reviewed",
+  "title": "Ten Ways to Be Like a Crow",
+  "subtitle": "The Buddha lists ten bad qualities that a crow and a bad monk share. Told in plain modern English.",
+  "pali_name": "Kākasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "greed",
+    "community"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:50:38.482Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0775,
+    "output_tokens": 1807
+  },
+  "passages": [
+    {
+      "from": "an10.77:1.1",
+      "to": "an10.77:1.4",
+      "en": "The Buddha said to the monks:\n\n\"A crow has ten bad qualities. Which ten?\n\n1. It's pushy.\n2. It's shameless.\n3. It's greedy.\n4. It eats too much.\n5. It's cruel.\n6. It has no pity.\n7. It's weak.\n8. It's noisy.\n9. It's forgetful.\n10. It hoards things.\n\n\"Those are the ten bad qualities of a crow.",
+      "pali": "“Dasahi, bhikkhave, asaddhammehi samannāgato kāko. Katamehi dasahi? Dhaṁsī ca, pagabbho ca, tintiṇo ca, mahagghaso ca, luddo ca, akāruṇiko ca, dubbalo ca, oravitā ca, muṭṭhassati ca, necayiko ca— imehi kho, bhikkhave, dasahi asaddhammehi samannāgato kāko.",
+      "sujato": "“Mendicants, a crow possesses ten bad qualities. What ten? They’re rude and impudent, gluttonous and voracious, cruel and pitiless, weak and raucous, unmindful and acquisitive. A crow possesses these ten bad qualities."
+    },
+    {
+      "from": "an10.77:1.5",
+      "to": "an10.77:1.8",
+      "en": "\"In the same way, a bad monk has ten bad qualities. Which ten?\n\n1. He's pushy.\n2. He's shameless.\n3. He's greedy.\n4. He eats too much.\n5. He's cruel.\n6. He has no pity.\n7. He's weak.\n8. He's noisy.\n9. He's forgetful.\n10. He hoards things.\n\n\"Those are the ten bad qualities of a bad monk.\"",
+      "pali": "Evamevaṁ kho, bhikkhave, dasahi asaddhammehi samannāgato pāpabhikkhu. Katamehi dasahi? Dhaṁsī ca, pagabbho ca, tintiṇo ca, mahagghaso ca, luddo ca, akāruṇiko ca, dubbalo ca, oravitā ca, muṭṭhassati ca, necayiko ca— imehi kho, bhikkhave, dasahi asaddhammehi samannāgato pāpabhikkhū”ti.",
+      "sujato": "In the same way, a bad mendicant possesses these ten bad qualities. What ten? They’re rude and impudent, gluttonous and voracious, cruel and pitiless, weak and raucous, unmindful and acquisitive. A bad mendicant possesses these ten bad qualities.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.77:1.9",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The opening line 'The Buddha said to the monks' is not in the segments. It is supplied from the address 'bhikkhave' and the closing quotation mark, following the published talks.",
+      "'Tintiṇo' is a rare word. It is read here as greedy or full of craving, which fits Sujato's 'gluttonous'. Some dictionaries and translators may take it differently, for example as fussing or grumbling for things.",
+      "'Oravitā' is rare. It is taken from the root for crying out, so 'noisy', in line with Sujato's 'raucous'.",
+      "'Muṭṭhassati' is literally 'with lost mindfulness'. 'Forgetful' works for both a crow and a monk, but it hides the link to 'staying mindful'. 'Unmindful' is the alternative.",
+      "'Dhaṁsī' and 'pagabbho' are close in meaning. They are kept as two separate items, 'pushy' and 'shameless', to preserve the count of ten.",
+      "dhaṁsī (1.3, 1.7): the draft has \"pushy\". The word comes from a verb meaning to attack or destroy, and the commentary, as I recall it, explains it as running down or disregarding others' good qualities. Would \"rude\" or \"disrespectful\" be closer?",
+      "tintiṇo (1.3, 1.7): the draft has \"greedy\", which fits the usual explanation of the word as craving. The commentary may also allow a sense of being full of suspicion or worry. Is \"greedy\" the right choice?",
+      "muṭṭhassati (1.3, 1.7): \"forgetful\" is literal and suits the crow, but for the monk the word also means lacking mindfulness (sati). Is \"forgetful\" enough in the second list, given that the Pāli uses the same word in both?"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "thag1.79",
+  "status": "AI draft, not reviewed",
+  "title": "Rakkhita: All My Wanting Is Gone",
+  "subtitle": "A short verse by the monk Rakkhita on being free of wanting, hatred, and confusion. Told in plain modern English.",
+  "pali_name": "Rakkhitattheragāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "peace",
+    "desire",
+    "anger"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:11:41.561Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0528,
+    "output_tokens": 1078
+  },
+  "passages": [
+    {
+      "from": "thag1.79:1.1",
+      "to": "thag1.79:1.4",
+      "en": "> \"I've let go of all my wanting.  \n> All my hatred is pulled out.  \n> All my confusion has left me.  \n> I've grown cool. The fire is out.\"",
+      "pali": "“Sabbo rāgo pahīno me, sabbo doso samūhato; Sabbo me vigato moho, sītibhūtosmi nibbuto”ti.",
+      "sujato": "All my lust is given up, all my hate is eradicated, all my delusion is gone: I’m cooled, quenched."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.79:1.5",
+      "pali": "… Rakkhito thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "nibbuto (1.4): this can mean 'gone out', like a fire, or 'at peace', and it is related to the word nirvana. I used 'The fire is out' because it goes with sītibhūto, 'become cool'. The Pāli does not name a fire; the image is contained in the word. 'I've grown cool, and I'm at peace' would be a less pictorial choice.",
+      "rāga (1.1): translated as 'wanting' to match the three flames (wanting, hatred, confusion) in the published talks. Sujato has 'lust', which is narrower. 'Lust' would fit if the verse is read as being mainly about sexual desire, but the verse itself does not say so.",
+      "In 1.4, nibbuto describes the speaker himself ('I am quenched'), and it is related to the word nirvana. The draft's 'The fire is out' keeps the image but moves it from 'I' to 'the fire'. Is that acceptable, or should the line keep 'I' as the subject, for example 'I've grown cool, like a fire gone out'?"
+    ]
+  }
+}

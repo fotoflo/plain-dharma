@@ -1,0 +1,61 @@
+{
+  "uid": "thag1.101",
+  "status": "AI draft, not reviewed",
+  "title": "Like a Big Fat Hog",
+  "subtitle": "A short poem by a monk named Belaṭṭhānika, about someone who leaves home but stays lazy and greedy. Told in plain modern English.",
+  "pali_name": "Belaṭṭhānikattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "laziness",
+    "food",
+    "greed",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:12:38.098Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.07,
+    "output_tokens": 1881
+  },
+  "passages": [
+    {
+      "from": "thag1.101:1.1",
+      "to": "thag1.101:1.4",
+      "en": "> \"He left home, but he hasn't finished the work.  \n> He plows with his mouth. He's a glutton, and he's lazy,  \n> like a big hog fattened on feed.  \n> The fool enters a womb again and again.\"",
+      "pali": "“Hitvā gihittaṁ anavositatto, Mukhanaṅgalī odariko kusīto; Mahāvarāhova nivāpapuṭṭho, Punappunaṁ gabbhamupeti mando”ti.",
+      "sujato": "He’s given up the household life, <j>but is far from perfect. Living for his belly, lazy, <j>he uses his snout as a plow, like a great hog stuffed with grain. That dullard is reborn again and again."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.101:1.5",
+      "pali": "… Belaṭṭhāniko thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.101:1.1",
+        "problem": "The second line reuses Sujato's \"living for his belly\" and \"snout\" (the Pāli has the ordinary word for mouth, said of the man), and it swaps the order of \"greedy eater\" and \"lazy\".",
+        "pali": "Mukhanaṅgalī odariko kusīto",
+        "before": "> \"He left home, but he hasn't finished the work.  \n> His snout is his plow. He's lazy, and he lives for his belly,  \n> like a big hog fattened on feed.  \n> The fool enters a womb again and again.\""
+      }
+    ],
+    "open_questions": [
+      "anavositatto (1.1): I read this as someone who has not completed himself, meaning his spiritual work is unfinished. It could also be taken as 'unsettled' or 'not committed'. 'The work' is supplied to make the plain English clear.",
+      "mukhanaṅgalī (1.2): literally 'mouth-plowed' or 'having his mouth as a plow'. I follow the image of a hog rooting with its snout, which fits the next line. It can also be read as a figure for harmful speech, using the mouth like a plow to dig oneself up.",
+      "gabbhamupeti (1.4): translated literally as 'enters a womb', which means being reborn. If readers may miss that, 'is born again and again' is a plainer alternative.",
+      "mukhanaṅgalī (\"mouth-plow\") may picture a hog rooting for food, which fits the next line, or, as the commentary takes it, someone who digs at people with harsh speech. \"He plows with his mouth\" leaves both open. Is that the best choice, or should one reading be made clear?",
+      "anavositatto is literally something like \"with himself not finished or perfected\". Is \"he hasn't finished the work\" close enough, or should it say that he himself is unfinished?"
+    ]
+  }
+}

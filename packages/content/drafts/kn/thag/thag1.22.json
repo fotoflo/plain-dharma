@@ -1,0 +1,54 @@
+{
+  "uid": "thag1.22",
+  "status": "AI draft, not reviewed",
+  "title": "Woken by Peacocks",
+  "subtitle": "A short poem by the monk Cittaka about peacocks calling in a cool breeze. Told in plain modern English.",
+  "pali_name": "Cittakattheragāthā",
+  "category": "Meditation",
+  "tags": [
+    "nature",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:09:11.733Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0681,
+    "output_tokens": 1824
+  },
+  "passages": [
+    {
+      "from": "thag1.22:1.1",
+      "to": "thag1.22:1.4",
+      "en": "> Blue peacocks, with crests and lovely necks,  \n> are calling out in Kārambhī.  \n> The cool wind makes them playful,  \n> and they wake the sleeping meditator.",
+      "pali": "“Nīlā sugīvā sikhino, Morā kārambhiyaṁ abhinadanti; Te sītavātakīḷitā, Suttaṁ jhāyaṁ nibodhentī”ti.",
+      "sujato": "Crested peacocks with beautiful blue necks cry out in Karaṁvī. Stirred by a cool breeze, they wake the sleeper to practice absorption."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.22:1.5",
+      "pali": "… Cittako thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Line 4, suttaṁ jhāyaṁ nibodhenti: I take jhāyaṁ as describing the person being woken, so 'the sleeping meditator'. Sujato takes it as the purpose of waking: they wake the sleeper to practice absorption. The form jhāyaṁ is unusual for an accusative (jhāyantaṁ would be expected), so the grammar is not certain.",
+      "Line 2, kārambhiyaṁ: I take this as a place name, as Sujato does (he spells it Karaṁvī, which suggests a variant reading). It could instead refer to a kind of tree. The spelling 'Kārambhī' is inferred from the locative form in this text.",
+      "Line 3, sītavātakīḷitā: kīḷita is literally 'played' or 'playing', so I have 'makes them playful'. Sujato has 'stirred by a cool breeze'. The exact sense of the compound is open.",
+      "Line 1, nīlā: grammatically this describes the peacocks, so I have 'blue peacocks'. Sujato applies the blue to their necks.",
+      "1.4 `suttaṁ jhāyaṁ nibodhenti`: the draft takes both words together as the object, 'the sleeping meditator'. Sujato reads it as waking the sleeper to meditate. The draft's reading is closer to the grammar, but a Pāli reader should confirm it.",
+      "1.2 `kārambhiyaṁ`: the draft takes this as a place name, Kārambhī. Sujato's text has the form Karaṁvī, and the word might instead refer to a kind of tree or grove. Please confirm the meaning and the spelling.",
+      "1.3 `sītavātakīḷitā`: the draft has the cool wind making the peacocks playful. The compound could also mean that they are stirred by the wind or playing in it, and the reading of this line may vary between editions."
+    ]
+  }
+}

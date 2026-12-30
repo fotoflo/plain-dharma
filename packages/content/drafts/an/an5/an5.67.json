@@ -1,0 +1,71 @@
+{
+  "uid": "an5.67",
+  "status": "AI draft, not reviewed",
+  "title": "Five Things That Lead to Awakening",
+  "subtitle": "Four foundations for psychic power, plus sheer determination, and where they lead. Told in plain modern English.",
+  "pali_name": "Paṭhamaiddhipādasutta",
+  "category": "Meditation",
+  "tags": [
+    "effort",
+    "focus",
+    "meditation",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:29:23.327Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0858,
+    "output_tokens": 1999
+  },
+  "passages": [
+    {
+      "from": "an5.67:1.1",
+      "to": "an5.67:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Any monk or nun who develops five things, and practices them again and again, can expect one of two results: full awakening in this very life or, if there's still some clinging left, never coming back to this world.\"\n\n*(Someone who never comes back is often called a non-returner. After death they're reborn in a high heaven, and they reach nirvana from there.)*",
+      "pali": "“Yo hi koci, bhikkhave, bhikkhu vā bhikkhunī vā pañca dhamme bhāveti, pañca dhamme bahulīkaroti, tassa dvinnaṁ phalānaṁ aññataraṁ phalaṁ pāṭikaṅkhaṁ— diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā.",
+      "sujato": "“Mendicants, any monk or nun who develops and cultivates five qualities can expect one of two results: enlightenment in this very life, or if there’s residue left behind, non-return."
+    },
+    {
+      "from": "an5.67:2.1",
+      "to": "an5.67:2.6",
+      "en": "\"Which five? A monk develops the four foundations for psychic power, and one thing more:\n\n1. The foundation for psychic power that combines steady effort with deep focus that comes from **wanting to do it**.\n2. The foundation for psychic power that combines steady effort with deep focus that comes from **energy**.\n3. The foundation for psychic power that combines steady effort with deep focus that comes from **the mind**.\n4. The foundation for psychic power that combines steady effort with deep focus that comes from **looking into things**.\n5. And the fifth is **sheer determination**.",
+      "pali": "Katame pañca? Idha, bhikkhave, bhikkhu chandasamādhipadhānasaṅkhārasamannāgataṁ iddhipādaṁ bhāveti, vīriyasamādhi …pe… cittasamādhi … vīmaṁsāsamādhipadhānasaṅkhārasamannāgataṁ iddhipādaṁ bhāveti, ussoḷhiññeva pañcamiṁ.",
+      "sujato": "What five? A mendicant develops the basis of psychic power that has immersion due to enthusiasm, and active effort … A mendicant develops the basis of psychic power that has immersion due to energy, and active effort … A mendicant develops the basis of psychic power that has immersion due to mental development, and active effort … A mendicant develops the basis of psychic power that has immersion due to inquiry, and active effort. And the fifth is sheer vigor."
+    },
+    {
+      "from": "an5.67:2.7",
+      "to": "an5.67:2.8",
+      "en": "\"Any monk or nun who develops these five things, and practices them again and again, can expect one of two results: full awakening in this very life or, if there's still some clinging left, never coming back to this world.\"",
+      "pali": "Yo hi koci, bhikkhave, bhikkhu vā bhikkhunī vā ime pañca dhamme bhāveti, ime pañca dhamme bahulīkaroti, tassa dvinnaṁ phalānaṁ aññataraṁ phalaṁ pāṭikaṅkhaṁ— diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā”ti.",
+      "sujato": "Any monk or nun who develops and cultivates these five qualities can expect one of two results: enlightenment in this very life, or if there’s residue left behind, non-return.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.67:2.9",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "upādisese (1.2, 2.8): this can mean a remainder of clinging, or simply 'something left over' (Sujato: 'residue'). I chose 'some clinging left', since what separates a non-returner from a fully awakened person is what they haven't yet let go of.",
+      "cittasamādhi (2.4): citta is just 'mind' here. Sujato has 'mental development'; others take it as intentness or a mind set on the goal. I kept the plain 'the mind', which is literal but a little bare.",
+      "ussoḷhi (2.6): rendered 'sheer determination'. It means extra exertion or vigor, so 'sheer effort' is also possible, but that would blur with the 'steady effort' (padhāna) in the first four items.",
+      "The Pāli has no opening narration. I added 'The Buddha said to the monks:' to identify the speaker, based on the address 'bhikkhave' and the style of the published talks.",
+      "The Pāli lists the five without saying 'the four foundations for psychic power, and one thing more'. That lead-in was added to help the reader and could be cut.",
+      "The note on non-returners draws on the wider canon, not this talk. The Pāli here says only anāgāmitā, 'non-return'; 'to this world' is also supplied from the standard meaning.",
+      "1.2 and 2.8, `upādisese`: the draft reads this as 'some clinging left'. The word can also mean just 'something left over' (a residue), without naming clinging. Is 'clinging' the reading you want?",
+      "2.4, `cittasamādhi`: the draft has deep focus that comes from 'the mind', which is literal but vague in English. Should it stay literal, or be made more specific (for example, a mind set on the goal)?"
+    ]
+  }
+}

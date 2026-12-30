@@ -1,0 +1,70 @@
+{
+  "uid": "sn1.71",
+  "status": "AI draft, not reviewed",
+  "title": "The One Thing Worth Killing",
+  "subtitle": "A god asks the Buddha if there's anything he'd be glad to see killed. Told in plain modern English.",
+  "pali_name": "Chetvāsutta",
+  "category": "Working with your mind",
+  "tags": [
+    "anger",
+    "peace",
+    "grief"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:49:50.744Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0826,
+    "output_tokens": 2106
+  },
+  "passages": [
+    {
+      "from": "sn1.71:1.1",
+      "to": "sn1.71:1.2",
+      "en": "The Buddha was staying at Sāvatthī. A god stood to one side and spoke to him in verse:",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ ṭhitā kho sā devatā bhagavantaṁ gāthāya ajjhabhāsi:",
+      "sujato": "At Sāvatthī. Standing to one side, that deity addressed the Buddha in verse:"
+    },
+    {
+      "from": "sn1.71:2.1",
+      "to": "sn1.71:2.4",
+      "en": "> \"What do you cut down to sleep in peace?  \n> What do you cut down to grieve no more?  \n> What is the one thing, Gotama,  \n> that you're glad to see killed?\"",
+      "pali": "“Kiṁsu chetvā sukhaṁ seti, kiṁsu chetvā na socati; Kissassu ekadhammassa, vadhaṁ rocesi gotamā”ti.",
+      "sujato": "“When what is slain do you sleep at ease? When what is slain is there no sorrow? What is the one thing, Gotama, whose killing you approve?”"
+    },
+    {
+      "from": "sn1.71:3.1",
+      "to": "sn1.71:3.6",
+      "en": "The Buddha answered:\n\n> \"Cut down anger, and you sleep in peace.  \n> Cut down anger, and you grieve no more.  \n> Anger is poison at the root, god,  \n> and sweet at the tip.  \n> Killing it is what the noble ones praise,  \n> for once it's cut down, you grieve no more.\"",
+      "pali": "“Kodhaṁ chetvā sukhaṁ seti, kodhaṁ chetvā na socati; Kodhassa visamūlassa, madhuraggassa devate; Vadhaṁ ariyā pasaṁsanti, tañhi chetvā na socatī”ti.",
+      "sujato": "“When anger’s slain you sleep at ease. When anger’s slain there is no sorrow. Anger has a poisonous root and a sweet tip, O deity. The noble ones praise its killing, for when it’s slain there is no sorrow.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.71:3.1",
+        "problem": "\"As sweet as honey\" adds a comparison the Pāli doesn't make (it only says the tip is sweet), and \"poisoned root\" suggests someone poisoned it, when the root itself is poison.",
+        "pali": "Kodhassa visamūlassa, madhuraggassa devate",
+        "before": "The Buddha answered:\n\n> \"Cut down anger, and you sleep in peace.  \n> Cut down anger, and you grieve no more.  \n> Anger, god, has a poisoned root  \n> and a tip as sweet as honey.  \n> Killing it is what the noble ones praise,  \n> for once it's cut down, you grieve no more.\""
+      }
+    ],
+    "open_questions": [
+      "chetvā (2.1 and throughout): the Pāli literally means 'having cut' or 'having cut off'. Some editions and parallels read jhatvā or ghatvā, 'having killed', which Sujato's 'slain' matches in sense. I used 'cut down', which keeps the cutting and still fits the killing (vadha) in the last lines.",
+      "devatā (1.2): the word is grammatically feminine but does not settle the speaker's sex. I used 'god' and avoided a pronoun.",
+      "madhuragga (3.4): literally 'sweet-tipped' or 'honey-tipped'. I wrote 'as sweet as honey', since madhura comes from madhu, honey; plain 'a sweet tip' is the more literal choice. The commentary explains the sweetness as the pleasure of hitting back when angry, and the poisoned root as the painful result. The verse itself doesn't say this, so I left it out.",
+      "ariyā (3.5): I kept 'the noble ones', meaning awakened people. The house list has no plain word for it, so an editor may want to choose one.",
+      "The verb chetvā literally means \"having cut\", but some editions of this verse read jhatvā or ghatvā, closer to \"having killed\". The draft's \"cut down\" follows the text given here and still fits vadha (\"killing\"). Is that the reading to keep?",
+      "Rocesi can mean \"approve of\" or \"be pleased by\". The draft's \"glad to see killed\" takes the warmer sense. Is that acceptable, or should it be the cooler \"approve of\"?"
+    ]
+  }
+}

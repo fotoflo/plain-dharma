@@ -1,0 +1,55 @@
+{
+  "uid": "ja62",
+  "status": "AI draft, not reviewed",
+  "title": "The Brahmin with His Face Covered",
+  "subtitle": "A short, harsh verse about a brahmin, his wife, and trusting women, from the stories of the Buddha's past lives. Told in plain modern English.",
+  "pali_name": "2. Aṇḍabhūtajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "women",
+    "marriage"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:31:21.887Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0763,
+    "output_tokens": 2257
+  },
+  "passages": [
+    {
+      "from": "ja62:1.1",
+      "to": "ja62:1.4",
+      "en": "> \"The brahmin played the lute  \n> with his face wrapped up.  \n> He'd raised his wife since before she was born.  \n> Who could ever trust women like that?\"",
+      "pali": "“Yaṁ brāhmaṇo avādesi, vīṇaṁ samukhaveṭhito; Aṇḍabhūtā bhatā bhariyā, tāsu ko jātu vissase”ti.",
+      "sujato": "The brahmin who played the harp while blindfolded had raised his wife since infancy— who would ever trust such women?"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja62:2.1",
+      "pali": "Aṇḍabhūtajātakaṁ dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Aṇḍabhūtā literally means 'being an egg'. I follow the traditional explanation, that the wife was in the brahmin's care from before her birth. Sujato has 'since infancy'.",
+      "Tāsu ('in them') is plural, though only one wife is mentioned. It could mean 'women like that' or women in general, which is how the traditional commentary takes it. I chose 'women like that', and have not softened the line.",
+      "Yaṁ is loose in the grammar. The commentary takes it as 'the reason why' the brahmin played with his face covered, which he did not know. Like Sujato, I translate it as a plain statement.",
+      "Samukhaveṭhito literally means 'with his face wrapped'. Sujato has 'blindfolded'. I kept the literal sense.",
+      "The verse makes little sense without its background story, which is in the commentary and not in the supplied text: the wife, kept away from all other men, tricks her husband into playing with his face covered while her lover is there. I left this out of the translation. Would you like an italic note giving the background?",
+      "Line 3, 'Aṇḍabhūtā bhatā bhariyā': the draft takes this as the brahmin's one wife, raised since before she was born, which fits the background story. But 'tāsu' in line 4 is plural, so the line could also be read as plural: 'Wives raised from the womb: who could ever trust them?' Which should the text follow?",
+      "Line 4, 'tāsu': literally 'in them'. 'Women like that' could be heard as limiting the distrust to one kind of woman, while the verse may mean wives or women in general. Is 'them' or 'women' better?",
+      "Line 1, 'Yaṁ': it can be read loosely ('the brahmin who played', or simply 'the brahmin played') or as 'the reason why the brahmin played', meaning the trick behind his playing with his face wrapped. The draft leaves it untranslated. Should the 'reason why' sense be brought out?"
+    ]
+  }
+}

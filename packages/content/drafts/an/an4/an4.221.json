@@ -1,0 +1,59 @@
+{
+  "uid": "an4.221",
+  "status": "AI draft, not reviewed",
+  "title": "Four Ways to Speak Badly, and Four Ways to Speak Well",
+  "subtitle": "The Buddha lists four harmful kinds of speech and four good ones. Told in plain modern English.",
+  "pali_name": "Duccaritasutta",
+  "category": "Everyday life",
+  "tags": [
+    "speech",
+    "honesty"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:22:03.350Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0637,
+    "output_tokens": 1313
+  },
+  "passages": [
+    {
+      "from": "an4.221:1.1",
+      "to": "an4.221:1.4",
+      "en": "The Buddha said to the monks:\n\n\"There are four ways to speak badly. Which four?\n\n1. Lying\n2. Saying things that turn people against each other\n3. Speaking harshly\n4. Talking nonsense\n\n\"Those are the four ways to speak badly.",
+      "pali": "“Cattārimāni, bhikkhave, vacīduccaritāni. Katamāni cattāri? Musāvādo, pisuṇā vācā, pharusā vācā, samphappalāpo— Imāni kho, bhikkhave, cattāri vacīduccaritāni.",
+      "sujato": "“Mendicants, there are these four kinds of bad conduct by way of speech. What four? Speech that’s false, backbiting, harsh, or nonsensical. These are the four kinds of bad conduct by way of speech."
+    },
+    {
+      "from": "an4.221:1.5",
+      "to": "an4.221:1.8",
+      "en": "\"And there are four ways to speak well. Which four?\n\n1. Telling the truth\n2. Not saying things that turn people against each other\n3. Speaking gently\n4. Speaking thoughtfully\n\n\"Those are the four ways to speak well.\"",
+      "pali": "Cattārimāni, bhikkhave, vacīsucaritāni. Katamāni cattāri? Saccavācā, apisuṇā vācā, saṇhā vācā, mantavācā— Imāni kho, bhikkhave, cattāri vacīsucaritānī”ti.",
+      "sujato": "There are these four kinds of good conduct by way of speech. What four? Speech that’s true, harmonious, gentle, and thoughtful. These are the four kinds of good conduct by way of speech.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.221:1.9",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "mantavācā (1.7): taken as 'thoughtful' or 'considered' speech, from mantā (wisdom, reflection), as the opposite of samphappalāpa. This agrees with Sujato. 'Wise speech' is also possible.",
+      "apisuṇā vācā (1.7): the Pāli is a plain negative, 'speech that is not divisive', so it is kept negative here. Sujato has the positive 'harmonious'.",
+      "The opening line 'The Buddha said to the monks' is not in the Pāli segments given. It is supplied from the address 'bhikkhave' to show who is speaking, as in the published talks.",
+      "mantavācā (1.7): the draft has \"Speaking thoughtfully\". The word is usually explained through mantā, \"wisdom\", so it means speech guided by wisdom or good judgment. Is \"thoughtfully\" clear enough, given that it can also suggest \"considerately\", or would \"Speaking wisely\" be better?",
+      "vacīduccarita / vacīsucarita (1.1, 1.5): these mean bad and good conduct in speech. \"Speak badly\" and \"speak well\" could be heard as being a poor or a skilled speaker, though the lists make the moral sense plain. Would \"four ways to do wrong with your words\" and \"four ways to do right with your words\" be better?"
+    ]
+  }
+}

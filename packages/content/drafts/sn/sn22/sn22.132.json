@@ -1,0 +1,79 @@
+{
+  "uid": "sn22.132",
+  "status": "AI draft, not reviewed",
+  "title": "What It Means to Know",
+  "subtitle": "One monk asks another what real knowing is, and who has it. Told in plain modern English.",
+  "pali_name": "Dutiyasamudayasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "impermanence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:16:08.367Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0944,
+    "output_tokens": 2556
+  },
+  "passages": [
+    {
+      "from": "sn22.132:1.1",
+      "to": "sn22.132:1.5",
+      "en": "Sāriputta and Mahākoṭṭhika were staying near Varanasi, in the deer park at Isipatana. Mahākoṭṭhika sat down to one side and said to Sāriputta:\n\n\"Sāriputta, my friend, people talk about 'knowing.' What is knowing? And what does it take for someone to have it?\"",
+      "pali": "Bārāṇasiyaṁ viharanti isipatane migadāye …pe… ekamantaṁ nisinno kho āyasmā mahākoṭṭhiko āyasmantaṁ sāriputtaṁ etadavoca: “‘vijjā, vijjā’ti, āvuso sāriputta, vuccati. Katamā nu kho, āvuso, vijjā; kittāvatā ca vijjāgato hotī”ti?",
+      "sujato": "At Varanasi. Mahākoṭṭhita said to Sāriputta: “Reverend Sāriputta, they speak of this thing called ‘knowledge’. What is knowledge? And how is a knowing one defined?”"
+    },
+    {
+      "from": "sn22.132:2.1",
+      "to": "sn22.132:2.5",
+      "en": "\"My friend, take a noble disciple who has learned the teaching. They understand five things about the body, as they really are:\n\n1. how it arises\n2. how it passes away\n3. what's enjoyable about it\n4. what's wrong with it\n5. how to be free of it\n\n\"They understand the same five things about feelings, about perceptions, about impulses, and about awareness, as they really are.",
+      "pali": "“Idhāvuso, sutavā ariyasāvako rūpassa samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṁ pajānāti. Vedanāya …pe… saññāya … saṅkhārānaṁ … viññāṇassa samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṁ pajānāti.",
+      "sujato": "“Reverend, a learned noble disciple truly understands the origin, the disappearance, the gratification, the drawback, and the escape when it comes to form, feeling, perception, choices, and consciousness."
+    },
+    {
+      "from": "sn22.132:2.6",
+      "to": "sn22.132:2.7",
+      "en": "\"That, my friend, is called knowing. And that's what it takes for someone to have it.\"",
+      "pali": "Ayaṁ vuccatāvuso, vijjā; ettāvatā ca vijjāgato hotī”ti.",
+      "sujato": "This is called knowledge. And this is how a knowing one is defined.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn22.132:2.8",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn22.132:1.1",
+        "problem": "The monk's name follows Sujato's spelling (Mahākoṭṭhita), but the Pāli given here reads Mahākoṭṭhika.",
+        "pali": "āyasmā mahākoṭṭhiko",
+        "before": "Sāriputta and Mahākoṭṭhita were staying near Varanasi, in the deer park at Isipatana. Mahākoṭṭhita sat down to one side and said to Sāriputta:\n\n\"Sāriputta, my friend, people talk about 'knowing.' What is knowing? And what does it take for someone to have it?\""
+      },
+      {
+        "from": "sn22.132:2.1",
+        "problem": "The closing note adds a doctrinal explanation ('the five things we take to be ourselves') that the Pāli does not say, and it does not supply a hidden famous term, which is what notes are for.",
+        "pali": "rūpassa … vedanāya … saññāya … saṅkhārānaṁ … viññāṇassa samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṁ pajānāti",
+        "before": "\"My friend, take a noble disciple who has learned the teaching. They understand five things about the body, as they really are:\n\n1. how it arises\n2. how it passes away\n3. what's enjoyable about it\n4. what's wrong with it\n5. how to be free of it\n\n\"They understand the same five things about feelings, about perceptions, about impulses, and about awareness, as they really are.\n\n*(Body, feelings, perceptions, impulses, and awareness are the five things we take to be ourselves.)*"
+      }
+    ],
+    "open_questions": [
+      "1.1: The Pāli abbreviates the opening (…pe…) and does not name who was staying at Isipatana. The verb is plural, and the two speakers are named in 1.2, so I supplied Sāriputta and Mahākoṭṭhita. The full opening probably also has Mahākoṭṭhita coming out of meditation in the late afternoon, going to Sāriputta, and exchanging greetings. I left that out because it isn't in the given text.",
+      "1.2: The Pāli given here spells the name Mahākoṭṭhiko, while Sujato uses Mahākoṭṭhita. I used Mahākoṭṭhita. Please check that this matches the spelling elsewhere on the site.",
+      "1.3: vijjā is rendered 'knowing', to pair with 'not knowing' for avijjā in the neighbouring talks. The published talks use 'not understanding' for avijjā, so 'understanding' is the alternative, but here it would collide with 'understand' for pajānāti.",
+      "2.1: samudaya can mean the arising of the body or its origin (what it arises from). 'How it arises' is meant to allow both.",
+      "The source text here reads Mahākoṭṭhika, while Sujato and some editions read Mahākoṭṭhita. Which spelling should the site use for this monk in every talk?"
+    ]
+  }
+}

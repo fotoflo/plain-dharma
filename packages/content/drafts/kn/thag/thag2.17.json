@@ -1,0 +1,76 @@
+{
+  "uid": "thag2.17",
+  "status": "AI draft, not reviewed",
+  "title": "The Danger in Being Honored",
+  "subtitle": "A monk named Tissa warns that gifts and honor bring enemies. Told in plain modern English.",
+  "pali_name": "Tissattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "simple living",
+    "desire",
+    "envy",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:14:10.305Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.072,
+    "output_tokens": 1851
+  },
+  "passages": [
+    {
+      "from": "thag2.17:1.1",
+      "to": "thag2.17:1.4",
+      "en": "> \"He gets many enemies,  \n> the monk with a shaved head, wrapped in his outer robe,  \n> when he gets food and drink,  \n> clothes and a place to sleep.",
+      "pali": "“Bahū sapatte labhati, muṇḍo saṅghāṭipāruto; Lābhī annassa pānassa, vatthassa sayanassa ca.",
+      "sujato": "A shaven one wrapped in the outer robe gets many enemies when they receive food and drink, clothes and bedding."
+    },
+    {
+      "from": "thag2.17:2.1",
+      "to": "thag2.17:2.4",
+      "en": "> \"Knowing this danger,  \n> how much there is to fear in being honored,  \n> a monk should wander mindfully,  \n> given little, with no desire seeping in.\"",
+      "pali": "Etamādīnavaṁ ñatvā, sakkāresu mahabbhayaṁ; Appalābho anavassuto, sato bhikkhu paribbaje”ti.",
+      "sujato": "Knowing this danger, this great fear in honors, a mendicant should wander mindful, with few possessions, not festering."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.17:2.5",
+      "pali": "… Tisso thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.17:1.1",
+        "problem": "\"Makes many enemies\" suggests the monk provokes them, but the Pāli says he gets them, using the same root for getting enemies and getting goods.",
+        "pali": "Bahū sapatte labhati ... Lābhī annassa pānassa",
+        "before": "> \"He makes many enemies,  \n> the monk with a shaved head, wrapped in his outer robe,  \n> when he's given food and drink,  \n> clothes and a place to sleep."
+      },
+      {
+        "from": "thag2.17:2.1",
+        "problem": "\"The great peril\" is stiff, bookish English for a phrase that plainly means there is much to fear in being honored.",
+        "pali": "sakkāresu mahabbhayaṁ",
+        "before": "> \"Knowing this danger,  \n> the great peril in being honored,  \n> a monk should wander mindfully,  \n> given little, with no desire seeping in.\""
+      }
+    ],
+    "open_questions": [
+      "appalābho (2.3): literally 'having little gain'. I read it as receiving few gifts, matching lābhī in 1.3. Sujato has 'with few possessions'.",
+      "anavassuto (2.3): literally 'not leaking' or 'not oozing', used for a mind that desire does not seep into. I made the desire explicit as 'no desire seeping in'. Sujato has 'not festering'.",
+      "sayanassa (1.4): literally 'bed' or 'lying place'. It could mean bedding or lodging; I chose 'a place to sleep'.",
+      "The Pāli of the first verse says only 'a shaven one'. I supplied 'monk' there from bhikkhu in 2.4 so the reader knows who is meant.",
+      "The speaker, Tissa, is named only in the title lines, not in the verses. The title counts him as the third Tissa in the collection, so he should not be confused with others of that name.",
+      "anavassuto (2.3) literally means \"not leaking\" or \"not oozing\", and the Pāli does not name desire. Is \"with no desire seeping in\" the best plain reading, or should it be broader, such as \"with nothing bad seeping in\"?",
+      "sapatte (1.1) can mean enemies or rivals. Is \"enemies\" right here, or does the verse mean rivals who envy what the monk receives?"
+    ]
+  }
+}

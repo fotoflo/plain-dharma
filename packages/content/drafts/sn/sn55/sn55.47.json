@@ -1,0 +1,97 @@
+{
+  "uid": "sn55.47",
+  "status": "AI draft, not reviewed",
+  "title": "Four Things That Make a Stream-Enterer",
+  "subtitle": "The Buddha tells Nandiya the Sakyan about four things that make someone sure to wake up. Told in plain modern English.",
+  "pali_name": "Nandiyasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "faith",
+    "freedom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:31:47.590Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1156,
+    "output_tokens": 3454
+  },
+  "passages": [
+    {
+      "from": "sn55.47:1.1",
+      "to": "sn55.47:1.3",
+      "en": "The Buddha was at Kapilavatthu, the home town of the Sakyans. Nandiya the Sakyan was sitting to one side, and the Buddha said to him:\n\n\"Nandiya, a noble disciple who has four things is a stream-enterer. They can't fall into the lower worlds. They're certain to wake up, and that's where they're headed.\"\n\n*(A stream-enterer is someone who has reached the first stage of awakening. The lower worlds are bad places to be reborn, such as hell.)*",
+      "pali": "Kapilavatthunidānaṁ. Ekamantaṁ nisinnaṁ kho nandiyaṁ sakkaṁ bhagavā etadavoca: “catūhi kho, nandiya, dhammehi samannāgato ariyasāvako sotāpanno hoti avinipātadhammo niyato sambodhiparāyaṇo.",
+      "sujato": "At Kapilavatthu. Seated to one side, the Buddha said to Nandiya the Sakyan: “Nandiya, a noble disciple who has four things is a stream-enterer, not liable to be reborn in the underworld, assured, destined for awakening."
+    },
+    {
+      "from": "sn55.47:2.1",
+      "to": "sn55.47:2.3",
+      "en": "\"Which four?\n\n1. \"They have unshakable confidence in **the Buddha**: 'He is perfected and fully awakened. His knowledge and his conduct are complete. He has gone the good way, and he knows the world. No one is better at training people who are ready to be trained. He is the teacher of gods and humans, awakened and blessed.'",
+      "pali": "Katamehi catūhi? Idha, nandiya, ariyasāvako buddhe aveccappasādena samannāgato hoti— itipi so bhagavā …pe… satthā devamanussānaṁ buddho bhagavāti.",
+      "sujato": "What four? It’s when a noble disciple has experiential confidence in the Buddha …"
+    },
+    {
+      "from": "sn55.47:2.4",
+      "to": "sn55.47:2.4",
+      "en": "2. \"They have unshakable confidence in **the teaching**: 'The Buddha has explained it well. You can see it for yourself in this life. It works without delay. It invites you to come and look, and it leads you onward. Wise people can know it for themselves.'",
+      "pali": "Dhamme …pe…",
+      "sujato": "the teaching …"
+    },
+    {
+      "from": "sn55.47:2.5",
+      "to": "sn55.47:2.5",
+      "en": "3. \"They have unshakable confidence in **the community**: 'The Buddha's community of disciples practices well, honestly, in the right way, and properly. It is made up of the four pairs, the eight kinds of noble person. They deserve gifts, hospitality, offerings, and respect. There is no better field in the world for planting good deeds.'",
+      "pali": "saṅghe …pe…",
+      "sujato": "the Saṅgha …"
+    },
+    {
+      "from": "sn55.47:2.6",
+      "to": "sn55.47:2.6",
+      "en": "4. \"They have **the good conduct that noble ones love**. It is unbroken, with no gaps, spots, or stains. It sets people free, wise people praise it, they don't cling to it, and it leads to deep focus.",
+      "pali": "ariyakantehi sīlehi samannāgato hoti akhaṇḍehi …pe… samādhisaṁvattanikehi.",
+      "sujato": "And they have the ethical conduct loved by the noble ones … leading to immersion."
+    },
+    {
+      "from": "sn55.47:2.7",
+      "to": "sn55.47:2.7",
+      "en": "\"Nandiya, a noble disciple who has these four things is a stream-enterer. They can't fall into the lower worlds. They're certain to wake up, and that's where they're headed.\"",
+      "pali": "Imehi kho, nandiya, catūhi dhammehi samannāgato ariyasāvako sotāpanno hoti avinipātadhammo niyato sambodhiparāyaṇo”ti.",
+      "sujato": "A noble disciple who has these four things is a stream-enterer, not liable to be reborn in the underworld, assured, destined for awakening.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn55.47:2.8",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn55.47:2.4",
+        "problem": "The draft fills in the abbreviated formula but drops one of its qualities, akāliko (immediate, not a matter of waiting), or blurs it into sandiṭṭhiko.",
+        "pali": "Dhamme …pe… (in full: svākkhāto bhagavatā dhammo sandiṭṭhiko akāliko ehipassiko opaneyyiko paccattaṁ veditabbo viññūhi)",
+        "before": "2. \"They have unshakable confidence in **the teaching**: 'The Buddha has explained it well. You can see it for yourself, here and now. It invites you to come and look, and it leads you onward. Wise people can know it for themselves.'"
+      }
+    ],
+    "open_questions": [
+      "The Pāli abbreviates the four items (…pe…). They are filled in here from the standard full formulas found elsewhere in the Sotāpatti Saṁyutta. Check that the full wording is wanted rather than a shorter summary.",
+      "aveccappasāda is translated 'unshakable confidence'. Sujato has 'experiential confidence', and the word may mean confidence that comes from having understood (avecca). The traditional gloss is 'unwavering'.",
+      "In 1.2 Sujato's English has the Buddha seated to one side, but the Pāli nisinnaṁ agrees with nandiyaṁ, so it is Nandiya who is sitting there.",
+      "aparāmaṭṭha, in the expanded formula on conduct, is read as 'not clung to'. It can also be read as 'not misapprehended' or 'untarnished'.",
+      "akālika, in the expanded formula on the teaching, is covered by 'here and now' together with sandiṭṭhika. It could be given separately as 'immediate' or 'timeless'.",
+      "aveccappasāda (2.2): 'unshakable confidence' follows the traditional reading (unwavering trust), while others take avecca as 'having understood', so confidence that comes from seeing for yourself. Should the wording show that second sense?",
+      "akāliko (2.4, in the abbreviated formula): it is read as 'immediate, without delay' or as 'timeless'. The correction uses the first."
+    ]
+  }
+}

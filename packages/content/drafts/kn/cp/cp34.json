@@ -1,0 +1,83 @@
+{
+  "uid": "cp34",
+  "status": "AI draft, not reviewed",
+  "title": "The King Who Loved His Enemy",
+  "subtitle": "The Buddha remembers a past life as a king who was buried in a pit by the man who took his kingdom. Told in plain modern English.",
+  "pali_name": "Ekarājacariya",
+  "category": "The Buddha and his students",
+  "tags": [
+    "kindness",
+    "kings",
+    "conflict"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:28:17.053Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1026,
+    "output_tokens": 2716
+  },
+  "passages": [
+    {
+      "from": "cp34:1.1",
+      "to": "cp34:1.4",
+      "en": "> \"Another time, I was a king,  \n> known far and wide as One King.  \n> I set my heart on the highest standard of right conduct,  \n> and I ruled the great earth.",
+      "pali": "“Punāparaṁ yadā homi, ekarājāti vissuto; Paramaṁ sīlaṁ adhiṭṭhāya, pasāsāmi mahāmahiṁ.",
+      "sujato": "“Then again when I was the renowned One King, resolved on highest ethics, I ruled the great earth."
+    },
+    {
+      "from": "cp34:2.1",
+      "to": "cp34:2.4",
+      "en": "> \"I followed the ten ways of doing good,  \n> every one of them, leaving nothing out.  \n> With the four ways of bringing people together,  \n> I brought together all my people.\n\n*(The four ways are usually listed as giving, speaking kindly, helping, and treating others as equals.)*",
+      "pali": "Dasa kusalakammapathe, vattāmi anavasesato; Catūhi saṅgahavatthūhi, saṅgaṇhāmi mahājanaṁ.",
+      "sujato": "Without exception I followed the ten ways of skillful deeds. With the four ways of being inclusive, I brought together the population."
+    },
+    {
+      "from": "cp34:3.1",
+      "to": "cp34:3.4",
+      "en": "> \"I was living with care like this,  \n> for this world and the next,  \n> when Dabbasena marched against me  \n> and took my city.",
+      "pali": "Evaṁ me appamattassa, idha loke parattha ca; Dabbaseno upagantvā, acchindanto puraṁ mama.",
+      "sujato": "As I was being diligent, for the sake of this world and the next, Dabbasena attacked and sacked my city."
+    },
+    {
+      "from": "cp34:4.1",
+      "to": "cp34:4.4",
+      "en": "> \"The people who lived by serving the king, the townspeople,  \n> the army, and the people of the countryside:  \n> he got them all into his hands,  \n> and he buried me in a pit.",
+      "pali": "Rājūpajīve nigame, sabalaṭṭhe saraṭṭhake; Sabbaṁ hatthagataṁ katvā, kāsuyā nikhaṇī mamaṁ.",
+      "sujato": "The royal dependents in the city, with the military and the citizens— he captured them all, and buried me in a pit."
+    },
+    {
+      "from": "cp34:5.1",
+      "to": "cp34:5.6",
+      "en": "> \"My circle of ministers, my rich kingdom,  \n> and my inner palace:  \n> he had seized them and made them his,  \n> and I saw him as if he were my own dear son.  \n> No one equals me in love.  \n> This is my perfection of love.\"",
+      "pali": "Amaccamaṇḍalaṁ rajjaṁ, phītaṁ antepuraṁ mama; Acchinditvāna gahitaṁ, piyaṁ puttaṁva passahaṁ; Mettāya me samo natthi, esā me mettāpāramī”ti.",
+      "sujato": "The court ministers, the flourishing kingdom, and my royal court— were captured and held, I even saw my beloved son. There is no one to equal my love: this is my perfection of love.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "cp34:6.1",
+      "pali": "Ekarājacariyaṁ cuddasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "5.4 piyaṁ puttaṁva passahaṁ: I read va as 'like', so the king sees Dabbasena, who took everything, as his own dear son. This suits the theme of love and, as I recall, the traditional commentary. Sujato reads it as 'I even saw my beloved son' among the captives. The title and the last stanza depend on this choice.",
+      "5.3 acchinditvāna gahitaṁ: taken as describing the enemy's seizure of the ministers, kingdom and palace. The grammar is compressed, and 'him' in 5.4 is supplied from context.",
+      "1.2 ekarājā: kept as a name, 'One King', as Sujato does. It could also be a title meaning sole or supreme ruler.",
+      "5.2 antepura: translated 'inner palace'. It can mean the royal women's quarters in particular, or the royal household.",
+      "2.3 The note listing the four ways of bringing people together (saṅgahavatthu) comes from the standard list elsewhere in the canon, not from this poem.",
+      "cp34:5.3-5.4 (acchinditvāna gahitaṁ, piyaṁ puttaṁva passahaṁ): the draft takes this as the king seeing Dabbasena, who had seized everything, as if he were his own dear son. The particle va ('like') and the closing lines on love support this, but the verse does not name the object. Sujato instead has the king seeing his actual son. Please confirm the draft's reading.",
+      "cp34:5.1-5.2: phītaṁ ('rich, flourishing') is taken with rajjaṁ ('kingdom'), though it stands next to antepuraṁ ('inner palace') and could describe that instead. Please confirm."
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "uid": "sn43.11",
+  "status": "AI draft, not reviewed",
+  "title": "The Path to the Unconditioned",
+  "subtitle": "The Buddha names the path in one line, then tells the monks to go and meditate. Told in plain modern English.",
+  "pali_name": "Maggaṅgasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "freedom",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:11:47.272Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0794,
+    "output_tokens": 1963
+  },
+  "passages": [
+    {
+      "from": "sn43.11:1.1",
+      "to": "sn43.11:1.3",
+      "en": "\"And what is the path that leads to the unconditioned, monks? It's the noble eightfold path. That's what is called the path that leads to the unconditioned.\n\n*(\"The unconditioned\" means what isn't made or put together by causes. It's another name for nirvana.)*\n\n*(The eight parts of the path are seeing clearly, living with intention, speaking honestly, acting decently, earning a living that does no harm, making steady effort, staying mindful, and focusing deeply.)*",
+      "pali": "“Katamo ca, bhikkhave, asaṅkhatagāmimaggo? Ariyo aṭṭhaṅgiko maggo. Ayaṁ vuccati, bhikkhave, asaṅkhatagāmimaggo.",
+      "sujato": "“And what is the path that leads to the unconditioned? The noble eightfold path. This is called the path that leads to the unconditioned."
+    },
+    {
+      "from": "sn43.11:1.4",
+      "to": "sn43.11:1.5",
+      "en": "\"So, monks, I have taught you the unconditioned, and I have taught you the path that leads to it. What a teacher should do for his students, wanting what's good for them and caring about them, I have done for you, out of care.",
+      "pali": "Iti kho, bhikkhave, desitaṁ vo mayā asaṅkhataṁ, desito asaṅkhatagāmimaggo. Yaṁ, bhikkhave, satthārā karaṇīyaṁ sāvakānaṁ hitesinā anukampakena anukampaṁ upādāya kataṁ vo taṁ mayā.",
+      "sujato": "So, mendicants, I’ve taught you the unconditioned and the path that leads to the unconditioned. Out of sympathy, I’ve done what a teacher should do who wants what’s best for their disciples."
+    },
+    {
+      "from": "sn43.11:1.6",
+      "to": "sn43.11:1.6",
+      "en": "\"Here are the roots of trees, monks. Here are empty huts. Meditate, monks. Don't be careless, or you'll regret it later. That's my advice to you.\"",
+      "pali": "Etāni, bhikkhave, rukkhamūlāni, etāni suññāgārāni. Jhāyatha, bhikkhave, mā pamādattha; mā pacchā vippaṭisārino ahuvattha. Ayaṁ vo amhākaṁ anusāsanī”ti.",
+      "sujato": "Here are these roots of trees, and here are these empty huts. Practice absorption, mendicants! Don’t be negligent! Don’t regret it later! This is my instruction to you.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn43.11:1.7",
+      "pali": "Ekādasamaṁ."
+    },
+    {
+      "id": "sn43.11:1.8",
+      "pali": "Asaṅkhatasaṁyuttassa paṭhamo vaggo."
+    },
+    {
+      "id": "sn43.11:2.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "sn43.11:2.1",
+      "pali": "Kāyo samatho savitakko,"
+    },
+    {
+      "id": "sn43.11:2.2",
+      "pali": "suññato satipaṭṭhānā;"
+    },
+    {
+      "id": "sn43.11:2.3",
+      "pali": "Sammappadhānā iddhipādā,"
+    },
+    {
+      "id": "sn43.11:2.4",
+      "pali": "indriyabalabojjhaṅgā;"
+    },
+    {
+      "id": "sn43.11:2.5",
+      "pali": "Maggena ekādasamaṁ,"
+    },
+    {
+      "id": "sn43.11:2.6",
+      "pali": "Tassuddānaṁ pavuccati."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn43.11:1.1",
+        "problem": "The draft puts a full list of the eight steps in the Buddha's mouth, but here the Pāli only names the path, so the list belongs in a note.",
+        "pali": "Ariyo aṭṭhaṅgiko maggo.",
+        "before": "\"And what is the path that leads to the unconditioned, monks? It's the noble eightfold path: seeing clearly, living with intention, speaking honestly, acting decently, earning a living that does no harm, making steady effort, staying mindful, and focusing deeply. That's what is called the path that leads to the unconditioned.\n\n*(\"The unconditioned\" means what isn't made or put together by causes. It's another name for nirvana.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli here says only 'the noble eightfold path' (ariyo aṭṭhaṅgiko maggo). The eight parts are spelled out in the house wording so a new reader knows what they are. Cut the list if you want the line as bare as the original.",
+      "The talk never defines 'the unconditioned' (asaṅkhata) in these segments. Earlier talks in the same collection (SN 43.1 onward) define it as the ending of greed, hatred, and delusion. The note explains the word and links it to nirvana; check that you're happy with that gloss.",
+      "The segments give no setting or speaker. The translation opens directly with the Buddha's words, as the Pāli does, so the subtitle is the only place that names him as the speaker.",
+      "The note explains asaṅkhata as what isn't made or put together by causes. The opening talk of this same collection (SN 43.1) defines it as the ending of greed, hatred, and delusion. Should the note use that definition instead?"
+    ]
+  }
+}

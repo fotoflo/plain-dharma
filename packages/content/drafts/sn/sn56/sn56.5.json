@@ -1,0 +1,83 @@
+{
+  "uid": "sn56.5",
+  "status": "AI draft, not reviewed",
+  "title": "Everyone Who Wakes Up Sees the Same Four Truths",
+  "subtitle": "The Buddha says what everyone who truly wakes up, past, future, or present, wakes up to. Told in plain modern English.",
+  "pali_name": "Paṭhamasamaṇabrāhmaṇasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "wisdom",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:35:42.717Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0885,
+    "output_tokens": 2108
+  },
+  "passages": [
+    {
+      "from": "sn56.5:1.1",
+      "to": "sn56.5:1.3",
+      "en": "\"Monks, in the past there were holy men and brahmins who woke up to things as they really are. Whoever they were, they all woke up to the four noble truths, as they really are.\n\n\"In the future there will be holy men and brahmins who wake up to things as they really are. Whoever they are, they will all wake up to the four noble truths, as they really are.\n\n\"And right now there are holy men and brahmins who are waking up to things as they really are. Whoever they are, they are all waking up to the four noble truths, as they really are.",
+      "pali": "“Ye hi keci, bhikkhave, atītamaddhānaṁ samaṇā vā brāhmaṇā vā yathābhūtaṁ abhisambojjhiṁsu, sabbe te cattāri ariyasaccāni yathābhūtaṁ abhisambojjhiṁsu. Ye hi keci, bhikkhave, anāgatamaddhānaṁ samaṇā vā brāhmaṇā vā yathābhūtaṁ abhisambojjhissanti, sabbe te cattāri ariyasaccāni yathābhūtaṁ abhisambojjhissanti. Ye hi keci, bhikkhave, etarahi samaṇā vā brāhmaṇā vā yathābhūtaṁ abhisambojjhanti, sabbe te cattāri ariyasaccāni yathābhūtaṁ abhisambojjhanti.",
+      "sujato": "“Mendicants, whatever ascetics and brahmins truly awaken—in the past, future, or present—all of them truly awaken to the four noble truths."
+    },
+    {
+      "from": "sn56.5:2.1",
+      "to": "sn56.5:2.2",
+      "en": "\"Which four?\n\n1. The noble truth of **suffering**\n2. The noble truth of **where suffering comes from**\n3. The noble truth of **how suffering ends**\n4. The noble truth of **the way to the end of suffering**",
+      "pali": "Katamāni cattāri? Dukkhaṁ ariyasaccaṁ …pe… dukkhanirodhagāminī paṭipadā ariyasaccaṁ.",
+      "sujato": "What four? The noble truths of suffering, the origin of suffering, the cessation of suffering, and the practice that leads to the cessation of suffering. …"
+    },
+    {
+      "from": "sn56.5:2.3",
+      "to": "sn56.5:2.5",
+      "en": "\"Whoever woke up to things as they really are in the past, whoever will in the future, and whoever is doing it now, these are the four noble truths they all wake up to, as they really are.",
+      "pali": "Ye hi keci, bhikkhave, atītamaddhānaṁ samaṇā vā brāhmaṇā vā yathābhūtaṁ abhisambojjhiṁsu …pe… abhisambojjhissanti …pe… abhisambojjhanti, sabbe te imāni cattāri ariyasaccāni yathābhūtaṁ abhisambojjhanti.",
+      "sujato": ""
+    },
+    {
+      "from": "sn56.5:3.1",
+      "to": "sn56.5:3.1",
+      "en": "\"So, monks, make an effort to see: 'This is suffering.' Make an effort to see: 'This is where suffering comes from.' Make an effort to see: 'This is how suffering ends.' And make an effort to see: 'This is the way to the end of suffering.'\"",
+      "pali": "Tasmātiha, bhikkhave, ‘idaṁ dukkhan’ti yogo karaṇīyo …pe… ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti yogo karaṇīyo”ti.",
+      "sujato": "That’s why you should practice meditation …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.5:3.2",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn56.5:1.1",
+        "problem": "The meaning is right, but the sentences are stiff and hard to follow on a first reading, especially \"as they really are are waking up\" in the third one.",
+        "pali": "Ye hi keci, bhikkhave, etarahi samaṇā vā brāhmaṇā vā yathābhūtaṁ abhisambojjhanti, sabbe te cattāri ariyasaccāni yathābhūtaṁ abhisambojjhanti.",
+        "before": "\"Monks, all the holy men and brahmins in the past who woke up to things as they really are woke up to the four noble truths as they really are.\n\n\"All the holy men and brahmins in the future who will wake up to things as they really are will wake up to the four noble truths as they really are.\n\n\"And all the holy men and brahmins right now who are waking up to things as they really are are waking up to the four noble truths as they really are."
+      }
+    ],
+    "open_questions": [
+      "3.1 yogo karaṇīyo: yoga can mean effort or exertion, or meditation practice. Sujato has \"practice meditation\"; this draft uses \"make an effort\", the broader sense. \"To see\" is added in English to connect the effort to the quoted truths; the Pāli only has the quotation marker (ti).",
+      "1.1-1.3 yathābhūtaṁ abhisambojjhiṁsu: the Pāli gives no object for the first verb in each sentence. \"Woke up to things as they really are\" supplies \"things\"; Sujato reads the adverb as \"truly awaken\".",
+      "1.1 samaṇā vā brāhmaṇā vā: samaṇa is given as \"holy men\", following the published talks. The Pāli plural is grammatically masculine but may be meant generally.",
+      "2.2, 2.3-2.5 and 3.1 are abbreviated in the Pāli (…pe…). The missing second and third truths, and the past and future rounds, are filled in from the standard formula.",
+      "The source names no speaker or setting. The text opens directly with the address to the monks, so no \"The Buddha said\" line was added; the editor may want one, as in the other short talks.",
+      "In 1.1–1.3, \"ye hi keci\" means \"whichever ones\" and does not strictly say that such people exist. The corrected passage says \"there were\", \"there will be\" and \"there are\" to keep the English easy to read. Is that acceptable, or should it stay closer to \"whoever woke up\"?",
+      "In 3.1, \"yogo karaṇīyo\" is literally \"effort (or practice) should be made\", with no verb of seeing. The draft's \"make an effort to see\" supplies \"to see\", while Sujato takes yoga as meditation. Is \"make an effort to see\" the best plain reading?"
+    ]
+  }
+}

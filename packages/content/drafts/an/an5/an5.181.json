@@ -1,0 +1,87 @@
+{
+  "uid": "an5.181",
+  "status": "AI draft, not reviewed",
+  "title": "Five Reasons to Live in the Forest",
+  "subtitle": "The Buddha names five kinds of monks who live in the forest, and says which is best. Told in plain modern English.",
+  "pali_name": "Āraññikasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "solitude",
+    "simple living"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:36:41.371Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1213,
+    "output_tokens": 3527
+  },
+  "passages": [
+    {
+      "from": "an5.181:1.1",
+      "to": "an5.181:1.4",
+      "en": "The Buddha said to the monks:\n\n\"There are five kinds of people who live in the forest. Which five?\n\n1. \"Some live in the forest because they're stupid and confused.\n2. \"Some live in the forest because they have bad desires and are driven by what they want.\n3. \"Some live in the forest because they're mad and their mind is disturbed.\n4. \"Some live in the forest because the Buddhas and their followers praise it.\n5. \"And some live in the forest only for this: to want little, to be content, to wear away what's bad in themselves, to be alone, and to live simply.\n\n\"Those are the five kinds of people who live in the forest.",
+      "pali": "“Pañcime, bhikkhave, āraññikā. Katame pañca? Mandattā momūhattā āraññiko hoti, pāpiccho icchāpakato āraññiko hoti, ummādā cittakkhepā āraññiko hoti, vaṇṇitaṁ buddhehi buddhasāvakehīti āraññiko hoti, appicchataṁyeva nissāya santuṭṭhiṁyeva nissāya sallekhaṁyeva nissāya pavivekaṁyeva nissāya idamatthitaṁyeva nissāya āraññiko hoti. Ime kho, bhikkhave, pañca āraññikā.",
+      "sujato": "“Mendicants, there are these five kinds of wilderness dwellers. What five? One may be a wilderness dweller because of stupidity and folly. Or because of corrupt wishes, being of wishful temperament. Or because of madness and mental disorder. Or because it is praised by the Buddhas and their disciples. Or for the sake of having few wishes, for the sake of contentment, self-effacement, seclusion, and simplicity. These are the five kinds of wilderness dwellers."
+    },
+    {
+      "from": "an5.181:1.5",
+      "to": "an5.181:1.5",
+      "en": "\"One of these five is the greatest, the best, the leader, the highest, and the finest: the one who lives in the forest only to want little, to be content, to wear away what's bad in themselves, to be alone, and to live simply.",
+      "pali": "Imesaṁ kho, bhikkhave, pañcannaṁ āraññikānaṁ yvāyaṁ āraññiko appicchataṁyeva nissāya santuṭṭhiṁyeva nissāya sallekhaṁyeva nissāya pavivekaṁyeva nissāya idamatthitaṁyeva nissāya āraññiko hoti, ayaṁ imesaṁ pañcannaṁ āraññikānaṁ aggo ca seṭṭho ca mokkho ca uttamo ca pavaro ca.",
+      "sujato": "But the one who dwells in the wilderness for the sake of having few wishes is the foremost, best, chief, highest, and finest of the five."
+    },
+    {
+      "from": "an5.181:2.1",
+      "to": "an5.181:2.2",
+      "en": "\"Milk comes from a cow. Curds come from milk, butter from curds, ghee from butter, and the cream of the ghee from ghee. And the cream of the ghee is called the best of them all.\n\n*(Ghee is butter that has been heated until it's clear and pure.)*\n\n\"In the same way, one of these five kinds of people who live in the forest is the greatest, the best, the leader, the highest, and the finest: the one who does it only to want little, to be content, to wear away what's bad in themselves, to be alone, and to live simply.\"",
+      "pali": "Seyyathāpi, bhikkhave, gavā khīraṁ, khīramhā dadhi, dadhimhā navanītaṁ, navanītamhā sappi, sappimhā sappimaṇḍo, sappimaṇḍo tattha aggamakkhāyati; evamevaṁ kho, bhikkhave, imesaṁ pañcannaṁ āraññikānaṁ yvāyaṁ āraññiko appicchataṁyeva nissāya santuṭṭhiṁyeva nissāya sallekhaṁyeva nissāya pavivekaṁyeva nissāya idamatthitaṁyeva nissāya āraññiko hoti, ayaṁ imesaṁ pañcannaṁ āraññikānaṁ aggo ca seṭṭho ca mokkho ca uttamo ca pavaro cā”ti.",
+      "sujato": "From a cow comes milk, from milk comes curds, from curds come butter, from butter comes ghee, and from ghee comes cream of ghee. And the cream of ghee is said to be the best of these. In the same way, the one who dwells in the wilderness for the sake of having few wishes is the foremost, best, chief, highest, and finest of the five.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.181:2.3",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.181:1.1",
+        "problem": "The fifth item turns the qualities into a mix of existing traits and wants (\"because they're content\", \"because they want to be alone\"), but the Pāli gives all five as what the person lives there for, in the same wording that 1.5 and 2.2 repeat.",
+        "pali": "appicchataṁyeva nissāya santuṭṭhiṁyeva nissāya sallekhaṁyeva nissāya pavivekaṁyeva nissāya idamatthitaṁyeva nissāya",
+        "before": "The Buddha said to the monks:\n\n\"There are five kinds of people who live in the forest. Which five?\n\n1. \"Some live in the forest because they're stupid and confused.\n2. \"Some live in the forest because they have bad desires and are driven by what they want.\n3. \"Some live in the forest because they're mad and their mind is disturbed.\n4. \"Some live in the forest because the Buddhas and their followers praise it.\n5. \"And some live in the forest only because they want few things, because they're content, because they want to wear away what's bad in themselves, because they want to be alone, and because they want a simple life.\n\n\"Those are the five kinds of people who live in the forest."
+      },
+      {
+        "from": "an5.181:1.5",
+        "problem": "\"Is the first\" right after a numbered list sounds like item 1, the stupid and confused one, when aggo means the foremost, and the long sentence is hard to follow in one reading.",
+        "pali": "ayaṁ imesaṁ pañcannaṁ āraññikānaṁ aggo ca seṭṭho ca mokkho ca uttamo ca pavaro ca",
+        "before": "\"Of these five, the one who lives in the forest only for the sake of wanting little, being content, wearing away what's bad, being alone, and living simply is the first, the best, the leader, the highest, and the finest."
+      },
+      {
+        "from": "an5.181:2.1",
+        "problem": "The closing line has the same misleading \"the first\" for aggo and the same hard-to-follow sentence, and it should match the wording of 1.5 because the Pāli repeats it exactly.",
+        "pali": "ayaṁ imesaṁ pañcannaṁ āraññikānaṁ aggo ca seṭṭho ca mokkho ca uttamo ca pavaro cā",
+        "before": "\"Milk comes from a cow. Curds come from milk, butter from curds, ghee from butter, and the cream of the ghee from ghee. And the cream of the ghee is called the best of them all.\n\n*(Ghee is butter that has been heated until it's clear and pure.)*\n\n\"In the same way, of these five kinds of people who live in the forest, the one who does it only for the sake of wanting little, being content, wearing away what's bad, being alone, and living simply is the first, the best, the leader, the highest, and the finest.\""
+      }
+    ],
+    "open_questions": [
+      "idamatthitaṁyeva (1.3, 1.5, 2.2): the reading and sense are uncertain. It may be 'having just this as one's purpose' or 'being satisfied with just this much'. I followed the common reading, 'simplicity', which is also Sujato's.",
+      "sallekha (1.3, 1.5, 2.2): literally 'scraping away' or 'effacement'. The Pāli does not say what is worn away. I supplied 'what's bad' because the usual understanding is that it means bad qualities.",
+      "mokkho (1.5, 2.2): elsewhere this can mean 'release', but in this string of superlatives it is best read as 'chief' (compare pāmokkha), so I used 'the leader'.",
+      "āraññika (throughout): arañña is wilderness, any wild place away from villages, not strictly woodland. I used 'forest' as the plainest word.",
+      "The Pāli segments give no speaker or setting. I added 'The Buddha said to the monks:' as in the published talks, based on the address 'bhikkhave'.",
+      "idamatthitā (1.3, 1.5, 2.2) is a rare word. It is rendered here as living simply, in line with Sujato's \"simplicity\", but it may instead mean something closer to \"having just this as one's purpose\". Is \"to live simply\" the best plain reading?",
+      "mokkho (1.5, 2.2) is taken as \"chief, leader\" (as in pāmokkha), not as \"release\". Is that reading secure here?"
+    ]
+  }
+}

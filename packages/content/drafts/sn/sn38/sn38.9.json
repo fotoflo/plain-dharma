@@ -1,0 +1,85 @@
+{
+  "uid": "sn38.9",
+  "status": "AI draft, not reviewed",
+  "title": "What Is Ignorance?",
+  "subtitle": "A wanderer named Jambukhādaka asks the monk Sāriputta what ignorance is, and how to give it up. Told in plain modern English.",
+  "pali_name": "Avijjāpañhāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "eightfold path",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:59:32.673Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0933,
+    "output_tokens": 2371
+  },
+  "passages": [
+    {
+      "from": "sn38.9:1.1",
+      "to": "sn38.9:1.2",
+      "en": "\"Sāriputta, my friend,\" said Jambukhādaka, \"people talk about 'ignorance.' What is ignorance?\"",
+      "pali": "“‘Avijjā, avijjā’ti, āvuso sāriputta, vuccati. Katamā nu kho, āvuso, avijjā”ti?",
+      "sujato": "“Reverend Sāriputta, they speak of this thing called ‘ignorance’. What is ignorance?”"
+    },
+    {
+      "from": "sn38.9:1.3",
+      "to": "sn38.9:1.4",
+      "en": "\"It's not knowing four things, my friend,\" said Sāriputta:\n\n1. \"Not knowing suffering.\n2. \"Not knowing where suffering comes from.\n3. \"Not knowing how suffering ends.\n4. \"Not knowing the way to end suffering.\n\n\"That's what is called ignorance.\"",
+      "pali": "“Yaṁ kho, āvuso, dukkhe aññāṇaṁ, dukkhasamudaye aññāṇaṁ, dukkhanirodhe aññāṇaṁ, dukkhanirodhagāminiyā paṭipadāya aññāṇaṁ— ayaṁ vuccatāvuso, avijjā”ti.",
+      "sujato": "“Not knowing about suffering, the origin of suffering, the cessation of suffering, and the practice that leads to the cessation of suffering. This is called ignorance.”"
+    },
+    {
+      "from": "sn38.9:1.5",
+      "to": "sn38.9:1.6",
+      "en": "\"But is there a path, my friend? Is there a way to give up this ignorance?\"\n\n\"There is a path, my friend. There is a way to give it up.\"",
+      "pali": "“Atthi panāvuso, maggo atthi paṭipadā, etissā avijjāya pahānāyā”ti? “Atthi kho, āvuso, maggo atthi paṭipadā, etissā avijjāya pahānāyā”ti.",
+      "sujato": "“But, reverend, is there a path and a practice for giving up that ignorance?” “There is.” …"
+    },
+    {
+      "from": "sn38.9:1.7",
+      "to": "sn38.9:1.10",
+      "en": "\"Then what is the path? What is the way to give up this ignorance?\"\n\n\"It's the noble eightfold path, my friend: seeing clearly, living with intention, speaking honestly, acting decently, earning a living that does no harm, making steady effort, staying mindful, and focusing deeply. This is the path, and this is the way to give up this ignorance.\"",
+      "pali": "“Katamo panāvuso, maggo katamā paṭipadā, etissā avijjāya pahānāyā”ti? “Ayameva kho, āvuso, ariyo aṭṭhaṅgiko maggo, etissā avijjāya pahānāya, seyyathidaṁ— sammādiṭṭhi …pe… sammāsamādhi. Ayaṁ kho, āvuso, maggo ayaṁ paṭipadā, etissā avijjāya pahānāyā”ti.",
+      "sujato": ""
+    },
+    {
+      "from": "sn38.9:1.11",
+      "to": "sn38.9:1.11",
+      "en": "\"It's a good path, my friend, and a good way to give up this ignorance.\"",
+      "pali": "“Bhaddako, āvuso, maggo bhaddikā paṭipadā, etissā avijjāya pahānāya.",
+      "sujato": ""
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn38.9:1.12",
+      "pali": "Alañca panāvuso sāriputta, appamādāyā”ti."
+    },
+    {
+      "id": "sn38.9:1.13",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The segments supplied here never name the questioner. I took Jambukhādaka from the chapter title, and 'a wanderer' from the opening of the first talk in the chapter (SN 38.1). Please confirm you're happy to name him in the text.",
+      "The Pāli of 1.11 has no closing quote mark, so the text may continue. In SN 38.1 the matching speech ends with a further line, 'Alañca panāvuso sāriputta, appamādāya' (roughly, 'and that's reason enough to be careful, Sāriputta'). It wasn't in the segments I was given, so I left it out. Please check whether a segment 1.12 is missing.",
+      "The Pāli shortens the eightfold path at 1.9 (…pe…). I listed all eight steps in the house wording.",
+      "I used 'ignorance' for avijjā because the talk is about defining the word. Other published talks say 'not understanding' or 'misunderstanding'.",
+      "The segments supplied stop at 1.11 with the quotation still open. In the first talk of this collection (SN 38.1) the same closing line continues 'Alañca panāvuso sāriputta, appamādāyā'ti' ('and it's well worth being diligent about, Sāriputta, my friend'). Check whether the source for SN 38.9 has a further segment with these words that was left out of the input; if so, Jambukhādaka's last speech needs that sentence added."
+    ]
+  }
+}

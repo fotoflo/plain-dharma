@@ -1,0 +1,73 @@
+{
+  "uid": "sn56.37",
+  "status": "AI draft, not reviewed",
+  "title": "First the Dawn, Then the Sun",
+  "subtitle": "The Buddha compares seeing clearly to the first light before sunrise. Told in plain modern English.",
+  "pali_name": "Paṭhamasūriyasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "suffering",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:39:42.317Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0781,
+    "output_tokens": 1825
+  },
+  "passages": [
+    {
+      "from": "sn56.37:1.1",
+      "to": "sn56.37:1.1",
+      "en": "The Buddha said to the monks:\n\n\"Before the sun rises, there's something that comes first, a sign that it's on its way: the light of dawn.",
+      "pali": "“Sūriyassa, bhikkhave, udayato etaṁ pubbaṅgamaṁ etaṁ pubbanimittaṁ, yadidaṁ—aruṇuggaṁ.",
+      "sujato": "“Mendicants, the dawn is the forerunner and harbinger of the sunrise."
+    },
+    {
+      "from": "sn56.37:1.2",
+      "to": "sn56.37:1.2",
+      "en": "\"In the same way, before a monk understands the four noble truths as they really are, there's something that comes first, a sign that it's on its way: seeing clearly.\n\n*(This is often called Right View, the first step of the Noble Eightfold Path.)*",
+      "pali": "Evameva kho, bhikkhave, bhikkhuno catunnaṁ ariyasaccānaṁ yathābhūtaṁ abhisamayāya etaṁ pubbaṅgamaṁ etaṁ pubbanimittaṁ, yadidaṁ—sammādiṭṭhi.",
+      "sujato": "In the same way, for a mendicant right view is the forerunner and harbinger of truly comprehending the four noble truths."
+    },
+    {
+      "from": "sn56.37:1.3",
+      "to": "sn56.37:1.4",
+      "en": "\"You can expect that a monk who sees clearly will come to know these four things as they really are:\n\n1. 'This is suffering.'\n2. 'This is where suffering comes from.'\n3. 'This is how suffering ends.'\n4. 'This is the way to the end of suffering.'",
+      "pali": "Tassetaṁ, bhikkhave, bhikkhuno pāṭikaṅkhaṁ: ‘idaṁ dukkhan’ti yathābhūtaṁ pajānissati …pe… ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti yathābhūtaṁ pajānissati.",
+      "sujato": "That mendicant can expect to truly understand: ‘This is suffering’ … ‘This is the origin of suffering’ … ‘This is the cessation of suffering’ … ‘This is the practice that leads to the cessation of suffering’."
+    },
+    {
+      "from": "sn56.37:2.1",
+      "to": "sn56.37:2.1",
+      "en": "\"So, monks, work at knowing this: 'This is suffering.' Work at knowing this: 'This is where suffering comes from.' Work at knowing this: 'This is how suffering ends.' And work at knowing this: 'This is the way to the end of suffering.'\"",
+      "pali": "Tasmātiha, bhikkhave, ‘idaṁ dukkhan’ti yogo karaṇīyo …pe… ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti yogo karaṇīyo”ti.",
+      "sujato": "That’s why you should practice meditation …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.37:2.2",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "2.1 'yogo karaṇīyo': Sujato takes yoga as meditation practice ('you should practice meditation'). The Pāli says only that effort or practice should be applied to each truth, so I used 'work at knowing this'. 'Knowing' is supplied from pajānissati in 1.4.",
+      "1.1: The Pāli starts directly with the Buddha's words. 'The Buddha said to the monks' is added from the address 'bhikkhave' and the collection's usual setting, as in the published talks.",
+      "1.3 'tassetaṁ bhikkhuno' ('of that monk') does not say which monk. I took it as the monk who has right view, which the simile implies, and spelled that out as 'a monk who sees clearly'.",
+      "2.1: 'yogo karaṇīyo' literally means 'effort (or practice) should be made'. The draft has 'work at knowing this', while Sujato takes it as practicing meditation. The draft's reading is well supported, but the choice should be the same in every talk of this collection (SN 56) that ends with this line."
+    ]
+  }
+}

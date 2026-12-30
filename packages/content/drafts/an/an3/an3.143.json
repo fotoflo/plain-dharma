@@ -1,0 +1,75 @@
+{
+  "uid": "an3.143",
+  "status": "AI draft, not reviewed",
+  "title": "Three Things That Take a Monk All the Way",
+  "subtitle": "The Buddha names the three qualities of a monk who has reached the very end of the path. Told in plain modern English.",
+  "pali_name": "Paṭhamamoranivāpasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "focus",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:49:18.902Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0748,
+    "output_tokens": 1539
+  },
+  "passages": [
+    {
+      "from": "an3.143:1.1",
+      "to": "an3.143:1.5",
+      "en": "The Buddha was staying near Rājagaha, at a place where people fed the peacocks, in a park for wandering holy men. He called to the monks, \"Monks!\"\n\n\"Sir,\" they answered. The Buddha said:",
+      "pali": "Ekaṁ samayaṁ bhagavā rājagahe viharati moranivāpe paribbājakārāme. Tatra kho bhagavā bhikkhū āmantesi: “bhikkhavo”ti. “Bhadante”ti te bhikkhū bhagavato paccassosuṁ. Bhagavā etadavoca:",
+      "sujato": "At one time the Buddha was staying near Rājagaha, at the monastery for the wanderers in the peacocks’ feeding ground. There the Buddha addressed the mendicants, “Mendicants!” “Venerable sir,” they replied. The Buddha said this:"
+    },
+    {
+      "from": "an3.143:2.1",
+      "to": "an3.143:2.2",
+      "en": "\"A monk who has three qualities has completely reached the end. He is completely safe from everything that ties people down. He has completely lived the holy life, and he has completely reached the goal. He is the best of gods and humans. Which three qualities?",
+      "pali": "“Tīhi, bhikkhave, dhammehi samannāgato bhikkhu accantaniṭṭho hoti accantayogakkhemī accantabrahmacārī accantapariyosāno seṭṭho devamanussānaṁ. Katamehi tīhi?",
+      "sujato": "“Mendicants, a mendicant with three qualities has reached the ultimate end, the ultimate sanctuary from the yoke, the ultimate spiritual life, the ultimate goal. They are best among gods and humans. What three?"
+    },
+    {
+      "from": "an3.143:2.3",
+      "to": "an3.143:2.3",
+      "en": "1. \"All the **good conduct** of someone who has finished training.\n2. \"All the **deep focus** of someone who has finished training.\n3. \"All the **wisdom** of someone who has finished training.\n\n*(Someone who has \"finished training\" is fully awakened, with nothing left to learn.)*",
+      "pali": "Asekkhena sīlakkhandhena, asekkhena samādhikkhandhena, asekkhena paññākkhandhena.",
+      "sujato": "The entire spectrum of an adept’s ethics, immersion, and wisdom."
+    },
+    {
+      "from": "an3.143:2.4",
+      "to": "an3.143:2.4",
+      "en": "\"A monk who has these three qualities has completely reached the end. He is completely safe from everything that ties people down. He has completely lived the holy life, and he has completely reached the goal. He is the best of gods and humans.\"",
+      "pali": "Imehi kho, bhikkhave, tīhi dhammehi samannāgato bhikkhu accantaniṭṭho hoti accantayogakkhemī accantabrahmacārī accantapariyosāno seṭṭho devamanussānan”ti.",
+      "sujato": "A mendicant with these three qualities has reached the ultimate end, the ultimate sanctuary from the yoke, the ultimate spiritual life, the ultimate goal. They are best among gods and humans.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.143:2.5",
+      "pali": "Ekādasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "accantayogakkhemī (2.1, 2.4): yogakkhema can be read as 'safety from the yoke' (the ties that bind people to rebirth) or more generally as 'security, sanctuary'. I followed the traditional reading, 'safe from everything that ties people down'.",
+      "accanta- (2.1, 2.4): it can mean 'ultimate' or 'complete, absolute, final'. I used 'completely' for all four terms so the repetition in the Pāli can still be heard.",
+      "asekkha (2.3): literally 'one not in training', meaning an arahant, who has nothing left to train in. I translated it as 'someone who has finished training' and explained it in a note.",
+      "khandha (2.3): here it means the whole body or mass of ethics, focus and wisdom, not the five khandhas. I translated it as 'all the'.",
+      "accanta- in accantaniṭṭho, accantayogakkhemī, etc. (2.1, 2.4): the draft reads it as 'completely'. It can also carry the sense 'finally, for good, never to be undone'. Is 'completely' enough, or should the permanence be made explicit?",
+      "yogakkhemī (2.1, 2.4): the draft's 'safe from everything that ties people down' takes yoga as the yokes or bonds. Should this wording be kept the same wherever yogakkhema appears in other talks?"
+    ]
+  }
+}

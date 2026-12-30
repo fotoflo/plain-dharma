@@ -1,0 +1,74 @@
+{
+  "uid": "an10.134",
+  "status": "AI draft, not reviewed",
+  "title": "What Is Good and What Isn't",
+  "subtitle": "The Buddha lists ten things that are good when done right, and not good when done wrong. Told in plain modern English.",
+  "pali_name": "Sādhusutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "freedom",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:55:14.013Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0838,
+    "output_tokens": 1966
+  },
+  "passages": [
+    {
+      "from": "an10.134:1.1",
+      "to": "an10.134:1.4",
+      "en": "The Buddha said to the monks:\n\n\"Monks, I'll teach you what is good and what is not good. Listen and pay close attention, and I'll tell you.\"\n\n\"Yes, sir,\" the monks answered.\n\nThe Buddha said:",
+      "pali": "“Sādhuñca vo, bhikkhave, desessāmi asādhuñca. Taṁ suṇātha, sādhukaṁ manasi karotha, bhāsissāmī”ti. “Evaṁ, bhante”ti kho te bhikkhū bhagavato paccassosuṁ. Bhagavā etadavoca:",
+      "sujato": "“Mendicants, I will teach you what is good and what is not good. Listen and apply your mind well, I will speak.” “Yes, sir,” they replied. The Buddha said this:"
+    },
+    {
+      "from": "an10.134:2.1",
+      "to": "an10.134:2.3",
+      "en": "\"And what is not good?\n\n1. Seeing wrongly\n2. Living with wrong intention\n3. Speaking wrongly\n4. Acting wrongly\n5. Earning a living the wrong way\n6. Making the wrong effort\n7. Being mindful in the wrong way\n8. Focusing in the wrong way\n9. Wrong knowledge\n10. Wrong freedom\n\n\"This is called not good.",
+      "pali": "“Katamañca, bhikkhave, asādhu? Micchādiṭṭhi, micchāsaṅkappo, micchāvācā, micchākammanto, micchāājīvo, micchāvāyāmo, micchāsati, micchāsamādhi, micchāñāṇaṁ, micchāvimutti— idaṁ vuccati, bhikkhave, asādhu.",
+      "sujato": "“And what, mendicants, is not good? Wrong view, wrong purpose, wrong speech, wrong action, wrong livelihood, wrong effort, wrong mindfulness, wrong immersion, wrong knowledge, and wrong freedom. This is called what is not good."
+    },
+    {
+      "from": "an10.134:2.4",
+      "to": "an10.134:2.6",
+      "en": "\"And what is good?\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n9. Right knowledge\n10. Right freedom\n\n\"This is called good.\"\n\n*(The first eight are often called the Noble Eightfold Path: Right View, Right Intention, Right Speech, Right Action, Right Livelihood, Right Effort, Right Mindfulness, and Right Concentration.)*",
+      "pali": "Katamañca, bhikkhave, sādhu? Sammādiṭṭhi, sammāsaṅkappo, sammāvācā sammākammanto, sammāājīvo, sammāvāyāmo, sammāsati, sammāsamādhi, sammāñāṇaṁ, sammāvimutti— idaṁ vuccati, bhikkhave, sādhū”ti.",
+      "sujato": "And what is good? Right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, right immersion, right knowledge, and right freedom. This is called what is good.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.134:2.7",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.134:1.1",
+        "problem": "\"I'll speak.\" as a sentence on its own is stiff, word-for-word English that a reader would stumble on.",
+        "pali": "Taṁ suṇātha, sādhukaṁ manasi karotha, bhāsissāmī",
+        "before": "The Buddha said to the monks:\n\n\"Monks, I'll teach you what is good and what is not good. Listen, and pay close attention. I'll speak.\"\n\n\"Yes, sir,\" the monks answered.\n\nThe Buddha said:"
+      }
+    ],
+    "open_questions": [
+      "The Pāli pairs each item exactly, with micchā (wrong) against sammā (right). The house words for the eightfold path don't use the word 'right', so the pairing is less exact in English for the first eight items. Should this talk use 'right' and 'wrong' throughout instead?",
+      "Sammāñāṇa and sammāvimutti (items 9 and 10) have no house wording. I used 'right knowledge' and 'right freedom', and the talk itself doesn't explain them. Is there a preferred plain wording?",
+      "Sādhu is translated as 'good', which is also the house word for kusala. This talk doesn't use kusala, so nothing clashes here, but neighbouring talks in the same chapter may need two different words.",
+      "The house words for the eight path factors (\"Speaking honestly\", \"Living with intention\") don't mirror the wrong versions (\"Speaking wrongly\", \"Living with wrong intention\") as exactly as the Pāli pairs micchā- and sammā- do. Is the house wording close enough here, where the contrast is the whole point?",
+      "Items 9 and 10 (sammāñāṇa, sammāvimutti) are left as \"Right knowledge\" and \"Right freedom\", and the talk does not define them. Should they get plainer wording, or stay literal?"
+    ]
+  }
+}

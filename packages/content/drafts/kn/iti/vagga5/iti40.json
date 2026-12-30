@@ -1,0 +1,117 @@
+{
+  "uid": "iti40",
+  "status": "AI draft, not reviewed",
+  "title": "What Leads to Bad, and What Leads to Good",
+  "subtitle": "A short talk, with a poem, on what not understanding brings with it, and what understanding brings. Told in plain modern English.",
+  "pali_name": "Vijjāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "greed",
+    "desire",
+    "rebirth",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:25:58.310Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1143,
+    "output_tokens": 3265
+  },
+  "passages": [
+    {
+      "from": "iti40:1.1",
+      "to": "iti40:1.1",
+      "en": "This was said by the Buddha, the awakened one. This is what I heard:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti40:2.1",
+      "to": "iti40:2.2",
+      "en": "\"Monks, not understanding comes first, and leads the way into everything bad. Having no shame, and no fear of doing wrong, follow right behind.\n\n\"Understanding comes first, and leads the way into everything good. A sense of shame, and a fear of doing wrong, follow right behind.\"",
+      "pali": "“Avijjā, bhikkhave, pubbaṅgamā akusalānaṁ dhammānaṁ samāpattiyā anvadeva ahirikaṁ anottappaṁ; vijjā ca kho, bhikkhave, pubbaṅgamā kusalānaṁ dhammānaṁ samāpattiyā anvadeva hirottappan”ti.",
+      "sujato": "“Mendicants, ignorance leads the attainment of unskillful qualities, with lack of conscience and prudence following along. Knowledge leads the attainment of skillful qualities, with conscience and prudence following along.”"
+    },
+    {
+      "from": "iti40:2.3",
+      "to": "iti40:2.4",
+      "en": "That's what the Buddha said. And about this, there is a poem:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti40:3.1",
+      "to": "iti40:3.4",
+      "en": "> \"Every kind of bad place you can end up,  \n> in this world and the next,  \n> has its root in not understanding,  \n> and is built up by wanting and greed.",
+      "pali": "“Yā kācimā duggatiyo, asmiṁ loke paramhi ca; Avijjāmūlikā sabbā, icchālobhasamussayā.",
+      "sujato": "“Bad destinies of whatever kind, in this world or the next, are all rooted in ignorance, compounded of greed and desire."
+    },
+    {
+      "from": "iti40:4.1",
+      "to": "iti40:4.4",
+      "en": "> \"When someone's wishes are bad,  \n> and they have no shame and no respect,  \n> wrongdoing comes from that,  \n> and because of it they go to a world of misery.",
+      "pali": "Yato ca hoti pāpiccho, ahirīko anādaro; Tato pāpaṁ pasavati, apāyaṁ tena gacchati.",
+      "sujato": "Since one of corrupt wishes is unconscientious, lacking regard for others, they brim with much wickedness, which sends them to a place of loss."
+    },
+    {
+      "from": "iti40:5.1",
+      "to": "iti40:5.4",
+      "en": "> \"So a monk who lets desire and greed fade away,  \n> and his lack of understanding too,  \n> and who makes understanding arise,  \n> will leave every bad place behind.\"",
+      "pali": "Tasmā chandañca lobhañca, avijjañca virājayaṁ; Vijjaṁ uppādayaṁ bhikkhu, sabbā duggatiyo jahe”ti.",
+      "sujato": "Therefore, dispelling desire and greed and ignorance, a mendicant arousing knowledge would abandon all bad destinies.”"
+    },
+    {
+      "from": "iti40:6.1",
+      "to": "iti40:6.1",
+      "en": "This too was said by the Buddha. This is what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti40:6.2",
+      "pali": "Tatiyaṁ."
+    },
+    {
+      "id": "iti40:6.3",
+      "pali": "Paṭhamabhāṇavāro."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti40:4.1",
+        "problem": "\"A great deal of wrong\" adds an amount the Pāli doesn't give (it seems to follow Sujato's \"much wickedness\") and loses the link that the wrongdoing comes from this state of mind; the new stanza also needs an opening quote mark.",
+        "pali": "Tato pāpaṁ pasavati",
+        "before": "> When someone's wishes are bad,  \n> and they have no shame and no respect,  \n> they do a great deal of wrong,  \n> and because of it they go to a world of misery."
+      },
+      {
+        "from": "iti40:5.1",
+        "problem": "The draft turns the first half into a separate command, but in the Pāli it describes the same monk, so letting desire, greed and not understanding fade is part of how he leaves the bad places behind; \"brings understanding to life\" is also an unclear idiom for making it arise.",
+        "pali": "chandañca lobhañca, avijjañca virājayaṁ; Vijjaṁ uppādayaṁ bhikkhu",
+        "before": "> So let desire and greed fade away,  \n> and not understanding too.  \n> A monk who brings understanding to life  \n> will leave every bad place behind.\""
+      }
+    ],
+    "open_questions": [
+      "2.1-2.2: hiri and ottappa are given as 'a sense of shame' and 'a fear of doing wrong'. Sujato has 'conscience and prudence'. Ottappa is traditionally explained as dread of wrongdoing and its results, so 'fear of doing wrong' seemed closest in plain words.",
+      "2.1-2.2: avijjā and vijjā are given as 'not understanding' and 'understanding', to match 'not understanding' in the published talks. 'Ignorance' and 'knowledge' are the usual renderings.",
+      "3.1 and 5.4: duggati means a bad destination, usually a bad rebirth, but the verse says 'in this world and the next'. 'Bad place you can end up' is meant to cover both. Should a note mention rebirth?",
+      "4.2: anādaro is taken as 'no respect'. It can also mean careless or indifferent, and here it stands where the prose has anottappa, no fear of doing wrong.",
+      "4.4: apāya, a place of loss, is given as 'a world of misery'. It is a term for the bad rebirths, including hell.",
+      "5.2: virājayaṁ is read as a present participle describing the monk, literally 'making desire, greed and ignorance fade away'. The English turns it into a direct instruction ('So let...'), which suits 'therefore' but changes the grammar slightly.",
+      "iti40:1.1: \"arahatā\" is given as \"the awakened one\", which reads like a gloss on \"Buddha\" rather than a second title. Should the standard Itivuttaka opening mark it separately, for example \"the Buddha, the perfected one\"? Whatever is chosen should be the same across the collection.",
+      "iti40:3.4: \"icchālobhasamussayā\" is taken as \"built up by wanting and greed\". The compound could also be read as \"a heap of wanting and greed\". Is \"built up by\" the best reading?"
+    ]
+  }
+}

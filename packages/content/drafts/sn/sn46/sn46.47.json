@@ -1,0 +1,66 @@
+{
+  "uid": "sn46.47",
+  "status": "AI draft, not reviewed",
+  "title": "Not Poor",
+  "subtitle": "A monk asks the Buddha what it takes to be called \"not poor.\" Told in plain modern English.",
+  "pali_name": "Adaliddasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "mindfulness",
+    "focus",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:37:02.524Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0638,
+    "output_tokens": 1264
+  },
+  "passages": [
+    {
+      "from": "sn46.47:1.1",
+      "to": "sn46.47:1.2",
+      "en": "\"Sir,\" a monk asked the Buddha, \"people say 'not poor, not poor.' What does it take for someone to be called 'not poor'?\"",
+      "pali": "“‘Adaliddo, adaliddo’ti, bhante, vuccati. Kittāvatā nu kho, bhante, ‘adaliddo’ti vuccatī”ti?",
+      "sujato": "“Sir, they speak of someone who is ‘prosperous’. How is a prosperous person defined?”"
+    },
+    {
+      "from": "sn46.47:1.3",
+      "to": "sn46.47:1.5",
+      "en": "\"Monk, someone is called 'not poor' because they've developed seven things that lead to awakening, and practiced them again and again. Which seven?\n\n1. Staying mindful\n2. Looking closely into the teaching\n3. Energy\n4. Joy\n5. Calm\n6. Deep focus\n7. Balance\n\n*(These are often called the Seven Factors of Awakening. The last one, balance, is usually translated as \"equanimity.\")*",
+      "pali": "“Sattannaṁ kho, bhikkhu, bojjhaṅgānaṁ bhāvitattā bahulīkatattā ‘adaliddo’ti vuccati. Katamesaṁ sattannaṁ? Satisambojjhaṅgassa …pe… upekkhāsambojjhaṅgassa—",
+      "sujato": "“Mendicant, they’re called prosperous because they’ve developed and cultivated the seven awakening factors. What seven? The awakening factors of mindfulness, investigation of principles, energy, rapture, tranquility, immersion, and equanimity."
+    },
+    {
+      "from": "sn46.47:1.6",
+      "to": "sn46.47:1.6",
+      "en": "\"Someone is called 'not poor' because they've developed these seven things and practiced them again and again.\"",
+      "pali": "imesaṁ kho, bhikkhu, sattannaṁ bojjhaṅgānaṁ bhāvitattā bahulīkatattā ‘adaliddo’ti vuccatī”ti.",
+      "sujato": "They’re called prosperous because they’ve developed and cultivated these seven awakening factors.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn46.47:1.7",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Adaliddo is literally 'not poor'. Sujato has 'prosperous'. I kept the negative because the Pāli word is a plain negation of daliddo, 'poor'.",
+      "The Pāli abbreviates the list (…pe…), naming only mindfulness and equanimity. The five in between are filled in from the standard list of seven.",
+      "Dhammavicaya, the second factor, can mean looking into the teaching or looking into things as they are experienced (Sujato: 'investigation of principles'). I chose 'the teaching'; the Pāli here does not settle it.",
+      "The segments do not name the speakers. The reply addresses a 'bhikkhu', so the questioner is a monk, and the Buddha is taken as the one answering, as is usual in this collection."
+    ]
+  }
+}

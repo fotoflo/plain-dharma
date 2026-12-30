@@ -1,0 +1,83 @@
+{
+  "uid": "thag1.90",
+  "status": "AI draft, not reviewed",
+  "title": "Sāmidatta: Cut at the Root",
+  "subtitle": "A short poem by the monk Sāmidatta, who has reached the end of rebirth. Told in plain modern English.",
+  "pali_name": "Sāmidattattheragāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "rebirth",
+    "freedom",
+    "not-self"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:12:04.239Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.052,
+    "output_tokens": 1007
+  },
+  "passages": [
+    {
+      "from": "thag1.90:1.1",
+      "to": "thag1.90:1.4",
+      "en": "> \"I've fully understood the five parts of a person.  \n> They're still standing, but their root is cut.  \n> The round of birth after birth is over.  \n> Now there won't be another life.\"\n\n*(The five parts are body, feelings, perceptions, impulses, and awareness. They're often called the Five Aggregates.)*",
+      "pali": "“Pañcakkhandhā pariññātā, tiṭṭhanti chinnamūlakā; Vikkhīṇo jātisaṁsāro, natthi dāni punabbhavo”ti.",
+      "sujato": "The five aggregates are fully understood; they remain, but their root is cut. Transmigration through births is finished, now there’ll be no more future lives."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.90:1.5",
+      "pali": "… Sāmidatto thero …"
+    },
+    {
+      "id": "thag1.90:1.6",
+      "pali": "vaggo navamo."
+    },
+    {
+      "id": "thag1.90:2.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "thag1.90:2.1",
+      "pali": "Thero samitigutto ca,"
+    },
+    {
+      "id": "thag1.90:2.2",
+      "pali": "kassapo sīhasavhayo;"
+    },
+    {
+      "id": "thag1.90:2.3",
+      "pali": "Nīto sunāgo nāgito,"
+    },
+    {
+      "id": "thag1.90:2.4",
+      "pali": "paviṭṭho ajjuno isi;"
+    },
+    {
+      "id": "thag1.90:2.5",
+      "pali": "Devasabho ca yo thero,"
+    },
+    {
+      "id": "thag1.90:2.6",
+      "pali": "sāmidatto mahabbaloti."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Line 1.1 is passive in the Pāli (\"the five khandhas are fully understood\") and names no one. I used \"I've\" because the verse is Sāmidatta's own declaration. A more literal option is \"The five parts of a person are fully understood.\"",
+      "\"Parts of a person\" is a plain rendering of khandhā, which the Pāli does not spell out. The note lists the five so the reader knows what is meant.",
+      "Line 1 is passive in the Pāli (pariññātā, 'are fully understood') and names no one. The draft says 'I've fully understood', which fits a monk declaring his own awakening. Is the added 'I' acceptable?"
+    ]
+  }
+}

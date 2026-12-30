@@ -1,0 +1,100 @@
+{
+  "uid": "an7.94",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Good Qualities",
+  "subtitle": "A very short talk listing seven good qualities a person can have. Told in plain modern English.",
+  "pali_name": "Saddhammasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "faith",
+    "effort",
+    "mindfulness",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:57:42.908Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0675,
+    "output_tokens": 1713
+  },
+  "passages": [
+    {
+      "from": "an7.94:1.1",
+      "to": "an7.94:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are seven good qualities. Which seven?",
+      "pali": "“Sattime, bhikkhave, saddhammā. Katame satta?",
+      "sujato": "“Mendicants, there are these seven good qualities. What seven?"
+    },
+    {
+      "from": "an7.94:1.3",
+      "to": "an7.94:1.3",
+      "en": "1. \"You have faith.\n2. \"You'd be ashamed to do wrong.\n3. \"You're afraid of what doing wrong leads to.\n4. \"You've learned a lot.\n5. \"You make a strong effort.\n6. \"You're mindful.\n7. \"You're wise.",
+      "pali": "Saddho hoti, hirīmā hoti, ottappī hoti, bahussuto hoti, āraddhavīriyo hoti, satimā hoti, paññavā hoti.",
+      "sujato": "Someone is faithful, conscientious, prudent, learned, energetic, mindful, and wise."
+    },
+    {
+      "from": "an7.94:1.4",
+      "to": "an7.94:1.4",
+      "en": "\"Those are the seven good qualities.\"",
+      "pali": "Ime kho, bhikkhave, satta saddhammā”ti.",
+      "sujato": "These are the seven good qualities.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.94:1.5",
+      "pali": "Dasamaṁ."
+    },
+    {
+      "id": "an7.94:1.6",
+      "pali": "Samaṇavaggo navamo."
+    },
+    {
+      "id": "an7.94:2.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "an7.94:2.1",
+      "pali": "Bhikkhuṁ samaṇo brāhmaṇo,"
+    },
+    {
+      "id": "an7.94:2.2",
+      "pali": "sottiyo ceva nhātako;"
+    },
+    {
+      "id": "an7.94:2.3",
+      "pali": "Vedagū ariyo arahā,"
+    },
+    {
+      "id": "an7.94:2.4",
+      "pali": "asaddhammā ca saddhammāti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an7.94:1.3",
+        "problem": "\"You're energetic\" repeats Sujato's word and sounds like a lively temperament, while the Pāli means energy that has been roused and put to work.",
+        "pali": "āraddhavīriyo hoti",
+        "before": "1. \"You have faith.\n2. \"You'd be ashamed to do wrong.\n3. \"You're afraid of what doing wrong leads to.\n4. \"You've learned a lot.\n5. \"You're energetic.\n6. \"You're mindful.\n7. \"You're wise."
+      }
+    ],
+    "open_questions": [
+      "\"Saddhammā\" can mean \"good qualities\" or \"true teachings\", or \"qualities of good people\". The list is of personal qualities, so \"good qualities\" was chosen.",
+      "\"Hirīmā\" and \"ottappī\" are close in meaning. They are translated here in the traditional way, as shame at doing wrong and fear of its consequences. The Pāli gives only the single words, so the objects (\"to do wrong\", \"what doing wrong leads to\") are spelled out for clarity. Sujato has \"conscientious\" and \"prudent\".",
+      "The Pāli has no opening line saying who is speaking. \"The Buddha said to the monks\" was supplied from the address \"bhikkhave\", as in the published talks.",
+      "The Pāli verbs are third person with no stated subject (\"one is faithful...\"). \"You\" is used as the general form.",
+      "saddhammā: the draft reads this as \"good qualities\", which fits the list. It could also be taken as \"true qualities\" or \"qualities of good people\". Is \"good qualities\" enough?",
+      "ottappī: the draft says \"afraid of what doing wrong leads to\", which follows the common explanation of ottappa. The Pāli here has only the one word, so \"afraid to do wrong\" would be the more literal choice. Which is preferred?"
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "uid": "thag1.6",
+  "status": "AI draft, not reviewed",
+  "title": "The Monk in the Cool Grove",
+  "subtitle": "A short verse by the monk Sītavaniya about living alone and unafraid. Told in plain modern English.",
+  "pali_name": "Sītavaniyattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "solitude",
+    "fear",
+    "mindfulness",
+    "body"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:08:14.687Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0715,
+    "output_tokens": 1872
+  },
+  "passages": [
+    {
+      "from": "thag1.6:1.1",
+      "to": "thag1.6:1.4",
+      "en": "> The monk who has gone to the Cool Grove  \n> is alone and content, his mind gathered and still.  \n> He has won. Fear no longer makes his hair stand on end.  \n> Steadfast, he guards his mindfulness of the body.",
+      "pali": "“Yo sītavanaṁ upagā bhikkhu, Eko santusito samāhitatto; Vijitāvī apetalomahaṁso, Rakkhaṁ kāyagatāsatiṁ dhitimā”ti.",
+      "sujato": "The monk who went to the Cool Grove is solitary, content and serene, victorious, with goosebumps vanished, guarding mindfulness of the body, steadfast."
+    },
+    {
+      "from": "thag1.6:1.5",
+      "to": "thag1.6:1.5",
+      "en": "That is the verse spoken by the senior monk Sītavaniya.\n\n*(His name means \"the one from the Cool Grove.\")*",
+      "pali": "Itthaṁ sudaṁ āyasmā sītavaniyo thero gāthaṁ abhāsitthāti.",
+      "sujato": "That is how this verse was recited by the senior venerable Sītavaniya."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.6:1.1",
+        "problem": "\"His hair no longer stands on end\" doesn't tell a first-time reader that this is about fear, \"steady and strong\" stretches the single word dhitimā into two ideas, and the first line repeats Sujato's wording exactly.",
+        "pali": "Yo sītavanaṁ upagā bhikkhu; apetalomahaṁso; dhitimā",
+        "before": "> The monk who went to the Cool Grove  \n> is alone and content, his mind gathered and still.  \n> He has won. His hair no longer stands on end.  \n> Steady and strong, he guards his mindfulness of the body."
+      }
+    ],
+    "open_questions": [
+      "apetalomahaṁso is literally 'with hair-raising gone'. I kept the physical image, 'His hair no longer stands on end'. The sense is freedom from fear, which the verse leaves unstated; the subtitle says 'unafraid'.",
+      "dhitimā can mean 'steadfast' or, in the commentarial tradition, 'wise'. I took it as steadfastness and wrote 'steady and strong'.",
+      "rakkhaṁ is read as a present participle ('guarding') describing the monk, as Sujato does, and is turned into a main verb for plain English.",
+      "The Pāli does not explain the name Sītavaniya. The italic note is based on the word itself (sītavana, 'cool grove'). Should it stay?",
+      "Apetalomahaṁso literally means only that the hair-raising is gone. The corrected line names fear, which is the usual sense of the idiom. Is it right to spell that out in the verse?",
+      "The Cool Grove (Sītavana) is traditionally identified as a wooded burial ground near Rājagaha, which would explain the mention of hair standing on end. The verse doesn't say this. Should a short italic note be added?"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "uid": "sn56.62",
+  "status": "AI draft, not reviewed",
+  "title": "Born in the Borderlands",
+  "subtitle": "The Buddha uses a bit of dirt on his fingernail to show how few beings are reborn in the central countries. Told in plain modern English.",
+  "pali_name": "Paccantasutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "suffering",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:43:24.239Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0848,
+    "output_tokens": 2120
+  },
+  "passages": [
+    {
+      "from": "sn56.62:1.1",
+      "to": "sn56.62:1.3",
+      "en": "The Buddha put a little bit of dirt on the tip of his fingernail and said to the monks:\n\n\"What do you think, monks? Which is more: this little bit of dirt on my fingernail, or this great earth?\"",
+      "pali": "Atha kho bhagavā parittaṁ nakhasikhāyaṁ paṁsuṁ āropetvā bhikkhū āmantesi: “Taṁ kiṁ maññatha, bhikkhave, katamaṁ nu kho bahutaraṁ—yo vāyaṁ mayā paritto nakhasikhāyaṁ paṁsu āropito, ayaṁ vā mahāpathavī”ti?",
+      "sujato": "Then the Buddha, picking up a little bit of dirt on his fingernail, addressed the mendicants: “What do you think, mendicants? Which is more: the little bit of dirt on my fingernail, or this great earth?”"
+    },
+    {
+      "from": "sn56.62:1.4",
+      "to": "sn56.62:1.5",
+      "en": "\"The great earth is much more, sir. The bit of dirt on your fingernail is tiny. Next to the great earth, it doesn't count. It can't be compared. It isn't even a fraction.\"",
+      "pali": "“Etadeva, bhante, bahutaraṁ, yadidaṁ—mahāpathavī; appamattakāyaṁ bhagavatā paritto nakhasikhāyaṁ paṁsu āropito. Saṅkhampi na upeti, upanidhampi na upeti, kalabhāgampi na upeti mahāpathaviṁ upanidhāya bhagavatā paritto nakhasikhāyaṁ paṁsu āropito”ti.",
+      "sujato": "“Sir, the great earth is certainly more. The little bit of dirt on your fingernail is tiny. Compared to the great earth, it doesn’t count, there’s no comparison, it’s not worth a fraction.”"
+    },
+    {
+      "from": "sn56.62:2.1",
+      "to": "sn56.62:2.1",
+      "en": "\"In the same way, monks, only a few beings are reborn in the central countries. Many more are reborn in the borderlands, among ignorant foreigners.\n\n\"Why is that? Because they haven't seen the four noble truths: suffering, where it comes from, how it ends, and the way there.\n\n\"So make the effort to understand: 'This is suffering. This is where it comes from. This is how it ends. This is the way there.'\"",
+      "pali": "“Evameva kho, bhikkhave, appamattakā te sattā ye majjhimesu janapadesu paccājāyanti; atha kho eteva bahutarā sattā ye paccantimesu janapadesu paccājāyanti aviññātāresu milakkhesu …pe….",
+      "sujato": "“In the same way, the sentient beings reborn in central countries are few, while those reborn in the borderlands, among uneducated foreigners, are many. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.62:2.2",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli breaks off with …pe… after 'milakkhesu'. The last two paragraphs of the translation supply the standard ending used by the neighbouring talks in this series (not having seen the four noble truths, and the call to make an effort to understand them). It is not in the segment itself, so check it against the full text of SN 56.61.",
+      "'Aviññātāresu milakkhesu': 'milakkha' is a harsh word for outsiders, close to 'barbarians', and 'aviññātāra' means people who don't understand. 'Ignorant foreigners' keeps the harshness. Sujato has 'uneducated foreigners'.",
+      "'Majjhimesu janapadesu' is translated literally as 'the central countries'. It refers to the middle region of northern India, where the Buddha lived and taught. An italic note could say so if readers need it.",
+      "2.1: The Pāli given here breaks off at …pe…. The draft fills in the ending (not having seen the four noble truths, then the call to make an effort) from the pattern of the neighbouring talk, SN 56.61. Please confirm that this is the intended expansion.",
+      "2.1: 'milakkhesu' is a disparaging word, close to 'barbarians', and 'aviññātāresu' means people who don't understand. Is 'ignorant foreigners' strong enough, or would 'ignorant barbarians' be more faithful?"
+    ]
+  }
+}

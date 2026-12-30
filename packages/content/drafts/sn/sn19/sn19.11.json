@@ -1,0 +1,75 @@
+{
+  "uid": "sn19.11",
+  "status": "AI draft, not reviewed",
+  "title": "The Man in the Cesspit",
+  "subtitle": "Moggallāna sees a man sunk over his head in filth, and the Buddha says what he did in a past life. Told in plain modern English.",
+  "pali_name": "Sasīsakasutta",
+  "category": "Life and death",
+  "tags": [
+    "karma",
+    "heaven and hell",
+    "rebirth",
+    "sex"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:49:43.506Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1311,
+    "output_tokens": 4694
+  },
+  "passages": [
+    {
+      "from": "sn19.11:1.1",
+      "to": "sn19.11:1.2",
+      "en": "The Buddha was staying near Rājagaha, in the Bamboo Grove. Two of his monks, Moggallāna and Lakkhaṇa, were staying on Vulture's Peak, a mountain nearby.\n\nOne morning, as the two of them were coming down the mountain, Moggallāna smiled. Lakkhaṇa asked him why. \"This isn't the time for that question,\" said Moggallāna. \"Ask me when we're with the Buddha.\" So after their meal they went to the Buddha, and Lakkhaṇa asked again.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ rājagahe veḷuvane.",
+      "sujato": "So I have heard. At one time near Rājagaha in the Bamboo Grove …"
+    },
+    {
+      "from": "sn19.11:1.3",
+      "to": "sn19.11:1.3",
+      "en": "\"Friend,\" said Moggallāna, \"as I was coming down from Vulture's Peak, I saw a man sunk over his head in a pit of excrement. I thought, 'How strange! How amazing! To think that there's a being like that, a spirit like that, a life like that!'\"\n\nThen the Buddha said to the monks:\n\n\"There are students of mine who have the vision and the knowledge to see something like this. I had seen that being before too, but I didn't speak of it. If I had, others wouldn't have believed me, and that would have brought them harm and suffering for a long time.",
+      "pali": "“Idhāhaṁ, āvuso, gijjhakūṭā pabbatā orohanto addasaṁ purisaṁ gūthakūpe sasīsakaṁ nimuggaṁ …pe…",
+      "sujato": "“Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a man sunk over his head in a sewer. …” …"
+    },
+    {
+      "from": "sn19.11:1.4",
+      "to": "sn19.11:1.4",
+      "en": "\"Monks, that being used to be a man right here in Rājagaha who slept with other men's wives. Because of what he did, he burned in hell for many hundreds of thousands of years. Now, with what's left of the result of that same act, he's living a life like this.\"",
+      "pali": "eso, bhikkhave, satto imasmiṁyeva rājagahe pāradāriko ahosi …pe….",
+      "sujato": "“That being used to be an adulterer right here in Rājagaha. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn19.11:1.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn19.11:1.3",
+        "problem": "In filling out the abbreviated passage from SN 19.1, the draft drops one of Moggallāna's three exclamations, the one that calls the being a yakkha (spirit), and it uses the churchy word \"disciples\".",
+        "pali": "…pe… (in full at SN 19.1: evarūpopi nāma satto bhavissati, evarūpopi nāma yakkho bhavissati, evarūpopi nāma attabhāvapaṭilābho bhavissati)",
+        "before": "\"Friend,\" said Moggallāna, \"as I was coming down from Vulture's Peak, I saw a man sunk over his head in a pit of excrement. I thought, 'How strange! How amazing! To think that there's a being like that, living a life like that!'\"\n\nThen the Buddha said to the monks:\n\n\"There are disciples who have the vision and the knowledge to see something like this. I had seen that being before too, but I didn't speak of it. If I had, others wouldn't have believed me, and that would have brought them harm and suffering for a long time."
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is heavily abbreviated (…pe…). The two monks' names, the smile, the postponed question, Moggallāna's amazement, the Buddha's confirmation and the years in hell are filled in from memory of the full pattern in SN 19.1, the first talk in this series. That text wasn't supplied, so please check these parts against it.",
+      "Gūthakūpa is literally a pit of excrement. Sujato has 'sewer'; I chose 'pit of excrement', and 'cesspit' in the title, as closer to the Pāli.",
+      "Pāradāriko is literally a man who goes with the wives of others. I translated it as 'slept with other men's wives' rather than the more general 'adulterer'.",
+      "The supplied Pāli abbreviates almost everything except the man in the pit and his past as an adulterer. The smile, Lakkhaṇa's question, the Buddha's remarks and the years in hell are filled in from SN 19.1. I checked them from memory of that sutta, not from supplied text, so please compare them with the SN 19.1 segments.",
+      "Moggallāna's exclamation with \"yakkho\" in SN 19.1 should be confirmed in the edition you use. If it is there, is \"spirit\" the best plain word, or does it only mean \"creature\" here?"
+    ]
+  }
+}

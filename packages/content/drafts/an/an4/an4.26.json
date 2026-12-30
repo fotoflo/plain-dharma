@@ -1,0 +1,82 @@
+{
+  "uid": "an4.26",
+  "status": "AI draft, not reviewed",
+  "title": "Monks Who Are Fakes",
+  "subtitle": "The Buddha says which monks are his and which are not. Told in plain modern English.",
+  "pali_name": "Kuhasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "honesty",
+    "pride",
+    "community"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:56:43.782Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0958,
+    "output_tokens": 2468
+  },
+  "passages": [
+    {
+      "from": "an4.26:1.1",
+      "to": "an4.26:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Some monks are fakes. They're stubborn, they flatter people, they show off, they're full of themselves, and their minds are unsettled. Those monks are not mine. They've left this teaching and training behind, and they don't grow, develop, or flourish in it.",
+      "pali": "“Ye te, bhikkhave, bhikkhū kuhā thaddhā lapā siṅgī unnaḷā asamāhitā, na me te, bhikkhave, bhikkhū māmakā. Apagatā ca te, bhikkhave, bhikkhū imasmā dhammavinayā, na ca te imasmiṁ dhammavinaye vuddhiṁ viruḷhiṁ vepullaṁ āpajjanti.",
+      "sujato": "“Mendicants, those mendicants who are deceivers and flatterers, pompous and fake, insolent, and scattered: those mendicants are no followers of mine. They’ve left this teaching and training, and they don’t achieve growth, improvement, or maturity in this teaching and training."
+    },
+    {
+      "from": "an4.26:1.3",
+      "to": "an4.26:1.4",
+      "en": "\"But some monks are not fakes. They don't flatter people, they're wise, they're not stubborn, and their minds are well settled. Those monks are mine. They haven't left this teaching and training behind, and they do grow, develop, and flourish in it.",
+      "pali": "Ye ca kho te, bhikkhave, bhikkhū nikkuhā nillapā dhīrā atthaddhā susamāhitā, te kho me, bhikkhave, bhikkhū māmakā. Anapagatā ca te, bhikkhave, bhikkhū imasmā dhammavinayā. Te ca imasmiṁ dhammavinaye vuddhiṁ viruḷhiṁ vepullaṁ āpajjantīti.",
+      "sujato": "But those mendicants who are genuine, not flatterers, attentive, amenable, and serene: those mendicants are followers of mine. They haven’t left this teaching and training, and they achieve growth, improvement, or maturity in this teaching and training."
+    },
+    {
+      "from": "an4.26:2.1",
+      "to": "an4.26:2.4",
+      "en": "> \"Fake, stubborn, flattering, showing off,  \n> full of themselves, with unsettled minds:  \n> they don't grow in the teaching  \n> taught by the fully awakened Buddha.",
+      "pali": "Kuhā thaddhā lapā siṅgī, unnaḷā asamāhitā; Na te dhamme virūhanti, sammāsambuddhadesite.",
+      "sujato": "Those who are deceivers and flatterers, <j>pompous and fake, insolent and scattered: these don’t grow in the teaching that was taught by the perfected Buddha."
+    },
+    {
+      "from": "an4.26:3.1",
+      "to": "an4.26:3.4",
+      "en": "> \"No fakes, no flatterers, wise,  \n> not stubborn, with well-settled minds:  \n> they're the ones who grow in the teaching  \n> taught by the fully awakened Buddha.\"",
+      "pali": "Nikkuhā nillapā dhīrā, atthaddhā susamāhitā; Te ve dhamme virūhanti, sammāsambuddhadesite”ti.",
+      "sujato": "But those who are genuine, not flatterers, attentive, amenable, and serene: these do grow in the teaching that was taught by the perfected Buddha.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.26:3.5",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.26:2.1",
+        "problem": "The list order was changed: the draft puts flatterers before stubborn, pairing \"fakes and flatterers\" as Sujato does, but the Pāli has stubborn second and flatterers third.",
+        "pali": "Kuhā thaddhā lapā siṅgī",
+        "before": "> \"Fakes and flatterers, stubborn, showing off,  \n> full of themselves, with unsettled minds:  \n> they don't grow in the teaching  \n> taught by the fully awakened Buddha."
+      }
+    ],
+    "open_questions": [
+      "siṅgī (1.1, 2.1) literally means 'having horns' and its sense here is uncertain. The commentary links it to glaring, horn-like faults, and other readings include 'crafty', 'fake' and 'showy'. I chose 'show off'.",
+      "dhīrā (1.3, 3.1) can mean 'wise' or 'steady'. I chose 'wise'; Sujato has 'attentive'.",
+      "thaddhā (1.1, 2.1) is literally 'stiff'. I took it as 'stubborn', which also fits its opposite, atthaddhā; Sujato has 'pompous' and 'amenable'.",
+      "The Pāli given here starts directly with the Buddha's words. I added 'The Buddha said to the monks:' to match the published talks; the address to the monks is in the Pāli (bhikkhave).",
+      "siṅgī (1.1, 2.1) is a rare word, literally tied to 'horn'. It has been taken as showy or affected, as fake or crafty, and as having prominent, horn-like faults. The draft's 'show off' is one reasonable choice; a Pāli reader should confirm it.",
+      "dhīrā (1.3, 3.1) can mean 'wise' or 'steady'. The draft has 'wise', while Sujato has 'attentive'. 'Wise' is well supported, but a Pāli reader may prefer 'steady' here."
+    ]
+  }
+}

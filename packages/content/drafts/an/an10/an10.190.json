@@ -1,0 +1,74 @@
+{
+  "uid": "an10.190",
+  "status": "AI draft, not reviewed",
+  "title": "The Dark Path and the Bright Path",
+  "subtitle": "The Buddha lists the ten things that make up a dark path, and the ten that make up a bright one. Told in plain modern English.",
+  "pali_name": "Kaṇhamaggasutta",
+  "category": "Everyday life",
+  "tags": [
+    "karma",
+    "speech",
+    "honesty",
+    "violence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:57:32.018Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0784,
+    "output_tokens": 1979
+  },
+  "passages": [
+    {
+      "from": "an10.190:1.1",
+      "to": "an10.190:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Monks, I'll teach you the dark path and the bright path. Listen, and pay close attention.",
+      "pali": "“Kaṇhamaggañca vo, bhikkhave, desessāmi sukkamaggañca. Taṁ suṇātha …pe…",
+      "sujato": "“I will teach you the dark path and the bright path. …"
+    },
+    {
+      "from": "an10.190:1.3",
+      "to": "an10.190:1.6",
+      "en": "\"What is the dark path?\n\n1. Killing living beings\n2. Stealing\n3. Sexual misconduct\n4. Lying\n5. Saying things that turn people against each other\n6. Speaking harshly\n7. Talking nonsense\n8. Longing for what belongs to others\n9. Ill will\n10. Seeing things wrongly\n\n\"This is called the dark path.",
+      "pali": "katamo ca, bhikkhave, kaṇho maggo? Pāṇātipāto …pe… micchādiṭṭhi— ayaṁ vuccati, bhikkhave, kaṇho maggo.",
+      "sujato": "And what is the dark path? Killing living creatures … wrong view. This is called the dark path."
+    },
+    {
+      "from": "an10.190:2.1",
+      "to": "an10.190:2.4",
+      "en": "\"And what is the bright path?\n\n1. Not killing living beings\n2. Not stealing\n3. Not committing sexual misconduct\n4. Not lying\n5. Not saying things that turn people against each other\n6. Not speaking harshly\n7. Not talking nonsense\n8. Not longing for what belongs to others\n9. Having no ill will\n10. Seeing clearly\n\n\"This is called the bright path.\"",
+      "pali": "Katamo ca, bhikkhave, sukko maggo? Pāṇātipātā veramaṇī …pe… sammādiṭṭhi— ayaṁ vuccati, bhikkhave, sukko maggo”ti.",
+      "sujato": "And what is the bright path? Not killing living creatures … right view. This is called the bright path.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.190:2.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.190:1.1",
+        "problem": "The passage closes the quotation although the Buddha keeps speaking straight into the next passage, so it reads as if his speech stops or the speaker changes.",
+        "pali": "Taṁ suṇātha …pe… katamo ca, bhikkhave, kaṇho maggo?",
+        "before": "The Buddha said to the monks:\n\n\"Monks, I'll teach you the dark path and the bright path. Listen, and pay close attention.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli gives only the first and last item of each list and marks the rest with …pe…. Items 2 to 9 are filled in from the standard list of ten ways of acting found in the neighbouring talks of AN 10. Please check that you want them written out.",
+      "The Pāli also cuts short the opening after 'Listen to this' (Taṁ suṇātha …pe…). 'Pay close attention' comes from the usual full formula, and the monks' reply is not supplied.",
+      "The opening line 'The Buddha said to the monks' is not in these segments. It is added to show who is speaking, based on the address 'bhikkhave' and the style of the published talks.",
+      "Kaṇha and sukka are literally 'black' and 'white'. They are translated as 'dark' and 'bright' because the contrast here is between bad and good conduct."
+    ]
+  }
+}

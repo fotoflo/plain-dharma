@@ -1,0 +1,71 @@
+{
+  "uid": "sn23.13",
+  "status": "AI draft, not reviewed",
+  "title": "What Doesn't Last",
+  "subtitle": "A monk named Rādha asks the Buddha what \"impermanent\" means. Told in plain modern English.",
+  "pali_name": "Aniccasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:21:26.864Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0691,
+    "output_tokens": 1562
+  },
+  "passages": [
+    {
+      "from": "sn23.13:1.1",
+      "to": "sn23.13:1.4",
+      "en": "The Buddha was staying at Sāvatthī. A monk named Rādha sat down to one side and asked him:\n\n\"Sir, people talk about things being 'impermanent.' What is impermanent?\"",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho āyasmā rādho bhagavantaṁ etadavoca: “‘aniccaṁ, aniccan’ti, bhante, vuccati. Katamaṁ nu kho, bhante, aniccan”ti?",
+      "sujato": "At Sāvatthī. Seated to one side, Venerable Rādha said to the Buddha: “Sir, they speak of ‘impermanence’. What has impermanent nature?”"
+    },
+    {
+      "from": "sn23.13:1.5",
+      "to": "sn23.13:1.5",
+      "en": "\"The body is impermanent, Rādha. Feelings are impermanent. Perceptions are impermanent. Impulses are impermanent. Awareness is impermanent.",
+      "pali": "“Rūpaṁ kho, rādha, aniccaṁ, vedanā aniccā, saññā aniccā, saṅkhārā aniccā, viññāṇaṁ aniccaṁ.",
+      "sujato": "“Rādha, form, feeling, perception, choices, and consciousness are impermanent."
+    },
+    {
+      "from": "sn23.13:1.6",
+      "to": "sn23.13:1.7",
+      "en": "\"When a well-taught student of the noble ones sees this, they lose their fascination with the body, feelings, perceptions, impulses, and awareness. Losing that fascination, they stop wanting. When the wanting fades, they're free. And when they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "Evaṁ passaṁ …pe… nāparaṁ itthattāyāti pajānātī”ti.",
+      "sujato": "Seeing this … They understand: ‘… there is nothing further for this place.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn23.13:1.8",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn23.13:1.5",
+        "problem": "The passage ends with a closing quote mark, but the Buddha is still speaking and his speech only ends at 1.7, so a reader could think the speaker changes.",
+        "pali": "viññāṇaṁ aniccaṁ. Evaṁ passaṁ …pe… nāparaṁ itthattāyāti pajānātī”ti",
+        "before": "\"The body is impermanent, Rādha. Feelings are impermanent. Perceptions are impermanent. Impulses are impermanent. Awareness is impermanent.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli abbreviates the ending (evaṁ passaṁ …pe…). It is filled in here from the standard passage used elsewhere in the Rādha collection: the well-taught noble disciple becomes disillusioned with each of the five, desire fades, and they are freed and know it.",
+      "Nibbindati is rendered 'lose their fascination with'. Other translators use 'disillusioned', 'disenchanted' or 'revulsion', and some readers may want a stronger word.",
+      "Nāparaṁ itthattāya literally means something like 'nothing further for this state of being'. It is given as 'there is no more becoming' to match the published talks."
+    ]
+  }
+}

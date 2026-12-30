@@ -1,0 +1,97 @@
+{
+  "uid": "an4.254",
+  "status": "AI draft, not reviewed",
+  "title": "Four Things to Do with What You Know",
+  "subtitle": "The Buddha sorts things into four kinds: those to understand, to give up, to develop, and to experience. Told in plain modern English.",
+  "pali_name": "Abhiññāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "craving",
+    "freedom",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:24:05.274Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.084,
+    "output_tokens": 2440
+  },
+  "passages": [
+    {
+      "from": "an4.254:1.1",
+      "to": "an4.254:1.6",
+      "en": "The Buddha said to the monks:\n\n\"There are these four kinds of things. Which four?\n\n1. Things to know directly and fully understand.\n2. Things to know directly and give up.\n3. Things to know directly and develop.\n4. Things to know directly and experience for yourself.",
+      "pali": "“Cattārome, bhikkhave, dhammā. Katame cattāro? Atthi, bhikkhave, dhammā abhiññā pariññeyyā; atthi, bhikkhave, dhammā abhiññā pahātabbā; atthi, bhikkhave, dhammā abhiññā bhāvetabbā; atthi, bhikkhave, dhammā abhiññā sacchikātabbā.",
+      "sujato": "“Mendicants, there are these four things. What four? There are things that should be completely understood by direct knowledge. There are things that should be given up by direct knowledge. There are things that should be developed by direct knowledge. There are things that should be realized by direct knowledge."
+    },
+    {
+      "from": "an4.254:2.1",
+      "to": "an4.254:2.3",
+      "en": "\"Which things should you know directly and **fully understand**? The five things people cling to: body, feelings, perceptions, impulses, and awareness.\n\n*(These are often called the Five Aggregates. The original gives only the name of the group, without listing the five.)*",
+      "pali": "Katame ca, bhikkhave, dhammā abhiññā pariññeyyā? Pañcupādānakkhandhā— ime vuccanti, bhikkhave, dhammā abhiññā pariññeyyā.",
+      "sujato": "And what are the things that should be completely understood by direct knowledge? The five grasping aggregates. These are called the things that should be completely understood by direct knowledge."
+    },
+    {
+      "from": "an4.254:3.1",
+      "to": "an4.254:3.3",
+      "en": "\"Which things should you know directly and **give up**? Not understanding how things really are, and craving to go on existing.",
+      "pali": "Katame ca, bhikkhave, dhammā abhiññā pahātabbā? Avijjā ca bhavataṇhā ca— ime vuccanti, bhikkhave, dhammā abhiññā pahātabbā.",
+      "sujato": "And what are the things that should be given up by direct knowledge? Ignorance and craving for continued existence. These are called the things that should be given up by direct knowledge."
+    },
+    {
+      "from": "an4.254:4.1",
+      "to": "an4.254:4.3",
+      "en": "\"Which things should you know directly and **develop**? A calm mind and clear insight.\n\n*(In Pāli these are samatha and vipassanā.)*",
+      "pali": "Katame ca, bhikkhave, dhammā abhiññā bhāvetabbā? Samatho ca vipassanā ca— ime vuccanti, bhikkhave, dhammā abhiññā bhāvetabbā.",
+      "sujato": "And what are the things that should be developed by direct knowledge? Serenity and discernment. These are called the things that should be developed by direct knowledge."
+    },
+    {
+      "from": "an4.254:5.1",
+      "to": "an4.254:5.4",
+      "en": "\"Which things should you know directly and **experience for yourself**? Understanding how things really are, and freedom.\n\n\"Those are the four kinds of things.\"",
+      "pali": "Katame ca, bhikkhave, dhammā abhiññā sacchikātabbā? Vijjā ca vimutti ca— ime vuccanti, bhikkhave, dhammā abhiññā sacchikātabbā. Ime kho, bhikkhave, cattāro dhammā”ti.",
+      "sujato": "And what are the things that should be realized by direct knowledge? Knowledge and freedom. These are called the things that should be realized by direct knowledge. These are the four things.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.254:5.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.254:1.1",
+        "problem": "The repeated phrase with abhiññā is worded here as \"by knowing them directly\" but in every later passage as \"know directly and...\", so the reader can't tell that the questions repeat the list, and the list wording is awkward.",
+        "pali": "dhammā abhiññā pariññeyyā ... pahātabbā ... bhāvetabbā ... sacchikātabbā",
+        "before": "The Buddha said to the monks:\n\n\"There are these four kinds of things. Which four?\n\n1. Things to fully understand, by knowing them directly.\n2. Things to give up, by knowing them directly.\n3. Things to develop, by knowing them directly.\n4. Things to experience for yourself, by knowing them directly."
+      },
+      {
+        "from": "an4.254:5.1",
+        "problem": "Vijjā is the exact opposite of avijjā, which the draft translates as \"not understanding how things really are\", but \"true knowledge\" hides that pairing.",
+        "pali": "Vijjā ca vimutti ca (compare 3.2: Avijjā ca bhavataṇhā ca)",
+        "before": "\"Which things should you know directly and **experience for yourself**? True knowledge and freedom.\n\n\"Those are the four kinds of things.\""
+      }
+    ],
+    "open_questions": [
+      "Abhiññā can be read as an absolutive ('having directly known') or as a shortened instrumental ('by direct knowledge', as Sujato takes it). The draft uses 'by knowing them directly' in the opening list and 'know directly and...' afterwards, which fits either reading. Is that acceptable?",
+      "The Pāli names only 'the five clung-to aggregates' (pañcupādānakkhandhā). The draft lists the five so that a new reader can follow, and says so in a note. Is that the right call?",
+      "The Pāli has no opening line naming the speaker. 'The Buddha said to the monks' is supplied from the address 'bhikkhave', as in the published short talks.",
+      "Bhavataṇhā is translated 'craving to go on existing'. Bhava can also mean a future life or state of existence, so 'craving for another life' would be a narrower alternative.",
+      "Is abhiññā here an absolutive (\"having directly known\", so \"know directly and...\") or an instrumental (\"by direct knowledge\", as Sujato takes it)? The corrected text follows the first reading throughout.",
+      "The title \"Four Things to Do with What You Know\" is looser than the Pāli, which speaks of four kinds of things (cattāro dhammā). Would something like \"Four Kinds of Things to Know Directly\" be better?",
+      "The Pāli at 2.2 names only the pañcupādānakkhandhā. The draft lists the five in the Buddha's own words and says so in a note. Should the list move into the note instead?"
+    ]
+  }
+}

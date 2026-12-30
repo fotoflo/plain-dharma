@@ -1,0 +1,117 @@
+{
+  "uid": "an8.60",
+  "status": "AI draft, not reviewed",
+  "title": "Eight People Worth Giving To",
+  "subtitle": "The Buddha lists the eight kinds of people who make up the best community to give to. Told in plain modern English.",
+  "pali_name": "Dutiyapuggalasutta",
+  "category": "Everyday life",
+  "tags": [
+    "generosity",
+    "community",
+    "karma",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:35:25.822Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1065,
+    "output_tokens": 2998
+  },
+  "passages": [
+    {
+      "from": "an8.60:1.1",
+      "to": "an8.60:1.2",
+      "en": "\"Monks, there are eight people who deserve offerings, a warm welcome, gifts, and a respectful greeting with palms together. They are the best field in the world for planting good deeds. Which eight?",
+      "pali": "“Aṭṭhime, bhikkhave, puggalā āhuneyyā …pe… anuttaraṁ puññakkhettaṁ lokassa. Katame aṭṭha?",
+      "sujato": "“Mendicants, these eight individuals are worthy of offerings dedicated to the gods, worthy of hospitality, worthy of a religious donation, worthy of greeting with cupped palms, and are the supreme field of merit for the world. What eight?"
+    },
+    {
+      "from": "an8.60:1.3",
+      "to": "an8.60:1.3",
+      "en": "1. \"The one who has entered the stream\n2. The one practicing to enter the stream\n3. The one who will return to this world only once\n4. The one practicing to become a once-returner\n5. The one who will never return to this world\n6. The one practicing to become a non-returner\n7. The one who is fully awakened\n8. The one practicing to become fully awakened\n\n*(These are the four stages of waking up. \"Entering the stream\" is the first: from there, a person is sure to wake up fully.)*",
+      "pali": "Sotāpanno, sotāpattiphalasacchikiriyāya paṭipanno …pe… arahā, arahattāya paṭipanno.",
+      "sujato": "The stream-enterer and the one practicing to realize the fruit of stream-entry. The once-returner and the one practicing to realize the fruit of once-return. The non-returner and the one practicing to realize the fruit of non-return. The perfected one, and the one practicing for perfection."
+    },
+    {
+      "from": "an8.60:1.4",
+      "to": "an8.60:1.4",
+      "en": "\"These are the eight people who deserve offerings, a warm welcome, gifts, and a respectful greeting with palms together. They are the best field in the world for planting good deeds.",
+      "pali": "Ime kho, bhikkhave, aṭṭha puggalā āhuneyyā …pe… anuttaraṁ puññakkhettaṁ lokassāti.",
+      "sujato": "These are the eight individuals who are worthy of offerings dedicated to the gods, worthy of hospitality, worthy of a religious donation, worthy of greeting with cupped palms, and are the supreme field of merit for the world."
+    },
+    {
+      "from": "an8.60:2.1",
+      "to": "an8.60:2.4",
+      "en": "> \"Four are practicing to get there,  \n> and four have arrived.  \n> This is the finest community:  \n> eight people among living beings.",
+      "pali": "Cattāro ca paṭipannā, cattāro ca phale ṭhitā; Esa saṅgho samukkaṭṭho, sattānaṁ aṭṭha puggalā.",
+      "sujato": "Four practicing the path, and four established in the fruit. This is the exalted Saṅgha, the eight individuals among sentient beings."
+    },
+    {
+      "from": "an8.60:3.1",
+      "to": "an8.60:3.4",
+      "en": "> \"When people make offerings,  \n> living beings looking for merit,  \n> doing good that bears fruit in future lives,  \n> what they give to this community bears great fruit.\"",
+      "pali": "Yajamānānaṁ manussānaṁ, puññapekkhāna pāṇinaṁ; Karotaṁ opadhikaṁ puññaṁ, ettha dinnaṁ mahapphalan”ti.",
+      "sujato": "For humans, those merit-seeking creatures, who sponsor sacrifices, making worldly merit, what’s given here is very fruitful.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an8.60:3.5",
+      "pali": "Dasamaṁ."
+    },
+    {
+      "id": "an8.60:3.6",
+      "pali": "Gotamīvaggo paṭhamo."
+    },
+    {
+      "id": "an8.60:4.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "an8.60:4.1",
+      "pali": "Gotamī ovādaṁ saṅkhittaṁ,"
+    },
+    {
+      "id": "an8.60:4.2",
+      "pali": "dīghajāṇu ca ujjayo;"
+    },
+    {
+      "id": "an8.60:4.3",
+      "pali": "Bhayā dve āhuneyyā ca,"
+    },
+    {
+      "id": "an8.60:4.4",
+      "pali": "dve ca aṭṭha puggalāti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an8.60:3.1",
+        "problem": "\"Here\" stands for the community just described, but straight after \"future lives\" it reads as \"in this world\" or \"in this life\", which hides the point of the verse.",
+        "pali": "ettha dinnaṁ mahapphalaṁ",
+        "before": "> \"When people make offerings,  \n> living beings looking for merit,  \n> doing good that bears fruit in future lives,  \n> what they give here bears great fruit.\""
+      }
+    ],
+    "open_questions": [
+      "1.1 and 1.4: The Pāli abbreviates the formula (…pe…). It is filled in from the standard version: āhuneyyā, pāhuneyyā, dakkhiṇeyyā, añjalikaraṇīyā. Sujato takes āhuneyya as 'worthy of offerings dedicated to the gods'; the plain 'offerings' is used here because the word itself does not mention gods.",
+      "1.3: The Pāli abbreviates the list (…pe…). The once-returner and non-returner pairs are filled in from the standard list.",
+      "2.3: samukkaṭṭho is read as 'exalted, finest', describing the community. The parallel verse in the previous talk (AN 8.59) has a different line here, describing the community as upright and as having wisdom and ethical conduct.",
+      "2.4: sattānaṁ aṭṭha puggalā could mean 'eight people among living beings' (followed here, as in Sujato) or 'the eight persons of beings', a looser genitive.",
+      "3.3: opadhikaṁ puññaṁ is merit tied to upadhi, the basis for further existence. It is rendered as good that 'bears fruit in future lives'; Sujato has 'worldly merit'.",
+      "House style: 'merit' is kept once, in the verse, for puñña, while puññakkhetta is rendered 'field for planting good deeds'. An editor may want one consistent wording.",
+      "opadhikaṁ puññaṁ (3.3): the draft's \"good that bears fruit in future lives\" follows the usual explanation, merit that ripens in the attachments of continued existence (upadhi). Sujato has \"worldly merit\". Is \"future lives\" the best plain wording, or is it too narrow?",
+      "puññapekkhāna (3.2): the draft keeps \"merit\" here but uses \"good deeds\" for puñña in 1.1 and \"good\" in 3.3. Should the wording be the same throughout, and will a new reader understand \"merit\"?",
+      "sotāpattiphalasacchikiriyāya paṭipanno (1.3): the draft says \"practicing to enter the stream\", leaving out \"realize the fruit of\". Is that close enough, given that some traditions count a person on the path as already in the stream?"
+    ]
+  }
+}

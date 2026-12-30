@@ -1,0 +1,63 @@
+{
+  "uid": "sn45.42-47",
+  "status": "AI draft, not reviewed",
+  "title": "Six Answers to Why We Live This Way",
+  "subtitle": "The Buddha tells his monks what to say when people from other religions ask what their way of life is for. Told in plain modern English.",
+  "pali_name": "Saṁyojanappahānādisuttachakka",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "freedom",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:20:30.389Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1081,
+    "output_tokens": 3109
+  },
+  "passages": [
+    {
+      "from": "sn45.42-47:1.1",
+      "to": "sn45.42-47:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Monks, wanderers from other religions might ask you, 'Friends, what is the point of living the holy life under the holy man Gotama?' If they do, here is how to answer them:",
+      "pali": "“Sace vo, bhikkhave, aññatitthiyā paribbājakā evaṁ puccheyyuṁ: ‘kimatthiyaṁ, āvuso, samaṇe gotame brahmacariyaṁ vussatī’ti, evaṁ puṭṭhā tumhe, bhikkhave, tesaṁ aññatitthiyānaṁ paribbājakānaṁ evaṁ byākareyyātha:",
+      "sujato": "“Mendicants, if wanderers who follow another religion were to ask you: ‘Reverends, what’s the goal of leading the spiritual life under the ascetic Gotama?’ You should answer them like this:"
+    },
+    {
+      "from": "sn45.42-47:1.3",
+      "to": "sn45.42-47:1.8",
+      "en": "1. \"'Friends, we live the holy life under the Buddha to give up the chains that bind us.'\n2. \"Or: 'We live it to pull out the tendencies that lie deep in the mind, roots and all.'\n3. \"Or: 'We live it to fully understand the long journey.'\n4. \"Or: 'We live it to put an end to what taints the mind.'\n5. \"Or: 'We live it to experience for ourselves the fruit of knowledge and freedom.'\n6. \"Or: 'We live it to know and to see.'\n\n*(The long journey is the passage through one life after another.)*\n\n\"Each time, they might go on to ask, 'Friends, is there a path, is there a way to practice, that leads to this?' Then tell them, 'Friends, there is.'\n\n\"And what is that path? It's this noble eightfold path: seeing clearly, living with intention, speaking honestly, acting decently, earning a living that does no harm, making steady effort, staying mindful, and focusing deeply. This is the path, this is the way to practice, that leads to each of these.\n\n\"When wanderers from other religions ask you these things, that is how to answer them.\"",
+      "pali": "‘saṁyojanappahānatthaṁ kho, āvuso, bhagavati brahmacariyaṁ vussatī’ti …pe… ‘anusayasamugghātanatthaṁ kho, āvuso, bhagavati brahmacariyaṁ vussatī’ti …pe… ‘addhānapariññatthaṁ kho, āvuso, bhagavati brahmacariyaṁ vussatī’ti …pe… ‘āsavānaṁ khayatthaṁ kho, āvuso, bhagavati brahmacariyaṁ vussatī’ti …pe… ‘vijjāvimuttiphalasacchikiriyatthaṁ kho, āvuso, bhagavati brahmacariyaṁ vussatī’ti …pe… ‘ñāṇadassanatthaṁ kho, āvuso, bhagavati brahmacariyaṁ vussatī’ti …pe….",
+      "sujato": "‘The goal of leading the spiritual life under the Buddha is to give up the fetters.’ … ‘… to uproot the underlying tendencies.’ … ‘… to completely understand the course of time.’ … ‘… to end the defilements.’ … ‘… to realize the fruit of knowledge and freedom.’ … ‘… for knowledge and vision.’ …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn45.42-47:1.9",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli here abbreviates each of the six talks with …pe…. The follow-up question, the eightfold path and the closing line are filled in from the pattern of the talk just before these (SN 45.41). They should be checked against its full text.",
+      "The given segments don't name the speaker. \"The Buddha said to the monks\" is supplied from the address \"bhikkhave\" and the usual setting of this collection.",
+      "addhānapariññā (1.5): addhāna means a long road or a stretch of time. It is read here as the long journey through repeated lives, and the italic note says so. Sujato has \"the course of time\".",
+      "āsavānaṁ khaya (1.6): there is no house word for āsava. \"What taints the mind\" is used here, and it should match whatever other talks use.",
+      "ñāṇadassana (1.8): translated as \"to know and to see\". The Pāli doesn't say what is known and seen, so nothing has been added.",
+      "addhānapariññatthaṁ (1.5): the Pāli only says 'to fully understand the addhāna' (a long road or stretch of time). The draft's note reads it as the journey through one life after another (saṁsāra), which is the traditional explanation. Is it right to state that as plain fact in the note?",
+      "The follow-up question, the answer 'there is', the eightfold path and the closing line are not in the given segments. They fill in the …pe… from the pattern of the preceding sutta, SN 45.41. Please confirm the expansion against that text.",
+      "SN 45.42-47 is six separate short suttas, each with one answer. The draft joins them into one talk with 'Or:' between the answers. Should a short note tell the reader that these were originally six talks?"
+    ]
+  }
+}

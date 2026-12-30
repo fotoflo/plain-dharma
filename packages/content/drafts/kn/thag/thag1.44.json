@@ -1,0 +1,51 @@
+{
+  "uid": "thag1.44",
+  "status": "AI draft, not reviewed",
+  "title": "Why Are You Crying for Me?",
+  "subtitle": "A short verse by the monk Sānu, spoken to his weeping mother. Told in plain modern English.",
+  "pali_name": "Sānuttheragāthā",
+  "category": "Life and death",
+  "tags": [
+    "grief",
+    "family",
+    "death"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:10:10.509Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0556,
+    "output_tokens": 1201
+  },
+  "passages": [
+    {
+      "from": "thag1.44:1.1",
+      "to": "thag1.44:1.4",
+      "en": "> \"Mother, people cry for someone who has died,  \n> or for someone alive who can't be seen.  \n> But I'm alive, Mother, and you can see me.  \n> So why, Mother, are you crying for me?\"",
+      "pali": "“Mataṁ vā amma rodanti, Yo vā jīvaṁ na dissati; Jīvantaṁ maṁ amma passantī, Kasmā maṁ amma rodasī”ti.",
+      "sujato": "Mum, they weep for the dead, or for one who’s alive but missing. I’m alive and you can see me, so mum, why do you weep for me?"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.44:1.5",
+      "pali": "… Sānutthero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The verse doesn't say why Sānu's mother is crying. The commentarial tradition gives a background story (he was thinking of leaving the monkhood), and a related version of the verse appears in SN 10.5. I left this out of the translation because it isn't in the Pāli given here. Would a short note help readers?",
+      "\"Yo vā jīvaṁ na dissati\" literally means \"or one who, living, is not seen.\" Sujato takes this as \"missing.\" I kept the literal sense, \"can't be seen,\" because the next line answers it with \"you can see me.\"",
+      "Line 2, \"yo vā jīvaṁ na dissati\": the draft's \"someone alive who can't be seen\" is literal and keeps the contrast with \"you can see me\" (passantī) in line 3. A human reader may prefer \"someone alive who has gone missing\", which is clearer on its own but loses that echo."
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "ja2",
+  "status": "AI draft, not reviewed",
+  "title": "Digging for Water in the Desert",
+  "subtitle": "A short verse that compares finding peace to digging for water in the sand. Told in plain modern English.",
+  "pali_name": "2. Vaṇṇupathajātaka",
+  "category": "Working with your mind",
+  "tags": [
+    "effort",
+    "peace"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:28:30.569Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.062,
+    "output_tokens": 1515
+  },
+  "passages": [
+    {
+      "from": "ja2:1.1",
+      "to": "ja2:1.4",
+      "en": "> \"They never tired of digging in the sandy desert,  \n> and there, in the open ground, they found water.  \n> In the same way, a sage with energy and strength,  \n> who never tires, will find the heart's peace.\"",
+      "pali": "“Akilāsuno vaṇṇupathe khaṇantā, Udaṅgaṇe tattha papaṁ avinduṁ; Evaṁ munī viriyabalūpapanno, Akilāsu vinde hadayassa santin”ti.",
+      "sujato": "Digging untiringly in a sandy waste, there at the underground stream he found water. In the same way, a sage with strength aroused untiringly finds the peace of the heart."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja2:2.1",
+      "pali": "Vaṇṇupathajātakaṁ dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "udaṅgaṇe (1.2): The meaning is uncertain. The traditional commentary, as I recall it, takes ud(a) as a mere particle and aṅgaṇa as open ground, and I followed that with \"in the open ground\". Sujato connects the word with water and has \"at the underground stream\". Please check this against the commentary.",
+      "khaṇantā and avinduṁ (1.1-1.2): Both are plural, so I wrote \"they\". Sujato has the singular \"he found water\". The verse doesn't say who the diggers are.",
+      "The segments contain only the verse. The background story, which is found in the commentary, is not included, so the verse has no named speaker or setting. I added none.",
+      "ja2:1.2 udaṅgaṇe: the draft follows the traditional explanation, 'in the open ground' (aṅgaṇa, a clearing), while Sujato takes it as an underground stream (from uda, water). Which reading should stand?",
+      "ja2:1.3 viriyabalūpapanno: the compound can mean 'having energy and strength' (as in the draft) or 'having the strength of energy'. Is the draft's reading preferred?"
+    ]
+  }
+}

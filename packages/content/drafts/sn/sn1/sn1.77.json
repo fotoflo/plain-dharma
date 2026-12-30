@@ -1,0 +1,71 @@
+{
+  "uid": "sn1.77",
+  "status": "AI draft, not reviewed",
+  "title": "Who Is Loved When He Takes?",
+  "subtitle": "Short riddles about power, anger, robbers, and holy men, each with its answer. Told in plain modern English.",
+  "pali_name": "Issariyasutta",
+  "category": "Everyday life",
+  "tags": [
+    "anger",
+    "women"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:50:53.330Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1114,
+    "output_tokens": 3412
+  },
+  "passages": [
+    {
+      "from": "sn1.77:1.1",
+      "to": "sn1.77:2.4",
+      "en": "*(In this part of the collection, gods come to the Buddha with questions, and he answers them.)*\n\n> \"What is power in this world?  \n> What is the finest of all possessions?  \n> What in this world is rust on a sword?  \n> What is a plague on the world?\n\n> \"Who is stopped when he takes things away?  \n> Who takes things away and is loved?  \n> Who comes again and again,  \n> and the wise are glad to see him?\"",
+      "pali": "“Kiṁsu issariyaṁ loke, kiṁsu bhaṇḍānamuttamaṁ; Kiṁsu satthamalaṁ loke, kiṁsu lokasmimabbudaṁ. Kiṁsu harantaṁ vārenti, haranto pana ko piyo; Kiṁsu punappunāyantaṁ, abhinandanti paṇḍitā”ti.",
+      "sujato": "“What is authority in the world? What’s the best of valuables? What in the world is a rusty sword? Who is a pest in the world? Who gets arrested when they take things away? And who is loved when they take things away? And who is approved by the astute when they come again and again?”"
+    },
+    {
+      "from": "sn1.77:3.1",
+      "to": "sn1.77:4.4",
+      "en": "> \"Being in control is power in this world.  \n> A woman is the finest of all possessions.  \n> Anger in this world is rust on a sword.  \n> Robbers are a plague on the world.\n\n> \"A robber is stopped when he takes things away.  \n> A holy man takes things away and is loved.  \n> A holy man comes again and again,  \n> and the wise are glad to see him.\"",
+      "pali": "“Vaso issariyaṁ loke, itthī bhaṇḍānamuttamaṁ; Kodho satthamalaṁ loke, corā lokasmimabbudā. Coraṁ harantaṁ vārenti, haranto samaṇo piyo; Samaṇaṁ punappunāyantaṁ, abhinandanti paṇḍitā”ti.",
+      "sujato": "“Sway is authority in the world. A woman is the best of valuables. Anger in the world is a rusty sword. A bandit is a pest in the world. A bandit gets arrested when they take things away. And an ascetic is loved when they take things away. An ascetic is approved by the astute when they come again and again.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.77:1.1",
+        "problem": "\"The finest thing to have\" blurs bhaṇḍa, which means goods or property, and \"Who do people stop when he takes things away?\" is awkward English that doesn't match its answer.",
+        "pali": "kiṁsu bhaṇḍānamuttamaṁ; Kiṁsu harantaṁ vārenti",
+        "before": "*(In this part of the collection, gods come to the Buddha with questions, and he answers them.)*\n\n> \"What is power in this world?  \n> What is the finest thing to have?  \n> What in this world is rust on a sword?  \n> What is a plague on the world?\n\n> \"Who do people stop when he takes things away?  \n> Who takes things away and is loved?  \n> Who comes again and again,  \n> and the wise are glad to see him?\""
+      },
+      {
+        "from": "sn1.77:3.1",
+        "problem": "\"The finest thing to have\" softens the line, which counts a woman among goods or possessions (bhaṇḍa), and the answer must match the corrected question.",
+        "pali": "itthī bhaṇḍānamuttamaṁ",
+        "before": "> \"Being in control is power in this world.  \n> A woman is the finest thing to have.  \n> Anger in this world is rust on a sword.  \n> Robbers are a plague on the world.\n\n> \"A robber is stopped when he takes things away.  \n> A holy man takes things away and is loved.  \n> A holy man comes again and again,  \n> and the wise are glad to see him.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here names no speakers. The opening note relies on the setting of this collection (SN 1), where gods question the Buddha. Keep the note, or leave the speakers unnamed?",
+      "satthamala (1.3, 3.3) is literally 'sword-stain' or 'sword-rust'. I kept 'rust on a sword'. Sujato has 'a rusty sword', which takes the compound as the sword itself.",
+      "abbuda (1.4, 3.4) can mean a tumor or swelling, or something that ruins. I chose 'plague'. Sujato has 'pest'.",
+      "itthī bhaṇḍānamuttamaṁ (3.2) literally calls a woman the best of goods or valuables. I kept the comparison to property and did not soften it.",
+      "vārenti (2.1, 4.1) means they stop, block or hold back. I used 'stop'. Sujato's 'gets arrested' is narrower.",
+      "The verse does not say what the holy man (samaṇa) takes away. It is probably the offerings people give him, but I added no explanation.",
+      "satthamalaṁ (1.3, 3.3): the compound can be read as \"rust on a sword\" (the draft's reading) or as \"a rusty sword\" (Sujato's reading). Which should we follow?",
+      "abbuda (1.4, 3.4) literally means a swelling or tumour, and is used here as an image for something that ruins the world. Is \"plague\" the best plain equivalent, or should the image of a growth be kept?",
+      "vaso (3.1) can mean having control over others or, more broadly, mastery. Is \"being in control\" the right sense here?"
+    ]
+  }
+}

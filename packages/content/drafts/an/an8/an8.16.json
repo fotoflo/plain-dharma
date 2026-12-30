@@ -1,0 +1,84 @@
+{
+  "uid": "an8.16",
+  "status": "AI draft, not reviewed",
+  "title": "Who to Send with a Message",
+  "subtitle": "Eight qualities that make a monk fit to be a messenger, and one monk who has them all. Told in plain modern English.",
+  "pali_name": "Dūteyyasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "speech",
+    "community",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:59:24.477Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1167,
+    "output_tokens": 3235
+  },
+  "passages": [
+    {
+      "from": "an8.16:1.1",
+      "to": "an8.16:1.4",
+      "en": "The Buddha said to the monks:\n\n\"A monk with eight qualities is fit to be sent out as a messenger. Which eight?\n\n1. \"He listens.\n2. \"He gets others to listen.\n3. \"He learns.\n4. \"He remembers what he's learned.\n5. \"He understands.\n6. \"He helps others understand.\n7. \"He's good at telling what's to the point and what isn't.\n8. \"He doesn't start quarrels.\n\n\"A monk with these eight qualities is fit to be sent out as a messenger.",
+      "pali": "“Aṭṭhahi, bhikkhave, dhammehi samannāgato bhikkhu dūteyyaṁ gantumarahati. Katamehi aṭṭhahi? Idha, bhikkhave, bhikkhu sotā ca hoti, sāvetā ca, uggahetā ca, dhāretā ca, viññātā ca, viññāpetā ca, kusalo ca sahitāsahitassa, no ca kalahakārako— imehi kho, bhikkhave, aṭṭhahi dhammehi samannāgato bhikkhu dūteyyaṁ gantumarahati.",
+      "sujato": "“Mendicants, a mendicant with eight qualities is worthy of going on a mission. What eight? It’s a mendicant who learns and educates others. They memorize and remember. They understand and help others understand. They’re skilled at knowing what’s on topic and what isn’t. And they don’t cause quarrels. A mendicant with these eight qualities is worthy of going on a mission."
+    },
+    {
+      "from": "an8.16:1.5",
+      "to": "an8.16:1.8",
+      "en": "\"Sāriputta has eight qualities that make him fit to be sent out as a messenger. Which eight? He listens, and he gets others to listen. He learns, and he remembers what he's learned. He understands, and he helps others understand. He's good at telling what's to the point and what isn't. And he doesn't start quarrels.\n\n\"With these eight qualities, Sāriputta is fit to be sent out as a messenger.\n\n*(Sāriputta was one of the Buddha's two leading students.)*",
+      "pali": "Aṭṭhahi, bhikkhave, dhammehi samannāgato sāriputto dūteyyaṁ gantumarahati. Katamehi aṭṭhahi? Idha, bhikkhave, sāriputto sotā ca hoti, sāvetā ca, uggahetā ca, dhāretā ca, viññātā ca, viññāpetā ca, kusalo ca sahitāsahitassa, no ca kalahakārako. Imehi kho, bhikkhave, aṭṭhahi dhammehi samannāgato sāriputto dūteyyaṁ gantumarahatīti.",
+      "sujato": "Having eight qualities Sāriputta is worthy of going on a mission. What eight? He learns and educates others. He memorizes and remembers. He understands and helps others understand. He’s skilled at knowing what’s on topic and what isn’t. And he doesn’t cause quarrels. Having these eight qualities Sāriputta is worthy of going on a mission."
+    },
+    {
+      "from": "an8.16:2.1",
+      "to": "an8.16:2.4",
+      "en": "> \"He isn't shaken when he comes  \n> before a crowd that speaks fiercely.  \n> He leaves no words out,  \n> and he doesn't hide the message.",
+      "pali": "Yo ve na byathati patvā, parisaṁ uggavādiniṁ; Na ca hāpeti vacanaṁ, na ca chādeti sāsanaṁ.",
+      "sujato": "They don’t tremble when arriving at an assembly of fierce debaters. They don’t miss out any words, or conceal the instructions."
+    },
+    {
+      "from": "an8.16:3.1",
+      "to": "an8.16:3.4",
+      "en": "> \"He speaks so there's no room for doubt,  \n> and questions do not make him angry.  \n> A monk like this is truly fit  \n> to be sent out as a messenger.\"",
+      "pali": "Asandiddhañca bhaṇati, Pucchito na ca kuppati; Sa ve tādisako bhikkhu, Dūteyyaṁ gantumarahatī”ti.",
+      "sujato": "Their words aren’t poisoned, and they don’t tremble when questioned. Such a mendicant is worthy of going on a mission.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an8.16:3.5",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an8.16:2.1",
+        "problem": "\"Fierce debaters\" is Sujato's phrase and narrows the Pāli, which only says the crowd speaks fiercely; \"tremble\" and \"doesn't leave out any words\" also track his lines closely, and \"what he was sent to say\" is a loose paraphrase of \"the message\".",
+        "pali": "parisaṁ uggavādiniṁ; na ca hāpeti vacanaṁ, na ca chādeti sāsanaṁ",
+        "before": "> \"He doesn't tremble when he comes  \n> before a crowd of fierce debaters.  \n> He doesn't leave out any words,  \n> or hide what he was sent to say."
+      }
+    ],
+    "open_questions": [
+      "3.1 asandiddhaṁ: translated as speaking clearly, leaving no doubt (the usual sense of asandiddha, 'not doubtful'). Sujato has 'aren't poisoned', which takes sandiddha as 'smeared'.",
+      "3.2 na kuppati: translated as not getting angry, the ordinary sense of kuppati. Sujato has 'don't tremble', and 'isn't shaken' is also possible.",
+      "1.3 sahitāsahitassa: translated as what's to the point and what isn't, close to Sujato's 'on topic'. It could also mean what is consistent and inconsistent.",
+      "2.4 sāsanaṁ: translated as the message he was sent to deliver, which fits the messenger theme. It can also mean instructions, or the Buddha's teaching.",
+      "1.1 The Pāli given here names no speaker. 'The Buddha said to the monks' is supplied from the address 'bhikkhave', as in the published talks.",
+      "1.3 and 1.7, sahitāsahitassa: the draft takes this as what is and isn't to the point. It could also mean what is consistent and inconsistent. Which should we use?",
+      "2.4, sāsanaṁ: this is read as the message the monk carries, which fits the errand. It could also mean the Buddha's teaching or instructions. Is \"message\" right?",
+      "3.1, asandiddhaṁ: the draft reads this as free of doubt, so clear and unambiguous, while Sujato has \"aren't poisoned\". The draft's reading looks better supported, but please confirm it, including any variant readings."
+    ]
+  }
+}

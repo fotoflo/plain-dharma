@@ -1,0 +1,52 @@
+{
+  "uid": "ja45",
+  "status": "AI draft, not reviewed",
+  "title": "Rohiṇī and Her Mother",
+  "subtitle": "A four-line verse from the stories of past lives, about help from a fool. Told in plain modern English.",
+  "pali_name": "5. Rohiṇijātaka",
+  "category": "Everyday life",
+  "tags": [
+    "wisdom",
+    "friendship",
+    "grief"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:30:27.691Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0503,
+    "output_tokens": 963
+  },
+  "passages": [
+    {
+      "from": "ja45:1.1",
+      "to": "ja45:1.4",
+      "en": "> \"An enemy with good sense is better  \n> than a fool who cares about you.  \n> Look at that wretched Rohiṇī:  \n> she killed her mother, and now she grieves.\"",
+      "pali": "“Seyyo amitto medhāvī, Yañce bālānukampako; Passa rohiṇikaṁ jammiṁ, Mātaraṁ hantvāna socatī”ti.",
+      "sujato": "Better is an intelligent foe than a foolish sympathizer. See that wretched Rohinī, grieving after killing her mother."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja45:2.1",
+      "pali": "Rohiṇijātakaṁ pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The verse doesn't say who speaks it or how Rohiṇī killed her mother. The traditional commentary tells the story: she was a servant girl who swung a pestle at the flies on her mother and killed her. That isn't in the source segments, so it was left out. Should the page carry a short italic note giving the story?",
+      "'Jammiṁ' is a term of contempt, something like 'wretched', 'low' or 'miserable'. 'Wretched' was chosen, which could also be heard as pity. Is a plainly harsher word wanted?",
+      "'Bālānukampako' is read as 'a fool who is caring' (a foolish sympathizer), which fits the contrast with the intelligent enemy and the example of Rohiṇī. The compound could also be read as 'one who cares for fools', but that doesn't suit the verse.",
+      "The verse has the form \"rohiṇikaṁ\" (Rohiṇikā, perhaps a diminutive), while the draft uses Rohiṇī, the form Sujato also uses. Should the name follow the verse or the more familiar form?"
+    ]
+  }
+}

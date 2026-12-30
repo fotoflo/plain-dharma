@@ -1,0 +1,90 @@
+{
+  "uid": "thig5.10",
+  "status": "AI draft, not reviewed",
+  "title": "Paṭācārā and the Lamp",
+  "subtitle": "A nun washes her feet, puts out her lamp, and her mind is free. Told in plain modern English.",
+  "pali_name": "Paṭācārātherīgāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "women",
+    "meditation",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T03:32:57.860Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0986,
+    "output_tokens": 2487
+  },
+  "passages": [
+    {
+      "from": "thig5.10:1.1",
+      "to": "thig5.10:1.4",
+      "en": "> \"Young men plow their fields  \n> and plant seeds in the ground.  \n> They feed their wives and children,  \n> and they earn their wealth.",
+      "pali": "“Naṅgalehi kasaṁ khettaṁ, bījāni pavapaṁ chamā; Puttadārāni posentā, dhanaṁ vindanti māṇavā.",
+      "sujato": "Plowing the fields, sowing seeds in the ground, providing for partners and children, young men acquire wealth."
+    },
+    {
+      "from": "thig5.10:2.1",
+      "to": "thig5.10:2.4",
+      "en": "> \"I live a good life,  \n> and I do what the Teacher taught.  \n> I'm not lazy, and I'm not restless.  \n> So why don't I reach nirvana?",
+      "pali": "Kimahaṁ sīlasampannā, satthusāsanakārikā; Nibbānaṁ nādhigacchāmi, akusītā anuddhatā.",
+      "sujato": "I am accomplished in ethics, and I do the Teacher’s bidding, being neither lazy nor restless— why then do I not achieve quenching?"
+    },
+    {
+      "from": "thig5.10:3.1",
+      "to": "thig5.10:3.4",
+      "en": "> \"I washed my feet,  \n> and I paid attention to the water.  \n> I watched it run  \n> from the high ground to the low.",
+      "pali": "Pāde pakkhālayitvāna, udakesu karomahaṁ; Pādodakañca disvāna, thalato ninnamāgataṁ.",
+      "sujato": "Having washed my feet, I took note of the water, seeing the foot-washing water flowing from high ground to low."
+    },
+    {
+      "from": "thig5.10:4.1",
+      "to": "thig5.10:4.6",
+      "en": "> \"Then I steadied my mind,  \n> the way you'd steady a good thoroughbred horse.  \n> I picked up a lamp  \n> and went into my hut.  \n> I looked over the bed  \n> and sat down on it.",
+      "pali": "Tato cittaṁ samādhesiṁ, assaṁ bhadraṁvajāniyaṁ; Tato dīpaṁ gahetvāna, vihāraṁ pāvisiṁ ahaṁ; Seyyaṁ olokayitvāna, mañcakamhi upāvisiṁ.",
+      "sujato": "My mind became serene, like a fine thoroughbred steed. Then, taking a lamp, I entered my dwelling, inspected the bed, and sat on my cot."
+    },
+    {
+      "from": "thig5.10:5.1",
+      "to": "thig5.10:5.4",
+      "en": "> \"Then I took a pin  \n> and pulled the wick down.  \n> Like the lamp going out,  \n> my mind was set free.\"\n\n*(The Pāli word for the lamp \"going out\" is nibbāna, the same word as \"nirvana.\")*",
+      "pali": "Tato sūciṁ gahetvāna, vaṭṭiṁ okassayāmahaṁ; Padīpasseva nibbānaṁ, vimokkho ahu cetaso”ti.",
+      "sujato": "Then, grabbing the pin, I drew out the wick. The liberation of my heart was like the quenching of the lamp."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig5.10:6.1",
+      "pali": "… Paṭācārā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig5.10:4.1",
+        "problem": "\"I steadied my mind, like a fine thoroughbred horse\" can be read as comparing the speaker to the horse, but in the Pāli the horse is in the accusative, parallel to the mind being steadied; the phrase also sits very close to Sujato's \"like a fine thoroughbred steed\".",
+        "pali": "Tato cittaṁ samādhesiṁ, assaṁ bhadraṁvajāniyaṁ",
+        "before": "> \"Then I steadied my mind,  \n> like a fine thoroughbred horse.  \n> I picked up a lamp  \n> and went into my hut.  \n> I looked over the bed  \n> and sat down on it."
+      }
+    ],
+    "open_questions": [
+      "3.2 udakesu karomahaṁ: the grammar is difficult. It could mean \"I do (this) in the water\", or \"I make (a sign, an object of attention) of the water\". I followed the second reading, as Sujato does, because the next lines describe watching the water.",
+      "4.1-4.2 samādhesiṁ: I read this as an active verb, \"I steadied my mind\", where Sujato has \"My mind became serene\". The horse is in the accusative, matching the mind, so the mind is what is compared to the horse. The Pāli leaves unsaid that a trainer steadies the horse.",
+      "5.2 okassayāmi: literally \"I drag down\" or \"draw down\" the wick. I took this as pulling it down into the oil so the flame goes out. Sujato has \"drew out\".",
+      "4.5-4.6 seyya and mañcaka: I treated the bed and the cot as the same piece of furniture. The Pāli uses two words, and seyya could mean the sleeping place more generally.",
+      "3.2 \"udakesu karomahaṁ\" is elliptical (literally \"in the waters I do/make\"). The draft follows the usual reading, that she took the water as something to attend to. Is \"I paid attention to the water\" the best choice?",
+      "5.2 \"okassayāmi\" can mean drawing the wick down (into the oil, which puts the lamp out) or drawing it out. The draft has \"pulled the wick down\"; Sujato has \"drew out\". Please confirm."
+    ]
+  }
+}

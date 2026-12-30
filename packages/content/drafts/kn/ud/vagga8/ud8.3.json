@@ -1,0 +1,82 @@
+{
+  "uid": "ud8.3",
+  "status": "AI draft, not reviewed",
+  "title": "There Is a Way Out",
+  "subtitle": "A few lines from the Buddha about nirvana, and why escape is possible at all. Told in plain modern English.",
+  "pali_name": "Tatiyanibbānapaṭisaṁyuttasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "suffering",
+    "rebirth",
+    "cause and effect"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T01:39:15.564Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0923,
+    "output_tokens": 2314
+  },
+  "passages": [
+    {
+      "from": "ud8.3:1.1",
+      "to": "ud8.3:1.4",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery that Anāthapiṇḍika had given.\n\nHe was giving the monks a talk about nirvana. He taught them, urged them on, stirred their energy, and filled them with joy. The monks treated it as something that mattered. They paid attention, gave it their whole mind, and listened closely.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena bhagavā bhikkhū nibbānapaṭisaṁyuttāya dhammiyā kathāya sandasseti samādapeti samuttejeti sampahaṁseti. Tedha bhikkhū aṭṭhiṁ katvā, manasi katvā, sabbaṁ cetaso samannāharitvā, ohitasotā dhammaṁ suṇanti.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Now at that time the Buddha was educating, encouraging, firing up, and inspiring the mendicants with a Dhamma talk about extinguishment. And those mendicants were paying attention, applying the mind, concentrating wholeheartedly, and actively listening."
+    },
+    {
+      "from": "ud8.3:2.1",
+      "to": "ud8.3:2.1",
+      "en": "The Buddha understood what this meant, and he was moved to say:",
+      "pali": "Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi:",
+      "sujato": "Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment:"
+    },
+    {
+      "from": "ud8.3:3.1",
+      "to": "ud8.3:3.3",
+      "en": "\"Monks, there is something not born, not brought into being, not made, not put together from conditions.\n\n\"If there weren't, monks, then here you'd find no way out from what is born, brought into being, made, and put together from conditions.\n\n\"But there is something not born, not brought into being, not made, not put together from conditions. And so you can find a way out from what is born, brought into being, made, and put together from conditions.\"",
+      "pali": "“Atthi, bhikkhave, ajātaṁ abhūtaṁ akataṁ asaṅkhataṁ. No cetaṁ, bhikkhave, abhavissa ajātaṁ abhūtaṁ akataṁ asaṅkhataṁ, nayidha jātassa bhūtassa katassa saṅkhatassa nissaraṇaṁ paññāyetha. Yasmā ca kho, bhikkhave, atthi ajātaṁ abhūtaṁ akataṁ asaṅkhataṁ, tasmā jātassa bhūtassa katassa saṅkhatassa nissaraṇaṁ paññāyatī”ti.",
+      "sujato": "“There is, mendicants, freedom from rebirth, freedom from what has been produced, made, and conditioned. If there were no freedom from rebirth, freedom from what has been produced, made, and conditioned, then you would find no escape here from rebirth, from what has been produced, made, and conditioned. But since there is freedom from rebirth, freedom from what has been produced, made, and conditioned, an escape is found from rebirth, from what has been produced, made, and conditioned.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud8.3:3.4",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ud8.3:1.1",
+        "problem": "\"Fired them up\" repeats Sujato's \"firing up\", and the four ways the monks listened were cut to three, losing \"paying attention\".",
+        "pali": "samuttejeti; aṭṭhiṁ katvā, manasi katvā, sabbaṁ cetaso samannāharitvā, ohitasotā",
+        "before": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery that Anāthapiṇḍika had given.\n\nHe was giving the monks a talk about nirvana. He taught them, encouraged them, fired them up, and filled them with joy. The monks took it to heart. They gave it their whole mind and listened closely."
+      },
+      {
+        "from": "ud8.3:3.1",
+        "problem": "The Pāli uses the same verb for the way out not being found and being found, but the draft changed the second to a flat \"there is a way out\"; the placing of \"here\" was also awkward to read.",
+        "pali": "nayidha ... nissaraṇaṁ paññāyetha; tasmā ... nissaraṇaṁ paññāyati",
+        "before": "\"Monks, there is something not born, not brought into being, not made, not put together from conditions.\n\n\"If there weren't, monks, you'd find no way out, here, from what is born, brought into being, made, and put together from conditions.\n\n\"But there is something not born, not brought into being, not made, not put together from conditions. And so there is a way out from what is born, brought into being, made, and put together from conditions.\""
+      }
+    ],
+    "open_questions": [
+      "3.1: The Pāli negatives ajātaṁ abhūtaṁ akataṁ asaṅkhataṁ can be read as describing something ('there is an unborn...') or as an absence ('there is freedom from rebirth...'), which is how Sujato takes them. This draft follows the grammar with 'something not born'. English needs a noun there, and 'something' could suggest a thing or place more strongly than the Pāli does. Scholars disagree on this point.",
+      "3.1: jāta is translated 'born'. Sujato takes it specifically as rebirth. The plain word keeps both senses open.",
+      "3.2: idha ('here') is kept as 'here'. It could mean in this world, in this life, or in this case.",
+      "1.2: The Pāli says only 'Anāthapiṇḍika's monastery'. 'Had given' rests on the well-known account of his gift, not on this text.",
+      "ud8.3:3.1: The Pāli has only the negative words ajātaṁ abhūtaṁ akataṁ asaṅkhataṁ, with no noun. The draft's \"something not born\" can suggest that nirvana is a thing or place, while Sujato reads the words as freedom from rebirth and from what is produced, made, and conditioned. Should \"something\" stay?",
+      "ud8.3:3.2: Does idha (\"here\") mean in this world, in this life, or simply \"in this case\"? The correction keeps a plain \"here\"."
+    ]
+  }
+}

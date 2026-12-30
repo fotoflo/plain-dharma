@@ -1,0 +1,83 @@
+{
+  "uid": "sn56.26",
+  "status": "AI draft, not reviewed",
+  "title": "Helping Friends and Family See the Four Noble Truths",
+  "subtitle": "The Buddha tells his monks what to do for the people they care about. Told in plain modern English.",
+  "pali_name": "Mittasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "friendship",
+    "family",
+    "compassion"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:38:39.305Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0952,
+    "output_tokens": 2576
+  },
+  "passages": [
+    {
+      "from": "sn56.26:1.1",
+      "to": "sn56.26:1.1",
+      "en": "The Buddha said to the monks:\n\n\"Monks, think of the people you care about, the ones who would think you're worth listening to: friends, companions, relatives, or family. Encourage them to understand the four noble truths as they really are. Help them settle into that understanding, and help them stand firm in it.",
+      "pali": "“Ye hi keci, bhikkhave, anukampeyyātha, ye ca sotabbaṁ maññeyyuṁ—mittā vā amaccā vā ñātī vā sālohitā vā—te vo, bhikkhave, catunnaṁ ariyasaccānaṁ yathābhūtaṁ abhisamayāya samādapetabbā nivesetabbā patiṭṭhāpetabbā.",
+      "sujato": "“Mendicants, those who you have sympathy for, and those worth listening to—friends and colleagues, relatives and family—should be encouraged, supported, and established by you in the true comprehension of the four noble truths."
+    },
+    {
+      "from": "sn56.26:2.1",
+      "to": "sn56.26:2.2",
+      "en": "\"Which four?\n\n1. The noble truth of suffering\n2. The noble truth of where suffering comes from\n3. The noble truth of how suffering ends\n4. The noble truth of the way that leads to the end of suffering",
+      "pali": "Katamesaṁ catunnaṁ? Dukkhassa ariyasaccassa, dukkhasamudayassa ariyasaccassa, dukkhanirodhassa ariyasaccassa, dukkhanirodhagāminiyā paṭipadāya ariyasaccassa.",
+      "sujato": "What four? The noble truths of suffering, the origin of suffering, the cessation of suffering, and the practice that leads to the cessation of suffering."
+    },
+    {
+      "from": "sn56.26:2.3",
+      "to": "sn56.26:2.3",
+      "en": "\"So if you care about people, and they would think you're worth listening to, encourage them to understand these four noble truths as they really are. Help them settle into that understanding, and help them stand firm in it.",
+      "pali": "Ye hi keci, bhikkhave, anukampeyyātha, ye ca sotabbaṁ maññeyyuṁ—mittā vā amaccā vā ñātī vā sālohitā vā—te vo, bhikkhave, imesaṁ catunnaṁ ariyasaccānaṁ yathābhūtaṁ abhisamayāya samādapetabbā nivesetabbā patiṭṭhāpetabbā.",
+      "sujato": "Those who you have sympathy for, and those worth listening to—friends and colleagues, relatives and family—should be encouraged, supported, and established by you in the true comprehension of these four noble truths."
+    },
+    {
+      "from": "sn56.26:3.1",
+      "to": "sn56.26:3.1",
+      "en": "\"So, monks, make the effort to understand: 'This is suffering.' Make the effort to understand: 'This is where suffering comes from.' Make the effort to understand: 'This is how suffering ends.' And make the effort to understand: 'This is the way that leads to the end of suffering.'\"",
+      "pali": "Tasmātiha, bhikkhave, ‘idaṁ dukkhan’ti yogo karaṇīyo …pe… ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti yogo karaṇīyo”ti.",
+      "sujato": "That’s why you should practice meditation …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.26:3.2",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn56.26:2.3",
+        "problem": "The sentence is tangled and hard to follow on first reading (\"to encourage them to understand, settle them in, and help them stand firm in\"), and it drops \"as they really are\".",
+        "pali": "imesaṁ catunnaṁ ariyasaccānaṁ yathābhūtaṁ abhisamayāya samādapetabbā nivesetabbā patiṭṭhāpetabbā",
+        "before": "\"If you care about people, and they would think you're worth listening to, these are the four noble truths to encourage them to understand, settle them in, and help them stand firm in."
+      }
+    ],
+    "open_questions": [
+      "1.1 and 2.3, 'ye ca sotabbaṁ maññeyyuṁ': Sujato has 'those worth listening to'. The verb is third person plural with 'ye' as its subject, so the Pāli reads 'those who would think [you] should be listened to'. I followed that. The object 'you' is supplied from context.",
+      "1.1 and 2.3: the Pāli joins 'those you care about' and 'those who would listen' with 'ca' (and). I read them as one group, people who are both. They could also be read as two groups, as Sujato's English suggests.",
+      "3.1, 'yogo karaṇīyo': Sujato has 'practice meditation'. The Pāli says only that effort or practice should be applied, so I used 'make the effort to understand'. 'To understand' is supplied to connect the effort to each truth.",
+      "3.1: the Pāli abbreviates the second and third truths (…pe…). I filled them in from the standard formula.",
+      "The opening line 'The Buddha said to the monks' is not in the segments. It is supplied to show who is speaking, as in the published talks.",
+      "In 1.1 and 2.3, \"ye ca sotabbaṁ maññeyyuṁ\" is read here as people who would think you are worth listening to (the verb is third person plural), while Sujato has \"those worth listening to\". Is the draft's reading the one to keep, and does \"ye ca\" describe the same people you care about, as the draft takes it, or a second group?"
+    ]
+  }
+}

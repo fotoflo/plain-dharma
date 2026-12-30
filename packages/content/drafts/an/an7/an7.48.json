@@ -1,0 +1,77 @@
+{
+  "uid": "an7.48",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Things to Keep Seeing",
+  "subtitle": "Seven ways of looking at life that lead to the deathless. Told in plain modern English.",
+  "pali_name": "Paṭhamasaññāsutta",
+  "category": "Meditation",
+  "tags": [
+    "impermanence",
+    "death",
+    "not-self",
+    "suffering",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:53:39.642Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.075,
+    "output_tokens": 1874
+  },
+  "passages": [
+    {
+      "from": "an7.48:1.1",
+      "to": "an7.48:1.1",
+      "en": "The Buddha said to the monks:\n\n\"Monks, there are seven perceptions that bring great results and do great good when you develop them and practice them often. They lead into the deathless, and the deathless is where they end.\n\n*(\"The deathless\" is another name for nirvana.)*",
+      "pali": "“Sattimā, bhikkhave, saññā bhāvitā bahulīkatā mahapphalā honti mahānisaṁsā amatogadhā amatapariyosānā.",
+      "sujato": "“Mendicants, these seven perceptions, when developed and cultivated, are very fruitful and beneficial. They have freedom from death as their objective and culmination."
+    },
+    {
+      "from": "an7.48:2.1",
+      "to": "an7.48:2.2",
+      "en": "\"Which seven?\n\n1. Seeing that the body is ugly\n2. Keeping death in mind\n3. Seeing that food is repulsive\n4. Seeing nothing in the whole world to delight in\n5. Seeing that things don't last\n6. Seeing that what doesn't last is suffering\n7. Seeing that what is suffering is not self",
+      "pali": "Katamā satta? Asubhasaññā, maraṇasaññā, āhāre paṭikūlasaññā, sabbaloke anabhiratasaññā, aniccasaññā, anicce dukkhasaññā, dukkhe anattasaññā.",
+      "sujato": "What seven? The perceptions of ugliness, death, repulsiveness of food, dissatisfaction with the whole world, impermanence, suffering in impermanence, and not-self in suffering."
+    },
+    {
+      "from": "an7.48:2.3",
+      "to": "an7.48:2.3",
+      "en": "\"These are the seven perceptions that bring great results and do great good when you develop them and practice them often. They lead into the deathless, and the deathless is where they end.\"",
+      "pali": "Imā kho, bhikkhave, satta saññā bhāvitā bahulīkatā mahapphalā honti mahānisaṁsā amatogadhā amatapariyosānā”ti.",
+      "sujato": "These seven perceptions, when developed and cultivated, are very fruitful and beneficial. They have freedom from death as their objective and culmination.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.48:2.4",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an7.48:2.1",
+        "problem": "\"Seeing death\" reads as watching someone die, but the Pāli means the perception of death, a thought you develop and keep returning to.",
+        "pali": "maraṇasaññā",
+        "before": "\"Which seven?\n\n1. Seeing that the body is ugly\n2. Seeing death\n3. Seeing that food is repulsive\n4. Seeing nothing in the whole world to delight in\n5. Seeing that things don't last\n6. Seeing that what doesn't last is suffering\n7. Seeing that what is suffering is not self"
+      }
+    ],
+    "open_questions": [
+      "The Pāli has no opening narration here. \"The Buddha said to the monks\" was added to match the published talks, since the speaker is implied by the address \"bhikkhave\".",
+      "asubhasaññā is literally just \"perception of ugliness\". \"The body\" was supplied because the practice is normally about the body (compare AN 10.60).",
+      "amatogadhā can mean \"plunging into the deathless\", \"grounded in the deathless\" or \"having the deathless as its goal\" (Sujato: \"objective\"). \"Lead into the deathless\" was chosen.",
+      "sabbaloke anabhiratasaññā is literally \"perception of non-delight in the whole world\". Sujato has \"dissatisfaction\"; this version keeps closer to the absence of delight.",
+      "asubhasaññā: the Pāli here says only \"perception of ugliness\" and does not name the body. The draft supplies \"the body\", which fits the explanation in AN 10.60 (the parts of the body). Is that acceptable in the list without a note?",
+      "amatogadha: the draft has \"lead into the deathless\". The compound can also be read as \"grounded in\" or \"plunging into\" the deathless, and Sujato takes it as having freedom from death as the objective. Is \"lead into\" the best choice?"
+    ]
+  }
+}

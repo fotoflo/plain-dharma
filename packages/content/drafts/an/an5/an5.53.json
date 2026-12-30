@@ -1,0 +1,113 @@
+{
+  "uid": "an5.53",
+  "status": "AI draft, not reviewed",
+  "title": "Five Things That Help You Practice",
+  "subtitle": "The Buddha lists five things that help a monk make an effort, from trust to good digestion. Told in plain modern English.",
+  "pali_name": "Padhāniyaṅgasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "effort",
+    "faith",
+    "honesty",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:28:29.696Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1098,
+    "output_tokens": 3024
+  },
+  "passages": [
+    {
+      "from": "an5.53:1.1",
+      "to": "an5.53:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are five things that help with practice. Which five?",
+      "pali": "“Pañcimāni, bhikkhave, padhāniyaṅgāni. Katamāni pañca?",
+      "sujato": "“Mendicants, there are these five factors that support meditation. What five?"
+    },
+    {
+      "from": "an5.53:1.3",
+      "to": "an5.53:1.4",
+      "en": "1. \"A monk has **trust**. He trusts that the Buddha really woke up: 'The Buddha is worthy and fully awakened by himself. His knowledge and his conduct are complete. He has gone the good way, and he knows the world. No one is better at training people who are ready to be trained. He teaches gods and humans. He is awakened. He is blessed.'",
+      "pali": "Idha, bhikkhave, bhikkhu saddho hoti, saddahati tathāgatassa bodhiṁ: ‘itipi so bhagavā arahaṁ sammāsambuddho vijjācaraṇasampanno sugato lokavidū anuttaro purisadammasārathi satthā devamanussānaṁ buddho bhagavā’ti.",
+      "sujato": "It’s when a mendicant has faith in the Realized One’s awakening: ‘That Blessed One is perfected, a fully awakened Buddha, accomplished in knowledge and conduct, holy, knower of the world, supreme guide for those fit for training, teacher of gods and humans, awakened, blessed.’"
+    },
+    {
+      "from": "an5.53:1.5",
+      "to": "an5.53:1.6",
+      "en": "2. \"He has **good health**. He's rarely sick or in pain. His digestion works evenly, not too cold and not too hot, but in between and right for practice.",
+      "pali": "Appābādho hoti appātaṅko; samavepākiniyā gahaṇiyā samannāgato nātisītāya nāccuṇhāya majjhimāya padhānakkhamāya;",
+      "sujato": "They are rarely ill or unwell. Their stomach digests well, being neither too hot nor too cold, but just right, and fit for meditation."
+    },
+    {
+      "from": "an5.53:1.7",
+      "to": "an5.53:1.8",
+      "en": "3. \"He is **honest**. He doesn't cheat or deceive. He shows himself as he really is to his teacher, the Buddha, or to wise fellow monks.",
+      "pali": "asaṭho hoti amāyāvī; yathābhūtaṁ attānaṁ āvikattā satthari vā viññūsu vā sabrahmacārīsu;",
+      "sujato": "They’re not devious or deceitful. They reveal themselves honestly to the Teacher or sensible spiritual companions."
+    },
+    {
+      "from": "an5.53:1.9",
+      "to": "an5.53:1.9",
+      "en": "4. \"He has **energy**. He keeps making an effort to give up what's bad and take up what's good. He's strong, he pushes on firmly, and he doesn't put down the task of doing good.",
+      "pali": "āraddhavīriyo viharati akusalānaṁ dhammānaṁ pahānāya kusalānaṁ dhammānaṁ upasampadāya, thāmavā daḷhaparakkamo anikkhittadhuro kusalesu dhammesu;",
+      "sujato": "They live with energy roused up for giving up unskillful qualities and embracing skillful qualities. They’re strong, staunchly vigorous, not slacking off when it comes to developing skillful qualities."
+    },
+    {
+      "from": "an5.53:1.10",
+      "to": "an5.53:1.10",
+      "en": "5. \"He is **wise**. He has the wisdom that sees things arise and pass away. It is noble, it cuts right through, and it leads to the complete end of suffering.",
+      "pali": "paññavā hoti, udayatthagāminiyā paññāya samannāgato ariyāya nibbedhikāya sammā dukkhakkhayagāminiyā.",
+      "sujato": "They’re wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of suffering."
+    },
+    {
+      "from": "an5.53:1.11",
+      "to": "an5.53:1.11",
+      "en": "\"Those are the five things that help with practice.\"",
+      "pali": "Imāni kho, bhikkhave, pañca padhāniyaṅgānī”ti.",
+      "sujato": "These are the five factors that support meditation.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.53:1.12",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.53:1.3",
+        "problem": "The draft uses \"the Blessed One\", which the house style rules out in favour of \"the Buddha\", and it makes that title a claim about him when it is the subject of the sentence.",
+        "pali": "itipi so bhagavā arahaṁ sammāsambuddho",
+        "before": "1. \"A monk has **trust**. He trusts that the Buddha really woke up: 'He is the Blessed One, worthy and fully awakened by himself. His knowledge and his conduct are complete. He has gone the good way, and he knows the world. No one is better at training people who are ready to be trained. He teaches gods and humans. He is awakened. He is blessed.'"
+      },
+      {
+        "from": "an5.53:1.7",
+        "problem": "\"His teacher\" reads as any teacher the monk happens to have, but satthā is the Teacher, meaning the Buddha himself; \"companions in the holy life\" is also stiff for fellow monks.",
+        "pali": "satthari vā viññūsu vā sabrahmacārīsu",
+        "before": "3. \"He is **honest**. He doesn't cheat or deceive. He shows himself as he really is to his teacher, or to wise companions in the holy life."
+      }
+    ],
+    "open_questions": [
+      "Padhāna means 'effort' or 'striving'. Sujato has 'meditation'. I used 'practice', as in 'Eight Excuses to Lie Down', because the fourth item is about effort in giving up bad qualities and taking up good ones, which is wider than meditation.",
+      "'The Buddha said to the monks' is not in the segments given. The Pāli opens directly with his words to the monks (bhikkhave), so I added the short opening used in the published talks.",
+      "The bold key terms for items 2 to 4 (good health, honest, energy) are short labels drawn from the Pāli descriptions. 'Trust' and 'wise' translate saddho and paññavā directly.",
+      "Bhagavā appears at both the start and end of the praise formula. The house rule is 'the Buddha', but I kept 'the Blessed One' and 'blessed' here because the formula is a list of titles and 'awakened' (buddho) is a separate one.",
+      "Sugato is literally 'well gone'. I used 'has gone the good way'; Sujato has 'holy'. The exact sense is debated.",
+      "Anuttaro purisadammasārathi can be read as one title, 'unsurpassed trainer of people fit for training', or as two, with anuttaro ('unsurpassed') standing alone. I followed the one-title reading, as Sujato does.",
+      "Satthari could mean the Buddha as the Teacher, or a monk's own teacher. I wrote 'his teacher', which allows both. Sujato has 'the Teacher'.",
+      "padhāniyaṅgāni (1.1): padhāna is striving or effort. The draft says \"practice\", which is plain and covers meditation, but a reader of Pāli may prefer wording that keeps the idea of effort.",
+      "anikkhittadhuro kusalesu dhammesu (1.9): \"the task of doing good\" could be heard as good deeds towards others, while kusalā dhammā are good qualities to be developed. Is the plain wording close enough?"
+    ]
+  }
+}

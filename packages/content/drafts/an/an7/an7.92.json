@@ -1,0 +1,76 @@
+{
+  "uid": "an7.92",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Things an Awakened Person Is Far From",
+  "subtitle": "The Buddha explains the word \"arahant\" by naming seven things such a person has left far behind. Told in plain modern English.",
+  "pali_name": "Arahāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "not-self",
+    "doubt",
+    "pride",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:57:34.474Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0716,
+    "output_tokens": 1796
+  },
+  "passages": [
+    {
+      "from": "an7.92:1.1",
+      "to": "an7.92:1.2",
+      "en": "\"Monks, being far away from seven things is what makes someone fully awakened. Which seven?\n\n*(The Pāli word for a fully awakened person is \"arahant,\" or \"arahā.\" The Buddha is playing on its sound: \"ārakā\" means \"far away.\")*",
+      "pali": "“Ārakattā arahā hoti. Katamesaṁ sattannaṁ?",
+      "sujato": "“Mendicants, it’s by being impeccably remote from seven things that you become a perfected one. What seven?"
+    },
+    {
+      "from": "an7.92:1.3",
+      "to": "an7.92:1.3",
+      "en": "1. \"They're far from the belief in a self.\n2. \"They're far from doubt.\n3. \"They're far from clinging to rules and rituals.\n4. \"They're far from wanting.\n5. \"They're far from hatred.\n6. \"They're far from confusion.\n7. \"They're far from pride.",
+      "pali": "Sakkāyadiṭṭhi ārakā hoti, vicikicchā ārakā hoti, sīlabbataparāmāso ārako hoti, rāgo ārako hoti, doso ārako hoti, moho ārako hoti, māno ārako hoti.",
+      "sujato": "Substantialist view, doubt, misapprehension of precepts and observances, greed, hate, delusion, and conceit."
+    },
+    {
+      "from": "an7.92:1.4",
+      "to": "an7.92:1.4",
+      "en": "\"Being far away from these seven things, monks, is what makes someone fully awakened.\"",
+      "pali": "Imesaṁ kho, bhikkhave, sattannaṁ dhammānaṁ ārakattā arahā hotī”ti.",
+      "sujato": "It’s because of being impeccably remote from these seven things that you become a perfected one.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.92:1.5",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an7.92:1.3",
+        "problem": "\"Lasting\" is added and narrows the first item to belief in an eternal self, while sakkāyadiṭṭhi covers any view that takes body or mind to be a self, including one that ends at death.",
+        "pali": "Sakkāyadiṭṭhi ārakā hoti",
+        "before": "1. \"They're far from the belief in a lasting self.\n2. \"They're far from doubt.\n3. \"They're far from clinging to rules and rituals.\n4. \"They're far from wanting.\n5. \"They're far from hatred.\n6. \"They're far from confusion.\n7. \"They're far from pride."
+      }
+    ],
+    "open_questions": [
+      "The talk rests on a pun between arahā and ārakā/ārakattā (being far away). English can't carry it, so it is explained in a note. Is the note acceptable, or should the word 'arahant' appear in the talk itself?",
+      "Sakkāyadiṭṭhi is rendered 'the belief in a lasting self'. The Pāli is literally 'view of the existing body or collection', meaning taking any of the five khandhas as a self; 'lasting' is an interpretive word.",
+      "Sīlabbataparāmāsa is rendered 'clinging to rules and rituals'. Vata means vows or religious observances, and parāmāsa can mean grasping or misapprehending (Sujato has 'misapprehension').",
+      "The Pāli segments name no speaker or setting. The address 'monks' (bhikkhave) appears only in the last line, and has been used in the opening line too so the reader knows who is being spoken to.",
+      "Sakkāyadiṭṭhi is given as \"the belief in a self\". Should it be spelled out more exactly, as taking the body, feelings, perceptions, impulses or awareness to be a self?"
+    ]
+  }
+}

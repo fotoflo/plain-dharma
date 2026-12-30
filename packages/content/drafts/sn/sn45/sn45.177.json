@@ -1,0 +1,60 @@
+{
+  "uid": "sn45.177",
+  "status": "AI draft, not reviewed",
+  "title": "Five Things That Get in the Way",
+  "subtitle": "The Buddha names five things that block the mind, and the path that clears them. Told in plain modern English.",
+  "pali_name": "Nīvaraṇasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "anger",
+    "laziness",
+    "doubt",
+    "eightfold path"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:30:00.120Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0708,
+    "output_tokens": 1686
+  },
+  "passages": [
+    {
+      "from": "sn45.177:1.1",
+      "to": "sn45.177:1.4",
+      "en": "\"Monks, there are five things that get in the way. Which five?\n\n1. Wanting pleasure\n2. Ill will\n3. Dullness and drowsiness\n4. Restlessness and regret\n5. Doubt\n\n\"Those are the five things that get in the way.\n\n*(These are often called the Five Hindrances.)*",
+      "pali": "“Pañcimāni, bhikkhave, nīvaraṇāni. Katamāni pañca? Kāmacchandanīvaraṇaṁ, byāpādanīvaraṇaṁ, thinamiddhanīvaraṇaṁ, uddhaccakukkuccanīvaraṇaṁ, vicikicchānīvaraṇaṁ— imāni kho, bhikkhave, pañca nīvaraṇāni.",
+      "sujato": "“Mendicants, there are these five hindrances. What five? The hindrances of sensual desire, ill will, dullness and drowsiness, restlessness and remorse, and doubt. These are the five hindrances."
+    },
+    {
+      "from": "sn45.177:1.5",
+      "to": "sn45.177:1.5",
+      "en": "\"To know these five things directly, to understand them completely, to wear them away, and to give them up, develop the noble eightfold path: seeing clearly, living with intention, speaking honestly, acting decently, earning a living that does no harm, making steady effort, staying mindful, and focusing deeply.\"",
+      "pali": "Imesaṁ kho, bhikkhave, pañcannaṁ nīvaraṇānaṁ abhiññāya pariññāya parikkhayāya pahānāya …pe… ayaṁ ariyo aṭṭhaṅgiko maggo bhāvetabbo”ti.",
+      "sujato": "The noble eightfold path should be developed for the direct knowledge, complete understanding, finishing, and giving up of these five hindrances.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn45.177:1.6",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "In 1.5 the Pāli abbreviates (…pe…) before \"this noble eightfold path should be developed\". The full version, given elsewhere in this chapter's repetition series, lists the eight factors with a formula for each. I named the eight factors in the house words but did not restore the formula. Should it be spelled out?",
+      "Kukkucca (1.3) is translated \"regret\", meaning unease over what one has done or not done. The published mindfulness talk uses \"worry\" for the same item. Should the two match?",
+      "In 1.5 the Pāli abbreviates with …pe…. In the fuller talks of this series, the eight factors are spelled out, each with a closing formula (such as vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ: based on seclusion, fading away and ending, and leading to letting go). The draft names the eight factors but not that formula. Should it be restored here, or is naming the eight enough?"
+    ]
+  }
+}

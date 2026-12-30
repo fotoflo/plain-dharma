@@ -1,0 +1,70 @@
+{
+  "uid": "thig2.4",
+  "status": "AI draft, not reviewed",
+  "title": "Aḍḍhakāsi, Who Once Had a Price",
+  "subtitle": "A nun who used to be a courtesan looks back on what she charged, and on how she became free. Told in plain modern English.",
+  "pali_name": "Aḍḍhakāsitherīgāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "women",
+    "freedom",
+    "body",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:04:03.060Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0987,
+    "output_tokens": 3023
+  },
+  "passages": [
+    {
+      "from": "thig2.4:1.1",
+      "to": "thig2.4:1.4",
+      "en": "> \"My fee was as much  \n> as the whole land of Kāsi.  \n> The townspeople set that price,  \n> then set my price at half.\n\n*(Aḍḍhakāsi had been a courtesan, a woman men paid for sex and company. Her name means \"Half Kāsi.\")*",
+      "pali": "“Yāva kāsijanapado, suṅko me tatthako ahu; Taṁ katvā negamo agghaṁ, aḍḍhenagghaṁ ṭhapesi maṁ.",
+      "sujato": "The price for my services amounted to the nation of Kāsi. By setting that price, the townsfolk made me priceless."
+    },
+    {
+      "from": "thig2.4:2.1",
+      "to": "thig2.4:2.6",
+      "en": "> \"Then I grew weary of my body,  \n> and being weary of it, I stopped wanting it.  \n> May I never again run on,  \n> life after life, birth after birth!  \n> I've seen the three knowledges for myself.  \n> I've done what the Buddha taught.\"\n\n*(The three knowledges are remembering your past lives, seeing how beings die and are born again according to what they've done, and knowing that everything that clouds your own mind has ended.)*",
+      "pali": "Atha nibbindahaṁ rūpe, nibbindañca virajjahaṁ; Mā puna jātisaṁsāraṁ, sandhāveyyaṁ punappunaṁ; Tisso vijjā sacchikatā, kataṁ buddhassa sāsanan”ti.",
+      "sujato": "Then, growing disillusioned with my form, I became dispassionate. Don’t journey on and on, transmigrating through rebirths! I’ve realized the three knowledges, and fulfilled the Buddha’s instructions."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig2.4:3.1",
+      "pali": "… Aḍḍhakāsi therī …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig2.4:1.1",
+        "problem": "\"Put me at half\" doesn't tell a first-time reader that her price was cut to half, and the note softens what a courtesan was paid for.",
+        "pali": "aḍḍhenagghaṁ ṭhapesi maṁ",
+        "before": "> \"My fee was as much  \n> as the whole land of Kāsi.  \n> The townspeople set that price,  \n> then put me at half.\n\n*(Aḍḍhakāsi had been a courtesan, a woman men paid to spend time with. Her name means \"Half Kāsi.\")*"
+      }
+    ],
+    "open_questions": [
+      "1.4 aḍḍhenagghaṁ: I read this as aḍḍhena agghaṁ, 'at half the price', which fits the Pāli as given and her name, Aḍḍhakāsi ('Half Kāsi'). Sujato has 'priceless', which takes the end of the word as anagghaṁ. If you prefer that reading, the last line of the first verse would become 'and made me priceless', and the note about her name would need another look.",
+      "1.1-1.2: The Pāli says only that her fee was as much as the land of Kāsi. This is often taken to mean the revenue of Kāsi. I left it as the land itself, since the verse doesn't mention revenue.",
+      "2.1 rūpe: This could mean her body, her beauty, or physical form in general. I chose 'my body', although the Pāli has no word for 'my'.",
+      "2.3-2.4 mā sandhāveyyaṁ: The verb is first person, so I translated it as her wish for herself ('May I never again run on'). Sujato's English reads as a command to someone else.",
+      "The verse itself doesn't say she was a courtesan. That comes from the wider tradition about her, and it appears only in the subtitle and the first note.",
+      "Line 1.4: the text given here reads aḍḍhenagghaṁ, \"a price at half\", which fits her name (Half Kāsi) and the commentary's story that her fee was halved. Another reading has anagghaṁ, \"priceless\", which Sujato follows. The draft follows the text as given. Should a note mention the other reading?",
+      "Line 2.1: rūpe can mean her body, her beauty, or physical form in general. \"My body\" suits the poem, but the Pāli has no word for \"my\". Is \"my body\" the best choice, or would \"my beauty\" be closer, given her past?"
+    ]
+  }
+}

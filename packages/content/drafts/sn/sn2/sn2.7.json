@@ -1,0 +1,65 @@
+{
+  "uid": "sn2.7",
+  "status": "AI draft, not reviewed",
+  "title": "An Opening in a Tight Place",
+  "subtitle": "A young god praises the Buddha for finding a way through, and the Buddha says others find it too. Told in plain modern English.",
+  "pali_name": "Pañcālacaṇḍasutta",
+  "category": "Meditation",
+  "tags": [
+    "focus",
+    "mindfulness",
+    "meditation",
+    "freedom",
+    "gods"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:52:22.599Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.086,
+    "output_tokens": 2271
+  },
+  "passages": [
+    {
+      "from": "sn2.7:1.1",
+      "to": "sn2.7:1.2",
+      "en": "The Buddha was staying at Sāvatthī. A young god named Pañcālacaṇḍa stood to one side and spoke this verse in front of him:",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ ṭhito kho pañcālacaṇḍo devaputto bhagavato santike imaṁ gāthaṁ abhāsi:",
+      "sujato": "At Sāvatthī. Standing to one side, the godling Pañcālacaṇḍa spoke this verse in the Buddha’s presence:"
+    },
+    {
+      "from": "sn2.7:2.1",
+      "to": "sn2.7:2.4",
+      "en": "> \"In a tight place, he found an opening,  \n> the one whose wisdom is vast,  \n> the Buddha, who woke up to deep stillness,  \n> the sage, the lead bull who keeps to himself.\"\n\n*(\"Deep stillness\" is jhāna, a state of deep meditation.)*",
+      "pali": "“Sambādhe vata okāsaṁ, Avindi bhūrimedhaso; Yo jhānamabujjhi buddho, Paṭilīnanisabho munī”ti.",
+      "sujato": "“The opening amid confinement was discovered by the Buddha of vast intelligence, who awakened to absorption, the sage, the solitary boss bull.”"
+    },
+    {
+      "from": "sn2.7:3.1",
+      "to": "sn2.7:3.5",
+      "en": "The Buddha said to Pañcālacaṇḍa:\n\n> \"Even in a tight place, people find it,  \n> the teaching for reaching nirvana.  \n> Those who have gained mindfulness  \n> are rightly and deeply focused.\"",
+      "pali": "“Sambādhe vāpi vindanti, (pañcālacaṇḍāti bhagavā) Dhammaṁ nibbānapattiyā; Ye satiṁ paccalatthaṁsu, Sammā te susamāhitā”ti.",
+      "sujato": "“Even amid confinement they understand,” said the Buddha to Pañcālacaṇḍa, “the principle for attaining extinguishment. Those who have acquired mindfulness are perfectly serene in samādhi.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "2.1 sambādhe okāsaṁ: the verse doesn't say what the 'tight place' or the 'opening' is. AN 9.42 discusses this same verse and explains the tight place as the five kinds of sense pleasure, with the opening as the stages of deep meditation. I left the image unexplained.",
+      "2.3 jhānamabujjhi: the reading 'woke up to jhāna' follows the text given here. Editions may differ on this word (a reading with ñāṇa, 'knowledge', is possible), so it is worth checking the variants.",
+      "2.4 paṭilīnanisabho: paṭilīna means withdrawn or drawn back, which can mean living apart or having withdrawn from pride. I chose 'keeps to himself', which is close to Sujato's 'solitary'.",
+      "3.1 and 3.3 vindanti dhammaṁ: I read vindanti as 'find', matching avindi ('found') in the god's verse, where Sujato has 'understand'. Dhamma could be 'the teaching', 'the principle' or 'the quality' that leads to nirvana. I chose 'the teaching'.",
+      "In 3.3, does \"dhammaṁ nibbānapattiyā\" mean the Buddha's teaching, as the draft has it, or a quality, practice or principle that leads to nirvana, as Sujato takes it? The draft's \"the teaching for reaching nirvana\" is defensible.",
+      "In 2.4, does \"paṭilīna\" mean physically or socially withdrawn (\"keeps to himself\"), or inwardly drawn back, with pride given up, as the word is explained elsewhere in the canon (AN 4.38)? The draft's wording leans toward the first."
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "uid": "an4.144",
+  "status": "AI draft, not reviewed",
+  "title": "Four Things That Shine",
+  "subtitle": "The Buddha names four things that shine, and says which is the best. Told in plain modern English.",
+  "pali_name": "Obhāsasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:16:15.603Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.07,
+    "output_tokens": 1828
+  },
+  "passages": [
+    {
+      "from": "an4.144:1.1",
+      "to": "an4.144:1.3",
+      "en": "\"Monks, there are four things that shine. Which four?\n\n1. The moon\n2. The sun\n3. Fire\n4. Wisdom",
+      "pali": "“Cattārome, bhikkhave, obhāsā. Katame cattāro? Candobhāso, sūriyobhāso, aggobhāso, paññobhāso—",
+      "sujato": "“Mendicants, there are four kinds of shining. What four? The shining of the moon, sun, fire, and wisdom."
+    },
+    {
+      "from": "an4.144:1.4",
+      "to": "an4.144:1.5",
+      "en": "\"Those are the four things that shine. And of these four, monks, the best is wisdom.\"",
+      "pali": "Ime kho, bhikkhave, cattāro obhāsā. Etadaggaṁ, bhikkhave, imesaṁ catunnaṁ obhāsānaṁ yadidaṁ paññobhāso”ti.",
+      "sujato": "These are the four kinds of shining. The best of these four kinds of shining is the shining of wisdom.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.144:1.6",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.144:1.1",
+        "problem": "\"There are four kinds of shining\" and \"the shining of the moon\" repeat Sujato's wording and are stiff English; the title's own phrase, \"things that shine\", is plainer.",
+        "pali": "Cattārome, bhikkhave, obhāsā … Candobhāso, sūriyobhāso, aggobhāso, paññobhāso",
+        "before": "\"Monks, there are four kinds of shining. Which four?\n\n1. The shining of the moon\n2. The shining of the sun\n3. The shining of fire\n4. The shining of wisdom"
+      },
+      {
+        "from": "an4.144:1.4",
+        "problem": "\"The four kinds of shining\" and \"the shining of wisdom\" are again Sujato's phrasing, and this passage has to match the reworded list.",
+        "pali": "Ime kho, bhikkhave, cattāro obhāsā. Etadaggaṁ … yadidaṁ paññobhāso",
+        "before": "\"Those are the four kinds of shining. And of these four, monks, the best is the shining of wisdom.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here does not name the speaker. The translation leaves this as it is, and the subtitle identifies him as the Buddha, following the convention of the collection.",
+      "Obhāsa is close in meaning to the words used in the neighbouring talks of this chapter (ābhā, pabhā, āloka, pajjota). 'Shining' is used here; the wording should be kept distinct if those talks are also published.",
+      "Obhāsa is strictly the shining or light itself (candobhāsa, 'the moon's shining'), while 'things that shine' names the source. Is that acceptable for plain English, and does it stay distinct enough from the neighbouring talks that use ābhā, pabhā, āloka and pajjota?"
+    ]
+  }
+}

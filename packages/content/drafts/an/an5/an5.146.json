@@ -1,0 +1,104 @@
+{
+  "uid": "an5.146",
+  "status": "AI draft, not reviewed",
+  "title": "Which Friends to Keep",
+  "subtitle": "Five signs that a monk is the wrong friend to spend time with, and five signs that he's the right one. Told in plain modern English.",
+  "pali_name": "Mittasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "friendship",
+    "community",
+    "conflict",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:34:24.119Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0995,
+    "output_tokens": 2590
+  },
+  "passages": [
+    {
+      "from": "an5.146:1.1",
+      "to": "an5.146:1.2",
+      "en": "The Buddha said to the monks:\n\n\"If a monk has five traits, don't keep him as a friend. Which five?",
+      "pali": "“Pañcahi, bhikkhave, dhammehi samannāgato bhikkhu mitto na sevitabbo. Katamehi pañcahi?",
+      "sujato": "“Mendicants, you shouldn’t associate with a mendicant friend who has five qualities. What five?"
+    },
+    {
+      "from": "an5.146:1.3",
+      "to": "an5.146:1.3",
+      "en": "1. \"He sets people to work on projects.\n2. \"He takes up disputes.\n3. \"He's at odds with the leading monks.\n4. \"He spends his time on long trips, wandering with no fixed plan.\n5. \"He isn't able to give a talk on the teaching from time to time that makes it clear to you, gets you to take it up, fills you with energy, and gladdens you.",
+      "pali": "Kammantaṁ kāreti, adhikaraṇaṁ ādiyati, pāmokkhesu bhikkhūsu paṭiviruddho hoti, dīghacārikaṁ anavatthacārikaṁ anuyutto viharati, nappaṭibalo hoti kālena kālaṁ dhammiyā kathāya sandassetuṁ samādapetuṁ samuttejetuṁ sampahaṁsetuṁ.",
+      "sujato": "They start up work projects. They take up disciplinary issues. They conflict with leading mendicants. They like long and aimless wandering. They’re unable to educate, encourage, fire up, and inspire you from time to time with a Dhamma talk."
+    },
+    {
+      "from": "an5.146:1.4",
+      "to": "an5.146:1.4",
+      "en": "\"If a monk has these five traits, don't keep him as a friend.",
+      "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgato bhikkhu mitto na sevitabbo.",
+      "sujato": "Mendicants, you shouldn’t associate with a mendicant friend who possesses these five qualities."
+    },
+    {
+      "from": "an5.146:2.1",
+      "to": "an5.146:2.2",
+      "heading": "The Friend to Keep",
+      "en": "\"If a monk has five other traits, do keep him as a friend. Which five?",
+      "pali": "Pañcahi, bhikkhave, dhammehi samannāgato bhikkhu mitto sevitabbo. Katamehi pañcahi?",
+      "sujato": "You should associate with a mendicant friend who has five qualities. What five?"
+    },
+    {
+      "from": "an5.146:2.3",
+      "to": "an5.146:2.3",
+      "en": "1. \"He doesn't set people to work on projects.\n2. \"He doesn't take up disputes.\n3. \"He isn't at odds with the leading monks.\n4. \"He doesn't spend his time on long trips, wandering with no fixed plan.\n5. \"He's able to give a talk on the teaching from time to time that makes it clear to you, gets you to take it up, fills you with energy, and gladdens you.",
+      "pali": "Na kammantaṁ kāreti, na adhikaraṇaṁ ādiyati, na pāmokkhesu bhikkhūsu paṭiviruddho hoti, na dīghacārikaṁ anavatthacārikaṁ anuyutto viharati, paṭibalo hoti kālena kālaṁ dhammiyā kathāya sandassetuṁ samādapetuṁ samuttejetuṁ sampahaṁsetuṁ.",
+      "sujato": "They don’t start up work projects. They don’t take up disciplinary issues. They don’t conflict with leading mendicants. They don’t like long and aimless wandering. They’re able to educate, encourage, fire up, and inspire you from time to time with a Dhamma talk."
+    },
+    {
+      "from": "an5.146:2.4",
+      "to": "an5.146:2.4",
+      "en": "\"If a monk has these five traits, do keep him as a friend.\"",
+      "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgato bhikkhu mitto sevitabbo”ti.",
+      "sujato": "You should associate with a mendicant friend who possesses these five qualities.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.146:2.5",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.146:1.3",
+        "problem": "\"Building work\" is not in the Pāli, which only says he has work done, and \"fires you up\" repeats Sujato's \"fire up\".",
+        "pali": "Kammantaṁ kāreti; samuttejetuṁ",
+        "before": "1. \"He gets building work and other jobs going.\n2. \"He takes up disputes.\n3. \"He's at odds with the leading monks.\n4. \"He spends his time on long trips, wandering with no fixed plan.\n5. \"He isn't able to give a talk on the teaching from time to time that shows you what's true, gets you to take it up, fires you up, and gladdens you."
+      },
+      {
+        "from": "an5.146:2.3",
+        "problem": "\"Building work\" is not in the Pāli, which only says he doesn't have work done, and \"fires you up\" repeats Sujato's \"fire up\".",
+        "pali": "Na kammantaṁ kāreti; samuttejetuṁ",
+        "before": "1. \"He doesn't get building work and other jobs going.\n2. \"He doesn't take up disputes.\n3. \"He isn't at odds with the leading monks.\n4. \"He doesn't spend his time on long trips, wandering with no fixed plan.\n5. \"He's able to give a talk on the teaching from time to time that shows you what's true, gets you to take it up, fires you up, and gladdens you."
+      }
+    ],
+    "open_questions": [
+      "kammantaṁ kāreti (1.3, 2.3): literally 'has work done'. The Pāli doesn't say what work. It could mean farm work or business, but for a monk it is usually taken as projects such as building, so the draft says 'building work and other jobs'. 'Building' is an interpretation; 'He gets work projects going' would be more neutral.",
+      "adhikaraṇaṁ ādiyati (1.3, 2.3): adhikaraṇa is a technical term in the monks' rules for a formal legal or disciplinary issue, and Sujato translates it that way. The draft uses the broader 'disputes'. Should it say 'disputes over the rules'?",
+      "anavatthacārikaṁ (1.3, 2.3): 'unsettled wandering'. The draft reads it as wandering with no fixed plan, close to Sujato's 'aimless'. It could also mean never settling in one place.",
+      "The Pāli of this talk has no opening scene or named speaker. 'The Buddha said to the monks' is supplied from the address 'bhikkhave', as in the published talks 'Trades' and 'Eight Excuses to Lie Down'.",
+      "Kammantaṁ kāreti: the Pāli does not say what kind of work. Is it farm work, building work, or any project he has others do? The correction leaves it general.",
+      "Adhikaraṇaṁ ādiyati: does this mean disputes in general, or formal legal cases within the monastic community? The draft's \"disputes\" is kept as the plainer reading."
+    ]
+  }
+}

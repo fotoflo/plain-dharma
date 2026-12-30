@@ -1,0 +1,81 @@
+{
+  "uid": "sn22.146",
+  "status": "AI draft, not reviewed",
+  "title": "Losing Your Taste for It All",
+  "subtitle": "What someone who becomes a monk out of faith should do, and how it sets him free. Told in plain modern English.",
+  "pali_name": "Nibbidābahulasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "suffering",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:17:37.326Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0842,
+    "output_tokens": 2106
+  },
+  "passages": [
+    {
+      "from": "sn22.146:1.1",
+      "to": "sn22.146:1.3",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"When someone from a good family has left home out of faith, this is the way to live that fits the teaching: he should live thoroughly weary of the body. He should live thoroughly weary of feelings, of perceptions, of impulses, and of awareness.",
+      "pali": "Sāvatthinidānaṁ. “Saddhāpabbajitassa, bhikkhave, kulaputtassa ayamanudhammo hoti— yaṁ rūpe nibbidābahulo vihareyya. Vedanāya …pe… saññāya … saṅkhāresu … viññāṇe nibbidābahulo vihareyya.",
+      "sujato": "At Sāvatthī. “Mendicants, when a gentleman has gone forth out of faith, this is what’s in line with the teaching. They should live full of disillusionment for form, feeling, perception, choices, and consciousness."
+    },
+    {
+      "from": "sn22.146:1.4",
+      "to": "sn22.146:1.4",
+      "en": "\"When he lives like that, thoroughly weary of all five, he comes to understand them completely: the body, feelings, perceptions, impulses, and awareness.",
+      "pali": "Yo rūpe nibbidābahulo viharanto, vedanāya … saññāya … saṅkhāresu … viññāṇe nibbidābahulo viharanto rūpaṁ parijānāti, vedanaṁ … saññaṁ … saṅkhāre … viññāṇaṁ parijānāti;",
+      "sujato": "Living in this way, they completely understand form, feeling, perception, choices, and consciousness."
+    },
+    {
+      "from": "sn22.146:1.5",
+      "to": "sn22.146:1.5",
+      "en": "\"And when he understands them completely, he is freed from the body, freed from feelings, freed from perceptions, freed from impulses, and freed from awareness. He is freed from birth, aging, and death, and from sorrow, wailing, pain, sadness, and despair. He is freed from suffering, I tell you.\"",
+      "pali": "so rūpaṁ parijānaṁ vedanaṁ parijānaṁ saññaṁ parijānaṁ saṅkhāre parijānaṁ viññāṇaṁ parijānaṁ parimuccati rūpamhā, parimuccati vedanāya, parimuccati saññāya, parimuccati saṅkhārehi, parimuccati viññāṇamhā, parimuccati jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi; ‘parimuccati dukkhasmā’ti vadāmī”ti.",
+      "sujato": "Completely understanding form, feeling, perception, choices, and consciousness, they’re freed from these things. They’re freed from rebirth, old age, and death, from sorrow, lamentation, pain, sadness, and distress. They’re freed from suffering, I say.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn22.146:1.6",
+      "pali": "Ekādasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn22.146:1.1",
+        "problem": "\"Live full of disenchantment with\" is stiff, bookish English that a new reader won't follow the first time, and it sits very close to Sujato's \"live full of disillusionment for\".",
+        "pali": "rūpe nibbidābahulo vihareyya",
+        "before": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, when someone from a good family has left home out of faith, this is the way to live that fits the teaching: he should live full of disenchantment with the body. He should live full of disenchantment with feelings, with perceptions, with impulses, and with awareness."
+      },
+      {
+        "from": "sn22.146:1.4",
+        "problem": "It repeats the stiff phrase \"full of disenchantment\", and the wording has to match the corrected first passage because the Pāli repeats the same term.",
+        "pali": "nibbidābahulo viharanto … parijānāti",
+        "before": "\"When he lives like that, full of disenchantment with all five, he comes to understand them completely: the body, feelings, perceptions, impulses, and awareness."
+      }
+    ],
+    "open_questions": [
+      "nibbidā (1.3-1.4): rendered 'disenchantment'. It can also be read more strongly, as 'revulsion', or as 'disillusionment' (Sujato). The title uses the plainer 'losing your taste'. Should the site settle on one house word?",
+      "anudhamma (1.2): read as 'what fits the teaching', in line with the teaching. It could also be taken as 'the proper duty' of one who has gone forth.",
+      "kulaputta (1.2): rendered 'someone from a good family', the literal sense. It is often used more loosely for any respectable layman. The Pāli is masculine, so 'he' is used throughout.",
+      "parijānāti / parijānaṁ (1.4-1.5): taken as complete understanding. The present tense could also suggest a process still under way ('as he comes to understand them completely').",
+      "Nibbidā is rendered here as being \"weary of\" the five. Translators range from \"disenchantment\" and \"disillusionment\" to \"revulsion\". Is \"thoroughly weary of\" the right strength for nibbidābahulo, and should it be the house wording across talks?",
+      "Anudhamma is taken as \"what fits the teaching\". Some read it as the practice that follows from, or leads up to, the teaching. Is the plain rendering enough?"
+    ]
+  }
+}

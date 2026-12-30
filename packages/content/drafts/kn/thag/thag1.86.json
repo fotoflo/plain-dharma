@@ -1,0 +1,61 @@
+{
+  "uid": "thag1.86",
+  "status": "AI draft, not reviewed",
+  "title": "No Other Path Like This One",
+  "subtitle": "A short poem by the monk Nāgita about the Buddha's path and how openly he teaches it. Told in plain modern English.",
+  "pali_name": "Nāgitattheragāthā",
+  "category": "Questions and debates",
+  "tags": [
+    "teachers",
+    "faith",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:12:02.663Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0715,
+    "output_tokens": 1956
+  },
+  "passages": [
+    {
+      "from": "thag1.86:1.1",
+      "to": "thag1.86:1.4",
+      "en": "> \"Outside this teaching, there are many who teach other things.  \n> Their path doesn't go to nirvana the way this one does.  \n> That's how the Buddha guides his community of monks:  \n> the Teacher himself, as if showing what's in the palms of his hands.\"",
+      "pali": "“Ito bahiddhā puthu aññavādinaṁ, Maggo na nibbānagamo yathā ayaṁ; Itissu saṅghaṁ bhagavānusāsati, Satthā sayaṁ pāṇitaleva dassayan”ti.",
+      "sujato": "Elsewhere there are many other doctrines; paths that, unlike this, don’t lead to extinguishment. For the Buddha himself instructs the Saṅgha; the Teacher shows the palms of his hands."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.86:1.5",
+      "pali": "… Nāgito thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.86:1.1",
+        "problem": "\"Outside of here\" sounds like a physical place when it means outside this teaching, and the comma before \"the way this one does\" blurs the contrast, so it could be read as saying this path doesn't go to nirvana either.",
+        "pali": "Ito bahiddhā puthu aññavādinaṁ, / Maggo na nibbānagamo yathā ayaṁ",
+        "before": "> \"Outside of here are many who teach other things.  \n> Their path doesn't go to nirvana, the way this one does.  \n> That's how the Buddha guides his community of monks:  \n> the Teacher himself, as if showing what's in the palms of his hands.\""
+      }
+    ],
+    "open_questions": [
+      "Line 1: 'puthu aññavādinaṁ' is a genitive plural, 'of the many who teach other things'. I took it with 'maggo' in line 2 (their path), where Sujato has 'many other doctrines' and 'paths'.",
+      "Line 3: 'itissu' is read as 'iti' plus an emphatic particle, 'in this way, indeed'. Sujato takes it as 'For'. It could point back to the claim in lines 1-2 or forward to the image in line 4; the translation leaves this open.",
+      "Line 4: 'pāṇitaleva' is read as 'pāṇitale iva', 'as if on the palm of the hand', so the image is of showing something plainly, as if it lay in the open palm. Sujato has the Teacher showing the palms themselves. The Pāli has no stated object for 'showing'.",
+      "'Saṅghaṁ' is given as 'community of monks' to match the published talks. The Pāli says only 'Saṅgha'.",
+      "pāṇitaleva (1.4): the draft takes this as pāṇitale + (i)va, \"as if showing something in the palm of the hand\", while Sujato has the Teacher showing the palms themselves. The draft's reading seems well supported, but should it be something held in the palm, or the open palm itself?",
+      "Itissu (1.3): the draft takes iti as pointing back to the first two lines, so that they are what the Buddha teaches the community. Sujato instead makes the second half a reason (\"For the Buddha himself instructs\"). Is the backward-pointing reading the one to keep?"
+    ]
+  }
+}

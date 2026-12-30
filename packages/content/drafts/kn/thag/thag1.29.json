@@ -1,0 +1,53 @@
+{
+  "uid": "thag1.29",
+  "status": "AI draft, not reviewed",
+  "title": "Straight as an Arrow",
+  "subtitle": "A short verse telling a monk named Hārita to straighten himself out and break through ignorance. Told in plain modern English.",
+  "pali_name": "Hāritattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "effort",
+    "wisdom",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:09:31.014Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0617,
+    "output_tokens": 1520
+  },
+  "passages": [
+    {
+      "from": "thag1.29:1.1",
+      "to": "thag1.29:1.4",
+      "en": "> \"Straighten yourself out,  \n> the way an arrow maker straightens an arrow.  \n> Make your mind straight, Hārita,  \n> then smash ignorance!\"",
+      "pali": "“Samunnamayamattānaṁ, usukārova tejanaṁ; Cittaṁ ujuṁ karitvāna, avijjaṁ bhinda hāritā”ti.",
+      "sujato": "Straighten yourself, like a fletcher an arrow. When your mind is upright, Hārita, break ignorance to bits!"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.29:1.5",
+      "pali": "… Hārito thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The verse doesn't say who is speaking. It is collected as Hārita's own verse but addresses him by name, so he may be urging himself on, or repeating words spoken to him. The translation leaves this open, and the subtitle names no speaker.",
+      "\"Samunnamayamattānaṁ\" can be read as a command (\"samunnamaya attānaṁ\", straighten yourself) or as a participle (\"straightening yourself\"). I followed the command, as Sujato does. The meaning is nearly the same either way.",
+      "\"Tejana\" can mean an arrow or its shaft. I used \"arrow\" as the plainer word.",
+      "samunnamayam attānaṁ: the verb literally suggests raising or bending something up into line, and it is a participle ('straightening yourself...') leading to the one command, bhinda ('break'). The draft turns it into a command, 'Straighten yourself out', which reads naturally but can also sound like the English idiom for reforming bad behaviour. Is that acceptable?",
+      "The verse does not say who is speaking to Hārita. It could be Hārita urging himself on, or someone else advising him. The draft's subtitle leaves this open; a reader with the commentary to hand may want to check whether the speaker should be named."
+    ]
+  }
+}

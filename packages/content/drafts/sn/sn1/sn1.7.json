@@ -1,0 +1,70 @@
+{
+  "uid": "sn1.7",
+  "status": "AI draft, not reviewed",
+  "title": "Time to Wake Up",
+  "subtitle": "A god and the Buddha trade verses about people who are asleep and people who are awake. Told in plain modern English.",
+  "pali_name": "Appaṭividitasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "belief"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:40:09.240Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0754,
+    "output_tokens": 1848
+  },
+  "passages": [
+    {
+      "from": "sn1.7:1.1",
+      "to": "sn1.7:1.2",
+      "en": "The Buddha was staying at Sāvatthī. A god stood to one side and spoke this verse to him:",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ ṭhitā kho sā devatā bhagavato santike imaṁ gāthaṁ abhāsi:",
+      "sujato": "At Sāvatthī. Standing to one side, that deity spoke this verse in the Buddha’s presence:"
+    },
+    {
+      "from": "sn1.7:2.1",
+      "to": "sn1.7:2.4",
+      "en": "> \"Some haven't seen into the teaching,  \n> and other people's beliefs lead them away.  \n> They're asleep. They haven't woken up.  \n> It's time for them to wake.\"",
+      "pali": "“Yesaṁ dhammā appaṭividitā, Paravādesu nīyare; Suttā te nappabujjhanti, Kālo tesaṁ pabujjhitun”ti.",
+      "sujato": "“Those have not deciphered the teachings may be led astray by the doctrines of others. Asleep, they have not woken up: it is time for them to wake!”"
+    },
+    {
+      "from": "sn1.7:3.1",
+      "to": "sn1.7:3.4",
+      "en": "The Buddha answered:\n\n> \"Some have seen deep into the teaching,  \n> and other people's beliefs don't lead them away.  \n> Fully awake, with right understanding,  \n> they walk evenly over uneven ground.\"",
+      "pali": "“Yesaṁ dhammā suppaṭividitā, Paravādesu na nīyare; Te sambuddhā sammadaññā, Caranti visame saman”ti.",
+      "sujato": "“Those who have well deciphered the teachings won’t be led astray by the doctrines of others. They have woken up, they rightly know, smoothly they walk in the rough.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.7:2.1",
+        "problem": "\"Can lead them away\" turns a plain statement into a possibility, following Sujato's \"may be\", and blurs the exact pair with \"don't lead them away\" in the reply.",
+        "pali": "Paravādesu nīyare (they are led), paired with Paravādesu na nīyare (they are not led)",
+        "before": "> \"Some haven't seen into the teaching,  \n> and other people's beliefs can lead them away.  \n> They're asleep. They haven't woken up.  \n> It's time for them to wake.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli does not name the speaker of the second verse. The draft adds \"The Buddha answered\", following the usual pattern of these exchanges between a god and the Buddha.",
+      "\"Dhammā\" is plural. The draft takes it as the Buddha's teaching, as Sujato does, but it could also mean the truths or things as they really are.",
+      "\"Devatā\" is grammatically feminine whatever the god's sex. The draft says \"a god\" and leaves the sex unstated.",
+      "\"Nīyare\" is a plain present passive, \"are led\". The draft says \"can lead them away\", close to Sujato's \"may be led astray\". A firmer reading would be \"other people's beliefs lead them away\".",
+      "\"Visame samaṁ\" literally means \"evenly amid the uneven\". It can also carry a moral sense: living rightly among people who don't. The draft keeps the image and does not explain it.",
+      "\"Dhammā\" is plural in 2.1 and 3.1. The draft reads it as \"the teaching\", but it could also mean \"the truths\" (the commentary takes it as the four truths) or \"things\" as they are. Is \"the teaching\" the best choice?",
+      "The Pāli does not name the speaker of the second verse. The draft adds \"The Buddha answered\", which fits the usual pattern of these exchanges. Is that acceptable without a note?"
+    ]
+  }
+}

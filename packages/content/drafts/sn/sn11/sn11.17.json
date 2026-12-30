@@ -1,0 +1,74 @@
+{
+  "uid": "sn11.17",
+  "status": "AI draft, not reviewed",
+  "title": "How to Honor a Buddha",
+  "subtitle": "Two gods stand at the Buddha's door, and one corrects the other's verse of praise. Told in plain modern English.",
+  "pali_name": "Buddhavandanāsutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "gods",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:28:32.633Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0992,
+    "output_tokens": 2625
+  },
+  "passages": [
+    {
+      "from": "sn11.17:1.1",
+      "to": "sn11.17:1.4",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove. He had gone off by himself to spend the day in meditation.\n\nThen Sakka, the ruler of the gods, and the god Brahmā Sahampati came to where he was. They stood at his door, one beside each doorpost. And there, in front of the Buddha, Sakka spoke this verse:",
+      "pali": "Sāvatthiyaṁ jetavane. Tena kho pana samayena bhagavā divāvihāragato hoti paṭisallīno. Atha kho sakko ca devānamindo brahmā ca sahampati yena bhagavā tenupasaṅkamiṁsu; upasaṅkamitvā paccekaṁ dvārabāhaṁ nissāya aṭṭhaṁsu. Atha kho sakko devānamindo bhagavato santike imaṁ gāthaṁ abhāsi:",
+      "sujato": "Near Sāvatthī in Jeta’s Grove. Now at that time the Buddha had gone into retreat for the day’s meditation. Then Sakka, lord of gods, and the divinity Sahampati approached the Buddha and stationed themselves one by each door-post. Then Sakka spoke this verse in the Buddha’s presence:"
+    },
+    {
+      "from": "sn11.17:2.1",
+      "to": "sn11.17:2.4",
+      "en": "> \"Get up, hero, you've won the battle!  \n> Your burden is down, your debts are gone. Wander the world.  \n> Your mind is completely free,  \n> like the moon on the night it is full.\"",
+      "pali": "“Uṭṭhehi vīra vijitasaṅgāma, Pannabhāra anaṇa vicara loke; Cittañca te suvimuttaṁ, Cando yathā pannarasāya rattin”ti.",
+      "sujato": "“Rise, hero! Victor in battle, with burden put down, wander the world free of debt. Your mind is fully liberated, like the moon on the fifteenth night.”"
+    },
+    {
+      "from": "sn11.17:3.1",
+      "to": "sn11.17:3.2",
+      "en": "\"Ruler of the gods, that's not the way to honor Buddhas,\" said Sahampati. \"This is the way to honor them:",
+      "pali": "“Na kho, devānaminda, tathāgatā evaṁ vanditabbā. Evañca kho, devānaminda, tathāgatā vanditabbā:",
+      "sujato": "“Lord of gods, that’s not how to pay homage to the Realized Ones. This is how it should be done:"
+    },
+    {
+      "from": "sn11.17:4.1",
+      "to": "sn11.17:4.4",
+      "en": "> \"'Get up, hero, you've won the battle!  \n> Leader of the caravan, your debts are gone. Wander the world.  \n> Sir, give your teaching.  \n> There will be some who understand.'\"",
+      "pali": "‘Uṭṭhehi vīra vijitasaṅgāma, Satthavāha anaṇa vicara loke; Desassu bhagavā dhammaṁ, Aññātāro bhavissantī’”ti.",
+      "sujato": "‘Rise, hero! Victor in battle, caravan leader, wander the world free of debt. Let the Blessed One teach the Dhamma! There will be those who understand!’”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn11.17:4.1",
+        "problem": "\"Teach what you know\" replaces the Dhamma, the teaching itself, with a vague phrase about personal knowledge, and \"people\" narrows a line that only says there will be some who understand.",
+        "pali": "Desassu bhagavā dhammaṁ, Aññātāro bhavissanti",
+        "before": "> \"'Get up, hero, you've won the battle!  \n> Leader of the caravan, your debts are gone. Wander the world.  \n> Sir, teach what you know.  \n> There will be people who understand.'\""
+      }
+    ],
+    "open_questions": [
+      "3.1: The Pāli doesn't name who corrects Sakka. I give the words to Brahmā Sahampati, because the verse asks the Buddha to teach, and Sahampati speaks the same verse to him in SN 6.1. It could also be read as the Buddha himself replying. If you want to leave it open, cut \"said Sahampati\" and change the subtitle, which also says one god corrects the other.",
+      "3.1: \"Buddhas\" stands for the plural \"tathāgatā\". I left out the usual note on \"the Tathāgata\" because the talk is so short. Should it have one?",
+      "4.3: \"Teach what you know\" stands for \"desassu dhammaṁ\", literally \"teach the Dhamma\". \"Teach the teaching\" reads badly in English. \"Give your teaching\" is a closer alternative.",
+      "sn11.17:3.1: The Pāli does not name who corrects Sakka. The draft says it is Sahampati, which is well supported: he is the other god present, and he speaks the same verse to the Buddha in SN 6.1. But the name is supplied in both the passage and the subtitle. Should it stand as it is, or be marked as an inference?"
+    ]
+  }
+}

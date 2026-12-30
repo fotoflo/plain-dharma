@@ -1,0 +1,71 @@
+{
+  "uid": "sn48.22",
+  "status": "AI draft, not reviewed",
+  "title": "Female, Male, and Life",
+  "subtitle": "The Buddha names three faculties in a very short talk. Told in plain modern English.",
+  "pali_name": "Jīvitindriyasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "body"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:54:46.957Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0724,
+    "output_tokens": 2010
+  },
+  "passages": [
+    {
+      "from": "sn48.22:1.1",
+      "to": "sn48.22:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are three ruling powers. Which three?",
+      "pali": "“Tīṇimāni, bhikkhave, indriyāni. Katamāni tīṇi?",
+      "sujato": "“Mendicants, there are these three faculties. What three?"
+    },
+    {
+      "from": "sn48.22:1.3",
+      "to": "sn48.22:1.4",
+      "en": "1. The power of being female\n2. The power of being male\n3. The power of life\n\n\"These are the three ruling powers.\"\n\n*(The Pāli word for a ruling power is \"indriya,\" often translated as \"faculty.\")*",
+      "pali": "Itthindriyaṁ, purisindriyaṁ, jīvitindriyaṁ— imāni kho, bhikkhave, tīṇi indriyānī”ti.",
+      "sujato": "The faculties of femininity, masculinity, and life. These are the three faculties.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn48.22:1.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn48.22:1.1",
+        "problem": "\"Faculties\" is scholarly English that a phone reader will not understand, or will take to mean teaching staff.",
+        "pali": "Tīṇimāni, bhikkhave, indriyāni",
+        "before": "The Buddha said to the monks:\n\n\"There are three faculties. Which three?"
+      },
+      {
+        "from": "sn48.22:1.3",
+        "problem": "The list repeats the scholarly word \"faculty\", and the closing note adds a definition the Pāli does not give in order to explain it.",
+        "pali": "Itthindriyaṁ, purisindriyaṁ, jīvitindriyaṁ— imāni kho, bhikkhave, tīṇi indriyāni",
+        "before": "1. The female faculty\n2. The male faculty\n3. The life faculty\n\n\"These are the three faculties.\"\n\n*(A faculty, \"indriya\" in Pāli, is a power that governs some part of a living being.)*"
+      }
+    ],
+    "open_questions": [
+      "Indriya: I kept \"faculty\" and explained it in a note, because the text itself gives no definition. \"Power\" would be plainer, but it could be confused with the five powers (bala). Should the house word be \"faculty\" or \"power\"?",
+      "Itthindriya and purisindriya: the sutta does not say whether these mean physical sex, feminine and masculine character, or both. Sujato has \"femininity\" and \"masculinity\". The later Abhidhamma explains them as what lies behind a person's female or male features, manner, and behavior. I used \"female\" and \"male\" to leave this open.",
+      "The opening line \"The Buddha said to the monks\" is not in the segments supplied. It is added from the address \"bhikkhave\", following the published short talks.",
+      "Is \"ruling power\" the best plain wording for indriya? It should be the same across all the SN 48 talks and stay distinct from bala (\"power\"). If it is accepted, the subtitle also needs changing from \"three faculties\" to \"three ruling powers\".",
+      "Do itthindriya and purisindriya mean biological sex, or femininity and masculinity more broadly (as Sujato takes them)? The talk itself does not say. \"Being female\" and \"being male\" follow the literal sense of itthi and purisa."
+    ]
+  }
+}

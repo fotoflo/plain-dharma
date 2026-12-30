@@ -1,0 +1,63 @@
+{
+  "uid": "ja61",
+  "status": "AI draft, not reviewed",
+  "title": "The Lesson in Unpleasantness",
+  "subtitle": "A short verse from a past life story, in which the speaker condemns women and decides to leave home for a life of solitude. Told in plain modern English.",
+  "pali_name": "1. Asātamantajātaka",
+  "category": "Monks and nuns",
+  "tags": [
+    "women",
+    "desire",
+    "solitude"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:31:22.909Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0819,
+    "output_tokens": 2459
+  },
+  "passages": [
+    {
+      "from": "ja61:1.1",
+      "to": "ja61:1.6",
+      "en": "> \"The women of this world are bad.  \n> They know no limits.  \n> They're full of lust, and they're shameless,  \n> like a fire that eats everything.  \n> I'll leave them behind and give up home life,  \n> and give myself more and more to solitude.\"",
+      "pali": "“Asā lokitthiyo nāma, velā tāsaṁ na vijjati; Sārattā ca pagabbhā ca, sikhī sabbaghaso yathā; Tā hitvā pabbajissāmi, vivekamanubrūhayan”ti.",
+      "sujato": "The women in the world called unclaimed— there is no confining them. They are rude and full of desires, like an all-consuming flame. Leaving them behind, I shall go forth and foster seclusion."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja61:2.1",
+      "pali": "Asātamantajātakaṁ paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja61:1.1",
+        "problem": "\"Become a monk\" is too specific: the verb only says he will go forth from home life, and the speaker in this past-life story is not joining the Buddha's community of monks.",
+        "pali": "Tā hitvā pabbajissāmi",
+        "before": "> \"The women of this world are bad.  \n> They know no limits.  \n> They're full of lust, and they're shameless,  \n> like a fire that eats everything.  \n> I'll leave them behind and become a monk,  \n> and give myself more and more to solitude.\""
+      }
+    ],
+    "open_questions": [
+      "1.1 `asā`: this is a rare and disputed word. I followed what I recall of the traditional commentary, which explains it as `asatiyo` (bad, not good) and also offers a link with `asāta` (unpleasant), the word in the story's title. Sujato reads it as 'unclaimed', which would limit the verse to women without a husband or guardian. Please check the commentary before publishing.",
+      "1.2 `velā`: literally a limit or boundary. I took it as women knowing no limits. Sujato takes it as there being no way to confine them.",
+      "1.5 `pabbajissāmi`: literally 'I will go forth', meaning leave home for the religious life. The story is set in a past life, so 'monk' here need not mean a Buddhist monk. 'Leave home for the holy life' is an alternative.",
+      "Title: `Asātamanta` is literally 'the spell (or sacred text) of the unpleasant'. I used 'lesson' because, in the commentary's story, the 'spell' turns out to be a lesson about women and not a real spell. 'The Spell of the Unpleasant' would be more literal.",
+      "The verse doesn't name its speaker. The commentary's prose story, which was not in the source given, has a young brahmin student say it. Readers may need a short editor's note, since the verse is harsh about women and stands here without its story.",
+      "1.1 \"Asā\" is a rare and disputed word. The draft's \"bad\" follows the commentary's gloss as I recall it (asatiyo, lāmikā), which I could not check here, while Sujato reads \"unclaimed\". A Pāli reader should confirm which to follow.",
+      "1.2 \"Velā\" can mean a limit or boundary. The draft's \"They know no limits\" takes it as the women's own lack of restraint, while Sujato takes it as no one being able to confine them. Is the draft's reading the right one?",
+      "The title \"The Lesson in Unpleasantness\" appears to render the traditional story name (Asātamanta), which is not in the verse supplied. Should it be replaced with something plainer that tells the reader what the verse says?"
+    ]
+  }
+}

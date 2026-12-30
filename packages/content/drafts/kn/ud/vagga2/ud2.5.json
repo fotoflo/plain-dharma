@@ -1,0 +1,90 @@
+{
+  "uid": "ud2.5",
+  "status": "AI draft, not reviewed",
+  "title": "Too Busy to Visit",
+  "subtitle": "A follower tells the Buddha why he hasn't come for so long, and the Buddha answers with a verse about owning nothing. Told in plain modern English.",
+  "pali_name": "Upāsakasutta",
+  "category": "Everyday life",
+  "tags": [
+    "simple living",
+    "happiness",
+    "work"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:08:08.697Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0968,
+    "output_tokens": 2367
+  },
+  "passages": [
+    {
+      "from": "ud2.5:1.1",
+      "to": "ud2.5:1.4",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery given by Anāthapiṇḍika. A follower of his from Icchānaṅgala, a man who wasn't a monk, had come to Sāvatthī on some business.\n\nWhen he had finished his business there, he went to see the Buddha, bowed, and sat down respectfully to one side.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena aññataro icchānaṅgalako upāsako sāvatthiṁ anuppatto hoti kenacideva karaṇīyena. Atha kho so upāsako sāvatthiyaṁ taṁ karaṇīyaṁ tīretvā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Now at that time a certain lay follower from Icchānaṅgalaka arrived at Sāvatthī on some business. Having concluded his business in Sāvatthī he went to the Buddha, bowed, and sat down to one side."
+    },
+    {
+      "from": "ud2.5:1.5",
+      "to": "ud2.5:1.6",
+      "en": "The Buddha said to him, \"It's been a long time since you found a chance to come here.\"",
+      "pali": "Ekamantaṁ nisinnaṁ kho taṁ upāsakaṁ bhagavā etadavoca: “cirassaṁ kho tvaṁ, upāsaka, imaṁ pariyāyamakāsi yadidaṁ idhāgamanāyā”ti.",
+      "sujato": "The Buddha said this to him: “It’s been a long time, lay follower, since you took the opportunity to come here.”"
+    },
+    {
+      "from": "ud2.5:2.1",
+      "to": "ud2.5:2.1",
+      "en": "\"I've wanted to come and see you for a long time, sir. But I've been busy with one duty after another, so I couldn't.\"",
+      "pali": "“Cirapaṭikāhaṁ, bhante, bhagavantaṁ dassanāya upasaṅkamitukāmo, api cāhaṁ kehici kehici kiccakaraṇīyehi byāvaṭo. Evāhaṁ nāsakkhiṁ bhagavantaṁ dassanāya upasaṅkamitun”ti.",
+      "sujato": "“For a long time I’ve wanted to come and see the Buddha, but I wasn’t able, being prevented by my many duties and responsibilities.”"
+    },
+    {
+      "from": "ud2.5:3.1",
+      "to": "ud2.5:3.1",
+      "en": "The Buddha understood what this meant, and he was moved to say this verse:",
+      "pali": "Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi:",
+      "sujato": "Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment:"
+    },
+    {
+      "from": "ud2.5:4.1",
+      "to": "ud2.5:4.4",
+      "en": "> \"How happy it is to have nothing,  \n> for someone who has understood the teaching and learned much.  \n> Look how someone who has things is troubled,  \n> a person tied to other people.\"",
+      "pali": "“Sukhaṁ vata tassa na hoti kiñci, Saṅkhātadhammassa bahussutassa; Sakiñcanaṁ passa vihaññamānaṁ, Jano janasmiṁ paṭibandharūpo”ti.",
+      "sujato": "“One who has nothing is happy indeed, a learned person who has appraised the teaching. See how troubled are those with attachments, a person bound tight to people.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud2.5:4.5",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ud2.5:4.1",
+        "problem": "\"Taken the teaching's measure\" is an obscure idiom that hides the plain sense of having understood the teaching, it swaps the order of the two qualities, and \"How happy they are, the one who\" is awkward English.",
+        "pali": "Sukhaṁ vata tassa na hoti kiñci, Saṅkhātadhammassa bahussutassa",
+        "before": "> \"How happy they are, the one who has nothing,  \n> who has learned much and taken the teaching's measure.  \n> Look how someone who has things is troubled,  \n> a person tied to other people.\""
+      }
+    ],
+    "open_questions": [
+      "4.1: \"tassa na hoti kiñci\" can mean owning nothing, or having nothing that one holds on to as \"mine\". I kept the literal \"has nothing\", and \"has things\" for sakiñcanaṁ in 4.3, where Sujato has \"attachments\". The commentary's reading also takes in inner attachments such as greed.",
+      "4.1: The line could also be read as \"happiness belongs to the one who has nothing\", or as \"nothing is truly happiness for him\". I followed the first sense, as Sujato does, because of the contrast with sakiñcanaṁ in 4.3.",
+      "4.2: \"saṅkhātadhammassa\" is read here as one who has fully weighed up or understood the teaching. Dhamma could also mean \"things\" in general: one who has understood how things are.",
+      "4.4: \"paṭibandharūpo\" is taken as \"tied\". Rūpa may only mean \"by nature\" or may add emphasis (Sujato: \"bound tight\"). Some editions have a different reading in this line, such as \"paṭibaddharūpo\", with much the same sense.",
+      "1.3: \"icchānaṅgalako\" is an adjective meaning \"from Icchānaṅgala\", so I used Icchānaṅgala as the place name. Sujato prints Icchānaṅgalaka.",
+      "In 4.1 and 4.3, kiñci and sakiñcana can mean owning things, or having inner attachments (greed, hatred and confusion are elsewhere called kiñcana). The translation keeps the literal \"has nothing\" and \"has things\". Should a note mention the inner sense?",
+      "In 4.2, saṅkhātadhamma is read here as someone who has understood the teaching. It can also be taken as someone who has fully understood how things are, meaning a fully awakened person. Which reading should the verse favour?"
+    ]
+  }
+}

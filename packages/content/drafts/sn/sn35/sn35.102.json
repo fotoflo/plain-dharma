@@ -1,0 +1,92 @@
+{
+  "uid": "sn35.102",
+  "status": "AI draft, not reviewed",
+  "title": "Let Go of What Isn't Yours",
+  "subtitle": "The Buddha goes through the six senses and says none of it is yours. Told in plain modern English.",
+  "pali_name": "Dutiyanatumhākasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "not-self",
+    "happiness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:59:40.964Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1018,
+    "output_tokens": 2531
+  },
+  "passages": [
+    {
+      "from": "sn35.102:1.1",
+      "to": "sn35.102:1.3",
+      "en": "The Buddha said to the monks:\n\n\"Let go of whatever isn't yours. Letting go of it will do you good and make you happy.\n\n\"And what isn't yours?",
+      "pali": "“Yaṁ, bhikkhave, na tumhākaṁ taṁ pajahatha. Taṁ vo pahīnaṁ hitāya sukhāya bhavissati. Kiñca, bhikkhave, na tumhākaṁ?",
+      "sujato": "“Mendicants, give up what’s not yours. Giving it up will be for your welfare and happiness. And what isn’t yours?"
+    },
+    {
+      "from": "sn35.102:1.4",
+      "to": "sn35.102:1.6",
+      "en": "\"Your eyes aren't yours. Let go of them. Letting go of them will do you good and make you happy.",
+      "pali": "Cakkhu, bhikkhave, na tumhākaṁ. Taṁ pajahatha. Taṁ vo pahīnaṁ hitāya sukhāya bhavissati.",
+      "sujato": "The eye isn’t yours: give it up. Giving it up will be for your welfare and happiness."
+    },
+    {
+      "from": "sn35.102:1.7",
+      "to": "sn35.102:1.15",
+      "en": "\"The things you see aren't yours. Let go of them. The awareness that comes with seeing isn't yours. Let go of it. The contact that comes with seeing isn't yours. Let go of it. Whatever you feel because of that contact, pleasant, painful, or neutral, isn't yours either. Let go of it. Letting go of each of these will do you good and make you happy.\n\n\"It's the same with your ears and sounds, your nose and smells, your tongue and tastes, and your body and what it touches. None of these are yours, and neither is the awareness, the contact, or the feeling that comes with them. Let go of them. Letting go of them will do you good and make you happy.\n\n\"Your mind isn't yours. Your thoughts aren't yours, and neither is the awareness or the contact that comes with thinking. Let go of them. Letting go of them will do you good and make you happy.",
+      "pali": "Rūpā na tumhākaṁ. Te pajahatha. Te vo pahīnā hitāya sukhāya bhavissanti. Cakkhuviññāṇaṁ na tumhākaṁ. Taṁ pajahatha. Taṁ vo pahīnaṁ hitāya sukhāya bhavissati. Cakkhusamphasso na tumhākaṁ. Taṁ pajahatha. So vo pahīno hitāya sukhāya bhavissati …pe…",
+      "sujato": "Sights … Eye consciousness … Eye contact …"
+    },
+    {
+      "from": "sn35.102:1.16",
+      "to": "sn35.102:1.18",
+      "en": "\"And whatever you feel because of that contact in the mind, pleasant, painful, or neutral, isn't yours either. Let go of it. Letting go of it will do you good and make you happy.",
+      "pali": "yampidaṁ manosamphassapaccayā uppajjati vedayitaṁ sukhaṁ vā dukkhaṁ vā adukkhamasukhaṁ vā tampi na tumhākaṁ. Taṁ pajahatha. Taṁ vo pahīnaṁ hitāya sukhāya bhavissati.",
+      "sujato": "The pleasant, painful, or neutral feeling that arises dependent on mind contact isn’t yours: give it up. Giving it up will be for your welfare and happiness."
+    },
+    {
+      "from": "sn35.102:1.19",
+      "to": "sn35.102:1.20",
+      "en": "\"Whatever isn't yours, let go of it. Letting go of it will do you good and make you happy.\"",
+      "pali": "Yampi, bhikkhave, na tumhākaṁ, taṁ pajahatha. Taṁ vo pahīnaṁ hitāya sukhāya bhavissatī”ti.",
+      "sujato": "Give up what’s not yours. Giving it up will be for your welfare and happiness.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn35.102:1.21",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn35.102:1.7",
+        "problem": "The shortened round for the other senses names only awareness and contact, so the feelings that come from hearing, smelling, tasting and touching are dropped, and the mind needs its own round to lead into the next passage.",
+        "pali": "So vo pahīno hitāya sukhāya bhavissati …pe… (standing for the full round of sense, object, awareness, contact and feeling, up to yampidaṁ manosamphassapaccayā uppajjati vedayitaṁ)",
+        "before": "\"The things you see aren't yours. Let go of them. The awareness that comes with seeing isn't yours. Let go of it. The contact that comes with seeing isn't yours. Let go of it. Whatever you feel because of that contact, pleasant, painful, or neutral, isn't yours either. Let go of it. Letting go of each of these will do you good and make you happy.\n\n\"It's the same with your ears and sounds, your nose and smells, your tongue and tastes, your body and what it touches, and your mind and thoughts. None of these are yours, and neither is the awareness or the contact that comes with them. Let go of them. Letting go of them will do you good and make you happy."
+      },
+      {
+        "from": "sn35.102:1.16",
+        "problem": "The Pāli speaks only of feeling that arises from mind contact, but the draft blurs this into feeling from all contact, \"all the way through to contact in the mind\", which is not in the text and is hard to follow.",
+        "pali": "yampidaṁ manosamphassapaccayā uppajjati vedayitaṁ sukhaṁ vā dukkhaṁ vā adukkhamasukhaṁ vā tampi na tumhākaṁ",
+        "before": "\"And whatever you feel because of contact, all the way through to contact in the mind, whether it's pleasant, painful, or neutral, that isn't yours either. Let go of it. Letting go of it will do you good and make you happy."
+      }
+    ],
+    "open_questions": [
+      "The Pāli given here has no opening line naming the speaker. \"The Buddha said to the monks\" is supplied from \"bhikkhave\" and the usual setting of these talks.",
+      "The Pāli abbreviates (…pe…) from eye contact to the feeling that comes from mind contact. The feeling from eye contact and the other five senses are filled in from the standard pattern of this chapter.",
+      "\"Cakkhu\" is singular (\"the eye\"). It is given as \"your eyes\" for natural English, which makes \"your eyes aren't yours\" a sharper paradox than the Pāli. \"The eye isn't yours\" would be closer.",
+      "\"Pajahatha\" can mean \"give up\" or \"abandon\". \"Let go of\" is used here, since other talks (such as SN 22.33) take this giving up as the removal of desire and attachment, not of the senses themselves."
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "uid": "an7.18",
+  "status": "AI draft, not reviewed",
+  "title": "Seeing That Nothing Is Self",
+  "subtitle": "Seven kinds of people who see that nothing at all is self, and how far each of them gets. Told in plain modern English.",
+  "pali_name": "Anattānupassīsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "not-self",
+    "freedom",
+    "wisdom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:52:04.623Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1273,
+    "output_tokens": 4681
+  },
+  "passages": [
+    {
+      "from": "an7.18:1.1",
+      "to": "an7.18:1.1",
+      "en": "The Buddha said to the monks:\n\n\"There are seven kinds of people who deserve gifts, hospitality, offerings, and respect. Nowhere in the world is there a better field for planting good deeds. Which seven?\n\n1. \"Someone lives seeing that nothing at all is self. That's how they perceive things, and that's how they experience them, always, steadily, and without a break. Their mind is set on it, and they go deep into it with wisdom. Everything that poisons the mind comes to an end. In this very life, their heart is free, and they're freed by wisdom. They know it and experience it for themselves.\n2. \"Someone lives seeing that nothing at all is self, in the same way. For them, the end of the mind's poisons and the end of their life come at the very same moment.\n3. \"Someone lives seeing that nothing at all is self, in the same way. They break the five chains that tie people to the lower worlds, and they reach nirvana between one life and the next.\n4. \"Someone does the same and breaks those five chains, and they reach nirvana as soon as they arrive in the next life.\n5. \"Someone does the same and breaks those five chains, and they reach nirvana without extra effort.\n6. \"Someone does the same and breaks those five chains, and they reach nirvana with extra effort.\n7. \"Someone does the same and breaks those five chains, and they head upstream, all the way to the Akaniṭṭha heaven.\n\n\"Those are the seven kinds of people who deserve gifts, hospitality, offerings, and respect. Nowhere in the world is there a better field for planting good deeds.\"\n\n*(The original gives only the opening words here. The rest is filled in from a matching talk a little earlier in the same collection, about seeing that things don't last.)*",
+      "pali": "Sabbesu dhammesu anattānupassī viharati …pe….",
+      "sujato": "“First, take an individual who meditates observing not-self in all things. They perceive not-self and experience not-self. Constantly, continually, and without interruption, they apply the mind and fathom with wisdom. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.18:1.2",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an7.18:1.1",
+        "problem": "\"Upon landing in the next life\" is stiff and repeats Sujato's wording for the fourth person, and the closing note wrongly places the full source talk \"just before\" this one, when it is AN 7.16, two talks earlier.",
+        "pali": "Sabbesu dhammesu anattānupassī viharati …pe…. (filled in from AN 7.16: sabbesu saṅkhāresu aniccānupassī viharati … upahaccaparinibbāyī hoti)",
+        "before": "The Buddha said to the monks:\n\n\"There are seven kinds of people who deserve gifts, hospitality, offerings, and respect. Nowhere in the world is there a better field for planting good deeds. Which seven?\n\n1. \"Someone lives seeing that nothing at all is self. That's how they perceive things, and that's how they experience them, always, steadily, and without a break. Their mind is set on it, and they go deep into it with wisdom. Everything that poisons the mind comes to an end. In this very life, their heart is free, and they're freed by wisdom. They know it and experience it for themselves.\n2. \"Someone lives seeing that nothing at all is self, in the same way. For them, the end of the mind's poisons and the end of their life come at the very same moment.\n3. \"Someone lives seeing that nothing at all is self, in the same way. They break the five chains that tie people to the lower worlds, and they reach nirvana between one life and the next.\n4. \"Someone does the same and breaks those five chains, and they reach nirvana upon landing in the next life.\n5. \"Someone does the same and breaks those five chains, and they reach nirvana without extra effort.\n6. \"Someone does the same and breaks those five chains, and they reach nirvana with extra effort.\n7. \"Someone does the same and breaks those five chains, and they head upstream, all the way to the Akaniṭṭha heaven.\n\n\"Those are the seven kinds of people who deserve gifts, hospitality, offerings, and respect. Nowhere in the world is there a better field for planting good deeds.\"\n\n*(The original gives only the opening words here. The rest is filled in from a matching talk just before it, about seeing that things don't last.)*"
+      }
+    ],
+    "open_questions": [
+      "The source segment is only 'Sabbesu dhammesu anattānupassī viharati …pe….' The opening, the seven people and the closing are filled in from the parallel AN 7.16 (Aniccānupassī), which was not supplied and was recalled from memory. Please check the expansion against the AN 7.16 Pāli, or cut it back if you want only the words printed in this segment.",
+      "Sabbesu dhammesu ('in all things') is wider than sabbesu saṅkhāresu ('in all conditioned things'), the wording used for impermanence in AN 7.16. 'Nothing at all is self' is meant to keep that wider scope.",
+      "Upahaccaparinibbāyī (person 4) is disputed. It is read here as reaching nirvana 'upon landing' in the next life, close to Sujato's reading. The commentarial tradition takes it as reaching nirvana after the midpoint of that next life.",
+      "Āsavā is given as 'everything that poisons the mind' and 'the mind's poisons'. There is no house word for it, so please confirm or choose one.",
+      "The Pāli of this talk is only \"Sabbesu dhammesu anattānupassī viharati …pe….\" The seven people are filled in from AN 7.16. Is the full expansion wanted here, or a shorter version that points to that talk?",
+      "antarāparinibbāyī (third person): the draft follows the reading \"between one life and the next\". The Theravāda commentaries take it as reaching nirvana in the first half of the next life. Which should be used?",
+      "upahaccaparinibbāyī (fourth person): \"as soon as they arrive in the next life\" follows the simile of the spark that goes out on hitting the ground (AN 7.55). The commentaries take it as reaching nirvana after the midpoint of the next life. Which should be used?",
+      "asaṅkhāraparinibbāyī and sasaṅkhāraparinibbāyī (fifth and sixth persons): is \"without / with extra effort\" the best plain wording for saṅkhāra here?"
+    ]
+  }
+}

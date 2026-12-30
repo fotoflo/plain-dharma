@@ -1,0 +1,70 @@
+{
+  "uid": "an4.112",
+  "status": "AI draft, not reviewed",
+  "title": "Four Qualities of a Royal Horse",
+  "subtitle": "The Buddha names four qualities that a king's finest horse and a good monk share. Told in plain modern English.",
+  "pali_name": "Javasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "honesty",
+    "patience",
+    "generosity"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:11:45.927Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1041,
+    "output_tokens": 3056
+  },
+  "passages": [
+    {
+      "from": "an4.112:1.1",
+      "to": "an4.112:1.4",
+      "en": "The Buddha said to the monks:\n\n\"When a king's fine thoroughbred horse has four qualities, it's worthy of a king, right for a king's own use, and counted as part of what makes him a king. Which four?\n\n1. Honesty\n2. Speed\n3. Patience\n4. Gentleness\n\n\"With these four qualities, a king's fine thoroughbred is worthy of a king, right for a king's own use, and counted as part of what makes him a king.",
+      "pali": "“Catūhi, bhikkhave, aṅgehi samannāgato rañño bhadro assājānīyo rājāraho hoti rājabhoggo, rañño aṅganteva saṅkhaṁ gacchati. Katamehi catūhi? Ajjavena, javena, khantiyā, soraccena— imehi kho, bhikkhave, catūhi aṅgehi samannāgato rañño bhadro assājānīyo rājāraho hoti, rājabhoggo, rañño aṅganteva saṅkhaṁ gacchati.",
+      "sujato": "“Mendicants, a fine royal thoroughbred with four factors is worthy of a king, fit to serve a king, and reckoned a factor of kingship. What four? Integrity, speed, patience, and gentleness. A fine royal thoroughbred with these four factors is worthy of a king. …"
+    },
+    {
+      "from": "an4.112:2.1",
+      "to": "an4.112:2.4",
+      "en": "\"In the same way, when a monk has four qualities, he's worthy of offerings, worthy of hospitality, worthy of gifts, and worthy of being greeted with joined palms. He's the best field in the world for planting good deeds. Which four?\n\n1. Honesty\n2. Speed\n3. Patience\n4. Gentleness\n\n\"With these four qualities, a monk is worthy of offerings, hospitality, gifts, and a greeting with joined palms. He's the best field in the world for planting good deeds.\"\n\n*(The original calls him a \"field of merit\": giving to him is like planting seeds in good soil. The good you do bears fruit for you later.)*",
+      "pali": "Evamevaṁ kho, bhikkhave, catūhi dhammehi samannāgato bhikkhu āhuneyyo hoti …pe… anuttaraṁ puññakkhettaṁ lokassa. Katamehi catūhi? Ajjavena, javena, khantiyā, soraccena— imehi kho, bhikkhave, catūhi dhammehi samannāgato bhikkhu āhuneyyo hoti …pe… anuttaraṁ puññakkhettaṁ lokassā”ti.",
+      "sujato": "In the same way, a mendicant with four qualities is worthy of offerings dedicated to the gods, worthy of hospitality, worthy of a religious donation, worthy of veneration with cupped palms, and is the supreme field of merit for the world. What four? Integrity, speed, patience, and gentleness. A mendicant with these four qualities … is the supreme field of merit for the world.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.112:2.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.112:1.1",
+        "problem": "\"Worthy of a king, fit to serve a king\" repeats Sujato's phrase word for word, and rājabhoggo means a horse for the king's use, which can be said more directly.",
+        "pali": "rājāraho hoti rājabhoggo",
+        "before": "The Buddha said to the monks:\n\n\"When a king's fine thoroughbred horse has four qualities, it's worthy of a king, fit to serve a king, and counted as part of what makes him a king. Which four?\n\n1. Honesty\n2. Speed\n3. Patience\n4. Gentleness\n\n\"With these four qualities, a king's fine thoroughbred is worthy of a king, fit to serve a king, and counted as part of what makes him a king."
+      }
+    ],
+    "open_questions": [
+      "Ajjava literally means 'straightness'. For a horse it may mean running straight or being without tricks; for a monk, being honest and upright. 'Honesty' is used for both so that the two lists match, as they do in the Pāli.",
+      "Java ('speed') is not explained here for the monk. Elsewhere in the Aṅguttara Nikāya (such as AN 3.96 and AN 4.259) a monk's speed is explained as truly understanding the four truths, and the commentary takes it as quickness of understanding. The translation keeps the plain word 'speed' and adds no explanation.",
+      "Rañño aṅga is literally 'a limb' or 'factor' of the king. It is read here as one of the things that make up kingship, in line with Sujato's reading.",
+      "The Pāli abbreviates the monk's description with …pe…. It has been filled in from the standard formula: āhuneyyo pāhuneyyo dakkhiṇeyyo añjalikaraṇīyo anuttaraṁ puññakkhettaṁ lokassa.",
+      "The opening 'The Buddha said to the monks' is not in the segments. It is supplied from the address 'bhikkhave', following the published talks.",
+      "Ajjava literally means straightness. \"Honesty\" suits the monk but may sound odd for a horse. Would \"Straightness\" or \"Being straightforward\" serve better in both lists? The word should stay the same in both, since the Pāli repeats it.",
+      "Java (speed) is not explained for the monk. It may mean quickness of understanding, but the text here doesn't say so, so the draft's plain \"Speed\" has been kept. Should a note be added?",
+      "Rañño aṅganteva saṅkhaṁ gacchati could mean a factor of kingship or, more literally, a limb of the king. Is \"counted as part of what makes him a king\" the preferred reading?"
+    ]
+  }
+}

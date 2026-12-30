@@ -1,0 +1,65 @@
+{
+  "uid": "an4.92",
+  "status": "AI draft, not reviewed",
+  "title": "Calm and Insight: Four Kinds of People",
+  "subtitle": "Some people have a calm mind, some have deep insight, some have neither, and some have both. Told in plain modern English.",
+  "pali_name": "Paṭhamasamādhisutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "wisdom",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:08:58.272Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0647,
+    "output_tokens": 1219
+  },
+  "passages": [
+    {
+      "from": "an4.92:1.1",
+      "to": "an4.92:1.2",
+      "en": "\"Monks, there are four kinds of people in the world. Which four?",
+      "pali": "“Cattārome, bhikkhave, puggalā santo saṁvijjamānā lokasmiṁ. Katame cattāro?",
+      "sujato": "“Mendicants, these four individuals are found in the world. What four?"
+    },
+    {
+      "from": "an4.92:1.3",
+      "to": "an4.92:1.6",
+      "en": "1. \"One person has inner calm of mind, but not the higher wisdom that sees into how things are.\n2. \"Another has the higher wisdom that sees into how things are, but not inner calm of mind.\n3. \"Another has neither inner calm of mind nor the higher wisdom that sees into how things are.\n4. \"And another has both inner calm of mind and the higher wisdom that sees into how things are.\n\n*(These two are often called samatha, or calm, and vipassanā, or insight.)*",
+      "pali": "Idha, bhikkhave, ekacco puggalo lābhī hoti ajjhattaṁ cetosamathassa, na lābhī adhipaññādhammavipassanāya. Idha pana, bhikkhave, ekacco puggalo lābhī hoti adhipaññādhammavipassanāya, na lābhī ajjhattaṁ cetosamathassa. Idha pana, bhikkhave, ekacco puggalo na ceva lābhī hoti ajjhattaṁ cetosamathassa na ca lābhī adhipaññādhammavipassanāya. Idha pana, bhikkhave, ekacco puggalo lābhī ceva hoti ajjhattaṁ cetosamathassa lābhī ca adhipaññādhammavipassanāya.",
+      "sujato": "One individual has internal serenity of heart, but not the higher wisdom of discernment of principles. One individual has the higher wisdom of discernment of principles, but not internal serenity of heart. One individual has neither internal serenity of heart, nor the higher wisdom of discernment of principles. One individual has both internal serenity of heart, and the higher wisdom of discernment of principles."
+    },
+    {
+      "from": "an4.92:1.7",
+      "to": "an4.92:1.7",
+      "en": "\"Those are the four kinds of people in the world.\"",
+      "pali": "Ime kho, bhikkhave, cattāro puggalā santo saṁvijjamānā lokasmin”ti.",
+      "sujato": "These are the four individuals found in the world.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.92:1.8",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "adhipaññādhammavipassanā: the compound can be read as 'insight into things (dhammas) that belongs to higher wisdom' or as 'higher wisdom, that is, insight into principles' (Sujato: 'the higher wisdom of discernment of principles'). The commentary takes it as insight that comprehends conditioned things. I used 'the higher wisdom that sees into how things are', taking dhamma as things or how they are, not as the Buddha's teaching.",
+      "The Pāli given names no speaker or setting. It addresses 'bhikkhave' (monks), so the Buddha is presumably speaking, but I did not add 'The Buddha said to the monks'. Published talks such as 'Trades' do open that way, so an editor may want to add it.",
+      "The compound adhipaññādhammavipassanā can be read as 'insight into phenomena that belongs to the higher wisdom' or as 'the higher wisdom, namely insight into phenomena (or principles)'. The draft's 'the higher wisdom that sees into how things are' covers both loosely. Is that acceptable, or should dhamma be made more explicit?"
+    ]
+  }
+}

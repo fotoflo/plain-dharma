@@ -1,0 +1,85 @@
+{
+  "uid": "sn14.36",
+  "status": "AI draft, not reviewed",
+  "title": "When the Elements Arise",
+  "subtitle": "A very short talk on earth, water, fire, and air, and how suffering comes and goes with them. Told in plain modern English.",
+  "pali_name": "Uppādasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "cause and effect",
+    "impermanence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:52:43.170Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0813,
+    "output_tokens": 1817
+  },
+  "passages": [
+    {
+      "from": "sn14.36:1.1",
+      "to": "sn14.36:1.2",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"When the earth element arises, lasts, comes into being, and appears, that is suffering arising, diseases lasting, and old age and death appearing.",
+      "pali": "Sāvatthiyaṁ viharati. “Yo, bhikkhave, pathavīdhātuyā uppādo ṭhiti abhinibbatti pātubhāvo, dukkhasseso uppādo rogānaṁ ṭhiti jarāmaraṇassa pātubhāvo.",
+      "sujato": "At Sāvatthī. “Mendicants, the arising, continuation, and manifestation and regeneration of the earth element is the arising of suffering, the continuation of diseases, and the manifestation of old age and death."
+    },
+    {
+      "from": "sn14.36:1.3",
+      "to": "sn14.36:1.5",
+      "en": "\"It's the same with the water element, the fire element, and the air element. When each of them arises, lasts, comes into being, and appears, that is suffering arising, diseases lasting, and old age and death appearing.",
+      "pali": "Yo āpodhātuyā …pe… yo tejodhātuyā … yo vāyodhātuyā uppādo ṭhiti abhinibbatti pātubhāvo, dukkhasseso uppādo rogānaṁ ṭhiti jarāmaraṇassa pātubhāvo.",
+      "sujato": "The arising, continuation, and manifestation and regeneration of the water element … The arising, continuation, and manifestation and regeneration of the fire element … The arising, continuation, and manifestation and regeneration of the air element is the arising of suffering, the continuation of diseases, and the manifestation of old age and death."
+    },
+    {
+      "from": "sn14.36:2.1",
+      "to": "sn14.36:2.1",
+      "en": "\"But when the earth element ends, settles down, and disappears, that is suffering ending, diseases settling down, and old age and death disappearing.",
+      "pali": "Yo ca kho, bhikkhave, pathavīdhātuyā nirodho vūpasamo atthaṅgamo, dukkhasseso nirodho rogānaṁ vūpasamo jarāmaraṇassa atthaṅgamo.",
+      "sujato": "The cessation, settling, and disappearance of the earth element is the cessation of suffering, the settling of diseases, and the disappearance of old age and death."
+    },
+    {
+      "from": "sn14.36:2.2",
+      "to": "sn14.36:2.4",
+      "en": "\"It's the same with the water element, the fire element, and the air element. When each of them ends, settles down, and disappears, that is suffering ending, diseases settling down, and old age and death disappearing.\"",
+      "pali": "Yo āpodhātuyā …pe… yo tejodhātuyā … yo vāyodhātuyā nirodho vūpasamo atthaṅgamo, dukkhasseso nirodho rogānaṁ vūpasamo jarāmaraṇassa atthaṅgamo”ti.",
+      "sujato": "The cessation, settling, and disappearance of the water element … The cessation, settling, and disappearance of the fire element … The cessation, settling, and disappearance of the air element is the cessation of suffering, the settling of diseases, and the disappearance of old age and death.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn14.36:2.5",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn14.36:1.1",
+        "problem": "\"Is reborn\" makes the earth element sound like a being that dies and is born again, but abhinibbatti here means being produced or coming into being.",
+        "pali": "pathavīdhātuyā uppādo ṭhiti abhinibbatti pātubhāvo",
+        "before": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"When the earth element arises, lasts, is reborn, and appears, that is suffering arising, diseases lasting, and old age and death appearing."
+      },
+      {
+        "from": "sn14.36:1.3",
+        "problem": "The same mistake is repeated for the other three elements: \"is reborn\" over-reads abhinibbatti, which means being produced or coming into being.",
+        "pali": "vāyodhātuyā uppādo ṭhiti abhinibbatti pātubhāvo",
+        "before": "\"It's the same with the water element, the fire element, and the air element. When each of them arises, lasts, is reborn, and appears, that is suffering arising, diseases lasting, and old age and death appearing."
+      }
+    ],
+    "open_questions": [
+      "Abhinibbatti: translated as 'is reborn', since the word often means being produced again in a new life. It could also mean simply 'is produced'. The Pāli gives four terms for the element (uppādo, ṭhiti, abhinibbatti, pātubhāvo) but only three matching results, so abhinibbatti has no counterpart in the second half. The translation keeps that mismatch.",
+      "The Pāli does not name the speaker or say 'the Buddha said to the monks'. This is supplied from the address 'bhikkhave' and the standard setting.",
+      "Abhinibbatti can mean simply 'production, coming into being', or, in passages about beings, 'rebirth'. Applied to the elements, 'comes into being' seems safest, but should the wording hint at renewed existence, as Sujato's 'regeneration' does?"
+    ]
+  }
+}

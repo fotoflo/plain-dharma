@@ -1,0 +1,63 @@
+{
+  "uid": "thag1.46",
+  "status": "AI draft, not reviewed",
+  "title": "Samiddhi's Verse",
+  "subtitle": "A monk tells someone who is trying to scare him that it won't work. Told in plain modern English.",
+  "pali_name": "Samiddhittheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "fear",
+    "faith",
+    "mindfulness",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:10:20.522Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0684,
+    "output_tokens": 1767
+  },
+  "passages": [
+    {
+      "from": "thag1.46:1.1",
+      "to": "thag1.46:1.6",
+      "en": "> \"Out of faith I left home  \n> for the homeless life.  \n> I've grown in mindfulness and wisdom,  \n> and my mind is steady and still.  \n> Conjure up any shapes you like.  \n> You will never shake me.\"",
+      "pali": "“Saddhāyāhaṁ pabbajito, Agārasmānagāriyaṁ; Sati paññā ca me vuḍḍhā, Cittañca susamāhitaṁ; Kāmaṁ karassu rūpāni, Neva maṁ byādhayissasī”ti.",
+      "sujato": "I went forth out of faith from the lay life to homelessness. My mindfulness and wisdom have grown, my mind is serene. Make whatever illusions you want, it doesn’t bother me."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.46:1.7",
+      "pali": "… Samiddhitthero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.46:1.1",
+        "problem": "The line \"My mindfulness and wisdom have grown\" is word for word Sujato's; the meaning is right, but it needs our own wording.",
+        "pali": "Sati paññā ca me vuḍḍhā",
+        "before": "> \"Out of faith I left home  \n> for the homeless life.  \n> My mindfulness and wisdom have grown,  \n> and my mind is steady and still.  \n> Conjure up any shapes you like.  \n> You will never shake me.\""
+      }
+    ],
+    "open_questions": [
+      "The verse doesn't say who \"you\" is. The commentary, and the parallel story in SN 4.22, say Samiddhi is speaking to Māra, who had made a terrifying noise to frighten him. The translation leaves the listener unnamed, but the subtitle's \"someone who is trying to scare him\" relies on that background. Should a short note name Māra?",
+      "\"Rūpāni\" (1.5) literally means forms or shapes. Here it is taken as frightening appearances conjured up by the one addressed, which fits the background story. Sujato has \"illusions\".",
+      "\"Byādhayissasi\" (1.6) is read as \"you will make tremble, shake, or distress\", a second person future, so the line is \"you will never shake me\". Sujato's \"it doesn't bother me\" is looser. Some editions may spell the verb differently, which should be checked.",
+      "\"Susamāhitaṁ\" (1.4) means well collected or concentrated. It is given as \"steady and still\", where Sujato has \"serene\".",
+      "The verse doesn't say who is being addressed. The parallel in SN 4.22 has Samiddhi speaking to Māra, who is trying to frighten him. Should an italic note say so, or is the subtitle's \"someone who is trying to scare him\" enough?",
+      "\"Rūpāni\" is read here as shapes or apparitions made to frighten him, which fits the SN 4.22 story. Is \"shapes\" the best plain word, or would \"frightening shapes\" say more than the Pāli does?",
+      "\"Byādhayissasi\" is read here as \"make me tremble\" or \"shake me\"; it could also be taken as \"trouble\" or \"distress\" me. Is \"shake\" the best choice?"
+    ]
+  }
+}

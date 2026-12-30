@@ -1,0 +1,49 @@
+{
+  "uid": "sn36.30",
+  "status": "AI draft, not reviewed",
+  "title": "Three Kinds of Feeling",
+  "subtitle": "The Buddha names the three feelings, in one of his shortest talks. Told in plain modern English.",
+  "pali_name": "Suddhikasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "pain",
+    "happiness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:54:31.232Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0485,
+    "output_tokens": 844
+  },
+  "passages": [
+    {
+      "from": "sn36.30:1.1",
+      "to": "sn36.30:1.4",
+      "en": "\"Monks, there are three feelings. Which three?\n\n1. Pleasant feeling\n2. Painful feeling\n3. Feeling that's neither painful nor pleasant\n\n\"Those are the three feelings.\"",
+      "pali": "“Tisso imā, bhikkhave, vedanā. Katamā tisso? Sukhā vedanā, dukkhā vedanā, adukkhamasukhā vedanā— imā kho, bhikkhave, tisso vedanā”ti.",
+      "sujato": "“Mendicants, there are these three feelings. What three? Pleasant, painful, and neutral feelings. These are the three feelings.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn36.30:1.5",
+      "pali": "Dasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli given here names no speaker or place. The translation leaves the speaker unnamed in the text, and the subtitle credits the Buddha, as is standard for this collection. You may want to add \"The Buddha said to the monks:\" to match the other short talks.",
+      "The third feeling, adukkhamasukhā, is translated literally as \"neither painful nor pleasant\". The published talks use \"neutral\" for the same term, so you may prefer that for consistency."
+    ]
+  }
+}

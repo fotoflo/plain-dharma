@@ -1,0 +1,100 @@
+{
+  "uid": "sn9.1",
+  "status": "AI draft, not reviewed",
+  "title": "The Monk Whose Mind Wandered",
+  "subtitle": "A monk goes to the woods to be alone but can't stop thinking about home life, until a god speaks up. Told in plain modern English.",
+  "pali_name": "Vivekasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "mindfulness",
+    "solitude",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:20:49.521Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1137,
+    "output_tokens": 3078
+  },
+  "passages": [
+    {
+      "from": "sn9.1:1.1",
+      "to": "sn9.1:1.3",
+      "en": "A monk was once staying in a forest in the land of Kosala. He had gone off to spend the day in meditation, but he kept thinking bad, harmful thoughts tied up with home life.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ aññataro bhikkhu kosalesu viharati aññatarasmiṁ vanasaṇḍe. Tena kho pana samayena so bhikkhu divāvihāragato pāpake akusale vitakke vitakketi gehanissite.",
+      "sujato": "So I have heard. At one time one of the mendicants was staying in the land of the Kosalans in a certain forest grove. Now at that time that mendicant, during their day’s meditation, was thinking bad, unskillful thoughts to do with the domestic life."
+    },
+    {
+      "from": "sn9.1:1.4",
+      "to": "sn9.1:1.4",
+      "en": "A god who lived in that forest cared about the monk and wanted what was good for him. Hoping to shake him up, the god went to him and spoke in verse:",
+      "pali": "Atha kho yā tasmiṁ vanasaṇḍe adhivatthā devatā tassa bhikkhuno anukampikā atthakāmā taṁ bhikkhuṁ saṁvejetukāmā yena so bhikkhu tenupasaṅkami; upasaṅkamitvā taṁ bhikkhuṁ gāthāhi ajjhabhāsi:",
+      "sujato": "The deity haunting that forest had sympathy for that mendicant, and wanted what’s best for them. So they approached that mendicant wanting to stir them up, and addressed them in verse:"
+    },
+    {
+      "from": "sn9.1:2.1",
+      "to": "sn9.1:2.4",
+      "en": "> \"You came to the woods because you wanted to be alone,  \n> but your mind keeps running off outside.  \n> You're a person: let go of your desire for people.  \n> Then you'll be happy, free from wanting.",
+      "pali": "“Vivekakāmosi vanaṁ paviṭṭho, Atha te mano niccharatī bahiddhā; Jano janasmiṁ vinayassu chandaṁ, Tato sukhī hohisi vītarāgo.",
+      "sujato": "“You entered the woods desiring seclusion, yet your mind strays to outward things. As a person, dispel the desire for people; then you’ll be happy, free of greed."
+    },
+    {
+      "from": "sn9.1:3.1",
+      "to": "sn9.1:3.4",
+      "en": "> \"Give up your discontent, and be mindful.  \n> Let us remind you of the way good people live.  \n> The dust of the abyss is hard to cross.  \n> Don't let the dust of desire drag you down.",
+      "pali": "Aratiṁ pajahāsi sato, Bhavāsi sataṁ taṁ sārayāmase; Pātālarajo hi duttaro, Mā taṁ kāmarajo avāhari.",
+      "sujato": "Give up discontent; be mindful; let us remind you to be mindful. The dusty abyss is so hard to cross; don’t let sensual dust drag you down."
+    },
+    {
+      "from": "sn9.1:4.1",
+      "to": "sn9.1:4.4",
+      "en": "> \"When a bird is covered in dirt,  \n> it gives a shake, and the dust that clings to it falls away.  \n> In the same way, a monk who is mindful and makes an effort  \n> gives a shake, and the dust that clings to him falls away.\"",
+      "pali": "Sakuṇo yathā paṁsukunthito, Vidhunaṁ pātayati sitaṁ rajaṁ; Evaṁ bhikkhu padhānavā satimā, Vidhunaṁ pātayati sitaṁ rajan”ti.",
+      "sujato": "Just as a bird strewn with dirt sheds that clingy dust with a shake; so too, an energetic, mindful mendicant sheds that clingy dust with a shake.”"
+    },
+    {
+      "from": "sn9.1:5.1",
+      "to": "sn9.1:5.1",
+      "en": "Shaken up by the god, the monk was filled with urgency.",
+      "pali": "Atha kho so bhikkhu tāya devatāya saṁvejito saṁvegamāpādīti.",
+      "sujato": "Impelled by that deity, that mendicant was struck with a sense of urgency."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn9.1:4.1",
+        "problem": "The Pāli makes an explicit comparison (\"just as a bird... so a monk\"), but the draft drops it and leaves two unconnected statements.",
+        "pali": "Sakuṇo yathā paṁsukunthito ... Evaṁ bhikkhu padhānavā satimā",
+        "before": "> \"A bird covered in dirt  \n> gives a shake, and the dust that clings to it falls away.  \n> A monk who is mindful and makes an effort  \n> gives a shake, and the dust that clings to him falls away.\""
+      },
+      {
+        "from": "sn9.1:5.1",
+        "problem": "\"To practice\" is added: the Pāli says only that the monk was stirred and came to feel urgency, not what the urgency was about.",
+        "pali": "saṁvejito saṁvegamāpādi",
+        "before": "Shaken up by the god, the monk felt how urgent it was to practice."
+      }
+    ],
+    "open_questions": [
+      "3.2 (Bhavāsi sataṁ taṁ sārayāmase): the line is difficult and its readings vary. 'Sataṁ' can be taken as 'mindful' (Sujato: 'let us remind you to be mindful') or as the genitive plural 'of the good'. I chose 'the way good people live', which avoids repeating 'sato' from the line before, but the other reading is also possible.",
+      "3.1 (pajahāsi) and 3.2 (bhavāsi): these can be read as statements, commands or subjunctives. I took them together as a command: 'Give up your discontent, and be mindful.'",
+      "2.3 (Jano janasmiṁ): I took 'jano' as the monk himself, 'you, a person', with desire directed at other people. The line is terse and the exact force of 'jano' is uncertain.",
+      "3.3 (Pātālarajo): literally 'abyss-dust'. I kept the image as it stands. It could also be put as 'the dusty abyss'.",
+      "5.1 (saṁvegamāpādi): saṁvega is a shock or sense of urgency. The Pāli doesn't say what the urgency is about, so 'to practice' is supplied to make the English clear. Consider 'was struck by a sense of urgency' if that is too much.",
+      "1.4 (devatā): the word is grammatically feminine but doesn't settle the deity's sex, so I used 'the god' and avoided a pronoun.",
+      "3.2 \"sataṁ taṁ sārayāmase\": sataṁ can be read as \"of the good\" (let us remind you of the way of good people, as in the draft) or as \"mindful\" (let us remind you to be mindful, as Sujato takes it). Both readings have support, so the draft was left as it is. Which should we print?",
+      "2.3 \"Jano janasmiṁ vinayassu chandaṁ\": the draft takes jano as the monk himself (\"You're a person: let go of your desire for people\"). Is that the best reading, and is it clear enough to a new reader?"
+    ]
+  }
+}

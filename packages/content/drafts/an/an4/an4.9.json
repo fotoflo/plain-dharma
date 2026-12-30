@@ -1,0 +1,89 @@
+{
+  "uid": "an4.9",
+  "status": "AI draft, not reviewed",
+  "title": "Four Things That Start Craving",
+  "subtitle": "The Buddha names four things that make craving start up in a monk, and what to do once you see the danger. Told in plain modern English.",
+  "pali_name": "Taṇhuppādasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "rebirth",
+    "suffering",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:53:07.465Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0918,
+    "output_tokens": 2312
+  },
+  "passages": [
+    {
+      "from": "an4.9:1.1",
+      "to": "an4.9:1.2",
+      "en": "\"Monks, there are four ways that craving starts up in a monk. Which four?",
+      "pali": "“Cattārome, bhikkhave, taṇhuppādā yattha bhikkhuno taṇhā uppajjamānā uppajjati. Katame cattāro?",
+      "sujato": "“Mendicants, there are four things that give rise to craving in a mendicant. What four?"
+    },
+    {
+      "from": "an4.9:1.3",
+      "to": "an4.9:1.6",
+      "en": "1. \"It starts up over robes.\n2. \"It starts up over the food he's given.\n3. \"It starts up over a place to stay.\n4. \"It starts up over being reborn as this or that.",
+      "pali": "Cīvarahetu vā, bhikkhave, bhikkhuno taṇhā uppajjamānā uppajjati; piṇḍapātahetu vā, bhikkhave, bhikkhuno taṇhā uppajjamānā uppajjati; senāsanahetu vā, bhikkhave, bhikkhuno taṇhā uppajjamānā uppajjati; itibhavābhavahetu vā, bhikkhave, bhikkhuno taṇhā uppajjamānā uppajjati.",
+      "sujato": "For the sake of robes, almsfood, lodgings, or rebirth in this or that state."
+    },
+    {
+      "from": "an4.9:1.7",
+      "to": "an4.9:1.7",
+      "en": "\"Those are the four ways that craving starts up in a monk.",
+      "pali": "Ime kho, bhikkhave, cattāro taṇhuppādā yattha bhikkhuno taṇhā uppajjamānā uppajjatīti.",
+      "sujato": "These are the four things that give rise to craving in a mendicant."
+    },
+    {
+      "from": "an4.9:2.1",
+      "to": "an4.9:2.4",
+      "en": "> \"With craving as a companion,  \n> a person wanders on and on, from life to life.  \n> Now in this state, now in another,  \n> they never get beyond the wandering.",
+      "pali": "Taṇhā dutiyo puriso, dīghamaddhāna saṁsaraṁ; Itthabhāvaññathābhāvaṁ, saṁsāraṁ nātivattati.",
+      "sujato": "Craving is a person’s partner as they transmigrate on this long journey. They go from this state to another, but don’t escape transmigration."
+    },
+    {
+      "from": "an4.9:3.1",
+      "to": "an4.9:3.4",
+      "en": "> \"Knowing this danger,  \n> that craving is where suffering comes from,  \n> free of craving, holding on to nothing,  \n> a monk should wander, mindful.\"",
+      "pali": "Evamādīnavaṁ ñatvā, Taṇhaṁ dukkhassa sambhavaṁ; Vītataṇho anādāno, Sato bhikkhu paribbaje”ti.",
+      "sujato": "Knowing this drawback— that craving is the cause of suffering— rid of craving, free of grasping, a mendicant would wander mindful.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.9:3.5",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.9:1.3",
+        "problem": "\"Because of being reborn as this or that\" reads as if rebirth itself causes the craving, but in this list -hetu marks what the craving is for, the same way for all four items.",
+        "pali": "itibhavābhavahetu vā, bhikkhave, bhikkhuno taṇhā uppajjamānā uppajjati",
+        "before": "1. \"It starts up because of robes.\n2. \"It starts up because of the food he's given.\n3. \"It starts up because of a place to stay.\n4. \"It starts up because of being reborn as this or that."
+      }
+    ],
+    "open_questions": [
+      "1.6 itibhavābhavahetu: read here as 'because of being reborn as this or that' (states of existence), in line with Sujato. The commentary, as I recall it, instead takes the phrase in this context to mean finer and finer things such as choice foods and medicines, which would fit the list of a monk's requisites. This should be checked against the commentary.",
+      "2.3 itthabhāvaññathābhāvaṁ: taken as 'this state and another state', describing the round of rebirth. It could be read as the object of 'does not get beyond' together with saṁsāraṁ, or as describing the wandering. The sense is nearly the same.",
+      "3.1-3.2 The Pāli can be read as 'knowing this danger, that craving is the source of suffering' or as two things known: the danger, and craving as the source of suffering. The first is used here.",
+      "3.4 paribbaje means to wander as a homeless monk. It is a different word from saṁsaraṁ (wandering through rebirths) in 2.2, but plain English uses 'wander' for both, which creates an echo that isn't in the Pāli.",
+      "itibhavābhavahetu (1.6): the draft and Sujato take bhavābhava as rebirth in one state or another. As I recall, the commentary instead explains it here as finer and finer things such as ghee and butter, which would fit the list of a monk's supplies. Should the rebirth reading stand? It fits the verse that follows."
+    ]
+  }
+}

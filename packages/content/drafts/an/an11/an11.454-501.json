@@ -1,0 +1,76 @@
+{
+  "uid": "an11.454-501",
+  "status": "AI draft, not reviewed",
+  "title": "Eight Ways to Watch What the Mind Dwells On",
+  "subtitle": "Forty-eight very short talks, all built on one pattern, about what a monk with eleven faults can't do. Told in plain modern English.",
+  "pali_name": "~",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "impermanence",
+    "not-self",
+    "suffering",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:02:47.913Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1278,
+    "output_tokens": 4336
+  },
+  "passages": [
+    {
+      "from": "an11.454-501:1.1",
+      "to": "an11.454-501:1.6",
+      "en": "*(These talks are part of a long series, and the original gives only the words that change. Earlier in the series, the Buddha compares a monk with eleven faults to a cowherd who can't look after his herd. The faults are listed there.)*\n\n\"A monk with these eleven faults can't meditate, in the eight ways below, on any of these:\n\n1. His mind dwelling on sights\n2. His mind dwelling on sounds\n3. His mind dwelling on smells\n4. His mind dwelling on tastes\n5. His mind dwelling on things he touches",
+      "pali": "… Rūpavicāre… saddavicāre… gandhavicāre… rasavicāre… phoṭṭhabbavicāre…",
+      "sujato": "… “… considerations regarding sights … considerations regarding sounds … considerations regarding smells … considerations regarding tastes … considerations regarding touches …"
+    },
+    {
+      "from": "an11.454-501:1.7",
+      "to": "an11.454-501:1.14",
+      "en": "6. His mind dwelling on ideas\n\n\"When his mind dwells on any of the six, he can't meditate on that dwelling in any of these ways:\n\n1. Seeing that it doesn't last\n2. Seeing that it's suffering\n3. Seeing that it's not self\n4. Seeing it end\n5. Seeing it vanish\n6. Seeing it fade away\n7. Seeing it stop\n8. Seeing it being let go\"",
+      "pali": "dhammavicāre aniccānupassī viharituṁ… dukkhānupassī viharituṁ… anattānupassī viharituṁ… khayānupassī viharituṁ… vayānupassī viharituṁ… virāgānupassī viharituṁ… nirodhānupassī viharituṁ… paṭinissaggānupassī viharituṁ… pe…",
+      "sujato": "meditate observing impermanence in considerations about ideas … meditate observing suffering … meditate observing not-self … meditate observing ending … meditate observing vanishing … meditate observing fading away … meditate observing cessation … meditate observing letting go. …”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "an11.454-501:1.1",
+        "problem": "The list names sights, sounds and so on as the things to be watched, but the Pāli names the mind's dwelling on them (sights themselves are a separate, earlier set in the series).",
+        "pali": "Rūpavicāre… saddavicāre… gandhavicāre… rasavicāre… phoṭṭhabbavicāre…",
+        "before": "*(These talks are part of a long series, and the original gives only the words that change. Earlier in the series, the Buddha compares a monk with eleven faults to a cowherd who can't look after his herd. The faults are listed there.)*\n\n\"A monk with these eleven faults can't watch his mind in the eight ways below when it dwells on any of these:\n\n1. Sights\n2. Sounds\n3. Smells\n4. Tastes\n5. Things he touches"
+      },
+      {
+        "from": "an11.454-501:1.7",
+        "problem": "\"It\" could mean the sight or idea instead of the mind's dwelling on it, which is what the Pāli says is seen as not lasting, and \"Seeing it let go of\" is awkward English.",
+        "pali": "dhammavicāre aniccānupassī viharituṁ… paṭinissaggānupassī viharituṁ",
+        "before": "6. Ideas\n\n\"Whichever of the six his mind is dwelling on, he can't meditate in any of these ways:\n\n1. Seeing that it doesn't last\n2. Seeing that it's suffering\n3. Seeing that it's not self\n4. Seeing it end\n5. Seeing it vanish\n6. Seeing it fade away\n7. Seeing it stop\n8. Seeing it let go of\""
+      }
+    ],
+    "open_questions": [
+      "The source here is only a string of abbreviated phrases with no main verb. I supplied the frame (a monk with eleven faults can't do this) from the series that opens at AN 11.22-29, working from memory because that text wasn't provided. I read this group as belonging to the negative half ('can't'), with the positive half starting at AN 11.502. Please check this against the full text.",
+      "The opening italic note and the words 'with these eleven faults' are context, not a translation of these segments. If the talk is published alone, decide whether to list the eleven faults or combine it with the earlier part of the series.",
+      "The eight ways of observing are spelled out in the Pāli only for ideas (dhammavicāra). I applied them to all six objects, which matches the numbering: 6 x 8 = 48 talks.",
+      "Vicāra is rendered as the mind 'dwelling on' something. In this series it follows vitakka (thoughts), so the two need distinct wording if the neighbouring talks are translated.",
+      "Khaya, vaya, virāga and nirodha are close in meaning. I used 'end', 'vanish', 'fade away' and 'stop' to keep them distinct. Virāga can also mean dispassion.",
+      "Paṭinissaggānupassī is literally 'observing letting go'. 'Seeing it let go of' takes the object of the mind's dwelling as what is released, but the Pāli doesn't state this.",
+      "The numbered list of six objects runs across the passage break, because the sixth object (ideas) shares segment 1.7 with the first way of observing. Check that it displays as one list.",
+      "The title says \"What the Mind Dwells On\", which points to the objects. The Pāli (rūpavicāre and so on) points to the dwelling itself. Should it be something like \"Eight Ways to Watch the Mind Dwell on Things\"?",
+      "Is \"dwelling on\" the best plain wording for vicāra? It needs to stay distinct from the wording used for vitakka (thoughts) in the set of talks just before this one.",
+      "The opening words about a monk with eleven faults who \"can't\" do this are not in these segments. They are supplied from the start of the series (AN 11.22 onward), where the Pāli has abhabbo. Please confirm that this frame still applies to 454-501.",
+      "Paṭinissaggānupassī can mean watching the dwelling being let go, or watching one's own letting go of it. The first is used here, to match the other items in the list."
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "uid": "sn23.20",
+  "status": "AI draft, not reviewed",
+  "title": "Everything That Makes You Up Will Vanish",
+  "subtitle": "A monk named Rādha asks the Buddha what it is that's bound to vanish. Told in plain modern English.",
+  "pali_name": "Vayadhammasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:22:10.005Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.072,
+    "output_tokens": 1686
+  },
+  "passages": [
+    {
+      "from": "sn23.20:1.1",
+      "to": "sn23.20:1.4",
+      "en": "The Buddha was staying at Sāvatthī. A monk named Rādha, sitting to one side, said to him:\n\n\"Sir, people say 'bound to vanish, bound to vanish.' What is it that's bound to vanish?\"",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho āyasmā rādho bhagavantaṁ etadavoca: “‘vayadhammo, vayadhammo’ti, bhante, vuccati. Katamo nu kho, bhante, vayadhammo”ti?",
+      "sujato": "At Sāvatthī. Seated to one side, Venerable Rādha said to the Buddha: “Sir, they speak of a ‘liability to fall’. What has a liability to fall?”"
+    },
+    {
+      "from": "sn23.20:1.5",
+      "to": "sn23.20:1.5",
+      "en": "\"The body is bound to vanish, Rādha. Feelings are bound to vanish. Perceptions are bound to vanish. Impulses are bound to vanish. Awareness is bound to vanish.",
+      "pali": "“Rūpaṁ kho, rādha, vayadhammo, vedanā vayadhammo, saññā vayadhammo, saṅkhārā vayadhammo, viññāṇaṁ vayadhammo.",
+      "sujato": "“Rādha, form, feeling, perception, choices, and consciousness have a liability to fall."
+    },
+    {
+      "from": "sn23.20:1.6",
+      "to": "sn23.20:1.7",
+      "en": "\"When a well-taught student of the noble ones sees this, they lose their taste for the body, feelings, perceptions, impulses, and awareness. When they lose their taste for them, wanting fades away. When wanting fades away, they're free. And when they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "Evaṁ passaṁ …pe… nāparaṁ itthattāyāti pajānātī”ti.",
+      "sujato": "Seeing this … They understand: ‘… there is nothing further for this place.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn23.20:1.8",
+      "pali": "Dasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "vayadhamma (1.3-1.5): vaya means vanishing, passing away or decline. I used 'bound to vanish', where Sujato has 'liable to fall'. The neighbouring suttas use khayadhamma (ending) and samudayadhamma/nirodhadhamma (arising/ceasing), so the wording should be kept distinct across the series.",
+      "The question 'Katamo nu kho vayadhammo' can mean 'What is bound to vanish?' or 'What is this quality of being bound to vanish?'. The answer lists the five khandhas as things that are vayadhamma, so I took the first reading.",
+      "1.6 is abbreviated in the Pāli (Evaṁ passaṁ …pe…). I filled it in from the standard passage: the learned noble disciple becomes disillusioned with each of the five, desire fades, they are freed, and they know they are freed. Please check it against the full version earlier in this collection.",
+      "The closing line 'nāparaṁ itthattāyā' is literally 'nothing further for this state of being'. I used the house wording from the published talks, 'there is no more becoming'.",
+      "At 1.6 the Pāli abbreviates (Evaṁ passaṁ …pe… nāparaṁ itthattāyāti pajānāti). The draft fills this in with the stock passage (sutavā ariyasāvako … nibbindati … virajjati … vimuccati … vimuttamiti ñāṇaṁ hoti). That is the standard expansion, but a Pāli reader may want to confirm it against the full wording earlier in the Rādha collection."
+    ]
+  }
+}

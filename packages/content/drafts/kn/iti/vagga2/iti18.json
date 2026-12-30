@@ -1,0 +1,101 @@
+{
+  "uid": "iti18",
+  "status": "AI draft, not reviewed",
+  "title": "Splitting the Community",
+  "subtitle": "The Buddha names the one thing that brings harm to gods and humans when it happens in the world. Told in plain modern English.",
+  "pali_name": "Saṅghabhedasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "conflict",
+    "heaven and hell",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:22:51.266Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1171,
+    "output_tokens": 3424
+  },
+  "passages": [
+    {
+      "from": "iti18:1.1",
+      "to": "iti18:1.1",
+      "en": "The Buddha, the perfected one, said this. This is how I heard it:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti18:2.1",
+      "to": "iti18:2.3",
+      "en": "\"Monks, when one thing happens in the world, it hurts many people and makes many people unhappy. It brings loss, harm, and suffering to many, to gods and humans. What one thing? A split in the community of monks and nuns.",
+      "pali": "“Ekadhammo, bhikkhave, loke uppajjamāno uppajjati bahujanāhitāya bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṁ. Katamo ekadhammo? Saṅghabhedo.",
+      "sujato": "“One thing, mendicants, arises in the world for the detriment and unhappiness of the people, against the people, for the harm, detriment, and suffering of gods and humans. What one thing? Schism in the Saṅgha."
+    },
+    {
+      "from": "iti18:2.4",
+      "to": "iti18:2.5",
+      "en": "\"When the community is split, they quarrel with each other, insult each other, shut each other out, and abandon each other. People who have no trust in the teaching don't gain any, and some of those who do have trust change their minds.\"",
+      "pali": "Saṅghe kho pana, bhikkhave, bhinne aññamaññaṁ bhaṇḍanāni ceva honti, aññamaññaṁ paribhāsā ca honti, aññamaññaṁ parikkhepā ca honti, aññamaññaṁ pariccajanā ca honti. Tattha appasannā ceva nappasīdanti, pasannānañca ekaccānaṁ aññathattaṁ hotī”ti.",
+      "sujato": "When the Saṅgha is split, they argue, insult, block, and forsake each other. This doesn’t inspire confidence in those without it, and it causes some with confidence to change their minds.”"
+    },
+    {
+      "from": "iti18:2.6",
+      "to": "iti18:2.7",
+      "en": "That's what the Buddha said. And about this, it is said:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti18:3.1",
+      "to": "iti18:3.6",
+      "en": "> \"Bound for a place of misery, bound for hell,  \n> the one who splits the community stays there for an age.  \n> He delights in factions and takes his stand on what isn't the teaching,  \n> and he falls away from safety.  \n> Because he split a community that was united,  \n> he is cooked in hell for an age.\"",
+      "pali": "“Āpāyiko nerayiko, Kappaṭṭho saṅghabhedako; Vaggārāmo adhammaṭṭho, Yogakkhemā padhaṁsati; Saṅghaṁ samaggaṁ bhetvāna, Kappaṁ nirayamhi paccatī”ti.",
+      "sujato": "“A schismatic remains for the eon in a place of loss, in hell. Taking a stand against the teaching, favoring factions, they ruin their sanctuary. After causing schism in a harmonious Saṅgha, they burn in hell for an eon.”"
+    },
+    {
+      "from": "iti18:4.1",
+      "to": "iti18:4.1",
+      "en": "This too was said by the Buddha. That is how I heard it.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti18:4.2",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti18:3.1",
+        "problem": "\"True\" safety is added, \"stands against the teaching\" and \"burns in hell for an age\" follow Sujato's wording closely where the Pāli says he stands on what is not the teaching and is cooked in hell, and \"Having split\" is stiff.",
+        "pali": "adhammaṭṭho, yogakkhemā padhaṁsati; saṅghaṁ samaggaṁ bhetvāna, kappaṁ nirayamhi paccati",
+        "before": "> \"Bound for a place of misery, bound for hell,  \n> the one who splits the community stays there for an age.  \n> He delights in factions and stands against the teaching,  \n> and he falls away from true safety.  \n> Having split a community that was united,  \n> he burns in hell for an age.\""
+      }
+    ],
+    "open_questions": [
+      "Saṅgha (2.3): rendered 'the community of monks and nuns'. The Pāli says only 'Saṅgha'; the gloss is there so readers don't take it to mean society in general. The site's other talks say 'community of monks'.",
+      "Parikkhepā (2.4): literally something like 'enclosures' or 'surroundings'. Rendered 'shut each other out', close to Sujato's 'block'. It could also mean hemming each other in or disparaging each other.",
+      "Appasannā / pasannā (2.5): the Pāli doesn't say what the trust is in. 'In the teaching' was supplied for clarity; it could equally be trust in the community.",
+      "Yogakkhemā padhaṁsati (3.4): yogakkhema is literally 'safety from the yoke', often a name for nirvana. Rendered 'falls away from true safety'; 'true' is added to hint at that sense.",
+      "Kappa (3.2, 3.6): rendered 'an age', matching the published talk with Prince Abhaya. It means an eon, an immensely long time, and how long exactly is debated.",
+      "Paccati (3.6): literally 'is cooked', and also used for suffering the results of what one has done. Rendered 'burns'.",
+      "2.4: parikkhepā is translated as \"shut each other out\". The word can also be taken as surrounding someone with abuse, and paribhāsā as threats rather than insults. Should the list read \"quarrel, threaten, abuse, and abandon each other\"? Please check the commentary.",
+      "2.3: saṅghabhedo is given as a split in the community \"of monks and nuns\". The Pāli says only \"Saṅgha\". Is naming both right here, or should it be \"the community of monks\", as in the published talks?",
+      "3.4: yogakkhema is given as plain \"safety\". It is often a name for nirvana (safety from what binds us). Should the verse make that clear, or add a short italic note?",
+      "3.6: paccati literally means \"is cooked\", but it is also used more broadly for suffering torment in hell. Is the literal image wanted here?"
+    ]
+  }
+}

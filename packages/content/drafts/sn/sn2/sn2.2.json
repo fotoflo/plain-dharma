@@ -1,0 +1,64 @@
+{
+  "uid": "sn2.2",
+  "status": "AI draft, not reviewed",
+  "title": "What a Monk Should Be",
+  "subtitle": "A young god named Kassapa speaks a short verse to the Buddha about reaching the heart's goal. Told in plain modern English.",
+  "pali_name": "Dutiyakassapasutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "freedom",
+    "impermanence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:51:35.667Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0806,
+    "output_tokens": 2276
+  },
+  "passages": [
+    {
+      "from": "sn2.2:1.1",
+      "to": "sn2.2:1.2",
+      "en": "The Buddha was staying at Sāvatthī. A young god named Kassapa stood to one side and spoke this verse in front of him:",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ ṭhito kho kassapo devaputto bhagavato santike imaṁ gāthaṁ abhāsi:",
+      "sujato": "At Sāvatthī. Standing to one side, the godling Kassapa spoke this verse in the Buddha’s presence:"
+    },
+    {
+      "from": "sn2.2:2.1",
+      "to": "sn2.2:2.4",
+      "en": "> \"A monk should meditate, his mind set free,  \n> if he wants to reach the heart's goal.  \n> Knowing how the world arises and passes away,  \n> he should be good-hearted and lean on nothing,  \n> with that goal as his reward.\"",
+      "pali": "“Bhikkhu siyā jhāyī vimuttacitto, Ākaṅkhe ce hadayassānupattiṁ; Lokassa ñatvā udayabbayañca, Sucetaso anissito tadānisaṁso”ti.",
+      "sujato": "“If a mendicant is a meditator, freed in mind, and if they desire the heart’s fulfillment— having known the arising and passing of the world, good-hearted, independent, that is their reward.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn2.2:2.1",
+        "problem": "\"What the heart longs for\" adds a longing that the Pāli does not have (it speaks of the heart's attainment), and the last line turns the monk's qualities into a loose statement where \"that\" has no clear meaning, though it points back to the heart's goal.",
+        "pali": "hadayassānupattiṁ; siyā … sucetaso anissito tadānisaṁso",
+        "before": "> \"A monk should meditate, his mind set free,  \n> if he wants to reach what the heart longs for.  \n> Knowing how the world arises and passes away,  \n> good-hearted, not leaning on anything, he has that as his reward.\""
+      }
+    ],
+    "open_questions": [
+      "2.1: 'siyā' can mean 'should be' or 'might be / if he were'. I read it as advice ('A monk should meditate'), with the 'if' (ce) belonging only to the wish in 2.2. Sujato puts both lines under the 'if'.",
+      "2.2: 'hadayassānupatti' is literally 'the heart's attainment'. The commentary takes it to mean full awakening (arahantship). The translation leaves this unstated.",
+      "2.4: 'tadānisaṁso' describes the monk as 'having that as his benefit'. It could mean that he gains the heart's goal as his reward, or that it is the benefit he is aiming for, as the commentary suggests. I chose 'reward'.",
+      "1.2: 'devaputta' is literally 'son of a god'. I used 'young god'; the house may want one fixed term for this whole chapter.",
+      "tadānisaṁso: I take \"that\" as the heart's attainment (hadayassānupatti), which the commentary explains as full awakening, so the monk has that goal as his reward or aim. Sujato instead seems to make being good-hearted and independent the reward. Which should we follow?",
+      "siyā: read here as \"should be\", governing the whole verse. Sujato reads it as \"if a mendicant is\". Is \"should\" the better choice?",
+      "vimuttacitto: does \"his mind set free\" mean a mind freed through meditation, as a step toward the goal, or the final freedom itself? The translation leaves this open."
+    ]
+  }
+}

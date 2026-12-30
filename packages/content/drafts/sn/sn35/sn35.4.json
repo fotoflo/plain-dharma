@@ -1,0 +1,68 @@
+{
+  "uid": "sn35.4",
+  "status": "AI draft, not reviewed",
+  "title": "What You See and Hear Isn't You",
+  "subtitle": "The Buddha looks at the six things we sense, from sights to thoughts, and finds no self in any of them. Told in plain modern English.",
+  "pali_name": "Bāhirāniccasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "not-self",
+    "impermanence",
+    "suffering",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:46:49.440Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.084,
+    "output_tokens": 1728
+  },
+  "passages": [
+    {
+      "from": "sn35.4:1.1",
+      "to": "sn35.4:1.4",
+      "en": "\"Monks, the things you see don't last. What doesn't last is suffering. What is suffering is not self. And what is not self should be seen with real understanding, just as it is: 'This isn't mine. This isn't what I am. This isn't my self.'",
+      "pali": "“Rūpā, bhikkhave, aniccā. Yadaniccaṁ taṁ dukkhaṁ; yaṁ dukkhaṁ tadanattā. Yadanattā taṁ ‘netaṁ mama, nesohamasmi, na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ.",
+      "sujato": "“Mendicants, sights are impermanent. What’s impermanent is suffering. What’s suffering is not-self. And what’s not-self should be truly seen with right understanding like this: ‘This is not mine, I am not this, this is not my self.’"
+    },
+    {
+      "from": "sn35.4:1.5",
+      "to": "sn35.4:1.12",
+      "en": "\"It's the same with sounds, smells, tastes, the things you touch, and thoughts. They don't last. What doesn't last is suffering. What is suffering is not self. And what is not self should be seen with real understanding, just as it is: 'This isn't mine. This isn't what I am. This isn't my self.'",
+      "pali": "Saddā … gandhā … rasā … phoṭṭhabbā … dhammā aniccā. Yadaniccaṁ taṁ dukkhaṁ; yaṁ dukkhaṁ tadanattā. Yadanattā taṁ ‘netaṁ mama, nesohamasmi, na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ.",
+      "sujato": "Sounds, smells, tastes, touches, and ideas are impermanent. What’s impermanent is suffering. What’s suffering is not-self. And what’s not-self should be truly seen with right understanding like this: ‘This is not mine, I am not this, this is not my self.’"
+    },
+    {
+      "from": "sn35.4:1.13",
+      "to": "sn35.4:1.15",
+      "en": "\"A noble student who has learned the teaching and sees this loses interest in sights, in sounds, in smells, in tastes, in things they touch, and in thoughts. Losing interest, they stop wanting. When the wanting fades away, they're free. And when they're free, they know they're free. They know: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "Evaṁ passaṁ, bhikkhave, sutavā ariyasāvako rūpesupi nibbindati, saddesupi nibbindati, gandhesupi nibbindati, rasesupi nibbindati, phoṭṭhabbesupi nibbindati, dhammesupi nibbindati. Nibbindaṁ virajjati; virāgā vimuccati; vimuttasmiṁ vimuttamiti ñāṇaṁ hoti. ‘Khīṇā jāti, vusitaṁ brahmacariyaṁ, kataṁ karaṇīyaṁ, nāparaṁ itthattāyā’ti pajānātī”ti.",
+      "sujato": "Seeing this, a learned noble disciple grows disillusioned with sights, sounds, smells, tastes, touches, and ideas. Being disillusioned, desire fades away. When desire fades away they’re freed. When they’re freed, they know they’re freed. They understand: ‘Rebirth is ended, the spiritual journey has been completed, what had to be done has been done, there is nothing further for this place.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn35.4:1.16",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Dhammā (1.9, 1.13), the objects of the mind, is given as 'thoughts', matching the published Fire Sermon. The Pāli is wider and can cover anything the mind is aware of; Sujato has 'ideas'.",
+      "Nibbindati (1.13) is given as 'loses interest in'. The word is stronger than that, closer to being disenchanted or fed up with something; Sujato has 'grows disillusioned'.",
+      "Nāparaṁ itthattāya (1.15) follows the house wording, 'there is no more becoming'. More literally it is 'nothing further for this state of being'; Sujato has 'for this place'.",
+      "1.13 nibbindati: the draft has \"loses interest in\". The Pāli word is stronger, closer to being disenchanted or fed up with something. Is \"loses interest\" strong enough, or would \"gets tired of\" or \"has had enough of\" be better? Whatever is chosen should be used the same way across the related talks in this chapter.",
+      "1.9 dhammā: the draft has \"thoughts\". As the objects of the mind, the term may cover anything the mind can know, not only thoughts. \"Thoughts\" matches the published Fire Sermon, but a Pāli reader may want to confirm it."
+    ]
+  }
+}

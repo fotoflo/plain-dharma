@@ -1,0 +1,88 @@
+{
+  "uid": "ja159",
+  "status": "AI draft, not reviewed",
+  "title": "The Peacock's Prayer",
+  "subtitle": "The verses a peacock says at sunrise and sunset to keep himself safe, from the stories of past lives. Told in plain modern English.",
+  "pali_name": "9. Morajātaka",
+  "category": "The Buddha and his students",
+  "tags": [
+    "faith",
+    "nature",
+    "fear"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:32:14.071Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1162,
+    "output_tokens": 3280
+  },
+  "passages": [
+    {
+      "from": "ja159:1.1",
+      "to": "ja159:1.4",
+      "heading": "At Sunrise",
+      "en": "> \"Here he rises, the one who sees, the only king,  \n> golden, lighting up the earth.  \n> So I bow to you, golden one, lighting up the earth.  \n> Guard us today, and let us live through the day.",
+      "pali": "“Udetayañ cakkhumā ekarājā, Harissavaṇṇo pathavippabhāso; Taṁ taṁ namassāmi harissavaṇṇaṁ pathavippabhāsaṁ, Tayājja guttā viharemu divasaṁ.",
+      "sujato": "This Clear-eyed One arises, the One King, palomino-colored, shining over the earth. I bow especially to you, palomino-colored, shining over the earth: guarded by you let us live out this day."
+    },
+    {
+      "from": "ja159:2.1",
+      "to": "ja159:2.6",
+      "en": "> \"The brahmins who have full knowledge of all things:  \n> I bow to them, and may they protect me.  \n> I bow to the Buddhas. I bow to awakening.  \n> I bow to those who are free. I bow to freedom.\"\n\n> Once he had made this protection,  \n> the peacock went out looking for food.\n\n*(\"Brahmins\" usually means priests. Here it means the Buddhas, the truly holy ones.)*",
+      "pali": "Ye brāhmaṇā vedagū sabbadhamme, Te me namo te ca maṁ pālayantu; Namatthu buddhānaṁ namatthu bodhiyā, Namo vimuttānaṁ namo vimuttiyā; Imaṁ so parittaṁ katvā, Moro carati esanā.",
+      "sujato": "Those brahmins who are knowledge-masters with respect to all things, I worship them, may they keep me safe. Hail the Awakened Ones, hail Awakening! Homage to the freed ones, homage to freedom! Having made this protection, the peacock wanders seeking."
+    },
+    {
+      "from": "ja159:3.1",
+      "to": "ja159:3.4",
+      "heading": "At Sunset",
+      "en": "> \"Here he sets, the one who sees, the only king,  \n> golden, lighting up the earth.  \n> So I bow to you, golden one, lighting up the earth.  \n> Guard us tonight, and let us live until morning.",
+      "pali": "Apetayaṁ cakkhumā ekarājā, Harissavaṇṇo pathavippabhāso; Taṁ taṁ namassāmi harissavaṇṇaṁ pathavippabhāsaṁ, Tayājja guttā viharemu rattiṁ.",
+      "sujato": "This Clear-eyed One sets, the One King, palomino-colored, shining over the earth. I bow especially to you, palomino-colored, shining over the earth: guarded by you let us live out this night."
+    },
+    {
+      "from": "ja159:4.1",
+      "to": "ja159:4.6",
+      "en": "> \"The brahmins who have full knowledge of all things:  \n> I bow to them, and may they protect me.  \n> I bow to the Buddhas. I bow to awakening.  \n> I bow to those who are free. I bow to freedom.\"\n\n> Once he had made this protection,  \n> the peacock settled in for the night.",
+      "pali": "Ye brāhmaṇā vedagū sabbadhamme, Te me namo te ca maṁ pālayantu; Namatthu buddhānaṁ namatthu bodhiyā, Namo vimuttānaṁ namo vimuttiyā; Imaṁ so parittaṁ katvā, Moro vāsamakappayī”ti.",
+      "sujato": "Those brahmins who are knowledge-masters with respect to all things, I worship them, may they keep me safe. Hail the Awakened Ones, hail Awakening! Homage to the freed ones, homage to freedom! Having made this protection, the peacock made his home."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja159:5.1",
+      "pali": "Morajātakaṁ navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja159:3.1",
+        "problem": "\"Guard us today\" at sunset asks for protection during a day that is already over; with \"rattiṁ\", \"ajja\" means tonight.",
+        "pali": "Tayājja guttā viharemu rattiṁ",
+        "before": "> \"Here he sets, the one who sees, the only king,  \n> golden, lighting up the earth.  \n> So I bow to you, golden one, lighting up the earth.  \n> Guard us today, and let us live through the night."
+      }
+    ],
+    "open_questions": [
+      "harissavaṇṇa (1.2, 1.3, 3.2, 3.3): I followed the traditional explanation, 'gold-colored'. Sujato has 'palomino-colored', and the word can also suggest tawny or yellow-green.",
+      "cakkhumā (1.1, 3.1): literally 'having eyes'. I kept 'the one who sees'. The commentary takes it as the sun giving sight to others by removing darkness. The verses never name the sun, so only the section headings make it plain.",
+      "brāhmaṇā vedagū (2.1, 4.1): the note that these are the Buddhas follows the commentary. The verse itself says only 'brahmins'. An editor may want to drop the note or say that it is the traditional reading.",
+      "esanā (2.6): literally 'seeking'. I supplied 'for food', following the commentary's sense. Sujato leaves the object open.",
+      "vāsamakappayi (4.6): literally 'made his dwelling' or 'took up his stay'. I read it as settling for the night because the verse is said at sunset. Sujato has 'made his home'.",
+      "tayājja (3.4): 'ajja' means 'today' even in the sunset verse, so I kept 'Guard us today', though 'tonight' would read more smoothly.",
+      "\"Cakkhumā\" (1.1, 3.1) literally means \"having eyes\", so \"the one who sees\" is sound. The commentary takes it as the sun giving sight to others by driving away the dark. Should the wording follow the literal sense or the commentary?",
+      "The note after 2.6 says that \"brahmins\" here means the Buddhas. That is the commentary's reading, not something the verse states. Should the note say so, or be cut?",
+      "\"Esanā\" (2.6) only says the peacock goes about seeking. \"Looking for food\" is the natural sense and fits the traditional explanation, but \"food\" is supplied. Is that acceptable without a note?",
+      "The subtitle can be misread as \"safe from the stories of past lives\". Consider: \"From the stories of the Buddha's past lives: the verses a peacock says at sunrise and sunset to keep himself safe. Told in plain modern English.\""
+    ]
+  }
+}

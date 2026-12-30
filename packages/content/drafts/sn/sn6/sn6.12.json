@@ -1,0 +1,62 @@
+{
+  "uid": "sn6.12",
+  "status": "AI draft, not reviewed",
+  "title": "Ruined by Honor",
+  "subtitle": "After Devadatta leaves, a god comes to the Buddha at night with a short verse about him. Told in plain modern English.",
+  "pali_name": "Devadattasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "pride",
+    "gods"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:12:43.370Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.071,
+    "output_tokens": 1483
+  },
+  "passages": [
+    {
+      "from": "sn6.12:1.1",
+      "to": "sn6.12:1.2",
+      "en": "The Buddha was staying near Rājagaha, on the mountain called Vulture's Peak. Devadatta had left not long before.\n\n*(Devadatta was the Buddha's cousin, a monk who turned against him and split the community.)*",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā rājagahe viharati gijjhakūṭe pabbate acirapakkante devadatte.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Rājagaha, on the Vulture’s Peak Mountain, not long after Devadatta had left."
+    },
+    {
+      "from": "sn6.12:1.3",
+      "to": "sn6.12:1.4",
+      "en": "Late that night, the god Brahmā Sahampati came to see the Buddha. He was dazzlingly beautiful, and his light filled the whole of Vulture's Peak. He bowed, stood to one side, and spoke this verse to the Buddha about Devadatta:",
+      "pali": "Atha kho brahmā sahampati abhikkantāya rattiyā abhikkantavaṇṇo kevalakappaṁ gijjhakūṭaṁ pabbataṁ obhāsetvā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ aṭṭhāsi. Ekamantaṁ ṭhito kho brahmā sahampati devadattaṁ ārabbha bhagavato santike imaṁ gāthaṁ abhāsi:",
+      "sujato": "Then, late at night, the glorious divinity Sahampati, lighting up the entire Vulture’s Peak, went up to the Buddha, bowed, stood to one side, and spoke this verse in the Buddha’s presence:"
+    },
+    {
+      "from": "sn6.12:2.1",
+      "to": "sn6.12:2.4",
+      "en": "> \"Its own fruit kills the banana plant,  \n> and fruit kills the bamboo and the reed.  \n> Honor kills a bad man,  \n> as her unborn foal kills a mule.\"",
+      "pali": "“Phalaṁ ve kadaliṁ hanti, phalaṁ veḷuṁ phalaṁ naḷaṁ; Sakkāro kāpurisaṁ hanti, gabbho assatariṁ yathā”ti.",
+      "sujato": "“The banana plant is destroyed by its own fruit, as are the bamboo and the reed. Honor destroys a reprobate, as pregnancy destroys a mule.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.3 abhikkantāya rattiyā: taken as 'late at night', the usual modern reading. The phrase literally says the night was 'advanced' or 'gone by', and the commentaries differ on how far through the night it means.",
+      "2.3 hanti is the same verb throughout the verse, so it is kept as 'kills' for honor too. The sense there is that honor ruins him, not that he literally dies of it; 'destroys' is the alternative.",
+      "2.4 gabbho can mean the pregnancy or the unborn young. 'Her unborn foal' was chosen because it matches the plant being killed by its own fruit. The image rests on the belief that a mule dies if she conceives.",
+      "The note on Devadatta is not in the Pāli of this talk. It repeats the wording used in 'With Prince Abhaya'. The text does not say whether 'had left' means leaving the place or breaking away from the community, so the translation leaves it open.",
+      "sn6.12:2.4: \"gabbho\" can mean the embryo or the pregnancy itself. The draft's \"her unborn foal\" fits the parallel with the fruit that kills the plant, but a Pāli reader may prefer \"pregnancy\".",
+      "sn6.12:1.2: \"acirapakkante devadatte\" says only that Devadatta had recently left. It is usually taken to mean his break with the community, which the draft leaves to the note. Decide whether that is clear enough."
+    ]
+  }
+}

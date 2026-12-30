@@ -1,0 +1,89 @@
+{
+  "uid": "iti67",
+  "status": "AI draft, not reviewed",
+  "title": "Three Ways to Be a Sage",
+  "subtitle": "A very short talk on being a sage in what you do, say, and think. Told in plain modern English.",
+  "pali_name": "Moneyyasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:29:24.604Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0862,
+    "output_tokens": 2232
+  },
+  "passages": [
+    {
+      "from": "iti67:1.1",
+      "to": "iti67:1.1",
+      "en": "This was said by the Buddha, the awakened one. That's what I heard:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti67:2.1",
+      "to": "iti67:2.4",
+      "en": "\"Monks, there are three ways to be a sage. Which three?\n\n1. In body\n2. In speech\n3. In mind\n\n\"Those are the three ways to be a sage.\"\n\n*(The Pāli word for a sage is \"muni.\")*",
+      "pali": "“Tīṇimāni, bhikkhave, moneyyāni. Katamāni tīṇi? Kāyamoneyyaṁ, vacīmoneyyaṁ, manomoneyyaṁ— imāni kho, bhikkhave, tīṇi moneyyānī”ti.",
+      "sujato": "“Mendicants, there are these three kinds of sagacity. What three? Sagacity of body, speech, and mind. These are the three kinds of sagacity.”"
+    },
+    {
+      "from": "iti67:2.5",
+      "to": "iti67:2.6",
+      "en": "That's what the Buddha said. And about this, there's a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti67:3.1",
+      "to": "iti67:3.4",
+      "en": "> \"A sage in body, a sage in speech,  \n> a sage in mind, with nothing left that stains it:  \n> a sage who is a sage in every way  \n> has washed away all that's bad, they say.\"",
+      "pali": "“Kāyamuniṁ vacīmuniṁ, manomunimanāsavaṁ; Muniṁ moneyyasampannaṁ, āhu ninhātapāpakan”ti.",
+      "sujato": "“A sage in body, a sage in speech, a sage undefiled in mind; a sage, blessed with sagacity, has washed off all bad things, they say.”"
+    },
+    {
+      "from": "iti67:4.1",
+      "to": "iti67:4.1",
+      "en": "This too was said by the Buddha. That's what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti67:4.2",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti67:2.1",
+        "problem": "The note defines a sage as someone who \"has found inner quiet\", which this text does not say; here a sage is described only as free of what stains the mind and washed clean of what's bad.",
+        "pali": "Tīṇimāni, bhikkhave, moneyyāni ... Kāyamoneyyaṁ, vacīmoneyyaṁ, manomoneyyaṁ",
+        "before": "\"Monks, there are three ways to be a sage. Which three?\n\n1. In body\n2. In speech\n3. In mind\n\n\"Those are the three ways to be a sage.\"\n\n*(A sage, or \"muni,\" is a wise person who has found inner quiet.)*"
+      }
+    ],
+    "open_questions": [
+      "moneyya / muni (2.1-3.4): the word is linked both with wisdom and with silence (mona). I used 'sage' throughout, with a short note giving both senses. Please check that the note is wanted, since the Pāli here does not define the word.",
+      "anāsava (3.2): literally 'without āsavas', the deep-rooted tendencies that are gone in a fully awakened person. I took it with the sage in mind, as the line does, and wrote 'with nothing left that stains it'. It could also describe the sage as a whole.",
+      "moneyyasampannaṁ (3.3): literally 'accomplished in' or 'endowed with' the qualities of a sage. 'A sage in every way' takes this to mean all three kinds just listed.",
+      "ninhātapāpakaṁ (3.4): I followed this reading, 'has washed off what is bad'. As I recall, the parallel verse in AN 3.123 ends differently in some editions, with 'has given up everything' (sabbappahāyinaṁ). I have not checked this against the editions.",
+      "arahatā (1.1): rendered 'the awakened one'. 'The Perfected One' or 'the arahant' would be closer to the title, if the house style prefers it for the standard Itivuttaka opening.",
+      "In 3.2, anāsavaṁ could describe the sage as a whole or the mind in particular. The draft ties it to the mind (\"with nothing left that stains it\"), which fits its place in the line. Is that the preferred reading?",
+      "In 1.1, arahatā is rendered \"the awakened one\", which nearly repeats \"the Buddha\". Should this opening formula say \"the perfected one\" or \"fully awakened\" instead, used the same way across all the Itivuttaka talks?"
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "uid": "sn23.21",
+  "status": "AI draft, not reviewed",
+  "title": "Things That Arise",
+  "subtitle": "A monk named Rādha asks the Buddha what it is that arises. Told in plain modern English.",
+  "pali_name": "Samudayadhammasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:22:23.958Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0867,
+    "output_tokens": 2421
+  },
+  "passages": [
+    {
+      "from": "sn23.21:1.1",
+      "to": "sn23.21:1.4",
+      "en": "The Buddha was staying at Sāvatthī. A monk named Rādha sat down to one side and said to him:\n\n\"Sir, people say 'bound to arise, bound to arise.' What is it that's bound to arise?\"",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho āyasmā rādho bhagavantaṁ etadavoca: “‘samudayadhammo, samudayadhammo’ti, bhante, vuccati. Katamo nu kho, bhante, samudayadhammo”ti?",
+      "sujato": "At Sāvatthī. Seated to one side, Venerable Rādha said to the Buddha: “Sir, they speak of a ‘liability to originate’. What has a liability to originate?”"
+    },
+    {
+      "from": "sn23.21:1.5",
+      "to": "sn23.21:1.5",
+      "en": "\"The body is bound to arise, Rādha. Feelings are bound to arise. Perceptions are bound to arise. Impulses are bound to arise. Awareness is bound to arise.",
+      "pali": "“Rūpaṁ kho, rādha, samudayadhammo, vedanā samudayadhammo, saññā samudayadhammo, saṅkhārā samudayadhammo, viññāṇaṁ samudayadhammo.",
+      "sujato": "“Rādha, form, feeling, perception, choices, and consciousness have a liability to originate."
+    },
+    {
+      "from": "sn23.21:1.6",
+      "to": "sn23.21:1.7",
+      "en": "\"When a student who has learned the teaching well sees this, they've had enough of the body. They've had enough of feelings, perceptions, impulses, and awareness. Because they've had enough, their wanting fades away. When it fades, they're free. And when they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "Evaṁ passaṁ …pe… nāparaṁ itthattāyāti pajānātī”ti.",
+      "sujato": "Seeing this … They understand: ‘… there is nothing further for this place.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn23.21:1.8",
+      "pali": "Ekādasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn23.21:1.1",
+        "problem": "The Pāli uses one term, samudayadhammo, in both the quoted phrase and the question, but the draft words it two ways ('something that arises' and 'bound to arise'), so the reader can't tell that Rādha is asking about the phrase he just quoted.",
+        "pali": "'samudayadhammo, samudayadhammo'ti, bhante, vuccati. Katamo nu kho, bhante, samudayadhammo",
+        "before": "The Buddha was staying at Sāvatthī. A monk named Rādha sat down to one side and said to him:\n\n\"Sir, people talk about 'something that arises, something that arises.' What is it that's bound to arise?\""
+      },
+      {
+        "from": "sn23.21:1.6",
+        "problem": "The abbreviated passage is filled in correctly, but 'well-taught student of the noble ones', 'grow disenchanted' and 'Being disenchanted' are stiff, scholarly English that a new reader won't follow the first time.",
+        "pali": "Evaṁ passaṁ …pe… nāparaṁ itthattāyāti pajānātī",
+        "before": "\"When a well-taught student of the noble ones sees this, they grow disenchanted with the body, with feelings, with perceptions, with impulses, and with awareness. Being disenchanted, their wanting fades away. When it fades, they're free. And when they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\""
+      }
+    ],
+    "open_questions": [
+      "1.3-1.4: samudayadhamma can mean 'having the nature to arise', 'liable to originate' or 'subject to origination'. I used 'something that arises' and 'bound to arise'. 'Bound to' should be read as 'of a nature to', not as a prediction about the future.",
+      "1.6: The Pāli abbreviates with …pe…. I filled it in from the standard passage used across this collection (sutavā ariyasāvako … nibbindati … virajjati … vimuccati … vimuttamiti ñāṇaṁ hoti). Please check it against the full wording earlier in SN 23.",
+      "1.7: nāparaṁ itthattāya is literally 'nothing further for this state of being'. I used the house wording from the published talks, 'there is no more becoming'.",
+      "Samudayadhammo can mean 'liable to arise' or 'having the nature of arising'. Is 'bound to arise' right, or does it sound too much like 'certain to happen'? If it changes, change it in both the question (1.3-1.4) and the answer (1.5).",
+      "The …pe… at 1.6 is filled in from the standard passage (sutavā ariyasāvako rūpasmimpi nibbindati … nibbindaṁ virajjati, virāgā vimuccati). Is 'they've had enough of' the best plain wording for nibbindati, and should it match the other Rādha talks?"
+    ]
+  }
+}

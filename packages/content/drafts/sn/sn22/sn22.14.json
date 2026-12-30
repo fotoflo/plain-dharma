@@ -1,0 +1,83 @@
+{
+  "uid": "sn22.14",
+  "status": "AI draft, not reviewed",
+  "title": "None of It Is You",
+  "subtitle": "A very short talk on the body, feelings, perceptions, impulses, and awareness, and how seeing them clearly sets you free. Told in plain modern English.",
+  "pali_name": "Anattasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "not-self",
+    "freedom",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:57:41.850Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.083,
+    "output_tokens": 2162
+  },
+  "passages": [
+    {
+      "from": "sn22.14:1.1",
+      "to": "sn22.14:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthinidānaṁ.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn22.14:1.2",
+      "to": "sn22.14:1.2",
+      "en": "\"Monks, the body is not your self. Feelings are not your self. Perceptions are not your self. Impulses are not your self. Awareness is not your self.\n\n*(This teaching is often called Not-Self.)*",
+      "pali": "“Rūpaṁ, bhikkhave, anattā, vedanā anattā, saññā anattā, saṅkhārā anattā, viññāṇaṁ anattā.",
+      "sujato": "“Mendicants, form, feeling, perception, choices, and consciousness are not-self."
+    },
+    {
+      "from": "sn22.14:1.3",
+      "to": "sn22.14:1.3",
+      "en": "\"When a noble disciple who has learned the teaching sees this, they lose their fascination with the body. They lose their fascination with feelings, with perceptions, with impulses, and with awareness.",
+      "pali": "Evaṁ passaṁ, bhikkhave, sutavā ariyasāvako rūpasmimpi nibbindati, vedanāyapi nibbindati, saññāyapi nibbindati, saṅkhāresupi nibbindati, viññāṇasmimpi nibbindati.",
+      "sujato": "Seeing this, a learned noble disciple grows disillusioned with form, feeling, perception, choices, and consciousness."
+    },
+    {
+      "from": "sn22.14:1.4",
+      "to": "sn22.14:1.5",
+      "en": "\"When the fascination goes, wanting fades away. When wanting fades away, they're free. And when they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "Nibbindaṁ virajjati; virāgā vimuccati. Vimuttasmiṁ vimuttamiti ñāṇaṁ hoti. ‘Khīṇā jāti, vusitaṁ brahmacariyaṁ, kataṁ karaṇīyaṁ, nāparaṁ itthattāyā’ti pajānātī”ti.",
+      "sujato": "Being disillusioned, desire fades away. When desire fades away they’re freed. When they’re freed, they know they’re freed. They understand: ‘Rebirth is ended, the spiritual journey has been completed, what had to be done has been done, there is nothing further for this place.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn22.14:1.6",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn22.14:1.2",
+        "problem": "The note adds an explanation the Pāli does not give (\"It means that none of these five things is 'me'\"), and the bare phrase \"is not self\" is stiff English for a first-time reader.",
+        "pali": "Rūpaṁ, bhikkhave, anattā, vedanā anattā, saññā anattā, saṅkhārā anattā, viññāṇaṁ anattā.",
+        "before": "\"Monks, the body is not self. Feelings are not self. Perceptions are not self. Impulses are not self. Awareness is not self.\n\n*(This teaching is often called Not-Self. It means that none of these five things is \"me.\")*"
+      }
+    ],
+    "open_questions": [
+      "Nibbindati (1.3) is rendered 'lose their fascination with'. The word can be stronger, closer to being fed up with or repelled by something. Is this strong enough, or would 'grow tired of' or 'turn away from' be better?",
+      "Virajjati / virāgā (1.4) is rendered 'wanting fades away'. The Pāli can also mean that the person becomes dispassionate; no object is stated.",
+      "Vimuttasmiṁ vimuttamiti ñāṇaṁ hoti (1.4) is impersonal: 'when freed, there is the knowledge \"freed\"'. The subject could be the mind or the person. The person is used here, as Sujato does.",
+      "Nāparaṁ itthattāyā (1.5) is literally 'nothing further for this state of being'. The site's standing wording, 'there is no more becoming', is kept for consistency with the published talks.",
+      "Sāvatthinidānaṁ (1.1) only marks the setting as Sāvatthī. 'The Buddha was staying' and 'he said to the monks' fill out that abbreviated opening.",
+      "1.3 nibbindati: \"lose their fascination with\" is on the mild side. The verb can also mean growing weary of or fed up with something. Should the house rendering be stronger, and should it be the same across all the talks that use this formula?",
+      "1.2 anattā: the Pāli says only \"not self\", with no word for \"your\". Is \"not your self\" acceptable as plain English, or should it match \"isn't you\" in the published talk on not-self?"
+    ]
+  }
+}

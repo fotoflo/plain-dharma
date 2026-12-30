@@ -1,0 +1,83 @@
+{
+  "uid": "sn35.204",
+  "status": "AI draft, not reviewed",
+  "title": "The Senses in the Past",
+  "subtitle": "A very short talk on why the eye, ear, nose, tongue, body, and mind of the past weren't you. Told in plain modern English.",
+  "pali_name": "Ajjhattātītayadaniccasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "not-self",
+    "impermanence",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:43:40.236Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0901,
+    "output_tokens": 2332
+  },
+  "passages": [
+    {
+      "from": "sn35.204:1.1",
+      "to": "sn35.204:1.4",
+      "en": "\"Monks, the eye of the past was impermanent. Whatever is impermanent is suffering. Whatever is suffering is not self. And whatever is not self, understand it rightly and see it as it really is: 'This isn't mine. This isn't what I am. This isn't my self.'\n\n\"The ear of the past was impermanent, and so was the nose. See them the same way.",
+      "pali": "“Cakkhu, bhikkhave, aniccaṁ atītaṁ. Yadaniccaṁ, taṁ dukkhaṁ. Yaṁ dukkhaṁ, tadanattā. Yadanattā, taṁ ‘netaṁ mama, nesohamasmi, na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ …pe…",
+      "sujato": "“Mendicants, in the past the eye, ear, nose, tongue, body, and mind were impermanent. What’s impermanent is suffering. What’s suffering is not-self. And what’s not-self should be truly seen with right understanding like this: ‘This is not mine, I am not this, this is not my self.’ …”"
+    },
+    {
+      "from": "sn35.204:1.5",
+      "to": "sn35.204:1.8",
+      "en": "\"The tongue of the past was impermanent, and so was the body. See them the same way.",
+      "pali": "jivhā aniccā atītā. Yadaniccaṁ, taṁ dukkhaṁ. Yaṁ dukkhaṁ, tadanattā. Yadanattā, taṁ ‘netaṁ mama, nesohamasmi, na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ …pe…",
+      "sujato": ""
+    },
+    {
+      "from": "sn35.204:1.9",
+      "to": "sn35.204:1.12",
+      "en": "\"The mind of the past was impermanent. Whatever is impermanent is suffering. Whatever is suffering is not self. And whatever is not self, understand it rightly and see it as it really is: 'This isn't mine. This isn't what I am. This isn't my self.'\"",
+      "pali": "mano anicco atīto. Yadaniccaṁ, taṁ dukkhaṁ. Yaṁ dukkhaṁ, tadanattā. Yadanattā, taṁ ‘netaṁ mama, nesohamasmi, na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ.",
+      "sujato": ""
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn35.204:1.13",
+      "pali": "Evaṁ passaṁ …pe…"
+    },
+    {
+      "id": "sn35.204:1.14",
+      "pali": "nāparaṁ itthattāyāti pajānātī”ti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn35.204:1.1",
+        "problem": "The chain from 'What's impermanent is suffering' to 'should be seen ... with right understanding, like this' follows Sujato's wording almost word for word, and the last sentence is stiff.",
+        "pali": "Yadaniccaṁ, taṁ dukkhaṁ. Yaṁ dukkhaṁ, tadanattā. Yadanattā, taṁ ... evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ",
+        "before": "\"Monks, the eye of the past was impermanent. What's impermanent is suffering. What's suffering is not self. And what's not self should be seen as it really is, with right understanding, like this: 'This isn't mine. This isn't what I am. This isn't my self.'\n\n\"The ear of the past was impermanent, and so was the nose. See them the same way."
+      },
+      {
+        "from": "sn35.204:1.9",
+        "problem": "The same chain follows Sujato's wording almost word for word and ends stiffly, and it should match the first passage because the Pāli is identical.",
+        "pali": "Yadaniccaṁ, taṁ dukkhaṁ. Yaṁ dukkhaṁ, tadanattā. Yadanattā, taṁ ... evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ",
+        "before": "\"The mind of the past was impermanent. What's impermanent is suffering. What's suffering is not self. And what's not self should be seen as it really is, with right understanding, like this: 'This isn't mine. This isn't what I am. This isn't my self.'\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli has no verb in 'cakkhu aniccaṁ atītaṁ', so it could mean 'the past eye is impermanent' or 'the eye was impermanent in the past'. I used 'the eye of the past was impermanent', which stays close to both.",
+      "The Pāli names only the eye, tongue, and mind, and abbreviates the rest with …pe…. I supplied the ear, nose, and body from the standard list of six senses, as Sujato does.",
+      "The segments give no speaker or setting. I left the speaker unnamed instead of adding 'The Buddha said to the monks'. An editor may want that line for consistency with other short talks.",
+      "The Pāli 'cakkhu aniccaṁ atītaṁ' has no verb. The draft takes it as 'the eye of the past was impermanent'; it could also be put as 'the past eye is impermanent'. Is the past tense the better choice here?"
+    ]
+  }
+}

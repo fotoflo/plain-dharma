@@ -1,0 +1,52 @@
+{
+  "uid": "thag1.117",
+  "status": "AI draft, not reviewed",
+  "title": "Yasa in All His Jewelry",
+  "subtitle": "A four-line poem by the monk Yasa, who reached the goal while still dressed in his finery. Told in plain modern English.",
+  "pali_name": "Yasattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:13:11.757Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0589,
+    "output_tokens": 1340
+  },
+  "passages": [
+    {
+      "from": "thag1.117:1.1",
+      "to": "thag1.117:1.4",
+      "en": "> Skin rubbed with perfume, dressed in fine clothes,  \n> wearing all my jewelry,  \n> I gained the three knowledges.  \n> What the Buddha taught, I have done.\n\n*(The three knowledges are remembering your past lives, seeing how beings die and are reborn according to what they've done, and knowing that everything that clouds the mind has ended.)*",
+      "pali": "“Suvilitto suvasano, sabbābharaṇabhūsito; Tisso vijjā ajjhagamiṁ, kataṁ buddhassa sāsanan”ti.",
+      "sujato": "I’m well-anointed and well-dressed, adorned with all my jewelry. I’ve attained the three knowledges and fulfilled the Buddha’s instructions."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.117:1.5",
+      "pali": "… Yaso thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli doesn't state how the finery and the three knowledges relate in time. I read lines 1 and 2 as describing Yasa when he gained the knowledges, which fits the traditional story that he awakened while still in a rich layman's clothes. Sujato puts the finery in the present tense: 'I'm well-anointed and well-dressed.' The subtitle also relies on this reading.",
+      "Suvilitto means 'well smeared' or 'well anointed' and doesn't name the substance. I took it as perfumed ointment, the usual sense for a wealthy layman; 'perfume' is slightly more specific than the Pāli.",
+      "The verse doesn't list the three knowledges (tisso vijjā). The note gives the standard list from elsewhere in the canon, with 'everything that clouds the mind has ended' standing for the ending of the āsavas.",
+      "The verse itself does not name Yasa or say outright that he was still in his finery when he gained the three knowledges. The subtitle relies on the traditional attribution and the Vinaya story of Yasa for this. Is that background acceptable in the subtitle?",
+      "\"Suvilitto\" literally means \"well smeared\" or \"well anointed\", without naming the substance. The draft's \"rubbed with perfume\" takes it as scented paste or ointment, the usual sense for a wealthy layman. Is that specific enough to the Pāli?"
+    ]
+  }
+}

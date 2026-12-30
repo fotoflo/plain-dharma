@@ -1,0 +1,53 @@
+{
+  "uid": "ja41",
+  "status": "AI draft, not reviewed",
+  "title": "Holding On to a Goat's Foot",
+  "subtitle": "A single verse about someone who won't take good advice, from the stories of the Buddha's past lives. Told in plain modern English.",
+  "pali_name": "1. Losakajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:30:20.882Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0575,
+    "output_tokens": 1315
+  },
+  "passages": [
+    {
+      "from": "ja41:1.1",
+      "to": "ja41:1.4",
+      "en": "> \"When someone wants what's good for you, and cares,  \n> and gives you advice, and you don't do as they say,  \n> you end up in grief, like Mittaka,  \n> hanging on to the foot of a goat.\"",
+      "pali": "“Yo atthakāmassa hitānukampino, Ovajjamāno na karoti sāsanaṁ; Ajiyā pādamolamba, Mittako viya socatī”ti.",
+      "sujato": "One who does not follow advice when instructed by an ally who desires their good, grieves like Mittaka hanging off a goat’s foot."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja41:2.1",
+      "pali": "Losakajātakaṁ paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The source gives only the verse. The story that explains Mittaka and the goat is in the commentary, so nothing from it has been added. Readers may find the goat image puzzling without it. Do you want a short italic note, marked as coming from the commentary?",
+      "The verse doesn't say who is speaking, so the translation doesn't either.",
+      "The Pāli is in the third person ('one who does not do as advised'). It is given here as a general 'you'.",
+      "'Ajiyā' is feminine, so the animal is strictly a she-goat. The translation says 'goat'. 'Olamba' is read as 'hanging on to', describing Mittaka.",
+      "The title is descriptive. The Pāli title, Losakajātaka, names Losaka, who doesn't appear in the verse; the verse has the name Mittaka (in Pāli, 'Mittako').",
+      "Mittaka is the name in the verse, but the commentary's story calls him Mittavindaka. Should a short italic note say who he is and that the goat's foot comes from that story? The verse alone doesn't explain it.",
+      "\"Ajiyā\" is feminine, so strictly this is a female goat. The draft says only \"a goat\", which seems fine in plain English, but a reader of Pāli may prefer to keep the detail."
+    ]
+  }
+}

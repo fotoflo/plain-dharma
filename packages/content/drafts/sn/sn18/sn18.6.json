@@ -1,0 +1,80 @@
+{
+  "uid": "sn18.6",
+  "status": "AI draft, not reviewed",
+  "title": "Do Perceptions Last?",
+  "subtitle": "The Buddha asks his son Rāhula whether any perception stays the same. Told in plain modern English.",
+  "pali_name": "Saññāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "not-self",
+    "suffering",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:46:13.667Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0984,
+    "output_tokens": 2765
+  },
+  "passages": [
+    {
+      "from": "sn18.6:1.1",
+      "to": "sn18.6:1.4",
+      "en": "The Buddha was staying at Sāvatthī. He asked his son, the monk Rāhula:\n\n\"What do you think, Rāhula? Does the perception of sights last, or does it not last?\"\n\n\"It doesn't last, sir.\"\n\n\"And if something doesn't last, is it suffering or happiness?\"\n\n\"Suffering, sir.\"\n\n\"If something doesn't last, is suffering, and is bound to change, does it make sense to look at it and say, 'This is mine, this is what I am, this is my self'?\"\n\n\"No, sir.\"",
+      "pali": "Sāvatthiyaṁ viharati. “Taṁ kiṁ maññasi, rāhula, rūpasaññā niccā vā aniccā vā”ti? “Aniccā, bhante” …",
+      "sujato": "At Sāvatthī. “What do you think, Rāhula? Is perception of sights permanent or impermanent?” “Impermanent, sir.” …"
+    },
+    {
+      "from": "sn18.6:1.5",
+      "to": "sn18.6:1.10",
+      "en": "The Buddha asked the same questions about the perception of sounds, of smells, of tastes, and of things we touch. Then he asked:\n\n\"Does the perception of thoughts last, or does it not last?\"\n\n\"It doesn't last, sir.\"\n\nAnd Rāhula gave the same answers as before: what doesn't last is suffering, and it makes no sense to call it mine, or what I am, or my self.",
+      "pali": "“saddasaññā …pe… gandhasaññā … rasasaññā … phoṭṭhabbasaññā … dhammasaññā niccā vā aniccā vā”ti? “Aniccā, bhante” …",
+      "sujato": "“… perception of sounds … perception of smells … perception of tastes … perception of touches … Is perception of ideas permanent or impermanent?” “Impermanent, sir.” …"
+    },
+    {
+      "from": "sn18.6:1.11",
+      "to": "sn18.6:1.11",
+      "en": "\"When a noble disciple who has learned the teaching sees this, Rāhula, they grow weary of the perception of sights. They grow weary of the perception of sounds, of smells, of tastes, of things we touch, and of thoughts.\n\n\"Growing weary of all these, they stop wanting. When the wanting fades, they're free. And when they're free, they know they're free. They know: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "“evaṁ passaṁ, rāhula, sutavā ariyasāvako rūpasaññāyapi nibbindati …pe… saddasaññāyapi nibbindati … gandhasaññāyapi nibbindati … rasasaññāyapi nibbindati … phoṭṭhabbasaññāyapi nibbindati … dhammasaññāyapi nibbindati …pe…",
+      "sujato": "“Seeing this, a learned noble disciple grows disillusioned with the perception of sights, sounds, smells, tastes, touches, and ideas. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn18.6:1.12",
+      "pali": "pajānātī”ti."
+    },
+    {
+      "id": "sn18.6:1.13",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn18.6:1.11",
+        "problem": "\"Lose their taste for\" is too mild for nibbindati and collides confusingly with \"the perception of tastes\" in the same list, and the \"it\" that follows has no clear reference after six items.",
+        "pali": "rūpasaññāyapi nibbindati … rasasaññāyapi nibbindati … dhammasaññāyapi nibbindati",
+        "before": "\"When a noble disciple who has learned the teaching sees this, Rāhula, they lose their taste for the perception of sights. They lose their taste for the perception of sounds, of smells, of tastes, of things we touch, and of thoughts.\n\n\"Losing their taste for it, they stop wanting. When the wanting fades, they're free. And when they're free, they know they're free. They know: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli heavily abbreviates this talk. The questions about suffering and self, and the closing lines on freedom, are filled in from the standard pattern set out in full in SN 18.1. Should the site note that these lines are restored?",
+      "The source names only Rāhula. \"His son, the monk\" is added as a brief identification from common knowledge. Is that wanted here?",
+      "Dhammasaññā is translated as \"the perception of thoughts\", matching the site's use of \"thoughts\" for what the mind senses. Dhammā here can cover anything the mind takes as its object, so \"ideas\" or \"things in the mind\" are also possible.",
+      "Nibbindati is translated as \"lose their taste for\". Other options are \"grow disillusioned with\" or \"turn away from\". The choice should match the other talks in this series.",
+      "dhammasaññā: the draft has \"the perception of thoughts\". Dhammā here are all objects of the mind, which is wider than thoughts. Is \"thoughts\" close enough, and does it match the wording used in the other talks to Rāhula in this group?",
+      "nibbindati: the correction uses \"grow weary of\". Should the site settle on one plain rendering for this term across all talks?"
+    ]
+  }
+}

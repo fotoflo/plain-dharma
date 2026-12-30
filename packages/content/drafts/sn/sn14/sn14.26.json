@@ -1,0 +1,81 @@
+{
+  "uid": "sn14.26",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Ways People Come Together",
+  "subtitle": "The Buddha says that people who act and speak alike end up together. Told in plain modern English.",
+  "pali_name": "Sattakammapathasutta",
+  "category": "Everyday life",
+  "tags": [
+    "friendship",
+    "speech",
+    "honesty"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:51:18.409Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1019,
+    "output_tokens": 2656
+  },
+  "passages": [
+    {
+      "from": "sn14.26:1.1",
+      "to": "sn14.26:1.2",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Living beings come together and get along according to their nature.",
+      "pali": "Sāvatthiyaṁ viharati. “Dhātusova, bhikkhave, sattā saṁsandanti samenti.",
+      "sujato": "At Sāvatthī. “Mendicants, sentient beings join together and converge because of an element:"
+    },
+    {
+      "from": "sn14.26:1.3",
+      "to": "sn14.26:1.9",
+      "en": "1. \"Those who kill living beings come together and get along with others who kill living beings.\n2. \"Those who steal come together with others who steal.\n3. \"Those who commit sexual misconduct come together with others who commit sexual misconduct.\n4. \"Those who lie come together with others who lie.\n5. \"Those whose words turn people against each other come together with others who speak that way.\n6. \"Those who speak harshly come together with others who speak harshly.\n7. \"Those who talk nonsense come together with others who talk nonsense.",
+      "pali": "Pāṇātipātino pāṇātipātīhi saddhiṁ saṁsandanti samenti; adinnādāyino adinnādāyīhi saddhiṁ saṁsandanti samenti; kāmesumicchācārino kāmesumicchācārīhi saddhiṁ saṁsandanti samenti; musāvādino musāvādīhi saddhiṁ saṁsandanti samenti; pisuṇavācā pisuṇavācehi saddhiṁ saṁsandanti samenti; pharusavācā pharusavācehi saddhiṁ saṁsandanti samenti; samphappalāpino samphappalāpīhi saddhiṁ saṁsandanti samenti.",
+      "sujato": "those who kill living creatures with those who kill living creatures, those who steal … commit sexual misconduct … lie … backbite … speak harshly … talk nonsense …"
+    },
+    {
+      "from": "sn14.26:2.1",
+      "to": "sn14.26:2.7",
+      "en": "\"And it's the same with those who stay away from these things.\n\n1. \"Those who stay away from killing living beings come together and get along with others who stay away from killing living beings.\n2. \"Those who stay away from stealing come together with others who stay away from stealing.\n3. \"Those who stay away from sexual misconduct come together with others who stay away from sexual misconduct.\n4. \"Those who stay away from lying come together with others who stay away from lying.\n5. \"Those who stay away from words that turn people against each other come together with others who stay away from such words.\n6. \"Those who stay away from harsh speech come together with others who stay away from harsh speech.\n7. \"Those who stay away from talking nonsense come together with others who stay away from talking nonsense.\"",
+      "pali": "Pāṇātipātā paṭiviratā …pe… adinnādānā paṭiviratā … kāmesumicchācārā paṭiviratā … musāvādā paṭiviratā … pisuṇāya vācāya paṭiviratā pisuṇāya vācāya paṭiviratehi saddhiṁ saṁsandanti samenti; pharusāya vācāya paṭiviratā pharusāya vācāya paṭiviratehi saddhiṁ saṁsandanti samenti; samphappalāpā paṭiviratā samphappalāpā paṭiviratehi saddhiṁ saṁsandanti samentī”ti.",
+      "sujato": "Those who refrain from killing living creatures. … who refrain from stealing … who refrain from sexual misconduct … who refrain from lying … who refrain from backbiting … who refrain from harsh speech … who refrain from talking nonsense with those who refrain from talking nonsense.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn14.26:2.8",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn14.26:1.1",
+        "problem": "\"The kind of nature they have\" is an explanation added inside the Buddha's speech, needed only because \"element\" is unclear in plain English.",
+        "pali": "Dhātusova, bhikkhave, sattā saṁsandanti samenti",
+        "before": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Living beings come together and get along according to their element, the kind of nature they have."
+      },
+      {
+        "from": "sn14.26:2.1",
+        "problem": "\"Don't\" is too weak for paṭivirata, which means deliberately keeping away from something, not just happening not to do it.",
+        "pali": "Pāṇātipātā paṭiviratā … samphappalāpā paṭiviratā samphappalāpā paṭiviratehi saddhiṁ saṁsandanti samenti",
+        "before": "\"And it's the same with those who don't do these things.\n\n1. \"Those who don't kill living beings come together and get along with others who don't kill living beings.\n2. \"Those who don't steal come together with others who don't steal.\n3. \"Those who don't commit sexual misconduct come together with others who don't commit sexual misconduct.\n4. \"Those who don't lie come together with others who don't lie.\n5. \"Those who don't use words to turn people against each other come together with others who don't speak that way.\n6. \"Those who don't speak harshly come together with others who don't speak harshly.\n7. \"Those who don't talk nonsense come together with others who don't talk nonsense.\""
+      }
+    ],
+    "open_questions": [
+      "1.2 dhātusova: literally 'by way of element'. Here dhātu seems to mean a being's disposition or type, so I kept 'element' and added the short gloss 'the kind of nature they have'. Check that the gloss is acceptable in the running text.",
+      "1.2 saṁsandanti samenti: two near-synonyms, 'flow together' and 'meet or agree'. I read them as 'come together and get along', given in full for the first item of each list and shortened to 'come together' after that. Sujato takes the second verb as 'converge', without the sense of agreeing.",
+      "1.7 pisuṇavācā: rendered as words that 'turn people against each other', following the standard explanation of divisive speech elsewhere in the canon. Sujato has 'backbite', which is narrower.",
+      "2.1 paṭiviratā: literally 'abstaining from'. I used 'don't' for plainness, which slightly weakens the sense of deliberately holding back. 'Those who refrain from' or 'have given up' are alternatives.",
+      "Dhātu (1.2) literally means \"element\". Is \"nature\" the right plain word here, and does it match the wording used in the other talks of this chapter (SN 14)?",
+      "The line \"And it's the same with those who stay away from these things\" is not in the Pāli. It is kept only to separate the two numbered lists. Is that acceptable, or would a section heading be better?"
+    ]
+  }
+}

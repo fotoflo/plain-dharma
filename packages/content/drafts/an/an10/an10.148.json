@@ -1,0 +1,69 @@
+{
+  "uid": "an10.148",
+  "status": "AI draft, not reviewed",
+  "title": "The Way of Good People and Bad People",
+  "subtitle": "Ten things bad people get wrong, and the same ten that good people get right. Told in plain modern English.",
+  "pali_name": "Sappurisadhammasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:55:44.149Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0773,
+    "output_tokens": 1840
+  },
+  "passages": [
+    {
+      "from": "an10.148:1.1",
+      "to": "an10.148:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Monks, I'll teach you the way of good people and the way of bad people. Listen to this and pay close attention.",
+      "pali": "“Sappurisadhammañca vo, bhikkhave, desessāmi asappurisadhammañca. Taṁ suṇātha …pe…",
+      "sujato": "“Mendicants, I will teach you the teaching of the true persons and the teaching of the untrue persons. …"
+    },
+    {
+      "from": "an10.148:1.3",
+      "to": "an10.148:1.5",
+      "en": "\"What is the way of bad people?\n\n1. Seeing wrongly\n2. Living with the wrong intention\n3. Speaking wrongly\n4. Acting wrongly\n5. Earning a living the wrong way\n6. Making the wrong effort\n7. Being mindful in the wrong way\n8. Focusing in the wrong way\n9. Wrong knowledge\n10. Wrong freedom\n\n\"This is called the way of bad people.",
+      "pali": "katamo ca, bhikkhave, asappurisadhammo? Micchādiṭṭhi …pe… micchāvimutti— ayaṁ vuccati, bhikkhave, asappurisadhammo.",
+      "sujato": "And what is the teaching of the untrue persons? Wrong view, wrong purpose, wrong speech, wrong action, wrong livelihood, wrong effort, wrong mindfulness, wrong immersion, wrong knowledge, and wrong freedom. This is the teaching of the untrue persons."
+    },
+    {
+      "from": "an10.148:1.6",
+      "to": "an10.148:1.8",
+      "en": "\"And what is the way of good people?\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n9. Right knowledge\n10. Right freedom\n\n\"This is called the way of good people.\"\n\n*(The first eight are often called the Noble Eightfold Path. Here the list goes on to ten.)*",
+      "pali": "Katamo ca, bhikkhave, sappurisadhammo? Sammādiṭṭhi …pe… sammāvimutti— ayaṁ vuccati, bhikkhave, sappurisadhammo”ti.",
+      "sujato": "And what is the teaching of the true persons? Right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, right immersion, right knowledge, and right freedom. This is the teaching of the true persons.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.148:1.9",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Sappurisa and asappurisa ('true person' and 'untrue person' in Sujato) are given as 'good people' and 'bad people'. Dhamma is given as 'way', since what follows is a list of qualities, though it could also mean 'teaching' or 'quality'.",
+      "The Pāli abbreviates both lists (…pe…). The middle items are filled in from the standard set of ten, as Sujato does.",
+      "The Pāli also abbreviates the opening call to listen (Taṁ suṇātha …pe…). It is filled in from the stock phrase, 'Listen to this and pay close attention', which Sujato leaves out.",
+      "This text names no speaker. 'The Buddha said to the monks' is supplied from the address 'bhikkhave' and the convention of the collection.",
+      "The house words for the eightfold path don't repeat the word 'right' (sammā), so the exact wrong/right pairing is less visible in items 1 to 8 than in the Pāli. Should the second list use 'right' throughout instead?",
+      "Sappurisadhamma / asappurisadhamma: the draft reads dhamma as 'the way' of good and bad people. It could also mean their 'teaching' (as Sujato has it) or their 'qualities'. 'Way' fits a list of ten things a person does or has, but a Pāli reader should confirm it and keep it the same across the neighbouring talks.",
+      "Taṁ suṇātha …pe… stands for the stock opening, which also includes 'I will speak', the monks' reply 'Yes, sir', and 'The Buddha said this'. The draft gives only 'Listen to this and pay close attention.' Decide whether the monks' reply should be spelled out in this series."
+    ]
+  }
+}

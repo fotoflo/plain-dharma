@@ -1,0 +1,89 @@
+{
+  "uid": "sn25.9",
+  "status": "AI draft, not reviewed",
+  "title": "Six Elements That Don't Last",
+  "subtitle": "The Buddha says that everything we're made of changes, and describes three kinds of people who take that in. Told in plain modern English.",
+  "pali_name": "Pathavīdhātusutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "faith",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:31:37.601Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1337,
+    "output_tokens": 4728
+  },
+  "passages": [
+    {
+      "from": "sn25.9:1.1",
+      "to": "sn25.9:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthinidānaṁ.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn25.9:1.2",
+      "to": "sn25.9:1.7",
+      "en": "\"Monks, these elements don't last. They change, and they turn into something else:\n\n1. Earth\n2. Water\n3. Fire\n4. Air\n5. Space\n6. Awareness",
+      "pali": "“Pathavīdhātu, bhikkhave, aniccā vipariṇāmī aññathābhāvī; āpodhātu … tejodhātu … vāyodhātu … ākāsadhātu … viññāṇadhātu aniccā vipariṇāmī aññathābhāvī.",
+      "sujato": "“Mendicants, the earth element is impermanent, decaying, and perishing. The water element, the fire element, the air element, the space element, and the consciousness element are impermanent, decaying, and perishing."
+    },
+    {
+      "from": "sn25.9:1.8",
+      "to": "sn25.9:1.8",
+      "en": "\"Someone who trusts these teachings and is sure of them is called a **follower by faith**. They've entered the right path, and its course is set. They've reached the level of good people and left the level of ordinary people behind. They can't do anything that would get them reborn in hell, as an animal, or as a ghost. And they can't die without first reaching the result of entering the stream.\n\n*(\"Entering the stream\" is the first stage of awakening.)*\n\n\"Someone who has thought about these teachings with some wisdom, and accepts them, is called a **follower of the teaching**. They too have entered the right path, and its course is set. They too have reached the level of good people and left the level of ordinary people behind. They too can't do anything that would get them reborn in hell, as an animal, or as a ghost. And they too can't die without first reaching the result of entering the stream.\n\n\"Someone who knows and sees these teachings in this way is called a **stream-enterer**. They won't be reborn in the lower worlds. They're certain to wake up.\"",
+      "pali": "Yo, bhikkhave, ime dhamme evaṁ saddahati adhimuccati, ayaṁ vuccati ‘saddhānusārī …pe…",
+      "sujato": "Someone who has faith and confidence in these teachings is called a follower by faith. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn25.9:1.9",
+      "pali": "sambodhiparāyano’”ti."
+    },
+    {
+      "id": "sn25.9:1.10",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn25.9:1.2",
+        "problem": "The draft makes the statement three times, counts earth again under \"the same is true\", and ends with the awkward \"Each of them doesn't last\", where the Pāli makes one statement that runs across the six elements.",
+        "pali": "Pathavīdhātu, bhikkhave, aniccā vipariṇāmī aññathābhāvī; āpodhātu … viññāṇadhātu aniccā vipariṇāmī aññathābhāvī.",
+        "before": "\"Monks, the element of earth doesn't last. It changes, and it turns into something else. The same is true of all six elements:\n\n1. Earth\n2. Water\n3. Fire\n4. Air\n5. Space\n6. Awareness\n\n\"Each of them doesn't last. Each of them changes, and turns into something else."
+      },
+      {
+        "from": "sn25.9:1.8",
+        "problem": "\"Certain to lead to awakening\" is added to the follower by faith, which blurs a real difference: the full wording in SN 25.1 says \"certain, heading for awakening\" only of the stream-enterer.",
+        "pali": "saddhānusārī …pe… (in full in SN 25.1: okkanto sammattaniyāmaṁ; only of the stream-enterer: sotāpanno avinipātadhammo niyato sambodhiparāyaṇo)",
+        "before": "\"Someone who trusts these teachings and is sure of them is called a **follower by faith**. They've entered the right path, the one that's certain to lead to awakening. They've reached the level of good people and left the level of ordinary people behind. They can't do anything that would get them reborn in hell, as an animal, or as a ghost. And they can't die without first reaching the result of entering the stream.\n\n*(\"Entering the stream\" is the first stage of awakening.)*\n\n\"Someone who has thought about these teachings with some wisdom, and accepts them, is called a **follower of the teaching**. They too have entered the right path, reached the level of good people, and left the level of ordinary people behind. They too can't do anything that would get them reborn in hell, as an animal, or as a ghost. And they too can't die without first reaching the result of entering the stream.\n\n\"Someone who knows and sees these teachings in this way is called a **stream-enterer**. They won't be reborn in the lower worlds. They're certain to wake up.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli of 1.8 breaks off with …pe… after 'follower by faith'. I filled in the rest from the full wording in the first talk of this collection (SN 25.1), recalled from memory because it wasn't in the source supplied. Please check it against SN 25.1, or cut the passage back if you want only what is printed here.",
+      "'Sammattaniyāma' (in the part filled in from SN 25.1) is debated. I took it as entering the right path that is certain to lead to awakening, and spelled out 'certain to lead to awakening' so the phrase makes sense to a new reader.",
+      "'Mattaso nijjhānaṁ khamanti' (also from SN 25.1) can mean accepting the teachings 'to a limited degree' or 'to a sufficient degree' after considering them with wisdom. I used 'with some wisdom'.",
+      "'Aññathābhāvī' literally means 'becoming otherwise', so I wrote 'turns into something else'. Sujato has 'perishing', which goes further than the literal sense.",
+      "'Viññāṇa' is 'awareness' here, following the house word for the five khandhas. Some published talks use 'consciousness' for the same Pāli word.",
+      "The title lines (0.1 to 0.3) are included in the range of the first passage, but their text isn't translated there. The Pāli title, Pathavīdhātusutta, means 'The Earth Element'; I chose a more descriptive title.",
+      "The Pāli given for 1.8 breaks off at …pe…. The rest of the passage was checked against the wording of SN 25.1 from memory, since that text was not supplied. Please compare it with SN 25.1 directly.",
+      "Sammattaniyāma (in the SN 25.1 wording) is rendered here as \"the right path, and its course is set\". Is that the best plain wording for the \"fixed course of rightness\"?",
+      "The subtitle says the elements are \"everything we're made of\". This sutta only lists the six elements and does not say that. Consider \"The Buddha says that six elements all change, and describes three kinds of people who take that in. Told in plain modern English.\"",
+      "In \"ime dhamme evaṁ saddahati adhimuccati\", dhamme could mean \"these teachings\" or \"these things\" (the elements themselves, seen as impermanent). The draft follows \"teachings\"."
+    ]
+  }
+}

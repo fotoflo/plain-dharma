@@ -1,0 +1,53 @@
+{
+  "uid": "thag1.77",
+  "status": "AI draft, not reviewed",
+  "title": "Like a Wild Elephant",
+  "subtitle": "A short poem by the monk Hatthārohaputta about taking charge of his wandering mind. Told in plain modern English.",
+  "pali_name": "Hatthārohaputtattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "effort",
+    "focus",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:11:35.115Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0571,
+    "output_tokens": 1233
+  },
+  "passages": [
+    {
+      "from": "thag1.77:1.1",
+      "to": "thag1.77:1.4",
+      "en": "> \"This mind used to go wandering  \n> wherever it wanted, wherever it liked, however it pleased.  \n> Today I'll hold it back, and do it wisely,  \n> like a trainer with his hook holding back an elephant in rut.\"",
+      "pali": "“Idaṁ pure cittamacāri cārikaṁ, Yenicchakaṁ yatthakāmaṁ yathāsukhaṁ; Tadajjahaṁ niggahessāmi yoniso, Hatthippabhinnaṁ viya aṅkusaggaho”ti.",
+      "sujato": "In the past my mind wandered how it wished, where it liked, as it pleased. Now I’ll carefully guide it, as a trainer with a hook guides a rutting elephant."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.77:1.5",
+      "pali": "… Hatthārohaputto thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "\"Niggahessāmi\" means to restrain or hold in check. Sujato has the softer \"guide\"; I kept the stronger sense, which fits the hook and the rutting elephant.",
+      "\"Yoniso\" can mean carefully, properly, or wisely (getting to the root of something). I chose \"wisely\"; Sujato has \"carefully\".",
+      "\"Hatthippabhinna\" is an elephant in rut (musth), when males become dangerous and hard to control. \"In rut\" may be unfamiliar to some readers, but a plainer word such as \"wild\" would lose the exact meaning in the verse. The title uses \"wild\" for simplicity.",
+      "The name Hatthārohaputta means \"elephant rider's son\", which may explain the simile. The verse does not say so, so I left it out.",
+      "The title says \"Wild Elephant\", but hatthippabhinna is an elephant in rut (a tame elephant that has become dangerous and hard to control), not a wild one. The poem itself gets this right. Should the title change, for example to \"Like an Elephant in Rut\" or \"Holding Back the Mind\"?"
+    ]
+  }
+}

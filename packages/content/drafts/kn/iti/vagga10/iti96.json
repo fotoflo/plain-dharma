@@ -1,0 +1,110 @@
+{
+  "uid": "iti96",
+  "status": "AI draft, not reviewed",
+  "title": "Two Yokes",
+  "subtitle": "The Buddha explains who comes back to this life, who doesn't, and who is completely free. Told in plain modern English.",
+  "pali_name": "Kāmayogasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "rebirth",
+    "freedom",
+    "craving",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:35:38.983Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1074,
+    "output_tokens": 2775
+  },
+  "passages": [
+    {
+      "from": "iti96:1.1",
+      "to": "iti96:1.1",
+      "en": "This was said by the Buddha, the awakened one. This is what I heard:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti96:2.1",
+      "to": "iti96:2.3",
+      "en": "\"Monks, someone who is yoked to pleasure, and yoked to existence, is a returner. They come back to this world.\n\n\"Someone who is free from the yoke of pleasure, but still yoked to existence, is a non-returner. They don't come back to this world.\n\n\"Someone who is free from the yoke of pleasure, and free from the yoke of existence, is fully awakened. The things that poison the mind have ended in them.\"\n\n*(A yoke is the wooden bar that ties an ox to a cart. Being yoked to existence means being tied to living on, life after life.)*",
+      "pali": "“Kāmayogayutto, bhikkhave, bhavayogayutto āgāmī hoti āgantā itthattaṁ. Kāmayogavisaṁyutto, bhikkhave, bhavayogayutto anāgāmī hoti anāgantā itthattaṁ. Kāmayogavisaṁyutto, bhikkhave, bhavayogavisaṁyutto arahā hoti, khīṇāsavo”ti.",
+      "sujato": "“Mendicants, one yoked to both sensual pleasures and rebirth is a returner, who comes back to this place. One unyoked from sensual pleasures but still yoked to rebirth is a non-returner, who comes not back to this place. One unyoked from both sensual pleasures and rebirth is a perfected one, who has ended defilements.”"
+    },
+    {
+      "from": "iti96:2.4",
+      "to": "iti96:2.5",
+      "en": "That's what the Buddha said. And about this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti96:3.1",
+      "to": "iti96:3.4",
+      "en": "> \"Yoked to pleasure,  \n> and yoked to existence too,  \n> beings go on from life to life,  \n> bound for birth and death.",
+      "pali": "“Kāmayogena saṁyuttā, bhavayogena cūbhayaṁ; Sattā gacchanti saṁsāraṁ, jātimaraṇagāmino.",
+      "sujato": "“Yoked to both sensual pleasures and the desire to be reborn in a future life; sentient beings continue to transmigrate, with ongoing birth and death."
+    },
+    {
+      "from": "iti96:4.1",
+      "to": "iti96:4.4",
+      "en": "> \"Those who have given up pleasure,  \n> but haven't reached the end of the mind's poisons,  \n> and are still yoked to existence,  \n> are called non-returners.",
+      "pali": "Ye ca kāme pahantvāna, appattā āsavakkhayaṁ; Bhavayogena saṁyuttā, anāgāmīti vuccare.",
+      "sujato": "Those who’ve given up sensual pleasures without attaining the end of defilements, and are still yoked to being reborn, are said to be non-returners."
+    },
+    {
+      "from": "iti96:5.1",
+      "to": "iti96:5.4",
+      "en": "> \"But those who have cut off doubt,  \n> and ended pride and any further life,  \n> have truly crossed over, here in the world.  \n> They have reached the end of the mind's poisons.\"",
+      "pali": "Ye ca kho chinnasaṁsayā, khīṇamānapunabbhavā; Te ve pāraṅgatā loke, ye pattā āsavakkhayan”ti.",
+      "sujato": "Those who have cut off doubt, and ended conceit and future lives, they’re the ones in this world <j>who’ve truly crossed over, having reached the ending of defilements.”"
+    },
+    {
+      "from": "iti96:6.1",
+      "to": "iti96:6.1",
+      "en": "This too was said by the Buddha. This is what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti96:6.2",
+      "pali": "Sattamaṁ."
+    },
+    {
+      "id": "iti96:6.3",
+      "pali": "Tatiyabhāṇavāraṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti96:2.1",
+        "problem": "\"Come back to this life\" can be read as returning to the same life, but itthattaṁ means this state of existence, this world; the note also added a teaching about rebirth in a high heaven that this Pāli does not mention.",
+        "pali": "āgantā itthattaṁ … anāgantā itthattaṁ",
+        "before": "\"Monks, someone who is yoked to pleasure, and yoked to existence, is a returner. They come back to this life.\n\n\"Someone who is free from the yoke of pleasure, but still yoked to existence, is a non-returner. They don't come back to this life.\n\n\"Someone who is free from the yoke of pleasure, and free from the yoke of existence, is fully awakened. The things that poison the mind have ended in them.\"\n\n*(A yoke is the wooden bar that ties an ox to a cart. Being yoked to existence means being tied to living on, life after life. A non-returner is never born in this world again, but is reborn in a high heaven and becomes free there.)*"
+      }
+    ],
+    "open_questions": [
+      "Itthattaṁ (2.1, 2.2) is literally 'this state' or 'being here'. I took it as life in this world and wrote 'this life'. Would 'this world' be clearer for readers?",
+      "Bhavayoga is the yoke of 'existence' or 'becoming'. Sujato has 'rebirth' in the prose and 'the desire to be reborn in a future life' in the verse. I kept 'existence' throughout and explained it in the note.",
+      "Āsava has no house word. I used 'the things that poison the mind' and 'the mind's poisons'. The Pāli word suggests something that flows in or out, or a fermented liquor, so 'poison' is an interpretation.",
+      "Khīṇamānapunabbhavā (5.2) can be read as 'having ended pride and further existence', as here, or as 'having ended further existence that comes from pride'. I followed the first reading, as Sujato does.",
+      "The note says a non-returner is reborn in a high heaven and becomes free there. That is the standard account from other talks, not stated in this one. Should it stay?",
+      "The subtitle also says \"comes back to this life\". It should match the corrected passage: \"who comes back to this world\".",
+      "Itthattaṁ literally means \"this state\" or \"being here\". \"This world\" is the best-supported plain reading, but a Pāli reader may want to confirm it.",
+      "In 1.1, arahatā is rendered \"the awakened one\", which nearly repeats \"the Buddha\". Should it be \"the perfected one\", or stay as it is to match \"fully awakened\" for arahā in 2.3?"
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "uid": "an6.86",
+  "status": "AI draft, not reviewed",
+  "title": "Six Things That Block the Way",
+  "subtitle": "Six things that keep a person from getting onto the sure path, and the six that make it possible. Told in plain modern English.",
+  "pali_name": "Āvaraṇasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "faith",
+    "wisdom",
+    "karma",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:49:07.310Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1143,
+    "output_tokens": 3403
+  },
+  "passages": [
+    {
+      "from": "an6.86:1.1",
+      "to": "an6.86:1.2",
+      "en": "The Buddha said to the monks:\n\n\"If six things are true of someone, they can't get firmly set on the right course in what's good, even if they hear the true teaching. Which six?",
+      "pali": "“Chahi, bhikkhave, dhammehi samannāgato suṇantopi saddhammaṁ abhabbo niyāmaṁ okkamituṁ kusalesu dhammesu sammattaṁ. Katamehi chahi?",
+      "sujato": "“Mendicants, someone with six qualities is unable to step into the sure path with regard to skillful qualities even when listening to the true teaching. What six?"
+    },
+    {
+      "from": "an6.86:1.3",
+      "to": "an6.86:1.4",
+      "en": "1. \"They're blocked by what they've done.\n2. \"They're blocked by what corrupts their mind.\n3. \"They're blocked by the results of past actions.\n4. \"They have no faith.\n5. \"They have no eagerness.\n6. \"They have no wisdom.\n\n\"If these six things are true of someone, they can't get firmly set on the right course in what's good, even if they hear the true teaching.",
+      "pali": "Kammāvaraṇatāya samannāgato hoti, kilesāvaraṇatāya samannāgato hoti, vipākāvaraṇatāya samannāgato hoti, assaddho ca hoti, acchandiko ca, duppañño ca. Imehi kho, bhikkhave, chahi dhammehi samannāgato suṇantopi saddhammaṁ abhabbo niyāmaṁ okkamituṁ kusalesu dhammesu sammattaṁ.",
+      "sujato": "They’re obstructed by deeds, defilements, or results. And they’re faithless, unenthusiastic, and witless. Someone with these six qualities is unable to step into the sure path with regard to skillful qualities, even when listening to the true teaching."
+    },
+    {
+      "from": "an6.86:2.1",
+      "to": "an6.86:2.2",
+      "heading": "Six Things That Make It Possible",
+      "en": "\"If six things are true of someone, they can get firmly set on the right course in what's good when they hear the true teaching. Which six?",
+      "pali": "Chahi, bhikkhave, dhammehi samannāgato suṇanto saddhammaṁ bhabbo niyāmaṁ okkamituṁ kusalesu dhammesu sammattaṁ. Katamehi chahi?",
+      "sujato": "Someone with six qualities is able to step into the sure path with regard to skillful qualities when listening to the true teaching. What six?"
+    },
+    {
+      "from": "an6.86:2.3",
+      "to": "an6.86:2.4",
+      "en": "1. \"They're not blocked by what they've done.\n2. \"They're not blocked by what corrupts their mind.\n3. \"They're not blocked by the results of past actions.\n4. \"They have faith.\n5. \"They have eagerness.\n6. \"They have wisdom.\n\n\"If these six things are true of someone, they can get firmly set on the right course in what's good when they hear the true teaching.\"",
+      "pali": "Na kammāvaraṇatāya samannāgato hoti, na kilesāvaraṇatāya samannāgato hoti, na vipākāvaraṇatāya samannāgato hoti, saddho ca hoti, chandiko ca, paññavā ca. Imehi kho, bhikkhave, chahi dhammehi samannāgato suṇanto saddhammaṁ bhabbo niyāmaṁ okkamituṁ kusalesu dhammesu sammattan”ti.",
+      "sujato": "They’re not obstructed by deeds, defilements, or results. And they’re faithful, enthusiastic, and wise. Someone with these six qualities is able to step into the sure path with regard to skillful qualities when listening to the true teaching.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.86:2.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an6.86:1.1",
+        "problem": "\"Step onto the sure path\" is Sujato's wording, and \"the right way in good qualities\" is stiff and hard to follow.",
+        "pali": "abhabbo niyāmaṁ okkamituṁ kusalesu dhammesu sammattaṁ",
+        "before": "The Buddha said to the monks:\n\n\"If six things are true of someone, they can't step onto the sure path, the right way in good qualities, even if they hear the true teaching. Which six?"
+      },
+      {
+        "from": "an6.86:1.3",
+        "problem": "The closing line again uses Sujato's \"sure path\" and drops \"rightness in good qualities\", and \"no wish to do it\" leaves \"it\" pointing at nothing.",
+        "pali": "acchandiko ca ... abhabbo niyāmaṁ okkamituṁ kusalesu dhammesu sammattaṁ",
+        "before": "1. \"They're blocked by what they've done.\n2. \"They're blocked by what corrupts their mind.\n3. \"They're blocked by the results of past actions.\n4. \"They have no faith.\n5. \"They have no wish to do it.\n6. \"They have no wisdom.\n\n\"If these six things are true of someone, they can't step onto the sure path, even if they hear the true teaching."
+      },
+      {
+        "from": "an6.86:2.1",
+        "problem": "\"Other\" is not in the Pāli, and the line repeats Sujato's \"sure path\" and the stiff \"right way in good qualities\".",
+        "pali": "Chahi, bhikkhave, dhammehi samannāgato suṇanto saddhammaṁ bhabbo niyāmaṁ okkamituṁ kusalesu dhammesu sammattaṁ",
+        "before": "\"If six other things are true of someone, they can step onto the sure path, the right way in good qualities, when they hear the true teaching. Which six?"
+      },
+      {
+        "from": "an6.86:2.3",
+        "problem": "The closing line again uses Sujato's \"sure path\" and drops \"rightness in good qualities\", and \"the wish to do it\" leaves \"it\" pointing at nothing.",
+        "pali": "chandiko ca ... bhabbo niyāmaṁ okkamituṁ kusalesu dhammesu sammattaṁ",
+        "before": "1. \"They're not blocked by what they've done.\n2. \"They're not blocked by what corrupts their mind.\n3. \"They're not blocked by the results of past actions.\n4. \"They have faith.\n5. \"They have the wish to do it.\n6. \"They have wisdom.\n\n\"If these six things are true of someone, they can step onto the sure path when they hear the true teaching.\""
+      }
+    ],
+    "open_questions": [
+      "niyāmaṁ okkamituṁ kusalesu dhammesu sammattaṁ: I take sammattaṁ (rightness) as in apposition to niyāmaṁ (the fixed or sure course), giving 'the sure path, the right way in good qualities'. Sujato leaves sammattaṁ without a separate word. The tradition understands this as entering the noble path, from which one can't fall back; the text here doesn't say so, so the translation doesn't either.",
+      "kammāvaraṇatā, kilesāvaraṇatā, vipākāvaraṇatā: the sutta doesn't define these three. The commentarial tradition explains them as the gravest deeds with immediate result (such as killing a parent), fixed wrong views, and a rebirth without the capacity for awakening. I kept the general wording and did not add these explanations.",
+      "vipāka: the Pāli says only 'result'. 'Results of past actions' spells out the usual sense of the word (the ripening of kamma) so that a new reader can follow it.",
+      "chandika / acchandika: rendered as having or lacking 'the wish to do it'. The Pāli doesn't state the object of the wish; I take it as the wish to practice what is good.",
+      "The opening 'The Buddha said to the monks' is supplied from the address 'bhikkhave' and the house style. The Pāli of this sutta has no narrative opening.",
+      "The subtitle also uses \"the sure path\", which is Sujato's phrase. If the corrections are accepted, change it to match, for example: \"Six things that keep a person from getting set on the right course, and the six that make it possible. Told in plain modern English.\"",
+      "\"Niyāmaṁ okkamituṁ kusalesu dhammesu sammattaṁ\" is a set phrase that is usually taken to mean entering the fixed course that ends in awakening, that is, the path of stream-entry. Is \"get firmly set on the right course in what's good\" clear enough, or should an italic note say this?",
+      "The Pāli does not explain the three blocks (kamma, kilesa, vipāka). The commentarial tradition reads them narrowly: the gravest crimes, fixed wrong views, and a birth that makes awakening impossible. Should a note mention this, or should the plain wording stand alone?"
+    ]
+  }
+}

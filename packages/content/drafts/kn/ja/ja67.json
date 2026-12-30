@@ -1,0 +1,55 @@
+{
+  "uid": "ja67",
+  "status": "AI draft, not reviewed",
+  "title": "A Son, a Husband, and a Brother",
+  "subtitle": "A woman tells a king which of the three she could never replace, in a single verse from the stories of the Buddha's past lives. Told in plain modern English.",
+  "pali_name": "7. Ucchaṅgajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "family",
+    "marriage",
+    "women"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:31:32.987Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0681,
+    "output_tokens": 1856
+  },
+  "passages": [
+    {
+      "from": "ja67:1.1",
+      "to": "ja67:1.4",
+      "en": "> \"There's a son in my lap, Your Majesty,  \n> and a husband to be had as I run down the road.  \n> But I don't see any place  \n> where I could go and bring back a brother.\"",
+      "pali": "“Ucchaṅge deva me putto, Pathe dhāvantiyā pati; Tañca desaṁ na passāmi, Yato sodariyamānayeti.",
+      "sujato": "A son in my lap, Your Majesty, or a husband while walking the street— but I don’t see the place from where I can fetch a brother."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja67:2.1",
+      "pali": "Ucchaṅgajātakaṁ sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The source is only the verse. The background story is in the later Jātaka commentary: a king offers to free one of three arrested men, a woman's husband, son, or brother, and she picks her brother because he can't be replaced. The verse itself names no speaker beyond addressing a king, so the subtitle's 'a woman' and 'replace' rest on that story. Should the page carry a short note giving this background? Without it, a new reader may not see the point.",
+      "'Ucchaṅge' (in my lap) can mean the lap or the fold of a garment used for carrying things. The commentary takes it to mean that a son is as easy to get as greens gathered in the fold of a dress. I kept the literal 'in my lap', which could be misread as saying she is holding a child now.",
+      "'Pathe dhāvantiyā pati' has no main verb: literally, 'for a woman running on the road, a husband'. I supplied 'to be had', following the sense that she could easily find another. Sujato has 'walking the street', but 'dhāvantiyā' is more literally 'running'.",
+      "'Sodariya' literally means one born from the same womb. I used 'brother', which fits the story, but the verse loses the hint of why he can't be replaced: he would have to come from the same mother.",
+      "Line 1, \"Ucchaṅge deva me putto\": the Pāli has no verb. The sense seems to be that a son is easy to come by (as good as in her lap), matching the husband in line 2, but the draft's \"There's a son in my lap\" can be read as a child she is holding now. Should the wording stay literal, or lean toward \"easy to get\"?",
+      "Line 2, \"Pathe dhāvantiyā pati\": the Pāli says only \"a husband, for a woman running on the road\". The draft's \"to be had\" fills in the implied sense that she could easily find another. Is that acceptable in the verse itself?",
+      "Line 4, \"sodariya\" literally means a brother born of the same womb. The draft says just \"a brother\". Should the shared mother be made explicit, since it helps explain why he can't be replaced?"
+    ]
+  }
+}

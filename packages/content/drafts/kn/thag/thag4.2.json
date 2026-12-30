@@ -1,0 +1,91 @@
+{
+  "uid": "thag4.2",
+  "status": "AI draft, not reviewed",
+  "title": "Bhagu Falls Asleep on His Feet",
+  "subtitle": "A monk named Bhagu tells how he got so sleepy that he fell over, got up again, and was set free. Told in plain modern English.",
+  "pali_name": "Bhaguttheragāthā",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "effort",
+    "laziness",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:16:46.341Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0927,
+    "output_tokens": 2446
+  },
+  "passages": [
+    {
+      "from": "thag4.2:1.1",
+      "to": "thag4.2:1.4",
+      "en": "> \"I was overcome with sleepiness,  \n> so I came out of my hut.  \n> As I stepped up onto my walking path,  \n> I fell down on the spot, flat on the ground.",
+      "pali": "“Ahaṁ middhena pakato, vihārā upanikkhamiṁ; Caṅkamaṁ abhiruhanto, tattheva papatiṁ chamā.",
+      "sujato": "Overwhelmed by drowsiness, I left my dwelling. Stepping up to the path for walking meditation, I fell to the ground right there."
+    },
+    {
+      "from": "thag4.2:2.1",
+      "to": "thag4.2:2.4",
+      "en": "> \"I rubbed my arms and legs  \n> and stepped up onto the path again.  \n> I walked up and down, meditating,  \n> my mind still and steady inside.",
+      "pali": "Gattāni parimajjitvā, punapāruyha caṅkamaṁ; Caṅkame caṅkamiṁ sohaṁ, ajjhattaṁ susamāhito.",
+      "sujato": "I rubbed my limbs, and again I stepped up on the path for walking meditation. I walked meditation up and down the path, serene inside myself."
+    },
+    {
+      "from": "thag4.2:3.1",
+      "to": "thag4.2:3.4",
+      "en": "> \"Then careful attention  \n> came up in me.  \n> The danger in things became plain,  \n> and I was firmly done with them.",
+      "pali": "Tato me manasīkāro, yoniso udapajjatha; Ādīnavo pāturahu, nibbidā samatiṭṭhatha.",
+      "sujato": "Then the realization came upon me— the danger became clear, and I grew firmly disillusioned."
+    },
+    {
+      "from": "thag4.2:4.1",
+      "to": "thag4.2:4.4",
+      "en": "> \"Then my mind was free.  \n> See how good the teaching is!  \n> I've gained the three knowledges.  \n> I've done what the Buddha taught.\"\n\n*(The three knowledges are remembering your past lives, seeing how beings die and are born again according to what they've done, and knowing that everything that clouds the mind has ended.)*",
+      "pali": "Tato cittaṁ vimucci me, passa dhammasudhammataṁ; Tisso vijjā anuppattā, kataṁ buddhassa sāsanan”ti.",
+      "sujato": "Then my mind was freed— behold the clear rightness of the teaching! I’ve attained the three knowledges, and fulfilled the Buddha’s instructions."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag4.2:4.5",
+      "pali": "… Bhagutthero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag4.2:1.1",
+        "problem": "The last line repeats Sujato's wording exactly (\"I fell to the ground right there\").",
+        "pali": "tattheva papatiṁ chamā",
+        "before": "> \"I was overcome with sleepiness,  \n> so I came out of my hut.  \n> As I stepped up onto my walking path,  \n> I fell to the ground right there."
+      },
+      {
+        "from": "thag4.2:3.1",
+        "problem": "The Pāli says careful attention arose in him, with no object named; \"to how things really are\" is added, and \"I turned\" makes it a deliberate act.",
+        "pali": "Tato me manasīkāro, yoniso udapajjatha; Ādīnavo pāturahu, nibbidā samatiṭṭhatha",
+        "before": "> \"Then I turned my attention  \n> to how things really are.  \n> The danger in them became plain,  \n> and I was thoroughly done with them."
+      }
+    ],
+    "open_questions": [
+      "3.1-3.2: \"yoniso manasīkāro\" is literally attention that goes to the source, or thorough attention. I used \"turned my attention to how things really are\". The Pāli says this attention \"arose\" in him, and names no object. Sujato has \"the realization came upon me\".",
+      "3.3-3.4: The Pāli does not say what the danger (ādīnava) is in, or what he was done with (nibbidā). I supplied \"them\", meaning things in general, following the usual sense of these terms. Should the lines be left without an object?",
+      "4.2: \"dhammasudhammataṁ\" is literally the good-teaching-ness of the teaching. I read it as praise of how good the teaching is. Sujato has \"clear rightness\".",
+      "1.2: \"vihāra\" is a monk's dwelling. \"Hut\" is a plain guess at its size, since the Pāli does not describe the building.",
+      "The closing note explaining the three knowledges is an addition based on the standard list, not on anything in this poem.",
+      "The title says Bhagu \"Falls Asleep on His Feet\", but the Pāli says only that he was overcome by drowsiness (middhena pakato) and fell to the ground (papatiṁ chamā). Would \"Bhagu Falls Over from Sleepiness\" be safer?",
+      "Ādīnavo (3.3) has no stated object. \"The danger in things\" supplies a general one so that the line makes sense; should it be left as just \"the danger\"?",
+      "Dhammasudhammataṁ (4.2) is read as the goodness or excellence of the teaching. Could dhamma here mean the way things are, rather than the Buddha's teaching?"
+    ]
+  }
+}

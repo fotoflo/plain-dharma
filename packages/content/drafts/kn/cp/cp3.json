@@ -1,0 +1,103 @@
+{
+  "uid": "cp3",
+  "status": "AI draft, not reviewed",
+  "title": "The King Who Gave Away His Elephant",
+  "subtitle": "The Buddha remembers a past life as a king who gave his royal elephant to people from a starving land. Told in plain modern English.",
+  "pali_name": "Kururājacariya",
+  "category": "The Buddha and his students",
+  "tags": [
+    "generosity",
+    "kings"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:25:58.125Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1624,
+    "output_tokens": 5141
+  },
+  "passages": [
+    {
+      "from": "cp3:1.1",
+      "to": "cp3:1.4",
+      "en": "*(The Buddha is talking about one of his own past lives, long before he woke up.)*\n\n> \"Another time, I was a king  \n> in the great city of Indapattha.  \n> My name was Dhanañjaya,  \n> and I lived by the ten good ways of acting.",
+      "pali": "“Punāparaṁ yadā homi, indapatthe puruttame; Rājā dhanañcayo nāma, kusale dasahupāgato.",
+      "sujato": "“Then again when I reigned in Indapatta, the capital city, as the king named Dhanañjaya I was blessed with the ten skillful deeds."
+    },
+    {
+      "from": "cp3:2.1",
+      "to": "cp3:3.4",
+      "en": "> \"Some brahmins came to me  \n> from the kingdom of Kaliṅga.  \n> They asked me for my bull elephant,  \n> who was lucky, and known to bring good fortune.\n>\n> \"'There's no rain in our country,' they said.  \n> 'Food is scarce, and the famine is terrible.  \n> Give us your splendid elephant,  \n> the dark one called Añjana.'",
+      "pali": "Kaliṅgaraṭṭhavisayā, brāhmaṇā upagañchu maṁ; Āyācuṁ maṁ hatthināgaṁ, dhaññaṁ maṅgalasammataṁ. ‘Avuṭṭhiko janapado, dubbhikkho chātako mahā; Dadāhi pavaraṁ nāgaṁ, nīlaṁ añjanasavhayaṁ’.",
+      "sujato": "From the realm of Kaliṅga brahmins came to me requesting the royal elephant that was lucky and deemed auspicious. ‘Our nation is suffering from drought, food is scarce and famine abounds, please give the noble elephant of midnight hue named Añjana.’"
+    },
+    {
+      "from": "cp3:4.1",
+      "to": "cp3:5.4",
+      "en": "> \"'When people come to me and ask,  \n> it wouldn't be right to refuse them.  \n> I must not break my vow.  \n> I'll give the great elephant.'\n>\n> \"I took the elephant by the trunk.  \n> From a jar made of jewels  \n> I poured water over the brahmins' hands,  \n> and I gave the elephant to them.",
+      "pali": "‘Na me yācakamanuppatte, paṭikkhepo anucchavo; Mā me bhijji samādānaṁ, dassāmi vipulaṁ gajaṁ’. Nāgaṁ gahetvā soṇḍāya, bhiṅgāre ratanāmaye; Jalaṁ hatthe ākiritvā, brāhmaṇānaṁ adaṁ gajaṁ.",
+      "sujato": "‘When supplicants come to me it is unbefitting to refuse. Let not my vow be broken, I shall give the mighty elephant.’ Taking the elephant by the trunk, and a bejeweled ceremonial vessel, I sprinkled water on the hand, and gave the elephant to the brahmins."
+    },
+    {
+      "from": "cp3:6.1",
+      "to": "cp3:7.4",
+      "en": "> \"When the elephant had been given,  \n> my ministers said to me:  \n> 'Why give your splendid elephant  \n> to people who come begging?\n>\n> \"'He was lucky. He brought good fortune.  \n> He was the greatest at winning battles.  \n> Now that he's been given away,  \n> what good will your kingdom be to you?'",
+      "pali": "Tassa nāge padinnamhi, amaccā etadabravuṁ; ‘Kiṁ nu tuyhaṁ varaṁ nāgaṁ, yācakānaṁ padassasi. Dhaññaṁ maṅgalasampannaṁ, saṅgāmavijayuttamaṁ; Tasmiṁ nāge padinnamhi, kiṁ te rajjaṁ karissati’.",
+      "sujato": "When I had given the elephant, my ministers said, ‘Why did you give the noble elephant to the supplicants? He was lucky and endowed with the auspicious, supreme victor in battle. Now you have given the elephant, how shall you govern the realm?’"
+    },
+    {
+      "from": "cp3:8.1",
+      "to": "cp3:8.4",
+      "en": "> \"'I'd give my whole kingdom too.  \n> I'd give my own body.  \n> Knowing everything is what's dear to me.  \n> That's why I gave the elephant.'\"",
+      "pali": "‘Rajjampi me dade sabbaṁ, sarīraṁ dajjamattano; Sabbaññutaṁ piyaṁ mayhaṁ, tasmā nāgaṁ adāsahan’”ti.",
+      "sujato": "‘I would give the entire realm and my physical body as well. Omniscience is precious to me, which is why I gave away the elephant.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "cp3:9.1",
+      "pali": "Kururājacariyaṁ tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "cp3:2.1",
+        "problem": "\"Royal elephant\" is Sujato's phrase and the Pāli has no word for \"royal\" here, only a bull or noble elephant.",
+        "pali": "Āyācuṁ maṁ hatthināgaṁ",
+        "before": "> \"Some brahmins came to me  \n> from the kingdom of Kaliṅga.  \n> They asked me for my royal elephant,  \n> who was lucky, and known to bring good fortune.\n>\n> \"'There's no rain in our country,' they said.  \n> 'Food is scarce, and the famine is terrible.  \n> Give us your splendid elephant,  \n> the dark one called Añjana.'"
+      },
+      {
+        "from": "cp3:4.1",
+        "problem": "\"Poured water over the hand\" doesn't tell the reader whose hand it is, though the water goes to the brahmins receiving the gift, and \"give you\" adds a \"you\" the Pāli doesn't have.",
+        "pali": "dassāmi vipulaṁ gajaṁ; Jalaṁ hatthe ākiritvā, brāhmaṇānaṁ adaṁ gajaṁ",
+        "before": "> \"'When people come to me and ask,  \n> it wouldn't be right to refuse them.  \n> I must not break my vow.  \n> I'll give you the great elephant.'\n>\n> \"I took the elephant by the trunk.  \n> From a jar made of jewels  \n> I poured water over the hand,  \n> and I gave the elephant to the brahmins."
+      },
+      {
+        "from": "cp3:8.1",
+        "problem": "\"As a Buddha does\" is an added explanation; the Pāli says only that knowing everything is dear to him.",
+        "pali": "Sabbaññutaṁ piyaṁ mayhaṁ",
+        "before": "> \"'I'd give my whole kingdom too.  \n> I'd give my own body.  \n> What I love is to know everything, as a Buddha does.  \n> That's why I gave the elephant.'\""
+      }
+    ],
+    "open_questions": [
+      "cp3:7.4 'kiṁ te rajjaṁ karissati' literally means 'what will the kingdom do for you?' I translated it as 'what good will your kingdom be to you?' Sujato takes it as 'how shall you govern the realm?'",
+      "cp3:5.1-5.3: 'bhiṅgāre ratanāmaye' looks like a locative ('in a jeweled jar'), so I took it as the jar the water was poured from. Sujato takes it as a second thing the king picks up. The Pāli says only 'the hand', without saying whose. Pouring water was the customary way to seal a gift, which readers may not know; I did not add a note.",
+      "cp3:8.3 'sabbaññutaṁ' means 'the state of knowing everything'. I added 'as a Buddha does' to show that this means the full knowledge of a Buddha. Cut those words if you want only what the Pāli says.",
+      "cp3:1.4 'kusale dasahupāgato' does not list the ten. I took them as the standard ten good ways of acting (dasa kusalakammapatha), as Sujato's 'ten skillful deeds' also suggests.",
+      "The opening note names the Buddha as the speaker and says this is a past life. The verses do not say so themselves; it comes from the setting of the Cariyāpiṭaka as a whole.",
+      "cp3:1.3: the Pāli text here reads \"dhanañcayo\", but the draft uses \"Dhanañjaya\", the familiar form that Sujato also uses. Which spelling should we print?",
+      "cp3:4.1-4.4: the Pāli doesn't mark whether the king says these lines to the brahmins or thinks them to himself. The corrected wording leaves this open.",
+      "cp3:5.3: \"hatthe\" doesn't say whose hand. The correction takes it as the brahmins' hands, following the custom of pouring water to complete a gift. Please confirm, and decide whether readers need a short note about the custom.",
+      "The subtitle also says \"royal elephant\". If the correction at cp3:2.1 is accepted, the subtitle should probably say just \"elephant\"."
+    ]
+  }
+}

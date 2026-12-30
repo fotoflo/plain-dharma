@@ -1,0 +1,104 @@
+{
+  "uid": "an4.80",
+  "status": "AI draft, not reviewed",
+  "title": "Why Women Don't Sit on Councils",
+  "subtitle": "Ānanda asks why women are kept to a smaller life than men, and the Buddha gives a harsh answer. Told in plain modern English.",
+  "pali_name": "Kambojasutta",
+  "category": "Everyday life",
+  "tags": [
+    "women",
+    "work",
+    "anger",
+    "envy",
+    "greed"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:07:19.269Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0836,
+    "output_tokens": 2104
+  },
+  "passages": [
+    {
+      "from": "an4.80:1.1",
+      "to": "an4.80:1.2",
+      "en": "The Buddha was staying near Kosambī, in Ghosita's monastery. Ānanda went to see him, bowed, sat down respectfully to one side, and asked:",
+      "pali": "Ekaṁ samayaṁ bhagavā kosambiyaṁ viharati ghositārāme. Atha kho āyasmā ānando yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho āyasmā ānando bhagavantaṁ etadavoca:",
+      "sujato": "At one time the Buddha was staying near Kosambī in Ghosita’s monastery. Then Venerable Ānanda went up to the Buddha, bowed, sat down to one side, and said to him:"
+    },
+    {
+      "from": "an4.80:2.1",
+      "to": "an4.80:2.1",
+      "en": "\"Sir, why is it that women don't sit on councils, don't run a business, and don't travel to Kamboja?\"\n\n*(Kamboja was a distant country, far to the northwest.)*",
+      "pali": "“Ko nu kho, bhante, hetu ko paccayo, yena mātugāmo neva sabhāyaṁ nisīdati, na kammantaṁ payojeti, na kambojaṁ gacchatī”ti?",
+      "sujato": "“Sir, what is the cause, what is the reason why ladies don’t attend council meetings, work for a living, or travel to Persia?”"
+    },
+    {
+      "from": "an4.80:2.2",
+      "to": "an4.80:2.6",
+      "en": "\"Women are hot-tempered, Ānanda. Women are jealous, Ānanda. Women are stingy, Ānanda. Women have little wisdom, Ānanda.\n\n\"That is why women don't sit on councils, don't run a business, and don't travel to Kamboja.\"",
+      "pali": "“Kodhano, ānanda, mātugāmo; issukī, ānanda, mātugāmo; maccharī, ānanda, mātugāmo; duppañño, ānanda, mātugāmo— ayaṁ kho, ānanda, hetu ayaṁ paccayo, yena mātugāmo neva sabhāyaṁ nisīdati, na kammantaṁ payojeti, na kambojaṁ gacchatī”ti.",
+      "sujato": "“Ānanda, ladies are irritable, jealous, stingy, and unintelligent. This is the cause, this is the reason why ladies don’t attend council meetings, work for a living, or travel to Persia.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.80:2.7",
+      "pali": "Dasamaṁ."
+    },
+    {
+      "id": "an4.80:2.8",
+      "pali": "Apaṇṇakavaggo tatiyo."
+    },
+    {
+      "id": "an4.80:3.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "an4.80:3.1",
+      "pali": "Padhānaṁ diṭṭhisappurisa,"
+    },
+    {
+      "id": "an4.80:3.2",
+      "pali": "Vadhukā dve ca honti aggāni;"
+    },
+    {
+      "id": "an4.80:3.3",
+      "pali": "Kusināraacinteyyā,"
+    },
+    {
+      "id": "an4.80:3.4",
+      "pali": "Dakkhiṇā ca vaṇijjā kambojanti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.80:2.2",
+        "problem": "\"Women get angry\" softens the Pāli, which names a fixed trait (being prone to anger), parallel to jealous and stingy, and not something that just happens now and then.",
+        "pali": "Kodhano, ānanda, mātugāmo",
+        "before": "\"Women get angry, Ānanda. Women are jealous, Ānanda. Women are stingy, Ānanda. Women have little wisdom, Ānanda.\n\n\"That is why women don't sit on councils, don't run a business, and don't travel to Kamboja.\""
+      }
+    ],
+    "open_questions": [
+      "2.1 kambojaṁ gacchati: the reading is uncertain. Some editions and scholars discuss a variant along the lines of kammojaṁ (going to the root or essence of the work). I followed the text given, which names the country Kamboja. The commentary, as I recall it, takes this as travelling there for trade; this should be checked.",
+      "2.1 kambojaṁ: Sujato has 'Persia'. I kept the Pāli name and added a short note, since Kamboja is usually placed in the far northwest, around modern Afghanistan, and is not simply Persia.",
+      "2.1 kammantaṁ payojeti: Sujato has 'work for a living'. The verb means to set work going or manage it, and the phrase is used of running farming, trade and similar enterprises, so I chose 'run a business'.",
+      "2.5 duppañño: literally 'of poor wisdom'. I used 'have little wisdom' where Sujato has 'unintelligent', because paññā is wisdom or understanding more than intelligence.",
+      "The Pāli states these as flat generalisations about women (mātugāmo, a collective singular). I left them unsoftened and added no comment. The editor may want to decide whether the site should give context outside the translation.",
+      "The subtitle says women are \"kept to a smaller life than men\". The Pāli mentions neither men nor anyone keeping women back; it only asks why women don't do three things. Consider: \"Ānanda asks why women don't sit on councils, run a business, or travel to Kamboja, and the Buddha gives a harsh answer. Told in plain modern English.\"",
+      "kammantaṁ payojeti: does this mean running a business or managing an enterprise (as in the draft), or working for a living more generally (as Sujato takes it)?",
+      "na kambojaṁ gacchati: the reading and sense of this phrase are uncertain. Should it stay as the place name Kamboja, and should a note say that the journey was probably for trade?",
+      "duppañño: is \"have little wisdom\" strong enough, or should it be blunter, such as \"foolish\" or \"unwise\"?"
+    ]
+  }
+}

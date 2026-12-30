@@ -1,0 +1,93 @@
+{
+  "uid": "snp5.15",
+  "status": "AI draft, not reviewed",
+  "title": "Posāla's Question About Nothingness",
+  "subtitle": "A student asks the Buddha how to guide someone who looks inside and out and sees nothing at all. Told in plain modern English.",
+  "pali_name": "Posālamāṇavapucchā",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "wisdom",
+    "craving",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:05:13.850Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1386,
+    "output_tokens": 4443
+  },
+  "passages": [
+    {
+      "from": "snp5.15:1.1",
+      "to": "snp5.15:1.5",
+      "en": "Posāla said:\n\n> \"You reveal the past.  \n> Nothing stirs you, and your doubts are cut off.  \n> You've gone beyond all things.  \n> I've come to you with a question.",
+      "pali": "“Yo atītaṁ ādisati, (iccāyasmā posālo) Anejo chinnasaṁsayo; Pāraguṁ sabbadhammānaṁ, Atthi pañhena āgamaṁ.",
+      "sujato": "“To the one who reveals the past,” said Venerable Posāla, “who is imperturbable, with doubts cut off, and who has gone beyond all things, I have come seeking with a question."
+    },
+    {
+      "from": "snp5.15:2.1",
+      "to": "snp5.15:2.6",
+      "en": "> \"Take someone who no longer perceives any physical form,  \n> who has let go of the body completely,  \n> who looks inside and outside  \n> and sees, 'There is nothing.'  \n> Sakyan, I ask you about knowledge for them.  \n> How should someone like that be led on?\"\n\n*(The Sakyans were the Buddha's people.)*",
+      "pali": "Vibhūtarūpasaññissa, sabbakāyappahāyino; Ajjhattañca bahiddhā ca, natthi kiñcīti passato; Ñāṇaṁ sakkānupucchāmi, kathaṁ neyyo tathāvidho”.",
+      "sujato": "Consider one who perceives that form has vanished, who has entirely given up the body, and who sees nothing at all internally and externally. I ask the Sakyan about knowledge for them; how should that sort be guided?”"
+    },
+    {
+      "from": "snp5.15:3.1",
+      "to": "snp5.15:3.5",
+      "en": "The Buddha said:\n\n> \"Every place where awareness can settle,  \n> the Tathāgata knows for himself.  \n> He knows this person while they're still here,  \n> set on that state, and bound for it.\n\n*(\"The Tathāgata\" is the Buddha's name for himself and for every Buddha.)*",
+      "pali": "“Viññāṇaṭṭhitiyo sabbā, (posālāti bhagavā) Abhijānaṁ tathāgato; Tiṭṭhantamenaṁ jānāti, Vimuttaṁ tapparāyaṇaṁ.",
+      "sujato": "“The Realized One directly knows,” said the Buddha, “all planes of consciousness. And he knows this one who remains, committed to that as their final goal."
+    },
+    {
+      "from": "snp5.15:4.1",
+      "to": "snp5.15:4.6",
+      "en": "> \"They understand how the state of nothingness comes about,  \n> and that delight in it is a chain.  \n> Once they know this for themselves,  \n> they look into that state and see it clearly.  \n> This is their true knowledge,  \n> the knowledge of a brahmin who has lived the holy life.\"",
+      "pali": "Ākiñcaññasambhavaṁ ñatvā, Nandī saṁyojanaṁ iti; Evametaṁ abhiññāya, Tato tattha vipassati; Etaṁ ñāṇaṁ tathaṁ tassa, Brāhmaṇassa vusīmato”ti.",
+      "sujato": "Understanding that desire for rebirth in the dimension of nothingness is a fetter, and directly knowing what this really means, one then discerns that matter clearly. That is their knowledge of truth, the brahmin who has lived the life.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "snp5.15:4.7",
+      "pali": "Posālamāṇavapucchā cuddasamā."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "snp5.15:2.1",
+        "problem": "The note explaining \"Sakyan\" was placed at the start of the next passage, but the word it explains is in this one.",
+        "pali": "Ñāṇaṁ sakkānupucchāmi",
+        "before": "> \"Take someone who no longer perceives any physical form,  \n> who has let go of the body completely,  \n> who looks inside and outside  \n> and sees, 'There is nothing.'  \n> Sakyan, I ask you about knowledge for them.  \n> How should someone like that be led on?\""
+      },
+      {
+        "from": "snp5.15:3.1",
+        "problem": "The Sakyan note belongs with the previous passage, and \"as they stand\" sounds like bodily posture, where the Pāli means the person while they remain, which the old commentary takes as still in this life.",
+        "pali": "Tiṭṭhantamenaṁ jānāti, Vimuttaṁ tapparāyaṇaṁ",
+        "before": "*(The Sakyans were the Buddha's people.)*\n\nThe Buddha said:\n\n> \"Every place where awareness can settle,  \n> the Tathāgata knows for himself.  \n> He knows this person as they stand,  \n> set on that state, and bound for it.\n\n*(\"The Tathāgata\" is the Buddha's name for himself and for every Buddha.)*"
+      }
+    ],
+    "open_questions": [
+      "2.1: vibhūtarūpasaññissa can mean that the perception of form has vanished, or that the person perceives form as vanished (Sujato). I took the first: \"no longer perceives any physical form.\"",
+      "2.5: ñāṇaṁ sakkānupucchāmi could ask about the knowledge such a person has, the knowledge they still need, or the Buddha's knowledge of them. I kept it open with \"knowledge for them.\" I read sakka as addressing the Buddha as \"Sakyan.\"",
+      "3.4: tiṭṭhantaṁ may mean the person remaining in that meditative state, or still living in this world, with the Buddha knowing where they will go. \"As they stand\" leaves both possible.",
+      "3.5: vimuttaṁ literally means \"freed,\" but the verse goes on to describe a remaining chain, so full freedom doesn't fit well. I read it in the sense of adhimutta, \"set on\" that state, close to Sujato's \"committed.\"",
+      "4.1-4.2: ākiñcaññasambhavaṁ may mean the origin of the state of nothingness, or rebirth in it. Sujato joins it with nandī as \"desire for rebirth in the dimension of nothingness.\" I kept two things understood: how the state comes about, and that delight is a chain. \"In it\" is supplied from context.",
+      "4.4: tato tattha vipassati could mean seeing that state clearly, or seeing clearly while in it or after leaving it. I chose seeing into the state itself.",
+      "3.4 tiṭṭhantamenaṁ: \"while they're still here\" follows the Niddesa (the Buddha knows the person's destination while they are still in this world). It could also mean remaining in that state or station of awareness, echoing viññāṇaṭṭhitiyo. Which should the text show?",
+      "3.5 vimuttaṁ: normally \"freed\", but the Niddesa explains it as adhimutta, \"set on\" the state of nothingness. The draft follows the Niddesa. Is that the right choice over \"freed\"?",
+      "4.1 ākiñcaññasambhavaṁ: the draft reads \"how the state of nothingness comes about\", with delight as a separate point in 4.2. Sujato takes the two lines together as desire for rebirth in that state being a fetter. Is the draft's reading preferred?",
+      "2.5 ñāṇaṁ: is Posāla asking what further knowledge such a person needs, as the draft has it, or about the knowledge that person already has?"
+    ]
+  }
+}

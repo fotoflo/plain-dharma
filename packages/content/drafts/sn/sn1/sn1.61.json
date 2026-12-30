@@ -1,0 +1,55 @@
+{
+  "uid": "sn1.61",
+  "status": "AI draft, not reviewed",
+  "title": "Name",
+  "subtitle": "A short riddle in verse about the one thing that rules everything, and its answer. Told in plain modern English.",
+  "pali_name": "Nāmasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:48:50.801Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0624,
+    "output_tokens": 1390
+  },
+  "passages": [
+    {
+      "from": "sn1.61:1.1",
+      "to": "sn1.61:1.4",
+      "en": "> \"What has conquered everything?  \n> What is there nothing greater than?  \n> What is the one thing  \n> that everything has to obey?\"",
+      "pali": "“Kiṁsu sabbaṁ addhabhavi, kismā bhiyyo na vijjati; Kissassu ekadhammassa, sabbeva vasamanvagū”ti.",
+      "sujato": "“What overcomes everything? What is it that nothing excels? What is the one thing that has everything under its sway?”"
+    },
+    {
+      "from": "sn1.61:2.1",
+      "to": "sn1.61:2.4",
+      "en": "> \"Name has conquered everything.  \n> There is nothing greater than name.  \n> Name is the one thing  \n> that everything has to obey.\"",
+      "pali": "“Nāmaṁ sabbaṁ addhabhavi, nāmā bhiyyo na vijjati; Nāmassa ekadhammassa, sabbeva vasamanvagū”ti.",
+      "sujato": "“Name overcomes everything. Nothing excels name. Name is the one thing that has everything under its sway.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The verb in 1.1 and 2.1 has variant readings: addhabhavi ('overcame, conquered') and anvabhavi / andhabhavi in other editions. I followed addhabhavi, the reading given here, which also fits the chapter title Addhavagga.",
+      "Nāma could mean 'name' in the ordinary sense, or the mental side of 'name and form' (nāmarūpa). I kept 'name', the plain sense: everything there is falls under some name. The verse itself does not explain which is meant, so the translation doesn't either.",
+      "Bhiyyo na vijjati is read as 'nothing greater than'. It could also be taken as 'nothing more than' or 'nothing beyond'.",
+      "The Pāli given here does not name the speakers. In this part of the collection the question is usually taken to be a god's and the answer the Buddha's, but I have not added that to the text.",
+      "nāma (2.1-2.3): the draft takes it as 'name', the label given to things, which fits the riddle and agrees with Sujato. In other places nāma means the mental side of 'mind and body' (nāmarūpa). Should 'name' stand without a note?",
+      "addhabhavi (1.1, 2.1): the form is unusual and can be read as 'overcame' or 'weighed down'. The draft's 'has conquered' follows the first sense. Is that the best choice?",
+      "The Pāli given here names no speakers. In this part of the collection a god usually asks and the Buddha answers. Should the page say so, or leave the verses unattributed as the draft does?"
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "uid": "an5.251",
+  "status": "AI draft, not reviewed",
+  "title": "Who Should Ordain New Monks",
+  "subtitle": "Five things a monk needs before he ordains someone else. Told in plain modern English.",
+  "pali_name": "Upasampādetabbasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "teachers",
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:40:46.301Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.082,
+    "output_tokens": 2197
+  },
+  "passages": [
+    {
+      "from": "an5.251:1.1",
+      "to": "an5.251:1.2",
+      "en": "The Buddha said to the monks:\n\n\"A monk who ordains others should have five things. Which five?",
+      "pali": "“Pañcahi, bhikkhave, dhammehi samannāgatena bhikkhunā upasampādetabbaṁ. Katamehi pañcahi?",
+      "sujato": "“Mendicants, ordination should be given by a mendicant with five qualities. What five?"
+    },
+    {
+      "from": "an5.251:1.3",
+      "to": "an5.251:1.7",
+      "en": "1. \"He has all the **good conduct** of someone who has finished the training.\n2. \"He has all the **deep focus** of someone who has finished the training.\n3. \"He has all the **wisdom** of someone who has finished the training.\n4. \"He has all the **freedom** of someone who has finished the training.\n5. \"He **knows and sees that freedom** as fully as someone who has finished the training.\n\n*(\"Someone who has finished the training\" is a person who is fully awakened, with nothing left to learn.)*",
+      "pali": "Idha, bhikkhave, bhikkhu asekhena sīlakkhandhena samannāgato hoti; asekhena samādhikkhandhena samannāgato hoti; asekhena paññākkhandhena samannāgato hoti; asekhena vimuttikkhandhena samannāgato hoti; asekhena vimuttiñāṇadassanakkhandhena samannāgato hoti.",
+      "sujato": "It’s a mendicant who has the entire spectrum of an adept’s ethics, immersion, wisdom, freedom, and the knowledge and vision of freedom."
+    },
+    {
+      "from": "an5.251:1.8",
+      "to": "an5.251:1.8",
+      "en": "\"A monk who ordains others should have these five things.\"",
+      "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgatena bhikkhunā upasampādetabban”ti.",
+      "sujato": "Ordination should be given by a mendicant with these five qualities.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.251:1.9",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.251:1.1",
+        "problem": "The talk opens in the middle of a quotation with no speaker named, so a new reader can't tell who is talking; the short published talks open with \"The Buddha said to the monks:\".",
+        "pali": "Pañcahi, bhikkhave, dhammehi samannāgatena bhikkhunā upasampādetabbaṁ.",
+        "before": "\"Monks, a monk who ordains others should have five things. Which five?"
+      },
+      {
+        "from": "an5.251:1.3",
+        "problem": "Item 5, \"all the knowing and seeing of that freedom of someone who has finished the training\", is a stiff word-for-word chain that is hard to follow on a first reading.",
+        "pali": "asekhena vimuttiñāṇadassanakkhandhena samannāgato hoti",
+        "before": "1. \"He has all the **good conduct** of someone who has finished the training.\n2. \"He has all the **deep focus** of someone who has finished the training.\n3. \"He has all the **wisdom** of someone who has finished the training.\n4. \"He has all the **freedom** of someone who has finished the training.\n5. \"He has all the **knowing and seeing of that freedom** of someone who has finished the training.\n\n*(\"Someone who has finished the training\" is a person who is fully awakened, with nothing left to learn.)*"
+      }
+    ],
+    "open_questions": [
+      "asekha (literally 'one not in training', Sujato's 'adept') is rendered 'someone who has finished the training', meaning a fully awakened person. The italic note explaining this is ours, not in the Pāli.",
+      "khandha in sīlakkhandha etc. means a whole mass or category. It is rendered 'all the ...' and is not the five khandhas of body, feelings, perceptions, impulses and awareness.",
+      "upasampādetabbaṁ can be read as a strict requirement ('should be given only by') or as a description of the ideal. The Pāli has no word for 'only', so the translation leaves it at 'should have'. The Vinaya discusses separately who may ordain.",
+      "The source names no speaker or setting. The talk opens directly with the address to the monks, so no 'The Buddha said' has been added.",
+      "Asekha is literally \"one not in training\", meaning an arahant. Is \"someone who has finished the training\" clear enough, given that the talk implies the ordaining monk is himself fully awakened?",
+      "Khandha here means the whole body or mass of a quality, not one of the five khandhas. Is \"all the ...\" the best plain wording for it?"
+    ]
+  }
+}

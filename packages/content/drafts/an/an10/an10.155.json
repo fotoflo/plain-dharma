@@ -1,0 +1,62 @@
+{
+  "uid": "an10.155",
+  "status": "AI draft, not reviewed",
+  "title": "Who to Spend Time With",
+  "subtitle": "Ten things that tell you who to keep away from, and ten that tell you who to keep close to. Told in plain modern English.",
+  "pali_name": "Sevitabbasutta",
+  "category": "Everyday life",
+  "tags": [
+    "friendship",
+    "eightfold path"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:56:07.644Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0886,
+    "output_tokens": 2231
+  },
+  "passages": [
+    {
+      "from": "an10.155:1.1",
+      "to": "an10.155:1.4",
+      "en": "The Buddha said to the monks:\n\n\"If a person has these ten qualities, don't spend time with them. Which ten?\n\n1. They see things wrongly.\n2. They live with wrong intentions.\n3. They speak wrongly.\n4. They act wrongly.\n5. They earn their living in a wrong way.\n6. They make the wrong kind of effort.\n7. They're mindful in the wrong way.\n8. They focus in the wrong way.\n9. They have the wrong kind of knowledge.\n10. They have the wrong kind of freedom.\n\n\"If a person has these ten qualities, don't spend time with them.",
+      "pali": "“Dasahi, bhikkhave, dhammehi samannāgato puggalo na sevitabbo. Katamehi dasahi? Micchādiṭṭhiko hoti, micchāsaṅkappo hoti, micchāvāco hoti, micchākammanto hoti, micchāājīvo hoti, micchāvāyāmo hoti, micchāsati hoti, micchāsamādhi hoti, micchāñāṇī hoti, micchāvimutti hoti— imehi kho, bhikkhave, dasahi dhammehi samannāgato puggalo na sevitabbo.",
+      "sujato": "“Mendicants, you should not associate with an individual who has ten qualities. What ten? Wrong view, wrong purpose, wrong speech, wrong action, wrong livelihood, wrong effort, wrong mindfulness, wrong immersion, wrong knowledge, and wrong freedom. You should not associate with an individual who has these ten qualities."
+    },
+    {
+      "from": "an10.155:2.1",
+      "to": "an10.155:2.4",
+      "en": "\"If a person has these ten qualities, do spend time with them. Which ten?\n\n1. They see clearly.\n2. They live with the right intentions.\n3. They speak honestly.\n4. They act decently.\n5. They earn a living that does no harm.\n6. They make the right kind of steady effort.\n7. They stay mindful in the right way.\n8. They focus deeply in the right way.\n9. They have the right kind of knowledge.\n10. They have the right kind of freedom.\n\n\"If a person has these ten qualities, do spend time with them.\"\n\n*(The first eight are often called the Noble Eightfold Path, from Right View to Right Concentration. The last two are called Right Knowledge and Right Freedom.)*",
+      "pali": "Dasahi, bhikkhave, dhammehi samannāgato puggalo sevitabbo. Katamehi dasahi? Sammādiṭṭhiko hoti, sammāsaṅkappo hoti, sammāvāco hoti, sammākammanto hoti, sammāājīvo hoti, sammāvāyāmo hoti, sammāsati hoti, sammāsamādhi hoti, sammāñāṇī hoti, sammāvimutti hoti— imehi kho, bhikkhave, dasahi dhammehi samannāgato puggalo sevitabbo”ti.",
+      "sujato": "You should associate with an individual who has ten qualities. What ten? Right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, right immersion, right knowledge, and right freedom. You should associate with an individual who has these ten qualities.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.155:2.1",
+        "problem": "Items 2 and 6 tack on \"the right kind\" as an afterthought, which reads awkwardly and blurs the exact wrong/right pairing with items 2 and 6 of the first list.",
+        "pali": "sammāsaṅkappo hoti … sammāvāyāmo hoti (against micchāsaṅkappo hoti … micchāvāyāmo hoti)",
+        "before": "\"If a person has these ten qualities, do spend time with them. Which ten?\n\n1. They see clearly.\n2. They live with intention, the right kind.\n3. They speak honestly.\n4. They act decently.\n5. They earn a living that does no harm.\n6. They make steady effort, the right kind.\n7. They stay mindful in the right way.\n8. They focus deeply in the right way.\n9. They have the right kind of knowledge.\n10. They have the right kind of freedom.\n\n\"If a person has these ten qualities, do spend time with them.\"\n\n*(The first eight are often called the Noble Eightfold Path, from Right View to Right Concentration. The last two are called Right Knowledge and Right Freedom.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli does not name the speaker. \"The Buddha said to the monks\" is supplied from the address \"bhikkhave\" and the convention of the collection, as in the published AN talks.",
+      "\"Sevitabbo\" can mean to associate with, keep company with, or follow and attend on someone. \"Spend time with\" takes the general sense, in line with Sujato's \"associate with\".",
+      "The text does not explain wrong knowledge (micchāñāṇa) and wrong freedom (micchāvimutti). They are often understood as mistaken knowledge and believing you are free when you are not. The translation leaves them unexplained.",
+      "The house words for the eightfold path don't carry the Pāli's exact wrong/right (micchā/sammā) pairing, so \"the right kind\" or \"in the right way\" is added to some items in the second list to keep the contrast with the first.",
+      "\"Sevitabbo\" can mean keeping company with someone or following and relying on them (as a teacher, for example). \"Spend time with\" takes the first, broader sense. Is that enough here?",
+      "\"Micchāñāṇī\" and \"micchāvimutti\" are not explained in this sutta. They may mean mistaken knowledge and believing you are free when you are not. The draft keeps them literal as \"the wrong kind of knowledge\" and \"the wrong kind of freedom\". Should a short note explain them?"
+    ]
+  }
+}

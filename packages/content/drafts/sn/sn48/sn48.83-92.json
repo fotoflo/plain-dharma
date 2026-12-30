@@ -1,0 +1,63 @@
+{
+  "uid": "sn48.83-92",
+  "status": "AI draft, not reviewed",
+  "title": "Ten Talks on Taking Care",
+  "subtitle": "A one-line instruction to tell ten talks in full, and a short verse that lists them. Told in plain modern English.",
+  "pali_name": "Appamādavagga",
+  "category": "Working with your mind",
+  "tags": [
+    "effort",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:02:10.657Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0797,
+    "output_tokens": 2257
+  },
+  "passages": [
+    {
+      "from": "sn48.83-92:1.1",
+      "to": "sn48.83-92:1.1",
+      "en": "(The chapter on taking care is to be told here in full.)\n\n*(The original gives only this instruction, not the talks themselves. The chapter is told at SN 45.139–148, where the talks are about the eightfold path. Here they would be about five strengths instead: faith, energy, mindfulness, focus, and wisdom.)*",
+      "pali": "(Appamādavaggo vitthāretabbo.)",
+      "sujato": "(Tell in full as in the chapter on diligence at SN 45.139–148.)"
+    },
+    {
+      "from": "sn48.83-92:2.0",
+      "to": "sn48.83-92:2.4",
+      "heading": "The Ten Talks",
+      "en": "Here is the verse that lists them:\n\n> The Buddha, the footprint, the peak of the roof,  \n> the roots, the heartwood, the jasmine,  \n> the king, the moon, the sun,  \n> and the cloth, which makes ten.",
+      "pali": "Tassuddānaṁ Tathāgataṁ padaṁ kūṭaṁ, mūlaṁ sārena vassikaṁ; Rājā candimasūriyā, vatthena dasamaṁ padanti.",
+      "sujato": "The Realized One, footprint, roof peak, roots, heartwood, jasmine, monarch, sun and moon, and cloth is the tenth."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn48.83-92:1.1",
+        "problem": "The note says \"the same ten\" talks are told at SN 45.139–148, but those are about the eightfold path, while the ones meant here belong to the collection on the five faculties, so the note hides a real difference.",
+        "pali": "Appamādavaggo vitthāretabbo",
+        "before": "(The chapter on taking care is to be told here in full.)\n\n*(The original gives only this instruction, not the talks themselves. The same ten are told in an earlier part of the collection, at SN 45.139–148.)*"
+      }
+    ],
+    "open_questions": [
+      "Appamāda has no house word. I used 'taking care', in line with 'practiced with care' in the published talks. Sujato has 'diligence'. The choice should match whatever is used for SN 45.139–148.",
+      "The source has only an instruction to tell the chapter in full, plus the summary verse. I did not write out the ten talks. You may prefer to combine this page with SN 45.139–148 or link to it.",
+      "The Pāli instruction does not say where the full version is. The reference to SN 45.139–148 comes from Sujato's text, so I put it in the italic note.",
+      "'Tathāgata' in the verse is given as 'the Buddha', without the usual explanatory note, to keep this very short page simple.",
+      "The Pāli gives only the instruction to expand the chapter. Should the ten talks be written out in full with the five faculties (indriya) in place of the eightfold path, or should the page stay as short as the source?",
+      "The note calls the five faculties (indriya) \"five strengths\". Since the five powers (bala, SN 50) are a separate set with the same members, does the site want a different house word for indriya?"
+    ]
+  }
+}

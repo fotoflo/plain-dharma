@@ -1,0 +1,62 @@
+{
+  "uid": "sn56.111-113",
+  "status": "AI draft, not reviewed",
+  "title": "Few Gods Are Reborn as Humans",
+  "subtitle": "The Buddha uses a bit of dust on his fingernail to show where most gods go when they die. Told in plain modern English.",
+  "pali_name": "Devamanussanirayādisutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "gods",
+    "heaven and hell",
+    "death"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:48:56.779Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1057,
+    "output_tokens": 3618
+  },
+  "passages": [
+    {
+      "from": "sn56.111-113:1.1",
+      "to": "sn56.111-113:1.1",
+      "en": "The Buddha picked up a little dust on the tip of his fingernail and said to the monks:\n\n\"What do you think, monks? Which is more: this little bit of dust on my fingernail, or the whole earth?\"\n\n\"The whole earth is far more, sir. The dust on your fingernail is tiny. Next to the earth, it doesn't even count.\"\n\n\"In the same way, monks, when gods die, only a few of them are reborn as humans. Far more of them are reborn in hell.\n\n\"Far more of them are reborn as animals than as humans.\n\n\"And far more of them are reborn as ghosts than as humans.\n\n\"Why? Because they haven't seen the four noble truths: suffering, where it comes from, how it ends, and the way there.\n\n\"So make the effort to understand: 'This is suffering. This is where it comes from. This is how it ends. This is the way there.'\"",
+      "pali": "… “Evameva kho, bhikkhave, appakā te sattā ye devā cutā manussesu paccājāyanti; atha kho eteva bahutarā sattā ye devā cutā niraye paccājāyanti …pe… tiracchānayoniyā paccājāyanti …pe… pettivisaye paccājāyanti …pe….",
+      "sujato": "“… the sentient beings who die as gods and are reborn as humans are few, while those who die as gods and are reborn in hell, or the animal realm, or the ghost realm are many.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.111-113:1.2",
+      "pali": "Dvādasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn56.111-113:1.1",
+        "problem": "\"Few beings die as gods and are reborn as humans\" follows Sujato's wording and can be misread as saying that few beings die as gods; the bare \"far more\" lines also hide that each group is being compared with those reborn as humans.",
+        "pali": "appakā te sattā ye devā cutā manussesu paccājāyanti; atha kho eteva bahutarā sattā ye devā cutā niraye paccājāyanti …pe… tiracchānayoniyā paccājāyanti …pe… pettivisaye paccājāyanti",
+        "before": "The Buddha picked up a little dust on the tip of his fingernail and said to the monks:\n\n\"What do you think, monks? Which is more: this little bit of dust on my fingernail, or the whole earth?\"\n\n\"The whole earth is far more, sir. The dust on your fingernail is tiny. Next to the earth, it doesn't even count.\"\n\n\"In the same way, monks, few beings die as gods and are reborn as humans. Far more die as gods and are reborn in hell.\n\n\"Far more die as gods and are reborn as animals.\n\n\"And far more die as gods and are reborn as ghosts.\n\n\"Why? Because they haven't seen the four noble truths: suffering, where it comes from, how it ends, and the way there.\n\n\"So make the effort to understand: 'This is suffering. This is where it comes from. This is how it ends. This is the way there.'\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is heavily abbreviated: it opens with '…' and ends with '…pe…'. The fingernail-and-earth simile, the monks' reply, and the closing lines on the four noble truths are not in the supplied segment. I filled them in from memory of the standard pattern in the preceding talks of this series (such as SN 56.102). Please check them against the full Pāli there, or cut them if you want only the words of this segment.",
+      "The numbering 56.111–113 covers three nearly identical talks, one each for hell, the animal realm, and the ghost realm. I've combined them into one, keeping the comparison with human rebirth in the first and letting it carry over to the other two.",
+      "Pettivisaya is translated as being reborn 'as ghosts'. The word means the realm of the petas, the hungry or departed spirits. Should a short note explain this, or is 'ghosts' enough?",
+      "The Pāli given here is only the middle of the talk. The opening with the dust on the fingernail and the ending on the four noble truths are filled in from the fuller talks earlier in the same series (the text marks the gaps with … and …pe…). Please confirm that this restored frame is wanted and matches the full version.",
+      "The subtitle says the talk shows \"where most gods go when they die\". The Pāli only compares those reborn as humans with those reborn in hell, as animals, or as ghosts. Should the subtitle be narrowed, for example to \"to show how few gods are reborn as humans\"?",
+      "This passage covers three separate short talks (SN 56.111, 112 and 113), one each for hell, animals and ghosts. The draft runs them together as one talk. Is that acceptable, or should the reader be told?"
+    ]
+  }
+}

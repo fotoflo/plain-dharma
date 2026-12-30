@@ -1,0 +1,91 @@
+{
+  "uid": "thig5.6",
+  "status": "AI draft, not reviewed",
+  "title": "Mittākāḷī: No Time to Be Careless",
+  "subtitle": "A nun named Mittākāḷī tells how she lost her way, saw it, and became free. Told in plain modern English.",
+  "pali_name": "Mittākāḷītherīgāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "effort",
+    "craving",
+    "impermanence",
+    "freedom",
+    "women"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:05:05.969Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0986,
+    "output_tokens": 2522
+  },
+  "passages": [
+    {
+      "from": "thig5.6:1.1",
+      "to": "thig5.6:1.4",
+      "en": "> \"I became a nun out of faith.  \n> I left home for a life without one.  \n> But I wandered from place to place,  \n> eager for gifts and honor.",
+      "pali": "“Saddhāya pabbajitvāna, agārasmānagāriyaṁ; Vicariṁhaṁ tena tena, lābhasakkāraussukā.",
+      "sujato": "Having gone forth in faith from the lay life to homelessness, I wandered here and there, jealous of possessions and honors."
+    },
+    {
+      "from": "thig5.6:2.1",
+      "to": "thig5.6:2.4",
+      "en": "> \"I neglected the highest goal  \n> and went after a low one.  \n> Ruled by what was harmful in my mind,  \n> I didn't know what a nun's life was for.",
+      "pali": "Riñcitvā paramaṁ atthaṁ, hīnamatthaṁ asevihaṁ; Kilesānaṁ vasaṁ gantvā, sāmaññatthaṁ na bujjhihaṁ.",
+      "sujato": "Neglecting the highest goal, I pursued the lowest. Under the sway of corruptions, I never knew the goal of the ascetic life."
+    },
+    {
+      "from": "thig5.6:3.1",
+      "to": "thig5.6:3.4",
+      "en": "> \"Then, as I sat in my little hut,  \n> a sense of urgency shook me:  \n> 'I've taken the wrong path.  \n> Craving has taken control of me.",
+      "pali": "Tassā me ahu saṁvego, nisinnāya vihārake; Ummaggapaṭipannāmhi, taṇhāya vasamāgatā.",
+      "sujato": "I was struck with a sense of urgency as I was sitting in my hut: “I’m walking the wrong path, under the sway of craving."
+    },
+    {
+      "from": "thig5.6:4.1",
+      "to": "thig5.6:4.4",
+      "en": "> \"'My life is short.  \n> Old age and sickness are crushing it.  \n> Before this body breaks apart,  \n> I have no time to be careless.'",
+      "pali": "Appakaṁ jīvitaṁ mayhaṁ, jarā byādhi ca maddati; Purāyaṁ bhijjati kāyo, na me kālo pamajjituṁ.",
+      "sujato": "My life is short, trampled by old age and sickness. Before this body breaks apart, there is no time for me to be careless.”"
+    },
+    {
+      "from": "thig5.6:5.1",
+      "to": "thig5.6:5.4",
+      "en": "> \"I watched body, feelings, perceptions, impulses, and awareness  \n> as they really are,  \n> arising and passing away.  \n> I stood up with my mind set free.  \n> I had done what the Buddha taught.\"\n\n*(The original says \"the khandhas,\" often translated as \"the aggregates\": the five things we take ourselves to be.)*",
+      "pali": "Yathābhūtamavekkhantī, khandhānaṁ udayabbayaṁ; Vimuttacittā uṭṭhāsiṁ, kataṁ buddhassa sāsanan”ti.",
+      "sujato": "I examined in line with the truth the rise and fall of the aggregates. I stood up with mind liberated, having fulfilled the Buddha’s instructions."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig5.6:6.1",
+      "pali": "… Mittā kāḷī therī …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig5.6:5.1",
+        "problem": "The meaning is right, but \"I watched, as they really are, body...\" puts \"they\" before the things it refers to, and \"What the Buddha taught had been done\" is stiff and hides that she is the one who did it.",
+        "pali": "Yathābhūtamavekkhantī, khandhānaṁ udayabbayaṁ; kataṁ buddhassa sāsanaṁ",
+        "before": "> \"I watched, as they really are,  \n> body, feelings, perceptions, impulses, and awareness  \n> arising and passing away.  \n> I stood up with my mind set free.  \n> What the Buddha taught had been done.\"\n\n*(The original says \"the khandhas,\" often translated as \"the aggregates\": the five things we take ourselves to be.)*"
+      }
+    ],
+    "open_questions": [
+      "1.4 lābhasakkāraussukā: ussuka means eager or busy, so I read it as 'eager for gifts and honor'. Sujato has 'jealous of possessions and honors'.",
+      "2.3 kilesānaṁ: usually 'defilements' or 'corruptions'. Both sound churchy, so I used 'what was harmful in my mind'. Is there a preferred house wording?",
+      "4.2 maddati has no stated object in the Pāli. I took it to be her life, from the line before; it could also be 'me' or the body.",
+      "3.3 to 4.4: the Pāli in this edition does not mark where her thought begins and ends. I followed Sujato in quoting from 'I've taken the wrong path' to 'no time to be careless'.",
+      "5.2 khandhānaṁ: the verse says only 'the khandhas'. I named all five in the verse and explained the term in a note, which makes the last stanza five lines instead of four.",
+      "1.4 lābhasakkāraussukā: the draft has \"eager for gifts and honor\", while Sujato has \"jealous of possessions and honors\". Ussuka normally means eager or busy, so I kept the draft's reading. A Pāli reader may want to confirm it."
+    ]
+  }
+}

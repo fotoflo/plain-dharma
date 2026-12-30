@@ -1,0 +1,74 @@
+{
+  "uid": "an4.248",
+  "status": "AI draft, not reviewed",
+  "title": "Four Things That Make You Wiser",
+  "subtitle": "A very short talk on four things that help wisdom grow. Told in plain modern English.",
+  "pali_name": "Paññāvuddhisutta",
+  "category": "Working with your mind",
+  "tags": [
+    "wisdom",
+    "friendship"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:23:23.008Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0685,
+    "output_tokens": 1739
+  },
+  "passages": [
+    {
+      "from": "an4.248:1.1",
+      "to": "an4.248:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Monks, there are four things that make wisdom grow. Which four?",
+      "pali": "“Cattārome, bhikkhave, dhammā paññāvuddhiyā saṁvattanti. Katame cattāro?",
+      "sujato": "“Mendicants, these four things lead to the growth of wisdom. What four?"
+    },
+    {
+      "from": "an4.248:1.3",
+      "to": "an4.248:1.3",
+      "en": "1. Spending time with good people\n2. Hearing the true teaching\n3. Paying careful attention, in a way that gets to the root of things\n4. Practicing the way the teaching says to",
+      "pali": "Sappurisasaṁsevo, saddhammasavanaṁ, yonisomanasikāro, dhammānudhammappaṭipatti—",
+      "sujato": "Associating with true persons, listening to the true teaching, rational application of mind, and practicing in line with the teaching."
+    },
+    {
+      "from": "an4.248:1.4",
+      "to": "an4.248:1.4",
+      "en": "\"These are the four things that make wisdom grow.\"",
+      "pali": "Ime kho, bhikkhave, cattāro dhammā paññāvuddhiyā saṁvattantī”ti.",
+      "sujato": "These four things lead to the growth of wisdom.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.248:1.5",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.248:1.3",
+        "problem": "Items 2 and 4 repeat Sujato's wording exactly, and in item 3 \"thinking\" is too narrow for manasikāra, which means turning the mind to something or paying attention.",
+        "pali": "saddhammasavanaṁ, yonisomanasikāro, dhammānudhammappaṭipatti",
+        "before": "1. Spending time with good people\n2. Listening to the true teaching\n3. Thinking carefully, in a way that gets to the root of things\n4. Practicing in line with the teaching"
+      }
+    ],
+    "open_questions": [
+      "yonisomanasikāro (1.3): literally attention 'by way of the source or womb'. Sujato has 'rational application of mind'; others have 'wise' or 'careful attention'. I used 'thinking carefully, in a way that gets to the root of things' to keep the sense of yoniso. 'Paying careful attention' would be a shorter alternative.",
+      "dhammānudhammappaṭipatti (1.3): the compound is read either as practicing 'in line with the teaching' or as practicing the teaching 'in its proper order'. I followed the first, as Sujato does.",
+      "sappurisa (1.3): 'good people' is the plain sense, but in the suttas the word can point more narrowly to people of real integrity or spiritual attainment (Sujato: 'true persons').",
+      "The opening line 'The Buddha said to the monks' is not in the Pāli segments, which begin directly with the speech. It is supplied from the address 'bhikkhave' and matches the published short talks.",
+      "yonisomanasikāro: is \"paying careful attention, in a way that gets to the root of things\" the best plain wording? It keeps the literal sense of yoniso (from the source), but others read it more simply as \"wise\" or \"proper\" attention.",
+      "dhammānudhammappaṭipatti: the compound is read either as practice that accords with the teaching or as practicing the teaching in its proper order, step by step. The first reading is used here."
+    ]
+  }
+}

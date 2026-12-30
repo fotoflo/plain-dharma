@@ -1,0 +1,64 @@
+{
+  "uid": "an3.148",
+  "status": "AI draft, not reviewed",
+  "title": "Crooked and Straight",
+  "subtitle": "Three things that land a person in hell, and three that land a person in heaven. Told in plain modern English.",
+  "pali_name": "Visamasutta",
+  "category": "Life and death",
+  "tags": [
+    "heaven and hell",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:49:49.115Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0673,
+    "output_tokens": 1648
+  },
+  "passages": [
+    {
+      "from": "an3.148:1.1",
+      "to": "an3.148:1.3",
+      "en": "The Buddha said to the monks:\n\n\"Anyone with these three things ends up in hell, as surely as if they'd been carried off and put there. Which three?\n\n1. Crooked actions\n2. Crooked words\n3. Crooked thoughts\n\n\"Anyone with these three things ends up in hell, as surely as if they'd been carried off and put there.",
+      "pali": "“Tīhi, bhikkhave …pe… visamena kāyakammena, visamena vacīkammena, visamena manokammena— imehi kho …pe… evaṁ niraye.",
+      "sujato": "“Someone with three qualities is placed in hell as if delivered there. … Unethical deeds by way of body, speech, and mind. …"
+    },
+    {
+      "from": "an3.148:2.1",
+      "to": "an3.148:2.2",
+      "en": "\"And anyone with these three things ends up in heaven, as surely as if they'd been carried off and put there. Which three?\n\n1. Straight actions\n2. Straight words\n3. Straight thoughts\n\n\"Anyone with these three things ends up in heaven, as surely as if they'd been carried off and put there.\"",
+      "pali": "Tīhi, bhikkhave, dhammehi …pe… samena kāyakammena, samena vacīkammena, samena manokammena—",
+      "sujato": "Someone with three qualities is placed in heaven as if delivered there. … Ethical deeds by way of body, speech, and mind. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.148:2.3",
+      "pali": "imehi kho …pe… evaṁ sagge”ti."
+    },
+    {
+      "id": "an3.148:2.4",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Visama and sama literally mean 'uneven' and 'even' (also 'unfair' and 'fair'). I used 'crooked' and 'straight' to keep the image and the exact pair in everyday words. Sujato has 'unethical' and 'ethical'. 'Unfair' and 'fair' would also be possible, but sounds narrower than the Pāli.",
+      "The Pāli abbreviates the opening and closing formulas (…pe…). I filled them in from the standard wording in the neighbouring talks of this chapter: yathābhataṁ nikkhitto evaṁ niraye / evaṁ sagge, 'placed in hell / in heaven as if carried and put there'. The closing line of the heaven half is not printed in the segments given, but is implied by the parallel with the first half.",
+      "'As surely as' spells out the usual understanding of yathābhataṁ nikkhitto. The Pāli says only 'as if carried and put there'.",
+      "Manokamma is literally 'action by mind'. I used 'thoughts', as in the published 'Advice to Rāhula', though the Pāli term also covers intentions and attitudes.",
+      "The opening 'The Buddha said to the monks' is supplied from the address 'bhikkhave', since the Pāli here gives no setting.",
+      "visama / sama literally mean 'uneven' / 'even', and by extension 'unjust, wrong' / 'just, right'. The draft's 'crooked' / 'straight' keeps a physical image and an exact pair, but 'crooked' is closer to vaṅka and may suggest dishonesty in particular. Should it stay, or be replaced by a pair such as 'unfair' / 'fair' or 'wrong' / 'right'? Any change should be made in the title and both lists together."
+    ]
+  }
+}

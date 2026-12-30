@@ -1,0 +1,55 @@
+{
+  "uid": "ja65",
+  "status": "AI draft, not reviewed",
+  "title": "Like a River or a Road",
+  "subtitle": "A four-line verse, from a story of the Buddha's past lives, on why the wise don't get angry with women. Told in plain modern English.",
+  "pali_name": "5. Anabhiratijātaka",
+  "category": "Everyday life",
+  "tags": [
+    "women",
+    "anger"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:31:30.083Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0665,
+    "output_tokens": 1768
+  },
+  "passages": [
+    {
+      "from": "ja65:1.1",
+      "to": "ja65:1.4",
+      "en": "> \"Like a river, like a road,  \n> like a tavern, a rest house, a roadside water stand:  \n> that's how women are in this world.  \n> The wise don't get angry with them.\"",
+      "pali": "“Yathā nadī ca pantho ca, pānāgāraṁ sabhā papā; Evaṁ lokitthiyo nāma, nāsaṁ kujjhanti paṇḍitā”ti.",
+      "sujato": "Just like rivers and roads, taverns, hotels, and pubs, are those called women in the world. Sages do not get angry with them."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja65:2.1",
+      "pali": "Anabhiratijātakaṁ pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The verse doesn't say what women have in common with rivers, roads and the rest. The traditional commentary explains that these are all open to everyone, and takes the verse to be about women being unfaithful. I left that out of the translation because the Pāli verse doesn't state it. Do you want an italic note?",
+      "Only the verse is in the source given. The background story, in which a teacher advises a student upset by his wife's behavior, comes from the commentary, so the talk names no speaker or setting.",
+      "\"Sabhā\" can mean a public hall or a travelers' rest house. I chose \"rest house\" because it fits the list of places open to passersby.",
+      "\"Papā\" is a roadside stand or shelter giving drinking water to travelers. Sujato has \"pubs\", but the tavern is already covered by \"pānāgāraṁ\", so I kept the water stand.",
+      "\"Lokitthiyo\" is a compound of \"world\" and \"women\". I read it as \"women in this world\", meaning women in general, as Sujato does. It could also be taken more narrowly as \"worldly women\".",
+      "The Pāli title, Anabhiratijātaka, means a past life story about dissatisfaction. Nothing in the verse itself explains that title, so I took the English title from the verse's first line.",
+      "The verse never says how women are like a river, a road, a tavern, a rest house and a water stand. The traditional explanation is that all of these are open to everyone, so the line is a charge of unfaithfulness. The draft rightly leaves this unsaid, but a human should decide whether readers need a short italic note.",
+      "`papā` is taken as a roadside stand giving drinking water to travellers, where Sujato has 'pubs'. The draft's reading looks better supported, since `pānāgāra` already covers the drinking house, but a Pāli reader may want to confirm it."
+    ]
+  }
+}

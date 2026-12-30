@@ -1,0 +1,104 @@
+{
+  "uid": "an7.9",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Chains to Cut",
+  "subtitle": "The Buddha names the seven chains that monks live the holy life to break. Told in plain modern English.",
+  "pali_name": "Pahānasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "craving",
+    "suffering",
+    "pride",
+    "doubt"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:51:21.693Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.107,
+    "output_tokens": 2768
+  },
+  "passages": [
+    {
+      "from": "an7.9:1.1",
+      "to": "an7.9:1.2",
+      "en": "\"Monks, you live the holy life to let go of seven chains and cut them off. Which seven?",
+      "pali": "“Sattannaṁ, bhikkhave, saṁyojanānaṁ pahānāya samucchedāya brahmacariyaṁ vussati. Katamesaṁ sattannaṁ?",
+      "sujato": "“Mendicants, the spiritual life is lived to give up and cut out these seven fetters. What seven?"
+    },
+    {
+      "from": "an7.9:1.3",
+      "to": "an7.9:1.8",
+      "en": "1. The chain of **liking**\n2. The chain of **dislike**\n3. The chain of **views**\n4. The chain of **doubt**\n5. The chain of **pride**\n6. The chain of **wanting to go on existing**\n7. The chain of **not understanding**",
+      "pali": "Anunayasaṁyojanassa pahānāya samucchedāya brahmacariyaṁ vussati, paṭighasaṁyojanassa …pe… diṭṭhisaṁyojanassa … vicikicchāsaṁyojanassa … mānasaṁyojanassa … bhavarāgasaṁyojanassa … avijjāsaṁyojanassa pahānāya samucchedāya brahmacariyaṁ vussati.",
+      "sujato": "The fetters of attraction, aversion, views, doubt, conceit, desire to be reborn, and ignorance."
+    },
+    {
+      "from": "an7.9:1.9",
+      "to": "an7.9:1.9",
+      "en": "\"You live the holy life to let go of these seven chains and cut them off.\n\n*(These are often called the seven fetters.)*",
+      "pali": "Imesaṁ kho, bhikkhave, sattannaṁ saṁyojanānaṁ pahānāya samucchedāya brahmacariyaṁ vussati.",
+      "sujato": "The spiritual life is lived to give up and cut out these seven fetters."
+    },
+    {
+      "from": "an7.9:1.10",
+      "to": "an7.9:1.16",
+      "en": "\"Say a monk has let go of the chain of liking. He has cut it off at the root, made it like the stump of a palm tree, and wiped it out, so it can never come up again. And say he has done the same with the chains of dislike, views, doubt, pride, wanting to go on existing, and not understanding.",
+      "pali": "Yato ca kho, bhikkhave, bhikkhuno anunayasaṁyojanaṁ pahīnaṁ hoti ucchinnamūlaṁ tālāvatthukataṁ anabhāvaṅkataṁ āyatiṁ anuppādadhammaṁ. Paṭighasaṁyojanaṁ …pe… diṭṭhisaṁyojanaṁ … vicikicchāsaṁyojanaṁ … mānasaṁyojanaṁ … bhavarāgasaṁyojanaṁ … avijjāsaṁyojanaṁ pahīnaṁ hoti ucchinnamūlaṁ tālāvatthukataṁ anabhāvaṅkataṁ āyatiṁ anuppādadhammaṁ.",
+      "sujato": "When a mendicant has given up the fetters of attraction, repulsion, views, doubt, conceit, desire to be reborn, and ignorance—cut them off at the root, made them like a palm stump, obliterated them, so they are unable to arise in the future—"
+    },
+    {
+      "from": "an7.9:1.17",
+      "to": "an7.9:1.17",
+      "en": "\"Then he's called a monk who has cut off craving, thrown off the chains, and, by rightly seeing through pride, put an end to suffering.\"",
+      "pali": "Ayaṁ vuccati, bhikkhave, bhikkhu acchecchi taṇhaṁ, vivattayi saṁyojanaṁ, sammā mānābhisamayā antamakāsi dukkhassā”ti.",
+      "sujato": "they’re called a mendicant who has cut off craving, cast off the fetters, and by rightly comprehending conceit has made an end of suffering.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.9:1.18",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an7.9:1.3",
+        "problem": "\"Aversion\", \"conceit\" and \"ignorance\" are stiff words, the same ones Sujato uses, and they don't match the published talks, which say \"pride\" and \"not understanding\".",
+        "pali": "paṭighasaṁyojanassa … mānasaṁyojanassa … avijjāsaṁyojanassa",
+        "before": "1. The chain of **liking**\n2. The chain of **aversion**\n3. The chain of **views**\n4. The chain of **doubt**\n5. The chain of **conceit**\n6. The chain of **wanting to go on existing**\n7. The chain of **ignorance**"
+      },
+      {
+        "from": "an7.9:1.10",
+        "problem": "The names of the chains need to match the plainer wording in the corrected list.",
+        "pali": "Paṭighasaṁyojanaṁ …pe… mānasaṁyojanaṁ … avijjāsaṁyojanaṁ pahīnaṁ hoti",
+        "before": "\"Say a monk has let go of the chain of liking. He has cut it off at the root, made it like the stump of a palm tree, and wiped it out, so it can never come up again. And say he has done the same with the chains of aversion, views, doubt, conceit, wanting to go on existing, and ignorance."
+      },
+      {
+        "from": "an7.9:1.17",
+        "problem": "\"Fully\" mistranslates sammā (\"rightly\"), \"conceit\" should be the house word \"pride\", and the split sentence takes the end of suffering out of what the monk is called.",
+        "pali": "Ayaṁ vuccati, bhikkhave, bhikkhu acchecchi taṇhaṁ, vivattayi saṁyojanaṁ, sammā mānābhisamayā antamakāsi dukkhassā",
+        "before": "\"Then he's called a monk who has cut off craving and thrown off the chains. By fully seeing through conceit, he has put an end to suffering.\""
+      }
+    ],
+    "open_questions": [
+      "1.3 anunaya: rendered 'liking'. It is the pull toward what pleases us, paired with paṭigha (aversion). 'Attraction' is closer in range but could be read as only romantic.",
+      "1.7 bhavarāga: rendered 'wanting to go on existing'. Sujato has 'desire to be reborn'. The Pāli is literally desire for existence or becoming, which includes future lives.",
+      "1.17 vivattayi: some editions read vāvattayi. Either way the sense is that the monk has thrown off or turned back the chain.",
+      "1.17 saṁyojanaṁ is singular in the Pāli. It is taken as collective and rendered 'the chains', since all seven have just been listed.",
+      "1.17 sammā mānābhisamayā: taken as 'by rightly and completely understanding conceit', rendered 'by fully seeing through conceit'. The commentarial tradition also explains abhisamaya here as including the abandoning of conceit.",
+      "Paṭigha covers irritation and hostility as well as simple dislike. Is \"dislike\", chosen as the plain opposite of \"liking\" (anunaya), strong enough, or would \"ill will\" be better?",
+      "Bhavarāga is given as \"wanting to go on existing\". Should it mention rebirth more directly, as Sujato's \"desire to be reborn\" does?"
+    ]
+  }
+}

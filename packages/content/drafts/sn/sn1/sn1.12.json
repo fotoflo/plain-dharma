@@ -1,0 +1,77 @@
+{
+  "uid": "sn1.12",
+  "status": "AI draft, not reviewed",
+  "title": "Children and Cattle",
+  "subtitle": "A god says that what we hold on to makes us happy, and the Buddha answers. Told in plain modern English.",
+  "pali_name": "Nandatisutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "happiness",
+    "grief",
+    "family",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:40:51.895Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.081,
+    "output_tokens": 2126
+  },
+  "passages": [
+    {
+      "from": "sn1.12:1.1",
+      "to": "sn1.12:1.2",
+      "en": "The Buddha was staying at Sāvatthī. A god stood to one side and spoke this verse in front of him:",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ ṭhitā kho sā devatā bhagavato santike imaṁ gāthaṁ abhāsi:",
+      "sujato": "At Sāvatthī. Standing to one side, that deity spoke this verse in the Buddha’s presence:"
+    },
+    {
+      "from": "sn1.12:2.1",
+      "to": "sn1.12:2.4",
+      "en": "> \"If you have children, your children make you happy.  \n> If you have cattle, your cattle make you happy too.  \n> What people hold on to is what makes them happy.  \n> If you hold on to nothing, you have no happiness.\"",
+      "pali": "“Nandati puttehi puttimā, Gomā gohi tatheva nandati; Upadhīhi narassa nandanā, Na hi so nandati yo nirūpadhī”ti.",
+      "sujato": "“Children bring you delight! Cattle also bring you delight! For attachments are a man’s delight; without attachments there’s no delight.”"
+    },
+    {
+      "from": "sn1.12:3.1",
+      "to": "sn1.12:3.4",
+      "en": "The Buddha answered:\n\n> \"If you have children, your children make you grieve.  \n> If you have cattle, your cattle make you grieve too.  \n> What people hold on to is what makes them grieve.  \n> If you hold on to nothing, you don't grieve.\"",
+      "pali": "“Socati puttehi puttimā, Gomā gohi tatheva socati; Upadhīhi narassa socanā, Na hi so socati yo nirūpadhī”ti.",
+      "sujato": "“Children bring you sorrow. Cattle also bring you sorrow. For attachments are a man’s sorrow; without attachments there are no sorrows.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.12:2.1",
+        "problem": "\"With nothing to hold on to, no one is happy\" sounds like someone who lacks support, but the Pāli describes a person who has no attachments.",
+        "pali": "Na hi so nandati yo nirūpadhī",
+        "before": "> \"If you have children, your children make you happy.  \n> If you have cattle, your cattle make you happy too.  \n> What people hold on to is what makes them happy.  \n> With nothing to hold on to, no one is happy.\""
+      },
+      {
+        "from": "sn1.12:3.1",
+        "problem": "\"With nothing to hold on to, no one grieves\" again sounds like lacking support, which blurs the Buddha's point that the person who holds on to nothing is the one who doesn't grieve.",
+        "pali": "Na hi so socati yo nirūpadhī",
+        "before": "The Buddha answered:\n\n> \"If you have children, your children make you grieve.  \n> If you have cattle, your cattle make you grieve too.  \n> What people hold on to is what makes them grieve.  \n> With nothing to hold on to, no one grieves.\""
+      }
+    ],
+    "open_questions": [
+      "Upadhi (2.3, 3.3) can mean the things a person owns and depends on (children, cattle, property) or the inner attachment to them. 'What people hold on to' is meant to cover both. Sujato has 'attachments'.",
+      "The Pāli does not name the speaker of the second verse. 'The Buddha answered' is added so the reader can follow the exchange; it rests on the closing quotation mark (ti) after the first verse and the usual pattern of these talks.",
+      "Puttehi (2.1, 3.1) can mean 'sons' or 'children'. 'Children' is used here, as in Sujato.",
+      "Devatā (1.2) is grammatically feminine but does not settle whether the god is male or female. 'A god' is used, and the Pāli's 'that' (sā), which points back to the standard opening shortened here, is dropped.",
+      "Upadhi can mean the things a person owns or acquires (here, children and cattle) or the attachment to them. \"What people hold on to\" covers both in the third line, but \"hold on to nothing\" leans toward attachment for nirūpadhi. Is that the right balance?",
+      "The Pāli doesn't name the speaker of the second verse. \"The Buddha answered\" is supplied from the change of speaker and the usual pattern of these exchanges. Is it fine to leave this unmarked?"
+    ]
+  }
+}

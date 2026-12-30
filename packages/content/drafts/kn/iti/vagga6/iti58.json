@@ -1,0 +1,96 @@
+{
+  "uid": "iti58",
+  "status": "AI draft, not reviewed",
+  "title": "Three Kinds of Craving",
+  "subtitle": "The Buddha names three kinds of craving, and says what happens to people who are tied to them and people who let them go. Told in plain modern English.",
+  "pali_name": "Taṇhāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "rebirth",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:28:12.425Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0955,
+    "output_tokens": 2406
+  },
+  "passages": [
+    {
+      "from": "iti58:1.1",
+      "to": "iti58:1.1",
+      "en": "I have heard that this was said by the Buddha, the perfected one:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti58:2.1",
+      "to": "iti58:2.4",
+      "en": "\"Monks, there are three kinds of craving. Which three?\n\n1. Craving for pleasure\n2. Craving to keep existing\n3. Craving to stop existing\n\n\"Those are the three kinds of craving.\"",
+      "pali": "“Tisso imā, bhikkhave, taṇhā. Katamā tisso? Kāmataṇhā, bhavataṇhā, vibhavataṇhā— imā kho, bhikkhave, tisso taṇhā”ti.",
+      "sujato": "“Mendicants, there are these three cravings. What three? Craving for sensual pleasures, craving for continued existence, and craving for nonexistence. These are the three cravings.”"
+    },
+    {
+      "from": "iti58:2.5",
+      "to": "iti58:2.6",
+      "en": "That's what the Buddha said. And about this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti58:3.1",
+      "to": "iti58:3.6",
+      "en": "> \"Tied to the yoke of craving,  \n> their minds in love with one life after another,  \n> people wear Māra's yoke  \n> and have no safety from it.  \n> Living beings go on from life to life,  \n> heading for birth and death.\n\n*(Māra is the tempter in these talks, the one who tries to keep people from waking up. A yoke is the wooden bar that harnesses an ox to its load.)*",
+      "pali": "“Taṇhāyogena saṁyuttā, rattacittā bhavābhave; Te yogayuttā mārassa, ayogakkhemino janā; Sattā gacchanti saṁsāraṁ, jātīmaraṇagāmino.",
+      "sujato": "“Bound by craving, minds full of desire for rebirth in this or that state, yoked by Māra’s yoke, these people find no sanctuary from the yoke. Sentient beings continue to transmigrate, with ongoing birth and death."
+    },
+    {
+      "from": "iti58:4.1",
+      "to": "iti58:4.4",
+      "en": "> \"But those who have given up craving,  \n> who don't crave any kind of life to come,  \n> have truly crossed, in this world, to the far shore.  \n> They have reached the end of everything that clouds the mind.\"",
+      "pali": "Ye ca taṇhaṁ pahantvāna, vītataṇhā bhavābhave; Te ve pāraṅgatā loke, ye pattā āsavakkhayan”ti.",
+      "sujato": "Those who have given up craving, rid of craving for rebirth in this or that state, they in this world have truly crossed over, having reached the ending of defilements.”"
+    },
+    {
+      "from": "iti58:5.1",
+      "to": "iti58:5.1",
+      "en": "This too was said by the Buddha. That is what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti58:5.2",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti58:3.1",
+        "problem": "The yoke of craving in the first line was lost, the new subject \"beings\" (sattā) was dropped, and \"never get safely free\" says more than the Pāli, which only says they have no safety from the yoke.",
+        "pali": "Taṇhāyogena saṁyuttā … ayogakkhemino janā; Sattā gacchanti saṁsāraṁ",
+        "before": "> \"Tied down by craving,  \n> their minds in love with one life after another,  \n> people wear Māra's yoke  \n> and never get safely free of it.  \n> On they go, from life to life,  \n> heading for birth and death.\n\n*(Māra is the tempter in these talks, the one who tries to keep people from waking up. A yoke is the wooden bar that harnesses an ox to its load.)*"
+      }
+    ],
+    "open_questions": [
+      "bhavābhave (3.2, 4.2): read as 'this or that state of existence', that is, one life after another. It can also be read as 'existence and non-existence', which would echo bhavataṇhā and vibhavataṇhā in the prose. The first reading is the more common one and matches Sujato.",
+      "vibhavataṇhā (2.3): rendered 'craving to stop existing', to match the wording in The Buddha's First Talk. The commentary ties it to the view that a person is completely annihilated at death.",
+      "āsavakkhaya (4.4): there is no house word for āsava. 'Everything that clouds the mind' is a plain stand-in; literally it is the ending of the 'inflows' or 'outflows'. Please confirm or choose a standard wording.",
+      "loke (4.3): taken with 'crossed over' as 'in this world', as Sujato does. It could also go with the people: 'those in the world who have crossed over'.",
+      "bhavābhave (3.2 and 4.2): the draft takes it as \"one life after another\" / \"any kind of life\", the usual reading. It could also be read as \"existence and non-existence\", which would echo bhavataṇhā and vibhavataṇhā in the prose. Is the usual reading right here?",
+      "āsavakkhayaṁ (4.4): is \"the end of everything that clouds the mind\" a good enough plain rendering of āsava, and does it match the wording used in other talks?"
+    ]
+  }
+}

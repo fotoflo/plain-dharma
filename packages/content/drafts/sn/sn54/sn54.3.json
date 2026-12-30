@@ -1,0 +1,84 @@
+{
+  "uid": "sn54.3",
+  "status": "AI draft, not reviewed",
+  "title": "Mindfulness of Breathing, Step by Step",
+  "subtitle": "The Buddha explains how to practice mindfulness of breathing so that it does the most good. Told in plain modern English.",
+  "pali_name": "Suddhikasutta",
+  "category": "Meditation",
+  "tags": [
+    "breath",
+    "mindfulness",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:17:19.177Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1191,
+    "output_tokens": 3659
+  },
+  "passages": [
+    {
+      "from": "sn54.3:1.1",
+      "to": "sn54.3:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Monks, when you develop mindfulness of breathing and practice it often, it bears great fruit and does great good. How do you develop it and practice it so that it does?",
+      "pali": "“Ānāpānassati, bhikkhave, bhāvitā bahulīkatā mahapphalā hoti mahānisaṁsā. Kathaṁ bhāvitā ca, bhikkhave, ānāpānassati kathaṁ bahulīkatā mahapphalā hoti mahānisaṁsā?",
+      "sujato": "“Mendicants, when mindfulness of breathing is developed and cultivated it’s very fruitful and beneficial. And how is mindfulness of breathing developed and cultivated to be very fruitful and beneficial?"
+    },
+    {
+      "from": "sn54.3:1.3",
+      "to": "sn54.3:1.3",
+      "en": "\"A monk goes to the forest, or to the foot of a tree, or to an empty hut. He sits down, crosses his legs, holds his body straight, and sets up mindfulness in front of him.",
+      "pali": "Idha, bhikkhave, bhikkhu araññagato vā rukkhamūlagato vā suññāgāragato vā nisīdati pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya parimukhaṁ satiṁ upaṭṭhapetvā.",
+      "sujato": "It’s when a mendicant—gone to a wilderness, or to the root of a tree, or to an empty hut—sits down cross-legged, sets their body straight, and brings mindfulness to the present."
+    },
+    {
+      "from": "sn54.3:1.4",
+      "to": "sn54.3:1.5",
+      "en": "\"Mindful, he breathes in. Mindful, he breathes out.\n\n1. When he breathes in a long breath, or breathes out a long breath, he knows it's long.\n2. When he breathes in a short breath, or breathes out a short breath, he knows it's short.\n\n\"Then he trains himself, with each in-breath and each out-breath:\n\n3. 'I'll breathe in, I'll breathe out, feeling the whole body.'\n4. 'I'll breathe in, I'll breathe out, calming the activity of the body.'\n5. 'I'll breathe in, I'll breathe out, feeling joy.'\n6. 'I'll breathe in, I'll breathe out, feeling happiness.'\n7. 'I'll breathe in, I'll breathe out, feeling the activity of the mind.'\n8. 'I'll breathe in, I'll breathe out, calming the activity of the mind.'\n9. 'I'll breathe in, I'll breathe out, aware of the mind.'\n10. 'I'll breathe in, I'll breathe out, gladdening the mind.'\n11. 'I'll breathe in, I'll breathe out, focusing the mind deeply.'\n12. 'I'll breathe in, I'll breathe out, freeing the mind.'\n13. 'I'll breathe in, I'll breathe out, watching how things don't last.'\n14. 'I'll breathe in, I'll breathe out, watching them fade away.'\n15. 'I'll breathe in, I'll breathe out, watching them end.'\n16. 'I'll breathe in, I'll breathe out, watching letting go.'",
+      "pali": "So satova assasati, satova passasati …pe… ‘paṭinissaggānupassī assasissāmī’ti sikkhati, ‘paṭinissaggānupassī passasissāmī’ti sikkhati.",
+      "sujato": "Just mindful, they breathe in. Mindful, they breathe out. … They practice like this: ‘I’ll breathe in observing letting go.’ They practice like this: ‘I’ll breathe out observing letting go.’"
+    },
+    {
+      "from": "sn54.3:1.6",
+      "to": "sn54.3:1.6",
+      "en": "\"When you develop mindfulness of breathing like this, and practice it often like this, it bears great fruit and does great good.\"",
+      "pali": "Evaṁ bhāvitā kho, bhikkhave, ānāpānassati evaṁ bahulīkatā mahapphalā hoti mahānisaṁsā”ti.",
+      "sujato": "Mindfulness of breathing, when developed and cultivated in this way, is very fruitful and beneficial.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn54.3:1.7",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn54.3:1.4",
+        "problem": "A closing double quote after item 16 ends the Buddha's speech too early, though he is still talking in 1.6; items 1 and 2 were also stiff (\"Breathing in or out a long breath\").",
+        "pali": "The speech closes only at 1.6: evaṁ bahulīkatā mahapphalā hoti mahānisaṁsā”ti; 1.5 ends just the inner quotation: ‘paṭinissaggānupassī passasissāmī’ti sikkhati.",
+        "before": "\"Mindful, he breathes in. Mindful, he breathes out.\n\n1. Breathing in or out a long breath, he knows it's long.\n2. Breathing in or out a short breath, he knows it's short.\n\n\"Then he trains himself, with each in-breath and each out-breath:\n\n3. 'I'll breathe in, I'll breathe out, feeling the whole body.'\n4. 'I'll breathe in, I'll breathe out, calming the activity of the body.'\n5. 'I'll breathe in, I'll breathe out, feeling joy.'\n6. 'I'll breathe in, I'll breathe out, feeling happiness.'\n7. 'I'll breathe in, I'll breathe out, feeling the activity of the mind.'\n8. 'I'll breathe in, I'll breathe out, calming the activity of the mind.'\n9. 'I'll breathe in, I'll breathe out, aware of the mind.'\n10. 'I'll breathe in, I'll breathe out, gladdening the mind.'\n11. 'I'll breathe in, I'll breathe out, focusing the mind deeply.'\n12. 'I'll breathe in, I'll breathe out, freeing the mind.'\n13. 'I'll breathe in, I'll breathe out, watching how things don't last.'\n14. 'I'll breathe in, I'll breathe out, watching them fade away.'\n15. 'I'll breathe in, I'll breathe out, watching them end.'\n16. 'I'll breathe in, I'll breathe out, watching letting go.'"
+      }
+    ],
+    "open_questions": [
+      "The Pāli in 1.4 abbreviates with …pe… between the opening line and the last step. I filled in the standard sixteen steps, as given in full in SN 54.1, from memory. That text was not supplied here, so please check the list against it.",
+      "The source names no speaker. 'The Buddha said to the monks' is added to match the published talks, based on the address 'bhikkhave' and the setting of the collection.",
+      "parimukhaṁ (1.3) is disputed: literally 'around the mouth' or 'in front', and Sujato has 'to the present'. I kept the literal 'in front of him'.",
+      "sabbakāya (step 3, supplied) may mean the whole physical body or the whole 'body' of the breath. I used 'the whole body', which leaves this open.",
+      "paṭinissagga (1.5) can mean 'letting go' or 'giving back'. I chose 'letting go'. The Pāli names no object for steps 13 to 16; 'things' and 'them' in steps 13 to 15 are there only for readable English.",
+      "The Pāli here abbreviates the middle steps (…pe…). The draft fills them in from the standard sixteen-step formula, as in SN 54.1 and MN 118. Is the full list wanted here?",
+      "Step 3, sabbakāyapaṭisaṁvedī (in the abbreviated part): \"the whole body\" can mean the physical body or, as the commentary takes it, the whole length of the breath. The draft's literal wording leaves this unexplained.",
+      "Step 14, virāgānupassī (in the abbreviated part): virāga can mean things fading away or the fading of desire for them. The draft chooses the first."
+    ]
+  }
+}

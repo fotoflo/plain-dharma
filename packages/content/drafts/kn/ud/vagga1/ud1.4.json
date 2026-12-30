@@ -1,0 +1,78 @@
+{
+  "uid": "ud1.4",
+  "status": "AI draft, not reviewed",
+  "title": "What Makes a Brahmin",
+  "subtitle": "A brahmin with a habit of saying \"huṁ\" asks the Buddha what makes someone a real brahmin. Told in plain modern English.",
+  "pali_name": "Huṁhuṅkasutta",
+  "category": "Questions and debates",
+  "tags": [
+    "pride",
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:06:16.966Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1159,
+    "output_tokens": 3216
+  },
+  "passages": [
+    {
+      "from": "ud1.4:1.1",
+      "to": "ud1.4:1.4",
+      "en": "The Buddha had only just woken up. He was staying at Uruvelā, on the bank of the Nerañjarā River, under a banyan tree called the Goatherd's Banyan. He sat there cross-legged for seven days without getting up, feeling the happiness of being free.\n\nWhen the seven days were over, he came out of that deep stillness.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā uruvelāyaṁ viharati najjā nerañjarāya tīre ajapālanigrodhe paṭhamābhisambuddho. Tena kho pana samayena bhagavā sattāhaṁ ekapallaṅkena nisinno hoti vimuttisukhapaṭisaṁvedī. Atha kho bhagavā tassa sattāhassa accayena tamhā samādhimhā vuṭṭhāsi.",
+      "sujato": "So I have heard. At one time, when he was first awakened, the Buddha was staying in Uruvelā at the goatherd’s banyan tree on the bank of the Nerañjarā River. There the Buddha sat cross-legged for seven days without moving, experiencing the bliss of freedom. When seven days had passed, the Buddha emerged from that state of immersion."
+    },
+    {
+      "from": "ud1.4:2.1",
+      "to": "ud1.4:2.3",
+      "en": "Then a brahmin came up to him, one of those who were always saying \"huṁ, huṁ.\" They exchanged friendly greetings. Then, standing respectfully to one side, the brahmin asked:\n\n\"Master Gotama, what makes someone a brahmin? And what qualities does it take to be one?\"\n\n*(Brahmins were the priests of the time, and were born into that class.)*",
+      "pali": "Atha kho aññataro huṁhuṅkajātiko brāhmaṇo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavatā saddhiṁ sammodi. Sammodanīyaṁ kathaṁ sāraṇīyaṁ vītisāretvā ekamantaṁ aṭṭhāsi. Ekamantaṁ ṭhito kho so brāhmaṇo bhagavantaṁ etadavoca: “kittāvatā nu kho, bho gotama, brāhmaṇo hoti, katame ca pana brāhmaṇakaraṇā dhammā”ti?",
+      "sujato": "Then a certain brahmin, one of those who murmured the mystic syllable <i lang='pi' translate='no'>huṁ</i>, <i lang='pi' translate='no'>huṁ</i>, went up to the Buddha and exchanged greetings with him. When the greetings and polite conversation were over, he stood to one side and said, “Worthy Gotama, how do you define a brahmin? And what are the things that make one a brahmin?”"
+    },
+    {
+      "from": "ud1.4:3.1",
+      "to": "ud1.4:4.5",
+      "en": "The Buddha understood what this meant, and he spoke this verse:\n\n> \"A brahmin who has shut out his bad qualities,  \n> who has no 'huṁ, huṁ' and no stains, who has mastered himself,  \n> who has reached the end of knowledge and lived the holy life to the full:  \n> he can rightly speak of what is holy,  \n> the one who isn't puffed up about anything, anywhere in the world.\"",
+      "pali": "Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Yo brāhmaṇo bāhitapāpadhammo, Nihuṁhuṅko nikkasāvo yatatto; Vedantagū vūsitabrahmacariyo, Dhammena so brahmavādaṁ vadeyya; Yassussadā natthi kuhiñci loke”ti.",
+      "sujato": "Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment: “Any brahmin who has banished bad qualities— not murmuring the mystic syllable <i lang='pi' translate='no'>huṁ</i>, <j>unstained, self-controlled, a complete knowledge master <j>who has completed the spiritual journey— they may legitimately proclaim the divine doctrine; who have no pretensions about anything in the world.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud1.4:4.6",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ud1.4:3.1",
+        "problem": "The last line turned a plain description of the brahmin into an \"if\" condition and named pride outright where the Pāli only has the image of swellings; \"everything bad\" also blurred \"bad qualities\", and the quote marks around \"huṁ, huṁ\" clashed with the outer ones.",
+        "pali": "bāhitapāpadhammo; Yassussadā natthi kuhiñci loke",
+        "before": "The Buddha understood what this meant, and he spoke this verse:\n\n> \"A brahmin who has shut out everything bad,  \n> who has no \"huṁ, huṁ\" and no stains, and has mastered himself,  \n> who has reached the end of knowledge and lived the holy life to the full:  \n> he can rightly speak of what is holy,  \n> if nothing anywhere in the world makes him swell with pride.\""
+      }
+    ],
+    "open_questions": [
+      "huṁhuṅkajātiko (2.1) and nihuṁhuṅko (4.2): the commentary explains this as a haughty, irritable man who went about grunting \"huṁ\" out of pride and anger. Sujato takes it as murmuring a mystic ritual syllable. The draft keeps the sound itself and does not decide between them.",
+      "ussadā (4.5): literally \"swellings\" or \"prominences\". The commentary lists greed, hatred, confusion, pride and wrong views. The draft follows the sense of being puffed up, close to Sujato's \"pretensions\"; a wider reading would be \"nothing in the world swells up in him\".",
+      "vedantagū (4.3): literally \"one who has gone to the end of the Vedas\" or \"to the end of knowledge\". It plays on the brahmins' scriptures, the Vedas, and the draft gives only the second sense.",
+      "brahmavādaṁ vadeyya (4.4): could mean \"speak the holy teaching\" or \"claim to be a brahmin\" (the commentary's sense is saying 'I am a brahmin'). The draft follows the first.",
+      "bāhitapāpadhammo (4.1): the Pāli puns on brāhmaṇa and bāhita (\"shut out, kept outside\"). The pun is lost in English.",
+      "ud1.4:4.4 brahmavādaṁ vadeyya: does this mean speaking about what is holy (the draft's reading), or rightly claiming \"I am a brahmin\", as the commentary takes it? The second would answer the brahmin's question more directly.",
+      "ud1.4:4.5 ussadā (\"swellings\"): the commentary takes these as greed, hatred, confusion, pride and views, not pride alone. Is \"puffed up\" close enough, or is a broader wording needed?",
+      "ud1.4:2.1 huṁhuṅkajātiko: is this a ritual syllable, as Sujato takes it, or a haughty, grumbling \"hmph\", as the commentary suggests? The draft leaves it open with \"always saying 'huṁ, huṁ.'\"",
+      "ud1.4:4.1 and 4.3 seem to play on words (bāhita with brāhmaṇa, and vedanta as both the end of knowledge and the end of the Vedas). Should a short italic note mention this?"
+    ]
+  }
+}

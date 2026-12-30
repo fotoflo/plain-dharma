@@ -1,0 +1,91 @@
+{
+  "uid": "thag5.6",
+  "status": "AI draft, not reviewed",
+  "title": "The Fire Worshipper",
+  "subtitle": "A monk named Nadīkassapa, who used to make offerings to fire, looks back on how the Buddha changed his mind. Told in plain modern English.",
+  "pali_name": "Nadīkassapattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "belief",
+    "freedom",
+    "rebirth",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:17:45.807Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1148,
+    "output_tokens": 3292
+  },
+  "passages": [
+    {
+      "from": "thag5.6:1.1",
+      "to": "thag5.6:1.4",
+      "en": "> It really was for my good that the Buddha  \n> came to the Nerañjarā River.  \n> I heard his teaching,  \n> and I turned away from my wrong view.",
+      "pali": "“Atthāya vata me buddho, nadiṁ nerañjaraṁ agā; Yassāhaṁ dhammaṁ sutvāna, micchādiṭṭhiṁ vivajjayiṁ.",
+      "sujato": "It was truly for my benefit that the Buddha went to the Nerañjara River. When I heard his teaching, I shunned wrong view."
+    },
+    {
+      "from": "thag5.6:2.1",
+      "to": "thag5.6:2.4",
+      "en": "> I used to make sacrifices of every kind,  \n> and I poured offerings into the sacred fire.  \n> \"This is what makes you pure,\" I thought.  \n> I was an ordinary person, and blind.",
+      "pali": "Yajiṁ uccāvace yaññe, aggihuttaṁ juhiṁ ahaṁ; ‘Esā suddhī’ti maññanto, andhabhūto puthujjano.",
+      "sujato": "I used to perform a diverse spectrum of sacrifices; I served the sacred flame, imagining, “This is purity.” I was a blind, ordinary person."
+    },
+    {
+      "from": "thag5.6:3.1",
+      "to": "thag5.6:3.4",
+      "en": "> I had plunged into a thicket of views,  \n> confused by what I was holding on to.  \n> I took what was impure to be pure.  \n> I was blind, and I didn't understand.",
+      "pali": "Diṭṭhigahanapakkhando, parāmāsena mohito; Asuddhiṁ maññisaṁ suddhiṁ, andhabhūto aviddasu.",
+      "sujato": "Caught in the thicket of wrong view, deluded by misapprehension. Thinking impurity was purity, I was blind and ignorant."
+    },
+    {
+      "from": "thag5.6:4.1",
+      "to": "thag5.6:4.4",
+      "en": "> My wrong view is gone.  \n> Every life still to come has been shattered.  \n> I pour my offerings into the fire that deserves them:  \n> I bow to the Buddha.\n\n*(The original says \"the Tathāgata,\" the Buddha's name for himself and for every Buddha: someone who finds the way when no one else knows it, and teaches it.)*",
+      "pali": "Micchādiṭṭhi pahīnā me, bhavā sabbe padālitā; Juhāmi dakkhiṇeyyaggiṁ, namassāmi tathāgataṁ.",
+      "sujato": "I’ve abandoned wrong view; all rebirths are shattered. I serve the fire for those <j>worthy of a religious donation: I bow to the Realized One."
+    },
+    {
+      "from": "thag5.6:5.1",
+      "to": "thag5.6:5.4",
+      "en": "> All my confusion is gone.  \n> The craving for more life has been shattered.  \n> The round of birth after birth is finished.  \n> Now there is no more becoming.",
+      "pali": "Mohā sabbe pahīnā me, bhavataṇhā padālitā; Vikkhīṇo jātisaṁsāro, natthi dāni punabbhavo”ti.",
+      "sujato": "I’ve given up all delusion; craving for continued existence is shattered; transmigration through births is finished; now there’ll be no more future lives."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag5.6:5.5",
+      "pali": "… Nadīkassapo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag5.6:4.1",
+        "problem": "\"The fire I serve now\" echoes Sujato's \"I serve the fire\" and loses the deliberate link with verse 2, where the same verb (juhati, to pour an offering) was translated as \"poured offerings\".",
+        "pali": "Juhāmi dakkhiṇeyyaggiṁ (compare aggihuttaṁ juhiṁ ahaṁ in 2.2)",
+        "before": "> My wrong view is gone.  \n> Every life still to come has been shattered.  \n> The fire I serve now is one that deserves my gifts:  \n> I bow to the Buddha.\n\n*(The original says \"the Tathāgata,\" the Buddha's name for himself and for every Buddha: someone who finds the way when no one else knows it, and teaches it.)*"
+      }
+    ],
+    "open_questions": [
+      "3.2 parāmāsena: 'misapprehension' (Sujato) or 'grasping, holding on to' (as in sīlabbataparāmāsa, holding on to rules and rituals). I chose 'what I was holding on to', which keeps the sense of grasping at views and rituals.",
+      "4.2 bhavā sabbe padālitā: literally 'all existences are shattered'. I read bhavā as future lives, in line with 5.4, and said 'every life still to come'. It could also mean all states of existence more broadly.",
+      "4.3 dakkhiṇeyyaggi: either 'the fire that is worthy of gifts' or 'the fire of those worthy of gifts' (Sujato). I took the first, with the Buddha himself as the fire now served, since the next line bows to him. The verb juhāmi literally means 'I pour offerings', the same verb used of the old fire ritual in 2.2.",
+      "5.4 punabbhavo: literally 'again-becoming', meaning rebirth. I used 'no more becoming' to match the site's published wording; 'no more future lives' would be plainer.",
+      "3.2 parāmāsena mohito: parāmāsa is the act of grasping or wrongly taking hold of something, while the draft's \"confused by what I was holding on to\" points to the thing grasped. Is that close enough, or would \"confused by the way I held on\" be better?",
+      "4.2 bhavā sabbe padālitā: the Pāli says only \"all existences are shattered\", which can mean every form of existence. The draft's \"still to come\" takes it as future lives. Should that reading stay?",
+      "5.4 natthi dāni punabbhavo: the draft uses the house phrase \"no more becoming\", but punabbhava is literally \"existence again\", that is, rebirth. Would \"Now I won't be born again\" be clearer to a new reader?"
+    ]
+  }
+}

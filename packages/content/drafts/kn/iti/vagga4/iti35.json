@@ -1,0 +1,97 @@
+{
+  "uid": "iti35",
+  "status": "AI draft, not reviewed",
+  "title": "Why Live the Holy Life",
+  "subtitle": "A short talk on the wrong reasons and the right reasons to live as a monk. Told in plain modern English.",
+  "pali_name": "Paṭhamajananakuhanasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "freedom",
+    "honesty",
+    "pride"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:25:01.820Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1041,
+    "output_tokens": 2830
+  },
+  "passages": [
+    {
+      "from": "iti35:1.1",
+      "to": "iti35:1.1",
+      "en": "This was said by the Buddha, the perfected one. This is what I heard:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti35:2.1",
+      "to": "iti35:2.2",
+      "en": "\"Monks, this holy life isn't lived to fool people or to flatter them. It isn't lived to get things, honor, or fame. And it isn't lived with the thought, 'Let people know about me!'\n\n\"This holy life is lived for restraint and for letting go.\"",
+      "pali": "“Nayidaṁ, bhikkhave, brahmacariyaṁ vussati janakuhanatthaṁ, na janalapanatthaṁ, na lābhasakkārasilokānisaṁsatthaṁ, na ‘iti maṁ jano jānātū’ti. Atha kho idaṁ, bhikkhave, brahmacariyaṁ vussati saṁvaratthañceva pahānatthañcā”ti.",
+      "sujato": "“Mendicants, this spiritual life is not lived for the sake of fawning or flattering people, nor for the benefit of possessions, honor, or popularity, nor thinking, ‘So let people know about me!’ This spiritual life is lived for the sake of restraint and giving up.”"
+    },
+    {
+      "from": "iti35:2.3",
+      "to": "iti35:2.4",
+      "en": "That's what the Buddha said. And about this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti35:3.1",
+      "to": "iti35:3.4",
+      "en": "> \"For restraint and for letting go,  \n> the Buddha taught the holy life.  \n> It doesn't rest on hearsay,  \n> and it leads right into nirvana.",
+      "pali": "“Saṁvaratthaṁ pahānatthaṁ, brahmacariyaṁ anītihaṁ; Adesayi so bhagavā, nibbānogadhagāminaṁ.",
+      "sujato": "“The Buddha taught the spiritual life not because of legends, but for the sake of restraint and giving up, and because its objective is extinguishment."
+    },
+    {
+      "from": "iti35:4.1",
+      "to": "iti35:4.6",
+      "en": "> \"Great people, great sages,  \n> have followed this path.  \n> All those who take it up  \n> just as the Buddha taught it,  \n> doing what the Teacher asks,  \n> will put an end to suffering.\"",
+      "pali": "Esa maggo mahattehi, anuyāto mahesibhi; Ye ye taṁ paṭipajjanti, yathā buddhena desitaṁ; Dukkhassantaṁ karissanti, satthusāsanakārino”ti.",
+      "sujato": "This is the path followed by the great souls, the great seers. Those who practice it as it was taught by the Buddha doing the Teacher’s bidding, make an end of suffering.”"
+    },
+    {
+      "from": "iti35:5.1",
+      "to": "iti35:5.1",
+      "en": "This too was said by the Buddha. That is what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti35:5.2",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti35:4.1",
+        "problem": "\"Great souls, the great sages\" follows Sujato's \"the great souls, the great seers\" almost word for word, and \"souls\" could wrongly suggest that the Buddha taught a soul.",
+        "pali": "Esa maggo mahattehi, anuyāto mahesibhi",
+        "before": "> \"This is the path that great souls,  \n> the great sages, have followed.  \n> All those who practice it  \n> just as the Buddha taught it,  \n> doing what the Teacher asks,  \n> will put an end to suffering.\""
+      }
+    ],
+    "open_questions": [
+      "3.2 anītihaṁ: read as 'not based on hearsay' (an + ītiha), describing the holy life as something known directly. Sujato has 'not because of legends'. The commentary also offers a different explanation, from īti, 'free of calamity'.",
+      "3.4 nibbānogadhagāminaṁ: ogadha can mean 'plunging into' or 'having its footing in'. I chose 'leads right into nirvana'; Sujato takes it as the objective.",
+      "2.1 janakuhanatthaṁ: kuhana is deceiving people, especially by putting on a show of holiness, so I used 'fool people' where Sujato has 'fawning'. Lapana is smooth talk to win favor, given here as 'flatter'.",
+      "4.1 mahattehi: read as 'great souls' (mahā + atta), with Sujato. Some editions have a variant reading, mahantehi, 'the great ones'.",
+      "iti35:3.2 anītihaṁ: the draft takes it as \"not resting on hearsay\", describing the holy life as something known directly. Sujato has \"not because of legends\". Some older explanations take it as \"free of harm or trouble\" (from īti). Is \"hearsay\" the reading to keep?",
+      "iti35:3.4 nibbānogadhagāminaṁ: ogadha can mean \"plunging into\" or \"having its footing in\" nirvana. The draft's \"leads right into nirvana\" follows the first sense. Is that preferred?",
+      "iti35:4.1 mahattehi: this can be read as \"those of great self\" (mahā + atta) or simply as \"the great ones\", and some editions read mahantehi. The correction uses \"great people\", which fits either reading. Is that acceptable?"
+    ]
+  }
+}

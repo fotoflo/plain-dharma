@@ -1,0 +1,82 @@
+{
+  "uid": "cp27",
+  "status": "AI draft, not reviewed",
+  "title": "The Monkey King and the Crocodile",
+  "subtitle": "The Buddha remembers a past life as a monkey who kept his word to an enemy. Told in plain modern English.",
+  "pali_name": "Kapirājacariya",
+  "category": "The Buddha and his students",
+  "tags": [
+    "honesty",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:27:44.564Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0998,
+    "output_tokens": 2827
+  },
+  "passages": [
+    {
+      "from": "cp27:1.1",
+      "to": "cp27:1.4",
+      "en": "> \"When I was a monkey,  \n> living in a hollow in the riverbank,  \n> a crocodile kept tormenting me,  \n> and I had no way to go.",
+      "pali": "“Yadā ahaṁ kapi āsiṁ, nadīkūle darīsaye; Pīḷito susumārena, gamanaṁ na labhāmahaṁ.",
+      "sujato": "“When I was a monkey in a cleft on the riverbank, harassed by a crocodile I could not get across."
+    },
+    {
+      "from": "cp27:2.1",
+      "to": "cp27:2.4",
+      "en": "> \"There was a spot where I used to stand  \n> to jump from the near bank to the far one.  \n> That's where he lay, my enemy, a killer,  \n> a crocodile, fierce to look at.",
+      "pali": "Yamhokāse ahaṁ ṭhatvā, orā pāraṁ patāmahaṁ; Tatthacchi sattu vadhako, kumbhīlo luddadassano.",
+      "sujato": "Where I used to land when jumping from the near shore to the far, there crouched my deadly foe, the baleful gharial."
+    },
+    {
+      "from": "cp27:3.1",
+      "to": "cp27:3.4",
+      "en": "> \"He said to me, 'Come!'  \n> 'I'm coming,' I told him.  \n> I stepped on his head  \n> and landed on the far bank.",
+      "pali": "So maṁ asaṁsi ‘ehī’ti, ‘ahampemī’ti taṁ vatiṁ; Tassa matthakamakkamma, parakūle patiṭṭhahiṁ.",
+      "sujato": "Reassuring me, he said ‘Come!’ ‘I am coming,’ I said to him. Stepping on his head I made it to the far bank."
+    },
+    {
+      "from": "cp27:4.1",
+      "to": "cp27:4.4",
+      "en": "> \"I didn't tell him a lie.  \n> I did just what I'd said.  \n> No one is my equal in truth.  \n> This is my perfection of truth.\"\n\n*(The \"perfections\" are the good qualities the Buddha built up over many lives before he woke up. Truth is one of them.)*",
+      "pali": "Na tassa alikaṁ bhaṇitaṁ, yathā vācaṁ akāsahaṁ; Saccena me samo natthi, esā me saccapāramī”ti.",
+      "sujato": "I spoke no lie to him, but acted according to my word. There is no one to equal my truthfulness: this is my perfection of truth.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "cp27:4.5",
+      "pali": "Kapirājacariyaṁ sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "cp27:1.1",
+        "problem": "\"I couldn't get across\" repeats Sujato's wording and adds \"across\", where the Pāli only says he could not go; \"was after me\" is also weaker than the Pāli, which says he was harassed.",
+        "pali": "Pīḷito susumārena, gamanaṁ na labhāmahaṁ",
+        "before": "> \"When I was a monkey,  \n> living in a hollow in the riverbank,  \n> a crocodile was after me,  \n> and I couldn't get across."
+      }
+    ],
+    "open_questions": [
+      "2.1-2.2: The Pāli says \"standing in which place, I jump from the near bank to the far one.\" I kept that literally, as the spot he stood on to jump. Sujato takes it as the place where he used to land. The Jātaka story behind the verse has a rock in the middle of the river, which would fit both, but the verse doesn't mention it.",
+      "1.3 and 2.4: The Pāli uses two words for the animal, susumāra and kumbhīla. Sujato has \"crocodile\" and then \"gharial.\" I used \"crocodile\" for both, since the verses describe one animal.",
+      "3.1: I read asaṁsi simply as \"said to me.\" Sujato has \"Reassuring me, he said,\" which adds a tone the verb may or may not carry.",
+      "3.2: The text reads vatiṁ, which I took as \"I said\" (equivalent to vadiṁ), as Sujato does.",
+      "Title and subtitle: \"King\" comes from the Pāli title (Kapirājacariya); the verses only say \"monkey.\" The verses also don't name the speaker. That it is the Buddha recalling a past life comes from the collection as a whole.",
+      "cp27:2.1-2.2: \"yamhokāse ahaṁ ṭhatvā\" literally means \"standing at which spot\", and the draft follows this. Sujato has the place where he used to land. In the Jātaka story the crocodile lies on a rock in the middle of the river, which the monkey uses as a stepping stone. Should the wording leave room for that, or stay with the literal \"stand\"?",
+      "cp27:3.1: \"asaṁsi\" is taken here as plain \"said\", while Sujato reads it as \"reassuring me\". Is the plain sense right?"
+    ]
+  }
+}

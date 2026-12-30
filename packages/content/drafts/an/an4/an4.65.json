@@ -1,0 +1,107 @@
+{
+  "uid": "an4.65",
+  "status": "AI draft, not reviewed",
+  "title": "Four Ways People Judge Others",
+  "subtitle": "What people go by when they decide who to trust, and who gets carried away by what they hear. Told in plain modern English.",
+  "pali_name": "Rūpasutta",
+  "category": "Questions and debates",
+  "tags": [
+    "belief",
+    "teachers",
+    "wisdom",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:05:11.663Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1296,
+    "output_tokens": 4038
+  },
+  "passages": [
+    {
+      "from": "an4.65:1.1",
+      "to": "an4.65:1.4",
+      "en": "The Buddha said to the monks:\n\n\"There are four kinds of people in the world. Which four?\n\n1. Some judge by **looks**, and looks win their trust.\n2. Some judge by **what they hear**, and what they hear wins their trust.\n3. Some judge by **rough living**, and rough living wins their trust.\n4. Some judge by **the teaching**, and the teaching wins their trust.\n\n\"These are the four kinds of people in the world.",
+      "pali": "“Cattārome, bhikkhave, puggalā santo saṁvijjamānā lokasmiṁ. Katame cattāro? Rūpappamāṇo rūpappasanno, ghosappamāṇo ghosappasanno, lūkhappamāṇo lūkhappasanno, dhammappamāṇo dhammappasanno— Ime kho, bhikkhave, cattāro puggalā santo saṁvijjamānā lokasminti.",
+      "sujato": "“Mendicants, these four individuals are found in the world. What four? There are those whose estimation of and confidence in others is based on their appearance, on their voice, on their mortification, and on principle. These are the four individuals found in the world."
+    },
+    {
+      "from": "an4.65:2.1",
+      "to": "an4.65:2.4",
+      "en": "> \"People who judge by looks,  \n> and people who follow what they hear,  \n> are under the power of desire and greed.  \n> Those people don't understand.",
+      "pali": "Ye ca rūpe pamāṇiṁsu, ye ca ghosena anvagū; Chandarāgavasūpetā, nābhijānanti te janā.",
+      "sujato": "Those who judge on appearance, and those swayed by a voice, are full of desire and greed; those people just don’t understand."
+    },
+    {
+      "from": "an4.65:3.1",
+      "to": "an4.65:3.4",
+      "en": "> \"Someone who doesn't know what's inside,  \n> and doesn't see what's outside,  \n> is a fool, blocked in on every side,  \n> who gets carried away by what they hear.",
+      "pali": "Ajjhattañca na jānāti, bahiddhā ca na passati; Samantāvaraṇo bālo, sa ve ghosena vuyhati.",
+      "sujato": "Not knowing what’s inside, nor seeing what’s outside, the fool shut in on every side, gets carried away by a voice."
+    },
+    {
+      "from": "an4.65:4.1",
+      "to": "an4.65:4.4",
+      "en": "> \"Someone who doesn't know what's inside,  \n> but sees clearly what's outside,  \n> looking at the results outside,  \n> gets carried away by what they hear too.",
+      "pali": "Ajjhattañca na jānāti, bahiddhā ca vipassati; Bahiddhā phaladassāvī, sopi ghosena vuyhati.",
+      "sujato": "Not knowing what’s inside, but discerning what’s outside, seeing the fruit outside, they’re also carried away by a voice."
+    },
+    {
+      "from": "an4.65:5.1",
+      "to": "an4.65:5.4",
+      "en": "> \"Someone who understands what's inside,  \n> and sees clearly what's outside,  \n> with nothing blocking their sight,  \n> doesn't get carried away by what they hear.\"",
+      "pali": "Ajjhattañca pajānāti, bahiddhā ca vipassati; Vinīvaraṇadassāvī, na so ghosena vuyhatī”ti.",
+      "sujato": "Understanding what’s inside, and discerning what’s outside, seeing without hindrances, they don’t get carried away by a voice.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.65:5.5",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.65:3.1",
+        "problem": "The Pāli turns to a single person here, but the draft's \"They\" reads as the same \"those people\" of the verse before, so the three separate cases in the last three verses blur together.",
+        "pali": "Ajjhattañca na jānāti ... Samantāvaraṇo bālo, sa ve ghosena vuyhati",
+        "before": "> \"They don't know what's inside,  \n> and they don't see what's outside.  \n> Fools, blocked in on every side,  \n> they get carried away by what they hear."
+      },
+      {
+        "from": "an4.65:4.1",
+        "problem": "\"Only\" is not in the Pāli, and the repeated \"They\" makes this second, different person seem to be the one who just failed to see what's outside.",
+        "pali": "bahiddhā ca vipassati; Bahiddhā phaladassāvī, sopi ghosena vuyhati",
+        "before": "> \"They don't know what's inside,  \n> but they see clearly what's outside.  \n> Seeing only the results outside,  \n> they too get carried away by what they hear."
+      },
+      {
+        "from": "an4.65:5.1",
+        "problem": "The Pāli describes a third, different person, but \"They\" carries on from the verse before and seems to contradict it.",
+        "pali": "Ajjhattañca pajānāti ... na so ghosena vuyhati",
+        "before": "> \"They understand what's inside,  \n> and they see clearly what's outside.  \n> With nothing blocking their sight,  \n> they don't get carried away by what they hear.\""
+      }
+    ],
+    "open_questions": [
+      "Ghosa (1.3, 2.2, 3.4, 4.4, 5.4) literally means 'sound' or 'voice'. Sujato takes it as a person's voice. The Puggalapaññatti explains the 'ghosa' person as one won over by other people's praise, that is, by reputation. 'What they hear' is meant to leave room for both. Should it be narrowed to one?",
+      "Dhamma in dhammappamāṇo (1.3) could be 'the teaching', 'principle' (Sujato), or a person's good qualities. The Puggalapaññatti explains it as looking at someone's ethics, stillness and wisdom. 'The teaching' follows the house word, but the sense may be closer to how well someone lives it.",
+      "Lūkha (1.3) means 'rough' or 'coarse', as in poor robes, food and lodging. 'Rough living' is used for this; Sujato has 'mortification'.",
+      "'Only' in 'Seeing only the results outside' (4.3) is not a separate word in the Pāli (bahiddhā phaladassāvī). It is implied by the contrast with not knowing what's inside. Remove it if a stricter rendering is wanted.",
+      "Vinīvaraṇadassāvī (5.3) means 'seeing without hindrances'. It may allude to the five hindrances (nīvaraṇa), but it also answers 'blocked in on every side' (samantāvaraṇo) in 3.3, so the plain image of blocked and unblocked sight was kept.",
+      "The Pāli verses 3 to 5 are singular ('he'). They are given here with 'they', so the three different people described may be less distinct from one another.",
+      "The opening line 'The Buddha said to the monks' is not in the Pāli segments. It is supplied from the address 'bhikkhave', as in the published talks.",
+      "Ghosa (1.3, 2.2, 3.4, 4.4, 5.4) can mean a person's voice or their reputation, what others say about them. The draft's \"what they hear\" covers both; should it be narrowed?",
+      "Dhamma in dhammappamāṇo (1.3) could be the teaching, or a person's principles and good qualities. Is \"the teaching\" the best choice here?",
+      "Lūkha (1.3) means rough or coarse, and may point mainly to visible things such as poor robes and bowl. Is \"rough living\" the right scope?",
+      "Inside and outside (3.1 to 5.2) seem to mean the inner qualities of the person being judged and what shows on the surface, with \"fruit\" (4.3) as the visible results, such as gifts and honor. The verse doesn't say so; should a note explain it?"
+    ]
+  }
+}

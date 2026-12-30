@@ -1,0 +1,77 @@
+{
+  "uid": "an6.9",
+  "status": "AI draft, not reviewed",
+  "title": "Six Things to Keep in Mind",
+  "subtitle": "A short list of six things to call to mind, from the Buddha to the gods. Told in plain modern English.",
+  "pali_name": "Anussatiṭṭhānasutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "mindfulness",
+    "faith",
+    "generosity",
+    "gods"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:42:11.708Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0638,
+    "output_tokens": 1537
+  },
+  "passages": [
+    {
+      "from": "an6.9:1.1",
+      "to": "an6.9:1.2",
+      "en": "\"Monks, there are six things to call to mind. Which six?",
+      "pali": "“Chayimāni, bhikkhave, anussatiṭṭhānāni. Katamāni cha?",
+      "sujato": "“Mendicants, there are these six topics for recollection. What six?"
+    },
+    {
+      "from": "an6.9:1.3",
+      "to": "an6.9:1.3",
+      "en": "1. The Buddha\n2. The teaching\n3. The community\n4. Good conduct\n5. Generosity\n6. The gods",
+      "pali": "Buddhānussati, dhammānussati, saṅghānussati, sīlānussati, cāgānussati, devatānussati.",
+      "sujato": "The recollection of the Buddha, the teaching, the Saṅgha, ethics, generosity, and the deities."
+    },
+    {
+      "from": "an6.9:1.4",
+      "to": "an6.9:1.4",
+      "en": "\"Those are the six things to call to mind.\"",
+      "pali": "Imāni kho, bhikkhave, cha anussatiṭṭhānānī”ti.",
+      "sujato": "These are the six topics for recollection.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.9:1.5",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an6.9:1.3",
+        "problem": "\"Living ethically\" is stiff for a phone reader and echoes Sujato's \"ethics\"; sīla here is simply good conduct.",
+        "pali": "sīlānussati",
+        "before": "1. The Buddha\n2. The teaching\n3. The community\n4. Living ethically\n5. Generosity\n6. The gods"
+      }
+    ],
+    "open_questions": [
+      "Saṅgha is given as \"the community\". This text doesn't say which community is meant; the fuller passages on this practice (such as AN 6.10) describe the community of the Buddha's noble disciples, not simply all monks.",
+      "Cāga can mean both generosity and giving up. \"Generosity\" was chosen because the fuller passages on this practice describe open-handed giving.",
+      "Sīla is given as \"living ethically\". In the fuller passages it is one's own ethical conduct that is called to mind, and likewise one's own generosity, but this short text doesn't say so.",
+      "The source segments name no speaker or setting, so no \"The Buddha said to the monks\" line was added. Published talks such as \"Trades\" do open that way, so an editor may want to add it.",
+      "Saṅghānussati: this short text says only \"the community\". The fuller talk that follows (AN 6.10) describes the community of the Buddha's noble disciples. Should a short italic note say so, or should it stay bare as in the Pāli?",
+      "Sīlānussati and cāgānussati: AN 6.10 explains these as calling to mind your own good conduct and your own generosity. The Pāli here does not say \"your own\", so it is left out. Should a note make this clear?"
+    ]
+  }
+}

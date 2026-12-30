@@ -1,0 +1,82 @@
+{
+  "uid": "sn26.2",
+  "status": "AI draft, not reviewed",
+  "title": "When Sights and Sounds Arise",
+  "subtitle": "The Buddha says that when the things we sense arise, suffering arises, and when they end, it ends. Told in plain modern English.",
+  "pali_name": "Rūpasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "cause and effect",
+    "aging",
+    "death",
+    "sickness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:31:48.429Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0755,
+    "output_tokens": 1469
+  },
+  "passages": [
+    {
+      "from": "sn26.2:1.1",
+      "to": "sn26.2:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthinidānaṁ.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn26.2:1.2",
+      "to": "sn26.2:1.2",
+      "en": "\"Monks, when sights arise, last, are produced, and appear, that is suffering arising, diseases lasting, and old age and death appearing.",
+      "pali": "“Yo kho, bhikkhave, rūpānaṁ uppādo ṭhiti abhinibbatti pātubhāvo, dukkhasseso uppādo, rogānaṁ ṭhiti, jarāmaraṇassa pātubhāvo.",
+      "sujato": "“Mendicants, the arising, continuation, and manifestation and regeneration of sights is the arising of suffering, the continuation of diseases, and the manifestation of old age and death."
+    },
+    {
+      "from": "sn26.2:1.3",
+      "to": "sn26.2:1.7",
+      "en": "\"It's the same with sounds, smells, tastes, and things we touch. And it's the same with things in the mind: when they arise, last, are produced, and appear, that is suffering arising, diseases lasting, and old age and death appearing.",
+      "pali": "Yo saddānaṁ … yo gandhānaṁ … yo rasānaṁ … yo phoṭṭhabbānaṁ … yo dhammānaṁ uppādo ṭhiti abhinibbatti pātubhāvo, dukkhasseso uppādo, rogānaṁ ṭhiti, jarāmaraṇassa pātubhāvo.",
+      "sujato": "The arising, continuation, and manifestation and regeneration of sounds, smells, tastes, touches, and ideas is the arising of suffering, the continuation of diseases, and the manifestation of old age and death."
+    },
+    {
+      "from": "sn26.2:1.8",
+      "to": "sn26.2:1.8",
+      "en": "\"But when sights stop, settle down, and disappear, that is suffering stopping, diseases settling down, and old age and death disappearing.",
+      "pali": "Yo ca kho, bhikkhave, rūpānaṁ nirodho vūpasamo atthaṅgamo, dukkhasseso nirodho, rogānaṁ vūpasamo, jarāmaraṇassa atthaṅgamo.",
+      "sujato": "The cessation, settling, and disappearance of sights,"
+    },
+    {
+      "from": "sn26.2:1.9",
+      "to": "sn26.2:1.13",
+      "en": "\"It's the same with sounds, smells, tastes, and things we touch. And it's the same with things in the mind: when they stop, settle down, and disappear, that is suffering stopping, diseases settling down, and old age and death disappearing.\"",
+      "pali": "Yo saddānaṁ … yo gandhānaṁ … yo rasānaṁ … yo phoṭṭhabbānaṁ … yo dhammānaṁ nirodho vūpasamo atthaṅgamo, dukkhasseso nirodho, rogānaṁ vūpasamo, jarāmaraṇassa atthaṅgamo”ti.",
+      "sujato": "sounds, smells, tastes, touches, and ideas is the cessation of suffering, the settling of diseases, and the disappearance of old age and death.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn26.2:1.14",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Abhinibbatti (1.2, 1.7) can mean production in general or rebirth in particular; Sujato has 'regeneration'. I used the neutral 'are produced', since here it is said of sights, sounds and so on, not of a being.",
+      "Dhammā (1.7, 1.13), as the objects of the mind, is rendered 'things in the mind'. Sujato has 'ideas'; the Pāli term may be broader than either.",
+      "The Pāli of 1.1 only says 'Set at Sāvatthī'. I filled it out with the Buddha as speaker and the monks as listeners, the usual setting, supported by 'bhikkhave' in 1.2.",
+      "Abhinibbatti (1.2, 1.7) is translated \"are produced\". The word can also suggest being reborn or coming into a new existence (Sujato has \"regeneration\"). Is the neutral sense right here, where it is said of sights, sounds and the other sense objects?"
+    ]
+  }
+}

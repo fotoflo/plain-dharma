@@ -1,0 +1,75 @@
+{
+  "uid": "kp1",
+  "status": "AI draft, not reviewed",
+  "title": "Going to the Buddha for Refuge",
+  "subtitle": "A short chant, said three times, for placing your trust in the Buddha, his teaching, and his community. Told in plain modern English.",
+  "pali_name": "Saraṇattaya",
+  "category": "The heart of the teaching",
+  "tags": [
+    "faith",
+    "community"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:23:42.630Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0704,
+    "output_tokens": 1515
+  },
+  "passages": [
+    {
+      "from": "kp1:1.1",
+      "to": "kp1:1.1",
+      "en": "I honor the Buddha, the worthy one, who woke up fully and by himself.",
+      "pali": "Namo tassa Bhagavato Arahato Sammāsambuddhassa.",
+      "sujato": "Homage to him, the blessed one, the perfected one, the fully awakened Buddha!"
+    },
+    {
+      "from": "kp1:2.1",
+      "to": "kp1:2.3",
+      "en": "> I go to the Buddha for refuge.  \n> I go to the teaching for refuge.  \n> I go to the community for refuge.\n\n*(These are often called the Three Refuges. The word for \"community\" is Saṅgha.)*",
+      "pali": "Buddhaṁ saraṇaṁ gacchāmi, Dhammaṁ saraṇaṁ gacchāmi, Saṅghaṁ saraṇaṁ gacchāmi.",
+      "sujato": "I take refuge in the Buddha, I take refuge in the Teaching, I take refuge in the Saṅgha."
+    },
+    {
+      "from": "kp1:3.1",
+      "to": "kp1:3.3",
+      "en": "> A second time, I go to the Buddha for refuge.  \n> A second time, I go to the teaching for refuge.  \n> A second time, I go to the community for refuge.",
+      "pali": "Dutiyampi buddhaṁ saraṇaṁ gacchāmi, Dutiyampi dhammaṁ saraṇaṁ gacchāmi, Dutiyampi saṅghaṁ saraṇaṁ gacchāmi.",
+      "sujato": "For the second time I take refuge in the Buddha, for the second time I take refuge in the Teaching, for the second time I take refuge in the Saṅgha."
+    },
+    {
+      "from": "kp1:4.1",
+      "to": "kp1:4.3",
+      "en": "> A third time, I go to the Buddha for refuge.  \n> A third time, I go to the teaching for refuge.  \n> A third time, I go to the community for refuge.",
+      "pali": "Tatiyampi buddhaṁ saraṇaṁ gacchāmi, Tatiyampi dhammaṁ saraṇaṁ gacchāmi, Tatiyampi saṅghaṁ saraṇaṁ gacchāmi.",
+      "sujato": "For the third time I take refuge in the Buddha, for the third time I take refuge in the Teaching, for the third time I take refuge in the Saṅgha."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "kp1:5.1",
+      "pali": "Saraṇattayaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Saṅgha is given as \"community\" without saying whose. It can mean the community of monks and nuns, or everyone who has reached a stage of awakening. The Pāli here doesn't specify, so the translation leaves it open.",
+      "Sammāsambuddha: \"sam-\" is read here as \"by himself\", the traditional explanation. It can also be read as simply strengthening \"awakened\", as in Sujato's \"fully awakened\".",
+      "The opening line has no verb or speaker in the Pāli (literally \"homage to that Blessed One...\"). \"I honor\" supplies the \"I\" from the lines that follow.",
+      "Bhagavato and the Buddha's title are merged: the house style uses \"the Buddha\" for \"the Blessed One\", so \"Bhagavato\" is not translated as a separate title.",
+      "The three rounds are kept in full, since the repetition is the point of the chant.",
+      "kp1:1.1: \"by himself\" in \"woke up fully and by himself\" follows the traditional commentarial explanation of sammāsambuddha (sam- taken as sāmaṁ, \"by oneself\"). Sujato reads it only as \"fully awakened\". Should \"by himself\" stay?",
+      "kp1:2.3: The passage does not say whether saṅgha means the community of monks and nuns or the community of awakened disciples. The draft's plain \"community\" leaves this open. Is that enough, or should the note say more?"
+    ]
+  }
+}

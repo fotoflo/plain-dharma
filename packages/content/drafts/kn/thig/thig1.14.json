@@ -1,0 +1,55 @@
+{
+  "uid": "thig1.14",
+  "status": "AI draft, not reviewed",
+  "title": "Sumanā's Verse",
+  "subtitle": "A four-line poem from the verses of the first Buddhist nuns, about not being born again. Told in plain modern English.",
+  "pali_name": "Sumanātherīgāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "rebirth",
+    "craving",
+    "peace",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:03:29.014Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0574,
+    "output_tokens": 1325
+  },
+  "passages": [
+    {
+      "from": "thig1.14:1.1",
+      "to": "thig1.14:1.4",
+      "en": "> \"See that the elements are suffering,  \n> and don't come back to be born again.  \n> Let your desire for any more lives fade away,  \n> and you'll live at peace.\"",
+      "pali": "“Dhātuyo dukkhato disvā, mā jātiṁ punarāgami; Bhave chandaṁ virājetvā, upasantā carissasī”ti.",
+      "sujato": "Having seen the elements as suffering, don’t get reborn again. When you’ve discarded desire for rebirth, you will live at peace."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig1.14:2.1",
+      "pali": "… Sumanā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The verse does not say who is speaking. The commentary tradition takes it as the Buddha addressing Sumanā, but the Pāli given here names no speaker, so the translation adds none. An editor may want an italic note.",
+      "\"Dhātuyo\" (elements) is not explained in the verse. It could mean the physical elements (earth, water, fire, air) or the wider set of elements of experience (the senses, their objects and the awareness of them). I kept \"the elements\" and left it open.",
+      "\"Bhave chandaṁ\" is desire for \"bhava\", which can mean existence or being in general, or continued existence through rebirth. I chose \"desire for any more lives\" because the line before it is about being born again.",
+      "\"Disvā\" and \"virājetvā\" are literally \"having seen\" and \"having made fade away\". I turned them into direct instructions so the verse reads plainly. The order of the steps is unchanged.",
+      "\"Dhātuyo\" (1.1): the verse doesn't say which elements are meant. They could be the physical elements (earth, water, fire, air, with or without space and consciousness) or the eighteen elements of sense experience (senses, their objects, and the awareness of each). The draft keeps the bare word \"elements\", which is faithful but may puzzle a new reader. Should a short italic note be added, and if so, with which reading?",
+      "\"Bhave chandaṁ\" (1.3): \"bhava\" can mean existence or being in general, as well as future lives. The draft's \"desire for any more lives\" fits the line about not being born again, but is it too narrow compared with \"desire to exist\"?"
+    ]
+  }
+}

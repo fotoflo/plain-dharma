@@ -1,0 +1,60 @@
+{
+  "uid": "thag2.36",
+  "status": "AI draft, not reviewed",
+  "title": "A Mind Like Rock",
+  "subtitle": "A short poem by the monk Nitaka, who asks whose mind can't be shaken, and then answers. Told in plain modern English.",
+  "pali_name": "Nitakattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "peace",
+    "anger",
+    "desire",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:15:05.907Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0738,
+    "output_tokens": 1724
+  },
+  "passages": [
+    {
+      "from": "thag2.36:1.1",
+      "to": "thag2.36:1.6",
+      "en": "> \"Whose mind is like solid rock?  \n> It stands firm and doesn't shake.  \n> It doesn't want what tempts people,  \n> and it doesn't get angry at what makes people angry.  \n> When someone has trained their mind like this,  \n> where could suffering come to them from?",
+      "pali": "“Kassa selūpamaṁ cittaṁ, ṭhitaṁ nānupakampati; Virattaṁ rajanīyesu, kuppanīye na kuppati; Yassevaṁ bhāvitaṁ cittaṁ, kuto taṁ dukkhamessati.",
+      "sujato": "Whose mind is like a rock, steady, never trembling— free of desire for desirable things, not getting annoyed when things are annoying? From where will suffering strike one whose mind is developed like this?"
+    },
+    {
+      "from": "thag2.36:2.1",
+      "to": "thag2.36:2.6",
+      "en": "> \"My mind is like solid rock.  \n> It stands firm and doesn't shake.  \n> It doesn't want what tempts people,  \n> and it doesn't get angry at what makes people angry.  \n> I have trained my mind like this.  \n> Where could suffering come to me from?\"",
+      "pali": "Mama selūpamaṁ cittaṁ, ṭhitaṁ nānupakampati; Virattaṁ rajanīyesu, kuppanīye na kuppati; Mamevaṁ bhāvitaṁ cittaṁ, kuto maṁ dukkhamessatī”ti.",
+      "sujato": "My mind is like a rock, steady, never trembling— free of desire for desirable things, not getting annoyed when things are annoying. From where will suffering strike me whose mind is developed like this?"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.36:2.7",
+      "pali": "… Nitako thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli verses don't say who is speaking in each one. The first could be a question put to Nitaka and the second his reply, or he could be speaking both. The same verses appear in Udāna 4.4, where the first is spoken by the Buddha about Sāriputta. The translation leaves the speaker of each verse unmarked, but the subtitle says Nitaka asks and then answers; please check that this is the reading you want.",
+      "The monk's name is spelled Nitaka in this edition's title. Other editions may give a different spelling, so it is worth checking before publishing.",
+      "The subtitle names the monk as Nitaka, but the supplied segments don't include a name. Editions may differ between Nitaka and Khitaka, so please check the title in the edition being used.",
+      "\"Solid rock\" translates selūpamaṁ, which literally means just \"like rock\". The added \"solid\" doesn't change the sense, so I left it, but a strict reader may prefer \"like rock\"."
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "uid": "sn1.24",
+  "status": "AI draft, not reviewed",
+  "title": "Holding Back the Mind",
+  "subtitle": "A god says to hold the mind back from everything, and the Buddha disagrees. Told in plain modern English.",
+  "pali_name": "Manonivāraṇasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "suffering",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:42:46.671Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0903,
+    "output_tokens": 2740
+  },
+  "passages": [
+    {
+      "from": "sn1.24:1.1",
+      "to": "sn1.24:1.4",
+      "en": "A god said to the Buddha:\n\n> \"Wherever you hold your mind back,  \n> no suffering comes to you from there.  \n> Hold your mind back from everything,  \n> and you get free of all suffering.\"",
+      "pali": "“Yato yato mano nivāraye, Na dukkhameti naṁ tato tato; Sa sabbato mano nivāraye, Sa sabbato dukkhā pamuccatī”ti.",
+      "sujato": "“Whatever you’ve shielded the mind from can’t cause you suffering. So you should shield the mind from everything, then you’re freed from all suffering.”"
+    },
+    {
+      "from": "sn1.24:2.1",
+      "to": "sn1.24:2.4",
+      "en": "The Buddha answered:\n\n> \"Don't hold your mind back from everything,  \n> not when it has come under control.  \n> Wherever something bad comes from,  \n> hold your mind back from that.\"",
+      "pali": "“Na sabbato mano nivāraye, Na mano saṁyatattamāgataṁ; Yato yato ca pāpakaṁ, Tato tato mano nivāraye”ti.",
+      "sujato": "“You need not shield the mind from everything, nor has the mind gained self-control. The mind need only be shielded from where the bad things come.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.24:1.1",
+        "problem": "The verse follows Sujato's wording too closely (\"can't cause you suffering\", \"you're freed from all suffering\"), and \"can't\" is stronger than the Pāli, which only says suffering doesn't come to you from there.",
+        "pali": "Na dukkhameti naṁ tato tato; ... Sa sabbato dukkhā pamuccati",
+        "before": "A god said to the Buddha:\n\n> \"Whatever you hold your mind back from  \n> can't bring you suffering.  \n> Hold your mind back from everything,  \n> and you're freed from all suffering.\""
+      }
+    ],
+    "open_questions": [
+      "Line 2.2 (na mano saṁyatattamāgataṁ) is disputed. I followed the traditional explanation, also reflected in Bhikkhu Bodhi's translation: a mind that has come under control doesn't need to be held back from everything. Sujato takes the 'na' as denying the control itself: the mind has not gained self-control. Some editions also read the line without the opening 'na'.",
+      "The Pāli of this talk doesn't name the speakers. 'A god said to the Buddha' and 'The Buddha answered' come from the setting of this collection (the Devatāsaṁyutta, conversations with gods) and the traditional reading. Please confirm you want these short speaker lines, which have no segment of their own.",
+      "sn1.24:2.2 \"Na mano saṁyatattamāgataṁ\": the draft takes this as \"don't hold back a mind that has come under control\", which is how the commentary explains it. Sujato takes the second \"na\" as denying the control itself (\"nor has the mind gained self-control\"). The draft's reading is kept as the better supported one, but a Pāli reader should confirm it, and check whether other editions have a different reading here.",
+      "The verses as supplied don't name the speakers. \"A god\" and \"The Buddha\" come from the setting of this collection (the Devatāsaṁyutta), where a god speaks first and the Buddha answers. Confirm that this framing is wanted."
+    ]
+  }
+}

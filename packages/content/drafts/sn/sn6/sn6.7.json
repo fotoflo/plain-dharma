@@ -1,0 +1,63 @@
+{
+  "uid": "sn6.7",
+  "status": "AI draft, not reviewed",
+  "title": "Measuring What Can't Be Measured",
+  "subtitle": "A god stands at the Buddha's door and speaks a verse about a monk named Kokālika. Told in plain modern English.",
+  "pali_name": "Kokālikasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "wisdom",
+    "gods"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:12:04.901Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0891,
+    "output_tokens": 2474
+  },
+  "passages": [
+    {
+      "from": "sn6.7:1.1",
+      "to": "sn6.7:1.3",
+      "en": "The Buddha was staying at Sāvatthī. He had gone off to be alone and meditate for the day.\n\nTwo gods, Subrahmā and Suddhāvāsa, came to see him. Each was a brahmā, a high god, who lived on his own. They stood at his door, one beside each doorpost.",
+      "pali": "Sāvatthinidānaṁ. Tena kho pana samayena bhagavā divāvihāragato hoti paṭisallīno. Atha kho subrahmā ca paccekabrahmā suddhāvāso ca paccekabrahmā yena bhagavā tenupasaṅkamiṁsu; upasaṅkamitvā paccekaṁ dvārabāhaṁ nissāya aṭṭhaṁsu.",
+      "sujato": "At Sāvatthī. Now at that time the Buddha had gone into retreat for the day’s meditation. Then the independent divinities Subrahmā and Suddhāvāsa went to the Buddha and stationed themselves one by each door-post."
+    },
+    {
+      "from": "sn6.7:1.4",
+      "to": "sn6.7:2.4",
+      "en": "Then, in front of the Buddha, Subrahmā spoke this verse about the monk Kokālika:\n\n> \"Would anyone wise try to size up  \n> someone who can't be measured?  \n> Whoever measures the measureless  \n> is an ordinary person, I'd say, with a clouded mind.\"",
+      "pali": "Atha kho subrahmā paccekabrahmā kokālikaṁ bhikkhuṁ ārabbha bhagavato santike imaṁ gāthaṁ abhāsi: “Appameyyaṁ paminanto, Kodha vidvā vikappaye; Appameyyaṁ pamāyinaṁ, Nivutaṁ taṁ maññe puthujjanan”ti.",
+      "sujato": "Then Subrahmā spoke this verse about the mendicant Kokālika in the Buddha’s presence: “What wise person here would judge the immeasurable by measuring them? I think anyone who’d do such a thing is an ordinary person, shrouded.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn6.7:1.4",
+        "problem": "The meaning is right, but \"Who that is wise would try\" is stiff, old-fashioned English that a phone reader would stumble over.",
+        "pali": "Appameyyaṁ paminanto, kodha vidvā vikappaye",
+        "before": "Then, in front of the Buddha, Subrahmā spoke this verse about the monk Kokālika:\n\n> \"Who that is wise would try to size up  \n> someone who can't be measured?  \n> Whoever measures the measureless  \n> is an ordinary person, I'd say, with a clouded mind.\""
+      }
+    ],
+    "open_questions": [
+      "Paccekabrahmā (1.3): the exact sense is uncertain. I took it as a brahmā who lives on his own, not as part of a retinue; Sujato has 'independent divinities'.",
+      "Appameyyaṁ (2.1, 2.3) could be 'the measureless' in general or a person who can't be measured. I took it as a person, which the commentary supports (an awakened one, free of what could be used to measure him). The verse doesn't say who Kokālika was judging. Elsewhere (SN 6.10) he slanders Sāriputta and Moggallāna, but I left that out because this text doesn't mention it.",
+      "Nivutaṁ (2.4) means 'covered, obstructed' and the verse doesn't say by what. 'With a clouded mind' makes explicit that the covering is mental.",
+      "Vikappaye (2.2) can mean 'judge', 'form ideas about' or 'decide'. I folded it together with paminanto ('measuring') as 'try to size up'.",
+      "paccekabrahmā (1.3): the draft explains this as a high god \"who lived on his own\". The word could mean living alone, without a retinue, or being independent of other brahmās. Is the draft's gloss the best-supported reading?",
+      "appameyyaṁ (2.1, 2.3): the Pāli does not say whether this is a person or a thing. The draft takes it as a person, which fits a verse about Kokālika, who is known from nearby talks for accusing Sāriputta and Moggallāna. Should a short italic note say who Kokālika was, since this talk does not?",
+      "nivutaṁ (2.4): literally \"covered\" or \"obstructed\", with no word for mind in the Pāli. Is \"with a clouded mind\" acceptable, or should the image of being covered over be kept more literally?"
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "uid": "iti72",
+  "status": "AI draft, not reviewed",
+  "title": "Three Ways Out",
+  "subtitle": "The Buddha names three kinds of escape, each going further than the last. Told in plain modern English.",
+  "pali_name": "Nissaraṇiyasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "desire",
+    "cause and effect"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:30:20.881Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1143,
+    "output_tokens": 3326
+  },
+  "passages": [
+    {
+      "from": "iti72:1.1",
+      "to": "iti72:1.1",
+      "en": "This was said by the Buddha, the awakened one. This is how I heard it:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti72:2.1",
+      "to": "iti72:2.4",
+      "en": "\"Monks, there are three kinds of escape. Which three?\n\n1. The escape from **the pleasures of the senses** is letting go of them.\n2. The escape from **form** is the formless.\n3. The escape from **whatever has come to be**, whatever is put together and arises from causes, is its ending.\n\n\"Those are the three kinds of escape.\"\n\n*(\"Form\" here means even the very refined kind known in deep meditation. \"The formless\" is a stillness beyond that.)*",
+      "pali": "“Tisso imā, bhikkhave, nissaraṇiyā dhātuyo. Katamā tisso? Kāmānametaṁ nissaraṇaṁ yadidaṁ nekkhammaṁ, rūpānametaṁ nissaraṇaṁ yadidaṁ āruppaṁ, yaṁ kho pana kiñci bhūtaṁ saṅkhataṁ paṭiccasamuppannaṁ nirodho tassa nissaraṇaṁ— imā kho, bhikkhave, tisso nissaraṇiyā dhātuyo”ti.",
+      "sujato": "“Mendicants, there are these three elements of escape. What three? Renunciation is the escape from sensual pleasures. Formlessness is the escape from form. Cessation is the escape from whatever is created, conditioned, and dependently originated. These are the three elements of escape.”"
+    },
+    {
+      "from": "iti72:2.5",
+      "to": "iti72:2.6",
+      "en": "That's what the Buddha said. And about this, it is said:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti72:3.1",
+      "to": "iti72:4.4",
+      "en": "> \"Knowing the escape from the pleasures of the senses,  \n> and the way to go beyond form,  \n> touching the stilling of everything put together,  \n> always making a determined effort,\n>\n> that monk truly sees rightly,  \n> since that is where he is freed.  \n> At peace, his task completed by knowing for himself,  \n> that sage has truly gone beyond what tied him down.\"",
+      "pali": "“Kāmanissaraṇaṁ ñatvā, rūpānañca atikkamaṁ; Sabbasaṅkhārasamathaṁ, phusaṁ ātāpi sabbadā. Sa ve sammaddaso bhikkhu, yato tattha vimuccati; Abhiññāvosito santo, sa ve yogātigo munī”ti.",
+      "sujato": "“Knowing the escape from sensuality, and form’s transcendence, one always keen touches the stilling of all activities. That mendicant sees rightly, and when freed in regards to that, that peaceful sage, with perfect insight, has truly slipped their yoke.”"
+    },
+    {
+      "from": "iti72:5.1",
+      "to": "iti72:5.1",
+      "en": "This too was said by the Buddha. That's how I heard it.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti72:5.2",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti72:3.1",
+        "problem": "\"And so he is freed there\" makes freedom the result of seeing rightly, but the Pāli gives freedom as the reason or occasion for saying he sees rightly; the third and fourth lines were also swapped, and \"Complete in what he knows for himself\" was stiff.",
+        "pali": "Sa ve sammaddaso bhikkhu, yato tattha vimuccati; Sabbasaṅkhārasamathaṁ, phusaṁ ātāpi sabbadā; Abhiññāvosito santo",
+        "before": "> \"Knowing the escape from pleasure,  \n> and the way to go beyond form,  \n> always making a determined effort,  \n> and touching the stilling of everything put together,\n>\n> that monk truly sees rightly,  \n> and so he is freed there.  \n> Complete in what he knows for himself, at peace,  \n> that sage has truly gone beyond what tied him down.\""
+      }
+    ],
+    "open_questions": [
+      "2.1 and 2.3: 'nissaraṇiyā dhātuyo' is literally 'elements connected with escape'. I used 'kinds of escape' because 'elements' would puzzle a new reader. Is the loss of 'dhātu' acceptable?",
+      "2.3: 'nekkhamma' can mean renunciation generally, leaving home life, or, in the commentarial reading, the first jhāna. I translated it as letting go of sense pleasures. The italic note on form and the formless follows the usual meditative reading of 'rūpa' and 'āruppa', which the sutta itself does not spell out.",
+      "4.2: 'yato tattha vimuccati' is ambiguous. 'Yato' can mean 'since', 'when' or 'because of which', and 'tattha' may refer to the stilling of all that is put together or to the three escapes as a whole. I kept 'there' open. Sujato reads 'when freed in regards to that'.",
+      "4.3: 'abhiññāvosito' is taken as 'complete or perfected through direct knowledge'. Some readers take 'abhiññā' as the special higher knowledges, including knowledge of past lives.",
+      "4.4: 'yogātigo' means 'gone beyond the yokes', traditionally four: sense pleasure, continued existence, views and ignorance. I used 'what tied him down' and did not name the four, since the verse does not.",
+      "4.2 yato tattha vimuccati: yato can mean \"since\" or \"when\", and tattha may point to the stilling of everything put together or to all three escapes. The correction uses \"since\" and the nearest reference, the stilling.",
+      "2.3 āruppa: the note under the list explains \"form\" and \"the formless\" as levels of deep meditation. The Pāli here doesn't say this, and the terms can also cover realms of rebirth. Should the note stay, be widened, or go?",
+      "1.1 arahatā: \"the awakened one\" nearly repeats what \"Buddha\" means. Would \"the perfected one\" be better for this opening formula across the collection?",
+      "The subtitle says each escape goes \"further than the last\". The order suggests this, but the Pāli doesn't state it. Should it be cut?"
+    ]
+  }
+}

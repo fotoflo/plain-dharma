@@ -1,0 +1,61 @@
+{
+  "uid": "sn24.16",
+  "status": "AI draft, not reviewed",
+  "title": "Where the View \"A Buddha Doesn't Exist After Death\" Comes From",
+  "subtitle": "The Buddha asks the monks what lies behind one belief about what happens to a Buddha after death. Told in plain modern English.",
+  "pali_name": "Nahotitathāgatosutta",
+  "category": "Questions and debates",
+  "tags": [
+    "belief",
+    "death",
+    "not-self"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:26:26.178Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0798,
+    "output_tokens": 2339
+  },
+  "passages": [
+    {
+      "from": "sn24.16:1.1",
+      "to": "sn24.16:1.3",
+      "en": "The Buddha was at Sāvatthī, and he said to the monks:\n\n\"Monks, what has to be there for this view to come up: 'A Buddha doesn't exist after death'? What do people cling to, and what do they insist on, when it comes up?\"\n\n*(The original says \"the Tathāgata,\" the Buddha's name for himself and for every Buddha: someone who finds the way when no one else knows it, and teaches it.)*\n\n*(The text stops here because the answer is the same as in the earlier talks of this set: the view comes up when there's a body, feelings, perceptions, impulses, and awareness, and people cling to them and insist on them.)*",
+      "pali": "Sāvatthinidānaṁ. “Kismiṁ nu kho, bhikkhave, sati, kiṁ upādāya, kiṁ abhinivissa evaṁ diṭṭhi uppajjati: ‘na hoti tathāgato paraṁ maraṇā’”ti?",
+      "sujato": "At Sāvatthī. “Mendicants, when what exists, because of grasping what and insisting on what, does the view arise: ‘A realized one no longer exists after death’?” …"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn24.16:1.4",
+      "pali": "“Bhagavaṁmūlakā no, bhante, dhammā …pe…"
+    },
+    {
+      "id": "sn24.16:1.5",
+      "pali": "niyato sambodhiparāyano”ti."
+    },
+    {
+      "id": "sn24.16:1.6",
+      "pali": "Soḷasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The supplied Pāli stops at the question, with no …pe… marked, though Sujato's English ends with an ellipsis. I put the core of the answer in an italic note, based on my knowledge of the pattern in SN 24.1 and not on any segment supplied here. The usual continuation, on the five being impermanent and on stream-entry, is not included. Please check the note against SN 24.1 and decide whether to keep it, or to write the answer out in the Buddha's voice.",
+      "\"Tathāgata\" in this set of views is taken here as a Buddha, following the house note. The commentaries sometimes explain the word in this question as meaning a living being in general.",
+      "\"Sāvatthinidānaṁ\" only says that the setting is Sāvatthī. That the Buddha is the speaker, talking to the monks, is supplied from \"bhikkhave\" and the standard opening.",
+      "The Pāli given here stops at the question. The draft's closing note gives only the first part of the answer from the earlier talks in this set (the view comes up through clinging to the five). In the full version, the Buddha goes on to ask whether each of the five lasts or changes, and ends with the student who has no more doubts and has entered the stream. Should the note mention that too, or should the answer be written out in the Buddha's own voice?",
+      "In this stock view, 'tathāgata' may mean a Buddha, any fully awakened person, or, as the commentaries sometimes explain it, simply a living being. The draft uses 'a Buddha', which matches the house note. A Pāli reader should confirm that this is the reading wanted across the whole set."
+    ]
+  }
+}

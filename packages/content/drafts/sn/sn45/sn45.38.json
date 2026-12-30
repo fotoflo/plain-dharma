@@ -1,0 +1,73 @@
+{
+  "uid": "sn45.38",
+  "status": "AI draft, not reviewed",
+  "title": "The Goal of the Brahmin's Life",
+  "subtitle": "The Buddha says what it means to live as a brahmin, and what that life is for. Told in plain modern English.",
+  "pali_name": "Dutiyabrahmaññasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:19:53.086Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0758,
+    "output_tokens": 1738
+  },
+  "passages": [
+    {
+      "from": "sn45.38:1.1",
+      "to": "sn45.38:1.3",
+      "en": "At Sāvatthī, the Buddha said to the monks:\n\n\"Monks, I'll teach you the brahmin's life, and the goal of the brahmin's life. Listen.\n\n*(Brahmins were the priests of the time, a class people were born into.)*",
+      "pali": "Sāvatthinidānaṁ. “Brahmaññañca vo, bhikkhave, desessāmi, brahmaññatthañca. Taṁ suṇātha.",
+      "sujato": "At Sāvatthī. “Mendicants, I will teach you life as a brahmin and the goal of life as a brahmin. Listen …"
+    },
+    {
+      "from": "sn45.38:1.4",
+      "to": "sn45.38:1.7",
+      "en": "\"What is the brahmin's life? It's this noble eightfold path:\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n\n\"That's called the brahmin's life.",
+      "pali": "Katamañca, bhikkhave, brahmaññaṁ? Ayameva ariyo aṭṭhaṅgiko maggo, seyyathidaṁ— sammādiṭṭhi …pe… sammāsamādhi. Idaṁ vuccati, bhikkhave, brahmaññaṁ.",
+      "sujato": "And what is life as a brahmin? It is simply this noble eightfold path, that is: right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion. This is called life as a brahmin."
+    },
+    {
+      "from": "sn45.38:1.8",
+      "to": "sn45.38:1.10",
+      "en": "\"And what is the goal of the brahmin's life? The end of wanting, the end of hatred, and the end of confusion.\n\n\"That's called the goal of the brahmin's life.\"",
+      "pali": "Katamo ca, bhikkhave, brahmaññattho? Yo kho, bhikkhave, rāgakkhayo dosakkhayo mohakkhayo— ayaṁ vuccati, bhikkhave, brahmaññattho”ti.",
+      "sujato": "And what is the goal of life as a brahmin? The ending of greed, hate, and delusion. This is called the goal of life as a brahmin.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn45.38:1.11",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn45.38:1.1",
+        "problem": "The note claims the Buddha uses the word \"for a life anyone can practice\", which is an interpretation the Pāli does not state; only the background on who brahmins were is safe to give.",
+        "pali": "Brahmaññañca vo, bhikkhave, desessāmi, brahmaññatthañca.",
+        "before": "At Sāvatthī, the Buddha said to the monks:\n\n\"Monks, I'll teach you the brahmin's life, and the goal of the brahmin's life. Listen.\n\n*(Brahmins were the priests of the time, born into their role. Here the Buddha uses the word for a life anyone can practice.)*"
+      }
+    ],
+    "open_questions": [
+      "brahmañña: taken as 'the brahmin's life' (the state or practice of being a brahmin), in line with Sujato. It could also be rendered 'brahminhood'.",
+      "brahmaññattha: attha can mean 'goal', 'benefit' or 'meaning'. 'Goal' is chosen because it is explained as the ending of wanting, hatred and confusion.",
+      "The italic note on brahmins is an editorial addition, not in the Pāli. It is there because a new reader may not know the word; cut it if you want the text alone.",
+      "rāga is translated 'wanting', as in the published talks. 'Greed' or 'lust' would be narrower alternatives.",
+      "Brahmañña is an abstract noun that can mean the state of being a brahmin (\"brahminhood\") as well as the life of one. Is \"the brahmin's life\" the best plain wording, and does it match how the site handles the parallel talks on sāmañña (the ascetic's life) and brahmacariya (the holy life)?"
+    ]
+  }
+}

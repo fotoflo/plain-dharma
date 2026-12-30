@@ -1,0 +1,53 @@
+{
+  "uid": "ja35",
+  "status": "AI draft, not reviewed",
+  "title": "The Baby Quail and the Fire",
+  "subtitle": "A four-line verse from a story of the Buddha's past lives, in which a young quail tells a fire to turn back. Told in plain modern English.",
+  "pali_name": "5. Vaṭṭakajātaka",
+  "category": "The Buddha and his students",
+  "tags": [
+    "nature",
+    "fear"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:30:05.597Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.056,
+    "output_tokens": 1232
+  },
+  "passages": [
+    {
+      "from": "ja35:1.1",
+      "to": "ja35:1.4",
+      "en": "> \"I have wings, but they can't fly.  \n> I have feet, but they can't walk.  \n> My mother and father have gone.  \n> Fire, Jātaveda, turn back!\"\n\n*(Jātaveda is an old name for fire and for the god of fire. The speaker is a baby quail.)*",
+      "pali": "“Santi pakkhā apatanā, santi pādā avañcanā; Mātāpitā ca nikkhantā, jātaveda paṭikkamā”ti.",
+      "sujato": "I have wings that do not fly! I have feet that do not walk! Mother and father have fled! Jātaveda the fire: go back!"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja35:2.1",
+      "pali": "Vaṭṭakajātakaṁ pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The source gives only the verse. That the speaker is a quail comes from the title (Vaṭṭakajātaka); that it is a chick in the nest, and that it is the Buddha in a past life, comes from the traditional commentary's story. The title, subtitle and note rely on this. Should the page also tell the background story, clearly marked as commentary?",
+      "Nikkhantā literally means 'gone out' or 'left'. Sujato has 'fled', which fits the commentary's story of the parents escaping the fire. I kept the plainer 'have gone', since the verse itself doesn't say why they left.",
+      "Jātaveda is a traditional name for fire and the fire god (Vedic Jātavedas), and its exact meaning is debated. I kept the name beside the word 'Fire' because the quail addresses the fire by name.",
+      "The Pāli says only 'there are wings' and 'there are feet', with no word for 'my'. I read them as the speaker's own, as Sujato does.",
+      "The four lines never name the speaker. That it is a baby quail, and that this is one of the Buddha's past lives, comes from the Jātaka's title and its prose commentary. The draft puts this only in the subtitle and the note. Is that enough, or should the note say that it comes from the commentary?",
+      "The Pāli has only the name \"jātaveda\", with no separate word for fire. The draft's \"Fire, Jātaveda\" adds the meaning beside the name. Should the verse keep both, or use one and leave the rest to the note?"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "uid": "ja1",
+  "status": "AI draft, not reviewed",
+  "title": "The Safe Bet",
+  "subtitle": "A four-line poem on choosing what can't go wrong, the first of the stories of the Buddha's past lives. Told in plain modern English.",
+  "pali_name": "1. Apaṇṇakajātaka",
+  "category": "Questions and debates",
+  "tags": [
+    "wisdom",
+    "belief"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:28:31.122Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0725,
+    "output_tokens": 1967
+  },
+  "passages": [
+    {
+      "from": "ja1:1.1",
+      "to": "ja1:1.1",
+      "en": "Honor to the Buddha, the worthy one, who woke up fully and perfectly.",
+      "pali": "Namo tassa Bhagavato Arahato Sammāsambuddhassa.",
+      "sujato": "Homage to him, the blessed one, the perfected one, the fully awakened Buddha!"
+    },
+    {
+      "from": "ja1:2.1",
+      "to": "ja1:2.4",
+      "en": "> \"Some people speak of a position that can't go wrong.  \n> Those who rely on reasoning speak of a second one.  \n> If you're wise and you know this,  \n> take the one that can't go wrong.\"",
+      "pali": "“Apaṇṇakaṁ ṭhānameke, Dutiyaṁ āhu takkikā; Etadaññāya medhāvī, Taṁ gaṇhe yadapaṇṇakan”ti.",
+      "sujato": "Some stand on a sure bet, while sophists speak of a second way. An intelligent person, knowing this, would take up the sure bet."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja1:3.1",
+      "pali": "Apaṇṇakajātakaṁ paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja1:2.1",
+        "problem": "\"Safe bet\" closely echoes Sujato's \"sure bet\" and brings in a gambling image the Pāli doesn't clearly have, \"ṭhānaṁ\" (position) is left out, and \"something else\" blurs \"a second\".",
+        "pali": "Apaṇṇakaṁ ṭhānameke, Dutiyaṁ āhu takkikā; ... Taṁ gaṇhe yadapaṇṇakaṁ",
+        "before": "> \"Some people speak of the safe bet.  \n> Those who rely on clever reasoning speak of something else.  \n> If you're wise and you know this,  \n> take the safe bet.\""
+      }
+    ],
+    "open_questions": [
+      "ja1:2.1: \"ṭhānameke\" has no verb of its own. I supplied \"speak of\" from \"āhu\" in the next line, so that \"some\" and the reasoners each state a position. Sujato instead reads it as \"some stand on\" it. Both are possible.",
+      "ja1:2.1: \"apaṇṇaka\" means certain, unfailing, or not open to dispute. \"Safe bet\" follows the likely link with dice and gambling, which is also behind Sujato's choice. If the gambling image seems wrong here, \"what is certain\" would be the plainer option.",
+      "ja1:2.2: \"dutiyaṁ\" is literally \"a second\". I took it as a second position, set against the safe one, and wrote \"something else\". \"Takkikā\" is translated neutrally as those who rely on reasoning, though the verse is clearly critical of them.",
+      "The source given here is only the verse. The prose story that explains it (two caravan leaders crossing a desert) belongs to the commentary, so it is not included or mentioned in the translation. A reader may need a link or an editor's note to see why this counts as a past life story.",
+      "The title \"The Safe Bet\" has the same problem as the verse: it is close to Sujato's \"sure bet\". If the verse correction is accepted, consider a title such as \"What Can't Go Wrong\".",
+      "In 2.1 \"eke\" has no verb of its own. The draft and the correction share \"āhu\" (they say) from 2.2, so \"some speak of\" a sure position. Sujato takes it as \"some stand on\" one. Which reading is better?",
+      "Does \"apaṇṇaka\" carry a gambling sense here, or only \"certain, unfailing\"? The correction uses the plain sense."
+    ]
+  }
+}

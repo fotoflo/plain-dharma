@@ -1,0 +1,75 @@
+{
+  "uid": "sn34.6",
+  "status": "AI draft, not reviewed",
+  "title": "Four Meditators and the Territory of Deep Focus",
+  "subtitle": "The Buddha compares four kinds of meditators and says which one is best. Told in plain modern English.",
+  "pali_name": "Samādhimūlakagocarasutta",
+  "category": "Meditation",
+  "tags": [
+    "focus",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:43:33.381Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0832,
+    "output_tokens": 2147
+  },
+  "passages": [
+    {
+      "from": "sn34.6:1.1",
+      "to": "sn34.6:1.3",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, there are four kinds of meditators. Which four?",
+      "pali": "Sāvatthinidānaṁ. “Cattārome, bhikkhave, jhāyī. Katame cattāro?",
+      "sujato": "At Sāvatthī. “Mendicants, there are these four meditators. What four?"
+    },
+    {
+      "from": "sn34.6:1.4",
+      "to": "sn34.6:1.7",
+      "en": "1. \"One meditator is skilled in deep focus, but not in the territory of deep focus.\n2. \"Another is skilled in the territory of deep focus, but not in deep focus.\n3. \"Another isn't skilled in deep focus or in its territory.\n4. \"And another is skilled both in deep focus and in its territory.",
+      "pali": "Idha, bhikkhave, ekacco jhāyī samādhismiṁ samādhikusalo hoti, na samādhismiṁ gocarakusalo. Idha pana, bhikkhave, ekacco jhāyī samādhismiṁ gocarakusalo hoti, na samādhismiṁ samādhikusalo. Idha pana, bhikkhave, ekacco jhāyī neva samādhismiṁ samādhikusalo hoti, na ca samādhismiṁ gocarakusalo. Idha pana, bhikkhave, ekacco jhāyī samādhismiṁ samādhikusalo ca hoti, samādhismiṁ gocarakusalo ca.",
+      "sujato": "One meditator is skilled in immersion but not in the territory of immersion. …”"
+    },
+    {
+      "from": "sn34.6:1.8",
+      "to": "sn34.6:1.8",
+      "en": "\"Of these four, the meditator who is skilled both in deep focus and in its territory is the first, the best, the leader, the highest, and the finest.\"",
+      "pali": "Tatra, bhikkhave, yvāyaṁ jhāyī samādhismiṁ samādhikusalo ca hoti samādhismiṁ gocarakusalo ca ayaṁ imesaṁ catunnaṁ jhāyīnaṁ aggo ca seṭṭho ca mokkho ca uttamo ca pavaro ca.",
+      "sujato": ""
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn34.6:1.9",
+      "pali": "Seyyathāpi, bhikkhave, gavā khīraṁ …pe…"
+    },
+    {
+      "id": "sn34.6:1.10",
+      "pali": "pavaro cā”ti."
+    },
+    {
+      "id": "sn34.6:1.11",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "'Gocara' (here 'territory') literally means a pasture or range. The talk doesn't say what it covers. It may mean the objects the mind rests on in deep focus, or the places and conditions that suit the practice. I kept the image and did not explain it in the text, so a new reader may want a short note.",
+      "'Samādhismiṁ samādhikusalo' is literally 'skilled in immersion with regard to immersion'. In this set of talks it may mean something narrower, such as knowing the different levels of deep focus and what makes them up. I used the plain 'skilled in deep focus'.",
+      "'Mokkho' looks like the word for 'release', but in this string of praise words I read it as 'chief' or 'foremost', and translated it as 'the leader'.",
+      "The supplied Pāli ends at 1.8, without a closing simile or a line about the monks' response, so I added neither. Please check whether the full text expects the reader to supply a simile from the first talk in this chapter.",
+      "gocarakusala (1.4 to 1.8): gocara is literally a pasture or range. The draft's \"territory of deep focus\" is close to the Pāli, but it matches Sujato's word choice and a new reader may not know what it means. It could be the meditation object, the range of states that deep focus covers, or the conditions and places that support it. Should the wording stay literal, or be made plainer (for example \"range\")? Whatever is chosen should be used in the title and in the related talks of SN 34.",
+      "mokkho (1.8): the draft reads this as \"foremost\" or \"chief\" (as in pāmokkha) and says \"the leader\". That fits the string of words for \"best\", and is better supported than a link with mokkha, \"release\". Please confirm."
+    ]
+  }
+}

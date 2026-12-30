@@ -1,0 +1,65 @@
+{
+  "uid": "sn1.14",
+  "status": "AI draft, not reviewed",
+  "title": "Who Is the Best?",
+  "subtitle": "Two short verses, one answering the other, on the best of people, animals, wives, and sons. Told in plain modern English.",
+  "pali_name": "Khattiyasutta",
+  "category": "Everyday life",
+  "tags": [
+    "marriage",
+    "family"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:41:10.028Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0783,
+    "output_tokens": 2109
+  },
+  "passages": [
+    {
+      "from": "sn1.14:1.1",
+      "to": "sn1.14:1.4",
+      "en": "> \"Of those that walk on two legs, a warrior noble is best.  \n> Of those that walk on four, an ox.  \n> Of wives, the best is one who marries as a young girl.  \n> Of sons, the one born first.\"",
+      "pali": "“Khattiyo dvipadaṁ seṭṭho, balībaddo catuppadaṁ; Komārī seṭṭhā bhariyānaṁ, yo ca puttāna pubbajo”ti.",
+      "sujato": "“An aristocrat is the best of bipeds, an ox is the best of quadrupeds, a maiden is the best of wives, and a first-born the best of sons.”"
+    },
+    {
+      "from": "sn1.14:2.1",
+      "to": "sn1.14:2.4",
+      "en": "> \"Of those that walk on two legs, a Buddha is best.  \n> Of those that walk on four, a thoroughbred.  \n> Of wives, the best is one who's willing to listen and obey.  \n> Of sons, the one who does as he's told.\"",
+      "pali": "“Sambuddho dvipadaṁ seṭṭho, ājānīyo catuppadaṁ; Sussūsā seṭṭhā bhariyānaṁ, yo ca puttānamassavo”ti.",
+      "sujato": "“A Buddha is the best of bipeds, a thoroughbred, the best of quadrupeds, a good listener is the best of wives, and the best of sons is loyal.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.14:2.1",
+        "problem": "\"One who listens well\" softens the Pāli into something like a sympathetic listener and sits close to Sujato's \"a good listener\", but sussūsā means willing to listen in the sense of heeding, obeying and serving, parallel to the obedient son in the next line.",
+        "pali": "Sussūsā seṭṭhā bhariyānaṁ",
+        "before": "> \"Of those that walk on two legs, a Buddha is best.  \n> Of those that walk on four, a thoroughbred.  \n> Of wives, the best is one who listens well.  \n> Of sons, the one who does as he's told.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli given here doesn't name the speakers. In this part of the collection, a god usually speaks the first verse and the Buddha answers with the second. I left the speakers unnamed in the text. Should a short note say who is speaking?",
+      "komārī (1.3) means a girl or young unmarried woman, a virgin. I took it as a wife who was married as a young girl. Sujato has 'a maiden'.",
+      "sussūsā (2.3) literally means 'wanting to listen', and can also mean obedient or attentive in serving. I kept the literal sense, 'listens well'. The word may carry more of the idea of obedience than the English does.",
+      "assavo (2.4) means attentive or obedient. I read puttānamassavo as puttānaṁ assavo and chose 'does as he's told', where Sujato has 'loyal'.",
+      "khattiya (1.1) is the ruling and warrior class. I used 'warrior noble', where Sujato has 'aristocrat'. The published talks use 'nobles' for this class, so 'a noble' would also fit.",
+      "ājānīyo (2.2) is a thoroughbred animal, most often a horse, but it can also be an elephant or a bull. I left the animal unnamed, as the Pāli does.",
+      "Komārī (1.3) literally means a maiden or young girl. The draft follows the commentary, which explains it as a wife taken while still a young girl. Should the line keep that reading or say only \"a maiden\"?",
+      "Sussūsā (2.3) ranges from \"eager to listen\" to \"obedient, attentive in serving\". The commentary explains it as a wife who heeds, serves and pleases her husband. Is \"willing to listen and obey\" the right strength?",
+      "The Pāli given here names no speakers. By the convention of this collection, a god speaks the first verse and the Buddha answers with the second. Should the subtitle or an italic note say so, so that readers don't take the first verse as the Buddha's view?"
+    ]
+  }
+}

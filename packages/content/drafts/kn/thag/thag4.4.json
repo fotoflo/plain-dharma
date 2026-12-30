@@ -1,0 +1,88 @@
+{
+  "uid": "thag4.4",
+  "status": "AI draft, not reviewed",
+  "title": "Nandaka Scolds the Body",
+  "subtitle": "A short poem by the monk Nandaka about the body, desire, and the people Māra can't tie down. Told in plain modern English.",
+  "pali_name": "Nandakattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "body",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:17:00.268Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1166,
+    "output_tokens": 3625
+  },
+  "passages": [
+    {
+      "from": "thag4.4:1.1",
+      "to": "thag4.4:1.4",
+      "en": "> Shame on you, stinking and full of filth!  \n> You're on Māra's side, and you ooze.  \n> Your body has nine streams,  \n> and they never stop flowing.\n\n*(Māra is the tempter in these talks, the one who tries to keep people from waking up.)*",
+      "pali": "“Dhiratthu pūre duggandhe, mārapakkhe avassute; Navasotāni te kāye, yāni sandanti sabbadā.",
+      "sujato": "Curse you mortal frame, you stink! You’re on Māra’s side, you fester! O body, you have nine streams that are flowing all the time."
+    },
+    {
+      "from": "thag4.4:2.1",
+      "to": "thag4.4:2.4",
+      "en": "> Don't think about the old days.  \n> Don't insult the Buddhas.  \n> Even heaven stirs no desire in them,  \n> let alone anything human.\n\n*(The original says \"Tathāgatas,\" a name for Buddhas. An old commentary takes it more widely here, to include their awakened followers.)*",
+      "pali": "Mā purāṇaṁ amaññittho, māsādesi tathāgate; Saggepi te na rajjanti, kimaṅgaṁ pana mānuse.",
+      "sujato": "Don’t think much of mortal frames; don’t disparage the Realized Ones. They’re not even aroused by heaven, let alone by humans."
+    },
+    {
+      "from": "thag4.4:3.1",
+      "to": "thag4.4:3.4",
+      "en": "> But fools with no sense,  \n> badly advised and wrapped in confusion,  \n> people like that feel desire for the body,  \n> a snare that Māra has thrown.",
+      "pali": "Ye ca kho bālā dummedhā, dummantī mohapārutā; Tādisā tattha rajjanti, mārakhittamhi bandhane.",
+      "sujato": "But those who are fools and simpletons, with bad advisors, wrapped in delusion, that kind of person is aroused by bodies, when Māra has laid down the snare."
+    },
+    {
+      "from": "thag4.4:4.1",
+      "to": "thag4.4:4.4",
+      "en": "> But when wanting, hatred,  \n> and ignorance have faded away,  \n> people like that feel no desire for the body.  \n> They've cut the strings. Nothing ties them down.",
+      "pali": "Yesaṁ rāgo ca doso ca, avijjā ca virājitā; Tādī tattha na rajjanti, chinnasuttā abandhanā”ti.",
+      "sujato": "Those in whom greed, hate, and ignorance have faded away; such people are not aroused by bodies, they’ve cut the strings, unbound."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag4.4:4.5",
+      "pali": "… Nandako thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag4.4:4.1",
+        "problem": "The three things that have faded are one list in the Pāli, but the draft splits off the third as \"and not understanding too\", which is easy to misread, and \"it\" seems to point back to the snare instead of the body.",
+        "pali": "Yesaṁ rāgo ca doso ca, avijjā ca virājitā; Tādī tattha na rajjanti",
+        "before": "> Those who have let wanting and hatred fade away,  \n> and not understanding too,  \n> people like that feel no desire for it.  \n> They've cut the strings. Nothing ties them down."
+      }
+    ],
+    "open_questions": [
+      "1.1: The Pāli does not name who is being scolded. Sujato takes it as the body itself. The commentary says Nandaka is speaking to his former wife, who had tried to win him back. The translation keeps an unnamed \"you\"; the title, however, follows the reading that the body is the target. Should the commentary's story be mentioned?",
+      "1.1: 'pūre' only says \"full\". \"Of filth\" is supplied from the sense and the commentary.",
+      "1.2: 'avassute' can mean oozing or leaking, or filled with lust. I chose \"ooze\" because the next lines are about flowing streams.",
+      "2.1: 'purāṇaṁ' literally means \"the old\" or \"what is past\". I follow the commentary, which takes it as the couple's former life together. Sujato has \"mortal frames\".",
+      "2.2: 'māsādesi' can mean don't insult, attack or provoke. In the commentary's story, the insult is trying to tempt them. The commentary also applies 'tathāgate' to noble disciples, not only Buddhas.",
+      "3.2: 'dummantī' may mean having bad advisors or thinking badly. I followed the first, as Sujato does.",
+      "3.3 and 4.3: 'tattha' only means \"there\" or \"in that\". I took it as the body, as Sujato does.",
+      "Who is being spoken to? The vocatives in verse 1 (pūre duggandhe, mārapakkhe avassute) can be read as feminine, and \"te kāye\" (\"in your body\") suggests a person who has a body. As I recall, the commentary says Nandaka is speaking to his former wife, who smiled at him. Sujato takes the body itself as the one addressed. The draft's verses fit a person, but its title, \"Nandaka Scolds the Body\", fits the other reading. A human should choose one and make the title match.",
+      "\"Mā purāṇaṁ amaññittho\" (2.1): the draft reads it as not thinking about the old days, which fits the former-wife story. Sujato takes purāṇa as the body. Please confirm the reading.",
+      "\"Māsādesi\" (2.2) can mean insult or assail, and in this setting possibly make advances to. Is \"insult\" the best choice, given that the next lines are about not feeling desire?",
+      "\"Avassute\" (1.2) can mean physically oozing or, figuratively, leaking with desire. The draft keeps only the physical sense, which suits the nine streams.",
+      "The note on 2.2 says an old commentary widens \"Tathāgatas\" to include awakened followers. Please check this against the commentary's text before publishing."
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "uid": "an10.49",
+  "status": "AI draft, not reviewed",
+  "title": "Ten Things That Come with a Body",
+  "subtitle": "A very short list of what depends on having a body, from cold and hunger to the force that leads to another life. Told in plain modern English.",
+  "pali_name": "Sarīraṭṭhadhammasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "body",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:48:25.375Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0698,
+    "output_tokens": 1761
+  },
+  "passages": [
+    {
+      "from": "an10.49:1.1",
+      "to": "an10.49:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are ten things that depend on the body. Which ten?",
+      "pali": "“Dasayime, bhikkhave, dhammā sarīraṭṭhā. Katame dasa?",
+      "sujato": "“Mendicants, these ten things exist because of the body. What ten?"
+    },
+    {
+      "from": "an10.49:1.3",
+      "to": "an10.49:1.3",
+      "en": "1. Cold\n2. Heat\n3. Hunger\n4. Thirst\n5. Feces\n6. Urine\n7. Restraint in what you do with your body\n8. Restraint in what you say\n9. Restraint in how you earn your living\n10. The force that builds existence and leads to another life",
+      "pali": "Sītaṁ, uṇhaṁ, jighacchā, pipāsā, uccāro, passāvo, kāyasaṁvaro, vacīsaṁvaro, ājīvasaṁvaro, ponobhaviko bhavasaṅkhāro—",
+      "sujato": "Cold, heat, hunger, thirst, feces, urine, restraint of body, speech, and livelihood, and the will to live that leads to future lives."
+    },
+    {
+      "from": "an10.49:1.4",
+      "to": "an10.49:1.4",
+      "en": "\"These are the ten things that depend on the body.\"",
+      "pali": "ime kho, bhikkhave, dasa dhammā sarīraṭṭhā”ti.",
+      "sujato": "These ten things exist because of the body.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.49:1.5",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.49:1.3",
+        "problem": "Item 10 says 'another life' and 'being born again', which gives the sense of ponobhaviko twice and loses bhavasaṅkhāro, the force that builds or shapes existence.",
+        "pali": "ponobhaviko bhavasaṅkhāro",
+        "before": "1. Cold\n2. Heat\n3. Hunger\n4. Thirst\n5. Feces\n6. Urine\n7. Restraint in what you do with your body\n8. Restraint in what you say\n9. Restraint in how you earn your living\n10. The momentum toward another life, which leads to being born again"
+      }
+    ],
+    "open_questions": [
+      "sarīraṭṭhā literally means 'standing in' or 'located in the body'. I read it as 'depend on the body', close to Sujato's 'exist because of the body', because restraint in speech and livelihood is not literally located in the body.",
+      "ponobhaviko bhavasaṅkhāro is a rare phrase. Sujato takes bhavasaṅkhāra as 'the will to live'. It could also mean the formation or activity (saṅkhāra) that produces continued existence (bhava). I used 'momentum toward another life' to match the wording for bhava in the published talks.",
+      "The Pāli given has no opening narration. 'The Buddha said to the monks' was added to identify the speaker and the listeners (bhikkhave), following the published AN talks.",
+      "sarīraṭṭhā (1.1, 1.4) can be read as 'located in the body' or 'dependent on the body'. The draft's 'depend on the body' is kept because it fits the three kinds of restraint better, but a Pāli reader should confirm.",
+      "bhavasaṅkhāro (1.3) could mean the action (kamma) that builds existence, or an impulse or will to go on existing, as Sujato takes it. 'The force that builds existence' follows the first reading. Should it be more specific?"
+    ]
+  }
+}

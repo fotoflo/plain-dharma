@@ -1,0 +1,69 @@
+{
+  "uid": "sn46.32",
+  "status": "AI draft, not reviewed",
+  "title": "Where Every Good Quality Begins",
+  "subtitle": "The Buddha says that all good qualities grow from one root: wise attention. Told in plain modern English.",
+  "pali_name": "Dutiyakusalasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "wisdom",
+    "mindfulness",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:35:19.684Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0895,
+    "output_tokens": 2280
+  },
+  "passages": [
+    {
+      "from": "sn46.32:1.1",
+      "to": "sn46.32:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Take any qualities that are good, that belong to what's good, or that are on the side of what's good. All of them are rooted in wise attention, and all of them come together in wise attention. Of all those qualities, wise attention is called the best.\n\n\"When a monk has wise attention, you can expect this of him: he'll develop the seven factors of awakening, and he'll practice them again and again.",
+      "pali": "“Ye keci, bhikkhave, dhammā kusalā kusalabhāgiyā kusalapakkhikā, sabbe te yonisomanasikāramūlakā yonisomanasikārasamosaraṇā; yonisomanasikāro tesaṁ dhammānaṁ aggamakkhāyati. Yonisomanasikārasampannassetaṁ, bhikkhave, bhikkhuno pāṭikaṅkhaṁ—satta bojjhaṅge bhāvessati, satta bojjhaṅge bahulīkarissati.",
+      "sujato": "“Mendicants, whatever qualities are skillful, part of the skillful, on the side of the skillful, all of them are rooted in rational application of mind and meet at rational application of mind, and rational application of mind is said to be the best of them. A mendicant accomplished in rational application of mind can expect to develop and cultivate the seven awakening factors."
+    },
+    {
+      "from": "sn46.32:2.1",
+      "to": "sn46.32:2.4",
+      "en": "\"And how does a monk with wise attention develop the seven factors of awakening, and practice them again and again?\n\n\"He develops these seven:\n\n1. Mindfulness\n2. Looking into the teaching\n3. Energy\n4. Joy\n5. Calm\n6. Deep focus\n7. Balance\n\n\"As he develops it, each one depends on seclusion, on fading away, and on ending, and it leads to letting go.\n\n\"That's how a monk with wise attention develops the seven factors of awakening, and practices them again and again.\"",
+      "pali": "Kathañca, bhikkhave, bhikkhu yonisomanasikārasampanno satta bojjhaṅge bhāveti, satta bojjhaṅge bahulīkaroti? Idha, bhikkhave, bhikkhu satisambojjhaṅgaṁ bhāveti vivekanissitaṁ …pe… upekkhāsambojjhaṅgaṁ bhāveti vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ. Evaṁ kho, bhikkhave, bhikkhu yonisomanasikārasampanno satta bojjhaṅge bhāveti, satta bojjhaṅge bahulīkarotī”ti.",
+      "sujato": "And how does a mendicant with rational application of mind develop and cultivate the seven awakening factors? It’s when a mendicant develops the awakening factors of mindfulness, investigation of principles, energy, rapture, tranquility, immersion, and equanimity, which rely on seclusion, fading away, and cessation, and ripen as letting go. That’s how a mendicant with rational application of mind develops and cultivates the seven awakening factors.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn46.32:2.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn46.32:2.1",
+        "problem": "The sentence on how each factor is developed follows Sujato's wording too closely (\"ripen as letting go\") and is stiff to read.",
+        "pali": "vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ",
+        "before": "\"And how does a monk with wise attention develop the seven factors of awakening, and practice them again and again?\n\n\"He develops these seven:\n\n1. Mindfulness\n2. Looking into the teaching\n3. Energy\n4. Joy\n5. Calm\n6. Deep focus\n7. Balance\n\n\"He develops each one in a way that rests on seclusion, on fading away, and on ending, and that ripens in letting go.\n\n\"That's how a monk with wise attention develops the seven factors of awakening, and practices them again and again.\""
+      }
+    ],
+    "open_questions": [
+      "yonisomanasikāra: rendered 'wise attention'. The Pāli is more literally attention 'by way of the source', that is, careful or thorough attention; Sujato has 'rational application of mind'. Check that the choice matches other talks in this group.",
+      "dhammavicaya (factor 2, hidden in the …pe…): rendered 'looking into the teaching'. Dhamma here can also mean qualities or phenomena, as in Sujato's 'investigation of principles'.",
+      "samosaraṇa: rendered 'come together in'. It could also be read as 'converge on' or 'lead to' wise attention.",
+      "The segments have no opening narration. 'The Buddha said to the monks' was added to identify the speaker, as in the published short talks.",
+      "The Pāli abbreviates factors 2 to 6 with …pe…. They are filled in from the standard list, and the closing formula (seclusion, fading away, ending, letting go) is stated once for all seven.",
+      "Virāga (2.3) can mean \"fading away\" or \"dispassion\", the fading of desire. The text keeps the bare \"fading away\"; should it say what fades?",
+      "Dhammavicaya, the second factor, is hidden in the Pāli's …pe… at 2.2. \"Looking into the teaching\" takes dhamma as the teaching, but it can also mean qualities or mental states. Which should the site use?"
+    ]
+  }
+}

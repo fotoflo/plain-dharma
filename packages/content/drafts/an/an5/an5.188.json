@@ -1,0 +1,61 @@
+{
+  "uid": "an5.188",
+  "status": "AI draft, not reviewed",
+  "title": "Five Reasons for Eating Once a Day",
+  "subtitle": "Five kinds of people eat in just one sitting a day, and one kind is the best. Told in plain modern English.",
+  "pali_name": "Ekāsanikasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "simple living",
+    "food",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:37:13.871Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1041,
+    "output_tokens": 3621
+  },
+  "passages": [
+    {
+      "from": "an5.188:1.1",
+      "to": "an5.188:1.1",
+      "en": "The Buddha said to the monks:\n\n\"There are five kinds of people who eat in just one sitting a day. Which five?\n\n1. \"Someone does it because they're dull and confused.\n2. \"Someone does it because they have bad desires, and those desires drive them.\n3. \"Someone does it because they're mad and their mind is disturbed.\n4. \"Someone does it because they think, 'The Buddhas and their followers praise this.'\n5. \"Someone does it only because they want little, only to be content, to wear away what's bad in them, to live apart, and because this is the practice they need.\n\n\"Those are the five kinds of people who eat in one sitting a day.\n\n\"Of these five, the last is the top one, the best, the leading one, the highest, and the finest.\n\n\"Milk comes from a cow. Curds come from milk, butter from curds, ghee from butter, and the cream of the ghee from ghee. The cream of the ghee is said to be the best of them all. In the same way, the person who eats in one sitting only because they want little, only to be content, to wear away what's bad in them, to live apart, and because this is the practice they need, is the best of these five.\"\n\n*(Ghee is butter that has been heated and made clear.)*",
+      "pali": "“Pañcime, bhikkhave, ekāsanikā …pe….",
+      "sujato": "“These five eat in one sitting per day. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.188:1.2",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.188:1.1",
+        "problem": "The fifth reason dropped the repeated \"yeva\" (\"only, just\"), which marks its motives as pure, and \"The fifth kind is the first of the five\" reads as a contradiction.",
+        "pali": "appicchataṃyeva nissāya santuṭṭhiṃyeva nissāya sallekhaṃyeva nissāya pavivekaṃyeva nissāya idamatthitaṃyeva nissāya … aggo ca seṭṭho ca mokkho ca uttamo ca pavaro ca (full wording from AN 5.181, which …pe… here stands for)",
+        "before": "The Buddha said to the monks:\n\n\"There are five kinds of people who eat in just one sitting a day. Which five?\n\n1. \"Someone does it because they're dull and confused.\n2. \"Someone does it because they have bad desires, and those desires drive them.\n3. \"Someone does it because they're mad and their mind is disturbed.\n4. \"Someone does it because they think, 'The Buddhas and their followers praise this.'\n5. \"Someone does it because they want little. They do it to be content, to wear away what's bad in them, to live apart, and because this is the practice they need.\n\n\"Those are the five kinds of people who eat in one sitting a day.\n\n\"The fifth kind is the first of the five, the best, the leading one, the highest, and the finest.\n\n\"Milk comes from a cow. Curds come from milk, butter from curds, ghee from butter, and the cream of the ghee from ghee. The cream of the ghee is said to be the best of them all. In the same way, the person who eats in one sitting because they want little, to be content, to wear away what's bad in them, to live apart, and because this is the practice they need, is the best of these five.\"\n\n*(Ghee is butter that has been heated and made clear.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is only one abbreviated line (…pe…). The five reasons, the ranking and the ghee simile are filled in from the full pattern in AN 5.181, the first talk of this chapter, on people who live in the wilderness. That text was not supplied, so the expansion was made from memory and should be checked against AN 5.181.",
+      "The last reason in the fifth item, idamatthitaṃ, is hard to pin down: literally something like 'having need of just this'. I followed the reading 'because this is the practice they need'. Another possible reading is 'for the sake of this goal'.",
+      "The opening line 'The Buddha said to the monks' is not in the supplied segment. It is drawn from the address 'bhikkhave' and matches the published talks.",
+      "The Pāli given for this talk is only its opening line plus …pe…. The rest of the draft was checked against the full pattern in AN 5.181, recalled from memory; a reader should confirm it against the text.",
+      "\"Idamatthitaṃ\" is rendered \"because this is the practice they need\", following the commentary's sense of needing this good practice. Others take it as \"simplicity\" or \"just this much is enough\". Which should be used across AN 5.181-190?",
+      "\"Mokkho\" in \"aggo ca seṭṭho ca mokkho ca\" is taken as \"leading, foremost\" (as in pāmokkha), not \"freedom\". Is that the preferred reading?"
+    ]
+  }
+}

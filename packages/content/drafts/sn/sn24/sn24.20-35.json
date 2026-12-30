@@ -1,0 +1,52 @@
+{
+  "uid": "sn24.20-35",
+  "status": "AI draft, not reviewed",
+  "title": "\"This Is Mine\" and Other Views: The Second Round",
+  "subtitle": "A one-line instruction to repeat a set of talks from the chapter before. Told in plain modern English.",
+  "pali_name": "Etaṁmamādisutta",
+  "category": "Questions and debates",
+  "tags": [
+    "belief",
+    "not-self"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:26:58.655Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.063,
+    "output_tokens": 1685
+  },
+  "passages": [
+    {
+      "from": "sn24.20-35:1.1",
+      "to": "sn24.20-35:1.1",
+      "en": "*(The eighteen talks should be told in full here, the same way as in the previous chapter.)*",
+      "pali": "(Purimavagge viya aṭṭhārasa veyyākaraṇāni vitthāretabbānīti.)",
+      "sujato": "(Tell these in full as in discourses 2 through 17 of the previous chapter.)"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn24.20-35:1.2",
+      "pali": "Sattarasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli says \"eighteen\" (aṭṭhārasa), but this entry covers only sixteen talks, SN 24.20 to 24.35. The likely reason is that eighteen counts the whole round, SN 24.19 to 24.36, including the first and last talks, which are numbered separately. Sujato instead writes \"discourses 2 through 17 of the previous chapter\", which fits this entry's range. I kept the Pāli's number.",
+      "\"Veyyākaraṇāni\" literally means \"explanations\" or \"expositions\". I used \"talks\" because it refers here to the individual suttas in the round.",
+      "The source is only an editor's or reciter's instruction, with no teaching text. It may be too thin to publish as its own page. To give readers the content, you could link to SN 24.2 to 24.17, or expand it from those talks together with the wording of this round in SN 24.19 and 24.36. I did not expand it, because that text was not in the segments supplied.",
+      "The Pāli says eighteen (aṭṭhārasa) talks, but the range 24.20-35 covers only sixteen, and Sujato's note points to discourses 2 through 17, also sixteen. The eighteen probably counts the whole set in the chapter, including the talks on either side of this range (24.19 and 24.36). The draft rightly keeps the Pāli's number. Should a short note explain the mismatch to readers?",
+      "The source gives only an editorial instruction, with no words from the Buddha. Should this be its own page, or be folded into the talks it refers to (24.2-17) or the neighbouring talks 24.19 and 24.36?"
+    ]
+  }
+}

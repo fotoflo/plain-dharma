@@ -1,0 +1,48 @@
+{
+  "uid": "an4.106",
+  "status": "AI draft, not reviewed",
+  "title": "The Second Talk on Mangoes (Missing)",
+  "subtitle": "A numbered place in the collection with a title but no surviving words.",
+  "pali_name": "[Dutiyaambasutta]",
+  "category": "Monks and nuns",
+  "tags": [
+    "community"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:10:57.477Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0586,
+    "output_tokens": 1513
+  },
+  "passages": [
+    {
+      "from": "an4.106:1.1",
+      "to": "an4.106:1.1",
+      "en": "*(There's no talk to read here. This number has a title, \"Mangoes (2nd),\" but none of the available editions has any text for it.)*",
+      "pali": "()",
+      "sujato": "(This is a ghost sutta: there is no text for it in any available editions.)"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli segment is empty: just \"()\". The only passage is an editorial note based on Sujato's note that no available edition has a text. I didn't reconstruct a talk from the neighbouring suttas. Do you want to publish this as a page, or leave the number out or fold it into a note on AN 4.105?",
+      "The Pāli title, Dutiyaambasutta, is in square brackets in the source, which suggests that editors supplied it. The page title here is based on it.",
+      "I left \"Told in plain modern English.\" off the subtitle because nothing is being told. Add it back if the site needs it on every page.",
+      "The Pāli segment is empty, so there is no teaching to check. Should this number be published as a page at all, or just be mentioned in a note on the mango talk before it (AN 4.105)?",
+      "The title \"Mangoes (2nd)\" is not in the segment supplied. Please confirm it against the Pāli title in the edition (probably Dutiyaambasutta), and check that the wording isn't simply Sujato's English title.",
+      "The category and tag are placeholders, chosen on the assumption that this talk was a companion to the mango talk before it, which compares kinds of people by how they look and what they understand. Nothing in the text itself supports them.",
+      "The subtitle doesn't end with the usual \"Told in plain modern English.\" That seems right, since nothing is being told, but an editor should confirm the exception."
+    ]
+  }
+}

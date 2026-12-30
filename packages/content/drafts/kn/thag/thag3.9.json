@@ -1,0 +1,77 @@
+{
+  "uid": "thag3.9",
+  "status": "AI draft, not reviewed",
+  "title": "Alone in the Forest",
+  "subtitle": "Three short verses by the monk Yasoja, on living with little, putting up with insects, and keeping company. Told in plain modern English.",
+  "pali_name": "Yasojattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "solitude",
+    "simple living",
+    "patience",
+    "nature"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:16:19.510Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0856,
+    "output_tokens": 2305
+  },
+  "passages": [
+    {
+      "from": "thag3.9:1.1",
+      "to": "thag3.9:1.4",
+      "en": "> \"His limbs are like the knotted stems of the kāla plant.  \n> He's thin, and his veins show all over.  \n> He knows the right amount to eat and drink,  \n> and his mind isn't downcast.\"",
+      "pali": "“Kālapabbaṅgasaṅkāso, kiso dhamanisanthato; Mattaññū annapānamhi, adīnamānaso naro”.",
+      "sujato": "“With knobbly knees, thin and veiny, eating and drinking but little— this person’s spirit is undaunted.”"
+    },
+    {
+      "from": "thag3.9:2.1",
+      "to": "thag3.9:2.4",
+      "en": "> \"Bitten by flies and mosquitoes  \n> in the wilds, in the great forest,  \n> like an elephant at the front of the battle,  \n> stay mindful and bear it there.",
+      "pali": "“Phuṭṭho ḍaṁsehi makasehi, araññasmiṁ brahāvane; Nāgo saṅgāmasīseva, sato tatrādhivāsaye.",
+      "sujato": "“Pestered by flies and mosquitoes in the wilds, the formidable forest, one should mindfully endure, like an elephant at the head of the battle."
+    },
+    {
+      "from": "thag3.9:3.1",
+      "to": "thag3.9:3.4",
+      "en": "> \"One alone is like Brahmā, the high god.  \n> Two are like a pair of gods.  \n> Three are like a village.  \n> Any more than that is an uproar.\"",
+      "pali": "Yathā brahmā tathā eko, yathā devo tathā duve; Yathā gāmo tathā tayo, kolāhalaṁ tatuttarin”ti.",
+      "sujato": "A monk alone is like the supreme Divinity; a pair of monks are like gods; three are like a village; and more than that is a rabble.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag3.9:3.5",
+      "pali": "… Yasojo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag3.9:1.1",
+        "problem": "\"Knotted kāla stems\" leaves an unknown Pāli word unexplained, so a new reader can't tell that it's a plant, and \"there's nothing downcast in his mind\" is stiff.",
+        "pali": "Kālapabbaṅgasaṅkāso ... adīnamānaso naro",
+        "before": "> \"His limbs are like knotted kāla stems.  \n> He's thin, and his veins show all over.  \n> He knows the right amount to eat and drink,  \n> and there's nothing downcast in his mind.\""
+      }
+    ],
+    "open_questions": [
+      "1.1 Kālapabbaṅgasaṅkāso: kāla is read here as the name of a plant with knotted joints (the commentary's kind of explanation), so the limbs look like its stems. It could also be read as 'black' or 'dark'. Sujato has 'knobbly knees'. The plant is not securely identified, so the Pāli name is kept.",
+      "1.1-1.4: The Pāli closes the quotation after the first verse and opens a new one at the second, which may mean the first verse is spoken by someone else (possibly the Buddha, praising Yasoja). The text names no speaker, so the translation keeps the break in quotation marks and adds nothing. The subtitle credits all three verses to Yasoja, following the title of the collection; please check this.",
+      "1.3 Mattaññū means knowing the right amount. Sujato has 'eating and drinking but little'. The more literal sense is used here.",
+      "3.1-3.3: The Pāli does not say who the 'one', 'two' and 'three' are. Sujato supplies 'monk'. It is left open here.",
+      "3.4 kolāhala is an uproar or commotion. Sujato has 'rabble', which describes the people instead of the noise.",
+      "1.1 kālapabbaṅgasaṅkāso: the draft takes kāla (kālā) as the name of a plant with knotted joints, while Sujato gives only \"knobbly knees\". Should the plant name stay, or would \"a knotted plant stem\" be enough?",
+      "3.2 yathā devo tathā duve: devo is singular, so the line literally says two are \"like a god\". The draft reads it as two gods together, which fits the sense. Is \"a pair of gods\" acceptable?"
+    ]
+  }
+}

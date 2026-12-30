@@ -1,0 +1,60 @@
+{
+  "uid": "ja68",
+  "status": "AI draft, not reviewed",
+  "title": "Trusting Someone You've Never Met",
+  "subtitle": "A single verse from the stories of the Buddha's past lives, on trusting a stranger. Told in plain modern English.",
+  "pali_name": "8. Sāketajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "friendship",
+    "faith"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:31:32.291Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0709,
+    "output_tokens": 2006
+  },
+  "passages": [
+    {
+      "from": "ja68:1.1",
+      "to": "ja68:1.4",
+      "en": "> When your mind feels at home with someone,  \n> and your heart, too, warms to him,  \n> you may well put your trust in him,  \n> even a man you've never seen before.",
+      "pali": "Yasmiṁ mano nivisati, cittañcāpi pasīdati; Adiṭṭhapubbake pose, kāmaṁ tasmimpi vissase”ti.",
+      "sujato": "In whom the mind settles, and the heart too is confident— gladly one would trust in that man not seen before."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja68:2.1",
+      "pali": "Sāketajātakaṁ aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja68:1.1",
+        "problem": "\"Your heart is sure of him too\" can be read as \"sure of him as well as of others\" and already says he is trusted, which makes the verse circular, while the Pāli says the heart, as well as the mind, warms to him; \"gladly\" also repeats Sujato's word.",
+        "pali": "cittañcāpi pasīdati; ... kāmaṁ tasmimpi vissase",
+        "before": "> When your mind feels at home with someone,  \n> and your heart is sure of him too,  \n> you'd gladly put your trust even in him,  \n> a man you've never seen before."
+      }
+    ],
+    "open_questions": [
+      "Only the verse was supplied. The Pāli ends with a closing quote mark (ti), so someone is speaking, but the segments don't say who. The traditional prose commentary gives the setting (as I recall it, an old brahmin at Sāketa greets the Buddha as his son, and the Buddha explains they were related in many past lives). I left this out because it isn't in the source segments. Do you want a short italic note about it?",
+      "\"Nivisati\" (settles, comes to rest) is translated as \"feels at home with\". \"Pasīdati\" can mean to be confident, to be pleased, or to become clear and calm. I chose \"is sure of him\", which fits the verse's point about trust.",
+      "\"Kāmaṁ\" can mean \"gladly, willingly\" or \"certainly, by all means\". I followed \"gladly\", as Sujato does. The optative \"vissase\" could also be read as advice (\"you should trust\") rather than \"you would trust\".",
+      "\"Pose\" means a man or a person. I kept \"man\" and \"him\", but the verse may be meant as a general saying about anyone.",
+      "kāmaṁ with the optative vissase can mean \"one would gladly trust\" (describing what people do) or \"one may well trust\" (giving permission). The correction uses \"may well\"; a Pāli reader should confirm which fits best.",
+      "pasīdati covers being pleased, clear, and confident. The correction uses \"warms to him\", since trust itself comes only in the last line; a Pāli reader may prefer a word closer to confidence."
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "uid": "an10.194",
+  "status": "AI draft, not reviewed",
+  "title": "What to Practice and What Not to Practice",
+  "subtitle": "Ten things not to make a habit of, and their ten opposites. Told in plain modern English.",
+  "pali_name": "Āsevitabbadhammasutta",
+  "category": "Everyday life",
+  "tags": [
+    "speech",
+    "violence",
+    "honesty",
+    "sex",
+    "eightfold path"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:57:55.765Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0871,
+    "output_tokens": 2356
+  },
+  "passages": [
+    {
+      "from": "an10.194:1.1",
+      "to": "an10.194:1.2",
+      "en": "The Buddha said to the monks:\n\n\"I'll teach you what to practice and what not to practice. Listen, and pay close attention.",
+      "pali": "“Āsevitabbañca vo, bhikkhave, dhammaṁ desessāmi nāsevitabbañca. Taṁ suṇātha …pe…",
+      "sujato": "“I will teach you the principle to cultivate and the principle not to cultivate. …"
+    },
+    {
+      "from": "an10.194:1.3",
+      "to": "an10.194:1.6",
+      "heading": "What Not to Practice",
+      "en": "\"What shouldn't you practice?\n\n1. Killing living beings\n2. Stealing\n3. Sexual misconduct\n4. Lying\n5. Speaking to divide people\n6. Speaking harshly\n7. Talking nonsense\n8. Longing for what belongs to others\n9. Ill will\n10. Seeing things wrongly\n\n\"That's what you shouldn't practice.",
+      "pali": "katamo ca, bhikkhave, nāsevitabbo dhammo? Pāṇātipāto …pe… micchādiṭṭhi— ayaṁ vuccati, bhikkhave, nāsevitabbo dhammo.",
+      "sujato": "And what is the principle not to cultivate? Killing living creatures … wrong view. This is called the principle not to cultivate."
+    },
+    {
+      "from": "an10.194:2.1",
+      "to": "an10.194:2.4",
+      "heading": "What to Practice",
+      "en": "\"And what should you practice?\n\n1. Not killing living beings\n2. Not stealing\n3. Not committing sexual misconduct\n4. Not lying\n5. Not speaking to divide people\n6. Not speaking harshly\n7. Not talking nonsense\n8. Not longing for what belongs to others\n9. Having no ill will\n10. Seeing clearly\n\n\"That's what you should practice.\"\n\n*(Seeing clearly is often called Right View.)*",
+      "pali": "Katamo ca, bhikkhave, āsevitabbo dhammo? Pāṇātipātā veramaṇī …pe… sammādiṭṭhi— ayaṁ vuccati, bhikkhave, āsevitabbo dhammo”ti.",
+      "sujato": "And what is the principle to cultivate? Not killing living creatures … right view. This is called the principle to cultivate.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.194:2.5",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.194:1.1",
+        "problem": "The closing quote mark ends the Buddha's speech while he is still talking, \"Monks\" is said twice in a row, and the abbreviated call to listen is cut short instead of finished.",
+        "pali": "Taṁ suṇātha …pe… (the full formula continues: sādhukaṁ manasi karotha)",
+        "before": "The Buddha said to the monks:\n\n\"Monks, I'll teach you what to practice and what not to practice. Listen to this.\""
+      },
+      {
+        "from": "an10.194:1.3",
+        "problem": "The closing quote mark after the last line ends the speech, but the same speaker goes straight on in the next passage; the opening question is also stiff.",
+        "pali": "ayaṁ vuccati, bhikkhave, nāsevitabbo dhammo. (the quotation closes only at 2.4, āsevitabbo dhammo”ti)",
+        "before": "\"What should you not practice?\n\n1. Killing living beings\n2. Stealing\n3. Sexual misconduct\n4. Lying\n5. Speaking to divide people\n6. Speaking harshly\n7. Talking nonsense\n8. Longing for what belongs to others\n9. Ill will\n10. Seeing things wrongly\n\n\"That's what you should not practice.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli gives only the first and last items of each list, with …pe… between them. The eight missing items are filled in from the standard list of ten courses of action used in the neighbouring talks. Please check this against the full version earlier in the chapter.",
+      "The Pāli abbreviates the opening after 'Listen to this' (Taṁ suṇātha …pe…). The usual formula continues with 'pay close attention, and I will speak' and the monks' reply. I left these out because the text doesn't spell them out.",
+      "The Pāli names no speaker outside the quotation. 'The Buddha said to the monks' is supplied from the address 'bhikkhave' and the usual setting, as in the published talks.",
+      "Āsevitabba means something to be cultivated, or done repeatedly. I used 'practice' for it. Dhamma here means a thing or principle, not the teaching, so it is carried by 'what'.",
+      "The …pe… at 1.2 probably also covers the stock exchange in which the monks answer \"Yes, sir\" and the Buddha begins. Should that reply be written out, or is it fine to leave it out as formula?"
+    ]
+  }
+}

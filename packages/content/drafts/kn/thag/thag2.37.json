@@ -1,0 +1,67 @@
+{
+  "uid": "thag2.37",
+  "status": "AI draft, not reviewed",
+  "title": "A Night for Staying Awake",
+  "subtitle": "Two short verses linked to the monk Soṇa Poṭiriya, about staying awake at night and refusing to live in defeat. Told in plain modern English.",
+  "pali_name": "Soṇapoṭiriyattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "effort",
+    "laziness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:15:10.751Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0852,
+    "output_tokens": 2501
+  },
+  "passages": [
+    {
+      "from": "thag2.37:1.1",
+      "to": "thag2.37:1.4",
+      "en": "> \"It's not time to sleep yet.  \n> The night is wearing a garland of stars.  \n> For someone who understands,  \n> this night is for staying awake.\"",
+      "pali": "“Na tāva supituṁ hoti, ratti nakkhattamālinī; Paṭijaggitumevesā, ratti hoti vijānatā”.",
+      "sujato": "Night, with her garland of stars, is not only for sleeping. For those who know, this night is really for waking."
+    },
+    {
+      "from": "thag2.37:2.1",
+      "to": "thag2.37:2.4",
+      "en": "> \"If I fell from an elephant's back  \n> and another elephant trampled me,  \n> I'd be better off dying in battle  \n> than living on defeated.\"",
+      "pali": "“Hatthikkhandhāvapatitaṁ, kuñjaro ce anukkame; Saṅgāme me mataṁ seyyo, yañce jīve parājito”ti.",
+      "sujato": "Were I to fall from the back of an elephant, trampled by the tuskers that follow, better for me to die in battle, than to live on in defeat."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.37:2.5",
+      "pali": "… Soṇo poṭiriyo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.37:1.1",
+        "problem": "\"Isn't just for sleeping\" follows Sujato's \"not only\" and allows that the night is partly for sleep, but the Pāli says it is not yet time to sleep and that this night is for staying awake; \"a night like this\" also blurs \"this night\".",
+        "pali": "Na tāva supituṁ hoti … Paṭijaggitumevesā, ratti hoti vijānatā",
+        "before": "> \"The night, wearing her garland of stars,  \n> isn't just for sleeping.  \n> For someone who understands,  \n> a night like this is for staying awake.\""
+      }
+    ],
+    "open_questions": [
+      "Who is speaking: the Pāli puts each verse in its own quotation marks but names no speaker. As I recall it, the traditional commentary gives the first verse to the Buddha, urging Soṇa on, and the second to Soṇa in reply. I haven't checked the commentary here. The translation keeps two separate quotations and names nobody. Should a short italic note be added?",
+      "1.1, 'na tāva supituṁ hoti': 'tāva' could mean 'not yet time to sleep' or 'not just for sleeping'. I chose the second, which fits the night as the subject and the contrast with 1.3. Sujato reads it the same way.",
+      "2.1-2.2: the grammar is loose. 'Avapatitaṁ' (fallen) has no stated noun, and I take it as the speaker, matching 'me' in 2.3. 'Kuñjaro' (elephant) is singular, so I have one elephant where Sujato has several. 'Anukkame' could mean 'come after' or 'step on'. I chose 'trampled', and 'another' is my inference, since the Pāli doesn't say whether it is the same elephant he fell from.",
+      "Does \"na tāva\" in 1.1 mean \"not yet\" (the reading chosen here) or a plain emphatic \"not at all\"? Neither supports \"not only\".",
+      "In 2.2, \"kuñjaro ce anukkame\" has a single elephant and does not say whether it is another one or the one he fell from. The draft's \"another elephant\" is a reasonable inference from \"anukkame\" (come after, step on), but a Pāli reader should confirm it.",
+      "The source puts the two verses in separate quotation marks, which suggests two speakers. The commentary tradition appears to give the first to the Buddha, rousing Soṇa, and the second to Soṇa in reply. Should the subtitle or a short note say so? The verses themselves do not name a speaker."
+    ]
+  }
+}

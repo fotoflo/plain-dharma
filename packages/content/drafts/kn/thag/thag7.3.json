@@ -1,0 +1,103 @@
+{
+  "uid": "thag7.3",
+  "status": "AI draft, not reviewed",
+  "title": "Bhadda, Ordained at Seven",
+  "subtitle": "A monk named Bhadda remembers how his parents gave him to the Buddha when he was a boy. Told in plain modern English.",
+  "pali_name": "Bhaddattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "family",
+    "freedom",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:19:14.503Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1231,
+    "output_tokens": 3375
+  },
+  "passages": [
+    {
+      "from": "thag7.3:1.1",
+      "to": "thag7.3:1.4",
+      "en": "> I was an only child,  \n> dear to my mother, dear to my father.  \n> It took many vows and rituals,  \n> and many prayers, for them to have me.",
+      "pali": "“Ekaputto ahaṁ āsiṁ, piyo mātu piyo pitu; Bahūhi vatacariyāhi, laddho āyācanāhi ca.",
+      "sujato": "I was an only child, loved by my mother and father. They had me by practicing many supplications and observances."
+    },
+    {
+      "from": "thag7.3:2.1",
+      "to": "thag7.3:2.4",
+      "en": "> They cared about me.  \n> They wanted what was good for me and wished me well.  \n> So the two of them, father and mother,  \n> brought me to the Buddha.",
+      "pali": "Te ca maṁ anukampāya, atthakāmā hitesino; Ubho pitā ca mātā ca, buddhassa upanāmayuṁ.",
+      "sujato": "Out of sympathy for me wishing me well and wanting the best for me, my mother and father took me to see the Buddha."
+    },
+    {
+      "from": "thag7.3:3.1",
+      "to": "thag7.3:3.4",
+      "en": "> \"We had a hard time getting this son.  \n> He's delicate, and he's been raised in comfort.  \n> Lord, we give him to you,  \n> to serve you, the victor.\"",
+      "pali": "‘Kicchā laddho ayaṁ putto, sukhumālo sukhedhito; Imaṁ dadāma te nātha, jinassa paricārakaṁ’.",
+      "sujato": "“We had this son with difficulty; he is delicate and pampered. We offer him to you, Lord, to attend upon the victor.”"
+    },
+    {
+      "from": "thag7.3:4.1",
+      "to": "thag7.3:4.4",
+      "en": "> The Teacher accepted me  \n> and said to Ānanda:  \n> \"Make him a novice monk, and be quick.  \n> This one will be a thoroughbred.\"",
+      "pali": "Satthā ca maṁ paṭiggayha, ānandaṁ etadabravi; ‘Pabbājehi imaṁ khippaṁ, hessatyājāniyo ayaṁ’.",
+      "sujato": "The teacher, having accepted me, declared to Ānanda: “Quickly give him the going-forth— this one will be a thoroughbred!”"
+    },
+    {
+      "from": "thag7.3:5.1",
+      "to": "thag7.3:5.4",
+      "en": "> Once the Teacher had seen me made a novice,  \n> he, the victor, went into his hut.  \n> Before the sun had set,  \n> my mind was free.",
+      "pali": "Pabbājetvāna maṁ satthā, vihāraṁ pāvisī jino; Anoggatasmiṁ sūriyasmiṁ, tato cittaṁ vimucci me.",
+      "sujato": "After he, the Teacher, had sent me forth, the victor entered his dwelling. Before the sun set my mind was freed."
+    },
+    {
+      "from": "thag7.3:6.1",
+      "to": "thag7.3:6.4",
+      "en": "> Then the Teacher did not turn me away.  \n> When he came out from meditating alone,  \n> he said to me, \"Come, Bhadda!\"  \n> That was my full ordination.",
+      "pali": "Tato satthā nirākatvā, paṭisallānavuṭṭhito; ‘Ehi bhaddā’ti maṁ āha, sā me āsūpasampadā.",
+      "sujato": "Consequently, the Teacher didn’t neglect me; when he came out from seclusion, he said: “Come Bhadda!” That was my ordination."
+    },
+    {
+      "from": "thag7.3:7.1",
+      "to": "thag7.3:7.4",
+      "en": "> I was seven years old  \n> when I was fully ordained.  \n> I've reached the three knowledges.  \n> Oh, how good the teaching is!\n\n*(The three knowledges are remembering your past lives, seeing how beings die and are born again according to what they've done, and knowing that what kept you bound to suffering has ended.)*",
+      "pali": "Jātiyā sattavassena, laddhā me upasampadā; Tisso vijjā anuppattā, aho dhammasudhammatā”ti.",
+      "sujato": "At seven years old I received ordination. I’ve attained the three knowledges; oh, the clear rightness of the teaching!"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag7.3:7.5",
+      "pali": "… Bhaddo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag7.3:6.1",
+        "problem": "\"The Teacher didn't neglect me\" repeats Sujato's wording, and the \"then\" that links this to the evening he was freed was dropped.",
+        "pali": "Tato satthā nirākatvā",
+        "before": "> The Teacher didn't neglect me.  \n> When he came out from meditating alone,  \n> he said to me, \"Come, Bhadda!\"  \n> That was my full ordination."
+      }
+    ],
+    "open_questions": [
+      "6.1 nirākatvā: the form is difficult. I read it as satthā + anirākatvā, 'not having neglected', which agrees with Sujato. The Pāli has no stated object, so 'me' is supplied from context. Without the elided negative it would mean 'having set aside'. Worth checking against the commentary.",
+      "4.3 and 5.1 pabbājehi / pabbājetvāna: this is the first step, leaving home, as distinct from the full ordination (upasampadā) in verses 6 and 7. I used 'novice' to keep the two apart, though the Pāli has no separate word for novice here. In 5.1 the Teacher is the grammatical subject, but verse 4 has him telling Ānanda to do it, so I wrote 'had seen me made a novice'.",
+      "1.3 vatacariyāhi: 'vows and rituals' covers religious observances taken on in order to have a child. The Pāli does not say which ones.",
+      "7.4 dhammasudhammatā: literally 'the good-teaching-ness of the teaching'. I took it as a cry of praise for how good the teaching is. Sujato takes it as its 'clear rightness'.",
+      "6.1 nirākatvā: the form looks like a plain absolutive, \"having set aside\" or \"having put away\", with no object stated. The draft and Sujato take it as a negative, \"not neglecting (me)\". Should it be read that way, or as the Teacher setting something else aside, such as his meditation, before he came out?",
+      "4.3 and 5.1 pabbājehi / pabbājetvāna: the Pāli only says \"have him go forth\". The draft uses \"novice\" to keep this apart from the full ordination (upasampadā) in 6.4 and 7.2. Is that explanatory word acceptable here?"
+    ]
+  }
+}

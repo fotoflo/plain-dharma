@@ -1,0 +1,68 @@
+{
+  "uid": "an10.178",
+  "status": "AI draft, not reviewed",
+  "title": "What's Good and What's Not",
+  "subtitle": "The Buddha lists ten things that aren't good, and ten that are. Told in plain modern English.",
+  "pali_name": "Sādhusutta",
+  "category": "Everyday life",
+  "tags": [
+    "speech",
+    "honesty",
+    "violence",
+    "sex",
+    "greed"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:56:41.391Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0767,
+    "output_tokens": 1592
+  },
+  "passages": [
+    {
+      "from": "an10.178:1.1",
+      "to": "an10.178:1.4",
+      "en": "\"Monks,\" said the Buddha, \"I'll teach you what's good and what's not good. Listen, and pay close attention. I'll tell you.\"\n\n\"Yes, sir,\" the monks answered.\n\nThe Buddha said:",
+      "pali": "“Sādhuñca vo, bhikkhave, desessāmi asādhuñca. Taṁ suṇātha, sādhukaṁ manasi karotha, bhāsissāmī”ti. “Evaṁ, bhante”ti kho te bhikkhū bhagavato paccassosuṁ. Bhagavā etadavoca:",
+      "sujato": "“Mendicants, I will teach you what is good and what is not good. Listen and apply your mind well, I will speak.” “Yes, sir,” they replied. The Buddha said this:"
+    },
+    {
+      "from": "an10.178:2.1",
+      "to": "an10.178:2.3",
+      "en": "\"What's not good, monks?\n\n1. Killing living beings\n2. Stealing\n3. Sexual misconduct\n4. Lying\n5. Saying things that turn people against each other\n6. Speaking harshly\n7. Talking nonsense\n8. Longing for what other people have\n9. Ill will\n10. Seeing things wrongly\n\n\"That, monks, is what's called not good.",
+      "pali": "“Katamañca, bhikkhave, asādhu? Pāṇātipāto, adinnādānaṁ, kāmesumicchācāro, musāvādo, pisuṇā vācā, pharusā vācā, samphappalāpo, abhijjhā, byāpādo, micchādiṭṭhi— idaṁ vuccati, bhikkhave, asādhu.",
+      "sujato": "“And what, mendicants, is not good? Killing living creatures, stealing, and sexual misconduct; speech that’s false, backbiting, harsh, or nonsensical; covetousness, ill will, and wrong view. This is called what is not good."
+    },
+    {
+      "from": "an10.178:3.1",
+      "to": "an10.178:3.3",
+      "en": "\"And what's good, monks?\n\n1. Not killing living beings\n2. Not stealing\n3. Staying away from sexual misconduct\n4. Not lying\n5. Not saying things that turn people against each other\n6. Not speaking harshly\n7. Not talking nonsense\n8. Not longing for what other people have\n9. Having no ill will\n10. Seeing clearly\n\n\"That, monks, is what's called good.\"\n\n*(Seeing clearly is often called Right View, the first step of the Noble Eightfold Path.)*",
+      "pali": "Katamañca, bhikkhave, sādhu? Pāṇātipātā veramaṇī, adinnādānā veramaṇī, kāmesumicchācārā veramaṇī, musāvādā veramaṇī, pisuṇāya vācāya veramaṇī, pharusāya vācāya veramaṇī, samphappalāpā veramaṇī, anabhijjhā, abyāpādo, sammādiṭṭhi— idaṁ vuccati, bhikkhave, sādhū”ti.",
+      "sujato": "And what is good? Refraining from killing living creatures, stealing, and sexual misconduct; refraining from speech that’s false, divisive, harsh, or nonsensical; contentment, good will, and right view. This is called what is good.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.178:3.4",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Abhijjhā (2.2) can mean covetousness or longing in general. I used \"longing for what other people have\", following the fuller explanation of the ten actions in AN 10.176, where it means wanting someone else's belongings. This talk does not spell it out.",
+      "Anabhijjhā and abyāpādo (3.2) are negative in form. Sujato has \"contentment\" and \"good will\"; I kept them as the absence of longing and ill will, to stay close to the Pāli and keep the pairs exact.",
+      "Micchādiṭṭhi and sammādiṭṭhi (2.2, 3.2) are rendered \"seeing things wrongly\" and \"seeing clearly\", using the house term for right view. In the fuller explanation of the ten actions, the wrong view meant is specifically denying things such as the results of actions and a next world, which the plain wording does not show.",
+      "In this list of ten, micchādiṭṭhi and sammādiṭṭhi are spelled out elsewhere (e.g. AN 10.176) as denying or accepting that giving matters, that actions have results, and that there is another world. Are 'Seeing things wrongly' and 'Seeing clearly', with the note linking the second to the Eightfold Path, enough here, or should the wording point more to what a person believes?"
+    ]
+  }
+}

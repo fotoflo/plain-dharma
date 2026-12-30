@@ -1,0 +1,65 @@
+{
+  "uid": "sn22.23",
+  "status": "AI draft, not reviewed",
+  "title": "What to Understand Completely",
+  "subtitle": "The Buddha names five things to understand completely, and says what complete understanding is. Told in plain modern English.",
+  "pali_name": "Pariññasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:58:31.050Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0629,
+    "output_tokens": 1174
+  },
+  "passages": [
+    {
+      "from": "sn22.23:1.1",
+      "to": "sn22.23:1.3",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, I'll teach you which things need to be completely understood, and what complete understanding is. Listen.",
+      "pali": "Sāvatthinidānaṁ. “Pariññeyye ca, bhikkhave, dhamme desessāmi pariññañca. Taṁ suṇātha.",
+      "sujato": "At Sāvatthī. “Mendicants, I will teach you the things that should be completely understood, and complete understanding. Listen …"
+    },
+    {
+      "from": "sn22.23:1.4",
+      "to": "sn22.23:1.6",
+      "en": "\"Which things need to be completely understood?\n\n1. The body\n2. Feelings\n3. Perceptions\n4. Impulses\n5. Awareness\n\n\"These are the things that need to be completely understood.",
+      "pali": "Katame ca, bhikkhave, pariññeyyā dhammā? Rūpaṁ, bhikkhave, pariññeyyo dhammo, vedanā pariññeyyo dhammo, saññā pariññeyyo dhammo, saṅkhārā pariññeyyo dhammo, viññāṇaṁ pariññeyyo dhammo. Ime vuccanti, bhikkhave, pariññeyyā dhammā.",
+      "sujato": "And what things should be completely understood? Form, feeling, perception, choices, and consciousness. These are called the things that should be completely understood."
+    },
+    {
+      "from": "sn22.23:1.7",
+      "to": "sn22.23:1.9",
+      "en": "\"And what is complete understanding? It's the end of wanting, the end of hatred, and the end of confusion. That's what is called complete understanding.\"",
+      "pali": "Katamā ca, bhikkhave, pariññā? Yo, bhikkhave, rāgakkhayo dosakkhayo mohakkhayo. Ayaṁ vuccati, bhikkhave, pariññā”ti.",
+      "sujato": "And what is complete understanding? The ending of greed, hate, and delusion. This is called complete understanding.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn22.23:1.10",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.1: The Pāli gives only the short tag 'Sāvatthinidānaṁ' (set at Sāvatthī). The opening has been filled out to 'The Buddha was staying at Sāvatthī, and he said to the monks', without naming Jeta's Grove, since the text here doesn't.",
+      "1.8: 'Rāga' is translated as 'wanting' to match the published talks' wanting, hatred, and confusion. 'Lust' or 'greed' would be narrower alternatives.",
+      "1.8: The Pāli defines complete understanding (pariññā) as the ending of rāga, dosa and moha themselves, where a reader might expect a kind of knowledge. The translation keeps this as stated, without explaining it.",
+      "At 1.8 the Pāli defines complete understanding (pariññā) as the ending (khaya) of wanting, hatred and confusion, which is a result rather than an act of knowing. The draft keeps this literally and without comment. Should a short italic note say that the five items are the five khandhas, since a new reader may not recognise the list?"
+    ]
+  }
+}

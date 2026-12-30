@@ -1,0 +1,83 @@
+{
+  "uid": "ud8.4",
+  "status": "AI draft, not reviewed",
+  "title": "Nothing to Lean On",
+  "subtitle": "A few short lines from the Buddha on nirvana, where leaning stops and suffering ends. Told in plain modern English.",
+  "pali_name": "Catutthanibbānapaṭisaṁyuttasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "suffering",
+    "rebirth",
+    "peace"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:19:05.816Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0915,
+    "output_tokens": 2251
+  },
+  "passages": [
+    {
+      "from": "ud8.4:1.1",
+      "to": "ud8.4:1.2",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery that Anāthapiṇḍika had given.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery."
+    },
+    {
+      "from": "ud8.4:1.3",
+      "to": "ud8.4:1.4",
+      "en": "He was giving the monks a talk about nirvana. He taught them, encouraged them, stirred them up, and filled them with joy. The monks took it seriously. They paid attention, put their whole mind to it, and listened closely to the teaching.",
+      "pali": "Tena kho pana samayena bhagavā bhikkhū nibbānapaṭisaṁyuttāya dhammiyā kathāya sandasseti samādapeti samuttejeti sampahaṁseti. Tedha bhikkhū aṭṭhiṁ katvā manasi katvā sabbaṁ cetaso samannāharitvā ohitasotā dhammaṁ suṇanti.",
+      "sujato": "Now at that time the Buddha was educating, encouraging, firing up, and inspiring the mendicants with a Dhamma talk about extinguishment. And those mendicants were paying attention, applying the mind, concentrating wholeheartedly, and actively listening."
+    },
+    {
+      "from": "ud8.4:2.1",
+      "to": "ud8.4:2.1",
+      "en": "The Buddha saw what this meant, and he was moved to say:",
+      "pali": "Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi:",
+      "sujato": "Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment:"
+    },
+    {
+      "from": "ud8.4:3.1",
+      "to": "ud8.4:3.7",
+      "en": "> \"If you lean on something, you waver.  \n> If you don't lean on anything, you don't waver.  \n> When there's no wavering, there's calm.  \n> When there's calm, there's no pull toward anything.  \n> When there's no pull, there's no coming and going.  \n> When there's no coming and going, there's no dying and being reborn.  \n> When there's no dying and being reborn,  \n> there's no here, no hereafter, and nothing between the two.  \n> This itself is the end of suffering.\"",
+      "pali": "“Nissitassa calitaṁ, anissitassa calitaṁ natthi. Calite asati passaddhi, passaddhiyā sati nati na hoti. Natiyā asati āgatigati na hoti. Āgatigatiyā asati cutūpapāto na hoti. Cutūpapāte asati nevidha na huraṁ na ubhayamantarena. Esevanto dukkhassā”ti.",
+      "sujato": "“For the dependent there is quivering. For the independent there’s no quivering. When there’s no quivering there is tranquility. When there is tranquility there’s no inclination. When there’s no inclination, there’s no coming and going. When there’s no coming and going, there’s no passing away and reappearing. When there’s no passing away and reappearing there’s no this life or the next or between the two. Just this is the end of suffering.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud8.4:3.8",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ud8.4:3.1",
+        "problem": "\"No beyond\" is vague and hides that huraṁ means the next life (it could even be misread as nirvana, \"the beyond\"), and the last line repeats Sujato's \"Just this is the end of suffering\" word for word.",
+        "pali": "nevidha na huraṁ na ubhayamantarena. Esevanto dukkhassā",
+        "before": "> \"If you lean on something, you waver.  \n> If you don't lean on anything, you don't waver.  \n> When there's no wavering, there's calm.  \n> When there's calm, there's no pull toward anything.  \n> When there's no pull, there's no coming and going.  \n> When there's no coming and going, there's no dying and being reborn.  \n> When there's no dying and being reborn,  \n> there's no here, no beyond, and no in between the two.  \n> Just this is the end of suffering.\""
+      }
+    ],
+    "open_questions": [
+      "3.1: nissita ('dependent, supported') is translated as 'lean on something'. The commentary takes it as depending on things through craving and views. The Pāli doesn't say what is leaned on, so the translation leaves it open.",
+      "3.3: nati (literally 'bending, inclination') is translated as 'pull toward anything'. The commentary explains it as craving, but the usual house word 'craving' was not used because the Pāli word here is different.",
+      "3.6: ubhayamantarena ('between the two') is read by some as a state between death and the next birth. The Theravāda commentary rejects that and takes the phrase as simply denying both. The translation keeps the literal wording. 'Here' and 'beyond' (idha, huraṁ) are usually understood as this world and the next.",
+      "1.2: the Pāli says only 'Anāthapiṇḍika's monastery'. That he gave it is common knowledge, not stated in this text.",
+      "3.3 nati (literally \"bending\" or \"inclination\") is given as \"pull toward anything\". The commentary takes it as craving that bends the mind toward existence. Is \"pull\" clear enough, or would \"leaning toward anything\" be better, even though it would blur with nissita (\"lean on\") in 3.1?",
+      "3.6 ubhayamantarena (\"between the two\") is read by some as a state between death and rebirth, while the Theravāda commentary rejects that and takes the phrase as only ruling out any other place. The translation leaves it open. Should a note say so?"
+    ]
+  }
+}

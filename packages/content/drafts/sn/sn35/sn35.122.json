@@ -1,0 +1,89 @@
+{
+  "uid": "sn35.122",
+  "status": "AI draft, not reviewed",
+  "title": "The Chain and What It Holds On To",
+  "subtitle": "The Buddha explains the difference between the things that can chain us and the chain itself. Told in plain modern English.",
+  "pali_name": "Saṁyojaniyadhammasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "desire",
+    "craving",
+    "greed"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:34:48.224Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0936,
+    "output_tokens": 2473
+  },
+  "passages": [
+    {
+      "from": "sn35.122:1.1",
+      "to": "sn35.122:1.3",
+      "en": "The Buddha said to the monks:\n\n\"Monks, I'll teach you about the things that can chain you, and about the chain. Listen.\n\n\"What are the things that can chain you? And what is the chain?",
+      "pali": "“Saṁyojaniye ca, bhikkhave, dhamme desessāmi saṁyojanañca. Taṁ suṇātha. Katame ca, bhikkhave, saṁyojaniyā dhammā, katamañca saṁyojanaṁ?",
+      "sujato": "“Mendicants, I will teach you the things that tighten the fetters, and the fetter. Listen … What are the things that tighten the fetters? And what is the fetter?"
+    },
+    {
+      "from": "sn35.122:1.4",
+      "to": "sn35.122:1.6",
+      "en": "\"There are sights known by the eye that are likable, lovely, and pleasing, that look attractive, are tied up with pleasure, and stir up desire. These are called the things that can chain you.\n\n\"The desire and greed for them is the chain.",
+      "pali": "Santi, bhikkhave, cakkhuviññeyyā rūpā iṭṭhā kantā manāpā piyarūpā kāmūpasaṁhitā rajanīyā. Ime vuccanti, bhikkhave, saṁyojaniyā dhammā. Yo tattha chandarāgo, taṁ tattha saṁyojanaṁ …pe…",
+      "sujato": "There are sights known by the eye, which are likable, desirable, agreeable, pleasant, sensual, and arousing. These are called the things that tighten the fetters. The desire and greed for them is the fetter."
+    },
+    {
+      "from": "sn35.122:1.7",
+      "to": "sn35.122:1.7",
+      "en": "\"There are sounds that the ear knows, smells that the nose knows, tastes that the tongue knows, and touches that the body knows. It's the same with each of them: the ones that are likable and stir up desire are the things that can chain you, and the desire and greed for them is the chain.",
+      "pali": "santi, bhikkhave, jivhāviññeyyā rasā …pe…",
+      "sujato": "There are sounds … smells … tastes … touches …"
+    },
+    {
+      "from": "sn35.122:1.8",
+      "to": "sn35.122:1.10",
+      "en": "\"And there are thoughts known by the mind that are likable, lovely, and pleasing, that seem attractive, are tied up with pleasure, and stir up desire. These are called the things that can chain you.\n\n\"The desire and greed for them is the chain.\"",
+      "pali": "santi, bhikkhave, manoviññeyyā dhammā iṭṭhā kantā manāpā piyarūpā kāmūpasaṁhitā rajanīyā. Ime vuccanti, bhikkhave, saṁyojaniyā dhammā. Yo tattha chandarāgo taṁ tattha saṁyojanan”ti.",
+      "sujato": "thoughts known by the mind, which are likable, desirable, agreeable, pleasant, sensual, and arousing. These are called the things that tighten the fetters. The desire and greed for them is the fetter.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn35.122:1.11",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn35.122:1.4",
+        "problem": "Splitting the sentence makes it say that all sights the eye knows are likable, when the Pāli speaks only of those sights that are likable, lovely, and so on.",
+        "pali": "Santi, bhikkhave, cakkhuviññeyyā rūpā iṭṭhā kantā manāpā piyarūpā kāmūpasaṁhitā rajanīyā.",
+        "before": "\"There are sights that the eye knows. They're likable, lovely, and pleasing. They look attractive, they're tied up with pleasure, and they stir up desire. These are called the things that can chain you.\n\n\"The desire and greed for them is the chain."
+      },
+      {
+        "from": "sn35.122:1.8",
+        "problem": "As with the sights, the split sentence makes it say that all thoughts the mind knows are likable, when the Pāli speaks only of those that are.",
+        "pali": "santi, bhikkhave, manoviññeyyā dhammā iṭṭhā kantā manāpā piyarūpā kāmūpasaṁhitā rajanīyā.",
+        "before": "\"And there are thoughts that the mind knows. They're likable, lovely, and pleasing. They seem attractive, they're tied up with pleasure, and they stir up desire. These are called the things that can chain you.\n\n\"The desire and greed for them is the chain.\""
+      }
+    ],
+    "open_questions": [
+      "Saṁyojaniyā dhammā: Sujato takes this as things that 'tighten' the fetters. The form can also mean things that are liable to fetter, or that serve as a basis for fetters. I chose 'things that can chain you', which fits the talk's point that the chain itself is the desire and greed, not the objects.",
+      "Dhammā as the object of the mind (1.8) is given as 'thoughts', as Sujato does. The Pāli is wider and can cover anything the mind knows.",
+      "The Pāli has no opening line saying who is speaking. 'The Buddha said to the monks' is supplied from the address 'bhikkhave' and the usual setting of these talks.",
+      "The Pāli abbreviates the middle senses and names only tastes known by the tongue. Sounds, smells and touches are filled in from the standard list of six.",
+      "saṁyojaniyā dhammā (1.1, 1.3, 1.5, 1.9) can be read as things that lead to being chained, things that can be chained, or things the chain fastens on to. The draft's \"things that can chain you\" follows the first reading. Is that the best choice, given that the text says the chain itself is the desire and greed, not the things?",
+      "The title, \"The Chain and What It Holds On To\", follows a different reading of saṁyojaniya from the body's \"things that can chain you\". Should it be changed to match, for example \"The Chain and the Things That Can Chain You\"?",
+      "manoviññeyyā dhammā (1.8) is given as \"thoughts\". The Pāli dhammā may cover anything the mind knows, not only thoughts. Is \"thoughts\" wide enough here?"
+    ]
+  }
+}

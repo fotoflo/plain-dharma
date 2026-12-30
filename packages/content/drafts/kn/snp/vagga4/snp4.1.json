@@ -1,0 +1,85 @@
+{
+  "uid": "snp4.1",
+  "status": "AI draft, not reviewed",
+  "title": "Chasing Pleasure",
+  "subtitle": "A short poem about wanting pleasures, losing them, and crossing the flood. Told in plain modern English.",
+  "pali_name": "Kāmasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "craving",
+    "suffering",
+    "greed",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T01:33:23.347Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0916,
+    "output_tokens": 2079
+  },
+  "passages": [
+    {
+      "from": "snp4.1:1.1",
+      "to": "snp4.1:1.4",
+      "en": "> When you long for some pleasure  \n> and your wish comes true,  \n> of course your heart is glad.  \n> You're a mortal who got what you want.",
+      "pali": "Kāmaṁ kāmayamānassa, tassa ce taṁ samijjhati; Addhā pītimano hoti, laddhā macco yadicchati.",
+      "sujato": "If a mortal desires sensual pleasure and their desire succeeds, they definitely become elated, having got what they want."
+    },
+    {
+      "from": "snp4.1:2.1",
+      "to": "snp4.1:2.4",
+      "en": "> But when you long for pleasures,  \n> and desire has taken hold,  \n> and then those pleasures slip away,  \n> it hurts as if an arrow had hit you.",
+      "pali": "Tassa ce kāmayānassa, chandajātassa jantuno; Te kāmā parihāyanti, sallaviddhova ruppati.",
+      "sujato": "But for that personage in the throes of pleasure, aroused by desire, when those pleasures fade, it inflicts them like an arrow strike."
+    },
+    {
+      "from": "snp4.1:3.1",
+      "to": "snp4.1:3.4",
+      "en": "> Whoever keeps clear of pleasures,  \n> as your foot keeps clear of a snake's head,  \n> is mindful, and gets past  \n> this craving that clings to the world.",
+      "pali": "Yo kāme parivajjeti, sappasseva padā siro; Somaṁ visattikaṁ loke, sato samativattati.",
+      "sujato": "One who, being mindful, avoids sensual pleasures like side-stepping a snake’s head, transcends attachment to the world."
+    },
+    {
+      "from": "snp4.1:4.1",
+      "to": "snp4.1:5.4",
+      "en": "> Fields, land, and gold,  \n> cattle and horses, slaves and servants,  \n> women, relatives, pleasures of many kinds:  \n> when a man is greedy for these,\n\n> weak things overpower him  \n> and troubles crush him.  \n> Then suffering comes in after him,  \n> like water into a broken boat.",
+      "pali": "Khettaṁ vatthuṁ hiraññaṁ vā, gavāssaṁ dāsaporisaṁ; Thiyo bandhū puthu kāme, yo naro anugijjhati. Abalā naṁ balīyanti, maddantenaṁ parissayā; Tato naṁ dukkhamanveti, nāvaṁ bhinnamivodakaṁ.",
+      "sujato": "There are many objects of sensual desire: fields, lands, and gold; cattle and horses; slaves and servants; women and relatives. When a man lusts over these, the weak overpower him and adversities crush him. Suffering follows him like water in a leaky boat."
+    },
+    {
+      "from": "snp4.1:6.1",
+      "to": "snp4.1:6.4",
+      "en": "> So always be mindful,  \n> and keep clear of pleasures.  \n> Let them go and cross the flood,  \n> like someone who bails out the boat  \n> and reaches the far shore.",
+      "pali": "Tasmā jantu sadā sato, Kāmāni parivajjaye; Te pahāya tare oghaṁ, Nāvaṁ sitvāva pāragūti.",
+      "sujato": "That’s why a personage, ever mindful, should avoid sensual pleasures. Give them up and cross the flood, as a bailed-out boat reaches the far shore."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "snp4.1:6.5",
+      "pali": "Kāmasuttaṁ paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Verse 1, 'kāma' covers both the desire and the things desired. I used 'pleasure' throughout, since verses 2 and 4 treat kāmā as things that can be lost or owned.",
+      "Verse 3, 'sappasseva padā siro': the grammar is compressed. I took it as avoiding a snake's head with one's foot, the usual reading, which Sujato shares.",
+      "Verse 3, 'visattikaṁ loke': visattikā is a word for craving, often explained as clinging or entangling. 'Loke' could mean craving for the world or craving in the world. I chose 'this craving that clings to the world'.",
+      "Verse 5, 'abalā naṁ balīyanti': 'abalā' (weak ones) may mean weak people, weak defilements (the traditional commentary's reading), or, as a feminine form, women. I kept it open with 'weak things'.",
+      "Verse 6, 'nāvaṁ sitvāva': I read sitvā as 'having bailed out', which fits the leaking boat in verse 5. The Pāli does not state who does the bailing, so 'someone' is supplied.",
+      "5.1 'Abalā naṁ balīyanti': who or what are the weak? The old commentary (Niddesa) takes them as the mind's own weak, harmful states, while the bare Pāli could also mean weak people or weak things in general. The draft's 'weak things' leaves this fairly open. Is that the best choice?",
+      "3.3 'visattikaṁ loke': 'loke' can be read as craving for the world or as getting past craving while in the world. The draft's 'this craving that clings to the world' takes the first reading. Is that preferred?"
+    ]
+  }
+}

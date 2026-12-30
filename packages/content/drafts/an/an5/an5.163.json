@@ -1,0 +1,81 @@
+{
+  "uid": "an5.163",
+  "status": "AI draft, not reviewed",
+  "title": "Who Is Ready to Discuss the Teaching",
+  "subtitle": "Sāriputta lists five things that make a monk fit to talk things over with other monks. Told in plain modern English.",
+  "pali_name": "Sākacchasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "speech",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:35:17.726Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0916,
+    "output_tokens": 2192
+  },
+  "passages": [
+    {
+      "from": "an5.163:1.1",
+      "to": "an5.163:1.4",
+      "en": "Sāriputta, one of the Buddha's leading students, called to the monks: \"Friends! Monks!\"\n\n\"Yes, friend,\" they answered.\n\nSāriputta said:",
+      "pali": "Tatra kho āyasmā sāriputto bhikkhū āmantesi: “āvuso bhikkhave”ti. “Āvuso”ti kho te bhikkhū āyasmato sāriputtassa paccassosuṁ. Āyasmā sāriputto etadavoca:",
+      "sujato": "There Venerable Sāriputta addressed the mendicants: “Reverends, mendicants!” “Reverend,” they replied. Sāriputta said this:"
+    },
+    {
+      "from": "an5.163:2.1",
+      "to": "an5.163:2.2",
+      "en": "\"Friends, a monk with five qualities is fit to discuss things with the others who share this spiritual life. Which five?",
+      "pali": "“Pañcahāvuso, dhammehi samannāgato bhikkhu alaṁ sākaccho sabrahmacārīnaṁ. Katamehi pañcahi?",
+      "sujato": "“A mendicant with five qualities is fit to hold a discussion with their spiritual companions. What five?"
+    },
+    {
+      "from": "an5.163:2.3",
+      "to": "an5.163:2.7",
+      "en": "1. \"His own **conduct** is thoroughly good, and when a question comes up in a talk about good conduct, he can answer it.\n2. \"His own **focus** is thoroughly deep, and when a question comes up in a talk about deep focus, he can answer it.\n3. \"He is thoroughly **wise** himself, and when a question comes up in a talk about wisdom, he can answer it.\n4. \"He is thoroughly **free** himself, and when a question comes up in a talk about freedom, he can answer it.\n5. \"He fully **knows and sees that freedom** himself, and when a question comes up in a talk about knowing and seeing it, he can answer it.",
+      "pali": "Idhāvuso, bhikkhu attanā ca sīlasampanno hoti, sīlasampadākathāya ca āgataṁ pañhaṁ byākattā hoti; attanā ca samādhisampanno hoti, samādhisampadākathāya ca āgataṁ pañhaṁ byākattā hoti; attanā ca paññāsampanno hoti, paññāsampadākathāya ca āgataṁ pañhaṁ byākattā hoti; attanā ca vimuttisampanno hoti, vimuttisampadākathāya ca āgataṁ pañhaṁ byākattā hoti; attanā ca vimuttiñāṇadassanasampanno hoti, vimuttiñāṇadassanasampadākathāya ca āgataṁ pañhaṁ byākattā hoti.",
+      "sujato": "A mendicant is personally accomplished in ethics, and answers questions that come up when discussing accomplishment in ethics. They’re personally accomplished in immersion, … They’re personally accomplished in wisdom, … They’re personally accomplished in freedom, … They’re personally accomplished in the knowledge and vision of freedom, and they answer questions that come up when discussing accomplishment in the knowledge and vision of freedom."
+    },
+    {
+      "from": "an5.163:2.8",
+      "to": "an5.163:2.8",
+      "en": "\"Friends, a monk with these five qualities is fit to discuss things with the others who share this spiritual life.\"",
+      "pali": "Imehi kho, āvuso, pañcahi dhammehi samannāgato bhikkhu alaṁ sākaccho sabrahmacārīnan”ti.",
+      "sujato": "A mendicant with these five qualities is fit to hold a discussion with their spiritual companions.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.163:2.9",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.163:2.3",
+        "problem": "\"Accomplished in ethics\" and the same formula in all five items repeat Sujato's wording and are stiff, scholarly English, and \"accomplished in knowing and seeing that freedom\" is hard to follow on a first reading.",
+        "pali": "attanā ca sīlasampanno hoti, sīlasampadākathāya ca āgataṁ pañhaṁ byākattā hoti; … attanā ca vimuttiñāṇadassanasampanno hoti",
+        "before": "1. \"He is accomplished in **ethics** himself, and when a question comes up in a talk about being accomplished in ethics, he can answer it.\n2. \"He is accomplished in **deep focus** himself, and when a question comes up in a talk about that, he can answer it.\n3. \"He is accomplished in **wisdom** himself, and when a question comes up in a talk about that, he can answer it.\n4. \"He is accomplished in **freedom** himself, and when a question comes up in a talk about that, he can answer it.\n5. \"He is accomplished in **knowing and seeing that freedom** himself, and when a question comes up in a talk about being accomplished in knowing and seeing it, he can answer it."
+      }
+    ],
+    "open_questions": [
+      "\"Alaṁ sākaccho\" could mean fit to hold a discussion with his companions, or fit for them to hold a discussion with. The translation takes the first sense, as Sujato does; in practice the two come close together.",
+      "\"Byākattā hoti\" is literally \"is one who answers\". It is translated as \"he can answer it\", since the passage is about what makes a monk fit for discussion. \"He answers it\" would be more literal.",
+      "The words \"one of the Buddha's leading students\" are not in the Pāli. They were added to say who Sāriputta is, and can be cut if readers already know him from other talks.",
+      "Sampanna / sampadā (\"accomplished\", \"complete in\") is rendered here with \"thoroughly\" and \"fully\". Is that strong enough, or should the sense of having completed each quality be more explicit?",
+      "Vimuttiñāṇadassana can mean knowing and seeing freedom itself, or knowing and seeing that one is free. The correction keeps the first, more literal reading. Is that the better choice?"
+    ]
+  }
+}

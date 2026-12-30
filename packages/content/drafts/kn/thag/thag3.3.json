@@ -1,0 +1,83 @@
+{
+  "uid": "thag3.3",
+  "status": "AI draft, not reviewed",
+  "title": "Do It First, Then Talk",
+  "subtitle": "Three short verses by the monk Bākula, on putting things off, empty talk, and nirvana. Told in plain modern English.",
+  "pali_name": "Bākulattheragāthā",
+  "category": "Everyday life",
+  "tags": [
+    "honesty",
+    "speech",
+    "laziness",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:16:02.107Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0904,
+    "output_tokens": 2540
+  },
+  "passages": [
+    {
+      "from": "thag3.3:1.1",
+      "to": "thag3.3:1.4",
+      "en": "> If you want to do later  \n> what you should have done before,  \n> you fall from a happy state,  \n> and later you regret it.",
+      "pali": "“Yo pubbe karaṇīyāni, pacchā so kātumicchati; Sukhā so dhaṁsate ṭhānā, pacchā ca manutappati.",
+      "sujato": "Whoever wishes to do afterwards what they should have done before has lost the causes for happiness, and afterwards they’re tormented by regrets."
+    },
+    {
+      "from": "thag3.3:2.1",
+      "to": "thag3.3:2.4",
+      "en": "> If you would do it, say it.  \n> If you wouldn't do it, don't say it.  \n> When someone talks but doesn't act,  \n> the wise see it clearly.",
+      "pali": "Yañhi kayirā tañhi vade, yaṁ na kayirā na taṁ vade; Akarontaṁ bhāsamānaṁ, parijānanti paṇḍitā.",
+      "sujato": "You should only say what you would do; you shouldn’t say what you wouldn’t do. The wise will recognize one who talks without doing."
+    },
+    {
+      "from": "thag3.3:3.1",
+      "to": "thag3.3:3.4",
+      "en": "> How very happy nirvana is,  \n> as the fully awakened Buddha taught it:  \n> no sorrow, no stain, safe,  \n> where suffering ends.",
+      "pali": "Susukhaṁ vata nibbānaṁ, sammāsambuddhadesitaṁ; Asokaṁ virajaṁ khemaṁ, yattha dukkhaṁ nirujjhatī”ti.",
+      "sujato": "Oh! Extinguishment is so very blissful, as taught by the fully awakened Buddha: sorrowless, stainless, secure, where suffering all ceases."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag3.3:3.5",
+      "pali": "… Bākulo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag3.3:1.1",
+        "problem": "\"Leave until later\" loses the wish to do the thing later, and \"a happy place\" reads as the modern idiom for a comforting daydream, when the Pāli means a happy state or position that is lost.",
+        "pali": "pacchā so kātumicchati; sukhā so dhaṁsate ṭhānā",
+        "before": "> If you leave until later  \n> what you should have done before,  \n> you fall from a happy place,  \n> and later you're sorry."
+      },
+      {
+        "from": "thag3.3:2.1",
+        "problem": "\"Say what you would do\" can be misread as \"tell us what you'd do\", when the Pāli makes doing the test of whether to say a thing at all.",
+        "pali": "Yañhi kayirā tañhi vade, yaṁ na kayirā na taṁ vade",
+        "before": "> Say what you would do.  \n> Don't say what you wouldn't do.  \n> When someone talks but doesn't act,  \n> the wise see it clearly."
+      }
+    ],
+    "open_questions": [
+      "1.3 \"sukhā so dhaṁsate ṭhānā\": read as \"falls from a happy place (or state)\", taking sukhā with ṭhānā as ablatives. Sujato takes ṭhānā as the causes for happiness (\"has lost the causes for happiness\"). The Pāli allows either.",
+      "1.4 \"pacchā ca manutappati\": read as pacchā ca anutappati, with m as a sandhi consonant: \"and later regrets it\".",
+      "2.1 \"yañhi kayirā tañhi vade\": the optative kayirā could mean \"what you would do\" or \"what you will do\". \"Would do\" is used here, as in Sujato.",
+      "The monk's name is spelled Bākula in the Pāli title given here (Bākulattheragāthā) and Bakkula in Sujato's title. The subtitle follows the Pāli. Which spelling should the site use?",
+      "The verses do not name their speaker. The attribution to Bākula in the subtitle comes from the Pāli title.",
+      "1.3 \"sukhā ... ṭhānā\": is this a happy state or position that the person falls from (the reading used here), or the grounds or causes for happiness, as Sujato takes it?",
+      "The title \"Do It First, Then Talk\" says something the verses don't: verse 1 is about doing things on time, and verse 2 says to speak only of what you would do, not to act before speaking. Would \"Don't Put It Off, and Mean What You Say\" or something similar be better?"
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "uid": "an4.58",
+  "status": "AI draft, not reviewed",
+  "title": "Four Things You Give When You Give Food",
+  "subtitle": "The Buddha tells a generous follower what a gift of food really gives, and what comes back to the giver. Told in plain modern English.",
+  "pali_name": "Sudattasutta",
+  "category": "Everyday life",
+  "tags": [
+    "generosity",
+    "food",
+    "karma",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:04:10.851Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1055,
+    "output_tokens": 2783
+  },
+  "passages": [
+    {
+      "from": "an4.58:1.1",
+      "to": "an4.58:1.1",
+      "en": "Anāthapiṇḍika, a householder, went to see the Buddha. He bowed and sat down respectfully to one side, and the Buddha said to him:",
+      "pali": "Atha kho anāthapiṇḍiko gahapati yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinnaṁ kho anāthapiṇḍikaṁ gahapatiṁ bhagavā etadavoca:",
+      "sujato": "Then the householder Anāthapiṇḍika went up to the Buddha, bowed, and sat down to one side. The Buddha said to him:"
+    },
+    {
+      "from": "an4.58:2.1",
+      "to": "an4.58:2.3",
+      "en": "\"When a noble disciple gives food, they give four things to the people who receive it. Which four?\n\n1. Long life\n2. Beauty\n3. Happiness\n4. Strength\n\n*(A \"noble disciple\" is a follower who takes the Buddha's teaching to heart.)*",
+      "pali": "“Bhojanaṁ, gahapati, dadamāno ariyasāvako paṭiggāhakānaṁ cattāri ṭhānāni deti. Katamāni cattāri? Āyuṁ deti, vaṇṇaṁ deti, sukhaṁ deti, balaṁ deti.",
+      "sujato": "“Householder, when a noble disciple gives food, they give the recipients four things. What four? Long life, beauty, happiness, and strength."
+    },
+    {
+      "from": "an4.58:2.4",
+      "to": "an4.58:2.6",
+      "en": "\"By giving long life, they come to have long life themselves, as a god or as a human. It's the same with the others: by giving beauty, happiness, and strength, they come to have beauty, happiness, and strength themselves, as a god or as a human.\n\n\"When a noble disciple gives food, these are the four things they give to the people who receive it.",
+      "pali": "Āyuṁ kho pana datvā āyussa bhāgī hoti dibbassa vā mānusassa vā. Vaṇṇaṁ datvā … sukhaṁ datvā … balaṁ datvā balassa bhāgī hoti dibbassa vā mānusassa vā. Bhojanaṁ, gahapati, dadamāno ariyasāvako paṭiggāhakānaṁ imāni cattāri ṭhānāni detīti.",
+      "sujato": "Giving long life, they have long life as a god or human. … Giving beauty … happiness … strength … When a noble disciple gives food, they give the recipients these four things."
+    },
+    {
+      "from": "an4.58:3.1",
+      "to": "an4.58:3.4",
+      "en": "> \"Some people live with self-control  \n> and eat only what others give.  \n> Give them food with care, at the right time,  \n> and you give them four things:  \n> long life and beauty, happiness and strength.",
+      "pali": "Yo saññatānaṁ paradattabhojinaṁ, Kālena sakkacca dadāti bhojanaṁ; Cattāri ṭhānāni anuppavecchati, Āyuñca vaṇṇañca sukhaṁ balañca.",
+      "sujato": "Carefully giving food at the right time, to those who are disciplined, <j>eating only what others give, you provide them with four things: long life, beauty, happiness, and strength."
+    },
+    {
+      "from": "an4.58:4.1",
+      "to": "an4.58:4.4",
+      "en": "> \"Someone who gives long life and beauty,  \n> who gives happiness and strength,  \n> has a long life and is well known  \n> wherever they are reborn.\"",
+      "pali": "So āyudāyī vaṇṇadāyī, sukhaṁ balaṁ dado naro; Dīghāyu yasavā hoti, yattha yatthūpapajjatī”ti.",
+      "sujato": "A person who gives long life, beauty, happiness, and strength, has long life and fame wherever they’re reborn.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.58:4.5",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.58:2.4",
+        "problem": "\"As a god or as a human\" is attached only to long life and strength, so beauty and happiness read as if something different were said of them, when the Pāli abbreviates the same statement for all four.",
+        "pali": "Vaṇṇaṁ datvā … sukhaṁ datvā … balaṁ datvā balassa bhāgī hoti dibbassa vā mānusassa vā.",
+        "before": "\"By giving long life, they come to have long life themselves, as a god or as a human. By giving beauty, they come to have beauty. By giving happiness, they come to have happiness. And by giving strength, they come to have strength, as a god or as a human.\n\n\"When a noble disciple gives food, these are the four things they give to the people who receive it."
+      }
+    ],
+    "open_questions": [
+      "\"Noble disciple\" (ariyasāvaka, 2.1): this can mean someone who has reached a stage of awakening, or more loosely a committed follower of the Buddha. The note uses the looser sense. Please check that you're happy with it, or cut the note.",
+      "\"Well known\" (yasavā, 4.3): yasa can mean fame, honor, or a large following. I chose fame, as Sujato does.",
+      "The Pāli title is Sudatta, which is Anāthapiṇḍika's personal name, but that name doesn't appear in the talk itself. I left it out of the text.",
+      "ariyasāvako (2.1, 2.6): the draft keeps \"noble disciple\" and explains it as \"a follower who takes the Buddha's teaching to heart.\" The term can mean a disciple of the noble ones (the Buddha) or a disciple who is noble, often someone who has reached at least the first stage of awakening. Is the note's looser explanation acceptable here?",
+      "yasavā (4.3): the draft has \"well known.\" The word can also suggest honour or a large following. Is \"well known\" enough?"
+    ]
+  }
+}

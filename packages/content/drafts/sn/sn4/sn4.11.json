@@ -1,0 +1,80 @@
+{
+  "uid": "sn4.11",
+  "status": "AI draft, not reviewed",
+  "title": "Māra Smashes the Boulders",
+  "subtitle": "Māra tries to scare the Buddha on a dark, rainy night. Told in plain modern English.",
+  "pali_name": "Pāsāṇasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "fear",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:04:37.091Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0894,
+    "output_tokens": 2243
+  },
+  "passages": [
+    {
+      "from": "sn4.11:1.1",
+      "to": "sn4.11:1.2",
+      "en": "The Buddha was once staying near Rājagaha, on Vulture's Peak. He was sitting outside in the pitch dark of night, and a light rain was falling, drop by drop.",
+      "pali": "Ekaṁ samayaṁ bhagavā rājagahe viharati gijjhakūṭe pabbate. Tena kho pana samayena bhagavā rattandhakāratimisāyaṁ abbhokāse nisinno hoti, devo ca ekamekaṁ phusāyati.",
+      "sujato": "At one time the Buddha was staying near Rājagaha, on the Vulture’s Peak Mountain. Now at that time the Buddha was meditating in the open during the dark of night, while a gentle rain drizzled down."
+    },
+    {
+      "from": "sn4.11:1.3",
+      "to": "sn4.11:1.3",
+      "en": "Then Māra, the Evil One, wanted to frighten the Buddha, to make him shake and make his hair stand on end. So he went up to him and smashed some huge boulders not far from where he sat.\n\n*(Māra is the tempter in these talks, the one who tries to keep people from waking up.)*",
+      "pali": "Atha kho māro pāpimā bhagavato bhayaṁ chambhitattaṁ lomahaṁsaṁ uppādetukāmo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavato avidūre mahante pāsāṇe padālesi.",
+      "sujato": "Then Māra the Wicked, wanting to make the Buddha feel fear, terror, and goosebumps, approached him, and crushed some large boulders close by him."
+    },
+    {
+      "from": "sn4.11:2.1",
+      "to": "sn4.11:3.4",
+      "en": "The Buddha knew, \"This is Māra, the Evil One,\" and he spoke to him in verse:\n\n> \"You could make Vulture's Peak tremble,  \n> all of it, the whole mountain,  \n> and still the awakened, who are truly free,  \n> wouldn't stir at all.\"",
+      "pali": "Atha kho bhagavā “māro ayaṁ pāpimā” iti viditvā māraṁ pāpimantaṁ gāthāya ajjhabhāsi: “Sacepi kevalaṁ sabbaṁ, gijjhakūṭaṁ calessasi; Neva sammāvimuttānaṁ, buddhānaṁ atthi iñjitan”ti.",
+      "sujato": "Then the Buddha, knowing that this was Māra the Wicked, addressed him in verse: “Even if you shake this entire Vulture’s Peak, the rightly released, the awakened, are unshaken.”"
+    },
+    {
+      "from": "sn4.11:4.1",
+      "to": "sn4.11:4.1",
+      "en": "Then Māra, the Evil One, thought, \"The Buddha knows it's me! The one who has gone the right way knows it's me!\" Unhappy and downhearted, he vanished on the spot.",
+      "pali": "Atha kho māro pāpimā “jānāti maṁ bhagavā, jānāti maṁ sugato”ti dukkhī dummano tatthevantaradhāyīti.",
+      "sujato": "Then Māra the Wicked, thinking, “The Buddha knows me! The Holy One knows me!” miserable and sad, vanished right there."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn4.11:2.1",
+        "problem": "The first two lines of the verse follow Sujato almost word for word (\"Even if you shake / this entire Vulture's Peak\"), and the stiff \"do not shake at all\" can be plainer.",
+        "pali": "Sacepi kevalaṁ sabbaṁ, gijjhakūṭaṁ calessasi; Neva sammāvimuttānaṁ, buddhānaṁ atthi iñjitan",
+        "before": "The Buddha knew, \"This is Māra, the Evil One,\" and he spoke to him in verse:\n\n> \"Even if you shake  \n> the whole of Vulture's Peak,  \n> those who are truly free, the awakened,  \n> do not shake at all.\""
+      },
+      {
+        "from": "sn4.11:4.1",
+        "problem": "Māra's words are identical to Sujato's (\"The Buddha knows me! The Holy One knows me!\"), and \"Holy One\" is churchy and does not give the sense of sugato, \"well gone\".",
+        "pali": "jānāti maṁ bhagavā, jānāti maṁ sugato",
+        "before": "Then Māra, the Evil One, thought, \"The Buddha knows me! The Holy One knows me!\" Unhappy and downhearted, he vanished on the spot."
+      }
+    ],
+    "open_questions": [
+      "3.1-3.4: The Pāli uses two different words, calessasi (you will shake the mountain) and iñjita (stirring or wavering in the awakened). I used 'shake' for both to keep the contrast clear in English.",
+      "1.3: padālesi means split or shattered. Some translators take it that Māra sent the boulders rolling or crashing down. I followed the literal sense, 'smashed'.",
+      "4.1: Sugata (literally 'well-gone') is given as 'the Holy One', which matches Sujato's term. The house style has no set word for it.",
+      "Sugato (4.1) literally means \"well gone\" or \"well farer\". Is \"the one who has gone the right way\" the best plain rendering, and should one wording be fixed for all the Māra talks?"
+    ]
+  }
+}

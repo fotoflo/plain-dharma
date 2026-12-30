@@ -1,0 +1,60 @@
+{
+  "uid": "thag1.58",
+  "status": "AI draft, not reviewed",
+  "title": "My Lovely Little Hut",
+  "subtitle": "A short poem by a monk who is happy with his hut and sends some women away. Told in plain modern English.",
+  "pali_name": "Ramaṇīyakuṭikattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "simple living",
+    "desire",
+    "women",
+    "solitude"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:10:56.283Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0611,
+    "output_tokens": 1481
+  },
+  "passages": [
+    {
+      "from": "thag1.58:1.1",
+      "to": "thag1.58:1.4",
+      "en": "> \"My little hut is lovely.  \n> It was given in faith, and it's a delight.  \n> I don't need girls.  \n> Women, go to those who do.\"",
+      "pali": "“Ramaṇīyā me kuṭikā, Saddhādeyyā manoramā; Na me attho kumārīhi, Yesaṁ attho tahiṁ gacchatha nāriyo”ti.",
+      "sujato": "My hut is pleasing, delightful, a gift given in faith. I’ve no need of girls: go, ladies, to those in need!"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.58:1.5",
+      "pali": "… Ramaṇīyakuṭiko thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.58:1.1",
+        "problem": "The last line adds \"men\" and \"you\", which the Pāli does not say, loses the echo of \"attho\" (need) from the line before, and reads awkwardly with \"women\" tacked on the end; \"delights the mind\" is also stiff.",
+        "pali": "Na me attho kumārīhi, / Yesaṁ attho tahiṁ gacchatha nāriyo",
+        "before": "> \"My little hut is lovely.  \n> It was given in faith, and it delights the mind.  \n> I have no need for girls.  \n> Go to the men who need you, women.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli says only 'yesaṁ attho', 'those who have a need'. 'Men' is supplied: the pronoun is masculine, but it could also be read as a general 'those'.",
+      "The verse does not name its speaker or say who the women are. The monk's name, Ramaṇīyakuṭika ('the one with the lovely hut'), comes only from the title, so it is not in the translation. An introductory note could give it if wanted.",
+      "'Saddhādeyyā' is literally 'to be given in faith' or 'a gift of faith'. It is read here as describing the hut as a gift from a faithful supporter, which agrees with Sujato.",
+      "\"Yesaṁ\" is masculine plural in form, which can mean \"those men who\" or, more generally, \"those who\". The correction uses the general \"those\". Should the text say \"men\"?"
+    ]
+  }
+}

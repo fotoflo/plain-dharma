@@ -1,0 +1,84 @@
+{
+  "uid": "sn38.10",
+  "status": "AI draft, not reviewed",
+  "title": "Three Kinds of Craving",
+  "subtitle": "A wanderer named Jambukhādaka asks the monk Sāriputta what craving is and how to let it go. Told in plain modern English.",
+  "pali_name": "Taṇhāpañhāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "eightfold path"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:59:34.666Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1003,
+    "output_tokens": 2689
+  },
+  "passages": [
+    {
+      "from": "sn38.10:1.1",
+      "to": "sn38.10:1.2",
+      "en": "\"Sāriputta, my friend,\" said Jambukhādaka, \"people talk about 'craving.' What is craving?\"",
+      "pali": "“‘Taṇhā, taṇhā’ti, āvuso sāriputta, vuccati. Katamā nu kho, āvuso, taṇhā”ti?",
+      "sujato": "“Reverend Sāriputta, they speak of this thing called ‘craving’. What is craving?”"
+    },
+    {
+      "from": "sn38.10:1.3",
+      "to": "sn38.10:1.5",
+      "en": "\"There are three kinds of craving, my friend,\" said Sāriputta.\n\n1. \"Craving for pleasure\n2. \"Craving to keep existing\n3. \"Craving to stop existing\n\n\"Those are the three kinds of craving.\"",
+      "pali": "“Tisso imā, āvuso, taṇhā. Kāmataṇhā, bhavataṇhā, vibhavataṇhā— imā kho, āvuso, tisso taṇhā”ti.",
+      "sujato": "“Reverend, there are these three cravings. Craving for sensual pleasures, craving for continued existence, and craving for nonexistence. These are the three cravings.”"
+    },
+    {
+      "from": "sn38.10:1.6",
+      "to": "sn38.10:1.7",
+      "en": "\"But is there a path, my friend, a way to practice, for letting go of these cravings?\"\n\n\"There is, my friend. There is a path, a way to practice, for letting go of them.\"",
+      "pali": "“Atthi panāvuso, maggo atthi paṭipadā, etāsaṁ taṇhānaṁ pahānāyā”ti? “Atthi kho, āvuso, maggo atthi paṭipadā, etāsaṁ taṇhānaṁ pahānāyā”ti.",
+      "sujato": "“But, reverend, is there a path and a practice for completely understanding these cravings?” “There is.” …"
+    },
+    {
+      "from": "sn38.10:1.8",
+      "to": "sn38.10:1.11",
+      "en": "\"What is that path? What is that way to practice?\"\n\n\"It's the noble eightfold path, my friend:\n\n1. \"Seeing clearly\n2. \"Living with intention\n3. \"Speaking honestly\n4. \"Acting decently\n5. \"Earning a living that does no harm\n6. \"Making steady effort\n7. \"Staying mindful\n8. \"Focusing deeply\n\n\"That's the path, my friend. That's the way to practice for letting go of these cravings.\"",
+      "pali": "“Katamo panāvuso, maggo katamā paṭipadā, etāsaṁ taṇhānaṁ pahānāyā”ti? “Ayameva kho, āvuso, ariyo aṭṭhaṅgiko maggo, etāsaṁ taṇhānaṁ pahānāya, seyyathidaṁ— sammādiṭṭhi …pe… sammāsamādhi. Ayaṁ kho, āvuso, maggo ayaṁ paṭipadā, etāsaṁ taṇhānaṁ pahānāyā”ti.",
+      "sujato": ""
+    },
+    {
+      "from": "sn38.10:1.12",
+      "to": "sn38.10:1.12",
+      "en": "\"It's a good path, my friend, and a good way to practice, for letting go of these cravings.\"",
+      "pali": "“Bhaddako, āvuso, maggo bhaddikā paṭipadā, etāsaṁ taṇhānaṁ pahānāya.",
+      "sujato": ""
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn38.10:1.13",
+      "pali": "Alañca panāvuso sāriputta, appamādāyā”ti."
+    },
+    {
+      "id": "sn38.10:1.14",
+      "pali": "Dasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The segments never name the questioner. I named him as Jambukhādaka from the chapter title (Jambukhādakavagga), and called him a wanderer in the subtitle because the first talk of the chapter introduces him that way. Please confirm you're happy with the name being supplied here.",
+      "In 1.6 Sujato has 'completely understanding these cravings', but the Pāli is pahānāya, 'for giving up'. His wording would fit pariññāya, which other talks in this chapter use. I followed the Pāli given here: 'letting go'.",
+      "The talk seems to stop early. In the full pattern of this chapter, Jambukhādaka's last speech ends with a further line, 'alañca panāvuso sāriputta, appamādāya' (roughly, 'and that's reason enough to be diligent, Sāriputta'). It isn't in the segments supplied, so I left it out and closed the quotation at 1.12. Please check whether a segment 1.13 is missing.",
+      "Vibhavataṇhā (1.4) is explained in different ways: as a wish for annihilation, or as craving tied to the view that everything ends at death. I used the plain sense, 'craving to stop existing', which also matches the First Talk.",
+      "The Pāli supplied stops at 1.12 with no closing quote mark or \"ti\". The parallel talks in this collection (such as SN 38.1) go on with \"Alañca panāvuso sāriputta, appamādāyā\"ti\" (\"And it's reason enough, Sāriputta, to be careful and diligent\"). Please check whether a segment 1.13 was dropped from the source; if so, the draft needs that closing line, spoken by Jambukhādaka."
+    ]
+  }
+}

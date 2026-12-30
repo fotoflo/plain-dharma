@@ -1,0 +1,61 @@
+{
+  "uid": "ja38",
+  "status": "AI draft, not reviewed",
+  "title": "The Crane and the Crab",
+  "subtitle": "A short verse about a cheat who gets what the crane got from the crab. Told in plain modern English.",
+  "pali_name": "8. Bakajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "honesty",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:30:18.490Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0755,
+    "output_tokens": 2196
+  },
+  "passages": [
+    {
+      "from": "ja38:1.1",
+      "to": "ja38:1.4",
+      "en": "> \"Someone who's clever at cheating  \n> doesn't find lasting happiness by cheating.  \n> What the clever cheat ends up with  \n> is what the crane got from the crab.\"\n\n*(The verse comes with an old story, told in the commentary. A crane offered to carry fish to a better pond, and ate them instead. When he tried the same trick on a crab, the crab cut through his neck.)*",
+      "pali": "“Nāccantaṁ nikatippañño, nikatyā sukhamedhati; Ārādheti nikatippañño, bako kakkaṭakāmivā”ti.",
+      "sujato": "The clever cheat cannot achieve ultimate happiness by cheating. The clever cheat succeeds only in getting what the crane did from the crab."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja38:2.1",
+      "pali": "Bakajātakaṁ aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja38:1.1",
+        "problem": "\"Doesn't stay happy for long\" says the happiness is brief, but the Pāli says that cheating doesn't bring happiness that lasts for good.",
+        "pali": "Nāccantaṁ … nikatyā sukhamedhati",
+        "before": "> \"Someone who's clever at cheating  \n> doesn't stay happy for long by cheating.  \n> What the clever cheat ends up with  \n> is what the crane got from the crab.\"\n\n*(The verse comes with an old story, told in the commentary. A crane offered to carry fish to a better pond, and ate them instead. When he tried the same trick on a crab, the crab cut through his neck.)*"
+      }
+    ],
+    "open_questions": [
+      "The italic note is not in the Pāli segments. It summarizes the traditional commentary's story, because the last line is hard to follow without it. Remove it if you want the verse alone.",
+      "\"Accantaṁ\" can mean \"forever\" or \"completely, ultimately\". I read it with \"sukhamedhati\" as happiness that doesn't last. Sujato has \"ultimate happiness\".",
+      "\"Ārādheti\" usually means \"succeeds\" or \"attains\", and it has no stated object here. I follow the commentary's reading, that the cheat gets the result of his cheating.",
+      "\"Kakkaṭakāmiva\" is read as \"kakkaṭakā\" (from the crab) plus \"iva\" (like), with a linking \"m\". This gives \"like the crane from the crab\".",
+      "The segments don't say who speaks the verse. In the commentary's story it is a tree spirit who saw what happened. I left the speaker unnamed.",
+      "Accantaṁ can mean 'forever, lastingly' or 'absolutely, completely'. I read it as lasting happiness. Should it instead be 'never truly thrives by cheating'?",
+      "The closing note retells the story from the Jātaka commentary, which is not in the source segments. I kept it because the last line makes no sense without it and the note says where it comes from. Is that acceptable under the house rule against added explanation?"
+    ]
+  }
+}

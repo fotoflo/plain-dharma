@@ -1,0 +1,60 @@
+{
+  "uid": "ja28",
+  "status": "AI draft, not reviewed",
+  "title": "Nandivisāla the Ox",
+  "subtitle": "A short verse about kind words and an ox who pulled a heavy load. Told in plain modern English.",
+  "pali_name": "8. Nandivisālajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "speech",
+    "kindness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:29:56.772Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0891,
+    "output_tokens": 2825
+  },
+  "passages": [
+    {
+      "from": "ja28:1.1",
+      "to": "ja28:1.6",
+      "en": "> \"Say only pleasant words,  \n> never unpleasant ones.  \n> For a man who spoke pleasantly,  \n> the ox pulled a heavy load.  \n> He won the man money too,  \n> and was pleased with that.\"",
+      "pali": "“Manuññameva bhāseyya, nāmanuññaṁ kudācanaṁ; Manuññaṁ bhāsamānassa, garuṁ bhāraṁ udaddhari; Dhanañca naṁ alābhesi, tena cattamano ahū”ti.",
+      "sujato": "One should only speak sweetly, never not sweetly. For the one speaking sweetly, a large load was pulled, earning him money, and he was satisfied with that."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja28:2.1",
+      "pali": "Nandivisālajātakaṁ aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja28:1.1",
+        "problem": "\"Kind/unkind\" narrows manuñña, which means pleasing or agreeable to hear, and \"He won him money\" leaves the reader unsure who won money for whom.",
+        "pali": "Manuññameva bhāseyya, nāmanuññaṁ kudācanaṁ; Dhanañca naṁ alābhesi",
+        "before": "> \"Say only kind words,  \n> never unkind ones.  \n> For a man who spoke kindly,  \n> the ox pulled a heavy load.  \n> He won him money too,  \n> and was pleased with that.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli verse never names who pulled the load. \"The ox\" is supplied from the talk's title and the traditional story, because a bare \"he\" would be unclear. The speaker's gender is also not stressed in the Pāli; \"a man\" follows the masculine forms and the story.",
+      "In the last line, \"tena cattamano ahū\" (\"and was pleased with that\") doesn't say who was pleased, the ox or the man. \"With that\" could also mean the money or the kind words. The English leaves this open. It's worth checking against the commentary.",
+      "\"Manuñña\" means pleasing or agreeable. \"Kind\" is used here as the plainest word for pleasing speech, but \"pleasant\" is more literal.",
+      "Who was pleased in 1.6 (tena cattamano ahu)? The verbs udaddhari, alābhesi and ahu most naturally share one subject, the ox, and the translation follows that. The man who won the money is also possible. Please check the commentary.",
+      "The verse never names the ox: udaddhari has no stated subject. \"The ox\" comes from the background story and the title. It is kept because the verse is hard to follow without it. Is that acceptable inside the verse, or should it move to a note?",
+      "If \"pleasant\" is accepted for manuñña, should \"kind words\" in the subtitle change to \"pleasant words\" to match?"
+    ]
+  }
+}

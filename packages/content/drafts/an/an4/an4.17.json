@@ -1,0 +1,83 @@
+{
+  "uid": "an4.17",
+  "status": "AI draft, not reviewed",
+  "title": "Four Ways to Go Wrong",
+  "subtitle": "Four things that pull people off course, and what it costs them. Told in plain modern English.",
+  "pali_name": "Paṭhamaagatisutta",
+  "category": "Working with your mind",
+  "tags": [
+    "anger",
+    "fear",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:54:55.758Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0715,
+    "output_tokens": 1715
+  },
+  "passages": [
+    {
+      "from": "an4.17:1.1",
+      "to": "an4.17:1.2",
+      "en": "\"Monks, there are four ways of going wrong. Which four?",
+      "pali": "“Cattārimāni, bhikkhave, agatigamanāni. Katamāni cattāri?",
+      "sujato": "“Mendicants, there are these four ways of making prejudiced decisions. What four?"
+    },
+    {
+      "from": "an4.17:1.3",
+      "to": "an4.17:1.3",
+      "en": "1. You go wrong out of favoritism.\n2. You go wrong out of hatred.\n3. You go wrong out of confusion.\n4. You go wrong out of fear.",
+      "pali": "Chandāgatiṁ gacchati, dosāgatiṁ gacchati, mohāgatiṁ gacchati, bhayāgatiṁ gacchati—",
+      "sujato": "Making decisions prejudiced by favoritism, hostility, stupidity, and cowardice."
+    },
+    {
+      "from": "an4.17:1.4",
+      "to": "an4.17:1.4",
+      "en": "\"Those are the four ways of going wrong.",
+      "pali": "Imāni kho, bhikkhave, cattāri agatigamanānīti.",
+      "sujato": "These are the four ways of making prejudiced decisions."
+    },
+    {
+      "from": "an4.17:2.1",
+      "to": "an4.17:2.4",
+      "en": "> \"If favoritism, hatred, fear, or confusion  \n> makes you go against what's right,  \n> your good name shrinks away  \n> like the moon in the weeks when it wanes.\"",
+      "pali": "Chandā dosā bhayā mohā, yo dhammaṁ ativattati; Nihīyati tassa yaso, kāḷapakkheva candimā”ti.",
+      "sujato": "If you act against the teaching out of favoritism, hostility, cowardice, or stupidity, your fame fades away, like the moon in the waning fortnight.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.17:2.5",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.17:2.1",
+        "problem": "\"The moon in its dark half\" is unclear and can be misread as the dark side of the moon, when the Pāli means the dark fortnight, the two weeks when the moon wanes.",
+        "pali": "kāḷapakkheva candimā",
+        "before": "> \"If favoritism, hatred, fear, or confusion  \n> makes you go against what's right,  \n> your good name shrinks away  \n> like the moon in its dark half.\""
+      }
+    ],
+    "open_questions": [
+      "agati (1.1, 1.3) literally means 'not the way to go' or 'a wrong course'. Sujato takes it as prejudiced decision-making, which fits contexts such as judging disputes. The Pāli here names no decisions, so I used the broader 'going wrong'.",
+      "chanda (1.3, 2.1) can mean desire in general. Set beside hatred and fear as a cause of going wrong, it is usually read as partiality, so I used 'favoritism'.",
+      "dhamma in 2.2 could be the Buddha's teaching (Sujato) or what is right and just. I chose 'what's right' because the verse is about being led into wrong conduct.",
+      "The verse puts fear before confusion, while the prose list puts confusion before fear. I kept each order as it stands.",
+      "The source segments do not name the speaker or the setting, so I added no opening line such as 'The Buddha said to the monks'. You may want one to match the other published talks.",
+      "In 2.2, does dhammaṁ ativattati mean going against what is right or fair (as the draft has it), or going against the Buddha's teaching (as Sujato has it)? The setting of biased conduct supports \"what's right\", but both readings are possible.",
+      "In 1.3 and 2.1, chanda is rendered \"favoritism\", which suits the sense of bias in agati. Should the broader sense, \"desire\" or \"wanting\", be preferred?"
+    ]
+  }
+}

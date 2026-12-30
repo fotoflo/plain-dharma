@@ -1,0 +1,72 @@
+{
+  "uid": "sn32.2",
+  "status": "AI draft, not reviewed",
+  "title": "How to Be Reborn Among the Cloud Gods",
+  "subtitle": "A monk asks the Buddha why some people are reborn among the gods of the clouds. Told in plain modern English.",
+  "pali_name": "Sucaritasutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "gods",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:39:23.055Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0781,
+    "output_tokens": 1607
+  },
+  "passages": [
+    {
+      "from": "sn32.2:1.1",
+      "to": "sn32.2:1.3",
+      "en": "This took place at Sāvatthī.\n\nA monk sat down to one side and asked the Buddha:\n\n\"Sir, why are some people reborn among the cloud gods when their body breaks up, after death? What's the cause?\"",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho so bhikkhu bhagavantaṁ etadavoca: “ko nu kho, bhante, hetu, ko paccayo, yena midhekacco kāyassa bhedā paraṁ maraṇā valāhakakāyikānaṁ devānaṁ sahabyataṁ upapajjatī”ti?",
+      "sujato": "At Sāvatthī. Seated to one side, that mendicant said to the Buddha: “Sir, what is the cause, what is the reason why someone, when their body breaks up, after death, is reborn in the company of the gods of the thundercloud host?”"
+    },
+    {
+      "from": "sn32.2:1.4",
+      "to": "sn32.2:1.8",
+      "en": "\"Take someone who does good with their body, does good with their words, and does good with their mind. They've heard, 'The cloud gods live a long time, they're beautiful, and they're very happy.' So they think, 'If only I could be reborn among the cloud gods when my body breaks up, after death!'",
+      "pali": "“Idha, bhikkhu, ekacco kāyena sucaritaṁ carati, vācāya sucaritaṁ carati, manasā sucaritaṁ carati. Tassa sutaṁ hoti: ‘valāhakakāyikā devā dīghāyukā vaṇṇavanto sukhabahulā’ti. Tassa evaṁ hoti: ‘aho vatāhaṁ kāyassa bhedā paraṁ maraṇā valāhakakāyikānaṁ devānaṁ sahabyataṁ upapajjeyyan’ti.",
+      "sujato": "“Mendicant, it’s when someone does good things by way of body, speech, and mind. And they’ve heard: ‘The gods of the thundercloud host are long-lived, beautiful, and very happy.’ They think: ‘If only, when my body breaks up, after death, I would be reborn in the company of the gods of the thundercloud host!’"
+    },
+    {
+      "from": "sn32.2:1.9",
+      "to": "sn32.2:1.10",
+      "en": "\"And when their body breaks up, after death, they're reborn among the cloud gods.\n\n\"That's the cause, monk. That's why some people are reborn among the cloud gods when their body breaks up, after death.\"",
+      "pali": "So kāyassa bhedā paraṁ maraṇā valāhakakāyikānaṁ devānaṁ sahabyataṁ upapajjati. Ayaṁ kho, bhikkhu, hetu, ayaṁ paccayo, yena midhekacco kāyassa bhedā paraṁ maraṇā valāhakakāyikānaṁ devānaṁ sahabyataṁ upapajjatī”ti.",
+      "sujato": "When their body breaks up, after death, they’re reborn in the company of the gods of the thundercloud host. This is the cause, this is the reason why someone, when their body breaks up, after death, is reborn in the company of the gods of the thundercloud host.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn32.2:1.11",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn32.2:1.4",
+        "problem": "The passage closes the Buddha's speech with a double quote mark, but he keeps speaking in the next passage, so only the last paragraph should close it.",
+        "pali": "upapajjeyyan’ti. So kāyassa bhedā … upapajjatī”ti (the Buddha's speech closes only at 1.10)",
+        "before": "\"Take someone who does good with their body, does good with their words, and does good with their mind. They've heard, 'The cloud gods live a long time, they're beautiful, and they're very happy.' So they think, 'If only I could be reborn among the cloud gods when my body breaks up, after death!'"
+      }
+    ],
+    "open_questions": [
+      "valāhakakāyikā devā: Sujato has \"gods of the thundercloud host\". Valāhaka is a general word for a cloud, and SN 32.1 lists cool-cloud, warm-cloud, storm-cloud, wind-cloud and rain-cloud gods within this group, so I used \"cloud gods\". Check that this matches the other talks in SN 32.",
+      "\"That monk\" (so bhikkhu) in 1.2 points back to an opening that the Pāli abbreviates here. I wrote \"a monk\" because this talk introduces him to the reader for the first time.",
+      "Valāhakakāyikā devā is given as \"cloud gods\", where Sujato has \"thundercloud\". The general word \"cloud\" looks right for valāhaka, but the choice should be the same across all the talks in SN 32."
+    ]
+  }
+}

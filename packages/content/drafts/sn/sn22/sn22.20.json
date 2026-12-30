@@ -1,0 +1,89 @@
+{
+  "uid": "sn22.20",
+  "status": "AI draft, not reviewed",
+  "title": "Not-Self, and What Causes It Is Not-Self",
+  "subtitle": "The Buddha asks how something could be your self when what it comes from isn't. Told in plain modern English.",
+  "pali_name": "Sahetuanattasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "not-self",
+    "cause and effect",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:58:28.610Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0888,
+    "output_tokens": 2289
+  },
+  "passages": [
+    {
+      "from": "sn22.20:1.1",
+      "to": "sn22.20:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthinidānaṁ.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn22.20:1.2",
+      "to": "sn22.20:1.4",
+      "en": "\"Monks, the body is not self. Whatever causes the body to arise, whatever it depends on, is also not self. The body comes from what is not self, so how could it be self?",
+      "pali": "“Rūpaṁ, bhikkhave, anattā. Yopi hetu yopi paccayo rūpassa uppādāya, sopi anattā. Anattasambhūtaṁ, bhikkhave, rūpaṁ kuto attā bhavissati.",
+      "sujato": "“Mendicants, form is not-self. The cause and reason that gives rise to form is also not-self. Since form is produced by what is not-self, how could it be self?"
+    },
+    {
+      "from": "sn22.20:1.5",
+      "to": "sn22.20:1.7",
+      "en": "\"Feelings are not self. Whatever causes them to arise, whatever they depend on, is also not self. They come from what is not self, so how could they be self?\n\n\"It's the same with perceptions, and the same with impulses. They are not self, and what causes them is not self, so how could they be self?",
+      "pali": "Vedanā anattā … saññā anattā … saṅkhārā anattā …",
+      "sujato": "Feeling is not-self … Perception is not-self … Choices are not-self …"
+    },
+    {
+      "from": "sn22.20:1.8",
+      "to": "sn22.20:1.10",
+      "en": "\"Awareness is not self. Whatever causes awareness to arise, whatever it depends on, is also not self. Awareness comes from what is not self, so how could it be self?",
+      "pali": "viññāṇaṁ anattā. Yopi hetu yopi paccayo viññāṇassa uppādāya, sopi anattā. Anattasambhūtaṁ, bhikkhave, viññāṇaṁ kuto attā bhavissati.",
+      "sujato": "Consciousness is not-self. The cause and reason that gives rise to consciousness is also not-self. Since consciousness is produced by what is not-self, how could it be self?"
+    },
+    {
+      "from": "sn22.20:1.11",
+      "to": "sn22.20:1.12",
+      "en": "\"When a well-taught student of the noble ones sees this, they've had enough of the body, and enough of feelings, perceptions, impulses, and awareness. Because they've had enough, their wanting fades away. When it fades away, they're free. And when they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "Evaṁ passaṁ …pe… nāparaṁ itthattāyā’ti pajānātī”ti.",
+      "sujato": "Seeing this … They understand: ‘… there is nothing further for this place.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn22.20:1.13",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn22.20:1.11",
+        "problem": "\"Grow disenchanted\" and \"Being disenchanted\" are stiff translator's English, close to the standard scholarly renderings, and a first-time reader may not follow them; the meaning of the abbreviated passage (nibbindati, then virajjati, then vimuccati) needs plain words.",
+        "pali": "Evaṁ passaṁ …pe… nāparaṁ itthattāyā’ti pajānātī",
+        "before": "\"When a well-taught student of the noble ones sees this, they grow disenchanted with the body, feelings, perceptions, impulses, and awareness. Being disenchanted, they stop wanting. When the wanting fades away, they're free. And when they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli abbreviates the ending (Evaṁ passaṁ …pe… nāparaṁ itthattāyā'ti pajānātī). It is filled in here from the standard passage used in the neighbouring talks (sutavā ariyasāvako … nibbindati … virajjati … vimuccati …).",
+      "Hetu and paccaya (\"cause\" and \"condition\") are near-synonyms here. They are rendered as \"whatever causes it to arise, whatever it depends on\" to keep both words.",
+      "Nāparaṁ itthattāya is literally close to \"nothing further for this state of being\". The site's established wording, \"there is no more becoming\", is used.",
+      "The Pāli at 1.11 is abbreviated (…pe…). The draft fills it in from the standard ending used in the neighbouring talks (sutavā ariyasāvako … nibbindati … virajjati … vimuccati). Is that the intended full text here?",
+      "\"Nāparaṁ itthattāya\" is more literally \"nothing further for this state of existence\". The draft uses the site's set wording, \"there is no more becoming\". Should that stay for consistency?",
+      "The title \"Not-Self, and What Causes It Is Not-Self\" is hard to follow, because \"it\" seems to refer to not-self. Would something like \"How Could It Be Your Self?\" be plainer?"
+    ]
+  }
+}

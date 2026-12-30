@@ -1,0 +1,62 @@
+{
+  "uid": "thag1.118",
+  "status": "AI draft, not reviewed",
+  "title": "Kimila on Growing Old",
+  "subtitle": "A short verse by the senior monk Kimila, whose own body has come to seem like someone else's. Told in plain modern English.",
+  "pali_name": "Kimilattheragāthā",
+  "category": "Life and death",
+  "tags": [
+    "aging",
+    "body",
+    "impermanence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:13:22.934Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0822,
+    "output_tokens": 2522
+  },
+  "passages": [
+    {
+      "from": "thag1.118:1.1",
+      "to": "thag1.118:1.4",
+      "en": "> \"Old age comes down like a curse.  \n> The body seems like a different one, though it's still the same.  \n> I'm still that same person, and I never went away,  \n> yet when I remember myself, it's like remembering somebody else.\"",
+      "pali": "“Abhisattova nipatati, Vayo rūpaṁ aññamiva tatheva santaṁ; Tasseva sato avippavasato, Aññasseva sarāmi attānan”ti.",
+      "sujato": "Old age falls like a curse; it’s the same body, but it seems like someone else’s. I remember myself as if I were someone else, but I’m still the same, I haven’t been away."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.118:1.5",
+      "pali": "… Kimilo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.118:1.1",
+        "problem": "The last line repeats Sujato's wording exactly (\"I remember myself as if I were someone else\"), and \"on us\" in the first line is not in the Pāli.",
+        "pali": "Aññasseva sarāmi attānaṁ; Abhisattova nipatati vayo",
+        "before": "> \"Old age drops on us like a curse.  \n> This body seems like another, though it's still the same one.  \n> I'm still that same person, and I never went away,  \n> yet I remember myself as if I were someone else.\""
+      }
+    ],
+    "open_questions": [
+      "Line 1, \"abhisattova\": this can be read as \"as if cursed\" or as \"as if ordered\" (the commentary leans toward old age coming quickly, as if commanded). I followed \"like a curse\", as Sujato does.",
+      "Line 1, \"vayo\": the word means age or stage of life, and can also mean youth. I took it as old age falling on a person. Another reading is that youth falls away.",
+      "Line 3, \"avippavasato\": literally \"not being away\". I took it plainly, as never having been apart from oneself. It could also hint at not being apart from mindfulness, since related words are used that way.",
+      "Lines 3 and 4 follow the Pāli order (still the same, then remembering as if another). Sujato's English reverses them.",
+      "The name is Kimila in the Pāli title given here, but Sujato spells it Kimbila. I kept the Pāli title's spelling. Please check that it matches any other talks he appears in.",
+      "Line 1.1, \"abhisattova nipatati vayo\": should this be old age falling on a person like a curse, as in the draft and Sujato, or the time of life rushing past as if ordered to hurry? As I recall, the traditional commentary takes it the second way, reading \"vayo\" as the stages of life such as childhood and youth. I have not checked the commentary text here.",
+      "Line 1.3, \"avippavasato\": the draft takes it as \"not having been away\" from oneself. Should a reader of Pāli confirm this over a possible hint of \"not being absent-minded\", since related words are used for mindfulness elsewhere?"
+    ]
+  }
+}

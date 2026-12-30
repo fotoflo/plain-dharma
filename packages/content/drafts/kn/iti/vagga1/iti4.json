@@ -1,0 +1,89 @@
+{
+  "uid": "iti4",
+  "status": "AI draft, not reviewed",
+  "title": "Give Up Anger",
+  "subtitle": "The Buddha names one thing to give up, and makes a promise to anyone who does. Told in plain modern English.",
+  "pali_name": "Kodhasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "anger",
+    "rebirth",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:20:54.481Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1003,
+    "output_tokens": 2827
+  },
+  "passages": [
+    {
+      "from": "iti4:1.1",
+      "to": "iti4:1.1",
+      "en": "This was said by the Buddha, the perfected one. This is what I heard:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti4:2.1",
+      "to": "iti4:2.5",
+      "en": "\"Monks, give up one thing, and I guarantee that you'll be non-returners.\n\n*(A non-returner is someone who will never be reborn in this world. It's the last stage before full awakening.)*\n\n\"What one thing? Anger. Give up that one thing, monks, and I guarantee that you'll be non-returners.\"",
+      "pali": "“Ekadhammaṁ, bhikkhave, pajahatha; ahaṁ vo pāṭibhogo anāgāmitāya. Katamaṁ ekadhammaṁ? Kodhaṁ, bhikkhave, ekadhammaṁ pajahatha; ahaṁ vo pāṭibhogo anāgāmitāyā”ti.",
+      "sujato": "“Mendicants, give up one thing and I guarantee you non-return. What one thing? Anger is the one thing. Give it up, and I guarantee you non-return.”"
+    },
+    {
+      "from": "iti4:2.6",
+      "to": "iti4:2.7",
+      "en": "That's what the Buddha said. And about this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti4:3.1",
+      "to": "iti4:3.6",
+      "en": "> \"Filled with anger,  \n> beings go to a bad rebirth.  \n> Those who see clearly  \n> understand that anger rightly,  \n> and they give it up.  \n> And when they've given it up,  \n> they never come back to this world.\"",
+      "pali": "“Yena kodhena kuddhāse, sattā gacchanti duggatiṁ; Taṁ kodhaṁ sammadaññāya, pajahanti vipassino; Pahāya na punāyanti, imaṁ lokaṁ kudācanan”ti.",
+      "sujato": "“When overcome by anger beings go to a bad place. Having rightly understood that anger, the discerning give it up. Once they’ve given it up, they never return to this world.”"
+    },
+    {
+      "from": "iti4:4.1",
+      "to": "iti4:4.1",
+      "en": "This too was said by the Buddha. This is what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti4:4.2",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti4:3.1",
+        "problem": "\"Angry with that anger\" reads in English as being angry at the anger, when the Pāli means beings made angry by it, and \"Once they've given it up\" repeats Sujato's line word for word.",
+        "pali": "Yena kodhena kuddhāse, sattā gacchanti duggatiṁ; … Pahāya na punāyanti",
+        "before": "> \"Angry with that anger,  \n> beings go to a bad rebirth.  \n> Those who see clearly  \n> understand that anger rightly,  \n> and they give it up.  \n> Once they've given it up,  \n> they never come back to this world.\""
+      }
+    ],
+    "open_questions": [
+      "\"Anāgāmitā\" (2.2, 2.5) is the state of a non-returner. I kept it as a term and explained it in an italic note, because \"you won't come back\" alone could be misread. The note's \"last stage before full awakening\" is standard background, not in this text.",
+      "\"Duggati\" (3.2) is literally a \"bad destination.\" I used \"a bad rebirth\" so that a new reader doesn't take it for a mood or a physical place.",
+      "\"Vipassino\" (3.4) can mean people of insight in general or those who practice insight meditation (vipassanā). I used the broader \"those who see clearly.\" This overlaps with the house wording for Right View, which is a different Pāli term.",
+      "\"Iti vuccati\" (2.7) is literally \"it is said thus.\" I wrote \"there is a verse\" to introduce the lines that follow. The Pāli doesn't say outright who speaks the verse, though 4.1 attributes the matter to the Buddha.",
+      "The opening formula (vuttamarahatā) is rendered \"the perfected one\", which is close to Sujato and a little churchy. The published talks use \"fully awakened\" for an arahant. Should that be used here? The choice should be the same in every talk of the Itivuttaka, so I left it unchanged.",
+      "\"Tatthetaṁ iti vuccati\" literally means \"about this, it is said\". The draft has \"there is a verse\", which is clear but not literal. Is that acceptable as the standard wording for the whole collection?"
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "uid": "an4.229",
+  "status": "AI draft, not reviewed",
+  "title": "No Shame About Doing Wrong",
+  "subtitle": "Four things that mark a foolish person, and four that mark a wise one. Told in plain modern English.",
+  "pali_name": "Ahirikasutta",
+  "category": "Everyday life",
+  "tags": [
+    "karma",
+    "faith",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:22:37.307Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0971,
+    "output_tokens": 3221
+  },
+  "passages": [
+    {
+      "from": "an4.229:1.1",
+      "to": "an4.229:1.1",
+      "en": "The Buddha said to the monks:\n\n\"A foolish, unskilled, bad person with four qualities goes around hurt and wounded. They do wrong, wise people criticize them, and they make a lot of bad karma. Which four?\n\n1. \"They have no faith.\n2. \"They behave badly.\n3. \"They have no shame about doing wrong.\n4. \"They have no fear of doing wrong.\n\n\"A foolish, unskilled, bad person with these four qualities goes around hurt and wounded.\n\n\"A wise, skilled, good person with four qualities goes around unhurt and unwounded. They do no wrong, wise people don't criticize them, and they make a lot of good karma. Which four?\n\n1. \"They have faith.\n2. \"They behave well.\n3. \"They'd be ashamed to do wrong.\n4. \"They're afraid of doing wrong.\n\n\"A wise, skilled, good person with these four qualities goes around unhurt and unwounded.\"",
+      "pali": "…pe… Assaddho hoti, dussīlo hoti, ahiriko hoti, anottappī hoti …pe… saddho hoti, sīlavā hoti, hirimā hoti, ottappī hoti …pe….",
+      "sujato": "“A foolish person … brims with much wickedness. … They’re faithless, unethical, shameless, and imprudent. … An astute person … brims with much merit. … They’re faithful, ethical, conscientious, and prudent. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.229:1.2",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.229:1.1",
+        "problem": "In the frame filled in for …pe…, the draft drops one of the three words for each person (abyatto / viyatto), and \"keeps themselves broken and damaged\" repeats Sujato's wording for the same stock passage in the neighbouring suttas.",
+        "pali": "…pe… (the stock frame from the preceding suttas: bālo abyatto asappuriso khataṁ upahataṁ attānaṁ pariharati … paṇḍito viyatto sappuriso akkhataṁ anupahataṁ attānaṁ pariharati)",
+        "before": "The Buddha said to the monks:\n\n\"A foolish, bad person with four qualities keeps themselves broken and damaged. They do wrong, wise people criticize them, and they make a lot of bad karma. Which four?\n\n1. \"They have no faith.\n2. \"They behave badly.\n3. \"They have no shame about doing wrong.\n4. \"They have no fear of doing wrong.\n\n\"A foolish, bad person with these four qualities keeps themselves broken and damaged.\n\n\"A wise, good person with four qualities keeps themselves whole and unharmed. They do no wrong, wise people don't criticize them, and they make a lot of good karma. Which four?\n\n1. \"They have faith.\n2. \"They behave well.\n3. \"They'd be ashamed to do wrong.\n4. \"They're afraid of doing wrong.\n\n\"A wise, good person with these four qualities keeps themselves whole and unharmed.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here gives only the two lists of four qualities, with …pe… for everything around them. I filled in the opening, the descriptions of the foolish and the wise person, and the closing lines from memory of the standard formula used in the earlier talks of this chapter (such as AN 4.222). That text wasn't supplied, so please check the frame against it.",
+      "Hiri and ottappa are close in meaning. I followed the common traditional distinction: hiri as shame about doing wrong, ottappa as fear of doing wrong. Sujato has 'conscientious' and 'prudent'.",
+      "'Bad karma' and 'good karma' stand for apuñña and puñña (often 'demerit' and 'merit') in the filled-in formula. The house list doesn't set a word for these.",
+      "The segment abbreviates the frame with …pe…, so the opening and closing sentences are restored from the preceding suttas of the same chapter (AN 4.221 onward). The Pāli of that frame was not in the source given here and was quoted from memory, so please check it against those suttas and keep the English wording the same across the set.",
+      "khataṁ upahataṁ attānaṁ pariharati: does it mean the person carries themselves around in a hurt state, or actively keeps themselves hurt? The correction uses \"goes around hurt and wounded\"."
+    ]
+  }
+}

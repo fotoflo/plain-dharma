@@ -1,0 +1,84 @@
+{
+  "uid": "an7.85",
+  "status": "AI draft, not reviewed",
+  "title": "What Makes Someone a Monk",
+  "subtitle": "Seven things a person breaks to become a monk. Told in plain modern English.",
+  "pali_name": "Bhikkhusutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "not-self",
+    "doubt",
+    "desire",
+    "pride",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:57:18.326Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0848,
+    "output_tokens": 2450
+  },
+  "passages": [
+    {
+      "from": "an7.85:1.1",
+      "to": "an7.85:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Monks, it's because seven things are broken that someone is a monk. Which seven?",
+      "pali": "“Sattannaṁ, bhikkhave, dhammānaṁ bhinnattā bhikkhu hoti. Katamesaṁ sattannaṁ?",
+      "sujato": "“Mendicants, it’s because of breaking seven things that you become a mendicant. What seven?"
+    },
+    {
+      "from": "an7.85:1.3",
+      "to": "an7.85:1.3",
+      "en": "1. The belief in a self is broken.\n2. Doubt is broken.\n3. Clinging to rules and rituals is broken.\n4. Wanting is broken.\n5. Hatred is broken.\n6. Confusion is broken.\n7. Pride is broken.",
+      "pali": "Sakkāyadiṭṭhi bhinnā hoti, vicikicchā bhinnā hoti, sīlabbataparāmāso bhinno hoti, rāgo bhinno hoti, doso bhinno hoti, moho bhinno hoti, māno bhinno hoti.",
+      "sujato": "Substantialist view, doubt, misapprehension of precepts and observances, greed, hate, delusion, and conceit."
+    },
+    {
+      "from": "an7.85:1.4",
+      "to": "an7.85:1.4",
+      "en": "\"It's because these seven things are broken that someone is a monk.\"\n\n*(In Pāli this is a play on words: \"monk\" is \"bhikkhu,\" and \"broken\" is \"bhinna.\")*",
+      "pali": "Imesaṁ kho, bhikkhave, sattannaṁ dhammānaṁ bhinnattā bhikkhu hotī”ti.",
+      "sujato": "It’s because of breaking these seven things that you become a mendicant.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.85:1.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an7.85:1.3",
+        "problem": "\"Lasting\" is not in the Pāli and narrows the first item to belief in an eternal self, when sakkāyadiṭṭhi covers any view that takes body, feelings, perceptions, impulses or awareness as a self.",
+        "pali": "Sakkāyadiṭṭhi bhinnā hoti",
+        "before": "1. The belief in a lasting self is broken.\n2. Doubt is broken.\n3. Clinging to rules and rituals is broken.\n4. Wanting is broken.\n5. Hatred is broken.\n6. Confusion is broken.\n7. Pride is broken."
+      },
+      {
+        "from": "an7.85:1.4",
+        "problem": "The translation is right, but the asterisks around the two Pāli words in the note do not pair up in Markdown, so stray asterisks would show on the page.",
+        "pali": "bhinnattā bhikkhu hoti",
+        "before": "\"It's because these seven things are broken that someone is a monk.\"\n\n*(In Pāli this is a play on words: \"monk\" is* bhikkhu*, and \"broken\" is* bhinna*.)*"
+      }
+    ],
+    "open_questions": [
+      "The opening line 'The Buddha said to the monks' is not in the Pāli segments given. It is supplied from the address 'bhikkhave' and the style of the published talks. Keep or cut?",
+      "The closing note on the bhikkhu / bhinna wordplay is an editorial addition. The link is a traditional play on sound, not the usual derivation of bhikkhu (from begging for alms). Keep or cut?",
+      "sakkāyadiṭṭhi is rendered 'the belief in a lasting self'. The term literally concerns a view about the 'existing body' or 'real substance' (Sujato: 'substantialist view'), and is explained elsewhere as taking any of the five khandhas as self, so 'lasting' is interpretive.",
+      "sīlabbataparāmāsa is rendered 'clinging to rules and rituals'. Parāmāsa can mean grasping or misapprehending (Sujato: 'misapprehension'), and vata means observances or vows more broadly than rituals.",
+      "bhikkhu hoti can mean 'is a monk' or 'becomes a monk' (Sujato: 'you become'). The text uses 'is' because the line defines what a true monk is; the subtitle uses 'become'.",
+      "Is \"the belief in a self\" the best plain wording for sakkāyadiṭṭhi, or should it say more exactly that a person takes the body, feelings, perceptions, impulses or awareness to be a self?",
+      "The subtitle says \"Seven things a person breaks to become a monk\", which could sound like a requirement for ordination. The Pāli says someone is a monk (bhikkhu hoti) because these are broken, which describes a monk in the full sense. Would \"Seven things that are broken in a true monk\" be better, or does \"true\" add too much?"
+    ]
+  }
+}

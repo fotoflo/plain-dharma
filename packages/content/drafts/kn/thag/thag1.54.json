@@ -1,0 +1,53 @@
+{
+  "uid": "thag1.54",
+  "status": "AI draft, not reviewed",
+  "title": "Uttiya's Song in the Rain",
+  "subtitle": "A monk alone in his hut tells the sky to go ahead and rain. Told in plain modern English.",
+  "pali_name": "Uttiyattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "solitude",
+    "simple living",
+    "nature"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:10:40.833Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0568,
+    "output_tokens": 1246
+  },
+  "passages": [
+    {
+      "from": "thag1.54:1.1",
+      "to": "thag1.54:1.4",
+      "en": "> The sky is raining, like a song sung well.  \n> My little hut has a roof. It's pleasant, and out of the wind.  \n> I live in it alone, with no companion.  \n> So rain, sky, if you want to.",
+      "pali": "“Vassati devo yathā sugītaṁ, Channā me kuṭikā sukhā nivātā; Tassaṁ viharāmi adutiyo, Atha ce patthayasi pavassa devā”ti.",
+      "sujato": "The heavens rain like a sweet song; my hut is roofed and pleasant, sheltered from the wind. I dwell there without a partner: so rain forth, heavens, if you wish."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.54:1.5",
+      "pali": "… Uttiyo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "\"Devo\" / \"devā\" can mean the sky, the rain, or the rain god. I used \"sky\" and kept the direct address. \"Rain god\" would also be possible.",
+      "\"Adutiyo\" literally means \"without a second.\" I read it as living alone, with no companion. The commentarial tradition often takes a \"second\" in such verses as craving too, but the verse doesn't say so, so I left that out.",
+      "The title lines give only the name Uttiya, and Sujato marks him as the second monk of that name in the collection. The title and subtitle rely on that attribution, since the verse itself names no speaker.",
+      "Line 1.1 and 1.4: 'deva' can mean the sky or rain, or the god who sends it. The draft uses 'sky' in both places, which is well supported, but the address 'devā' in 1.4 could also be heard as speaking to a rain god. Should a note say so?",
+      "Line 1.3: 'adutiyo' literally means 'without a second'. The draft takes it as living alone, the plain sense. Elsewhere in the canon craving is called a person's 'second' or companion (as in SN 35.63), so the word may also hint at being free of craving. Should this be left unsaid, as it is now?"
+    ]
+  }
+}

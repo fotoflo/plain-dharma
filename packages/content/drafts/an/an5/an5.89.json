@@ -1,0 +1,63 @@
+{
+  "uid": "an5.89",
+  "status": "AI draft, not reviewed",
+  "title": "Five Things That Set a Monk Back",
+  "subtitle": "Five things that make a monk in training lose ground, and five that don't. Told in plain modern English.",
+  "pali_name": "Paṭhamasekhasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "effort",
+    "work",
+    "speech",
+    "laziness",
+    "solitude"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:31:00.642Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0777,
+    "output_tokens": 1848
+  },
+  "passages": [
+    {
+      "from": "an5.89:1.1",
+      "to": "an5.89:1.4",
+      "en": "The Buddha said to the monks:\n\n\"Five things make a monk who is still in training lose ground. Which five?\n\n1. He loves being busy with work.\n2. He loves talking.\n3. He loves sleeping.\n4. He loves being in company.\n5. He doesn't look back over how far his mind has been freed.\n\n\"Those are the five things that make a monk in training lose ground.\n\n*(A monk \"in training\" is a sekha: someone who is already sure to wake up fully, but isn't there yet.)*",
+      "pali": "“Pañcime, bhikkhave, dhammā sekhassa bhikkhuno parihānāya saṁvattanti. Katame pañca? Kammārāmatā, bhassārāmatā, niddārāmatā, saṅgaṇikārāmatā, yathāvimuttaṁ cittaṁ na paccavekkhati— ime kho, bhikkhave, pañca dhammā sekhassa bhikkhuno parihānāya saṁvattanti.",
+      "sujato": "“These five things lead to the decline of a mendicant trainee. What five? They relish work, talk, sleep, and company. And they don’t review the extent of their mind’s freedom. These five things lead to the decline of a mendicant trainee."
+    },
+    {
+      "from": "an5.89:2.1",
+      "to": "an5.89:2.4",
+      "en": "\"And five things keep a monk in training from losing ground. Which five?\n\n1. He doesn't love being busy with work.\n2. He doesn't love talking.\n3. He doesn't love sleeping.\n4. He doesn't love being in company.\n5. He looks back over how far his mind has been freed.\n\n\"Those are the five things that keep a monk in training from losing ground.\"",
+      "pali": "Pañcime, bhikkhave, dhammā sekhassa bhikkhuno aparihānāya saṁvattanti. Katame pañca? Na kammārāmatā, na bhassārāmatā, na niddārāmatā, na saṅgaṇikārāmatā, yathāvimuttaṁ cittaṁ paccavekkhati— ime kho, bhikkhave, pañca dhammā sekhassa bhikkhuno aparihānāya saṁvattantī”ti.",
+      "sujato": "These five things don’t lead to the decline of a mendicant trainee. What five? They don’t relish work, talk, sleep, and company. And they review the extent of their mind’s freedom. These five things don’t lead to the decline of a mendicant trainee.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.89:2.5",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "yathāvimuttaṁ cittaṁ na paccavekkhati (1.3, 2.3): read as reviewing the mind to the extent that it has been freed, in line with Sujato. It could also be read as reviewing the mind just as it was freed, meaning the way it was freed. The Pāli doesn't spell this out.",
+      "sekha (1.1): the note uses the usual technical sense, someone who has reached at least stream-entry but is not yet an arahant. The word is sometimes used more loosely for any monk in training, and this sutta doesn't define it.",
+      "The opening line 'The Buddha said to the monks' is not in the segments given. It is supplied from the address 'bhikkhave' and the usual setting, to match the published talks.",
+      "aparihānāya saṁvattanti (2.1, 2.4): translated as 'keep from losing ground', taking it as leading to non-decline. Sujato has the weaker 'don't lead to the decline'.",
+      "The note says a sekha is 'already sure to wake up fully'. That is the standard technical sense (stream-enterer up to the path of the arahant), but this sutta doesn't define the word, and it can also be taken more loosely as any monk still training with work left to do. Should the note keep the guarantee, given that the talk is about such a monk losing ground?",
+      "'Yathāvimuttaṁ cittaṁ na paccavekkhati' is read here as reviewing how far the mind has been freed. It could also mean reviewing the mind as it has been freed, that is, the freedom already reached. Is 'how far' the best choice?"
+    ]
+  }
+}

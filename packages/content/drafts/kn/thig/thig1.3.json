@@ -1,0 +1,63 @@
+{
+  "uid": "thig1.3",
+  "status": "AI draft, not reviewed",
+  "title": "Puṇṇā: Like the Full Moon",
+  "subtitle": "A short verse by a senior nun, playing on her own name, which means \"full.\" Told in plain modern English.",
+  "pali_name": "Puṇṇātherīgāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "wisdom",
+    "women"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:02:58.996Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0679,
+    "output_tokens": 1732
+  },
+  "passages": [
+    {
+      "from": "thig1.3:1.1",
+      "to": "thig1.3:1.4",
+      "en": "> \"Puṇṇā, fill yourself with good qualities,  \n> like the moon on the night it's full.  \n> With wisdom that is completely full,  \n> break the mass of darkness apart.\"",
+      "pali": "“Puṇṇe pūrassu dhammehi, Cando pannaraseriva; Paripuṇṇāya paññāya, Tamokhandhaṁ padālayā”ti.",
+      "sujato": "Puṇṇā, be filled with good qualities, like the moon on the fifteenth day. When your wisdom is full, shatter the mass of darkness."
+    },
+    {
+      "from": "thig1.3:2.1",
+      "to": "thig1.3:2.1",
+      "en": "That is the verse spoken by the senior nun Puṇṇā.\n\n*(Her name means \"full.\")*",
+      "pali": "Itthaṁ sudaṁ puṇṇā therī gāthaṁ abhāsitthāti.",
+      "sujato": "That is how this verse was recited by the senior nun Puṇṇā."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig1.3:1.1",
+        "problem": "\"Great\" is not in the Pāli, which says only \"mass of darkness\", and \"full and complete\" pads out the single word paripuṇṇāya.",
+        "pali": "Paripuṇṇāya paññāya, Tamokhandhaṁ padālaya",
+        "before": "> \"Puṇṇā, fill yourself with good qualities,  \n> like the moon on the night it's full.  \n> With wisdom that is full and complete,  \n> break the great mass of darkness apart.\""
+      }
+    ],
+    "open_questions": [
+      "1.1 dhammehi: read as 'good qualities', as Sujato does. It could also mean 'teachings'. The traditional commentary takes it as the qualities that lead to awakening.",
+      "1.3 paripuṇṇāya paññāya: read as instrumental, 'with wisdom that is full'. Sujato reads it as 'when your wisdom is full'. The grammar allows both, and the sense is close.",
+      "1.1 speaker: the verse addresses Puṇṇā, but the closing line says she spoke it. The commentary says the Buddha first spoke it to her and she later repeated it. The translation leaves this unexplained, since the Pāli here doesn't say so.",
+      "1.2 pannarase: literally 'on the fifteenth', the full-moon day of the lunar fortnight. Given as 'the night it's full' so that a modern reader follows it.",
+      "Paripuṇṇāya paññāya can be read as instrumental (\"with full wisdom, break...\") or as an absolute (\"when wisdom is full, break...\", as Sujato takes it). The draft's instrumental reading is kept; a Pāli reader should confirm.",
+      "The verse addresses Puṇṇā by name, while the closing line says she spoke it. The commentary has the Buddha speaking the verse to her and Puṇṇā repeating it. Should a short note mention this, or should the text stand as it is?",
+      "Dhammehi says only \"qualities\" or \"teachings\". \"Good\" is supplied from context, and the commentary takes it as the qualities that lead to awakening. Is \"good qualities\" the best plain choice?"
+    ]
+  }
+}

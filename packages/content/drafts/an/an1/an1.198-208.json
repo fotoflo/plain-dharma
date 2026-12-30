@@ -1,0 +1,63 @@
+{
+  "uid": "an1.198-208",
+  "status": "AI draft, not reviewed",
+  "title": "Nine Monks and What They Did Best",
+  "subtitle": "The Buddha names the monks who stand out above the rest, from making a body with the mind to having faith. Told in plain modern English.",
+  "pali_name": "15. Dutiyavagga",
+  "category": "The Buddha and his students",
+  "tags": [
+    "meditation",
+    "faith",
+    "effort",
+    "solitude"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:53:05.423Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1164,
+    "output_tokens": 3604
+  },
+  "passages": [
+    {
+      "from": "an1.198:1.1",
+      "to": "an1.208:1.1",
+      "en": "The Buddha said to the monks:\n\n\"Monks, here is who comes first among the monks who are my students:\n\n1. \"Of those who create a body made by the mind, Cūḷapanthaka is first.\n2. \"Of those skilled in turning the mind away, Cūḷapanthaka is first.\n3. \"Of those skilled in turning perception away, Mahāpanthaka is first.\n4. \"Of those who live without conflict, Subhūti is first.\n5. \"Of those who deserve to be given gifts, Subhūti is first.\n6. \"Of those who live in the forest, Revata of the Acacia Wood is first.\n7. \"Of those who meditate in deep stillness, Revata the Doubter is first.\n8. \"Of those who put in great energy, Soṇa Koḷivisa is first.\n9. \"Of those who speak beautifully, Soṇa Kuṭikaṇṇa is first.\n10. \"Of those who are given many things, Sīvali is first.\n11. \"Of those whose hearts are set on faith, Vakkali is first.\"",
+      "pali": "“Etadaggaṁ, bhikkhave, mama sāvakānaṁ bhikkhūnaṁ manomayaṁ kāyaṁ abhinimminantānaṁ yadidaṁ cūḷapanthako. … Cetovivaṭṭakusalānaṁ yadidaṁ cūḷapanthako. … Saññāvivaṭṭakusalānaṁ yadidaṁ mahāpanthako. … Araṇavihārīnaṁ yadidaṁ subhūti. … Dakkhiṇeyyānaṁ yadidaṁ subhūti. … Āraññakānaṁ yadidaṁ revato khadiravaniyo. … Jhāyīnaṁ yadidaṁ kaṅkhārevato. … Āraddhavīriyānaṁ yadidaṁ soṇo koḷiviso. … Kalyāṇavākkaraṇānaṁ yadidaṁ soṇo kuṭikaṇṇo. … Lābhīnaṁ yadidaṁ sīvali. … Saddhādhimuttānaṁ yadidaṁ vakkalī”ti.",
+      "sujato": "“The foremost of my monk disciples in creating a mind-made body is Cūḷapanthaka.” “… who are skilled in the turning away of the mind is Cūḷapanthaka.” “… who are skilled in the turning away through perception is Mahāpanthaka.” “… who live without strife is Subhūti.” “… who are worthy of a religious donation is Subhūti.” “… who stay in the wilderness is Revata of the Acacia Wood.” “… who practice absorption is Revata the Doubter.” “… who are energetic is Soṇa Koḷivisa.” “… who enunciate well is Soṇa of the Sharp Ears.” “… who receive many possessions is Sīvali.” “… who are committed to faith is Vakkalī.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an1.208:1.2",
+      "pali": "Vaggo dutiyo."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an1.198:1.1",
+        "problem": "Item 1 adds \"another\", which the Pāli does not say, and makes the mind only the tool used, when the Pāli describes the body itself as mind-made.",
+        "pali": "manomayaṁ kāyaṁ abhinimminantānaṁ",
+        "before": "The Buddha said to the monks:\n\n\"Monks, here is who comes first among the monks who are my students:\n\n1. \"Of those who use the mind to create another body, Cūḷapanthaka is first.\n2. \"Of those skilled in turning the mind away, Cūḷapanthaka is first.\n3. \"Of those skilled in turning perception away, Mahāpanthaka is first.\n4. \"Of those who live without conflict, Subhūti is first.\n5. \"Of those who deserve to be given gifts, Subhūti is first.\n6. \"Of those who live in the forest, Revata of the Acacia Wood is first.\n7. \"Of those who meditate in deep stillness, Revata the Doubter is first.\n8. \"Of those who put in great energy, Soṇa Koḷivisa is first.\n9. \"Of those who speak beautifully, Soṇa Kuṭikaṇṇa is first.\n10. \"Of those who are given many things, Sīvali is first.\n11. \"Of those whose hearts are set on faith, Vakkali is first.\""
+      }
+    ],
+    "open_questions": [
+      "an1.199 and an1.200: the terms cetovivaṭṭa and saññāvivaṭṭa are rare and the text does not explain them. The commentary, as I recall it, links the first to the meditations of form and the second to the formless ones. I read them as turning the mind away and turning perception away. Sujato has turning away 'through perception' for the second, which is also possible. The wording is left as bare as the Pāli.",
+      "an1.200: some editions may read paññāvivaṭṭa (wisdom) instead of saññāvivaṭṭa (perception). I followed the Pāli supplied. Worth checking against the variant notes.",
+      "an1.206: Kuṭikaṇṇa is kept as a name because its meaning is disputed. Sujato takes it as 'Sharp Ears', while the commentary connects it with a very costly earring.",
+      "an1.206: kalyāṇavākkaraṇa can mean a fine voice, clear pronunciation, or good delivery. 'Speak beautifully' is meant to cover all three.",
+      "The opening line 'The Buddha said to the monks' is not in these segments. It is supplied from the address 'bhikkhave' and the words 'my students', as in the published talks.",
+      "an1.199 and an1.200: cetovivaṭṭa and saññāvivaṭṭa are rare terms, and the Pāli does not say what the turning is from or toward. Vivaṭṭa can mean turning away (from the round of rebirth) or turning around, transforming. The compound saññāvivaṭṭa can be read as turning perception away or as turning away by means of perception (Sujato's choice). The draft's \"turning the mind away\" and \"turning perception away\" are literal but may puzzle a reader. Should they stay as they are?",
+      "an1.206: kalyāṇavākkaraṇa can mean a beautiful speaking voice and delivery, or good speech more generally. The draft's \"speak beautifully\" covers both. Is that broad enough, or should it point to his voice and recitation?"
+    ]
+  }
+}

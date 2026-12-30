@@ -1,0 +1,91 @@
+{
+  "uid": "sn45.26",
+  "status": "AI draft, not reviewed",
+  "title": "Bad People and Good People",
+  "subtitle": "The Buddha describes a bad person and someone even worse, then a good person and someone even better. Told in plain modern English.",
+  "pali_name": "Dutiyaasappurisasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:18:45.138Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1067,
+    "output_tokens": 2687
+  },
+  "passages": [
+    {
+      "from": "sn45.26:1.1",
+      "to": "sn45.26:1.4",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"I'll teach you about a bad person, and a person who's even worse. And I'll teach you about a good person, and a person who's even better. Listen.",
+      "pali": "Sāvatthinidānaṁ. “Asappurisañca vo, bhikkhave, desessāmi, asappurisena asappurisatarañca. Sappurisañca vo, bhikkhave, desessāmi sappurisena sappurisatarañca. Taṁ suṇātha.",
+      "sujato": "At Sāvatthī. “Mendicants, I will teach you an untrue person and an even more untrue person, a true person and an even truer person. Listen …"
+    },
+    {
+      "from": "sn45.26:1.5",
+      "to": "sn45.26:1.7",
+      "heading": "A Bad Person",
+      "en": "\"What is a bad person? It's someone who does eight things the wrong way:\n\n1. Seeing things wrongly\n2. Living with the wrong intention\n3. Speaking wrongly\n4. Acting wrongly\n5. Earning a living the wrong way\n6. Making the wrong kind of effort\n7. Being mindful in the wrong way\n8. Focusing deeply in the wrong way\n\n\"That's what's called a bad person.",
+      "pali": "Katamo ca, bhikkhave, asappuriso? Idha, bhikkhave, ekacco micchādiṭṭhiko hoti …pe… micchāsamādhi— ayaṁ vuccati, bhikkhave, asappuriso.",
+      "sujato": "And what is an untrue person? It’s someone who has wrong view, wrong purpose, wrong speech, wrong action, wrong livelihood, wrong effort, wrong mindfulness, and wrong immersion. This is called an untrue person."
+    },
+    {
+      "from": "sn45.26:2.1",
+      "to": "sn45.26:2.3",
+      "en": "\"And what is a person who's even worse? It's someone who does those same eight things the wrong way, and has two more things wrong as well:\n\n9. Wrong knowledge\n10. Wrong freedom\n\n\"That's what's called a person who's even worse.",
+      "pali": "Katamo ca, bhikkhave, asappurisena asappurisataro? Idha, bhikkhave, ekacco micchādiṭṭhiko hoti …pe… micchāsamādhi, micchāñāṇī, micchāvimutti— ayaṁ vuccati, bhikkhave, asappurisena asappurisataro.",
+      "sujato": "And what is an even more untrue person? It’s someone who has wrong view, wrong purpose, wrong speech, wrong action, wrong livelihood, wrong effort, wrong mindfulness, wrong immersion, wrong knowledge, and wrong freedom. This is called an even more untrue person."
+    },
+    {
+      "from": "sn45.26:3.1",
+      "to": "sn45.26:3.3",
+      "heading": "A Good Person",
+      "en": "\"What is a good person? It's someone who does the eight things the right way:\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n\n\"That's what's called a good person.\n\n*(These eight are often called the Noble Eightfold Path.)*",
+      "pali": "Katamo ca, bhikkhave, sappuriso? Idha, bhikkhave, ekacco sammādiṭṭhiko hoti …pe… sammāsamādhi— ayaṁ vuccati, bhikkhave, sappuriso.",
+      "sujato": "And what is a true person? It’s someone who has right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion. This is called a true person."
+    },
+    {
+      "from": "sn45.26:4.1",
+      "to": "sn45.26:4.3",
+      "en": "\"And what is a person who's even better? It's someone who does those same eight things the right way, and has two more things right as well:\n\n9. Right knowledge\n10. Right freedom\n\n\"That's what's called a person who's even better.\"",
+      "pali": "Katamo ca, bhikkhave, sappurisena sappurisataro? Idha, bhikkhave, ekacco sammādiṭṭhiko hoti …pe… sammāsamādhi, sammāñāṇī, sammāvimutti— ayaṁ vuccati, bhikkhave, sappurisena sappurisataro”ti.",
+      "sujato": "And what is an even truer person? It’s someone who has right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, right immersion, right knowledge, and right freedom. This is called an even truer person.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn45.26:4.4",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn45.26:1.5",
+        "problem": "The list mixes bare nouns and verbs ('Seeing', 'Intention', 'Mindfulness') and drops the 'wrong' that the Pāli attaches to each item, so 'Seeing' reads like eyesight and the items are hard to follow.",
+        "pali": "micchādiṭṭhiko hoti …pe… micchāsamādhi",
+        "before": "\"What is a bad person? It's someone who does eight things the wrong way:\n\n1. Seeing\n2. Intention\n3. Speaking\n4. Acting\n5. Earning a living\n6. Making an effort\n7. Mindfulness\n8. Focusing deeply\n\n\"That's what's called a bad person."
+      }
+    ],
+    "open_questions": [
+      "Asappurisa and sappurisa are given as 'bad person' and 'good person'. Sujato has 'untrue person' and 'true person'. The plain pair keeps the opposites exact, but loses the sense of 'sappurisa' as a person of real worth or integrity.",
+      "Micchāñāṇa and micchāvimutti are given literally as 'wrong knowledge' and 'wrong freedom'. This talk doesn't explain them. The commentaries take wrong freedom as believing you're free when you're not. Should a short note say so?",
+      "The eight wrong factors are listed as plain activities under 'the wrong way', because the house words for the path have no fixed opposites. Is there a preferred house wording for the wrong path?",
+      "The second and fourth lists are numbered 9 and 10 to continue from the eight. Check that the site displays lists starting at 9 correctly.",
+      "micchāñāṇī and micchāvimutti (2.2) are left as 'wrong knowledge' and 'wrong freedom', which the Pāli does not explain. They are often understood as mistaken knowledge about one's own attainment and a freedom that isn't real. Should a short italic note say so, or should the terms stand alone?",
+      "asappurisa and sappurisa are given as 'bad person' and 'good person'. Is that the best plain choice, or should the wording suggest someone of poor or fine character, since sappurisa can also carry the sense of a person of true worth?"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "ja47",
+  "status": "AI draft, not reviewed",
+  "title": "Spoiling the Liquor",
+  "subtitle": "A four-line verse about trying to help when you don't know what helps. Told in plain modern English.",
+  "pali_name": "7. Vāruṇidūsakajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:30:36.798Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0646,
+    "output_tokens": 1664
+  },
+  "passages": [
+    {
+      "from": "ja47:1.1",
+      "to": "ja47:1.4",
+      "en": "> When someone doesn't know what does good,  \n> their efforts to do good don't bring happiness.  \n> A fool ruins what is good,  \n> like Koṇḍañña with the liquor.",
+      "pali": "“Na ve anatthakusalena, atthacariyā sukhāvahā; Hāpeti atthaṁ dummedho, koṇḍañño vāruṇiṁ yathā”ti.",
+      "sujato": "Surely not with one who misunderstands the meaning does good conduct lead to happiness. The simpleton destroys the good, as Koṇḍañña did the toddy."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja47:2.1",
+      "pali": "Vāruṇidūsakajātakaṁ sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Attha can mean 'good, benefit' or 'meaning'. Sujato has 'misunderstands the meaning' in line 1 and 'the good' in line 3. I read it as 'good, benefit' all through, because the verse plays on the same word three times (anatthakusalena, atthacariyā, atthaṁ) and the chapter is called 'Wanting to Help' (Atthakāmavagga).",
+      "Atthacariyā is taken as 'acting for someone's good, trying to help', where Sujato has 'good conduct'. This fits the chapter title and the background story, but the verse alone doesn't settle it.",
+      "The verse doesn't say what Koṇḍañña did. In the traditional commentary, he is a liquor seller's apprentice who sees customers taking salt with their drinks and spoils the liquor by putting salt in it. That story isn't in the segments given, so I left it out. An editor may want to add a short note, since the last line is hard to follow without it.",
+      "This Koṇḍañña is not the monk Koṇḍañña in 'The Buddha's First Talk'. Readers of both may confuse them.",
+      "Vāruṇī is a general word for strong drink. I used 'liquor' because Sujato's 'toddy' may suggest a hot whisky drink to many readers.",
+      "anatthakusalena (1.1) can be read as 'not skilled in what is good' or 'skilled in what is not good'. The draft takes the first, which suits the fool in the next line. Is that the preferred reading?",
+      "The verse doesn't say who Koṇḍañña is or how he spoiled the liquor. The background prose story, which is not in the source given here, tells of a liquor seller's apprentice who put salt in the drink. Should a short italic note say so, partly to keep readers from confusing him with the monk Koṇḍañña of the first talk?"
+    ]
+  }
+}

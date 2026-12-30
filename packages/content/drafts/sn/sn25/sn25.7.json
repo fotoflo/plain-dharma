@@ -1,0 +1,66 @@
+{
+  "uid": "sn25.7",
+  "status": "AI draft, not reviewed",
+  "title": "Your Intentions Keep Changing",
+  "subtitle": "The Buddha says that every intention is impermanent, and describes three kinds of people who take this in. Told in plain modern English.",
+  "pali_name": "Rūpasañcetanāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "faith",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:31:10.238Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0989,
+    "output_tokens": 2969
+  },
+  "passages": [
+    {
+      "from": "sn25.7:1.1",
+      "to": "sn25.7:1.7",
+      "en": "The Buddha was at Sāvatthī, and he said to the monks:\n\n\"Monks, your intentions about the things you see don't last. They change, and they turn into something else.\n\n\"The same is true of your intentions about:\n\n1. sounds\n2. smells\n3. tastes\n4. things you touch\n5. thoughts\n\n\"None of these intentions last. They change, and they turn into something else.",
+      "pali": "Sāvatthinidānaṁ. “Rūpasañcetanā, bhikkhave, aniccā vipariṇāmī aññathābhāvī; saddasañcetanā … gandhasañcetanā … rasasañcetanā … phoṭṭhabbasañcetanā … dhammasañcetanā aniccā vipariṇāmī aññathābhāvī.",
+      "sujato": "At Sāvatthī. “Mendicants, intention regarding sights is impermanent, decaying, and perishing. Intention regarding sounds, intention regarding smells, intention regarding tastes, intention regarding touches, and intentions regarding ideas are impermanent, decaying, and perishing."
+    },
+    {
+      "from": "sn25.7:1.8",
+      "to": "sn25.7:1.8",
+      "en": "\"Someone who has faith in these teachings, and is sure of them, is called a **follower by faith**. They've entered the sure way to what's right. They've reached the level of good people and left the level of ordinary people behind. They can't do anything that would get them reborn in hell, as an animal, or as a ghost. And they can't die without first experiencing the result of entering the stream.\n\n*(Entering the stream is the first stage of awakening. From there, full awakening is certain.)*\n\n\"Someone who has thought these teachings over with wisdom, and accepts them to some degree, is called a **follower of the teaching**. They too have entered the sure way to what's right, reached the level of good people, and left the level of ordinary people behind. They too can't do anything that would get them reborn in hell, as an animal, or as a ghost, and they can't die without first experiencing the result of entering the stream.\n\n\"Someone who knows and sees these teachings in this way is called a **stream-enterer**. They can't be reborn in the lower worlds, and they're certain to wake up.\"",
+      "pali": "Yo, bhikkhave, ime dhamme evaṁ saddahati adhimuccati, ayaṁ vuccati ‘saddhānusārī …pe…",
+      "sujato": "Someone who has faith and confidence in these teachings is called a follower by faith. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn25.7:1.9",
+      "pali": "sambodhiparāyano’”ti."
+    },
+    {
+      "id": "sn25.7:1.10",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Segment 1.8 breaks off with …pe… after 'saddhānusārī'. The rest is filled in from memory of the full wording in SN 25.1, the first talk in this chapter, which was not in the supplied text. Please check it against SN 25.1.",
+      "'Vipariṇāmī aññathābhāvī' is translated literally as 'they change, and they turn into something else'. Sujato has 'decaying, and perishing', which is stronger than the Pāli words themselves.",
+      "'Dhammasañcetanā' is translated as intentions about 'thoughts', meaning whatever the mind takes as its object. Sujato has 'ideas'.",
+      "In the filled-in part, 'sammattaniyāma' is translated as 'the sure way to what's right'. It could also be understood as being fixed on the right path.",
+      "In the filled-in part, 'mattaso nijjhānaṁ khamanti' is translated as accepting the teachings 'to some degree' after thinking them over. 'Mattaso' could also be read as 'in due measure' or 'sufficiently'.",
+      "The segment at 1.8 breaks off at …pe…, so the rest of the passage is filled in from the first talk in this chapter (SN 25.1). Please confirm that the full wording there is what should be supplied here.",
+      "In the filled-in passage, 'paññāya mattaso nijjhānaṁ khamanti' is read as accepting the teachings 'to some degree' after thinking them over with wisdom. Some translators take 'mattaso' as 'to a sufficient degree'. Which should we follow across the chapter?"
+    ]
+  }
+}

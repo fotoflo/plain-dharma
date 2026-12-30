@@ -1,0 +1,62 @@
+{
+  "uid": "thag1.111",
+  "status": "AI draft, not reviewed",
+  "title": "Hard Either Way",
+  "subtitle": "A short poem by a monk named Jenta, on why he keeps his mind on how nothing lasts. Told in plain modern English.",
+  "pali_name": "Jentattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "impermanence",
+    "simple living",
+    "money"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:12:57.495Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0664,
+    "output_tokens": 1703
+  },
+  "passages": [
+    {
+      "from": "thag1.111:1.1",
+      "to": "thag1.111:1.4",
+      "en": "> It's hard to leave home and become a monk, and hard to live in a home.  \n> The teaching is deep, and wealth is hard to get.  \n> It's hard for us to get by on whatever we happen to be given.  \n> It's right to keep in mind, all the time, that nothing lasts.",
+      "pali": "“Duppabbajjaṁ ve duradhivāsā gehā, Dhammo gambhīro duradhigamā bhogā; Kicchā vutti no itarītareneva, Yuttaṁ cintetuṁ satatamaniccatan”ti.",
+      "sujato": "Going forth is hard; living at home is hard; Dhamma is profound; money is hard to come by. Getting by is difficult for we <j>who accept whatever comes, so we should always think about impermanence."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.111:1.5",
+      "pali": "… Jento thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.111:1.1",
+        "problem": "\"Hard to come by\" repeats Sujato's wording for line 2, and the \"So\" opening the last line follows his \"so\", a connecting word the Pāli does not have.",
+        "pali": "duradhigamā bhogā; Yuttaṁ cintetuṁ satatamaniccataṁ",
+        "before": "> It's hard to leave home and become a monk, and hard to live in a home.  \n> The teaching is deep, and wealth is hard to come by.  \n> It's hard for us to get by on whatever we happen to be given.  \n> So it's right to keep in mind, all the time, that nothing lasts."
+      }
+    ],
+    "open_questions": [
+      "Line 1.1: \"duradhivāsā gehā\" is read as \"homes are hard to live in\", meaning household life is hard, in contrast to \"duppabbajjaṁ\", the difficulty of leaving home to become a monk.",
+      "Line 1.3: \"itarītarena\" means \"with whatever there is, of any kind\". It is read here as monks living on whatever they are given. \"Given\" is implied by the monk's way of life, not stated in the Pāli.",
+      "Line 1.4: \"yuttaṁ cintetuṁ\" is literally \"it is fitting to think\". The Pāli has no word for \"so\"; it is added because the last line reads as the conclusion drawn from the first three.",
+      "The verse does not name its speaker. The subtitle takes the name Jenta from the Pāli title, Jentattheragāthā.",
+      "Line 3 (Kicchā vutti no itarītareneva): 'no' is read here as 'our/for us', giving 'it's hard for us to get by on whatever we're given'. Should a Pāli reader confirm this, and that itarītarena means whatever simple requisites a monk receives?",
+      "Line 4 has no word for 'so'. The link from the hardships to thinking about impermanence is only implied. Should it stay unstated, as in the correction?",
+      "The subtitle says Jenta 'keeps his mind on' how nothing lasts, but the verse only says it is right to do so. Would 'on why it's right to keep in mind that nothing lasts' be closer?"
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "uid": "an7.78",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Things That Make an Expert in the Monks' Rules",
+  "subtitle": "The Buddha lists seven things that make a monk an expert in the rules, from knowing what breaks them to being free. Told in plain modern English.",
+  "pali_name": "Catutthavinayadharasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "wisdom",
+    "freedom",
+    "rebirth",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:56:42.722Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0767,
+    "output_tokens": 1662
+  },
+  "passages": [
+    {
+      "from": "an7.78:1.1",
+      "to": "an7.78:1.2",
+      "en": "The Buddha said to the monks:\n\n\"A monk with seven qualities is an expert in the monks' rules. Which seven?",
+      "pali": "“Sattahi, bhikkhave, dhammehi samannāgato bhikkhu vinayadharo hoti. Katamehi sattahi?",
+      "sujato": "“Mendicants, a mendicant with seven qualities is an expert in the monastic law. What seven?"
+    },
+    {
+      "from": "an7.78:1.3",
+      "to": "an7.78:1.9",
+      "en": "1. \"He knows what breaks the rules.\n2. \"He knows what doesn't break the rules.\n3. \"He knows which offenses are light.\n4. \"He knows which offenses are serious.\n5. \"He remembers his many past lives: one life, two lives, and many more, with all their features and details.\n6. \"With the divine eye, which is clear and sees beyond what humans can see, he understands how living beings are reborn according to what they've done.\n7. \"The deep impurities of his mind have ended. So in this very life he reaches a freedom of heart and a freedom through wisdom that have no impurities in them. He knows this freedom directly, experiences it for himself, and lives in it.",
+      "pali": "Āpattiṁ jānāti, anāpattiṁ jānāti, lahukaṁ āpattiṁ jānāti, garukaṁ āpattiṁ jānāti, anekavihitaṁ pubbenivāsaṁ anussarati, seyyathidaṁ—ekampi jātiṁ, dvepi jātiyo …pe… iti sākāraṁ sauddesaṁ anekavihitaṁ pubbenivāsaṁ anussarati. Dibbena cakkhunā visuddhena atikkantamānusakena yathākammūpage satte pajānāti. Āsavānaṁ khayā anāsavaṁ cetovimuttiṁ paññāvimuttiṁ diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharati.",
+      "sujato": "They know what is an offense. They know what is not an offense. They know what is a light offense. They know what is a heavy offense. They recollect their many kinds of past lives, with features and details. With clairvoyance that is purified and superhuman, they understand how sentient beings pass on according to their deeds. They realize the undefiled freedom of heart and freedom by wisdom, and live having realized it with their own insight in this very life due to the ending of defilements."
+    },
+    {
+      "from": "an7.78:1.10",
+      "to": "an7.78:1.10",
+      "en": "\"A monk with these seven qualities is an expert in the monks' rules.\"",
+      "pali": "Imehi kho, bhikkhave, sattahi dhammehi samannāgato bhikkhu vinayadharo hotī”ti.",
+      "sujato": "A mendicant with these seven qualities is an expert in the monastic law.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.78:1.11",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Āsava (1.9) has no house word. I used \"deep impurities of his mind\" for āsavā and \"have no impurities in them\" for anāsava. Is there a preferred plain term?",
+      "The opening \"The Buddha said to the monks\" is not in the segments. It is supplied from the address \"bhikkhave\", as in the published talks Trades and Eight Excuses to Lie Down.",
+      "The Pāli abbreviates the past-lives passage with …pe… (1.7). I finished it briefly with \"and many more\" and did not restore the full stock passage. Should it be given in full?",
+      "Dibba cakkhu (1.8) is translated literally as \"the divine eye\", where Sujato has \"clairvoyance\". The segment itself abbreviates the stock passage and mentions only beings faring according to their deeds, so I did not add the usual lines about seeing them die and be reborn in good and bad places.",
+      "1.9: The draft renders āsavā as 'the deep impurities of his mind' and anāsava as 'no impurities in them'. Is this the wording the site wants for āsava in every talk?",
+      "1.8: 'Clear' is used for visuddha (literally 'purified') in describing the divine eye. Is 'clear' close enough, or should it be 'pure'?"
+    ]
+  }
+}

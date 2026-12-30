@@ -1,0 +1,75 @@
+{
+  "uid": "sn17.1",
+  "status": "AI draft, not reviewed",
+  "title": "The Trouble with Fame",
+  "subtitle": "A short warning to monks about gifts, honor, and praise. Told in plain modern English.",
+  "pali_name": "Dāruṇasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "greed",
+    "pride",
+    "simple living"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:40:33.975Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0784,
+    "output_tokens": 1816
+  },
+  "passages": [
+    {
+      "from": "sn17.1:1.1",
+      "to": "sn17.1:1.6",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery Anāthapiṇḍika had given. \"Monks!\" he called.\n\n\"Yes, sir,\" they answered.\n\nThe Buddha said:",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tatra kho bhagavā bhikkhū āmantesi: “bhikkhavo”ti. “Bhadante”ti te bhikkhū bhagavato paccassosuṁ. Bhagavā etadavoca:",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. There the Buddha addressed the mendicants, “Mendicants!” “Venerable sir,” they replied. The Buddha said this:"
+    },
+    {
+      "from": "sn17.1:2.1",
+      "to": "sn17.1:2.1",
+      "en": "\"Monks, gifts, honor, and praise are cruel, bitter, and harsh. They get in the way of reaching the highest safety, free from everything that ties us down.",
+      "pali": "“Dāruṇo, bhikkhave, lābhasakkārasiloko kaṭuko pharuso antarāyiko anuttarassa yogakkhemassa adhigamāya.",
+      "sujato": "“Possessions, honor, and popularity are grim, bitter, and harsh. They’re an obstacle to reaching the supreme sanctuary from the yoke."
+    },
+    {
+      "from": "sn17.1:2.2",
+      "to": "sn17.1:2.4",
+      "en": "\"So train yourselves like this: 'When gifts, honor, and praise come to us, we'll let them go. We won't let them take over our minds and stay there.'\n\n\"That's how you should train.\"",
+      "pali": "Tasmātiha, bhikkhave, evaṁ sikkhitabbaṁ: ‘uppannaṁ lābhasakkārasilokaṁ pajahissāma, na ca no uppanno lābhasakkārasiloko cittaṁ pariyādāya ṭhassatī’ti. Evañhi vo, bhikkhave, sikkhitabban”ti.",
+      "sujato": "So you should train like this: ‘We will give up arisen possessions, honor, and popularity, and we won’t let them occupy our minds.’ That’s how you should train.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn17.1:2.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn17.1:2.1",
+        "problem": "The Pāli uses one and the same compound here and in 2.3, but the draft says 'getting things, being honored, and being praised' here and 'gifts, honor, and praise' there, so the reader can't easily tell that the monks are to let go of exactly the three things just warned about.",
+        "pali": "lābhasakkārasiloko (2.1); lābhasakkārasilokaṁ, lābhasakkārasiloko (2.3)",
+        "before": "\"Monks, getting things, being honored, and being praised are cruel, bitter, and harsh. They get in the way of reaching the highest safety, free from everything that ties us down."
+      }
+    ],
+    "open_questions": [
+      "yogakkhema (2.1): literally 'safety from the yoke' or 'security'. The commentaries take the yokes as the four bonds and the whole phrase as full awakening or nirvana. I kept the image of being tied down and did not name nirvana, since the Pāli here doesn't.",
+      "siloka (2.1): can mean fame, reputation, or verses of praise. I used 'praise' in the text and 'fame' in the title.",
+      "lābha (2.1): literally 'gain', meaning the material things given to monks. I used 'getting things' first and 'gifts' after that.",
+      "pajahissāma (2.3): 'we will give up' could mean giving up the gifts themselves or giving up attachment to them. I kept it open with 'let them go'.",
+      "siloka can mean praise or fame and reputation. The draft has 'praise' in the text and 'Fame' in the title. Should one word be used for both, here and in the other talks of SN 17?",
+      "lābha is material gain in general. For monks this means what people give them, so 'gifts' fits, but is it too narrow?"
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "uid": "sn17.25",
+  "status": "AI draft, not reviewed",
+  "title": "Holy Men and Fame",
+  "subtitle": "The Buddha says which holy men and brahmins he counts as the real thing. Told in plain modern English.",
+  "pali_name": "Samaṇabrāhmaṇasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "desire",
+    "wisdom",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:43:28.333Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0883,
+    "output_tokens": 2258
+  },
+  "passages": [
+    {
+      "from": "sn17.25:1.1",
+      "to": "sn17.25:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthiyaṁ viharati.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn17.25:1.2",
+      "to": "sn17.25:1.3",
+      "en": "\"Monks, think about possessions, honor, and fame. Some things about them are enjoyable, some things are wrong with them, and there's a way to get free of them. If any holy men or brahmins don't understand all this as it really is, I don't count them as real holy men or real brahmins.\n\n\"They haven't reached the goal of being a holy man or a brahmin. They haven't known it and experienced it for themselves, in this very life, and they don't live in it.",
+      "pali": "“Ye hi keci, bhikkhave, samaṇā vā brāhmaṇā vā lābhasakkārasilokassa assādañca ādīnavañca nissaraṇañca yathābhūtaṁ nappajānanti, na me te, bhikkhave, samaṇā vā brāhmaṇā vā samaṇesu vā samaṇasammatā brāhmaṇesu vā brāhmaṇasammatā, na ca pana te āyasmantā sāmaññatthaṁ vā brahmaññatthaṁ vā diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharanti.",
+      "sujato": "“Mendicants, there are ascetics and brahmins who don’t truly understand the gratification, drawback, and escape when it comes to possessions, honor, and popularity. I don’t deem them as true ascetics and brahmins. Those venerables don’t realize the goal of life as an ascetic or brahmin, and don’t live having realized it with their own insight in this very life."
+    },
+    {
+      "from": "sn17.25:1.4",
+      "to": "sn17.25:1.5",
+      "en": "\"But if any holy men or brahmins do understand possessions, honor, and fame as they really are, what's enjoyable about them, what's wrong with them, and how to get free of them, I do count them as real holy men and real brahmins.\n\n\"They have reached the goal of being a holy man and a brahmin. They've known it and experienced it for themselves, in this very life, and they live in it.\"",
+      "pali": "Ye ca kho keci, bhikkhave, samaṇā vā brāhmaṇā vā lābhasakkārasilokassa assādañca ādīnavañca nissaraṇañca yathābhūtaṁ pajānanti, te ca kho me, bhikkhave, samaṇā vā brāhmaṇā vā samaṇesu ceva samaṇasammatā brāhmaṇesu ca brāhmaṇasammatā, te ca panāyasmanto sāmaññatthañca brahmaññatthañca diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharantī”ti.",
+      "sujato": "There are ascetics and brahmins who do truly understand the gratification, drawback, and escape when it comes to possessions, honor, and popularity. I deem them as true ascetics and brahmins. Those venerables realize the goal of life as an ascetic or brahmin, and live having realized it with their own insight.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn17.25:1.6",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn17.25:1.2",
+        "problem": "\"There are holy men and brahmins who don't\" follows Sujato's sentence shape and loses the general rule (\"whichever ones don't, I don't count them\"), and \"Take getting things\" and \"They don't live having known it\" are stiff.",
+        "pali": "Ye hi keci ... nappajānanti, na me te ... samaṇasammatā; diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharanti",
+        "before": "\"Monks, take getting things, being honored, and being praised. There are holy men and brahmins who don't understand these as they really are: what's enjoyable about them, what's wrong with them, and how to get free of them.\n\n\"I don't count them as real holy men or real brahmins. They haven't reached the goal of being a holy man or a brahmin. They don't live having known it and experienced it for themselves, in this very life."
+      },
+      {
+        "from": "sn17.25:1.4",
+        "problem": "The same general rule is lost here (\"whichever ones do, I do count them\"), and \"They live having known it\" is stiff English.",
+        "pali": "Ye ca kho keci ... pajānanti, te ca kho me ... samaṇasammatā; diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharanti",
+        "before": "\"But there are holy men and brahmins who do understand these as they really are: what's enjoyable about them, what's wrong with them, and how to get free of them.\n\n\"I do count them as real holy men and real brahmins. They have reached the goal of being a holy man and a brahmin. They live having known it and experienced it for themselves, in this very life.\""
+      }
+    ],
+    "open_questions": [
+      "Siloka is translated as 'being praised'. It can also mean fame or popularity, as in Sujato's version; the title uses 'Fame' as a short label for the whole set of three.",
+      "Samaṇa is translated as 'holy man', following the published talks. The Pāli word covers anyone who has left home for a religious life, so it is wider than the Buddha's own monks.",
+      "The Pāli opening says only that he was staying at Sāvatthī. 'The Buddha' and 'he said to the monks' are supplied from the standard opening and from the address 'bhikkhave'.",
+      "Siloka can mean praise, fame or popularity. The corrections use \"fame\", which matches the draft's title; should it be the same word across all the SN 17 talks?"
+    ]
+  }
+}

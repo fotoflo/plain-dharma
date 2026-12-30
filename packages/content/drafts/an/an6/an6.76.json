@@ -1,0 +1,67 @@
+{
+  "uid": "an6.76",
+  "status": "AI draft, not reviewed",
+  "title": "Six Things to Give Up to Be Fully Awakened",
+  "subtitle": "Six kinds of pride and self-judgment that stand in the way of full awakening. Told in plain modern English.",
+  "pali_name": "Arahattasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "pride",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:48:22.677Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0834,
+    "output_tokens": 2180
+  },
+  "passages": [
+    {
+      "from": "an6.76:1.1",
+      "to": "an6.76:1.4",
+      "en": "\"Monks, there are six things you have to give up. If you don't, you can't become fully awakened. Which six?\n\n1. Pride\n2. Looking down on yourself\n3. Looking down on others\n4. Thinking you've achieved more than you have\n5. Stubbornness\n6. Groveling\n\n\"If you don't give up these six things, you can't become fully awakened.\n\n*(Someone who is fully awakened in this way is often called an arahant.)*",
+      "pali": "“Cha, bhikkhave, dhamme appahāya abhabbo arahattaṁ sacchikātuṁ. Katame cha? Mānaṁ, omānaṁ, atimānaṁ, adhimānaṁ, thambhaṁ, atinipātaṁ. Ime kho, bhikkhave, cha dhamme appahāya abhabbo arahattaṁ sacchikātuṁ.",
+      "sujato": "“Mendicants, without giving up six things you can’t realize perfection. What six? Conceit, inferiority complex, superiority complex, overestimation, obstinacy, and groveling. Without giving up these six qualities you can’t realize perfection."
+    },
+    {
+      "from": "an6.76:2.1",
+      "to": "an6.76:2.4",
+      "en": "\"If you do give up six things, you can become fully awakened. Which six?\n\n1. Pride\n2. Looking down on yourself\n3. Looking down on others\n4. Thinking you've achieved more than you have\n5. Stubbornness\n6. Groveling\n\n\"If you give up these six things, you can become fully awakened.\"",
+      "pali": "Cha, bhikkhave, dhamme pahāya bhabbo arahattaṁ sacchikātuṁ. Katame cha? Mānaṁ, omānaṁ, atimānaṁ, adhimānaṁ, thambhaṁ, atinipātaṁ. Ime kho, bhikkhave, cha dhamme pahāya bhabbo arahattaṁ sacchikātun”ti.",
+      "sujato": "After giving up six things you can realize perfection. What six? Conceit, inferiority complex, superiority complex, overestimation, obstinacy, and groveling. After giving up these six things you can realize perfection.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.76:2.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an6.76:1.1",
+        "problem": "The note gives the inflected object form \"arahattaṁ\" as if it were the word itself (the plain form is \"arahatta\"), and it is more scholarly and longer than a house note should be.",
+        "pali": "abhabbo arahattaṁ sacchikātuṁ",
+        "before": "\"Monks, there are six things you have to give up. If you don't, you can't become fully awakened. Which six?\n\n1. Pride\n2. Looking down on yourself\n3. Looking down on others\n4. Thinking you've achieved more than you have\n5. Stubbornness\n6. Groveling\n\n\"If you don't give up these six things, you can't become fully awakened.\n\n*(The Pāli word for being fully awakened here is \"arahattaṁ,\" the state of an arahant: someone who has reached the end of the path and won't be reborn.)*"
+      }
+    ],
+    "open_questions": [
+      "atinipāta (1.3, 2.3) is a rare word, literally 'falling too low'. I followed the reading 'excessive self-lowering', so 'groveling', which is also Sujato's choice. It overlaps with omāna; I took omāna as the attitude (looking down on yourself) and atinipāta as the behavior.",
+      "omāna (1.3, 2.3) can mean either thinking yourself inferior or contempt for others. I took it as thinking yourself inferior, because it is paired with atimāna, thinking yourself superior.",
+      "adhimāna (1.3, 2.3) is translated as 'thinking you've achieved more than you have', its usual technical sense of overestimating one's spiritual attainment. The Pāli here gives only the bare word.",
+      "The Pāli segments name no speaker or setting, so none was added. The opening address to the monks is kept as the first word.",
+      "Atinipāta (item 6) is rare. \"Groveling\" takes it as lowering yourself too far before others, but the commentary, as I recall it, treats it as a form of conceit: someone low thinking \"I am low.\" Is \"Groveling\" the best plain wording, and is it distinct enough from omāna (item 2, \"Looking down on yourself\")?",
+      "The subtitle calls all six \"kinds of pride and self-judgment,\" but thambha (stubbornness) is not clearly either. Should the subtitle be loosened, for example to \"Six things that stand in the way of full awakening\"?"
+    ]
+  }
+}

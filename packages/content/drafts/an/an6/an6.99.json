@@ -1,0 +1,81 @@
+{
+  "uid": "an6.99",
+  "status": "AI draft, not reviewed",
+  "title": "Seeing Conditioned Things as Suffering",
+  "subtitle": "The Buddha says what a monk can and can't reach, depending on whether he sees things as happiness or as suffering. Told in plain modern English.",
+  "pali_name": "Dukkhasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:49:41.607Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0953,
+    "output_tokens": 3083
+  },
+  "passages": [
+    {
+      "from": "an6.99:1.1",
+      "to": "an6.99:1.1",
+      "en": "The Buddha said to the monks:\n\n\"Suppose a monk looks at something that arises from causes, anything at all, and sees it as happiness. It's impossible for him to have the kind of acceptance that fits with the teaching. Without that acceptance, it's impossible for him to set out on the sure path to awakening. And without setting out on that path, it's impossible for him to reach any of its four results: stream-entry, once-returning, non-returning, or full awakening.\n\n*(These are the four stages of awakening. Someone at the first will be fully awakened within seven more lives. At the second, they come back to this world only once more. At the third, they never come back to it. At the fourth, they are never reborn at all.)*",
+      "pali": "“So vata, bhikkhave, bhikkhu kañci saṅkhāraṁ sukhato samanupassanto …pe…",
+      "sujato": "“Mendicants, it is quite impossible for a mendicant who regards any condition as pleasurable to accept views that agree with the teaching. …"
+    },
+    {
+      "from": "an6.99:1.2",
+      "to": "an6.99:1.2",
+      "en": "\"But suppose a monk looks at everything that arises from causes, and sees all of it as suffering. It's possible for him to have the kind of acceptance that fits with the teaching. With that acceptance, it's possible for him to set out on the sure path to awakening. And once he sets out on that path, it's possible for him to reach stream-entry, once-returning, non-returning, or full awakening.\"",
+      "pali": "sabbasaṅkhāre dukkhato samanupassanto …pe…",
+      "sujato": "It’s quite possible for a mendicant who regards all conditions as suffering to accept views that agree with the teaching. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.99:1.3",
+      "pali": "ṭhānametaṁ vijjati”."
+    },
+    {
+      "id": "an6.99:1.4",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an6.99:1.1",
+        "problem": "\"Sees anything at all that arises from causes as happiness\" can be misread as things \"arising as happiness\", when the Pāli says the monk regards a conditioned thing as happiness.",
+        "pali": "kañci saṅkhāraṁ sukhato samanupassanto",
+        "before": "The Buddha said to the monks:\n\n\"Suppose a monk sees anything at all that arises from causes as happiness. It's impossible for him to have the kind of acceptance that fits with the teaching. Without that acceptance, it's impossible for him to set out on the sure path to awakening. And without setting out on that path, it's impossible for him to reach any of its four results: stream-entry, once-returning, non-returning, or full awakening.\n\n*(These are the four stages of awakening. Someone at the first will be fully awakened within seven more lives. At the second, they come back to this world only once more. At the third, they never come back to it. At the fourth, they are never reborn at all.)*"
+      },
+      {
+        "from": "an6.99:1.2",
+        "problem": "\"Sees everything that arises from causes as suffering\" can be misread as things \"arising as suffering\", when the Pāli says the monk regards all conditioned things as suffering.",
+        "pali": "sabbasaṅkhāre dukkhato samanupassanto",
+        "before": "\"But suppose a monk sees everything that arises from causes as suffering. It's possible for him to have the kind of acceptance that fits with the teaching. With that acceptance, it's possible for him to set out on the sure path to awakening. And once he sets out on that path, it's possible for him to reach stream-entry, once-returning, non-returning, or full awakening.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is abbreviated (…pe…) in both segments. The missing steps are filled in from the full pattern in the preceding sutta, AN 6.98, recalled from memory because its text was not supplied: anulomikā khanti, then sammattaniyāma, then the four fruits. Please check against AN 6.98.",
+      "anulomikā khanti: translated as 'the kind of acceptance that fits with the teaching'. Sujato takes khanti here as accepting views that agree with the teaching. The Pāli has no separate word for 'views', so it is left out.",
+      "sammattaniyāma: literally something like 'the fixed course of rightness'. 'The sure path to awakening' is a plain paraphrase.",
+      "saṅkhāra: here it means any conditioned thing, not just the 'impulses' of the five khandhas, so it is translated as 'anything that arises from causes'.",
+      "The opening line 'The Buddha said to the monks' is not in the Pāli segments. It is added to identify the speaker, as in the published talks. The note on the four stages is also an addition, using their standard definitions.",
+      "The title uses \"Conditioned Things\", which is a scholarly term. Would \"Seeing Things as Suffering\" or similar be plainer?",
+      "The Pāli here is abbreviated (…pe…). The draft fills it in from the parallel talk just before it, AN 6.98 (anulomikāya khantiyā, sammattaniyāmaṁ, and the four fruits). Please confirm the filled-in wording against that text.",
+      "Anulomikā khanti is rendered as \"the kind of acceptance that fits with the teaching\". Sujato takes khanti here as accepting views. Should it be acceptance in general, or accepting a view?",
+      "Sammattaniyāma (the \"fixed course of rightness\") is rendered as \"the sure path to awakening\". Is that close enough to the sense of being fixed in what is right?"
+    ]
+  }
+}

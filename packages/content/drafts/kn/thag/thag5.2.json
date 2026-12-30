@@ -1,0 +1,83 @@
+{
+  "uid": "thag5.2",
+  "status": "AI draft, not reviewed",
+  "title": "Say Only What You Would Do",
+  "subtitle": "Five short verses by the monk Subhūta on wasted effort, losing what you've won, and fine words without action. Told in plain modern English.",
+  "pali_name": "Subhūtattheragāthā",
+  "category": "Everyday life",
+  "tags": [
+    "speech",
+    "honesty",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:17:28.133Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1101,
+    "output_tokens": 3059
+  },
+  "passages": [
+    {
+      "from": "thag5.2:1.1",
+      "to": "thag5.2:1.4",
+      "en": "> Someone wants to get a thing done,  \n> but puts his effort where it doesn't belong.  \n> If he works at it and gets nowhere, he says,  \n> \"That's the mark of my bad luck.\"",
+      "pali": "“Ayoge yuñjamattānaṁ, puriso kiccamicchako; Carañce nādhigaccheyya, ‘taṁ me dubbhagalakkhaṇaṁ’.",
+      "sujato": "When a person, wishing for a certain outcome, applies themselves where they ought not; not achieving what they worked for, they say: “That’s a sign of my bad luck.”"
+    },
+    {
+      "from": "thag5.2:2.1",
+      "to": "thag5.2:2.4",
+      "en": "> When misery has been pulled out and beaten,  \n> to give up one part of that is like a losing throw of the dice.  \n> To give up all of it is like being blind,  \n> unable to see smooth ground from rough.",
+      "pali": "Abbūḷhaṁ aghagataṁ vijitaṁ, Ekañce ossajeyya kalīva siyā; Sabbānipi ce ossajeyya andhova siyā, Samavisamassa adassanato.",
+      "sujato": "When a misfortune is extracted and beaten, to surrender it in part would be like losing at dice; but to surrender it all you’d have to be blind, not seeing the even and the uneven."
+    },
+    {
+      "from": "thag5.2:3.1",
+      "to": "thag5.2:3.4",
+      "en": "> If you would do it, say it.  \n> If you wouldn't do it, don't say it.  \n> When someone talks but doesn't act,  \n> wise people know him for what he is.",
+      "pali": "Yañhi kayirā tañhi vade, yaṁ na kayirā na taṁ vade; Akarontaṁ bhāsamānaṁ, parijānanti paṇḍitā.",
+      "sujato": "You should only say what you would do; you shouldn’t say what you wouldn’t do. The wise will recognize one who talks without doing."
+    },
+    {
+      "from": "thag5.2:4.1",
+      "to": "thag5.2:4.4",
+      "en": "> Think of a beautiful flower,  \n> full of color but with no scent.  \n> Fine words are like that: they bear no fruit  \n> for someone who doesn't act on them.",
+      "pali": "Yathāpi ruciraṁ pupphaṁ, vaṇṇavantaṁ agandhakaṁ; Evaṁ subhāsitā vācā, aphalā hoti akubbato.",
+      "sujato": "Just like a glorious flower that’s colorful but lacks fragrance; well-spoken speech is fruitless for one who does not act on it."
+    },
+    {
+      "from": "thag5.2:5.1",
+      "to": "thag5.2:5.4",
+      "en": "> Think of a beautiful flower,  \n> full of color and sweetly scented.  \n> Fine words are like that: they bear fruit  \n> for someone who acts on them.",
+      "pali": "Yathāpi ruciraṁ pupphaṁ, Vaṇṇavantaṁ sugandhakaṁ; Evaṁ subhāsitā vācā, Saphalā hoti kubbato”ti.",
+      "sujato": "Just like a glorious flower that’s both colorful and fragrant, well-spoken speech is fruitful for one who acts on it."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag5.2:5.5",
+      "pali": "… Subhūto thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Verse 1 (1.4): the Pāli has no verb of speaking or thinking for the quoted line. I supplied \"he says\". It could also be a thought, or the lesson he ought to draw: that the misplaced effort is itself the mark of his misfortune.",
+      "Verse 2 (2.1-2.2): the Pāli is very compressed and its meaning is disputed. I read 'abbūḷhaṁ aghagataṁ vijitaṁ' as misery that has been pulled out and beaten, and 'ossajeyya' as giving up that gain. 'Ekaṁ' is literally \"one\" and does not say one of what. I took it as one part of the gain, but it may mean one particular quality, such as being careful.",
+      "Verse 2 (2.2): 'kali' is the losing throw at dice, and can also mean an unlucky person. I kept the dice image.",
+      "Verse 2 (2.4): 'samavisama' is literally \"even and uneven\". I rendered it as smooth and rough ground to fit the blind person, but it may also suggest right and wrong.",
+      "Verse 2 (2.1-2.2) is obscure. The draft takes \"ekaṁ\" as one part of the \"aghagataṁ\" (misery) that has been pulled out and conquered. It could also mean one thing given up, such as the quality that won the victory (the commentary is usually cited for heedfulness, appamāda). A Pāli reader should decide which reading to print, since giving up part of a misery sounds like a good thing to a new reader.",
+      "The subtitle's phrase \"losing what you've won\" depends on how verse 2 is read (\"vijitaṁ\" with \"ossajeyya\", conquered and then given up). If the reading of verse 2 changes, the subtitle should change with it.",
+      "In 2.4, \"samavisamassa\" is taken literally as smooth and rough ground, which suits the blind man. It can also mean right and wrong. Should the second sense be hinted at, or left to the image as the draft does?"
+    ]
+  }
+}

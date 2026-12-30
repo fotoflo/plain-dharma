@@ -1,0 +1,84 @@
+{
+  "uid": "sn9.11",
+  "status": "AI draft, not reviewed",
+  "title": "Eaten Up by Your Thoughts",
+  "subtitle": "A forest god steps in when a monk's mind turns to bad thoughts. Told in plain modern English.",
+  "pali_name": "Akusalavitakkasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "anger",
+    "meditation",
+    "happiness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:22:40.193Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0932,
+    "output_tokens": 2207
+  },
+  "passages": [
+    {
+      "from": "sn9.11:1.1",
+      "to": "sn9.11:1.3",
+      "en": "Once, a monk was staying in a forest in the land of the Kosalans. He had gone off to spend the day meditating, but he kept thinking bad, harmful thoughts: thoughts of wanting, ill will, and cruelty.",
+      "pali": "Ekaṁ samayaṁ aññataro bhikkhu kosalesu viharati aññatarasmiṁ vanasaṇḍe. Tena kho pana samayena so bhikkhu divāvihāragato pāpake akusale vitakke vitakketi, seyyathidaṁ— kāmavitakkaṁ, byāpādavitakkaṁ, vihiṁsāvitakkaṁ.",
+      "sujato": "At one time one of the mendicants was staying in the land of the Kosalans in a certain forest grove. Now at that time that mendicant, during their day’s meditation, was thinking bad, unskillful thoughts, that is, sensual, malicious, and cruel thoughts."
+    },
+    {
+      "from": "sn9.11:1.4",
+      "to": "sn9.11:1.4",
+      "en": "A god who lived in that forest cared about the monk and wanted what was good for him. Wanting to shake him up, the god went to him and spoke in verse:",
+      "pali": "Atha kho yā tasmiṁ vanasaṇḍe adhivatthā devatā tassa bhikkhuno anukampikā atthakāmā taṁ bhikkhuṁ saṁvejetukāmā yena so bhikkhu tenupasaṅkami; upasaṅkamitvā taṁ bhikkhuṁ gāthāhi ajjhabhāsi:",
+      "sujato": "The deity haunting that forest had sympathy for that mendicant, and wanted what’s best for them. So they approached that mendicant wanting to stir them up, and addressed them in verse:"
+    },
+    {
+      "from": "sn9.11:2.1",
+      "to": "sn9.11:2.4",
+      "en": "> \"You're using your mind unwisely,  \n> so your thoughts are eating you up.  \n> Let go of that unwise way,  \n> and think things over wisely.",
+      "pali": "“Ayoniso manasikārā, so vitakkehi khajjasi; Ayoniso paṭinissajja, yoniso anucintaya.",
+      "sujato": "“Because of irrational application of mind, you’re consumed by your thoughts. When you’ve given up irrationality, make sure your thoughts are rational."
+    },
+    {
+      "from": "sn9.11:3.1",
+      "to": "sn9.11:3.6",
+      "en": "> \"Think about the Teacher, the teaching,  \n> the community, and your own good conduct,  \n> and you'll find gladness,  \n> and joy and happiness too, no doubt.  \n> Then, full of gladness,  \n> you'll put an end to suffering.\"",
+      "pali": "Satthāraṁ dhammamārabbha, saṅghaṁ sīlāni attano; Adhigacchasi pāmojjaṁ, pītisukhamasaṁsayaṁ; Tato pāmojjabahulo, dukkhassantaṁ karissasī”ti.",
+      "sujato": "Thinking about the Teacher, the teaching, the Saṅgha, and your own ethics, you’ll find gladness, and rapture and bliss as well, no doubt. And when you’re full of joy, you’ll make an end to suffering.”"
+    },
+    {
+      "from": "sn9.11:4.1",
+      "to": "sn9.11:4.1",
+      "en": "The god had shaken him up, and the monk was filled with urgency.",
+      "pali": "Atha kho so bhikkhu tāya devatāya saṁvejito saṁvegamāpādīti.",
+      "sujato": "Impelled by that deity, that mendicant was struck with a sense of urgency."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn9.11:4.1",
+        "problem": "\"Felt how urgent it was\" has an \"it\" that points to nothing, so a first-time reader can't tell what was urgent; the Pāli only says that urgency came over him.",
+        "pali": "tāya devatāya saṁvejito saṁvegamāpādi",
+        "before": "Shaken up by that god, the monk felt how urgent it was."
+      }
+    ],
+    "open_questions": [
+      "2.1-2.2: The Pāli text here reads 'so vitakkehi khajjasi' (you are eaten by thoughts). Some editions may read 'majjasi' (you are intoxicated) instead. I followed the text given; the variant should be checked against a critical edition.",
+      "2.3: 'Ayoniso paṭinissajja' could mean giving up the unwise way of thinking, or giving up the unwise thoughts themselves. I took it as the unwise way, to match 'yoniso' in the next line.",
+      "1.4: 'Devatā' is grammatically feminine but does not settle the god's sex, so I used 'the god' and avoided a pronoun.",
+      "4.1: 'Saṁvega' covers alarm, being shaken, and a sense of urgency. I used 'shaken up' for the god's effect and 'felt how urgent it was' for the monk's response. The Pāli does not say what was urgent.",
+      "In 2.3, \"ayoniso paṭinissajja\" has an adverb where an object is expected. The draft takes it as \"let go of that unwise way\", which fits the contrast with \"yoniso\" in 2.4 and seems the best reading. Could a Pāli reader confirm this, and check whether other editions have a different form here?"
+    ]
+  }
+}

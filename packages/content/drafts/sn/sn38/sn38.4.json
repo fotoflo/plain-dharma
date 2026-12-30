@@ -1,0 +1,78 @@
+{
+  "uid": "sn38.4",
+  "status": "AI draft, not reviewed",
+  "title": "What the Holy Life Is For",
+  "subtitle": "A wanderer named Jambukhādaka asks the monk Sāriputta why people live the holy life under the Buddha. Told in plain modern English.",
+  "pali_name": "Kimatthiyasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "eightfold path"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:58:45.759Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0902,
+    "output_tokens": 2338
+  },
+  "passages": [
+    {
+      "from": "sn38.4:1.1",
+      "to": "sn38.4:1.2",
+      "en": "\"Sāriputta, my friend,\" said Jambukhādaka, \"why do people live the holy life under the holy man Gotama?\"\n\n\"To completely understand suffering, my friend,\" said Sāriputta. \"That's why people live the holy life under the Buddha.\"",
+      "pali": "“Kimatthiyaṁ, āvuso sāriputta, samaṇe gotame brahmacariyaṁ vussatī”ti? “Dukkhassa kho, āvuso, pariññatthaṁ bhagavati brahmacariyaṁ vussatī”ti.",
+      "sujato": "“Reverend Sāriputta, what’s the goal of leading the spiritual life under the ascetic Gotama?” “The goal of leading the spiritual life under the Buddha is to completely understand suffering.”"
+    },
+    {
+      "from": "sn38.4:1.3",
+      "to": "sn38.4:1.4",
+      "en": "\"But is there a path, my friend? Is there a way to practice that leads to completely understanding this suffering?\"\n\n\"There is a path, my friend. There is a way to practice that leads to completely understanding this suffering.\"",
+      "pali": "“Atthi panāvuso, maggo atthi paṭipadā etassa dukkhassa pariññāyā”ti? “Atthi kho, āvuso, maggo atthi paṭipadā, etassa dukkhassa pariññāyā”ti?",
+      "sujato": "“But, reverend, is there a path and a practice for completely understanding this suffering?” “There is.” …"
+    },
+    {
+      "from": "sn38.4:1.5",
+      "to": "sn38.4:2.3",
+      "en": "\"Then what is that path, my friend? What is that way to practice?\"\n\n\"It's this noble eightfold path, my friend:\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n\n\"This is the path, my friend. This is the way to practice that leads to completely understanding this suffering.\"",
+      "pali": "“Katamo panāvuso, maggo katamā paṭipadā, etassa dukkhassa pariññāyā”ti? “Ayameva kho, āvuso, ariyo aṭṭhaṅgiko maggo, etassa dukkhassa pariññāya, seyyathidaṁ— sammādiṭṭhi …pe… sammāsamādhi. Ayaṁ kho, āvuso, maggo ayaṁ paṭipadā etassa dukkhassa pariññāyā”ti.",
+      "sujato": ""
+    },
+    {
+      "from": "sn38.4:2.4",
+      "to": "sn38.4:2.4",
+      "en": "\"It's a good path, my friend,\" said Jambukhādaka, \"and a good way to practice, for completely understanding this suffering.\"",
+      "pali": "“Bhaddako, āvuso, maggo bhaddikā paṭipadā, etassa dukkhassa pariññāya.",
+      "sujato": ""
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn38.4:2.5",
+      "pali": "Alañca panāvuso sāriputta, appamādāyā”ti."
+    },
+    {
+      "id": "sn38.4:2.6",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The segments supplied never name the questioner. I took Jambukhādaka from the chapter title (Jambukhādakavagga), and 'wanderer' in the subtitle from the opening of the chapter's first talk, SN 38.1. Please confirm you are happy to name him here.",
+      "The supplied text stops at 2.4. Other talks in this chapter end with one more line from Jambukhādaka, roughly 'and that's reason enough to be diligent, Sāriputta' (alañca panāvuso sāriputta appamādāya). Please check whether a segment 2.5 is missing. I did not add the line.",
+      "Segment 1.4 is punctuated as a question in the Pāli supplied (…pariññāyā\"ti?), but it is clearly Sāriputta's answer, since the next line asks what the path is. I translated it as a statement, in agreement with Sujato.",
+      "The Pāli shortens the eightfold path with …pe… at 2.2. I wrote out all eight steps using the house wording.",
+      "Segment 2.4 has an opening quotation mark but no closing one, so the source supplied here may be cut short. The parallel talks in this collection (such as SN 38.1) end with a further line from Jambukhādaka: \"Alañca panāvuso sāriputta, appamādāyā\"ti\" (roughly, \"And that's reason enough to be diligent, Sāriputta, my friend\"). Check whether SN 38.4 has this line as a later segment. If it does, the draft needs it added.",
+      "The supplied Pāli names only Sāriputta. The questioner's name, Jambukhādaka, and the description of him as a wanderer come from the setting of the collection (SN 38.1). Confirm that it is fine to supply them here."
+    ]
+  }
+}

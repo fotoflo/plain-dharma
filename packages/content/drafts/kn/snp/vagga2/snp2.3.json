@@ -1,0 +1,95 @@
+{
+  "uid": "snp2.3",
+  "status": "AI draft, not reviewed",
+  "title": "Who Is a Real Friend?",
+  "subtitle": "A short poem on telling true friends from false ones, and on the joy of peace. Told in plain modern English.",
+  "pali_name": "Hirisutta",
+  "category": "Everyday life",
+  "tags": [
+    "friendship",
+    "honesty",
+    "solitude",
+    "peace"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T08:49:06.044Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1157,
+    "output_tokens": 3397
+  },
+  "passages": [
+    {
+      "from": "snp2.3:1.1",
+      "to": "snp2.3:1.4",
+      "en": "> Someone who ignores their conscience and despises it,  \n> who says, \"I'm your friend,\"  \n> but doesn't take on the things they could do for you:  \n> know that this person is no friend of yours.",
+      "pali": "Hiriṁ tarantaṁ vijigucchamānaṁ, Tavāhamasmi iti bhāsamānaṁ; Sayhāni kammāni anādiyantaṁ, Neso mamanti iti naṁ vijaññā.",
+      "sujato": "Flouting conscience, loathing it, saying “I’m on your side”, but not following up in deeds— know they’re not on your side."
+    },
+    {
+      "from": "snp2.3:2.1",
+      "to": "snp2.3:2.4",
+      "en": "> Someone may say kind words to their friends  \n> and never follow them up.  \n> The wise see that person for what they are:  \n> someone who talks but doesn't act.",
+      "pali": "Ananvayaṁ piyaṁ vācaṁ, yo mittesu pakubbati; Akarontaṁ bhāsamānaṁ, parijānanti paṇḍitā.",
+      "sujato": "Some say nice things to their friends without following it up. The wise will recognize one who talks without doing."
+    },
+    {
+      "from": "snp2.3:3.1",
+      "to": "snp2.3:3.4",
+      "en": "> A friend isn't someone who's always on guard,  \n> expecting a falling-out and looking only for your faults.  \n> The one you can lean on, like a child held to the chest,  \n> the one others can't turn against you: that's a real friend.",
+      "pali": "Na so mitto yo sadā appamatto, Bhedāsaṅkī randhamevānupassī; Yasmiñca seti urasīva putto, Sa ve mitto yo parehi abhejjo.",
+      "sujato": "No true friend relentlessly suspects betrayal, looking for fault. One on whom you rest, like a child on the breast, is a true friend, not split from you by others."
+    },
+    {
+      "from": "snp2.3:4.1",
+      "to": "snp2.3:4.4",
+      "en": "> Carrying the load that is a person's to carry,  \n> and looking to the good that will come of it,  \n> you develop something that brings joy,  \n> a happiness that earns praise.",
+      "pali": "Pāmujjakaraṇaṁ ṭhānaṁ, pasaṁsāvahanaṁ sukhaṁ; Phalānisaṁso bhāveti, vahanto porisaṁ dhuraṁ.",
+      "sujato": "One whose reward is the fruit of bearing the burden of service develops a happy state, producing joy and attracting praise."
+    },
+    {
+      "from": "snp2.3:5.1",
+      "to": "snp2.3:5.4",
+      "en": "> When you've drunk the taste of solitude  \n> and the taste of peace,  \n> you're free of fear and free of evil,  \n> drinking the taste of joy in the teaching.",
+      "pali": "Pavivekarasaṁ pitvā, Rasaṁ upasamassa ca; Niddaro hoti nippāpo, Dhammapītirasaṁ pivanti.",
+      "sujato": "One who has drunk the nectar of seclusion and the nectar of peace, free of stress, free of evil, drinks the joyous nectar of Dhamma."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "snp2.3:5.5",
+      "pali": "Hirisuttaṁ tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "snp2.3:3.1",
+        "problem": "\"The one you can rest on, like a child on the breast\" nearly repeats Sujato's line, and \"expecting a break\" is unclear in plain English, since bheda here means a split between friends.",
+        "pali": "Bhedāsaṅkī randhamevānupassī; Yasmiñca seti urasīva putto",
+        "before": "> A friend isn't someone who's always on guard,  \n> expecting a break and looking only for your faults.  \n> The one you can rest on, like a child on the breast,  \n> the one others can't turn against you: that's a real friend."
+      }
+    ],
+    "open_questions": [
+      "1.1: \"tarantaṁ\" literally means crossing or overstepping. I read it as overstepping conscience, so \"ignores\", which agrees with Sujato's sense.",
+      "1.3: \"sayhāni kammāni anādiyantaṁ\" is read as not taking on deeds that one is able to do (sayha = possible, bearable). Sujato has the more general \"not following up in deeds\".",
+      "3.1: \"appamatto\" normally praises someone as careful or diligent. Here it must be negative, a person constantly on guard against a break in the friendship, so I used \"always on guard\".",
+      "3.2: \"bheda\" is read as a break in the friendship. Sujato takes it as betrayal.",
+      "4.1-4.4: The grammar is compressed. \"Ṭhānaṁ\" (state, cause) is left unspecified as \"something that brings joy\". The commentary, as I recall it, takes it as energy or effort, and the happiness as reaching up to nirvana; this should be checked. The Pāli lines are reordered within the verse for clear English.",
+      "4.4: \"porisaṁ dhuraṁ\" is literally a man's or person's burden. I took it as the load that falls to a person. Sujato reads it as the burden of service.",
+      "5.3: \"niddaro\" is read as free of fear (dara = fear, distress). Sujato has \"free of stress\".",
+      "5.4: This text has the plural \"pivanti\" with singular \"hoti\". I followed the singular sense, as in the parallel verse Dhammapada 205, which reads \"pivaṁ\" (drinking).",
+      "1.2 and 1.4: the Pāli literally says \"I am yours\" (tavāhamasmi) and \"this one is not mine\" (neso mamanti). The draft says \"I'm your friend\" and \"no friend of yours\", which gives the sense but loses the yours/mine echo. Is that acceptable?",
+      "4.1-4.4: the verse does not say what the \"state that makes joy\" (pāmujjakaraṇaṁ ṭhānaṁ) is, and its link to friendship is unclear. The draft leaves it open as \"something that brings joy\". Should it stay open, or be read more specifically, for example as energy or effort?",
+      "5.3: niddaro can be read as free of fear or free of distress. The draft chooses \"free of fear\", while Sujato has \"free of stress\". Is fear the better reading here?"
+    ]
+  }
+}

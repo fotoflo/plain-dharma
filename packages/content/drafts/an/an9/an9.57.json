@@ -1,0 +1,63 @@
+{
+  "uid": "an9.57",
+  "status": "AI draft, not reviewed",
+  "title": "Someone Who Has Reached Safety from Fear",
+  "subtitle": "Nine stages of stillness, and what the Buddha meant by getting beyond fear. Told in plain modern English.",
+  "pali_name": "Abhayappattasutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "fear",
+    "focus",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:43:14.209Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1151,
+    "output_tokens": 4106
+  },
+  "passages": [
+    {
+      "from": "an9.57:1.1",
+      "to": "an9.57:1.1",
+      "en": "\"Friend, people say, 'He's reached freedom from fear, he's reached freedom from fear.' What did the Buddha mean by someone who has reached freedom from fear?\"\n\n\"Friend, take a monk who goes through these stages, one after another:\n\n1. \"He leaves behind pleasures of the senses and everything harmful, and enters the first deep stillness. It has joy and ease that come from being apart from those things, and there is still thinking in it.\n2. \"The thinking settles, and he enters the second deep stillness. His mind is confident and one, with joy and ease that come from being focused.\n3. \"The joy fades, and he enters the third deep stillness. He is balanced, mindful, and aware, and he feels ease in his body.\n4. \"He leaves both pleasure and pain behind, and enters the fourth deep stillness, with pure balance and mindfulness.\n5. \"He goes completely beyond perceiving physical form, and stays in infinite space.\n6. \"He goes completely beyond that, and stays in infinite awareness.\n7. \"He goes completely beyond that, and stays where there is nothing at all.\n8. \"He goes completely beyond that, and stays where there is neither perception nor no perception.\n\n\"At each of these stages, the Buddha said he has reached freedom from fear, but only in a limited sense.\n\n9. \"Then he goes completely beyond that too, and stays where perception and feeling stop. He sees with wisdom, and everything that clouded his mind comes to an end.\n\n\"That is when the Buddha said, with no limits on it, that he has reached freedom from fear.\"",
+      "pali": "“‘Abhayappatto, abhayappatto’ti, āvuso, vuccati ….",
+      "sujato": "“Reverend, they speak of ‘reaching a place without fear’. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an9.57:1.2",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an9.57:1.1",
+        "problem": "\"The place without fear\" repeats Sujato's wording and adds a \"place\" that isn't in the Pāli, which only says someone has reached what is free from fear.",
+        "pali": "‘Abhayappatto, abhayappatto’ti, āvuso, vuccati",
+        "before": "\"Friend, people say, 'He's reached the place without fear, he's reached the place without fear.' What did the Buddha mean by someone who has reached the place without fear?\"\n\n\"Friend, take a monk who goes through these stages, one after another:\n\n1. \"He leaves behind pleasures of the senses and everything harmful, and enters the first deep stillness. It has joy and ease that come from being apart from those things, and there is still thinking in it.\n2. \"The thinking settles, and he enters the second deep stillness. His mind is confident and one, with joy and ease that come from being focused.\n3. \"The joy fades, and he enters the third deep stillness. He is balanced, mindful, and aware, and he feels ease in his body.\n4. \"He leaves both pleasure and pain behind, and enters the fourth deep stillness, with pure balance and mindfulness.\n5. \"He goes completely beyond perceiving physical form, and stays in infinite space.\n6. \"He goes completely beyond that, and stays in infinite awareness.\n7. \"He goes completely beyond that, and stays where there is nothing at all.\n8. \"He goes completely beyond that, and stays where there is neither perception nor no perception.\n\n\"At each of these stages, the Buddha said he has reached the place without fear, but only in a limited sense.\n\n9. \"Then he goes completely beyond that too, and stays where perception and feeling stop. He sees with wisdom, and everything that clouded his mind comes to an end.\n\n\"That is when the Buddha said, with no limits on it, that he has reached the place without fear.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is only the opening line followed by an ellipsis. The question, the nine stages, and the 'limited sense' / 'no limits' contrast are filled in from the pattern of the neighbouring talks (AN 9.42 onward), from memory, since only this one segment was supplied. Please check the expansion against those talks, or cut it back to the opening line if you want only what this segment says.",
+      "The speakers are not named here. In AN 9.42, which sets the pattern, Udāyī asks and Ānanda answers. I left them unnamed instead of assuming the same pair.",
+      "'Abhayappatto' describes a person ('one who has reached the fearless'), while Sujato's 'reaching a place without fear' describes the act. I followed the Pāli and kept it about the person. 'Place' is supplied for readability: the Pāli has only 'the fearless' or 'freedom from fear'.",
+      "'Everything that clouded his mind' stands for āsavā in the supplied ending, usually translated 'defilements' or 'taints'. There is no house word for it, so you may want to settle on one.",
+      "The title says \"Safety from Fear\". Should it become \"Someone Who Has Reached Freedom from Fear\" to match the corrected text, and to keep abhaya (without fear) distinct from khema (safety), the subject of a neighbouring talk?",
+      "The Pāli here is only the opening line followed by an ellipsis. The question, the nine stages, and the limited / unlimited contrast (pariyāyena / nippariyāyena) are filled in from the fuller talks earlier in the same series. Please confirm that this expansion is wanted and matches the pattern those talks use.",
+      "The fifth stage is condensed: the standard formula also mentions the fading of perceptions of sense impact and not attending to perceptions of variety. Should those be restored, given that the source leaves the whole passage out?"
+    ]
+  }
+}

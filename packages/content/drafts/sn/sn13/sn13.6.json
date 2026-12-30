@@ -1,0 +1,72 @@
+{
+  "uid": "sn13.6",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Little Balls of Earth",
+  "subtitle": "The Buddha compares the suffering that's gone with the little that's left, for someone who has understood the teaching. Told in plain modern English.",
+  "pali_name": "Dutiyapathavīsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "freedom",
+    "wisdom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:46:41.015Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0964,
+    "output_tokens": 2563
+  },
+  "passages": [
+    {
+      "from": "sn13.6:1.1",
+      "to": "sn13.6:1.4",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, suppose the whole great earth wore away until it was gone, except for seven little balls the size of jujube pits.\n\n*(A jujube is a small fruit with a pit, a bit like a date.)*\n\n\"What do you think, monks? Which is more: the part of the great earth that has worn away and gone, or the seven little balls that are left?\"",
+      "pali": "Sāvatthiyaṁ viharati. “Seyyathāpi, bhikkhave, mahāpathavī parikkhayaṁ pariyādānaṁ gaccheyya, ṭhapetvā satta kolaṭṭhimattiyo guḷikā. Taṁ kiṁ maññatha, bhikkhave, katamaṁ nu kho bahutaraṁ, yaṁ vā mahāpathaviyā parikkhīṇaṁ pariyādiṇṇaṁ yā vā satta kolaṭṭhimattiyo guḷikā avasiṭṭhā”ti?",
+      "sujato": "At Sāvatthī. “Mendicants, suppose the great earth was worn away and eroded except seven clay balls the size of jujube seeds. What do you think, mendicants? Which is more: the great earth that has been worn away and eroded, or the seven clay balls the size of jujube seeds that are left?”"
+    },
+    {
+      "from": "sn13.6:2.1",
+      "to": "sn13.6:2.3",
+      "en": "\"The part of the great earth that has worn away and gone is much more, sir. The seven little balls that are left are tiny. Next to all the earth that's gone, they don't come to a hundredth of it, or a thousandth, or even a hundred-thousandth.\"",
+      "pali": "“Etadeva, bhante, bahutaraṁ, mahāpathaviyā, yadidaṁ parikkhīṇaṁ pariyādiṇṇaṁ; appamattikā satta kolaṭṭhimattiyo guḷikā avasiṭṭhā. Neva satimaṁ kalaṁ upenti na sahassimaṁ kalaṁ upenti na satasahassimaṁ kalaṁ upenti mahāpathaviyā parikkhīṇaṁ pariyādiṇṇaṁ upanidhāya satta kolaṭṭhimattiyo guḷikā avasiṭṭhā”ti.",
+      "sujato": "“Sir, the great earth that has been worn away and eroded is certainly more. The seven clay balls the size of jujube seeds are tiny. Compared to the great earth that has been worn away and eroded, it’s not nearly a hundredth, a thousandth, or a hundred thousandth part.”"
+    },
+    {
+      "from": "sn13.6:2.4",
+      "to": "sn13.6:2.4",
+      "en": "\"It's the same, monks, for a noble disciple who sees clearly and has understood the teaching. The suffering that has worn away and gone is much more. What's left is tiny. Next to all the suffering that's gone, it doesn't come to a hundredth, or a thousandth, or even a hundred-thousandth, since there are seven more lives at most.\n\n\"That's how much good it does, monks, to understand the teaching. That's how much good it does to gain the eye that sees it.\"",
+      "pali": "“Evameva kho, bhikkhave …pe…",
+      "sujato": "“In the same way, for a noble disciple, the suffering that’s over and done with is more …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn13.6:2.5",
+      "pali": "dhammacakkhupaṭilābho”ti."
+    },
+    {
+      "id": "sn13.6:2.6",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "2.4: The Pāli here is only \"Evameva kho, bhikkhave …pe…\". The ending has been filled in from the full wording in the first talk of this chapter (SN 13.1), recalled from memory and not supplied with the source, so please check it against that text. This includes the \"seven more lives at most\" (sattakkhattuṁparamatā) and the closing lines on understanding the teaching (dhammābhisamaya) and gaining the eye that sees it (dhammacakkhupaṭilābha).",
+      "1.2: \"Guḷikā\" just means little balls or pellets. Sujato has \"clay balls\". The Pāli here doesn't name the material, so the text says \"little balls\", and only the title says \"of earth\", since they are what remains of the earth.",
+      "1.2: \"Kolaṭṭhi\" is the stone of the kola fruit, usually identified as the jujube. A short note explains the fruit for modern readers.",
+      "In 2.4 the Pāli only has \"Evameva kho, bhikkhave …pe…\". The draft fills this in from the standard closing passage of this chapter (SN 13.1: \"ariyasāvakassa diṭṭhisampannassa puggalassa abhisametāvino … yadidaṁ sattakkhattuparamatā. Evaṁ mahatthiyo kho, bhikkhave, dhammābhisamayo; evaṁ mahatthiyo dhammacakkhupaṭilābho\"). I recalled that passage from memory, since it was not in the segments supplied, so please confirm the expansion against SN 13.1.",
+      "In that closing passage, \"yadidaṁ sattakkhattuparamatā\" can be read as naming what is left (at most seven more lives) or as the reason so little is left. The draft's \"since there are seven more lives at most\" takes it as the reason. Is that the preferred reading?"
+    ]
+  }
+}

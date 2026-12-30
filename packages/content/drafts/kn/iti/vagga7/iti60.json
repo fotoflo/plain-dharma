@@ -1,0 +1,100 @@
+{
+  "uid": "iti60",
+  "status": "AI draft, not reviewed",
+  "title": "Three Ways to Make Merit",
+  "subtitle": "The Buddha names three kinds of good deeds that lead to happiness, in this life's practice and the next world. Told in plain modern English.",
+  "pali_name": "Puññakiriyavatthusutta",
+  "category": "Everyday life",
+  "tags": [
+    "generosity",
+    "karma",
+    "kindness",
+    "happiness",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:28:41.723Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1115,
+    "output_tokens": 3285
+  },
+  "passages": [
+    {
+      "from": "iti60:1.1",
+      "to": "iti60:1.1",
+      "en": "This was said by the Buddha, the fully awakened one. This is what I heard:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti60:2.1",
+      "to": "iti60:2.4",
+      "en": "\"Monks, there are three ways to make merit. Which three?\n\n1. Giving\n2. Living decently\n3. Developing the mind\n\n\"These are the three ways to make merit.\"\n\n*(Merit, or puñña, is the good that builds up from good deeds and leads to happiness.)*",
+      "pali": "“Tīṇimāni, bhikkhave, puññakiriyavatthūni. Katamāni tīṇi? Dānamayaṁ puññakiriyavatthu, sīlamayaṁ puññakiriyavatthu, bhāvanāmayaṁ puññakiriyavatthu— imāni kho, bhikkhave, tīṇi puññakiriyavatthūnī”ti.",
+      "sujato": "“Mendicants, there are these three grounds for making merit. What three? Giving, ethical conduct, and meditation are all grounds for making merit. These are the three grounds for making merit.”"
+    },
+    {
+      "from": "iti60:2.5",
+      "to": "iti60:2.6",
+      "en": "That's what the Buddha said. And about this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti60:3.1",
+      "to": "iti60:4.4",
+      "en": "> \"Train yourself in merit alone:  \n> it brings happiness that reaches far ahead.  \n> Practice giving, live an upright life,  \n> and develop a mind of love.\n>\n> \"When someone wise has developed  \n> these three things that give rise to happiness,  \n> they're reborn in a happy world,  \n> a world free from harm.\"",
+      "pali": "“Puññameva so sikkheyya, āyataggaṁ sukhudrayaṁ; Dānañca samacariyañca, mettacittañca bhāvaye. Ete dhamme bhāvayitvā, tayo sukhasamuddaye; Abyābajjhaṁ sukhaṁ lokaṁ, paṇḍito upapajjatī”ti.",
+      "sujato": "“One should practice only good deeds, whose happy outcome stretches ahead. Giving and moral conduct, developing a mind of love: having developed these three things yielding happiness, that astute one is reborn in a happy, pleasing world.”"
+    },
+    {
+      "from": "iti60:5.1",
+      "to": "iti60:5.1",
+      "en": "This too was said by the Buddha. This is what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti60:5.2",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti60:2.1",
+        "problem": "\"Acting decently\" is the house term for right action, only one part of sīla (which also covers speech and livelihood), and the note adds a claim about when merit ripens that this text does not make.",
+        "pali": "sīlamayaṁ puññakiriyavatthu",
+        "before": "\"Monks, there are three ways to make merit. Which three?\n\n1. Giving\n2. Acting decently\n3. Developing the mind\n\n\"These are the three ways to make merit.\"\n\n*(Merit, or puñña, is the good you build up by doing good things. It brings happiness later, in this life or a future one.)*"
+      },
+      {
+        "from": "iti60:3.1",
+        "problem": "The verse drops the emphatic \"eva\" (merit alone), turns samacariya (right, even conduct) into the modern idea of \"a balanced life\", and narrows abyābajjha (free from affliction or harm) to \"without ill will\".",
+        "pali": "Puññameva so sikkheyya; samacariyañca; Abyābajjhaṁ sukhaṁ lokaṁ",
+        "before": "> \"Train yourself in merit:  \n> it brings happiness that reaches far ahead.  \n> Practice giving, live a balanced life,  \n> and develop a mind of love.\n>\n> \"When someone wise has developed  \n> these three things that give rise to happiness,  \n> they're reborn in a happy world,  \n> a world without ill will.\""
+      }
+    ],
+    "open_questions": [
+      "samacariya (3.3): literally 'even' or 'balanced' conduct. It stands where sīla stands in the prose list, so Sujato has 'moral conduct'. I kept the literal sense with 'live a balanced life'; 'live rightly' is another option.",
+      "āyataggaṁ (3.2): the derivation is debated. I read it as happiness that extends far into the future, as Sujato does; it could also be taken as 'of lofty or highest result'.",
+      "abyābajjhaṁ (4.3): can mean 'free of ill will' or 'free of affliction'. I chose 'without ill will', which fits the mind of love in the verse; Sujato has 'pleasing'.",
+      "bhāvanā (2.3): literally 'development'. I used 'developing the mind'; Sujato has 'meditation'. The verse matches it with a mind of love (mettacitta).",
+      "puñña: there is no house word for this. I kept 'merit' and explained it in a note, but the editors may prefer 'good deeds'.",
+      "iti60:3.1: \"eva\" in puññameva can be restrictive (\"merit alone\") or simply emphatic (\"merit indeed\"). The correction takes it as restrictive.",
+      "iti60:3.3: samacariya literally means \"even\" or \"right\" conduct. Here it stands where sīla stands in the prose list, so the correction reads it as upright living. Is a sense of calm or harmony also intended?",
+      "iti60:4.3: abyābajjha can be read as \"free from affliction or harm\" or, through the variant abyāpajja, as \"free from ill will\". The correction follows the spelling given here.",
+      "The subtitle's phrase \"in this life's practice and the next world\" is unclear, and the talk itself only mentions rebirth in a happy world. Suggested replacement: \"The Buddha names three ways to make merit, and where they lead. Told in plain modern English.\""
+    ]
+  }
+}

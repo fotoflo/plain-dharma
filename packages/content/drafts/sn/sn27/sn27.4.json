@@ -1,0 +1,76 @@
+{
+  "uid": "sn27.4",
+  "status": "AI draft, not reviewed",
+  "title": "Six Kinds of Contact That Stain the Mind",
+  "subtitle": "A very short talk on wanting, and what it does to the mind through each of the six senses. Told in plain modern English.",
+  "pali_name": "Samphassasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:33:13.416Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0862,
+    "output_tokens": 2542
+  },
+  "passages": [
+    {
+      "from": "sn27.4:1.1",
+      "to": "sn27.4:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthinidānaṁ.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn27.4:1.2",
+      "to": "sn27.4:1.7",
+      "en": "\"Monks, wanting and attachment stain the mind. This is true of wanting and attachment for any of these:\n\n1. Contact through the eyes\n2. Contact through the ears\n3. Contact through the nose\n4. Contact through the tongue\n5. Contact through the body\n6. Contact through the mind\n\n\"Wanting and attachment for any one of them is a stain on the mind.\"\n\n*(\"Contact\" is the meeting of three things: a sense, what it senses, and the awareness of it.)*",
+      "pali": "“Yo, bhikkhave, cakkhusamphassasmiṁ chandarāgo, cittasseso upakkileso. Yo sotasamphassasmiṁ … yo ghānasamphassasmiṁ … yo jivhāsamphassasmiṁ … yo kāyasamphassasmiṁ … yo manosamphassasmiṁ chandarāgo, cittasseso upakkileso.",
+      "sujato": "“Mendicants, desire and greed for eye contact, ear contact, nose contact, tongue contact, body contact, or mind contact is a corruption of the mind. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn27.4:1.8",
+      "pali": "Yato kho, bhikkhave, bhikkhuno …pe…"
+    },
+    {
+      "id": "sn27.4:1.9",
+      "pali": "abhiññā sacchikaraṇīyesu dhammesū”ti."
+    },
+    {
+      "id": "sn27.4:1.10",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn27.4:1.2",
+        "problem": "Coming straight after the list of contacts, \"Each one is a stain on the mind\" says that contact itself is the stain, but in the Pāli the stain is the wanting and attachment for each contact.",
+        "pali": "Yo, bhikkhave, cakkhusamphassasmiṁ chandarāgo, cittasseso upakkileso … yo manosamphassasmiṁ chandarāgo, cittasseso upakkileso.",
+        "before": "\"Monks, wanting and attachment stain the mind. This is true of wanting and attachment for any of these:\n\n1. Contact through the eyes\n2. Contact through the ears\n3. Contact through the nose\n4. Contact through the tongue\n5. Contact through the body\n6. Contact through the mind\n\n\"Each one is a stain on the mind.\"\n\n*(\"Contact\" is the meeting of three things: a sense, what it senses, and the awareness of it.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli supplied ends at 1.7 with no mark of abbreviation, but Sujato's English ends with an ellipsis. Other talks in this chapter (such as SN 27.1) close with a passage saying that when a monk has given up these stains in all six cases, his mind leans toward renunciation and becomes workable. I left it out because it isn't in the segments supplied. Should it be restored here?",
+      "Upakkilesa is translated as \"stain\". Sujato has \"corruption\", and \"defilement\" is on the avoid list. The same word should be used throughout SN 27.",
+      "Chandarāga is translated as \"wanting and attachment\". It can be read as two things (desire and passion) or as one compound idea (passionate desire). Sujato has \"desire and greed\".",
+      "The Pāli states the full sentence for the eye and the mind and abbreviates the four between. I combined all six into one numbered list, though the original doesn't number them.",
+      "The closing note explaining \"contact\" is not in this talk. It follows the standard explanation found elsewhere, such as in MN 18.",
+      "The title, \"Six Kinds of Contact That Stain the Mind\", has the same error as the corrected passage: the Pāli says the stain is the wanting (chandarāgo) for contact, not contact itself. Suggested title: \"Wanting Contact Stains the Mind\".",
+      "Sujato ends with an ellipsis, which suggests the talk is cut short and that the closing passage of the first talk in this chapter (SN 27.1), on what happens when a monk has given up these stains, should be understood here too. The Pāli supplied has no …pe… at that point, so nothing was added. Should the closing passage be supplied?"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "ja72",
+  "status": "AI draft, not reviewed",
+  "title": "Never Enough for the Ungrateful",
+  "subtitle": "A single verse about ungrateful people, from the past life story of the good elephant. Told in plain modern English.",
+  "pali_name": "2. Sīlavahatthijātaka",
+  "category": "Everyday life",
+  "tags": [
+    "gratitude",
+    "greed"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:31:38.271Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0535,
+    "output_tokens": 1134
+  },
+  "passages": [
+    {
+      "from": "ja72:1.1",
+      "to": "ja72:1.4",
+      "en": "> \"If someone is ungrateful,  \n> and always on the lookout for an opening,  \n> you could give them the whole earth  \n> and still not please them.\"",
+      "pali": "“Akataññussa posassa, niccaṁ vivaradassino; Sabbañce pathaviṁ dajjā, neva naṁ abhirādhaye”ti.",
+      "sujato": "An ungrateful person, always looking for opportunity, even if given the whole earth, would still not be satisfied."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja72:2.1",
+      "pali": "Sīlavahatthijātakaṁ dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "vivaradassino (1.2): literally 'one who sees openings'. The word vivara can mean a gap or opportunity to exploit, or a fault or weak spot in someone. I chose 'on the lookout for an opening', which fits the traditional story of a man who keeps coming back to take more, and agrees with Sujato's 'looking for opportunity'. 'Always looking for faults' is also possible.",
+      "The source given here is only the verse. The prose story of the elephant and the ungrateful man belongs to the commentary, so it is not told or summarised in the talk. The verse does not name its speaker, so none is given. Readers may wonder where the elephant in the subtitle is: it comes from the Pāli title, Sīlavahatthijātaka.",
+      "abhirādhaye (1.4) is an optative with no stated subject: 'one would not please him', or 'it would not please him'. I used the general 'you', which leaves the meaning the same.",
+      "ja72:1.2 vivaradassino: vivara can mean an opening to exploit or a weak spot or fault in someone. The draft's 'on the lookout for an opening' keeps the literal sense and fits the story of a man who keeps coming back for more. Should it instead point to looking for faults in others?",
+      "The subtitle's 'past life story of the good elephant' comes from the Jātaka's title and prose story, not from the verse supplied here. Please confirm it against the full Jātaka."
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "uid": "iti9",
+  "status": "AI draft, not reviewed",
+  "title": "Understanding Greed",
+  "subtitle": "A very short talk on why you can't end suffering until you understand greed and give it up. Told in plain modern English.",
+  "pali_name": "Lobhapariññāsutta",
+  "category": "Working with your mind",
+  "tags": [
+    "greed",
+    "suffering",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:21:30.826Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0898,
+    "output_tokens": 2320
+  },
+  "passages": [
+    {
+      "from": "iti9:1.1",
+      "to": "iti9:1.1",
+      "en": "This was said by the Buddha, the fully awakened one. This is what I heard:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti9:2.1",
+      "to": "iti9:2.2",
+      "en": "\"Monks, if you don't know greed directly and understand it completely, and if your mind doesn't lose its desire for it and give it up, you can't end suffering.\n\n\"But if you do know greed directly and understand it completely, and if your mind loses its desire for it and gives it up, you can end suffering.\"",
+      "pali": "“Lobhaṁ, bhikkhave, anabhijānaṁ aparijānaṁ tattha cittaṁ avirājayaṁ appajahaṁ abhabbo dukkhakkhayāya. Lobhañca kho, bhikkhave, abhijānaṁ parijānaṁ tattha cittaṁ virājayaṁ pajahaṁ bhabbo dukkhakkhayāyā”ti.",
+      "sujato": "“Mendicants, without directly knowing and completely understanding greed, without dispassion for it and giving it up, you can’t end suffering. By directly knowing and completely understanding greed, having dispassion for it and giving it up, you can end suffering.”"
+    },
+    {
+      "from": "iti9:2.3",
+      "to": "iti9:2.4",
+      "en": "That's what the Buddha said. And about this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti9:3.1",
+      "to": "iti9:3.6",
+      "en": "> \"Beings who are gripped by greed  \n> are reborn in a bad place.  \n> Those who see clearly  \n> understand that greed rightly, and give it up.  \n> And after letting it go,  \n> they don't come back to this world, ever again.\"",
+      "pali": "“Yena lobhena luddhāse, sattā gacchanti duggatiṁ; Taṁ lobhaṁ sammadaññāya, pajahanti vipassino; Pahāya na punāyanti, imaṁ lokaṁ kudācanan”ti.",
+      "sujato": "“When overcome by greed beings go to a bad place. Having rightly understood that greed, the discerning give it up. Once they’ve given it up, they never return to this world.”"
+    },
+    {
+      "from": "iti9:4.1",
+      "to": "iti9:4.1",
+      "en": "This too was said by the Buddha. That is what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti9:4.2",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti9:3.1",
+        "problem": "The line \"Once they've given it up\" is word for word Sujato's, and the line after it is nearly his too, so the ending needs its own wording.",
+        "pali": "Pahāya na punāyanti, imaṁ lokaṁ kudācanaṁ",
+        "before": "> \"Beings who are gripped by greed  \n> are reborn in a bad place.  \n> Those who see clearly  \n> understand that greed rightly, and give it up.  \n> Once they've given it up,  \n> they never come back to this world.\""
+      }
+    ],
+    "open_questions": [
+      "2.1–2.2: 'tattha cittaṁ virājayaṁ' is literally 'making the mind dispassionate toward it', where 'it' is greed. I used 'your mind loses its desire for it'. 'Tattha' could also be taken more loosely as 'in that regard'.",
+      "3.2: 'duggatiṁ' is literally 'a bad destination'. I used 'reborn in a bad place' because the word refers to a bad rebirth, though the Pāli verb is only 'go'.",
+      "3.6: 'never come back to this world' follows the Pāli. It could mean the non-returner, who is not reborn in this world, or full awakening. The verse doesn't say which, so I left it open.",
+      "1.1: 'arahatā' is given as 'the fully awakened one', in line with 'fully awakened' for arahant in the published talks. Check that this is the house choice when the word describes the Buddha.",
+      "In \"tattha cittaṁ virājayaṁ pajahaṁ\", cittaṁ is most naturally the object of virājayaṁ, so it is the person who frees the mind of desire for greed and gives greed up. The draft makes the mind the one that does both. The sense is close, but should the person be the subject?",
+      "\"Na punāyanti imaṁ lokaṁ\" may point specifically to the non-returner, who is not reborn in this world but may be reborn in a higher one, while the prose speaks of ending suffering. The draft keeps the plain wording without a note. Is a note needed?"
+    ]
+  }
+}

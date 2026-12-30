@@ -1,0 +1,61 @@
+{
+  "uid": "sn56.123-125",
+  "status": "AI draft, not reviewed",
+  "title": "From Animal to God",
+  "subtitle": "The Buddha compares the few animals reborn as gods with the many that are not. Told in plain modern English.",
+  "pali_name": "Tiracchānadevanirayādisutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "heaven and hell",
+    "gods",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:49:26.452Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1022,
+    "output_tokens": 3439
+  },
+  "passages": [
+    {
+      "from": "sn56.123-125:1.1",
+      "to": "sn56.123-125:1.1",
+      "en": "The Buddha picked up a little dirt on his fingernail and said to the monks:\n\n\"What do you think, monks? Which is more: this little bit of dirt on my fingernail, or the whole earth?\"\n\n\"The whole earth is far more, sir. The dirt on your fingernail is tiny. Next to the earth, it doesn't even count.\"\n\n\"In the same way, monks, only a few beings who die as animals are reborn as gods. Far more who die as animals are reborn in hell.\n\n\"Only a few who die as animals are reborn as gods. Far more are reborn as animals again.\n\n\"Only a few who die as animals are reborn as gods. Far more are reborn as ghosts.\n\n\"Why? Because they haven't seen the four noble truths: suffering, where it comes from, how it ends, and the way there.\n\n\"So, monks, work to understand: 'This is suffering. This is where it comes from. This is how it ends. This is the way there.'\"",
+      "pali": "… “Evameva kho, bhikkhave, appakā te sattā ye tiracchānayoniyā cutā devesu paccājāyanti; atha kho eteva bahutarā sattā ye tiracchānayoniyā cutā niraye paccājāyanti …pe… tiracchānayoniyā paccājāyanti …pe… pettivisaye paccājāyanti …pe….",
+      "sujato": "“… the sentient beings who die as animals and are reborn as gods are few, while those who die as animals and are reborn in hell, or the animal realm, or the ghost realm are many.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.123-125:1.2",
+      "pali": "Catuvīsatimaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn56.123-125:1.1",
+        "problem": "The bare run of 'Far more... Far more... And far more...' can be read as each group being larger than the last, when the Pāli compares each one only with the few reborn as gods, and the last two lines drop that these are beings who die as animals.",
+        "pali": "appakā te sattā ye tiracchānayoniyā cutā devesu paccājāyanti; atha kho eteva bahutarā sattā ye tiracchānayoniyā cutā niraye paccājāyanti …pe… tiracchānayoniyā paccājāyanti …pe… pettivisaye paccājāyanti",
+        "before": "The Buddha picked up a little dirt on his fingernail and said to the monks:\n\n\"What do you think, monks? Which is more: this little bit of dirt on my fingernail, or the whole earth?\"\n\n\"The whole earth is far more, sir. The dirt on your fingernail is tiny. Next to the earth, it doesn't even count.\"\n\n\"In the same way, monks, only a few beings who die as animals are reborn as gods. Far more who die as animals are reborn in hell.\n\n\"Far more are reborn as animals.\n\n\"And far more are reborn as ghosts.\n\n\"Why? Because they haven't seen the four noble truths: suffering, where it comes from, how it ends, and the way there.\n\n\"So, monks, work to understand: 'This is suffering. This is where it comes from. This is how it ends. This is the way there.'\""
+      }
+    ],
+    "open_questions": [
+      "The source segment is heavily abbreviated: it opens with '…' and 'Evameva kho' ('In the same way') and closes with '…pe…'. I filled in the fingernail-of-dirt comparison at the start and the four noble truths at the end from the pattern of the fuller talks in this chapter (such as SN 56.102 and SN 56.131), working from memory because their Pāli was not supplied. Please check those parts against the Pāli, or cut them if you want only the words printed in this segment.",
+      "The segment combines three separate talks, SN 56.123 (hell), 56.124 (animals) and 56.125 (ghosts), which differ only in the place of rebirth. I ran them together as one talk with three short lines. Should the page tell readers that these are three talks?",
+      "The source segment gives only the middle of the talk, with '…' and '…pe…' around it. The fingernail opening and the four noble truths ending are filled in from the full pattern earlier in the same chapter (SN 56.102, from memory, not in the text supplied). Please confirm them against that Pāli.",
+      "This passage joins three separate short suttas (SN 56.123 hell, 56.124 animals, 56.125 ghosts) into one talk. Is that how the site wants to present them?",
+      "The title 'From Animal to God' could be misread as meaning a single supreme God, while the Pāli has the plural 'devesu' (among the gods). Would 'From Animals to Gods' be clearer?"
+    ]
+  }
+}

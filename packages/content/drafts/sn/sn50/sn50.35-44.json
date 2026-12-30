@@ -1,0 +1,65 @@
+{
+  "uid": "sn50.35-44",
+  "status": "AI draft, not reviewed",
+  "title": "Searches: Ten Talks in Brief",
+  "subtitle": "A one-line instruction and a short verse that stand in for ten talks, from searches to craving and thirst. Told in plain modern English.",
+  "pali_name": "Esanāvagga",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:05:10.394Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0934,
+    "output_tokens": 2954
+  },
+  "passages": [
+    {
+      "from": "sn50.35-44:1.1",
+      "to": "sn50.35-44:1.1",
+      "en": "(The chapter on searches should be told in full here.)\n\n*(The original gives only this instruction. The pattern to follow is in an earlier chapter of the same name, SN 45.161–170. That one is about the eightfold path. Here the talks are about the five powers: faith, energy, mindfulness, deep focus, and wisdom.)*",
+      "pali": "(Esanāvaggo vitthāretabbo.)",
+      "sujato": "(Tell in full as in the chapter on searches at SN 45.161–170.)"
+    },
+    {
+      "from": "sn50.35-44:2.0",
+      "to": "sn50.35-44:2.4",
+      "en": "Here is the list of the talks:\n\n> Searches, ways of ranking yourself, poisons in the mind,  \n> kinds of existence, the three kinds of suffering,  \n> hard ground in the mind, stains, and troubles,  \n> feelings, craving, and thirst.",
+      "pali": "Tassuddānaṁ Esanā vidhā āsavo, Bhavo ca dukkhatā tisso; Khilaṁ malañca nīgho ca, Vedanā taṇhā tasinā cāti.",
+      "sujato": "Searches, discriminations, defilements, states of existence, three kinds of suffering, barrenness, stains, and troubles, feelings, craving, and thirst."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn50.35-44:1.1",
+        "problem": "The note says the full wording is in SN 45.161–170, but that chapter is about the eightfold path, while this collection (SN 50) is about the five powers, so the note hides a real difference.",
+        "pali": "Esanāvaggo vitthāretabbo",
+        "before": "(The chapter on searches should be told in full here.)\n\n*(The original gives only this instruction. The full wording is in an earlier chapter of the same name, SN 45.161–170.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli gives only an instruction to tell the chapter in full. I kept it that way and did not rebuild the ten talks from SN 45.161–170. Should the site publish this as a stub, or write the talks out from that chapter?",
+      "The verse names eleven topics, but the range 50.35–44 covers ten talks. Craving (taṇhā) and thirst (tasinā) are near-synonyms, and thirst is probably a variant or extra version of the craving talk. I kept both words and used 'ten' in the title, following the numbering.",
+      "Vidhā literally means 'kinds' or 'modes'. I took it as the three kinds of conceit (thinking you are better than, equal to, or worse than others), as in the matching talk in SN 45, so I wrote 'ways of ranking yourself'. Sujato has 'discriminations'.",
+      "Āsava has no house word. I used 'poisons in the mind', since 'defilement' is on the avoid list. The literal image is something that flows in or out, or ferments. Please confirm a standard rendering.",
+      "Khila can mean barren, hard, uncultivated ground, or a stake or post. I chose 'hard ground in the mind'. The words 'in the mind' are added for clarity here and with āsava.",
+      "Tisso ('three') is grammatically tied to dukkhatā, so I applied it only to the kinds of suffering, though most of the other topics also come in threes.",
+      "The verse names eleven topics, but the numbering SN 50.35–44 allows for ten talks. Craving (taṇhā) and thirst (tasinā) seem to be counted as one talk, or as two versions of it. Should the title keep \"Ten Talks\"?",
+      "Nīgha is a rare word, and its meaning is debated. \"Troubles\" is the usual reading. Should it stay?",
+      "The verse adds \"in the mind\" to āsava and khila to make them clear. The Pāli has only the bare words. Is that gloss acceptable in a list of titles?"
+    ]
+  }
+}

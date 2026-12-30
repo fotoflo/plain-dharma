@@ -1,0 +1,61 @@
+{
+  "uid": "sn48.26",
+  "status": "AI draft, not reviewed",
+  "title": "Entering the Stream Through the Six Senses",
+  "subtitle": "The Buddha explains how understanding the six senses makes someone certain to wake up. Told in plain modern English.",
+  "pali_name": "Sotāpannasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "freedom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:55:07.267Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0658,
+    "output_tokens": 1450
+  },
+  "passages": [
+    {
+      "from": "sn48.26:1.1",
+      "to": "sn48.26:1.3",
+      "en": "The Buddha said to the monks:\n\n\"There are six senses. Which six?\n\n1. The eye\n2. The ear\n3. The nose\n4. The tongue\n5. The body\n6. The mind",
+      "pali": "“Chayimāni, bhikkhave, indriyāni. Katamāni cha? Cakkhundriyaṁ …pe… manindriyaṁ.",
+      "sujato": "“Mendicants, there are these six faculties. What six? The faculties of the eye, ear, nose, tongue, body, and mind."
+    },
+    {
+      "from": "sn48.26:1.4",
+      "to": "sn48.26:1.5",
+      "en": "\"Take a noble disciple who understands five things about these six senses, as they really are: how they arise, how they pass away, what's enjoyable about them, what's wrong with them, and how to be free of them.\n\n\"A noble disciple like that is called a stream-enterer. They can't fall into the lower worlds. They're certain to wake up, and that's where they're headed.\"\n\n*(The stream is the eightfold path, which carries a person to awakening. The lower worlds are the bad places to be reborn, such as hell.)*",
+      "pali": "Yato kho, bhikkhave, ariyasāvako imesaṁ channaṁ indriyānaṁ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṁ pajānāti— ayaṁ vuccati, bhikkhave, ariyasāvako sotāpanno avinipātadhammo niyato sambodhiparāyaṇo”ti.",
+      "sujato": "A noble disciple comes to truly understand these six faculties’ origin, disappearance, gratification, drawback, and escape. Such a noble disciple is called a stream-enterer, not liable to be reborn in the underworld, assured, destined for awakening.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn48.26:1.6",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "indriya (1.1): literally 'faculty', something that has control in its own area. 'Senses' is used here to match the house wording for the six senses, but it loses the link with the other sets of faculties in SN 48.",
+      "avinipātadhammo (1.5): literally 'not liable to fall down'. The Pāli doesn't name where; 'the lower worlds' follows the usual reading, that a stream-enterer is not reborn in hell, the animal realm, or the ghost realm.",
+      "niyato sambodhiparāyaṇo (1.5): taken as two linked descriptions, 'certain' and 'headed for awakening'. 'Certain to wake up' joins niyato to sambodhi, though niyato could stand alone as 'assured'.",
+      "The opening line 'The Buddha said to the monks' is not in the segments. It is supplied from the address 'bhikkhave' to identify the speaker, as in the published talks.",
+      "The closing note explains 'stream' as the eightfold path, following SN 55.5, and is not part of this sutta. Keep or cut as you prefer.",
+      "In 1.4, samudaya and atthaṅgama can mean the arising and passing away of the six senses, as the draft has it, or their origin (what causes them) and their ending. The draft's 'how they arise, how they pass away' leaves room for both. Is that the best choice here?"
+    ]
+  }
+}

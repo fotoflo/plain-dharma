@@ -1,0 +1,71 @@
+{
+  "uid": "sn42.4",
+  "status": "AI draft, not reviewed",
+  "title": "The Elephant Warrior's Question",
+  "subtitle": "A chief of the elephant warriors asks the Buddha if men like him go to heaven when they die in battle. Told in plain modern English.",
+  "pali_name": "Hatthārohasutta",
+  "category": "Life and death",
+  "tags": [
+    "violence",
+    "heaven and hell",
+    "rebirth",
+    "karma",
+    "belief"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:07:23.923Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1527,
+    "output_tokens": 5806
+  },
+  "passages": [
+    {
+      "from": "sn42.4:1.1",
+      "to": "sn42.4:1.1",
+      "en": "*(The original shortens this talk to its first and last lines. The rest is filled in from the talk just before it, where another warrior chief has the same conversation.)*\n\nA chief of the warriors who rode elephants into battle went to see the Buddha. He bowed, sat down respectfully to one side, and said:\n\n\"Sir, I've heard that the elephant warriors who taught our teachers long ago used to say this: 'When an elephant warrior fights as hard as he can in battle, and the enemy kills him while he's fighting, he's reborn after death with the gods of the fallen.' What do you say about that?\"\n\n\"Enough, chief. Let it be. Don't ask me that.\"\n\nThe chief asked a second time, and got the same answer. Then he asked a third time.\n\n\"I can't get you to let it be, chief,\" said the Buddha, \"so I'll answer you. When an elephant warrior fights as hard as he can in battle, his mind is already low, wrong, and badly aimed. He's thinking, 'Let these beings be killed, captured, wiped out, destroyed, gone!' If the enemy kills him while he's fighting, he's reborn after death in the hell called the Fallen.\n\n\"But suppose he believes, 'An elephant warrior who fights hard and dies in battle is reborn with the gods of the fallen.' That's a wrong belief. And I say that someone with a wrong belief is reborn in one of two places: in hell or as an animal.\"\n\nWhen he heard this, the chief cried out and burst into tears.\n\n\"This is what I couldn't get you to accept, chief,\" said the Buddha, \"when I said, 'Enough. Let it be. Don't ask me that.'\"\n\n\"I'm not crying because of what you said to me, sir. I'm crying because those old teachers cheated, tricked, and fooled me for so long with that saying.\n\n\"Wonderful, sir! Wonderful! It's as if you'd picked up something that had been knocked over, uncovered something hidden, shown the way to someone who was lost, or brought a lamp into the dark so people could see. I look to you, your teaching, and your community of monks for guidance.",
+      "pali": "Atha kho hatthāroho gāmaṇi yena bhagavā tenupasaṅkami; upasaṅkamitvā …pe…",
+      "sujato": "Then an elephant marshal chief went up to the Buddha …"
+    },
+    {
+      "from": "sn42.4:1.2",
+      "to": "sn42.4:1.2",
+      "en": "\"Please accept me as a follower, from today, for as long as I live.\"",
+      "pali": "ajjatagge pāṇupetaṁ saraṇaṁ gatanti.",
+      "sujato": "“From this day forth, may the Buddha remember me as a lay follower who has gone for refuge for life.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn42.4:1.3",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn42.4:1.1",
+        "problem": "The editor's note sat between \"and said:\" and the chief's words, cutting him off mid-sentence, and his last complaint left out that it was this very saying the old teachers fooled him with.",
+        "pali": "upasaṅkamitvā …pe… (abbreviated here; filled in from SN 42.3, where the chief repeats the teachers' saying after \"nikato vañcito paluddho\")",
+        "before": "A chief of the warriors who rode elephants into battle went to see the Buddha. He bowed, sat down respectfully to one side, and said:\n\n*(The original shortens this talk to its first and last lines. The rest is filled in from the talk just before it, where another warrior chief has the same conversation.)*\n\n\"Sir, I've heard that the elephant warriors who taught our teachers long ago used to say this: 'When an elephant warrior fights as hard as he can in battle, and the enemy kills him while he's fighting, he's reborn after death with the gods of the fallen.' What do you say about that?\"\n\n\"Enough, chief. Let it be. Don't ask me that.\"\n\nThe chief asked a second time, and got the same answer. Then he asked a third time.\n\n\"I can't get you to let it be, chief,\" said the Buddha, \"so I'll answer you. When an elephant warrior fights as hard as he can in battle, his mind is already low, wrong, and badly aimed. He's thinking, 'Let these beings be killed, captured, wiped out, destroyed, gone!' If the enemy kills him while he's fighting, he's reborn after death in the hell called the Fallen.\n\n\"But suppose he believes, 'An elephant warrior who fights hard and dies in battle is reborn with the gods of the fallen.' That's a wrong belief. And I say that someone with a wrong belief is reborn in one of two places: in hell or as an animal.\"\n\nWhen he heard this, the chief cried out and burst into tears.\n\n\"This is what I couldn't get you to accept, chief,\" said the Buddha, \"when I said, 'Enough. Let it be. Don't ask me that.'\"\n\n\"I'm not crying because of what you said to me, sir. I'm crying because those old teachers cheated, tricked, and fooled me for so long.\n\n\"Wonderful, sir! Wonderful! It's as if you'd picked up something that had been knocked over, uncovered something hidden, shown the way to someone who was lost, or brought a lamp into the dark so people could see. I look to you, your teaching, and your community of monks for guidance."
+      }
+    ],
+    "open_questions": [
+      "The Pāli here gives only the opening and closing words, with …pe… between them. I filled the gap from my knowledge of SN 42.3 (Yodhājīva Sutta), changing 'warrior' to 'elephant warrior'. The source text of SN 42.3 was not supplied, so please check the filled-in part against it.",
+      "The name of the gods and of the hell varies between editions of SN 42.3 (Parajita, Sarañjita and others), and its meaning is uncertain. I followed the reading 'parajita' and translated it as 'the fallen'.",
+      "'Hatthāroha gāmaṇi' could mean a chief of elephant warriors or a chief elephant driver. I chose the first, because the parallel talk is about fighting and dying in battle.",
+      "The italic note explaining the filled-in text is an editorial addition. Keep it if you want readers to know that the original is abbreviated.",
+      "Almost all of this talk is filled in from SN 42.3, whose Pāli was not supplied with these segments. I checked the filled-in part from memory, so someone should compare it with the SN 42.3 text.",
+      "The name of the gods and of the hell varies between editions (parajita, sarajita, sarañjita and similar). \"The fallen\" follows the reading parajita, \"beaten or killed by others\". Is that the best reading, and is \"the fallen\" the best plain rendering, given that Sujato also uses it?",
+      "In SN 42.3 the words describing the warrior's mind (\"low, wrong, and badly aimed\") may differ between editions, with gahitaṁ (\"taken hold of\") or hīnaṁ (\"low\") as the first word. Which reading should the translation follow?"
+    ]
+  }
+}

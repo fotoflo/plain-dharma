@@ -1,0 +1,70 @@
+{
+  "uid": "sn47.33",
+  "status": "AI draft, not reviewed",
+  "title": "Missing the Path",
+  "subtitle": "The Buddha says that if you miss four ways of staying mindful, you miss the path to the end of suffering. Told in plain modern English.",
+  "pali_name": "Viraddhasutta",
+  "category": "Meditation",
+  "tags": [
+    "mindfulness",
+    "meditation",
+    "suffering",
+    "eightfold path"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:49:14.941Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0794,
+    "output_tokens": 1671
+  },
+  "passages": [
+    {
+      "from": "sn47.33:1.1",
+      "to": "sn47.33:1.2",
+      "en": "\"Monks, anyone who has missed the four ways of staying mindful has missed the noble path that leads to the complete end of suffering.\n\n\"Anyone who has taken up the four ways of staying mindful has taken up the noble path that leads to the complete end of suffering.",
+      "pali": "“Yesaṁ kesañci, bhikkhave, cattāro satipaṭṭhānā viraddhā, viraddho tesaṁ ariyo maggo sammā dukkhakkhayagāmī. Yesaṁ kesañci, bhikkhave, cattāro satipaṭṭhānā āraddhā, āraddho tesaṁ ariyo maggo sammā dukkhakkhayagāmī.",
+      "sujato": "“Mendicants, whoever has missed out on the four kinds of mindfulness meditation has missed out on the noble path to the complete ending of suffering. Whoever has undertaken the four kinds of mindfulness meditation has undertaken the noble path to the complete ending of suffering."
+    },
+    {
+      "from": "sn47.33:2.1",
+      "to": "sn47.33:2.5",
+      "en": "\"Which four?\n\n1. \"A monk keeps watching the **body** as body. He's determined, clearly aware, and mindful, and he has put aside wanting and unhappiness about the world.\n2. \"He keeps watching **feelings** as feelings, in the same way.\n3. \"He keeps watching the **mind** as mind, in the same way.\n4. \"He keeps watching **the contents of experience** as just what they are. He's determined, clearly aware, and mindful, and he has put aside wanting and unhappiness about the world.\n\n*(These are often called the Four Foundations of Mindfulness.)*",
+      "pali": "Katame cattāro? Idha, bhikkhave, bhikkhu kāye kāyānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṁ; vedanāsu …pe… citte …pe… dhammesu dhammānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṁ.",
+      "sujato": "What four? It’s when a mendicant meditates by observing an aspect of the body—keen, aware, and mindful, rid of covetousness and displeasure for the world. They meditate observing an aspect of feelings … mind … principles—keen, aware, and mindful, rid of covetousness and displeasure for the world."
+    },
+    {
+      "from": "sn47.33:2.6",
+      "to": "sn47.33:2.7",
+      "en": "\"Anyone who has missed these four ways of staying mindful has missed the noble path that leads to the complete end of suffering.\n\n\"Anyone who has taken up these four ways of staying mindful has taken up the noble path that leads to the complete end of suffering.\"",
+      "pali": "Yesaṁ kesañci, bhikkhave, ime cattāro satipaṭṭhānā viraddhā, viraddho tesaṁ ariyo maggo sammā dukkhakkhayagāmī. Yesaṁ kesañci, bhikkhave, ime cattāro satipaṭṭhānā āraddhā, āraddho tesaṁ ariyo maggo sammā dukkhakkhayagāmī”ti.",
+      "sujato": "Whoever has missed out on these four kinds of mindfulness meditation has missed out on the noble path to the complete ending of suffering. Whoever has undertaken these four kinds of mindfulness meditation has undertaken the noble path to the complete ending of suffering.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn47.33:2.8",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli 'kāye kāyānupassī' is read here as watching the body as body, matching the published mindfulness talk. Sujato takes it as observing an aspect of the body.",
+      "'Dhammesu' in the fourth item is given as 'the contents of experience', matching the published mindfulness talk. Sujato has 'principles', and scholars disagree about the sense here.",
+      "'Sammā' is taken with 'dukkhakkhayagāmī' (leading to the complete end of suffering), as Sujato does. It could also be read as 'leading rightly to the end of suffering'.",
+      "The source text gives no speaker or setting. The talk therefore opens directly with the Buddha's words, without an added 'The Buddha said to the monks'.",
+      "1.2 and 2.7: āraddhā / āraddho is translated as 'taken up' (undertaken). Because it is paired with viraddhā ('missed, failed'), some read it as 'succeeded in' or 'secured'. Is 'taken up' the better choice here?",
+      "1.1 and 1.2: sammā is read with dukkhakkhayagāmī ('leads to the complete end of suffering'). It could instead mean that the path leads 'rightly' to the end of suffering. Is 'complete' acceptable?",
+      "2.2 and 2.5: vineyya is translated as already done ('has put aside'). It can also be read as something done in the course of the practice ('putting aside'). Should the wording leave that open?"
+    ]
+  }
+}

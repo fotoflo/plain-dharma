@@ -1,0 +1,81 @@
+{
+  "uid": "an4.168",
+  "status": "AI draft, not reviewed",
+  "title": "Sāriputta's Way of Practice",
+  "subtitle": "Moggallāna asks his friend Sāriputta which of four ways of practice set his mind free. Told in plain modern English.",
+  "pali_name": "Sāriputtasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "wisdom",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:18:05.523Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0919,
+    "output_tokens": 2048
+  },
+  "passages": [
+    {
+      "from": "an4.168:1.1",
+      "to": "an4.168:1.2",
+      "en": "Moggallāna went to see Sāriputta.\n\n*(They were the Buddha's two leading monks.)*\n\nThey exchanged friendly greetings. Then Moggallāna sat down to one side and said:",
+      "pali": "Atha kho āyasmā mahāmoggallāno yenāyasmā sāriputto tenupasaṅkami; upasaṅkamitvā āyasmatā sāriputtena saddhiṁ sammodi. Sammodanīyaṁ kathaṁ sāraṇīyaṁ vītisāretvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho āyasmā mahāmoggallāno āyasmantaṁ sāriputtaṁ etadavoca:",
+      "sujato": "Then Venerable Mahāmoggallāna went up to Venerable Sāriputta, and exchanged greetings with him. When the greetings and polite conversation were over, Mahāmoggallāna sat down to one side, and said to Sāriputta:"
+    },
+    {
+      "from": "an4.168:2.1",
+      "to": "an4.168:2.7",
+      "en": "\"Sāriputta, my friend, there are four ways of practice. Which four?\n\n1. Practice that's painful, where understanding comes slowly\n2. Practice that's painful, where understanding comes quickly\n3. Practice that's pleasant, where understanding comes slowly\n4. Practice that's pleasant, where understanding comes quickly\n\n\"Those are the four ways of practice.",
+      "pali": "“Catasso imā, āvuso sāriputta, paṭipadā. Katamā catasso? Dukkhā paṭipadā dandhābhiññā, dukkhā paṭipadā khippābhiññā, sukhā paṭipadā dandhābhiññā, sukhā paṭipadā khippābhiññā. Imā kho, āvuso, catasso paṭipadā.",
+      "sujato": "“Reverend Sāriputta, there are four ways of practice. What four? Painful practice with slow insight, painful practice with swift insight, pleasant practice with slow insight, and pleasant practice with swift insight. These are the four ways of practice."
+    },
+    {
+      "from": "an4.168:2.8",
+      "to": "an4.168:2.8",
+      "en": "\"Which of these four did you rely on when, by not clinging, your mind was freed from its deep flaws?\"\n\n*(The original word for these flaws is \"āsavas.\" They're usually listed as wanting pleasure, wanting to keep existing, and not understanding.)*",
+      "pali": "Imāsaṁ, āvuso, catunnaṁ paṭipadānaṁ katamaṁ te paṭipadaṁ āgamma anupādāya āsavehi cittaṁ vimuttan”ti?",
+      "sujato": "Which one of these four ways of practice did you rely on to free your mind from defilements by not grasping?”"
+    },
+    {
+      "from": "an4.168:3.1",
+      "to": "an4.168:3.5",
+      "en": "\"Moggallāna, my friend, there are those four ways of practice: painful and slow, painful and quick, pleasant and slow, and pleasant and quick.\n\n\"Of the four, I relied on the one that's pleasant, where understanding comes quickly. That's how my mind was freed from those flaws, by not clinging.\"",
+      "pali": "“Catasso imā, āvuso moggallāna, paṭipadā. Katamā catasso? Dukkhā paṭipadā dandhābhiññā, dukkhā paṭipadā khippābhiññā, sukhā paṭipadā dandhābhiññā, sukhā paṭipadā khippābhiññā. Imā kho, āvuso, catasso paṭipadā. Imāsaṁ, āvuso, catunnaṁ paṭipadānaṁ yāyaṁ paṭipadā sukhā khippābhiññā, imaṁ me paṭipadaṁ āgamma anupādāya āsavehi cittaṁ vimuttan”ti.",
+      "sujato": "“Reverend Moggallāna … I relied on the pleasant practice with swift insight to free my mind from defilements by not grasping.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.168:3.6",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.168:2.8",
+        "problem": "\"That keep us bound\" is an added explanation that isn't in the Pāli, and it runs into \"by not clinging\" so the sentence can be misread as \"bound by not clinging\".",
+        "pali": "anupādāya āsavehi cittaṁ vimuttan",
+        "before": "\"Which of these four did you rely on when your mind was freed from the deep flaws that keep us bound, by not clinging?\"\n\n*(The original word for these flaws is \"āsavas.\" They're usually listed as wanting pleasure, wanting to keep existing, and not understanding.)*"
+      }
+    ],
+    "open_questions": [
+      "Āsava has no house word. I used \"the deep flaws that keep us bound\" with a note giving the usual list of three (pleasure, existence, ignorance). Some texts add views as a fourth. Please confirm or choose a standard wording.",
+      "Abhiññā here is rendered \"understanding\" (Sujato: \"insight\"). It means the direct knowledge that comes from practice, not the psychic powers the word can also refer to.",
+      "The note calling them the Buddha's two leading monks is not in this sutta. It rests on their well-known standing as his two chief disciples, and can be cut if you want no added identification.",
+      "Is \"deep flaws\" the best plain wording for āsavā here, and does it match how the word is handled in the site's other talks?",
+      "Abhiññā in dandhābhiññā / khippābhiññā is rendered \"understanding\"; should it be something closer to \"direct knowledge\" or \"insight\", to keep it distinct from ordinary understanding?"
+    ]
+  }
+}

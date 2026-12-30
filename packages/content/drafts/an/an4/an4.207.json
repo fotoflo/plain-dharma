@@ -1,0 +1,89 @@
+{
+  "uid": "an4.207",
+  "status": "AI draft, not reviewed",
+  "title": "Bad, Worse, Good, and Better",
+  "subtitle": "The Buddha explains who is bad and who is worse, and who is good and who is better. Told in plain modern English.",
+  "pali_name": "Paṭhamapāpadhammasutta",
+  "category": "Everyday life",
+  "tags": [
+    "violence",
+    "speech",
+    "honesty",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:21:15.090Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0992,
+    "output_tokens": 2259
+  },
+  "passages": [
+    {
+      "from": "an4.207:1.1",
+      "to": "an4.207:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Monks, I'll teach you who is bad and who is even worse, and who is good and who is even better. Listen to this.",
+      "pali": "“Pāpañca vo, bhikkhave, desessāmi, pāpena pāpatarañca; kalyāṇañca, kalyāṇena kalyāṇatarañca. Taṁ suṇātha …pe….",
+      "sujato": "“Mendicants, I will teach you who’s bad and who’s worse, who’s good and who’s better."
+    },
+    {
+      "from": "an4.207:2.1",
+      "to": "an4.207:2.3",
+      "heading": "Bad and Worse",
+      "en": "\"Who is bad? Someone who does these ten things:\n\n1. They kill living beings.\n2. They steal.\n3. They commit sexual misconduct.\n4. They lie.\n5. They say things that turn people against each other.\n6. They speak harshly.\n7. They talk nonsense.\n8. They long for what belongs to others.\n9. They have ill will.\n10. They see things wrongly.\n\n\"That's who I call bad.",
+      "pali": "Katamo ca, bhikkhave, pāpo? Idha, bhikkhave, ekacco pāṇātipātī hoti …pe… micchādiṭṭhiko hoti. Ayaṁ vuccati, bhikkhave, pāpo.",
+      "sujato": "And who’s bad? It’s someone who kills living creatures, steals, and commits sexual misconduct. They use speech that’s false, backbiting, harsh, or nonsensical. And they’re covetous, malicious, with wrong view. This is called bad."
+    },
+    {
+      "from": "an4.207:3.1",
+      "to": "an4.207:3.3",
+      "en": "\"And who is even worse? Someone who kills living beings and also encourages others to kill. It's the same with each of the ten, all the way to the last: they see things wrongly, and they also encourage others to see things wrongly.\n\n\"That's who I call even worse.",
+      "pali": "Katamo ca, bhikkhave, pāpena pāpataro? Idha, bhikkhave, ekacco attanā ca pāṇātipātī hoti, parañca pāṇātipāte samādapeti …pe… attanā ca micchādiṭṭhiko hoti, parañca micchādiṭṭhiyā samādapeti. Ayaṁ vuccati, bhikkhave, pāpena pāpataro.",
+      "sujato": "And who’s worse? It’s someone who kills living creatures, steals, and commits sexual misconduct. They use speech that’s false, backbiting, harsh, or nonsensical. They’re covetous, malicious, with wrong view. And they encourage others to do these things. This is called worse."
+    },
+    {
+      "from": "an4.207:4.1",
+      "to": "an4.207:4.3",
+      "heading": "Good and Better",
+      "en": "\"Who is good? Someone who lives like this:\n\n1. They don't kill living beings.\n2. They don't steal.\n3. They don't commit sexual misconduct.\n4. They don't lie.\n5. They don't say things that turn people against each other.\n6. They don't speak harshly.\n7. They don't talk nonsense.\n8. They don't long for what belongs to others.\n9. They have no ill will.\n10. They see clearly.\n\n\"That's who I call good.",
+      "pali": "Katamo ca, bhikkhave, kalyāṇo? Idha, bhikkhave, ekacco pāṇātipātā paṭivirato hoti …pe… sammādiṭṭhiko hoti. Ayaṁ vuccati, bhikkhave, kalyāṇo.",
+      "sujato": "And who’s good? It’s someone who doesn’t kill living creatures, steal, or commit sexual misconduct. They don’t use speech that’s false, backbiting, harsh, or nonsensical. And they’re contented, kind-hearted, with right view. This is called good."
+    },
+    {
+      "from": "an4.207:5.1",
+      "to": "an4.207:5.3",
+      "en": "\"And who is even better? Someone who doesn't kill living beings and also encourages others not to kill. It's the same with each of the ten, all the way to the last: they see clearly, and they also encourage others to see clearly.\n\n\"That's who I call even better.\"",
+      "pali": "“Katamo ca, bhikkhave, kalyāṇena kalyāṇataro? Idha, bhikkhave, ekacco attanā ca pāṇātipātā paṭivirato hoti, parañca pāṇātipātā veramaṇiyā samādapeti …pe… attanā ca sammādiṭṭhiko hoti, parañca sammādiṭṭhiyā samādapeti. Ayaṁ vuccati, bhikkhave, kalyāṇena kalyāṇataro”ti.",
+      "sujato": "And who’s better? It’s someone who doesn’t kill living creatures, steal, or commit sexual misconduct. They don’t use speech that’s false, backbiting, harsh, or nonsensical. They’re contented, kind-hearted, with right view. And they encourage others to do these things. This is called better.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.207:5.4",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.207:3.1",
+        "problem": "The verb samādapeti is the same in both halves of the talk, but the draft says \"gets others to\" here and \"encourages others\" in the \"better\" section, which breaks the exact parallel and implies here that the others actually go on to do it.",
+        "pali": "parañca pāṇātipāte samādapeti …pe… parañca micchādiṭṭhiyā samādapeti (compare 5.2: parañca pāṇātipātā veramaṇiyā samādapeti)",
+        "before": "\"And who is even worse? Someone who kills living beings and also gets others to kill. It's the same with each of the ten, all the way to the last: they see things wrongly, and they also get others to see things wrongly.\n\n\"That's who I call even worse."
+      }
+    ],
+    "open_questions": [
+      "The Pāli abbreviates the list with …pe…, naming only the first item (killing) and the last (wrong view or right view). The eight items between them are filled in from the standard list of ten ways of acting, as Sujato also does.",
+      "The opening line 'The Buddha said to the monks' is not in the segments given. It is added to match the published talks, since the Pāli begins directly with his words to the monks.",
+      "The phrase 'pāpena pāpataraṁ' is literally 'worse than the bad', and 'kalyāṇena kalyāṇataraṁ' is 'better than the good'. They are given here as 'even worse' and 'even better'. The words could be read as neuter in the opening line ('what is bad'), but the definitions that follow describe a person, so 'who' is used throughout."
+    ]
+  }
+}

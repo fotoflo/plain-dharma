@@ -1,0 +1,61 @@
+{
+  "uid": "ja31",
+  "status": "AI draft, not reviewed",
+  "title": "Watch Out for the Nests",
+  "subtitle": "A short verse from a story of the Buddha's past lives, about risking your life to spare some birds' nests. Told in plain modern English.",
+  "pali_name": "1. Kulāvakajātaka",
+  "category": "The Buddha and his students",
+  "tags": [
+    "compassion",
+    "nature",
+    "gods"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:30:00.385Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0797,
+    "output_tokens": 2380
+  },
+  "passages": [
+    {
+      "from": "ja31:1.1",
+      "to": "ja31:1.4",
+      "en": "> \"Mātali, there are nests in the silk-cotton trees.  \n> Keep the chariot pole away from them.  \n> Better that we give up our lives to the demons  \n> than that these birds lose their nests.\"\n\n*(The speaker is Sakka, king of the gods. Mātali drives his chariot. The demons are the asuras, the gods' enemies.)*",
+      "pali": "“Kulāvakā mātali simbalismiṁ, Īsāmukhena parivajjayassu; Kāmaṁ cajāma asuresu pāṇaṁ, Māme dijā vikkulāvā ahesun”ti.",
+      "sujato": "Mātali, don’t ram the bird nests in the red silk-cotton woods with your draft-pole. I’d rather give up our lives to the titans than deprive these birds of their nests."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja31:2.1",
+      "pali": "Kulāvakajātakaṁ paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja31:1.1",
+        "problem": "\"Lose our lives\" makes it something that merely happens to them, but the Pāli verb is active: they would willingly give up their lives, which is the point of the verse.",
+        "pali": "Kāmaṁ cajāma asuresu pāṇaṁ",
+        "before": "> \"Mātali, there are nests in the silk-cotton trees.  \n> Keep the chariot pole away from them.  \n> Better that we lose our lives to the demons  \n> than that these birds lose their nests.\"\n\n*(The speaker is Sakka, king of the gods. Mātali drives his chariot. The demons are the asuras, the gods' enemies.)*"
+      }
+    ],
+    "open_questions": [
+      "The verse names only Mātali, not the speaker. The note identifies the speaker as Sakka from the traditional story that goes with this verse and from the parallel in SN 11.6. Is it fine to keep that in a note?",
+      "Īsāmukhena literally means 'with the front end of the pole', the long shaft at the front of a chariot. I took the line to mean steering so that the pole doesn't hit the nests, as Sujato does.",
+      "Dijā means simply 'birds'. The traditional commentary says they are young garuḷas (huge mythical birds). I kept 'birds', since the verse says no more than that.",
+      "Asuresu is translated as 'demons', matching the First Talk page. Sujato has 'titans'. The note gives the Pāli word, asuras. Should one word be fixed for the whole site?",
+      "The Jātaka commentary takes \"kulāvakā\" as the young of the supaṇṇas (mythical great birds) living in the silk-cotton trees, rather than the nests themselves. The draft follows the plain sense, \"nests\", which also fits \"vikkulāvā\" (without nests) in the last line. Should the note mention the other reading?",
+      "The verse does not name its speaker. The note's \"Sakka\" comes from the Jātaka prose story and the parallel at SN 11.6. In the Jātaka, Sakka here is the Buddha in a past life. Should the note say so, since the subtitle mentions his past lives?"
+    ]
+  }
+}

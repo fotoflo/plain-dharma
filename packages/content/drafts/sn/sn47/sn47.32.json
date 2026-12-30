@@ -1,0 +1,83 @@
+{
+  "uid": "sn47.32",
+  "status": "AI draft, not reviewed",
+  "title": "Four Ways of Staying Mindful",
+  "subtitle": "The Buddha names four things to watch, and says where watching them leads. Told in plain modern English.",
+  "pali_name": "Virāgasutta",
+  "category": "Meditation",
+  "tags": [
+    "mindfulness",
+    "meditation",
+    "freedom",
+    "peace"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:49:02.773Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0834,
+    "output_tokens": 2045
+  },
+  "passages": [
+    {
+      "from": "sn47.32:1.1",
+      "to": "sn47.32:1.1",
+      "en": "The Buddha said:\n\n\"Monks, there are four ways of staying mindful. When you develop them and practice them often, they lead only one way: to losing interest, to desire fading away, to ending, to peace, to knowing for yourself, to waking up, and to nirvana.",
+      "pali": "“Cattārome, bhikkhave, satipaṭṭhānā bhāvitā bahulīkatā ekantanibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṁvattanti.",
+      "sujato": "“Mendicants, these four kinds of mindfulness meditation, when developed and cultivated, lead solely to disillusionment, dispassion, cessation, peace, insight, awakening, and extinguishment."
+    },
+    {
+      "from": "sn47.32:2.1",
+      "to": "sn47.32:2.5",
+      "en": "\"Which four?\n\n1. \"A monk keeps watching the **body** as body. He's determined, clearly aware, and mindful, and he has put aside longing and unhappiness about the world.\n2. \"He keeps watching **feelings** as feelings, in the same way.\n3. \"He keeps watching the **mind** as mind, in the same way.\n4. \"He keeps watching the **contents of experience** as contents of experience. He's determined, clearly aware, and mindful, and he has put aside longing and unhappiness about the world.\n\n*(These are often called the Four Foundations of Mindfulness.)*",
+      "pali": "Katame cattāro? Idha, bhikkhave, bhikkhu kāye kāyānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṁ; vedanāsu …pe… citte …pe… dhammesu dhammānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṁ.",
+      "sujato": "What four? It’s when a mendicant meditates by observing an aspect of the body—keen, aware, and mindful, rid of covetousness and displeasure for the world. They meditate observing an aspect of feelings … mind … principles—keen, aware, and mindful, rid of covetousness and displeasure for the world."
+    },
+    {
+      "from": "sn47.32:2.6",
+      "to": "sn47.32:2.6",
+      "en": "\"When you develop these four ways of staying mindful and practice them often, they lead only one way: to losing interest, to desire fading away, to ending, to peace, to knowing for yourself, to waking up, and to nirvana.\"",
+      "pali": "Ime kho, bhikkhave, cattāro satipaṭṭhānā bhāvitā bahulīkatā ekantanibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṁvattantī”ti.",
+      "sujato": "These four kinds of mindfulness meditation, when developed and cultivated, lead solely to disillusionment, dispassion, cessation, peace, insight, awakening, and extinguishment.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn47.32:2.7",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn47.32:1.1",
+        "problem": "\"The things you chase\" is an added explanation, and \"its ending\" ties cessation to desire alone, though the Pāli lists nirodha as a separate item with no object.",
+        "pali": "ekantanibbidāya virāgāya nirodhāya",
+        "before": "The Buddha said:\n\n\"Monks, there are four ways of staying mindful. When you develop them and practice them often, they lead only one way: to losing interest in the things you chase, to the fading of desire, to its ending, to peace, to knowing for yourself, to waking up, and to nirvana."
+      },
+      {
+        "from": "sn47.32:2.6",
+        "problem": "It repeats the added words \"in the things you chase\" and again limits cessation to the ending of desire.",
+        "pali": "ekantanibbidāya virāgāya nirodhāya",
+        "before": "\"When you develop these four ways of staying mindful and practice them often, they lead only one way: to losing interest in the things you chase, to the fading of desire, to its ending, to peace, to knowing for yourself, to waking up, and to nirvana.\""
+      }
+    ],
+    "open_questions": [
+      "nibbidā, virāga and nirodha have no stated object in the Pāli. The draft supplies one for plain reading: 'losing interest in the things you chase', 'the fading of desire', 'its ending'. Nirodha may be meant more widely, as the ending of suffering. Is this acceptable, or should the objects be left out?",
+      "kāye kāyānupassī is rendered 'watching the body as body', matching the published mindfulness talk. Sujato reads it as observing 'an aspect of the body'. Both readings have support.",
+      "dhammesu is rendered 'contents of experience' to match the published mindfulness talk. Sujato has 'principles', and the meaning of dhammā here is debated.",
+      "vineyya can mean 'having put aside' or 'putting aside' as part of the practice. The draft takes the first, as Sujato does.",
+      "The Pāli has no opening scene or named speaker in these segments. 'The Buddha said' was added to identify the speaker, as in the published talks.",
+      "Nibbidā, virāga and nirodha have no stated object here. Is \"losing interest, desire fading away, ending\" the best plain wording, or should nirodha be spelled out as the ending of suffering?",
+      "Dhammesu in the fourth item is given as \"contents of experience\", matching the published mindfulness talk. Scholars also read it as \"principles\" or \"teachings\"."
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "uid": "sn19.16",
+  "status": "AI draft, not reviewed",
+  "title": "The Headless Body",
+  "subtitle": "Moggallāna sees a headless body flying through the air, and the Buddha says who it used to be. Told in plain modern English.",
+  "pali_name": "Asīsakasutta",
+  "category": "Life and death",
+  "tags": [
+    "karma",
+    "rebirth",
+    "heaven and hell",
+    "violence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:50:41.237Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1026,
+    "output_tokens": 3246
+  },
+  "passages": [
+    {
+      "from": "sn19.16:1.1",
+      "to": "sn19.16:1.4",
+      "en": "Moggallāna said to Lakkhaṇa, another monk:\n\n\"Friend, as I was coming down from Vulture's Peak, I saw a headless body moving through the air. Its eyes and mouth were on its chest. Vultures, crows, and hawks kept flying after it, tearing at it and ripping it apart, while it cried out in pain.\n\n\"I thought, 'How strange! How amazing! To think there could be a being like that, a spirit like that, a life like that!'\"\n\nThen the Buddha said to the monks:\n\n\"There are students of mine who really can see and know things like this. I saw that being before too, but I didn't speak of it. If I had, others wouldn't have believed me, and that would have brought them harm and suffering for a long time.",
+      "pali": "“Idhāhaṁ, āvuso, gijjhakūṭā pabbatā orohanto addasaṁ asīsakaṁ kabandhaṁ vehāsaṁ gacchantaṁ. Tassa ure akkhīni ceva honti mukhañca. Tamenaṁ gijjhāpi kākāpi kulalāpi anupatitvā anupatitvā vitacchenti virājenti. So sudaṁ aṭṭassaraṁ karoti …pe…",
+      "sujato": "“Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a headless trunk flying through the air. Its eyes and mouth were on its chest. Vultures, crows, and hawks kept chasing it, pecking and clawing as it screamed in pain. …” …"
+    },
+    {
+      "from": "sn19.16:1.5",
+      "to": "sn19.16:1.5",
+      "en": "\"Monks, that being used to be an executioner named Hārika, right here in Rājagaha. Because of what he did, he burned in hell for many years, for many hundreds of thousands of years. Now, from what is left of the result of those same acts, he is living this kind of life.\"",
+      "pali": "eso, bhikkhave, satto imasmiṁyeva rājagahe hāriko nāma coraghātako ahosi …pe….",
+      "sujato": "“That being used to be an executioner named Taker right here in Rājagaha. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn19.16:1.6",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli abbreviates heavily here (…pe… in 1.4 and 1.5). I named the speakers and filled in Moggallāna's reaction, the Buddha's opening words, and the result in hell from the full pattern in SN 19.1, working from memory because that text was not supplied. Please check these parts against SN 19.1.",
+      "SN 19.1 also has an opening frame: Moggallāna smiles on the way down, Lakkhaṇa asks why, and Moggallāna tells him to ask again in front of the Buddha. This text doesn't include or mark it, so I left it out. Should it be added for readers who come to this talk on its own?",
+      "The verbs 'vitacchenti virājenti' (1.3) vary between editions, and the second is uncertain in this context. I took the pair as tearing at the body and ripping it apart. Sujato has pecking and clawing.",
+      "'Hārika' (1.5) is kept as a name in Pāli, following the house rule on names. Sujato translates it as 'Taker'.",
+      "'Coraghātaka' (1.5) literally means 'killer of thieves'. I took it as the official who put criminals to death, so 'executioner', as Sujato does.",
+      "The verbs vitacchenti virājenti in 1.3 vary between editions and parallel suttas in this chapter. 'Tearing at it and ripping it apart' is a reasonable reading, but a Pāli reader may want to confirm the sense of virājenti.",
+      "The speaker, the listener (Lakkhaṇa), Moggallāna's thought, and the Buddha's words about not having spoken of it before are all hidden behind …pe… here. The draft fills them in from the first sutta of the chapter (SN 19.1). Please confirm that this much expansion is wanted, and that it matches how the other talks in the chapter are handled."
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "uid": "cp21",
+  "status": "AI draft, not reviewed",
+  "title": "The Prince and the Dewdrop",
+  "subtitle": "The Buddha remembers a past life as Prince Yudhañjaya, who gave up a kingdom after seeing a drop of dew. Told in plain modern English.",
+  "pali_name": "Yudhañjayacariya",
+  "category": "The Buddha and his students",
+  "tags": [
+    "impermanence",
+    "kings",
+    "family",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:27:15.487Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1218,
+    "output_tokens": 3503
+  },
+  "passages": [
+    {
+      "from": "cp21:1.1",
+      "to": "cp21:1.4",
+      "en": "> \"When I was Yudhañjaya,  \n> a king's son whose fame had no limit,  \n> I saw a dewdrop that had fallen in the heat of the sun,  \n> and it shook me.",
+      "pali": "“Yadāhaṁ amitayaso, Rājaputto yudhañjayo; Ussāvabinduṁ sūriyātape, Patitaṁ disvāna saṁvijiṁ.",
+      "sujato": "“When I was Prince Yudhañjaya of infinite fame, I was stirred with urgency on seeing a fallen dewdrop in the heat of the sun."
+    },
+    {
+      "from": "cp21:2.1",
+      "to": "cp21:2.4",
+      "en": "> \"I let that feeling guide me above all else,  \n> and I made it grow stronger.  \n> I bowed to my mother and father  \n> and asked them to let me leave home and become a monk.",
+      "pali": "Taññevādhipatiṁ katvā, saṁvegamanubrūhayiṁ; Mātāpitū ca vanditvā, pabbajjamanuyācahaṁ.",
+      "sujato": "Taking that to be of prime importance, I fostered that urgency. I bowed to my mother and father, and begged permission to go forth."
+    },
+    {
+      "from": "cp21:3.1",
+      "to": "cp21:3.4",
+      "en": "> \"They pressed their palms together and begged me,  \n> along with the people of the towns and the countryside:  \n> 'Son, take over this great land today.  \n> It's rich, and it's thriving.'",
+      "pali": "Yācanti maṁ pañjalikā, sanegamā saraṭṭhakā; ‘Ajjeva putta paṭipajja, iddhaṁ phītaṁ mahāmahiṁ’.",
+      "sujato": "With cupped palms, along with the citizens of town and country, they asked, ‘This very day, rule this great land, so successful and prosperous.’"
+    },
+    {
+      "from": "cp21:4.1",
+      "to": "cp21:4.4",
+      "en": "> \"The king, the women of the palace,  \n> and the people of the towns and the countryside  \n> all wept pitifully,  \n> but I gave them up, with no longing for them.",
+      "pali": "Sarājake sahorodhe, sanegame saraṭṭhake; Karuṇaṁ paridevante, anapekkhova pariccajiṁ.",
+      "sujato": "The King and the Queens, with the citizens of town and country, cried pitifully, as I forsook unconcerned."
+    },
+    {
+      "from": "cp21:5.1",
+      "to": "cp21:5.4",
+      "en": "> \"The rule of the whole earth,  \n> my family, my attendants, my fame:  \n> I let them all go and never worried about it,  \n> only for the sake of waking up.",
+      "pali": "Kevalaṁ pathaviṁ rajjaṁ, ñātiparijanaṁ yasaṁ; Cajamāno na cintesiṁ, bodhiyāyeva kāraṇā.",
+      "sujato": "Kingship over the entire earth, family, retinue, and fame— I gave them up without a second thought, because it was solely for awakening."
+    },
+    {
+      "from": "cp21:6.1",
+      "to": "cp21:6.4",
+      "en": "> \"I didn't hate my mother and father,  \n> and I didn't hate my great fame.  \n> But knowing everything was dear to me,  \n> and that's why I gave up the throne.\"",
+      "pali": "Mātāpitā na me dessā, napi me dessaṁ mahāyasaṁ; Sabbaññutaṁ piyaṁ mayhaṁ, tasmā rajjaṁ pariccajin”ti.",
+      "sujato": "I had no dislike of my parents, nor did I dislike the great fame. But because omniscience is precious to me, that is why I forsook kingship.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "cp21:7.1",
+      "pali": "Yudhañjayacariyaṁ paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "cp21:5.1",
+        "problem": "\"I gave them all up without a second thought\" repeats Sujato's wording, and \"To be king of the whole earth, my family...\" doesn't work as a list of things given up.",
+        "pali": "Kevalaṁ pathaviṁ rajjaṁ, ñātiparijanaṁ yasaṁ; Cajamāno na cintesiṁ",
+        "before": "> \"To be king of the whole earth,  \n> my family, my attendants, my fame:  \n> I gave them all up without a second thought,  \n> only for the sake of waking up."
+      },
+      {
+        "from": "cp21:6.1",
+        "problem": "\"As a Buddha does\" is an explanation the Pāli doesn't have, and \"gave up being king\" suggests the prince was already on the throne.",
+        "pali": "Sabbaññutaṁ piyaṁ mayhaṁ, tasmā rajjaṁ pariccajiṁ",
+        "before": "> \"I didn't hate my mother and father,  \n> and I didn't hate my great fame.  \n> But knowing everything, as a Buddha does, was dear to me,  \n> and that's why I gave up being king.\""
+      }
+    ],
+    "open_questions": [
+      "1.3-1.4: The Pāli says only that he saw a dewdrop 'fallen' (patitaṁ) in the sun's heat. It does not spell out that the drop dries up or that it stands for the shortness of life, so the translation doesn't either.",
+      "1.4 and 2.2: saṁvijiṁ / saṁvega is a shock that stirs someone to act. Sujato has 'urgency'; I used 'it shook me' and 'that feeling'.",
+      "2.1: adhipatiṁ katvā means making something the ruling or dominant thing. I read it as letting the feeling guide him above all else; Sujato has 'of prime importance'.",
+      "3.1: The verb 'they beg' has no stated subject. I take it to be his parents, joined by the people, because the verse before names them and the speakers call him 'son' (putta), a word Sujato leaves out.",
+      "4.2-4.4: The Pāli can be read as 'I gave them up as they wept' or 'as they wept, I gave it all up'. I took the weeping people as the object. Anapekkho means without longing or attachment; Sujato has 'unconcerned'.",
+      "4.1: orodha is the king's harem, or the women of the royal household. I used 'the women of the palace'; Sujato has 'the Queens'.",
+      "6.3: 'as a Buddha does' is a short gloss on sabbaññutaṁ (knowing everything), added so a new reader knows what kind of knowledge is meant. It can be cut if you want no gloss in the verse.",
+      "The Pāli of this poem never names the speaker. The subtitle identifies him as the Buddha recalling a past life, based on the Cariyāpiṭaka as a whole.",
+      "cp21:1.3-1.4: does sūriyātape patitaṁ mean only that the dewdrop had fallen in the sun's heat, or that it had perished in it? The draft keeps the literal \"fallen\", which leaves the point about impermanence unstated.",
+      "cp21:2.4: pabbajja is given as \"leave home and become a monk\". This is a past life, before the Buddha's own community existed, so should it be something wider, such as \"leave home for the holy life\"?"
+    ]
+  }
+}

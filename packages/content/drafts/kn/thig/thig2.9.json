@@ -1,0 +1,70 @@
+{
+  "uid": "thig2.9",
+  "status": "AI draft, not reviewed",
+  "title": "Abhayā and the Fragile Body",
+  "subtitle": "A short poem by Abhayā, one of the first Buddhist nuns, about the body and the end of craving. Told in plain modern English.",
+  "pali_name": "Abhayātherīgāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "body",
+    "craving",
+    "impermanence",
+    "death",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:04:10.684Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0788,
+    "output_tokens": 2188
+  },
+  "passages": [
+    {
+      "from": "thig2.9:1.1",
+      "to": "thig2.9:1.4",
+      "en": "> \"Abhayā, this body breaks easily,  \n> and ordinary people are attached to it.  \n> I will lay this body down  \n> mindful and fully aware.",
+      "pali": "“Abhaye bhiduro kāyo, yattha satā puthujjanā; Nikkhipissāmimaṁ dehaṁ, sampajānā satīmatī.",
+      "sujato": "Abhayā, the body is fragile, yet ordinary people are attached to it. I’ll lay down the body, aware and mindful."
+    },
+    {
+      "from": "thig2.9:2.1",
+      "to": "thig2.9:2.4",
+      "en": "> \"I have met with many painful things.  \n> Loving to practice with care,  \n> I have reached the end of craving.  \n> I have done what the Buddha taught.\"",
+      "pali": "Bahūhi dukkhadhammehi, appamādaratāya me; Taṇhakkhayo anuppatto, kataṁ buddhassa sāsanan”ti.",
+      "sujato": "Though subject to so many painful things, I have, through my love of diligence, reached the ending of craving, and fulfilled the Buddha’s instructions."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig2.9:3.1",
+      "pali": "… Abhayā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig2.9:2.1",
+        "problem": "\"Around me\" is not in the Pāli and puts the painful things outside her, when they are what she herself has been through; the draft also cuts the link between her love of careful practice and reaching the end of craving.",
+        "pali": "Bahūhi dukkhadhammehi, appamādaratāya me; Taṇhakkhayo anuppatto",
+        "before": "> \"With so many painful things around me,  \n> I loved to practice with care.  \n> I have reached the end of craving.  \n> I have done what the Buddha taught.\""
+      }
+    ],
+    "open_questions": [
+      "1.1: \"Abhaye\" is a vocative. The verse may be Abhayā speaking to herself, or repeating words first spoken to her (the commentary may be worth checking here). The translation keeps the address and does not say who is speaking.",
+      "1.2: \"satā\" is read as \"attached\" (Sanskrit sakta), as Sujato does. It could also be taken as a form of \"sata\" (mindful), but that does not suit \"ordinary people\".",
+      "2.1: \"Bahūhi dukkhadhammehi\" has no verb, so its link to the rest is unclear. It could mean \"though subject to many painful things\" (Sujato), \"because of many painful things\", or, taken as an ablative, freedom \"from many painful things\". \"With so many painful things around me\" follows the first reading loosely; \"around me\" is supplied to complete the English.",
+      "2.1: \"Bahūhi dukkhadhammehi\" has no verb. It is read here as painful things that have affected her (as Sujato's \"subject to\" also takes it). It could instead be read as what she is freed from, or as what spurred her to practice. Which should the translation follow?",
+      "1.1: The first verse addresses Abhayā by name but goes on in the first person (\"nikkhipissāmi\"). The draft leaves this as Abhayā speaking to herself. Should a note mention the possibility that the opening words are someone else's, spoken to her?",
+      "1.2: \"satā\" is read as \"attached\" or \"stuck\" (= sattā), as in the draft and in Sujato. Please confirm this over other possible readings of the form."
+    ]
+  }
+}

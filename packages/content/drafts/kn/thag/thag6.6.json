@@ -1,0 +1,99 @@
+{
+  "uid": "thag6.6",
+  "status": "AI draft, not reviewed",
+  "title": "Sappadāsa and the Razor",
+  "subtitle": "A poem by a monk who found no peace for twenty-five years, came close to killing himself, and then was freed. Told in plain modern English.",
+  "pali_name": "Sappadāsattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "peace",
+    "freedom",
+    "death"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:18:39.120Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1264,
+    "output_tokens": 3757
+  },
+  "passages": [
+    {
+      "from": "thag6.6:1.1",
+      "to": "thag6.6:1.4",
+      "en": "> It's twenty-five years  \n> since I left home to be a monk,  \n> and not even for a finger snap  \n> have I found peace of mind.",
+      "pali": "“Paṇṇavīsativassāni, yato pabbajito ahaṁ; Accharāsaṅghātamattampi, cetosantimanajjhagaṁ.",
+      "sujato": "In the twenty-five years since I went forth, I have not found peace of mind, even as long as a finger-snap."
+    },
+    {
+      "from": "thag6.6:2.1",
+      "to": "thag6.6:2.4",
+      "en": "> I couldn't bring my mind together.  \n> Desire for pleasure tormented me.  \n> Throwing out my arms and wailing,  \n> I walked out of the place where I lived.",
+      "pali": "Aladdhā cittassekaggaṁ, kāmarāgena aṭṭito; Bāhā paggayha kandanto, vihārā upanikkhamiṁ.",
+      "sujato": "Since I couldn’t get my mind unified, I was racked by desire for pleasures of the senses. Wailing, with outstretched arms, I left my dwelling."
+    },
+    {
+      "from": "thag6.6:3.1",
+      "to": "thag6.6:3.4",
+      "en": "> \"Or should I take a blade to myself?  \n> What use is living to me?  \n> How could someone like me  \n> give up the training, and die like that?\"",
+      "pali": "Satthaṁ vā āharissāmi, Ko attho jīvitena me; Kathaṁ hi sikkhaṁ paccakkhaṁ, Kālaṁ kubbetha mādiso.",
+      "sujato": "Or shall I commit suicide? What’s the point of living? For how on earth can one such as me die after resigning the training?"
+    },
+    {
+      "from": "thag6.6:4.1",
+      "to": "thag6.6:4.4",
+      "en": "> Then I took a razor  \n> and sat down on my bed.  \n> The razor was in place,  \n> ready to cut my own vein.",
+      "pali": "Tadāhaṁ khuramādāya, mañcakamhi upāvisiṁ; Parinīto khuro āsi, dhamaniṁ chettumattano.",
+      "sujato": "Then I picked up a razor, I sat on a cot: the razor was ready to slice my vein."
+    },
+    {
+      "from": "thag6.6:5.1",
+      "to": "thag6.6:5.4",
+      "en": "> Then the right kind of attention  \n> came up in me.  \n> The danger became plain,  \n> and a firm disenchantment settled in me.",
+      "pali": "Tato me manasīkāro, yoniso udapajjatha; Ādīnavo pāturahu, nibbidā samatiṭṭhatha.",
+      "sujato": "Then the realization came upon me— the danger became clear, and I was firmly disillusioned."
+    },
+    {
+      "from": "thag6.6:6.1",
+      "to": "thag6.6:6.4",
+      "en": "> Then my mind was freed.  \n> See how good the teaching is!  \n> I've reached the three knowledges.  \n> I've done what the Buddha taught.\n\n*(The three knowledges are remembering your past lives, seeing how beings die and are born again according to what they've done, and knowing that everything that clouds the mind has ended.)*",
+      "pali": "Tato cittaṁ vimucci me, passa dhammasudhammataṁ; Tisso vijjā anuppattā, kataṁ buddhassa sāsanan”ti.",
+      "sujato": "Then my mind was freed— behold the clear rightness of the teaching! I’ve attained the three knowledges, and fulfilled the Buddha’s instructions."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag6.6:6.5",
+      "pali": "… Sappadāso thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag6.6:5.1",
+        "problem": "The Pāli says right attention arose in him, not that he turned his mind to some 'it'; 'in the right way, down to the root' translates yoniso twice, and 'done with chasing' adds an idea of chasing that is not in nibbidā.",
+        "pali": "Tato me manasīkāro, yoniso udapajjatha; ... nibbidā samatiṭṭhatha",
+        "before": "> Then I turned my mind to it  \n> in the right way, down to the root.  \n> The danger became plain to me,  \n> and I was firmly done with chasing."
+      }
+    ],
+    "open_questions": [
+      "3.1-3.4: The Pāli doesn't mark who is speaking or that this is a thought. I put the verse in quote marks as what he said to himself at the time, because the verb is future ('shall I...') while the verses around it are in the past.",
+      "3.3-3.4: The syntax of 'sikkhaṁ paccakkhaṁ kālaṁ kubbetha' is difficult. I read it as 'how could someone like me die having given up the training?', in line with Sujato. The implied reasoning seems to be that he would rather die as a monk than leave the monks' life, but the verse doesn't spell that out, so neither does the translation.",
+      "4.3: 'Parinīto' could mean the razor was brought up to the vein or simply made ready. 'In place, ready to cut' is meant to allow both.",
+      "5.3: The Pāli doesn't say what the danger (ādīnava) is in. It could be the desire that tormented him, the act he was about to commit, or conditioned life in general. I left it open.",
+      "5.4: 'Nibbidā' has no object in the Pāli. 'Done with chasing' is an interpretive plain wording for disenchantment; an editor may prefer 'and I was firmly disenchanted'.",
+      "This poem describes a suicide attempt. The wording stays close to the Pāli and is not softened. The editors may want to consider a note with support resources on the page, outside the translation.",
+      "3.3-3.4 (sikkhaṁ paccakkhaṁ, kālaṁ kubbetha mādiso): does he mean 'how could someone like me die after giving up the training', or that giving up the training would itself be a kind of death, which is why he turns to the razor? The draft's 'and die like that' leaves this open, but 'like that' could also be heard as pointing to the suicide. Should it be 'How could someone like me give up the training and then die?'",
+      "5.3 (ādīnavo pāturahu): the verse does not say what the danger is in. It could be sensual desire, the body and life in general, or what he was about to do. The corrected passage leaves it unstated, as the Pāli does."
+    ]
+  }
+}

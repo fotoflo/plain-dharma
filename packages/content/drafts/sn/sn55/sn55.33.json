@@ -1,0 +1,98 @@
+{
+  "uid": "sn55.33",
+  "status": "AI draft, not reviewed",
+  "title": "Four Streams of Merit",
+  "subtitle": "The Buddha lists four things that feed happiness: three kinds of trust, and wisdom. Told in plain modern English.",
+  "pali_name": "Tatiyapuññābhisandasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "faith",
+    "wisdom",
+    "happiness",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:28:58.324Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1185,
+    "output_tokens": 3598
+  },
+  "passages": [
+    {
+      "from": "sn55.33:1.1",
+      "to": "sn55.33:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are four streams of merit, streams of goodness, that feed happiness. Which four?\n\n*(Merit is the good that comes from doing good. It leads to happiness, in this life and in lives to come.)*",
+      "pali": "“Cattārome, bhikkhave, puññābhisandā kusalābhisandā sukhassāhārā. Katame cattāro?",
+      "sujato": "“Mendicants, there are these four kinds of overflowing merit, overflowing goodness that nurture happiness. What four?"
+    },
+    {
+      "from": "sn55.33:1.3",
+      "to": "sn55.33:1.5",
+      "en": "\"First, a noble disciple has a trust in **the Buddha** that comes from understanding: 'He is perfected and fully awakened. His knowledge and his conduct are complete. He has reached the goal, and he knows the world. No one is better at guiding people who are ready to be trained. He is the teacher of gods and humans. He is awakened, and he is blessed.' This is the first stream of merit, the first stream of goodness, that feeds happiness.",
+      "pali": "Idha, bhikkhave, ariyasāvako buddhe aveccappasādena samannāgato hoti— itipi so bhagavā …pe… satthā devamanussānaṁ buddho bhagavāti. Ayaṁ paṭhamo puññābhisando kusalābhisando sukhassāhāro.",
+      "sujato": "It’s when a noble disciple has experiential confidence in the Buddha …"
+    },
+    {
+      "from": "sn55.33:2.1",
+      "to": "sn55.33:2.1",
+      "en": "\"Next, a noble disciple has the same kind of trust in **the teaching**: 'The Buddha has explained the teaching well. You can see it for yourself, in this very life. It works without delay. It invites you to come and look. It leads you onward. Wise people can know it for themselves.' This is the second stream.",
+      "pali": "Puna caparaṁ, bhikkhave, ariyasāvako dhamme …pe…",
+      "sujato": "the teaching …"
+    },
+    {
+      "from": "sn55.33:2.2",
+      "to": "sn55.33:2.2",
+      "en": "\"Next, a noble disciple has the same kind of trust in **the community**: 'The community of the Buddha's disciples practices well. Their practice is straight, true, and proper. They are the four pairs, the eight kinds of noble people. They deserve offerings, hospitality, gifts, and hands joined in respect. There is no better field in the world for planting merit.' This is the third stream.",
+      "pali": "saṅghe …pe….",
+      "sujato": "the Saṅgha …"
+    },
+    {
+      "from": "sn55.33:3.1",
+      "to": "sn55.33:3.2",
+      "en": "\"Next, a noble disciple has **wisdom**. They have the wisdom that sees things arise and pass away. It is noble, it cuts right through, and it leads to the complete end of suffering. This is the fourth stream of merit, the fourth stream of goodness, that feeds happiness.",
+      "pali": "Puna caparaṁ, bhikkhave, ariyasāvako paññavā hoti udayatthagāminiyā paññāya samannāgato ariyāya nibbedhikāya sammā dukkhakkhayagāminiyā. Ayaṁ catuttho puññābhisando kusalābhisando sukhassāhāro.",
+      "sujato": "Furthermore, a noble disciple is wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of suffering. This is the fourth kind of overflowing merit, overflowing goodness that nurtures happiness."
+    },
+    {
+      "from": "sn55.33:3.3",
+      "to": "sn55.33:3.3",
+      "en": "\"These are the four streams of merit, streams of goodness, that feed happiness.\"",
+      "pali": "Ime kho, bhikkhave, cattāro puññābhisandā kusalābhisandā sukhassāhārā”ti.",
+      "sujato": "These are the four kinds of overflowing merit, overflowing goodness that nurture happiness.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn55.33:3.4",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn55.33:1.3",
+        "problem": "The formula ends with two plain descriptions of him, awakened and blessed, but the draft turned them into titles and used \"the Blessed One\", which the house style rules out.",
+        "pali": "satthā devamanussānaṁ buddho bhagavāti",
+        "before": "\"First, a noble disciple has a trust in **the Buddha** that comes from understanding: 'He is perfected and fully awakened. His knowledge and his conduct are complete. He has reached the goal, and he knows the world. No one is better at guiding people who are ready to be trained. He is the teacher of gods and humans. He is the Buddha, the Blessed One.' This is the first stream of merit, the first stream of goodness, that feeds happiness."
+      }
+    ],
+    "open_questions": [
+      "The Pāli abbreviates the passages on the Buddha, the teaching, and the community (…pe…). They are filled in here from the standard formulas found elsewhere in the collection. Should they stay in full, or be shortened?",
+      "abhisanda can mean a stream, a flow, or an overflow. \"Stream\" is used here; Sujato takes it as \"overflowing\".",
+      "aveccappasāda is translated as trust \"that comes from understanding\", taking avecca as \"having understood\". Some translators prefer \"unshakable\" or \"confirmed\" confidence.",
+      "The source segments name no speaker or setting. \"The Buddha said to the monks\" is supplied from the address \"bhikkhave\" and the usual form of these talks.",
+      "The italic note on merit is an added explanation, not part of the Pāli. Keep or cut?",
+      "aveccappasāda (1.3): the draft has \"a trust that comes from understanding\", taking avecca as \"having understood\". Others read it as \"unshakable\" or \"confirmed\" confidence. Is the chosen sense the right one to keep across the SN 55 talks?",
+      "udayatthagāminiyā paññāya (3.1): the draft has \"wisdom that sees things arise and pass away\". The literal sense is wisdom that \"goes to\" arising and passing away. Is \"sees\" acceptable here?"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "uid": "sn45.175",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Habits Buried in the Mind",
+  "subtitle": "The Buddha lists seven tendencies that lie deep in the mind, and the path that ends them. Told in plain modern English.",
+  "pali_name": "Anusayasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "doubt",
+    "pride",
+    "craving",
+    "eightfold path"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:29:50.634Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0746,
+    "output_tokens": 1872
+  },
+  "passages": [
+    {
+      "from": "sn45.175:1.1",
+      "to": "sn45.175:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are seven tendencies that lie deep in the mind. Which seven?",
+      "pali": "“Sattime, bhikkhave, anusayā. Katame satta?",
+      "sujato": "“Mendicants, there are these seven underlying tendencies. What seven?"
+    },
+    {
+      "from": "sn45.175:1.3",
+      "to": "sn45.175:1.4",
+      "en": "1. Wanting pleasure\n2. Pushing away what we don't like\n3. Holding fixed views\n4. Doubt\n5. Pride\n6. Wanting to go on existing\n7. Not understanding how things really are\n\n\"Those are the seven tendencies.",
+      "pali": "Kāmarāgānusayo, paṭighānusayo, diṭṭhānusayo, vicikicchānusayo, mānānusayo, bhavarāgānusayo, avijjānusayo— ime kho, bhikkhave, sattānusayā.",
+      "sujato": "The underlying tendencies of sensual desire, aversion, views, doubt, conceit, desire for continued existence, and ignorance. These are the seven underlying tendencies."
+    },
+    {
+      "from": "sn45.175:1.5",
+      "to": "sn45.175:1.5",
+      "en": "\"To know these seven tendencies directly, to understand them completely, to wear them away, and to give them up, develop the noble eightfold path: seeing clearly, living with intention, speaking honestly, acting decently, earning a living that does no harm, making steady effort, staying mindful, and focusing deeply.\"",
+      "pali": "Imesaṁ kho, bhikkhave, sattannaṁ anusayānaṁ abhiññāya pariññāya parikkhayāya pahānāya …pe… ayaṁ ariyo aṭṭhaṅgiko maggo bhāvetabbo”ti.",
+      "sujato": "The noble eightfold path should be developed for the direct knowledge, complete understanding, finishing, and giving up of these seven underlying tendencies.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn45.175:1.6",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Anusaya: rendered 'tendencies that lie deep in the mind', following the usual reading of something lying dormant. Some scholars prefer 'obsessions' or 'underlying tendencies' that are always active. The title's 'habits' is a looser word for the same term.",
+      "Paṭigha: rendered 'pushing away what we don't like'. It can also mean irritation or anger, so 'ill will' or 'aversion' are possible.",
+      "Diṭṭhi: the Pāli says only 'views'. 'Holding fixed views' makes explicit that wrong or clung-to views are meant.",
+      "Segment 1.5 is abbreviated with …pe… in the Pāli. The eight factors are filled in from the path as listed elsewhere in this collection. The fuller formula there also describes how each factor is developed, and that wording varies between versions, so it is not supplied here.",
+      "The opening line 'The Buddha said to the monks' is not in this segment. It is supplied from the address 'bhikkhave' and the setting of the collection.",
+      "At 1.5 the Pāli abbreviates with …pe…. The draft fills the gap by naming the eight factors of the path. Parallel talks in this chapter also spell out how each factor is developed (for example, relying on seclusion, fading away and cessation, and ripening in letting go). Should any of that be restored here, or is naming the eight factors enough?",
+      "At 1.3 diṭṭhānusayo is just the tendency to 'views'. The draft has 'Holding fixed views'. 'Fixed' is a light interpretation, since the Pāli does not say whether the views are wrong or rigid. Is it acceptable, or would 'Holding on to views' be better?"
+    ]
+  }
+}

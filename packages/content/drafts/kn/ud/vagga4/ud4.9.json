@@ -1,0 +1,99 @@
+{
+  "uid": "ud4.9",
+  "status": "AI draft, not reviewed",
+  "title": "A Good Life and a Good Death",
+  "subtitle": "A monk named Upasena looks at his life and is glad, and the Buddha answers with a poem. Told in plain modern English.",
+  "pali_name": "Upasenasutta",
+  "category": "Life and death",
+  "tags": [
+    "death",
+    "grief",
+    "freedom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:13:08.161Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1211,
+    "output_tokens": 3335
+  },
+  "passages": [
+    {
+      "from": "ud4.9:1.1",
+      "to": "ud4.9:1.2",
+      "en": "The Buddha was staying near Rājagaha, in the Bamboo Grove, at a place where people fed the squirrels.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā rājagahe viharati veḷuvane kalandakanivāpe.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Rājagaha in the Bamboo Grove, the squirrels’ feeding ground."
+    },
+    {
+      "from": "ud4.9:1.3",
+      "to": "ud4.9:1.12",
+      "en": "A monk named Upasena, Vaṅgantā's son, was alone, away from everyone, when this thought came to him:\n\n\"How lucky I am! How very lucky!\n\n\"My teacher is the Buddha, perfected and fully awakened.\n\n\"I left home to become a monk, in a teaching and training that are well explained.\n\n\"The monks I live with are good people who act decently.\n\n\"I keep the rules of good conduct in full.\n\n\"My mind is still and gathered into one.\n\n\"I'm perfected, and everything that clouded my mind is gone.\n\n\"I have great psychic power and might.\n\n\"My life is good, and my death will be good.\"",
+      "pali": "Atha kho āyasmato upasenassa vaṅgantaputtassa rahogatassa paṭisallīnassa evaṁ cetaso parivitakko udapādi: “lābhā vata me, suladdhaṁ vata me, satthā ca me bhagavā arahaṁ sammāsambuddho; svākkhāte camhi dhammavinaye agārasmā anagāriyaṁ pabbajito; sabrahmacārino ca me sīlavanto kalyāṇadhammā; sīlesu camhi paripūrakārī; susamāhito camhi ekaggacitto; arahā camhi khīṇāsavo; mahiddhiko camhi mahānubhāvo. Bhaddakaṁ me jīvitaṁ, bhaddakaṁ maraṇan”ti.",
+      "sujato": "Then as Venerable Upasena son of Vaṅgantā was in private retreat this thought came to his mind: “I’m so fortunate, so very fortunate! My Teacher is the Blessed One, perfected, a fully awakened Buddha. Well explained is the teaching and training in which I have gone forth from the lay life to homelessness. My spiritual companions are ethical and of good character. I have fulfilled the precepts. My mind is unified and serene. I am a perfected one who has ended the defilements. I am of great might and power. My life has been good, and my death will be good.”"
+    },
+    {
+      "from": "ud4.9:2.1",
+      "to": "ud4.9:2.1",
+      "en": "The Buddha knew in his own mind what Upasena was thinking, and he was moved to speak this poem:",
+      "pali": "Atha kho bhagavā āyasmato upasenassa vaṅgantaputtassa cetasā cetoparivitakkamaññāya tāyaṁ velāyaṁ imaṁ udānaṁ udānesi:",
+      "sujato": "Then, knowing that Venerable Upasena’s train of thought, on that occasion the Buddha expressed this heartfelt sentiment:"
+    },
+    {
+      "from": "ud4.9:3.1",
+      "to": "ud4.9:3.4",
+      "en": "> \"If life doesn't torment you,  \n> you don't grieve when it ends in death.  \n> Wise and steady, having seen the goal,  \n> you don't grieve in the middle of grief.",
+      "pali": "“Yaṁ jīvitaṁ na tapati, maraṇante na socati; Sa ve diṭṭhapado dhīro, sokamajjhe na socati.",
+      "sujato": "“One who has no guilt in life, nor grief at facing death: that attentive one who has seen the truth, grieves not among the grieving."
+    },
+    {
+      "from": "ud4.9:4.1",
+      "to": "ud4.9:4.4",
+      "en": "> \"When a monk has cut off craving to exist,  \n> and his mind is at peace,  \n> the round of birth after birth is finished.  \n> For him there is no new life to come.\"",
+      "pali": "Ucchinnabhavataṇhassa, santacittassa bhikkhuno; Vikkhīṇo jātisaṁsāro, natthi tassa punabbhavo”ti.",
+      "sujato": "For the mendicant with peaceful mind, who has cut off craving for continued existence, transmigration through births is finished, there’ll be no more future lives for them.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud4.9:4.5",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ud4.9:1.3",
+        "problem": "Upasena calls himself 'arahā', the word the draft translates as 'perfected' for the Buddha, but the draft has him say 'fully awakened', which it had just used for 'sammāsambuddho', so he seems to claim the Buddha's own title.",
+        "pali": "satthā ca me bhagavā arahaṁ sammāsambuddho … arahā camhi khīṇāsavo",
+        "before": "A monk named Upasena, Vaṅgantā's son, was alone, away from everyone, when this thought came to him:\n\n\"How lucky I am! How very lucky!\n\n\"My teacher is the Buddha, perfected and fully awakened.\n\n\"I left home to become a monk, in a teaching and training that are well explained.\n\n\"The monks I live with are good people who act decently.\n\n\"I keep the rules of good conduct in full.\n\n\"My mind is still and gathered into one.\n\n\"I'm fully awakened, and everything that clouded my mind is gone.\n\n\"I have great psychic power and might.\n\n\"My life is good, and my death will be good.\""
+      },
+      {
+        "from": "ud4.9:4.1",
+        "problem": "'No more becoming' is obscure to a new reader and hides the plain meaning of 'punabbhavo', which is living again in another life.",
+        "pali": "natthi tassa punabbhavo",
+        "before": "> \"When a monk has cut off craving to exist,  \n> and his mind is at peace,  \n> the round of birth after birth is finished.  \n> For him there is no more becoming.\""
+      }
+    ],
+    "open_questions": [
+      "3.1 \"Yaṁ jīvitaṁ na tapati\": literally \"one whom life does not burn (or torment)\". Sujato takes this as having no guilt in life. I kept the wider sense, \"doesn't torment you\", which can include remorse.",
+      "3.3 \"diṭṭhapado\": \"one who has seen the pada\", which can mean the state, the place or the path. I took it as nirvana and wrote \"the goal\". Sujato has \"the truth\".",
+      "3.3 \"dhīro\" can mean \"wise\" or \"steadfast\". I used both, \"wise and steady\", while Sujato has \"attentive\".",
+      "3.4 \"sokamajjhe\": literally \"in the middle of grief\". Sujato reads it as being among grieving people. I kept the literal wording.",
+      "1.11 \"mahiddhiko\": iddhi normally means psychic power, so I made that explicit. Sujato has the more general \"great might and power\".",
+      "1.12 has no verb in the Pāli: \"good my life, good death\". I used \"is\" for life and \"will be\" for death, while Sujato has \"has been\" for life.",
+      "3.3 'diṭṭhapado': 'pada' can mean a state, place, footing or path. The draft takes it as the goal (nirvana), while Sujato has 'the truth'. Is 'having seen the goal' the best reading?",
+      "3.4 'sokamajjhe' can mean in the middle of grief or among people who are grieving. The draft keeps the first, more literal sense. Should it say 'among those who grieve'?",
+      "3.1 'yaṁ jīvitaṁ na tapati': the draft reads this as life not tormenting the person. Sujato takes the torment as guilt or remorse over how one has lived. Should the line point to remorse?"
+    ]
+  }
+}

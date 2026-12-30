@@ -1,0 +1,81 @@
+{
+  "uid": "sn20.11",
+  "status": "AI draft, not reviewed",
+  "title": "The Old Jackal",
+  "subtitle": "The Buddha compares a sick old jackal with someone who only claims to follow him. Told in plain modern English.",
+  "pali_name": "Siṅgālasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "effort",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:52:49.530Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0892,
+    "output_tokens": 2255
+  },
+  "passages": [
+    {
+      "from": "sn20.11:1.1",
+      "to": "sn20.11:1.3",
+      "en": "The Buddha was staying at Sāvatthī.\n\n\"Monks,\" he said, \"did you hear an old jackal howling just before dawn?\"\n\n\"Yes, sir.\"",
+      "pali": "Sāvatthiyaṁ viharati. “Assuttha no tumhe, bhikkhave, rattiyā paccūsasamayaṁ jarasiṅgālassa vassamānassā”ti? “Evaṁ, bhante”.",
+      "sujato": "At Sāvatthī. “Mendicants, did you hear an old jackal howling at the crack of dawn?” “Yes, sir.”"
+    },
+    {
+      "from": "sn20.11:1.4",
+      "to": "sn20.11:1.9",
+      "en": "\"That old jackal has a disease called mange. Still, he goes wherever he wants, stands wherever he wants, sits wherever he wants, and lies down wherever he wants. And a cool wind blows on him too.",
+      "pali": "“Eso kho, bhikkhave, jarasiṅgālo ukkaṇḍakena nāma rogajātena phuṭṭho. So yena yena icchati tena tena gacchati; yattha yattha icchati tattha tattha tiṭṭhati; yattha yattha icchati tattha tattha nisīdati; yattha yattha icchati tattha tattha nipajjati; sītakopi naṁ vāto upavāyati.",
+      "sujato": "“That old jackal has the disease called mange. Yet it still goes where it wants, stands where it wants, sits where it wants, and lies down where it wants. And the cool breeze still blows on it."
+    },
+    {
+      "from": "sn20.11:1.10",
+      "to": "sn20.11:1.10",
+      "en": "\"Monks, someone here says he's a follower of the Sakyan. It would be a good thing for him if he got to live even a life like that.\n\n*(\"The Sakyan\" is the Buddha, who came from the Sakyan people.)*",
+      "pali": "Sādhu khvassa, bhikkhave, yaṁ idhekacco sakyaputtiyapaṭiñño evarūpampi attabhāvapaṭilābhaṁ paṭisaṁvediyetha.",
+      "sujato": "A certain person here who claims to follow the Sakyan would be lucky to experience even such an incarnation."
+    },
+    {
+      "from": "sn20.11:1.11",
+      "to": "sn20.11:1.13",
+      "en": "\"So train yourselves like this, monks: 'We'll live with care.' That's how you should train.\"",
+      "pali": "Tasmātiha, bhikkhave, evaṁ sikkhitabbaṁ: ‘appamattā viharissāmā’ti. Evañhi vo, bhikkhave, sikkhitabban”ti.",
+      "sujato": "So you should train like this: ‘We will stay diligent.’ That’s how you should train.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn20.11:1.14",
+      "pali": "Ekādasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn20.11:1.10",
+        "problem": "The wording follows Sujato almost word for word (\"a certain person here who claims to ... would be lucky to ... even\"), and \"lucky\" is his choice, where the Pāli says it would be good for the person to experience such a life.",
+        "pali": "Sādhu khvassa, bhikkhave, yaṁ idhekacco sakyaputtiyapaṭiñño evarūpampi attabhāvapaṭilābhaṁ paṭisaṁvediyetha.",
+        "before": "\"There's a certain person here who claims to be a follower of the Sakyan. He'd be lucky to get even a life like that.\n\n*(\"The Sakyan\" is the Buddha, who came from the Sakyan people.)*"
+      }
+    ],
+    "open_questions": [
+      "1.4: ukkaṇḍaka (ukkaṇṇaka in some editions) is a rare name for a disease. It is taken here as mange, following the usual reading and Sujato.",
+      "1.10: The Pāli does not name the 'certain person' who claims to follow the Sakyan. The commentary takes it as Devadatta. The translation leaves him unnamed.",
+      "1.10: attabhāvapaṭilābha, literally 'getting an individual existence', is rendered as 'a life like that'. The line does not say outright whether this means a future rebirth, though the commentary's reading points that way.",
+      "1.9: The cool wind is read as a small comfort the jackal still enjoys, since the line follows the list of things he can freely do. The Pāli only says that a cool wind blows on him too.",
+      "Does \"idhekacco sakyaputtiyapaṭiñño\" (1.10) point to one particular person, traditionally taken to be Devadatta, or to any monk who falsely claims to be a follower? The corrected passage says \"someone here\" and names no one.",
+      "Does \"evarūpampi attabhāvapaṭilābhaṁ\" (1.10) mean that this person's next rebirth will be worse than the jackal's life, or does it only compare the two states of existence? \"Even a life like that\" leaves both readings open."
+    ]
+  }
+}

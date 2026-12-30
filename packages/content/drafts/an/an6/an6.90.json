@@ -1,0 +1,71 @@
+{
+  "uid": "an6.90",
+  "status": "AI draft, not reviewed",
+  "title": "Six Things Already Given Up",
+  "subtitle": "A short list of what is gone for good once a person sees clearly. Told in plain modern English.",
+  "pali_name": "Pahīnasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "not-self",
+    "doubt",
+    "rebirth",
+    "belief",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:49:04.057Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0761,
+    "output_tokens": 2034
+  },
+  "passages": [
+    {
+      "from": "an6.90:1.1",
+      "to": "an6.90:1.2",
+      "en": "\"Monks, a person who has come to see clearly has given up six things. Which six?",
+      "pali": "“Chayime, bhikkhave, dhammā diṭṭhisampannassa puggalassa pahīnā. Katame cha?",
+      "sujato": "“Mendicants, an individual accomplished in view has given up these six things. What six?"
+    },
+    {
+      "from": "an6.90:1.3",
+      "to": "an6.90:1.3",
+      "en": "1. The belief that body, feelings, perceptions, impulses, or awareness is a self\n2. Doubt\n3. Clinging to rules and rituals\n4. Wanting that leads to rebirth in the lower worlds\n5. Hatred that leads to rebirth in the lower worlds\n6. Confusion that leads to rebirth in the lower worlds",
+      "pali": "Sakkāyadiṭṭhi, vicikicchā, sīlabbataparāmāso, apāyagamanīyo rāgo, apāyagamanīyo doso, apāyagamanīyo moho.",
+      "sujato": "Substantialist view, doubt, misapprehension of precepts and observances, and forms of greed, hate, and delusion that lead to rebirth in places of loss."
+    },
+    {
+      "from": "an6.90:1.4",
+      "to": "an6.90:1.4",
+      "en": "\"Monks, these are the six things that a person who has come to see clearly has given up.\"\n\n*(\"A person who has come to see clearly\" means someone who has reached at least the first stage of awakening, often called stream-entry. The lower worlds are the bad places to be reborn, such as hell, the animal world, and the world of ghosts.)*",
+      "pali": "Ime kho, bhikkhave, cha dhammā diṭṭhisampannassa puggalassa pahīnā”ti.",
+      "sujato": "An individual accomplished in view has given up these six things.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.90:1.5",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "sakkāyadiṭṭhi (1.3): Sujato has \"substantialist view\". I spelled it out from the standard explanation elsewhere in the suttas (e.g. MN 44), where it means taking any of the five khandhas as self, or self as having, containing, or being in them. The Pāli here gives only the bare term, and the plain wording names only the first of those ways.",
+      "sīlabbataparāmāsa (1.3): read as clinging to rules and rituals. Sujato takes parāmāsa as \"misapprehension\", that is, grasping precepts and observances wrongly. \"Rituals\" is a loose fit for vata, which means vows or religious observances, but it matches the wording in the published talks.",
+      "diṭṭhisampanna (1.1, 1.4): literally \"accomplished in view\". It is a usual term for a stream-enterer, or anyone at that stage or beyond. The text doesn't say so itself, so this is given only in the note. Please check that \"come to see clearly\" is strong enough.",
+      "apāyagamanīya (1.3): literally \"leading to the apāya\", places of loss. \"Rebirth\" is not a separate word in the Pāli but is implied by apāya. The point is that only wanting, hatred, and confusion strong enough to lead there are given up, not all of them.",
+      "The Pāli names no speaker or setting. I kept it that way and did not add \"The Buddha said to the monks\"; an editor may want to add that line to match other short talks.",
+      "sakkāyadiṭṭhi (1.3): the draft spells this out as the belief that body, feelings, perceptions, impulses, or awareness \"is a self\". The standard explanation (e.g. MN 44) also covers seeing a self as owning them, containing them, or being inside them. Is the shorter gloss close enough, or would something broader, such as \"The belief that there is a self in or behind body, feelings, perceptions, impulses, or awareness\", be better?",
+      "sīlabbataparāmāsa (1.3): \"Clinging to rules and rituals\" follows a common reading, but parāmāsa can also mean mishandling or misapprehending precepts and observances. Should the wording stay with \"clinging\"?"
+    ]
+  }
+}

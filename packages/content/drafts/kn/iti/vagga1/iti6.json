@@ -1,0 +1,87 @@
+{
+  "uid": "iti6",
+  "status": "AI draft, not reviewed",
+  "title": "Give Up Pride",
+  "subtitle": "The Buddha names one thing to give up, and promises what will follow. Told in plain modern English.",
+  "pali_name": "Mānasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "pride",
+    "rebirth",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:21:04.849Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0828,
+    "output_tokens": 1960
+  },
+  "passages": [
+    {
+      "from": "iti6:1.1",
+      "to": "iti6:1.1",
+      "en": "The Buddha, the perfected one, said this. This is what I heard:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti6:2.1",
+      "to": "iti6:2.5",
+      "en": "\"Monks, give up one thing, and I guarantee that you'll be a non-returner.\n\n\"What one thing? Pride. Give up that one thing, monks, and I guarantee that you'll be a non-returner.\"\n\n*(A non-returner is someone who will never be reborn in this world.)*",
+      "pali": "“Ekadhammaṁ, bhikkhave, pajahatha; ahaṁ vo pāṭibhogo anāgāmitāya. Katamaṁ ekadhammaṁ? Mānaṁ, bhikkhave, ekadhammaṁ pajahatha; ahaṁ vo pāṭibhogo anāgāmitāyā”ti.",
+      "sujato": "“Mendicants, give up one thing and I guarantee you non-return. What one thing? Conceit is the one thing. Give it up, and I guarantee you non-return.”"
+    },
+    {
+      "from": "iti6:2.6",
+      "to": "iti6:2.7",
+      "en": "That's what the Buddha said. And about this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti6:3.1",
+      "to": "iti6:3.6",
+      "en": "> \"Living beings, drunk on pride,  \n> are reborn in a bad place.  \n> People who see clearly  \n> understand that pride rightly  \n> and give it up.  \n> After giving it up,  \n> they never come back to this world.\"",
+      "pali": "“Yena mānena mattāse, sattā gacchanti duggatiṁ; Taṁ mānaṁ sammadaññāya, pajahanti vipassino; Pahāya na punāyanti, imaṁ lokaṁ kudācanan”ti.",
+      "sujato": "“Drunk on conceit, beings go to a bad place. Having rightly understood that conceit, the discerning give it up. Once they’ve given it up, they never return to this world.”"
+    },
+    {
+      "from": "iti6:4.1",
+      "to": "iti6:4.1",
+      "en": "This too was said by the Buddha. This is what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti6:4.2",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti6:3.1",
+        "problem": "\"Completely\" mistranslates \"rightly\" (complete understanding is a different term, pariññā), and \"Once they've given it up\" repeats Sujato's line word for word.",
+        "pali": "Taṁ mānaṁ sammadaññāya, pajahanti vipassino; Pahāya na punāyanti",
+        "before": "> \"Living beings, drunk on pride,  \n> are reborn in a bad place.  \n> People who see clearly  \n> understand that pride completely  \n> and give it up.  \n> Once they've given it up,  \n> they never come back to this world.\""
+      }
+    ],
+    "open_questions": [
+      "Māna is translated as \"pride\", matching \"you've seen through pride\" in the published MN 20. In the texts it also covers measuring yourself as equal to or lower than others, which \"pride\" may not suggest. Sujato has \"conceit\".",
+      "Duggati is literally \"a bad destination\", meaning a bad rebirth. The verse says only that beings \"go\" there; \"are reborn\" makes the meaning plain. Is that acceptable, or should it be \"go to a bad place\"?",
+      "Vipassino (\"those with insight\") is translated as \"people who see clearly\". This overlaps with the house wording for right view (sammādiṭṭhi), which is a different term.",
+      "Tatthetaṁ iti vuccati is literally \"on this it is said\". \"There is a verse\" tells the reader that verse follows, but the Pāli does not use the word \"verse\"."
+    ]
+  }
+}

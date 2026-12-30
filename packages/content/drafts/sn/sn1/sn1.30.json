@@ -1,0 +1,91 @@
+{
+  "uid": "sn1.30",
+  "status": "AI draft, not reviewed",
+  "title": "Legs Like an Antelope",
+  "subtitle": "A short exchange in verse, in which the Buddha is asked how to get free from suffering. Told in plain modern English.",
+  "pali_name": "Eṇijaṅghasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "desire",
+    "suffering",
+    "freedom",
+    "simple living"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:43:32.564Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0725,
+    "output_tokens": 1717
+  },
+  "passages": [
+    {
+      "from": "sn1.30:1.1",
+      "to": "sn1.30:1.6",
+      "en": "> \"Lean hero, with legs like an antelope,  \n> you eat little, and you aren't greedy.  \n> You walk alone, like a lion, like a great elephant,  \n> with no longing for the pleasures of the senses.  \n> We've come to you to ask:  \n> how does someone get free from suffering?\"",
+      "pali": "“Eṇijaṅghaṁ kisaṁ vīraṁ, appāhāraṁ alolupaṁ; Sīhaṁvekacaraṁ nāgaṁ, kāmesu anapekkhinaṁ; Upasaṅkamma pucchāma, kathaṁ dukkhā pamuccatī”ti.",
+      "sujato": "“O hero so lean, with antelope calves, not greedy, eating little, a giant, wandering alone like a lion, you’re not concerned for sensual pleasures. We’ve come to ask a question: How is one released from all suffering?”"
+    },
+    {
+      "from": "sn1.30:2.1",
+      "to": "sn1.30:2.4",
+      "en": "> \"There are five kinds of pleasure in the world,  \n> and the mind is taught as the sixth.  \n> Let your desire for these fade away,  \n> and that's how you get free from suffering.\"\n\n*(The five are the pleasures of sight, hearing, smell, taste, and touch.)*",
+      "pali": "“Pañca kāmaguṇā loke, manochaṭṭhā paveditā; Ettha chandaṁ virājetvā, evaṁ dukkhā pamuccatī”ti.",
+      "sujato": "“The world has five kinds of sensual stimulation, and the mind is said to be the sixth. When you’ve discarded desire for these, you’re released from all suffering.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn1.30:2.5",
+      "pali": "Sattivaggo tatiyo."
+    },
+    {
+      "id": "sn1.30:3.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "sn1.30:3.1",
+      "pali": "Sattiyā phusati ceva,"
+    },
+    {
+      "id": "sn1.30:3.2",
+      "pali": "jaṭā manonivāraṇā;"
+    },
+    {
+      "id": "sn1.30:3.3",
+      "pali": "Arahantena pajjoto,"
+    },
+    {
+      "id": "sn1.30:3.4",
+      "pali": "sarā mahaddhanena ca;"
+    },
+    {
+      "id": "sn1.30:3.5",
+      "pali": "Catucakkena navamaṁ,"
+    },
+    {
+      "id": "sn1.30:3.6",
+      "pali": "eṇijaṅghena te dasāti."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.3 nāga can mean a great elephant, a serpent, or a mighty spiritual hero. Sujato has 'a giant'. I chose the elephant because it sits beside the lion as an animal that wanders alone. The Pāli attaches 'like' (va) only to the lion and calls the Buddha a nāga directly, so 'like a great elephant' turns a metaphor into a simile.",
+      "1.1 eṇijaṅgha is literally 'antelope-shanked', referring to the lower legs or calves. It is one of the traditional marks of a great man. I used 'legs' because 'antelope calves' could be misread as young antelopes.",
+      "The text given names neither speaker. In this collection the questioner is normally understood to be a deity and the one answering to be the Buddha. The subtitle names the Buddha, but the verses are left unattributed. The questioner says 'we' (pucchāma), which I kept.",
+      "2.2 manochaṭṭhā: the mind is counted as sixth alongside the five kinds of sense pleasure. I kept the wording literal and did not expand it to 'pleasures of the mind'.",
+      "1.6 and 2.4 say only 'from suffering' (dukkhā). Sujato adds 'all', which I left out.",
+      "1.3 \"Sīhaṁvekacaraṁ nāgaṁ\": the draft takes nāga as a second comparison (\"like a lion, like a great elephant\"), but \"va\" is attached only to the lion, so nāga could instead be a direct title for the Buddha (\"a great being, walking alone like a lion\"). Which reading should stand?",
+      "2.2 \"manochaṭṭhā\": the mind is counted as sixth alongside the five kinds of pleasure (kāmaguṇā), which mixes a sense with sense objects. The draft keeps this as it is. Should a note say that the mind and what it enjoys are meant?"
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "uid": "an9.46",
+  "status": "AI draft, not reviewed",
+  "title": "A Teaching You Can See in This Life",
+  "subtitle": "One monk asks another what the Buddha meant by a teaching you can see for yourself, here and now. Told in plain modern English.",
+  "pali_name": "Sandiṭṭhikadhammasutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "focus",
+    "freedom",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:41:56.133Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1121,
+    "output_tokens": 3460
+  },
+  "passages": [
+    {
+      "from": "an9.46:1.1",
+      "to": "an9.46:1.2",
+      "en": "One monk asked another:\n\n\"Friend, people talk about 'a teaching you can see for yourself in this life.' What did the Buddha say that is?\"",
+      "pali": "“‘Sandiṭṭhiko dhammo, sandiṭṭhiko dhammo’ti, āvuso, vuccati. Kittāvatā nu kho, āvuso, sandiṭṭhiko dhammo vutto bhagavatā”ti?",
+      "sujato": "“Reverend, they speak of ‘a teaching apparent in the present life’. In what way did the Buddha speak of a teaching apparent in the present life?”"
+    },
+    {
+      "from": "an9.46:2.1",
+      "to": "an9.46:2.2",
+      "en": "\"Take a monk who is well away from the pleasures of the senses and from bad states of mind. He enters the first stage of deep stillness and stays there. It still has thinking in it, and it has the joy and happiness that come from being away from those things. Even this much the Buddha called a teaching you can see for yourself in this life, but only in a limited sense.\n\n\"The same is true, in the same limited sense, when he enters and stays in each of the stages that follow:\n\n1. The second stage of deep stillness\n2. The third stage\n3. The fourth stage\n4. The state of infinite space\n5. The state of infinite awareness\n6. The state of nothingness\n7. The state of neither perceiving nor not perceiving\n\n*(The four stages of deep stillness are often called the four jhānas.)*",
+      "pali": "“Idhāvuso, bhikkhu vivicceva kāmehi …pe… paṭhamaṁ jhānaṁ upasampajja viharati. Ettāvatāpi kho, āvuso, sandiṭṭhiko dhammo vutto bhagavatā pariyāyena …pe….",
+      "sujato": "“First, take a mendicant who, quite secluded from sensual pleasures … enters and remains in the first absorption. To this extent the Buddha spoke of the teaching apparent in the present life in a qualified sense. …"
+    },
+    {
+      "from": "an9.46:3.1",
+      "to": "an9.46:3.2",
+      "en": "\"Then a monk goes completely beyond the state of neither perceiving nor not perceiving. He enters the state where perceiving and feeling stop, and stays there. And once he has seen with wisdom, the poisons in his mind come to an end. When someone has come this far, friend, the Buddha called that too a teaching you can see for yourself in this life, and this time in the full sense.\"",
+      "pali": "Puna caparaṁ, āvuso, bhikkhu sabbaso nevasaññānāsaññāyatanaṁ samatikkamma saññāvedayitanirodhaṁ upasampajja viharati, paññāya cassa disvā āsavā parikkhīṇā honti. Ettāvatāpi kho, āvuso, sandiṭṭhiko dhammo vutto bhagavatā nippariyāyenā”ti.",
+      "sujato": "Furthermore, take a mendicant who, going totally beyond the dimension of neither perception nor non-perception, enters and remains in the cessation of perception and feeling. And, having seen with wisdom, their defilements come to an end. To this extent the Buddha spoke of the teaching apparent in the present life in a definitive sense.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an9.46:3.3",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an9.46:3.1",
+        "problem": "\"This is what the Buddha called\" drops the repeated \"to this extent\" and makes the last stage sound like the only one he gave the name to, and \"with no limits on it\" is padding after \"in the full sense\".",
+        "pali": "Ettāvatāpi kho, āvuso, sandiṭṭhiko dhammo vutto bhagavatā nippariyāyena",
+        "before": "\"Then a monk goes completely beyond the state of neither perceiving nor not perceiving. He enters the state where perceiving and feeling stop, and stays there. And once he has seen with wisdom, the poisons in his mind come to an end. This is what the Buddha called a teaching you can see for yourself in this life, in the full sense, with no limits on it.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here doesn't name the speakers. They call each other 'āvuso' (friend), and one refers to 'a monk', so I added 'One monk asked another'. AN 9.42, earlier in this chapter, has Udāyī asking Ānanda, and the same pair is probably meant here. Should they be named?",
+      "The Pāli abbreviates the first jhāna and everything between it and the last stage (…pe…). I filled in the first from the standard formula and listed the next seven by name only, without their full descriptions. Please check this against the fuller wording in AN 9.42.",
+      "'Dhamma' in 'sandiṭṭhiko dhammo' could mean the teaching or the truth or state that is experienced. I used 'teaching', as Sujato does, though what is described is a series of experiences.",
+      "'Pariyāyena' and 'nippariyāyena' are given as 'in a limited sense' and 'in the full sense, with no limits on it'. They could also be read as 'in a manner of speaking' and 'literally'.",
+      "There is no house word for 'āsavā'. I used 'the poisons in his mind'. Literally the word suggests inflows or discharges, and it is often translated 'taints' or 'defilements'.",
+      "The Pāli here names no speakers. The nearby talk AN 9.42 is between Udāyī and Ānanda, and this one may continue that setting. Should the opening name them, or stay with \"One monk asked another\"?",
+      "\"Kittāvatā\" can mean \"to what extent\" or \"in what way\". The draft's \"What did the Buddha say that is?\" is natural English but loses the sense of extent that the answer (\"ettāvatā\", \"to this extent\") picks up. Is that acceptable?",
+      "\"Pariyāyena\" and \"nippariyāyena\" are given as \"in a limited sense\" and \"in the full sense\". They could also be read as \"in a manner of speaking\" and \"literally, without qualification\". Which is better for this group of talks?"
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "uid": "sn45.96",
+  "status": "AI draft, not reviewed",
+  "title": "All the Great Rivers Lean East",
+  "subtitle": "The Buddha compares a monk on the eightfold path to five great rivers. Told in plain modern English.",
+  "pali_name": "Chaṭṭhapācīnaninnasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:23:35.953Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0867,
+    "output_tokens": 1975
+  },
+  "passages": [
+    {
+      "from": "sn45.96:1.1",
+      "to": "sn45.96:1.2",
+      "en": "\"Monks, take all the great rivers: the Ganges, the Yamunā, the Aciravatī, the Sarabhū, and the Mahī. Every one of them slants to the east, slopes to the east, and leans to the east.",
+      "pali": "“Seyyathāpi, bhikkhave, yā kācimā mahānadiyo, seyyathidaṁ— gaṅgā, yamunā, aciravatī, sarabhū, mahī, sabbā tā pācīnaninnā pācīnapoṇā pācīnapabbhārā;",
+      "sujato": "“Mendicants, all the great rivers—that is, the Ganges, Yamunā, Aciravatī, Sarabhū, and Mahī—slant, slope, and incline toward the east."
+    },
+    {
+      "from": "sn45.96:1.3",
+      "to": "sn45.96:1.3",
+      "en": "\"It's the same with a monk who develops the noble eightfold path and keeps on practicing it. He slants to nirvana, slopes to nirvana, and leans to nirvana.",
+      "pali": "evameva kho, bhikkhave, bhikkhu ariyaṁ aṭṭhaṅgikaṁ maggaṁ bhāvento ariyaṁ aṭṭhaṅgikaṁ maggaṁ bahulīkaronto nibbānaninno hoti nibbānapoṇo nibbānapabbhāro.",
+      "sujato": "In the same way, a mendicant who develops and cultivates the noble eightfold path slants, slopes, and inclines to extinguishment."
+    },
+    {
+      "from": "sn45.96:1.4",
+      "to": "sn45.96:1.5",
+      "en": "\"And how does a monk do that, by developing the noble eightfold path and practicing it again and again?\n\n\"He develops these eight things:\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n\n\"He develops each one with the support of seclusion, of fading away, and of ending, and each one ripens into letting go.",
+      "pali": "Kathañca, bhikkhave, bhikkhu ariyaṁ aṭṭhaṅgikaṁ maggaṁ bhāvento ariyaṁ aṭṭhaṅgikaṁ maggaṁ bahulīkaronto nibbānaninno hoti nibbānapoṇo nibbānapabbhāro? Idha, bhikkhave, bhikkhu sammādiṭṭhiṁ bhāveti vivekanissitaṁ …pe… sammāsamādhiṁ bhāveti vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ.",
+      "sujato": "And how does a mendicant who develops the noble eightfold path slant, slope, and incline to extinguishment? It’s when a mendicant develops right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion, which rely on seclusion, fading away, and cessation, and ripen as letting go."
+    },
+    {
+      "from": "sn45.96:1.6",
+      "to": "sn45.96:1.6",
+      "en": "\"That's how a monk who develops the noble eightfold path, and keeps on practicing it, slants to nirvana, slopes to nirvana, and leans to nirvana.\"",
+      "pali": "Evaṁ kho, bhikkhave, bhikkhu ariyaṁ aṭṭhaṅgikaṁ maggaṁ bhāvento ariyaṁ aṭṭhaṅgikaṁ maggaṁ bahulīkaronto nibbānaninno hoti nibbānapoṇo nibbānapabbhāro”ti.",
+      "sujato": "That’s how a mendicant who develops and cultivates the noble eightfold path slants, slopes, and inclines to extinguishment.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn45.96:1.7",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.5: The Pāli abbreviates the path with …pe… between the first and eighth factors. All eight are written out here, using the house words, and the formula about seclusion, fading away, ending and letting go is stated once for all of them.",
+      "1.5: 'Viveka', 'virāga' and 'nirodha' are left unexplained in the Pāli. They are translated here as 'seclusion', 'fading away' and 'ending'. The commentaries take viveka more broadly than physical solitude, and virāga can also mean dispassion.",
+      "1.5: 'Vossaggapariṇāmi' is read as 'ripens into letting go'. The commentaries explain vossagga both as giving up and as leaping forward into nirvana.",
+      "1.1: The Pāli segments given do not name the speaker or the place, so none has been added. The opening 'Monks' is the only sign of the audience.",
+      "ninna / poṇa / pabbhāra are three near-synonyms. The draft's \"slants, slopes, leans\" is literal but shares two verbs with Sujato's \"slant, slope, and incline\", and \"he slants to nirvana\" sounds a little odd of a person. Is that acceptable, or should the series settle on another set of three verbs for rivers and monk alike?",
+      "vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ: the Pāli does not say what is secluded from, fades away or ends. The draft leaves this open (\"seclusion\", \"fading away\", \"ending\"). Should viveka be read here as physical solitude or as the mind's separation from harmful states, and should the wording show it?"
+    ]
+  }
+}

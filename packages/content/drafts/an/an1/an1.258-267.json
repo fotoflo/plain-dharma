@@ -1,0 +1,69 @@
+{
+  "uid": "an1.258-267",
+  "status": "AI draft, not reviewed",
+  "title": "Ten Outstanding Laywomen",
+  "subtitle": "The Buddha names ten women among his lay followers, and what each one does best. Told in plain modern English.",
+  "pali_name": "20. Sattamavagga",
+  "category": "The Buddha and his students",
+  "tags": [
+    "women",
+    "faith",
+    "generosity",
+    "kindness",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:53:54.022Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1193,
+    "output_tokens": 3781
+  },
+  "passages": [
+    {
+      "from": "an1.258:1.1",
+      "to": "an1.267:1.1",
+      "en": "The Buddha said to the monks:\n\n\"Of all my laywomen followers, these are the ones who stand out most:\n\n1. \"Of those who were first to go for refuge, it's Sujātā, Seniya's daughter.\n2. \"Of those who give, it's Visākhā, Migāra's mother.\n3. \"Of those who have learned a lot of the teaching, it's Khujjuttarā.\n4. \"Of those who live with loving-kindness, it's Sāmāvatī.\n5. \"Of those who meditate deeply, it's Uttarā, Nanda's mother.\n6. \"Of those who give fine things, it's Suppavāsā, a daughter of the Koliyan people.\n7. \"Of those who care for the sick, it's the laywoman Suppiyā.\n8. \"Of those whose confidence comes from understanding, it's Kātiyānī.\n9. \"Of those who are close and trusting, it's the householder known as Nakula's mother.\n10. \"Of those whose confidence comes from what they've heard from others, it's the laywoman Kāḷī of Kuraraghara.\"\n\n*(Going for refuge means turning to the Buddha, his teaching, and his community for guidance. It's how someone becomes a follower.)*",
+      "pali": "“Etadaggaṁ, bhikkhave, mama sāvikānaṁ upāsikānaṁ paṭhamaṁ saraṇaṁ gacchantīnaṁ yadidaṁ sujātā seniyadhītā. … Dāyikānaṁ yadidaṁ visākhā migāramātā. … Bahussutānaṁ yadidaṁ khujjuttarā. … Mettāvihārīnaṁ yadidaṁ sāmāvatī. … Jhāyīnaṁ yadidaṁ uttarānandamātā. … Paṇītadāyikānaṁ yadidaṁ suppavāsā koliyadhītā. … Gilānupaṭṭhākīnaṁ yadidaṁ suppiyā upāsikā. … Aveccappasannānaṁ yadidaṁ kātiyānī. … Vissāsikānaṁ yadidaṁ nakulamātā gahapatānī. … Anussavappasannānaṁ yadidaṁ kāḷī upāsikā kuraragharikā”ti.",
+      "sujato": "“The foremost of my laywomen disciples in first going for refuge is Sujātā of the town of Senā.” “… as a donor is Visākhā, Migāra’s mother.” “… who are very learned is Khujjuttarā.” “… who dwell in love is Sāmāvatī.” “… who practice absorption is Uttarā, Nanda’s mother.” “… who give fine things is Suppavāsā the Koliyan.” “… who care for the sick is the laywoman Suppiyā.” “… who have experiential confidence is Kātiyānī.” “… who are trusting is the housewife Nakula’s mother.” “… whose confidence is based on oral transmission is the laywoman Kāḷī of Kuraraghara.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an1.267:1.2",
+      "pali": "vaggo sattamo."
+    },
+    {
+      "id": "an1.267:1.3",
+      "pali": "(Etadaggavaggo niṭṭhito.)"
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an1.258:1.1",
+        "problem": "\"Each in her own way\" is not in the Pāli, \"housewife\" follows Sujato's word for gahapatānī, and the repeated \"The foremost in...\" is stiff and hard to follow, especially in \"The foremost in being first\" and \"The foremost in close trust\".",
+        "pali": "Etadaggaṁ, bhikkhave, mama sāvikānaṁ upāsikānaṁ paṭhamaṁ saraṇaṁ gacchantīnaṁ yadidaṁ sujātā seniyadhītā; Vissāsikānaṁ yadidaṁ nakulamātā gahapatānī",
+        "before": "The Buddha said to the monks:\n\n\"These are the foremost of my laywomen followers, each in her own way:\n\n1. \"The foremost in being first to go for refuge is Sujātā, Seniya's daughter.\n2. \"The foremost in giving is Visākhā, Migāra's mother.\n3. \"The foremost in learning is Khujjuttarā.\n4. \"The foremost in living with loving-kindness is Sāmāvatī.\n5. \"The foremost in deep meditation is Uttarā, Nanda's mother.\n6. \"The foremost in giving fine things is Suppavāsā, a daughter of the Koliyan people.\n7. \"The foremost in caring for the sick is the laywoman Suppiyā.\n8. \"The foremost in confidence that comes from understanding is Kātiyānī.\n9. \"The foremost in close trust is the housewife known as Nakula's mother.\n10. \"The foremost in confidence that comes from what she heard from others is the laywoman Kāḷī of Kuraraghara.\"\n\n*(Going for refuge means turning to the Buddha, his teaching, and his community for guidance. It's how someone becomes a follower.)*"
+      }
+    ],
+    "open_questions": [
+      "an1.258: seniyadhītā is translated literally as 'Seniya's daughter'. Sujato takes it as 'of the town of Senā', and the commentarial tradition makes her the daughter of Senānī, a landowner. The name behind the word is uncertain.",
+      "an1.259: Migāramātā is kept literally as 'Migāra's mother'. By tradition Migāra was Visākhā's father-in-law, and the name was an honorary title. The text itself doesn't say so, so no note was added.",
+      "an1.265: aveccappasanna is read as confidence based on understanding. It is often also translated as 'unwavering' or 'experiential' confidence.",
+      "an1.266: vissāsika can mean trusting, or being on close and familiar terms (here, with the Buddha). 'Close trust' is meant to cover both.",
+      "an1.267: anussava can mean hearsay or teaching passed down by word of mouth. 'What she heard from others' follows the traditional story that Kāḷī gained confidence by overhearing the Buddha being praised.",
+      "an1.258: seniyadhītā is translated as \"Seniya's daughter\", but Sujato takes it as referring to the town of Senā. Should it be read as a father's name or a place?",
+      "an1.266: vissāsika can mean trusting, or being on close, familiar terms (here, with the Buddha). Is \"close and trusting\" the best way to cover both?",
+      "an1.265: aveccappasanna is translated as confidence that \"comes from understanding\". Some readers take it as \"unshakable\" confidence. Which should the plain wording bring out?"
+    ]
+  }
+}

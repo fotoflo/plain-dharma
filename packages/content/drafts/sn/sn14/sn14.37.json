@@ -1,0 +1,79 @@
+{
+  "uid": "sn14.37",
+  "status": "AI draft, not reviewed",
+  "title": "Who Counts as a Real Holy Man",
+  "subtitle": "The Buddha says what holy men and brahmins have to understand about earth, water, fire, and air to deserve the name. Told in plain modern English.",
+  "pali_name": "Samaṇabrāhmaṇasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "freedom",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:52:54.608Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0976,
+    "output_tokens": 2564
+  },
+  "passages": [
+    {
+      "from": "sn14.37:1.1",
+      "to": "sn14.37:1.4",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, there are these four elements. Which four?\n\n1. Earth\n2. Water\n3. Fire\n4. Air",
+      "pali": "Sāvatthiyaṁ viharati. “Catasso imā, bhikkhave, dhātuyo. Katamā catasso? Pathavīdhātu, āpodhātu, tejodhātu, vāyodhātu.",
+      "sujato": "At Sāvatthī. “Mendicants, there are these four elements. What four? The elements of earth, water, fire, and air."
+    },
+    {
+      "from": "sn14.37:1.5",
+      "to": "sn14.37:1.6",
+      "en": "\"Take any holy men or brahmins who don't understand these four elements as they really are: what's enjoyable about them, what's wrong with them, and how to get free of them. I don't count them as real holy men or real brahmins. They haven't reached the goal of being a holy man or a brahmin. They haven't come to know it for themselves, experience it, and live in it, in this very life.",
+      "pali": "Ye hi keci, bhikkhave, samaṇā vā brāhmaṇā vā imāsaṁ catunnaṁ dhātūnaṁ assādañca ādīnavañca nissaraṇañca yathābhūtaṁ nappajānanti, na me te, bhikkhave, samaṇā vā brāhmaṇā vā samaṇesu vā samaṇasammatā brāhmaṇesu vā brāhmaṇasammatā; na ca pana te āyasmanto sāmaññatthaṁ vā brahmaññatthaṁ vā diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharanti.",
+      "sujato": "There are ascetics and brahmins who don’t truly understand these four elements’ gratification, drawback, and escape. I don’t deem them as true ascetics and brahmins. Those venerables don’t realize the goal of life as an ascetic or brahmin, and don’t live having realized it with their own insight in this very life."
+    },
+    {
+      "from": "sn14.37:2.1",
+      "to": "sn14.37:2.2",
+      "en": "\"But take any holy men or brahmins who do understand these four elements as they really are: what's enjoyable about them, what's wrong with them, and how to get free of them. I do count them as real holy men and real brahmins. They have reached the goal of being a holy man and a brahmin. They have come to know it for themselves, experience it, and live in it, in this very life.\"\n\n*(Brahmins were the priestly class of the Buddha's time.)*",
+      "pali": "Ye ca kho keci, bhikkhave, samaṇā vā brāhmaṇā vā imāsaṁ catunnaṁ dhātūnaṁ assādañca ādīnavañca nissaraṇañca yathābhūtaṁ pajānanti, te ca kho me, bhikkhave, samaṇā vā brāhmaṇā vā samaṇesu ceva samaṇasammatā brāhmaṇesu ca brāhmaṇasammatā; te ca panāyasmanto sāmaññatthañca brahmaññatthañca diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharantī”ti.",
+      "sujato": "There are ascetics and brahmins who do truly understand these four elements’ gratification, drawback, and escape. I deem them as true ascetics and brahmins. Those venerables realize the goal of life as an ascetic or brahmin, and live having realized it with their own insight.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn14.37:2.3",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn14.37:1.5",
+        "problem": "\"They don't live having known it and experienced it\" is stiff, hard to follow on first reading, and echoes Sujato's \"don't live having realized it\".",
+        "pali": "diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharanti",
+        "before": "\"Take any holy men or brahmins who don't understand these four elements as they really are: what's enjoyable about them, what's wrong with them, and how to get free of them. I don't count them as real holy men or real brahmins. They haven't reached the goal of being a holy man or a brahmin. They don't live having known it and experienced it for themselves, in this very life."
+      },
+      {
+        "from": "sn14.37:2.1",
+        "problem": "\"They live having known it and experienced it\" is stiff, hard to follow on first reading, and echoes Sujato's \"live having realized it\".",
+        "pali": "diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharanti",
+        "before": "\"But take any holy men or brahmins who do understand these four elements as they really are: what's enjoyable about them, what's wrong with them, and how to get free of them. I do count them as real holy men and real brahmins. They have reached the goal of being a holy man and a brahmin. They live having known it and experienced it for themselves, in this very life.\"\n\n*(Brahmins were the priestly class of the Buddha's time.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli opening says only that he was staying at Sāvatthī. 'The Buddha' and 'he said to the monks' are filled in from the standard opening and from the address 'bhikkhave'.",
+      "'Samaṇa' is translated 'holy man', following the published talks. The Pāli word means someone who has left home for a religious life, so 'holy man' is a little broader.",
+      "The closing note on brahmins is an addition for readers with no background. Cut it if the site explains the word elsewhere.",
+      "Nissaraṇa (1.5, 2.1) is literally the \"escape\" from the elements. The draft's \"how to get free of them\" points to the method; should it instead name the escape itself, such as \"what it is to be free of them\"?"
+    ]
+  }
+}

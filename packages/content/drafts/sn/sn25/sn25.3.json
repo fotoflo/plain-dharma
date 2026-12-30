@@ -1,0 +1,82 @@
+{
+  "uid": "sn25.3",
+  "status": "AI draft, not reviewed",
+  "title": "The Awareness Behind the Six Senses",
+  "subtitle": "The Buddha says that seeing, hearing, and every other kind of awareness keeps changing, and describes three kinds of people who take this in. Told in plain modern English.",
+  "pali_name": "Viññāṇasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "faith",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:30:25.857Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.12,
+    "output_tokens": 4026
+  },
+  "passages": [
+    {
+      "from": "sn25.3:1.1",
+      "to": "sn25.3:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthinidānaṁ.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn25.3:1.2",
+      "to": "sn25.3:1.7",
+      "en": "\"The awareness that comes with the eye doesn't last. It changes. It becomes something else.\n\n\"The same is true of the awareness that comes with the ear, the nose, the tongue, and the body.\n\n\"And the awareness that comes with the mind doesn't last. It changes. It becomes something else.",
+      "pali": "“Cakkhuviññāṇaṁ, bhikkhave, aniccaṁ vipariṇāmi aññathābhāvi; sotaviññāṇaṁ … ghānaviññāṇaṁ … jivhāviññāṇaṁ … kāyaviññāṇaṁ … manoviññāṇaṁ aniccaṁ vipariṇāmi aññathābhāvi.",
+      "sujato": "“Mendicants, eye consciousness is impermanent, decaying, and perishing. Ear consciousness, nose consciousness, tongue consciousness, body consciousness, and mind consciousness are impermanent, decaying, and perishing."
+    },
+    {
+      "from": "sn25.3:1.8",
+      "to": "sn25.3:1.8",
+      "en": "\"Someone who has faith in these teachings, and is sure of them, is called a **follower by faith**. They've entered the right path, the one that's certain to lead to awakening. They've reached the level of good people and left the level of ordinary people behind. They can't do anything that would get them reborn in hell, as an animal, or as a ghost. And they can't die without reaching the fruit of stream-entry.\n\n*(Stream-entry is the first stage of awakening. \"The stream\" is the eightfold path.)*\n\n\"Someone who has thought these teachings over with some wisdom, and accepts them, is called a **follower of the teaching**. They too have entered the right path, reached the level of good people, and left the level of ordinary people behind. They too can't do anything that would get them reborn in hell, as an animal, or as a ghost, and they can't die without reaching the fruit of stream-entry.\n\n\"Someone who knows and sees that things are this way is called a **stream-enterer**. They can't be reborn in a lower world. They're certain to wake up fully.\"",
+      "pali": "Yo bhikkhave …pe…",
+      "sujato": "Someone who has faith and confidence in these teachings is called a follower by faith. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn25.3:1.9",
+      "pali": "sambodhiparāyano”ti."
+    },
+    {
+      "id": "sn25.3:1.10",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn25.3:1.8",
+        "problem": "In the stream-enterer paragraph, \"for themselves\" is not in the Pāli, and the word evaṁ (\"in this way\", that is, as impermanent and changing) was dropped.",
+        "pali": "Yo bhikkhave …pe… (in full at SN 25.1: Yo, bhikkhave, ime dhamme evaṁ pajānāti evaṁ passati, ayaṁ vuccati: 'sotāpanno avinipātadhammo niyato sambodhiparāyano')",
+        "before": "\"Someone who has faith in these teachings, and is sure of them, is called a **follower by faith**. They've entered the right path, the one that's certain to lead to awakening. They've reached the level of good people and left the level of ordinary people behind. They can't do anything that would get them reborn in hell, as an animal, or as a ghost. And they can't die without reaching the fruit of stream-entry.\n\n*(Stream-entry is the first stage of awakening. \"The stream\" is the eightfold path.)*\n\n\"Someone who has thought these teachings over with some wisdom, and accepts them, is called a **follower of the teaching**. They too have entered the right path, reached the level of good people, and left the level of ordinary people behind. They too can't do anything that would get them reborn in hell, as an animal, or as a ghost, and they can't die without reaching the fruit of stream-entry.\n\n\"Someone who knows and sees these teachings for themselves is called a **stream-enterer**. They can't be reborn in a lower world. They're certain to wake up fully.\""
+      }
+    ],
+    "open_questions": [
+      "Segment 1.8 is only 'Yo bhikkhave …pe…' in the Pāli. The ending is filled in from memory of the full version in SN 25.1, which was not among the segments supplied. Please check it against that text.",
+      "'Vipariṇāmi aññathābhāvi' is translated literally as changing and becoming something else. Sujato has 'decaying, and perishing', which is stronger than the Pāli words require.",
+      "'Sammattaniyāma' (in the filled-in ending) is translated as 'the right path, the one that's certain to lead to awakening'. It literally means something like 'the fixed course of rightness', and the exact sense is debated.",
+      "'Mattaso' (in the filled-in ending) is read as 'to some degree', giving 'with some wisdom'. It could also mean 'to a sufficient degree'.",
+      "'Viññāṇa' is translated with the house word 'awareness'. The published Kaccāna and Kassapa talks use 'consciousness' for the same word.",
+      "The Pāli of 1.8 is only \"Yo bhikkhave …pe…\". The draft fills it in from SN 25.1, and I checked it against that wording from memory because the full text was not in the source given. Please confirm it against SN 25.1.",
+      "sammattaniyāma (in the text supplied from SN 25.1) is literally something like \"the fixed course of rightness\". The draft's \"the right path, the one that's certain to lead to awakening\" spells out the goal, which the term itself does not name. Is that acceptable, and is it the same across SN 25.1 to 25.10?",
+      "ime dhamme can mean \"these teachings\" or \"these things\" (here, the six kinds of awareness). The draft follows the first reading for the two followers. Should all three paragraphs use the same one?",
+      "The title says \"The Awareness Behind the Six Senses\". \"Behind\" could suggest a lasting awareness standing in back of the senses, which is the opposite of the point. Would \"The Awareness of the Six Senses\" or \"Six Kinds of Awareness That Don't Last\" be better?"
+    ]
+  }
+}

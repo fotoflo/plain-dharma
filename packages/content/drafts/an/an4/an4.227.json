@@ -1,0 +1,61 @@
+{
+  "uid": "an4.227",
+  "status": "AI draft, not reviewed",
+  "title": "Saying You Saw What You Didn't",
+  "subtitle": "Four false claims that mark a fool, and four honest ones that mark a wise person. Told in plain modern English.",
+  "pali_name": "Paṭhamavohārapathasutta",
+  "category": "Everyday life",
+  "tags": [
+    "honesty",
+    "speech",
+    "karma",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:22:18.681Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0874,
+    "output_tokens": 2631
+  },
+  "passages": [
+    {
+      "from": "an4.227:1.1",
+      "to": "an4.227:1.1",
+      "en": "The Buddha said to the monks:\n\n\"A foolish, bad person who does four things keeps himself broken and damaged. He's at fault, wise people criticize him, and he makes a lot of bad karma. Which four?\n\n1. \"He says he's seen something he hasn't seen.\n2. \"He says he's heard something he hasn't heard.\n3. \"He says he's sensed something he hasn't sensed.\n4. \"He says he knows something he doesn't know.\n\n\"A foolish, bad person who does these four things keeps himself broken and damaged. He's at fault, wise people criticize him, and he makes a lot of bad karma.\n\n\"A wise, good person who does four things keeps himself whole and undamaged. He's not at fault, wise people don't criticize him, and he makes a lot of good karma. Which four?\n\n1. \"When he hasn't seen something, he says he hasn't seen it.\n2. \"When he hasn't heard something, he says he hasn't heard it.\n3. \"When he hasn't sensed something, he says he hasn't sensed it.\n4. \"When he doesn't know something, he says he doesn't know it.\n\n\"A wise, good person who does these four things keeps himself whole and undamaged. He's not at fault, wise people don't criticize him, and he makes a lot of good karma.\"",
+      "pali": "…pe… Adiṭṭhe diṭṭhavādī hoti, asute sutavādī hoti, amute mutavādī hoti, aviññāte viññātavādī hoti …pe… adiṭṭhe adiṭṭhavādī hoti, asute asutavādī hoti, amute amutavādī hoti, aviññāte aviññātavādī hoti …pe….",
+      "sujato": "“A foolish person … brims with much wickedness. … They say they’ve seen, heard, thought, or known something, but they haven’t. … An astute person … brims with much merit. … They say they haven’t seen, heard, thought, or known something, and they haven’t. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.227:1.2",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.227:1.1",
+        "problem": "The fourth item in each list (\"says he's known something he hasn't known\") is stiff, unnatural English that a reader would stumble over; the plain sense is claiming to know what you don't know.",
+        "pali": "aviññāte viññātavādī hoti … aviññāte aviññātavādī hoti",
+        "before": "The Buddha said to the monks:\n\n\"A foolish, bad person who does four things keeps himself broken and damaged. He's at fault, wise people criticize him, and he makes a lot of bad karma. Which four?\n\n1. \"He says he's seen something he hasn't seen.\n2. \"He says he's heard something he hasn't heard.\n3. \"He says he's sensed something he hasn't sensed.\n4. \"He says he's known something he hasn't known.\n\n\"A foolish, bad person who does these four things keeps himself broken and damaged. He's at fault, wise people criticize him, and he makes a lot of bad karma.\n\n\"A wise, good person who does four things keeps himself whole and undamaged. He's not at fault, wise people don't criticize him, and he makes a lot of good karma. Which four?\n\n1. \"When he hasn't seen something, he says he hasn't seen it.\n2. \"When he hasn't heard something, he says he hasn't heard it.\n3. \"When he hasn't sensed something, he says he hasn't sensed it.\n4. \"When he hasn't known something, he says he hasn't known it.\n\n\"A wise, good person who does these four things keeps himself whole and undamaged. He's not at fault, wise people don't criticize him, and he makes a lot of good karma.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here gives only the two sets of four and marks the rest with …pe…. The opening, the descriptions of the foolish and wise person, and the closing lines are filled in from memory of the standard frame used in this chapter (Duccaritavagga). That frame wasn't in the source supplied, so please check it against the earlier suttas in the chapter.",
+      "'Muta' is translated as 'sensed', following the traditional explanation that it covers smell, taste, and touch. Sujato has 'thought'.",
+      "'Puñña' and 'apuñña' (merit and demerit), in the filled-in frame, are translated as 'good karma' and 'bad karma'. There is no house word for them, so an editor may prefer another wording.",
+      "The source segment abbreviates the opening and closing frame (…pe…). The draft fills it in from the neighbouring talks in the same chapter. A Pāli reader should confirm the wording, including whether \"foolish, bad\" and \"wise, good\" are enough for the three-word sets there (bālo abyatto asappuriso / paṇḍito viyatto sappuriso).",
+      "\"Muta\" is translated as \"sensed\", following the traditional explanation that it covers smell, taste and touch. Sujato takes it as \"thought\". Which reading should the site use?"
+    ]
+  }
+}

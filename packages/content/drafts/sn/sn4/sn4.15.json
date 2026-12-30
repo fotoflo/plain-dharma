@@ -1,0 +1,77 @@
+{
+  "uid": "sn4.15",
+  "status": "AI draft, not reviewed",
+  "title": "The Snare in the Air",
+  "subtitle": "Māra tells the Buddha he has a snare that will catch him, and the Buddha answers. Told in plain modern English.",
+  "pali_name": "Mānasasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "desire",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:05:26.714Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0863,
+    "output_tokens": 2126
+  },
+  "passages": [
+    {
+      "from": "sn4.15:1.1",
+      "to": "sn4.15:1.3",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery given by Anāthapiṇḍika. Māra, the Evil One, went up to him and spoke to him in verse:\n\n*(Māra is the tempter in these talks, the one who tries to keep people from waking up.)*",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Atha kho māro pāpimā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ gāthāya ajjhabhāsi:",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Then Māra the Wicked went up to the Buddha and addressed him in verse:"
+    },
+    {
+      "from": "sn4.15:2.1",
+      "to": "sn4.15:2.4",
+      "en": "> \"There's a snare that moves through the air,  \n> a snare that belongs to the mind.  \n> I'll tie you up with it, holy man.  \n> You won't get away from me!\"",
+      "pali": "“Antalikkhacaro pāso, yvāyaṁ carati mānaso; Tena taṁ bādhayissāmi, na me samaṇa mokkhasī”ti.",
+      "sujato": "“There’s a mental snare wandering in midair. I’ll bind you with it— you won’t escape me, ascetic!”"
+    },
+    {
+      "from": "sn4.15:3.1",
+      "to": "sn4.15:3.4",
+      "en": "The Buddha answered:\n\n> \"Sights and sounds, tastes and smells,  \n> and touches that please the mind:  \n> my desire for these is gone.  \n> You're beaten, End-Maker!\"",
+      "pali": "“Rūpā saddā rasā gandhā, Phoṭṭhabbā ca manoramā; Ettha me vigato chando, Nihato tvamasi antakā”ti.",
+      "sujato": "“Sights, sounds, tastes, smells, and touches so delightful: desire for these is gone from me. You’re beaten, terminator!”"
+    },
+    {
+      "from": "sn4.15:4.1",
+      "to": "sn4.15:4.1",
+      "en": "Then Māra, the Evil One, thought, \"The Buddha knows me! The one who has gone the right way knows me!\" Miserable and downhearted, he vanished right there.",
+      "pali": "Atha kho māro pāpimā “jānāti maṁ bhagavā, jānāti maṁ sugato”ti dukkhī dummano tatthevantaradhāyīti.",
+      "sujato": "Then Māra the Wicked, thinking, “The Buddha knows me! The Holy One knows me!” miserable and sad, vanished right there."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn4.15:4.1",
+        "problem": "\"The Buddha knows me! The Holy One knows me!\" is Sujato's wording word for word, and \"Holy One\" misses the sense of sugata (\"gone well\") while echoing \"holy man\", used earlier for samaṇa.",
+        "pali": "jānāti maṁ bhagavā, jānāti maṁ sugato",
+        "before": "Then Māra, the Evil One, thought, \"The Buddha knows me! The Holy One knows me!\" Miserable and downhearted, he vanished right there."
+      }
+    ],
+    "open_questions": [
+      "2.2 mānaso: read as an adjective with pāso, 'a snare of the mind' or 'mental snare'. The commentary takes the snare to be desire (rāga), which can bind even those who move through the air. The translation leaves this unexplained.",
+      "2.1 antalikkhacaro: taken as describing the snare itself, 'moving through the air', following the grammar. The commentary's explanation is that it binds even those who travel through the air.",
+      "3.4 antaka: literally 'one who makes an end', a name for Māra as death. Rendered 'End-Maker'; 'Death' would be plainer but less literal.",
+      "3.1: the Pāli doesn't name the speaker of the second verse. 'The Buddha answered' was added so readers can follow the change of speaker.",
+      "sn4.15:3.4: antaka (\"one who makes an end\") is a name for Māra as Death. \"End-Maker\" is literal, but would \"Death\" be clearer to a new reader? The choice should be the same across all the Māra talks.",
+      "sn4.15:3.2: manoramā (\"delightful\") can be read with all five sense objects or with touches alone. The draft attaches it to touches only; should it cover the whole list?",
+      "sn4.15:4.1: sugata needs one agreed plain rendering across the site. \"The one who has gone the right way\" is a suggestion based on the literal \"well-gone\"."
+    ]
+  }
+}

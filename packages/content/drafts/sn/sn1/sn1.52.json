@@ -1,0 +1,70 @@
+{
+  "uid": "sn1.52",
+  "status": "AI draft, not reviewed",
+  "title": "What Thieves Can't Take",
+  "subtitle": "Four short questions about what is good and what lasts, with an answer to each. Told in plain modern English.",
+  "pali_name": "Ajarasāsutta",
+  "category": "Everyday life",
+  "tags": [
+    "faith",
+    "wisdom",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:47:48.833Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0788,
+    "output_tokens": 2159
+  },
+  "passages": [
+    {
+      "from": "sn1.52:1.1",
+      "to": "sn1.52:1.4",
+      "en": "> \"What is good because it never grows old?  \n> What is good when it stands firm?  \n> What is a treasure for human beings?  \n> What can't be carried off by thieves?\"",
+      "pali": "“Kiṁsu ajarasā sādhu, kiṁsu sādhu adhiṭṭhitaṁ; Kiṁsu narānaṁ ratanaṁ, kiṁsu corehyahāriyan”ti.",
+      "sujato": "“What’s good because it never gets old? What’s good when committed? What is people’s treasure? What can thieves never take?”"
+    },
+    {
+      "from": "sn1.52:2.1",
+      "to": "sn1.52:2.4",
+      "en": "> \"Living ethically is good because it never grows old.  \n> Faith is good when it stands firm.  \n> Wisdom is a treasure for human beings.  \n> The good karma you make can't be carried off by thieves.\"",
+      "pali": "“Sīlaṁ ajarasā sādhu, saddhā sādhu adhiṭṭhitā; Paññā narānaṁ ratanaṁ, puññaṁ corehyahāriyan”ti.",
+      "sujato": "“Ethics are good because they never grow old. Faith is good when committed. Wisdom is people’s treasure. Merit’s what thieves can never take.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.52:1.1",
+        "problem": "\"Hard for thieves to carry off\" is too weak: the Pāli says thieves cannot take it at all, and \"hard to take\" (dūharaṁ) is the wording of the neighbouring talk, SN 1.51.",
+        "pali": "kiṁsu corehyahāriyan (corehi + ahāriyaṁ, \"not able to be carried off by thieves\")",
+        "before": "> \"What is good because it never grows old?  \n> What is good when it stands firm?  \n> What is a treasure for human beings?  \n> What is hard for thieves to carry off?\""
+      },
+      {
+        "from": "sn1.52:2.1",
+        "problem": "The answer repeats the same weakening, saying good karma is \"hard\" for thieves to carry off when the Pāli says they cannot carry it off.",
+        "pali": "puññaṁ corehyahāriyan (corehi + ahāriyaṁ)",
+        "before": "> \"Living ethically is good because it never grows old.  \n> Faith is good when it stands firm.  \n> Wisdom is a treasure for human beings.  \n> The good karma you make is hard for thieves to carry off.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli of this sutta names no speakers. By the convention of this collection (the Devatāsaṁyutta), a deity asks and the Buddha answers. I left the speakers unnamed; an editor may want to add a short italic note.",
+      "ajarasā (1.1, 2.1) is an unusual form. I read it as 'by not aging', giving the reason the thing is good, as Sujato does. It could also be read more loosely as 'good when it does not decay'.",
+      "corehyahāriyaṁ (1.4, 2.4) could mean 'can't be taken by thieves' (ahāriya) or 'hard for thieves to take' (the commentarial-style softer sense). I wrote 'hard for thieves to carry off', but the plain negative, 'can't be carried off by thieves', is Sujato's reading and may be preferred.",
+      "puñña (2.4), usually 'merit', has no house word. I used 'the good karma you make'. Please confirm or choose a standard wording.",
+      "sīla (2.1) also has no house word. I used 'living ethically'.",
+      "ajarasā (1.1, 2.1) is an unusual form. The draft reads it as \"by not growing old\", so that sīla is good because it does not decay. A Pāli reader should confirm this, especially since the neighbouring SN 1.51 has yāva jarā, \"until old age\", in the same position.",
+      "adhiṭṭhitaṁ / adhiṭṭhitā (1.2, 2.2) could mean \"firmly established\" (as in the draft) or \"resolved on, committed to\" (as Sujato takes it). Is \"stands firm\" the better choice?"
+    ]
+  }
+}

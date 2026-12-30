@@ -1,0 +1,62 @@
+{
+  "uid": "sn52.23",
+  "status": "AI draft, not reviewed",
+  "title": "Seeing Beings Die and Be Reborn",
+  "subtitle": "The monk Anuruddha says what he can see because he practiced the four kinds of mindfulness. Told in plain modern English.",
+  "pali_name": "Dibbacakkhusutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "karma",
+    "heaven and hell",
+    "death",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:15:42.490Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0879,
+    "output_tokens": 2688
+  },
+  "passages": [
+    {
+      "from": "sn52.23:1.1",
+      "to": "sn52.23:1.1",
+      "en": "Anuruddha said:\n\n\"And friends, it's because I've developed these four kinds of mindfulness, and practiced them again and again, that I have the divine eye, which is pure and goes beyond what humans can see. With it I see beings dying and being reborn: low and high, beautiful and ugly, in good places and bad.\n\n\"I understand: 'These beings did bad things with their bodies, their words, and their minds. They insulted the noble ones. They saw things wrongly, and they acted on it. When their bodies broke up, after death, they were reborn in a place of loss, a bad place, the underworld, hell. But those beings did good things with their bodies, their words, and their minds. They didn't insult the noble ones. They saw things rightly, and they acted on it. When their bodies broke up, after death, they were reborn in a good place, in heaven.'\n\n\"So with the divine eye, which is pure and goes beyond what humans can see, I understand how beings go on according to what they've done.\"\n\n*(The four kinds of mindfulness are watching the body, feelings, the mind, and the contents of experience.)*",
+      "pali": "“Imesañca panāhaṁ, āvuso, catunnaṁ satipaṭṭhānānaṁ bhāvitattā bahulīkatattā dibbena cakkhunā visuddhena atikkantamānusakena satte passāmi cavamāne upapajjamāne …pe… iti dibbena cakkhunā visuddhena atikkantamānusakena yathākammūpage satte pajānāmī”ti.",
+      "sujato": "“… And it’s because of developing and cultivating these four kinds of mindfulness meditation that, with clairvoyance that is purified and superhuman, I understand how sentient beings pass on according to their deeds.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn52.23:1.2",
+      "pali": "Terasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn52.23:1.1",
+        "problem": "\"Clear\" is too weak for visuddhena, which says the divine eye is pure or purified, and the word is wrong in both places it appears.",
+        "pali": "dibbena cakkhunā visuddhena atikkantamānusakena",
+        "before": "Anuruddha said:\n\n\"And friends, it's because I've developed these four kinds of mindfulness, and practiced them again and again, that I have the divine eye, which is clear and goes beyond what humans can see. With it I see beings dying and being reborn: low and high, beautiful and ugly, in good places and bad.\n\n\"I understand: 'These beings did bad things with their bodies, their words, and their minds. They insulted the noble ones. They saw things wrongly, and they acted on it. When their bodies broke up, after death, they were reborn in a place of loss, a bad place, the underworld, hell. But those beings did good things with their bodies, their words, and their minds. They didn't insult the noble ones. They saw things rightly, and they acted on it. When their bodies broke up, after death, they were reborn in a good place, in heaven.'\n\n\"So with the divine eye, which is clear and goes beyond what humans can see, I understand how beings go on according to what they've done.\"\n\n*(The four kinds of mindfulness are watching the body, feelings, the mind, and the contents of experience.)*"
+      }
+    ],
+    "open_questions": [
+      "The segment doesn't name its speaker. I named Anuruddha because this is the Anuruddha Saṁyutta (SN 52), where he speaks to fellow monks as 'āvuso'. Please confirm you're happy with the added 'Anuruddha said:'.",
+      "The Pāli abbreviates the middle with '…pe…'. I filled it in from the standard divine eye passage found in full elsewhere in the canon. Sujato leaves it out here. The draft could be cut back to the first and last sentences if you prefer.",
+      "'Dibba cakkhu' is translated literally as 'the divine eye'. Sujato has 'clairvoyance'. The literal wording keeps the image, but you may want one house term for all the talks.",
+      "'Imesaṁ catunnaṁ satipaṭṭhānānaṁ' ('these four') points back to a list given earlier in the collection, not in this segment. I added a short italic note naming the four.",
+      "The Pāli here abbreviates with …pe…. The draft fills the gap with the standard divine eye passage found elsewhere in the canon (low and high, beautiful and ugly, bad and good conduct, hell and heaven). That is well supported, but a Pāli reader should confirm that the full expansion is wanted in so short a talk."
+    ]
+  }
+}

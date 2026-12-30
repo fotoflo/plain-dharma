@@ -1,0 +1,71 @@
+{
+  "uid": "sn45.15",
+  "status": "AI draft, not reviewed",
+  "title": "Eight Things Found Only in a Buddha's Training",
+  "subtitle": "A very short talk on where the eightfold path can begin and grow. Told in plain modern English.",
+  "pali_name": "Dutiyauppādasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:17:25.154Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0751,
+    "output_tokens": 1894
+  },
+  "passages": [
+    {
+      "from": "sn45.15:1.1",
+      "to": "sn45.15:1.2",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"There are eight things that, when they're developed and practiced often, arise where they hadn't arisen before. That happens only in a Buddha's training, and nowhere else.",
+      "pali": "Sāvatthinidānaṁ. “Aṭṭhime, bhikkhave, dhammā bhāvitā bahulīkatā anuppannā uppajjanti, nāññatra sugatavinayā.",
+      "sujato": "At Sāvatthī. “Mendicants, these eight things don’t arise to be developed and cultivated apart from the Holy One’s training."
+    },
+    {
+      "from": "sn45.15:1.3",
+      "to": "sn45.15:1.4",
+      "en": "\"Which eight?\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n\n*(These are often called the Noble Eightfold Path. The original says \"the Sugata's training.\" Sugata, \"the one who has gone well,\" is another name for a Buddha.)*",
+      "pali": "Katame aṭṭha? Seyyathidaṁ—sammādiṭṭhi …pe… sammāsamādhi.",
+      "sujato": "What eight? They are: right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion."
+    },
+    {
+      "from": "sn45.15:1.5",
+      "to": "sn45.15:1.5",
+      "en": "\"These are the eight things that, when they're developed and practiced often, arise where they hadn't arisen before. That happens only in a Buddha's training, and nowhere else.\"",
+      "pali": "Ime kho, bhikkhave, aṭṭha dhammā bhāvitā bahulīkatā anuppannā uppajjanti, nāññatra sugatavinayā”ti.",
+      "sujato": "These are the eight things that don’t arise to be developed and cultivated apart from the Holy One’s training.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn45.15:1.6",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn45.15:1.5",
+        "problem": "The meaning is right, but the sentence is a stiff run-on with \"only in a Buddha's training\" tacked on at the end, so it is hard to follow on a first reading and doesn't match the clear two-sentence wording of the opening, which the Pāli repeats here.",
+        "pali": "Ime kho, bhikkhave, aṭṭha dhammā bhāvitā bahulīkatā anuppannā uppajjanti, nāññatra sugatavinayā",
+        "before": "\"These are the eight things that, when they're developed and practiced often, arise where they hadn't arisen before, only in a Buddha's training, and nowhere else.\""
+      }
+    ],
+    "open_questions": [
+      "The grammar of \"bhāvitā bahulīkatā anuppannā uppajjanti\" is loose. I read it as: these eight, developed and practiced often, arise where they had not arisen before. Sujato takes it as: they don't arise to be developed and cultivated outside the training. Both agree that this happens only in the Buddha's training.",
+      "\"Sugatavinaya\" is given as \"a Buddha's training.\" It could also be \"the Buddha's training,\" meaning Gotama's in particular. The general sense was chosen because Sugata is a title for any Buddha.",
+      "The Pāli abbreviates the list (…pe…). The six middle items have been filled in from the standard eightfold path.",
+      "How do \"bhāvitā bahulīkatā\" and \"anuppannā uppajjanti\" fit together? The draft reads it as: when developed and practiced often, these things arise where they hadn't before. Sujato reads it as: they don't arise to be developed and practiced outside the Buddha's training. The draft stays close to the word order, but a Pāli reader should confirm it."
+    ]
+  }
+}

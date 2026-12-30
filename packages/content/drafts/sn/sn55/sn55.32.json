@@ -1,0 +1,107 @@
+{
+  "uid": "sn55.32",
+  "status": "AI draft, not reviewed",
+  "title": "Four Streams of Merit",
+  "subtitle": "Four things that keep merit and happiness flowing: trust in the Buddha, the teaching, and the community, and a generous heart. Told in plain modern English.",
+  "pali_name": "Dutiyapuññābhisandasutta",
+  "category": "Everyday life",
+  "tags": [
+    "faith",
+    "generosity",
+    "happiness",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:28:56.388Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1295,
+    "output_tokens": 4136
+  },
+  "passages": [
+    {
+      "from": "sn55.32:1.1",
+      "to": "sn55.32:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are four streams of merit, streams of goodness, that feed happiness. Which four?\n\n*(Merit is the good that comes from doing good. It leads to happiness, in this life and in lives to come.)*",
+      "pali": "“Cattārome, bhikkhave, puññābhisandā kusalābhisandā sukhassāhārā. Katame cattāro?",
+      "sujato": "“Mendicants, there are these four kinds of overflowing merit, overflowing goodness that nurture happiness. What four?"
+    },
+    {
+      "from": "sn55.32:1.3",
+      "to": "sn55.32:1.5",
+      "en": "1. \"A noble follower has a trust in **the Buddha** that comes from understanding: 'He is perfected and fully awakened. He knows, and he lives by what he knows. He has reached the goal, and he understands the world. No one is better at training people who are ready to be trained. He teaches gods and humans. He is awakened, and he is blessed.' This is the first stream of merit, the first stream of goodness, that feeds happiness.",
+      "pali": "Idha, bhikkhave, ariyasāvako buddhe aveccappasādena samannāgato hoti— itipi so bhagavā …pe… satthā devamanussānaṁ buddho bhagavāti. Ayaṁ paṭhamo puññābhisando kusalābhisando sukhassāhāro.",
+      "sujato": "It’s when a noble disciple has experiential confidence in the Buddha …"
+    },
+    {
+      "from": "sn55.32:2.1",
+      "to": "sn55.32:2.1",
+      "en": "2. \"Then, a noble follower has the same trust in **the teaching**: 'The Buddha has explained it well. You can see it in this very life. It works without delay. It invites you to come and look. It leads onward, and wise people can know it for themselves.' This is the second stream.",
+      "pali": "Puna caparaṁ, bhikkhave, ariyasāvako dhamme …pe…",
+      "sujato": "the teaching …"
+    },
+    {
+      "from": "sn55.32:2.2",
+      "to": "sn55.32:2.2",
+      "en": "3. \"Then, a noble follower has the same trust in **the community** of the Buddha's followers: 'They practice well, honestly, rightly, and properly. They are the four pairs, the eight kinds of people. They deserve offerings, hospitality, gifts, and respect. There is no better field in the world for planting merit.' This is the third stream.\n\n   *(There are four stages of awakening. Each pair is someone on the way to a stage and someone who has reached it.)*",
+      "pali": "saṅghe …pe….",
+      "sujato": "the Saṅgha …"
+    },
+    {
+      "from": "sn55.32:3.1",
+      "to": "sn55.32:3.2",
+      "en": "4. \"Then, a noble follower lives at home with a heart free of the stain of stinginess. They **give freely**, with open hands. They love letting go. They're always ready to be asked, and they love to give and to share. This is the fourth stream of merit, the fourth stream of goodness, that feeds happiness.",
+      "pali": "Puna caparaṁ, bhikkhave, ariyasāvako vigatamalamaccherena cetasā agāraṁ ajjhāvasati muttacāgo payatapāṇi vossaggarato yācayogo dānasaṁvibhāgarato. Ayaṁ catuttho puññābhisando kusalābhisando sukhassāhāro.",
+      "sujato": "Furthermore, a noble disciple lives at home with heart rid of the stain of stinginess, freely generous, open-handed, loving to let go, committed to charity, loving to give and to share. This is the fourth kind of overflowing merit, overflowing goodness that nurtures happiness."
+    },
+    {
+      "from": "sn55.32:3.3",
+      "to": "sn55.32:3.3",
+      "en": "\"These are the four streams of merit, streams of goodness, that feed happiness.\"",
+      "pali": "Ime kho, bhikkhave, cattāro puññābhisandā kusalābhisandā sukhassāhārā”ti.",
+      "sujato": "These are the four kinds of overflowing merit, overflowing goodness that nurture happiness.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn55.32:3.4",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn55.32:2.2",
+        "problem": "\"On the way to awakening or already there\" is an explanation put into the Buddha's mouth; the stock passage behind the …pe… only names the four pairs and eight kinds of people, so the explanation belongs in an italic note.",
+        "pali": "saṅghe …pe… (in full: yadidaṁ cattāri purisayugāni aṭṭha purisapuggalā, esa bhagavato sāvakasaṅgho)",
+        "before": "3. \"Then, a noble follower has the same trust in **the community** of the Buddha's followers: 'They practice well, honestly, rightly, and properly. They are the four pairs, the eight kinds of people, on the way to awakening or already there. They deserve offerings, hospitality, gifts, and respect. There is no better field in the world for planting merit.' This is the third stream."
+      },
+      {
+        "from": "sn55.32:3.1",
+        "problem": "The bold marks \"stinginess\" as the fourth stream, when the stream is generosity, and \"glad to be asked\" adds a feeling where the Pāli says they are open to requests.",
+        "pali": "vigatamalamaccherena cetasā … muttacāgo payatapāṇi vossaggarato yācayogo dānasaṁvibhāgarato",
+        "before": "4. \"Then, a noble follower lives at home with a heart free of the stain of **stinginess**. They give freely, with open hands. They love letting go. They're glad to be asked, and they love to give and to share. This is the fourth stream of merit, the fourth stream of goodness, that feeds happiness."
+      }
+    ],
+    "open_questions": [
+      "The Pāli abbreviates the descriptions of the Buddha, the teaching, and the community (…pe…). They are filled in here from the standard formulas found elsewhere in the canon. Should they stay in full, or be cut back to match the abbreviated source?",
+      "'Abhisanda' can mean an overflow, a flood, or a stream. 'Stream' was chosen as the plainest image. Sujato has 'overflowing'.",
+      "'Aveccappasāda' is read as trust that comes from understanding. Others translate it as 'confirmed', 'unwavering', or 'experiential' confidence.",
+      "'Yācayoga' is read as being open to requests ('glad to be asked'). Sujato takes it as 'committed to charity'. A variant reading, 'yājayoga', would point to being devoted to giving or offering.",
+      "'Payatapāṇi' literally suggests hands that are purified or held out ready to give. It is translated here as 'with open hands'.",
+      "The source segments do not name the speaker. 'The Buddha said to the monks' is supplied from the address 'bhikkhave' and the style of the published talks.",
+      "The phrase 'on the way to awakening or already there' is a short gloss on the 'four pairs, eight kinds of people' and is not in the formula itself. Keep it, or move it to a note?",
+      "yācayogo (3.1): it is usually taken as 'open to requests' or 'ready to be asked', but Sujato has 'committed to charity', and some readings connect it with offering (yāja-). Is 'ready to be asked' the best choice?",
+      "puññābhisandā (1.1): is 'streams' right, or should the sense of overflowing or outflow be kept?",
+      "The Pāli abbreviates the descriptions of the Buddha, the teaching and the community with …pe…, and the draft fills them in from the stock passages. Should they stay in full here, or be shortened as in the source?"
+    ]
+  }
+}

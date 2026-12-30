@@ -1,0 +1,67 @@
+{
+  "uid": "an10.180",
+  "status": "AI draft, not reviewed",
+  "title": "What's Bad and What's Good",
+  "subtitle": "Ten things the Buddha calls bad, and the ten good things that are their opposites. Told in plain modern English.",
+  "pali_name": "Kusalasutta",
+  "category": "Everyday life",
+  "tags": [
+    "speech",
+    "honesty",
+    "violence",
+    "greed"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:56:55.420Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.085,
+    "output_tokens": 2301
+  },
+  "passages": [
+    {
+      "from": "an10.180:1.1",
+      "to": "an10.180:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Monks, I'll teach you what's good and what's bad. Listen and pay close attention, and I'll tell you.\"\n\n\"Yes, sir,\" they said.",
+      "pali": "“Kusalañca vo, bhikkhave, desessāmi akusalañca. Taṁ suṇātha …pe…",
+      "sujato": "“I will teach you the skillful and the unskillful …"
+    },
+    {
+      "from": "an10.180:1.3",
+      "to": "an10.180:1.6",
+      "en": "The Buddha said:\n\n\"What is bad?\n\n1. Killing living beings\n2. Stealing\n3. Sexual misconduct\n4. Lying\n5. Saying things that turn people against each other\n6. Speaking harshly\n7. Talking nonsense\n8. Longing for what belongs to others\n9. Ill will\n10. Seeing things wrongly\n\n\"This is what's called bad.",
+      "pali": "katamañca, bhikkhave, akusalaṁ? Pāṇātipāto …pe… micchādiṭṭhi— idaṁ vuccati, bhikkhave, akusalaṁ.",
+      "sujato": "And what is the unskillful? Killing living creatures … wrong view. This is called the unskillful."
+    },
+    {
+      "from": "an10.180:2.1",
+      "to": "an10.180:2.4",
+      "en": "\"And what is good?\n\n1. Not killing living beings\n2. Not stealing\n3. Avoiding sexual misconduct\n4. Not lying\n5. Not saying things that turn people against each other\n6. Not speaking harshly\n7. Not talking nonsense\n8. Not longing for what belongs to others\n9. Having no ill will\n10. Seeing clearly\n\n\"This is what's called good.\"\n\n*(Seeing clearly is often called Right View, the first step of the Noble Eightfold Path.)*",
+      "pali": "Katamañca, bhikkhave, kusalaṁ? Pāṇātipātā veramaṇī …pe… sammādiṭṭhi— idaṁ vuccati, bhikkhave, kusalan”ti.",
+      "sujato": "And what is the skillful? Not killing living creatures … right view. This is called the skillful.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.180:2.5",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli abbreviates both lists (…pe…), giving only the first and last items. The eight in between are filled in from the standard list of ten ways of acting used throughout this part of the Aṅguttara Nikāya. Sujato leaves them abbreviated.",
+      "At 1.2 the Pāli abbreviates the opening exchange. It is filled in with the usual formula: 'Listen and pay close attention, I will speak,' the monks' 'Yes, sir,' and 'The Buddha said.' The opening line 'The Buddha said to the monks' is also supplied, since the text starts straight in with his words. Please confirm you want these included.",
+      "Kusala and akusala are given as 'good' and 'bad,' following the house words. The next talk or talks in this chapter may use other Pāli pairs that also come out naturally as 'good' and 'bad,' so titles and wording may need to be kept distinct across the chapter.",
+      "The Pāli here abbreviates both lists and the opening exchange (…pe…). The draft fills them in from the standard ten and the fuller opening of the neighbouring talks (AN 10.178 onward). Is that the expansion you want shown in full here?"
+    ]
+  }
+}

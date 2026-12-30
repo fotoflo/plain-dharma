@@ -1,0 +1,54 @@
+{
+  "uid": "thig1.9",
+  "status": "AI draft, not reviewed",
+  "title": "Bhadrā, Delight in What Is Good",
+  "subtitle": "A four-line poem to a nun named Bhadrā, with a play on her name. Told in plain modern English.",
+  "pali_name": "Bhadrātherīgāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "faith",
+    "freedom",
+    "women"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:03:18.430Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0668,
+    "output_tokens": 1763
+  },
+  "passages": [
+    {
+      "from": "thig1.9:1.1",
+      "to": "thig1.9:1.4",
+      "en": "> \"You left home out of faith, Bhadrā.  \n> Now delight in what is good.  \n> Grow good qualities in yourself,  \n> to reach the highest safety, free from every bond.\"\n\n*(The name Bhadrā means \"good\" or \"fortunate.\" The second line plays on it.)*",
+      "pali": "“Saddhāya pabbajitvāna, bhadre bhadraratā bhava; Bhāvehi kusale dhamme, yogakkhemamanuttaran”ti.",
+      "sujato": "Having gone forth in faith, appreciate your blessings, Bhadrā. Develop skillful qualities for the sake of the supreme sanctuary from the yoke."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig1.9:2.1",
+      "pali": "… Bhadrā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "\"Bhadraratā\" can mean delighting in what is good, or delighting in what is fortunate or a blessing. Sujato takes it as appreciating her blessings. I chose \"delight in what is good\" because it is close to the Pāli (rata, \"delighting in\") and leads into the next line about good qualities.",
+      "\"Yogakkhemamanuttaraṁ\" has no word for \"to reach\" in the Pāli. I read it as the goal of growing good qualities, as Sujato does. It could also be read as standing alongside \"good qualities\" as a second thing to develop.",
+      "\"Yoga\" in \"yogakkhema\" literally means a yoke. I used \"free from every bond\" as the plain wording; \"every\" is meant to carry the completeness of the unsurpassed safety. Is that acceptable, or would \"free from the yoke\" be better?",
+      "The verse doesn't say who is speaking. The traditional commentary says the Buddha spoke it to Bhadrā, and she later repeated it as her own. I left the speaker unnamed.",
+      "In 1.4, yogakkhemamanuttaraṁ is a bare accusative with no verb of its own. The draft reads it as the goal ('to reach the highest safety'), as Sujato does. It could also be a second object of bhāvehi, or stand in apposition to kusale dhamme ('grow good qualities, the highest safety'). Is the goal reading the one to keep?",
+      "In 1.2, bhadraratā is read as 'delighting in what is good'. Bhadra can also mean 'fortunate' or 'auspicious', which is behind Sujato's 'blessings'. Is 'what is good' the best choice, given that the next line also uses 'good' for kusala, a different word?"
+    ]
+  }
+}

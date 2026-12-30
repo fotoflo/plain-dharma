@@ -1,0 +1,70 @@
+{
+  "uid": "thag3.5",
+  "status": "AI draft, not reviewed",
+  "title": "Too Cold, Too Hot, Too Late",
+  "subtitle": "A short poem by the monk Mātaṅgaputta about putting off your work, and getting on with it. Told in plain modern English.",
+  "pali_name": "Mātaṅgaputtattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "laziness",
+    "effort",
+    "work",
+    "solitude"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:16:07.176Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.089,
+    "output_tokens": 2479
+  },
+  "passages": [
+    {
+      "from": "thag3.5:1.1",
+      "to": "thag3.5:1.4",
+      "en": "> \"'It's too cold. It's too hot.  \n> It's too late in the day.'  \n> Young people drop their work like this,  \n> and their chances pass them by.",
+      "pali": "“Atisītaṁ atiuṇhaṁ, atisāyamidaṁ ahu; Iti vissaṭṭhakammante, khaṇā accenti māṇave.",
+      "sujato": "“It’s too cold, too hot, too late,” they say. When the young neglect their work like this, opportunities pass them by."
+    },
+    {
+      "from": "thag3.5:2.1",
+      "to": "thag3.5:2.4",
+      "en": "> \"But someone who thinks no more  \n> of cold and heat than of grass,  \n> and does what a man has to do,  \n> doesn't lose his happiness.",
+      "pali": "Yo ca sītañca uṇhañca, tiṇā bhiyyo na maññati; Karaṁ purisakiccāni, so sukhā na vihāyati.",
+      "sujato": "But one who considers heat and cold as no more than blades of grass— he does his duties as a man, and his happiness never fails."
+    },
+    {
+      "from": "thag3.5:3.1",
+      "to": "thag3.5:3.4",
+      "en": "> \"Dabba grass, kusa grass, thorny grass,  \n> vetiver, rushes, and reeds:  \n> I'll push through them with my chest,  \n> and give myself more and more to solitude.\"",
+      "pali": "Dabbaṁ kusaṁ poṭakilaṁ, usīraṁ muñjapabbajaṁ; Urasā panudissāmi, vivekamanubrūhayan”ti.",
+      "sujato": "With my chest I’ll thrust aside the grasses, vines, canes, the vetiver, rushes and reeds, and foster seclusion."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag3.5:3.5",
+      "pali": "… Mātaṅgaputto thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "3.1-3.2: The Pāli names six plants: dabba, kusa, poṭakila, usīra, muñja, pabbaja. Their exact identification is uncertain, poṭakila most of all. \"Thorny grass\" for poṭakila is a best guess. Dabba and kusa are sometimes taken as one plant (\"dabba\" can also describe kusa), but they are kept separate here.",
+      "2.2: \"tiṇā bhiyyo na maññati\" is literally \"doesn't think of them as more than grass\". It is read here as giving cold and heat no more importance than grass, which agrees with Sujato.",
+      "3.4: \"viveka\" is translated as \"solitude\", meaning physical seclusion, which fits pushing through wild grasses. It can also mean seclusion of the mind, and the plain word may not suggest that.",
+      "1.3-1.4: \"māṇave\" is literally \"young men\" (often young brahmins). It is given as \"young people\" because the verse makes a general point.",
+      "3.1 poṭakila: the plant's identity is uncertain. The draft's \"thorny grass\" follows what I recall of the commentary's gloss (a thorny shrub or plant), which I have not checked here; dictionaries give simply a kind of grass or reed. Is \"thorny grass\" acceptable?",
+      "1.4 māṇave: this can mean young people in general, young men, or young brahmin students. The draft takes the general sense, \"young people\". Is that the best reading here?",
+      "3.3 panudissāmi is literally \"I'll push away\" or \"push aside\". The draft has \"push through them with my chest\", which gives the same picture of a man walking into the wild. Is the more literal \"push them aside\" preferred?"
+    ]
+  }
+}

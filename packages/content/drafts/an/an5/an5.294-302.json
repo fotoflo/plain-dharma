@@ -1,0 +1,83 @@
+{
+  "uid": "an5.294-302",
+  "status": "AI draft, not reviewed",
+  "title": "Nine Kinds of Holy People Headed for Hell",
+  "subtitle": "The Buddha names nine religious groups of his day, and five things that send any of their members to hell. Told in plain modern English.",
+  "pali_name": "Nigaṇṭhasuttādi",
+  "category": "Life and death",
+  "tags": [
+    "heaven and hell",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:41:39.070Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1025,
+    "output_tokens": 3168
+  },
+  "passages": [
+    {
+      "from": "an5.294-302:1.1",
+      "to": "an5.294-302:1.1",
+      "en": "The Buddha said to the monks:\n\n\"Take any of these people:\n\n1. A Jain monk\n2. A follower of the shaven-headed ones\n3. A holy man with matted hair\n4. A wanderer\n5. A follower of Māgaṇḍiya\n6. A holy man who carries a triple staff\n7. A member of the group called the Unopposed\n8. A follower of Gotama\n9. A follower of the way of the gods\n\n\"If they do five things, they'll end up in hell, as surely as if they'd been carried off and put there.",
+      "pali": "“Pañcahi, bhikkhave, dhammehi samannāgato nigaṇṭho … muṇḍasāvako … jaṭilako … paribbājako … māgaṇḍiko … tedaṇḍiko … āruddhako … gotamako … devadhammiko yathābhataṁ nikkhitto evaṁ niraye.",
+      "sujato": "“A Jain ascetic … disciple of the shavelings … a matted-hair ascetic … a wanderer … a follower of Māgaṇḍiya … a trident-bearing ascetic … a follower of the unobstructed … a follower of Gotama … a performer of rituals for the gods … with five qualities is placed in hell as if delivered there."
+    },
+    {
+      "from": "an5.294-302:1.2",
+      "to": "an5.294-302:1.3",
+      "en": "\"Which five?\n\n1. They kill living beings.\n2. They steal.\n3. They commit sexual misconduct.\n4. They lie.\n5. They drink alcohol, which makes people careless.",
+      "pali": "Katamehi pañcahi? Pāṇātipātī hoti, adinnādāyī hoti …pe… surāmerayamajjapamādaṭṭhāyī hoti.",
+      "sujato": "What five? They kill living creatures, steal, commit sexual misconduct, lie, and consume intoxicants of beer, wine, and liquor."
+    },
+    {
+      "from": "an5.294-302:1.4",
+      "to": "an5.294-302:1.4",
+      "en": "\"Anyone in these groups who does these five things will end up in hell, as surely as if they'd been carried off and put there.\"",
+      "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgato devadhammiko yathābhataṁ nikkhitto evaṁ niraye”ti.",
+      "sujato": "With these five qualities they’re placed in hell as if delivered there.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.294-302:1.5",
+      "pali": "Sattarasamaṁ."
+    },
+    {
+      "id": "an5.294-302:1.6",
+      "pali": "Sikkhāpadapeyyālaṁ niṭṭhitaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.294-302:1.1",
+        "problem": "Item 7, \"A follower of the unobstructed ones\", reuses Sujato's wording and means nothing to a plain reader; the Pāli is simply the name of a group, best understood through the variant aviruddhako, \"not opposed\".",
+        "pali": "āruddhako (variant: aviruddhako)",
+        "before": "The Buddha said to the monks:\n\n\"Take any of these people:\n\n1. A Jain monk\n2. A follower of the shaven-headed ones\n3. A holy man with matted hair\n4. A wanderer\n5. A follower of Māgaṇḍiya\n6. A holy man who carries a triple staff\n7. A follower of the unobstructed ones\n8. A follower of Gotama\n9. A follower of the way of the gods\n\n\"If they do five things, they'll end up in hell, as surely as if they'd been carried off and put there."
+      }
+    ],
+    "open_questions": [
+      "The Pāli packs nine separate short talks (AN 5.294 to 5.302) into one sentence. I set the nine groups out as a numbered list and gave the shared statement once. The closing line names only the last group (devadhammiko), but it stands for all nine, so I wrote 'anyone in these groups'.",
+      "Several of the group names are obscure. 'Māgaṇḍiko' is taken as followers of someone called Māgaṇḍiya, 'āruddhako' as 'the unobstructed ones' (following Sujato's reading; the form could also suggest 'obstructed' or 'opposed'), and 'devadhammiko' as people who follow the way of the gods, where Sujato has performers of rituals for the gods.",
+      "'Tedaṇḍiko' literally means someone with three staffs or a triple staff. I used 'triple staff' where Sujato has 'trident-bearing'.",
+      "'Gotamako' means a follower of Gotama. It may refer to a different group whose teacher had that common family name, not to the Buddha's own followers. The text doesn't say, so I left it open.",
+      "'Muṇḍasāvako' could mean 'a shaven-headed disciple' or 'a disciple of the shaven-headed ones'. I followed the second.",
+      "The third and fourth items are abbreviated with …pe… in the Pāli. I filled them in from the standard five training rules: sexual misconduct (kāmesumicchācāra) and lying. The chapter's fuller lists for monks and nuns have 'abrahmacariya' (sexual activity of any kind) instead, so the third item might be meant that way for the celibate groups here.",
+      "'Nigaṇṭho' is translated as 'a Jain monk'. The Pāli word names a Jain ascetic.",
+      "Item 7: this text reads āruddhako, but there is a variant aviruddhako (\"not opposed\", \"not hostile\"). The correction follows the variant. Which reading should stand, and is \"the Unopposed\" the best plain name for a group we know almost nothing about?",
+      "Item 8: gotamako looks like the name of a separate group of ascetics, perhaps followers of a different Gotama. Our other talks call the Buddha \"Master Gotama\", so readers may take this to mean the Buddha's own followers. Should a short italic note say that the identity is uncertain?",
+      "Items 2 and 9: muṇḍasāvako (\"disciple of the shaven-headed\") and devadhammiko (\"one whose practice concerns the gods\") are group names whose exact meaning is uncertain. Are the literal renderings acceptable?",
+      "The title \"Nine Kinds of Holy People Headed for Hell\" can be read as saying that all nine groups are going to hell, but the Pāli says this only of members who do the five things. Consider something like \"Five Things That Send Holy People to Hell\"."
+    ]
+  }
+}

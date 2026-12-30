@@ -1,0 +1,65 @@
+{
+  "uid": "sn23.17",
+  "status": "AI draft, not reviewed",
+  "title": "What Is Not Self?",
+  "subtitle": "A monk named Rādha asks the Buddha what \"not self\" means. Told in plain modern English.",
+  "pali_name": "Anattasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "not-self",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:21:49.964Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.071,
+    "output_tokens": 1670
+  },
+  "passages": [
+    {
+      "from": "sn23.17:1.1",
+      "to": "sn23.17:1.4",
+      "en": "The Buddha was staying at Sāvatthī. A monk named Rādha sat down respectfully to one side and asked him:\n\n\"Sir, people say 'not self, not self.' What is not self?\"",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho āyasmā rādho bhagavantaṁ etadavoca: “‘anattā, anattā’ti, bhante, vuccati. Katamo nu kho, bhante, anattā”ti?",
+      "sujato": "At Sāvatthī. Seated to one side, Venerable Rādha said to the Buddha: “Sir, they speak of ‘not-self’. What is not-self?”"
+    },
+    {
+      "from": "sn23.17:1.5",
+      "to": "sn23.17:1.5",
+      "en": "\"The body is not self, Rādha. Feelings are not self. Perceptions are not self. Impulses are not self. Awareness is not self.\n\n*(These are often called the Five Aggregates, the five parts that make up a person.)*",
+      "pali": "“Rūpaṁ kho, rādha, anattā, vedanā anattā, saññā anattā, saṅkhārā anattā, viññāṇaṁ anattā.",
+      "sujato": "“Rādha, form, feeling, perception, choices, and consciousness are not-self."
+    },
+    {
+      "from": "sn23.17:1.6",
+      "to": "sn23.17:1.7",
+      "en": "\"When someone who has learned the teaching well sees this, they lose interest in the body, in feelings, in perceptions, in impulses, and in awareness. When they lose interest, wanting fades away. When wanting fades away, they're free. And when they're free, they know they're free. They know: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "Evaṁ passaṁ …pe… nāparaṁ itthattāyāti pajānātī”ti.",
+      "sujato": "Seeing this … They understand: ‘… there is nothing further for this place.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn23.17:1.8",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli abbreviates the ending (\"Evaṁ passaṁ …pe… nāparaṁ itthattāyāti pajānātī\"). I filled it in from the standard passage it points to: the learned noble disciple becomes disenchanted with each of the five, desire fades, they are freed, and they know it.",
+      "\"Nibbindati\" (in the abbreviated part) is given as \"lose interest in\". Others translate it as \"grow disillusioned with\" or \"be repelled by\", which are stronger.",
+      "\"Nāparaṁ itthattāya\" is literally \"nothing further for this state of being\". I used the house wording from the published talks, \"there is no more becoming\".",
+      "At 1.6 the Pāli abbreviates (…pe…). The draft fills it in from the standard passage (sutavā ariyasāvako rūpasmimpi nibbindati … virajjati … vimuccati). There, 'lose interest in' stands for nibbindati, which can also be read more strongly as 'become disillusioned with' or 'grow weary of'. Is 'lose interest in' strong enough, and does it match the wording used in the other Rādha talks?"
+    ]
+  }
+}

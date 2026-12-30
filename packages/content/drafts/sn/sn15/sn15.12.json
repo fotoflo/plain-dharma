@@ -1,0 +1,69 @@
+{
+  "uid": "sn15.12",
+  "status": "AI draft, not reviewed",
+  "title": "When You See Someone Happy",
+  "subtitle": "What to remember when you see someone who has it good. Told in plain modern English.",
+  "pali_name": "Sukhitasutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "happiness",
+    "suffering",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:54:51.566Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0819,
+    "output_tokens": 2164
+  },
+  "passages": [
+    {
+      "from": "sn15.12:1.1",
+      "to": "sn15.12:1.2",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, this round of birth and death goes back further than anyone can trace. No first point can be found when beings began wandering from life to life, blocked by not understanding and tied down by craving.",
+      "pali": "Sāvatthiyaṁ viharati. “Anamataggoyaṁ, bhikkhave, saṁsāro …pe…",
+      "sujato": "At Sāvatthī. “Mendicants, this transmigration has no known beginning. …"
+    },
+    {
+      "from": "sn15.12:1.3",
+      "to": "sn15.12:1.4",
+      "en": "\"When you see someone who is happy and well provided for, you can be sure of this: 'Over all this long time, we've been through the same thing too.'",
+      "pali": "yaṁ, bhikkhave, passeyyātha sukhitaṁ susajjitaṁ, niṭṭhamettha gantabbaṁ: ‘amhehipi evarūpaṁ paccanubhūtaṁ iminā dīghena addhunā’ti.",
+      "sujato": "When you see someone in a good way, in a happy state, you should conclude: ‘In all this long time, we too have undergone the same thing.’"
+    },
+    {
+      "from": "sn15.12:1.5",
+      "to": "sn15.12:1.8",
+      "en": "\"Why? Because this round of birth and death goes back further than anyone can trace. No first point can be found when beings began wandering from life to life, blocked by not understanding and tied down by craving.\n\n\"For all that time you've been through suffering, agony, and disaster, and you've kept filling the cemeteries. That's enough to make you turn away from everything that is put together by causes. It's enough to let your wanting for it fade, and enough to be free of it.\"",
+      "pali": "Taṁ kissa hetu? Anamataggoyaṁ, bhikkhave, saṁsāro. Pubbā koṭi na paññāyati …pe… alaṁ vimuccitun”ti.",
+      "sujato": "Why is that? This transmigration has no known beginning. … This is quite enough for you to become disillusioned, dispassionate, and freed regarding all conditions.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn15.12:1.9",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli abbreviates at 1.2 and 1.7. The missing words are filled in from the standard passage in the first talk of this collection (SN 15.1): beings blocked by ignorance and tied by craving, the long experience of suffering, agony and disaster, the swelling cemeteries, and the closing line on turning away, dispassion and freedom. Should all of this be restored, or a shorter form used?",
+      "susajjita (1.3) literally means 'well prepared' or 'well fitted out'. It is translated here as 'well provided for'; Sujato takes it more generally as 'in a happy state'.",
+      "anamatagga (1.2, 1.6) is a disputed word. It is taken here as 'with no traceable beginning', which fits the next line, 'no first point is found'.",
+      "saṅkhārā in the restored closing line is translated as 'everything that is put together by causes', not the house word 'impulses', because here it covers all conditioned things and not just the fourth khandha.",
+      "1.3 susajjitaṁ literally means 'well prepared' or 'well equipped'. The draft's 'well provided for' takes it as being comfortably supplied, while Sujato has 'in a happy state'. A Pāli reader may want to confirm the sense.",
+      "1.7–1.8: the Pāli abbreviates with …pe…. The draft fills the gap from the full formula earlier in this collection (dukkhaṁ, tibbaṁ, byasanaṁ paccanubhūtaṁ, kaṭasī vaḍḍhitā, then sabbasaṅkhāresu nibbindituṁ, virajjituṁ, vimuccituṁ). This looks right, but those words are not in the segments supplied here."
+    ]
+  }
+}

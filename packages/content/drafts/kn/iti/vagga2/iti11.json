@@ -1,0 +1,97 @@
+{
+  "uid": "iti11",
+  "status": "AI draft, not reviewed",
+  "title": "Understanding Confusion",
+  "subtitle": "A very short talk on why you have to know confusion fully, and let it go, to end suffering. Told in plain modern English.",
+  "pali_name": "Mohapariññāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "suffering",
+    "freedom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:21:49.868Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0901,
+    "output_tokens": 2305
+  },
+  "passages": [
+    {
+      "from": "iti11:1.1",
+      "to": "iti11:1.1",
+      "en": "The Buddha, the perfected one, said this. This is what I heard:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti11:2.1",
+      "to": "iti11:2.1",
+      "en": "\"Monks, if you don't know confusion directly and understand it completely, and if your mind doesn't lose its desire for it and give it up, you can't end suffering.\n\n*(This is often called delusion: not seeing things as they really are.)*",
+      "pali": "“Mohaṁ, bhikkhave, anabhijānaṁ aparijānaṁ tattha cittaṁ avirājayaṁ appajahaṁ abhabbo dukkhakkhayāya.",
+      "sujato": "“Mendicants, without directly knowing and completely understanding delusion, without dispassion for it and giving it up, you can’t end suffering."
+    },
+    {
+      "from": "iti11:2.2",
+      "to": "iti11:2.2",
+      "en": "\"But if you do know confusion directly and understand it completely, and if your mind loses its desire for it and gives it up, you can end suffering.\"",
+      "pali": "Mohañca kho, bhikkhave, abhijānaṁ parijānaṁ tattha cittaṁ virājayaṁ pajahaṁ bhabbo dukkhakkhayāyā”ti.",
+      "sujato": "By directly knowing and completely understanding delusion, having dispassion for it and giving it up, you can end suffering.”"
+    },
+    {
+      "from": "iti11:2.3",
+      "to": "iti11:2.4",
+      "en": "That's what the Buddha said. About this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti11:3.1",
+      "to": "iti11:3.6",
+      "en": "> \"Lost in confusion,  \n> beings are reborn in bad places.  \n> Those who see clearly  \n> understand that confusion rightly  \n> and give it up.  \n> After giving it up,  \n> they never come back to this world.\"",
+      "pali": "“Yena mohena mūḷhāse, sattā gacchanti duggatiṁ; Taṁ mohaṁ sammadaññāya, pajahanti vipassino; Pahāya na punāyanti, imaṁ lokaṁ kudācanan”ti.",
+      "sujato": "“When overcome by delusion beings go to a bad place. Having rightly understood that delusion, the discerning give it up. Once they’ve given it up, they never return to this world.”"
+    },
+    {
+      "from": "iti11:4.1",
+      "to": "iti11:4.1",
+      "en": "This too was said by the Buddha. That is what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti11:4.2",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti11:3.1",
+        "problem": "The line \"Once they've given it up\" repeats Sujato's wording exactly.",
+        "pali": "Pahāya na punāyanti, imaṁ lokaṁ kudācanaṁ",
+        "before": "> \"Lost in confusion,  \n> beings are reborn in bad places.  \n> Those who see clearly  \n> understand that confusion rightly  \n> and give it up.  \n> Once they've given it up,  \n> they never come back to this world.\""
+      }
+    ],
+    "open_questions": [
+      "2.1-2.2: \"tattha cittaṁ avirājayaṁ\" literally means not making the mind dispassionate toward it (toward delusion). I kept \"mind\" and used \"lose its desire for it\". Being drawn to confusion may sound odd to a new reader, but that is what the Pāli says.",
+      "3.2: \"duggatiṁ\" is literally \"a bad destination\". I made the rebirth explicit with \"are reborn in bad places\", since that is the standard meaning of the term.",
+      "3.4: \"vipassino\" (those with clear insight) is given as \"those who see clearly\". This is close to the house wording for right view, \"seeing clearly\", though the Pāli term is different.",
+      "3.5-3.6: \"never come back to this world\" could describe the non-returner, who is not reborn in this world, or the fully awakened person, who is not reborn at all. I kept the literal wording and did not decide between them.",
+      "In 2.1 and 2.2, \"tattha cittaṁ virājayaṁ\" is translated as the mind losing its desire for confusion. Is that the best plain wording, or would \"turning away from it\" or \"letting its hold fade\" suit confusion (moha) better, since people don't obviously desire it?",
+      "In 3.5–3.6, \"na punāyanti imaṁ lokaṁ\" could mean the non-returner, who is not reborn in this world, or full awakening with no rebirth at all. The draft keeps the literal wording; should a note say anything about this?"
+    ]
+  }
+}

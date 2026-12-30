@@ -1,0 +1,71 @@
+{
+  "uid": "sn20.2",
+  "status": "AI draft, not reviewed",
+  "title": "Dirt on a Fingernail",
+  "subtitle": "The Buddha uses a speck of dirt to show how rare it is to be reborn as a human. Told in plain modern English.",
+  "pali_name": "Nakhasikhasutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:51:44.263Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0684,
+    "output_tokens": 1140
+  },
+  "passages": [
+    {
+      "from": "sn20.2:1.1",
+      "to": "sn20.2:1.4",
+      "en": "The Buddha was staying at Sāvatthī. He put a little dirt on the tip of his fingernail and said to the monks:\n\n\"What do you think, monks? Which is more: this little bit of dirt I've put on my fingernail, or this great earth?\"",
+      "pali": "Sāvatthiyaṁ viharati. Atha kho bhagavā parittaṁ nakhasikhāyaṁ paṁsuṁ āropetvā bhikkhū āmantesi: “Taṁ kiṁ maññatha, bhikkhave, katamaṁ nu kho bahutaraṁ, yo cāyaṁ mayā paritto nakhasikhāyaṁ paṁsu āropito yā cāyaṁ mahāpathavī”ti?",
+      "sujato": "At Sāvatthī. Then the Buddha, picking up a little bit of dirt on his fingernail, addressed the mendicants: “What do you think, mendicants? Which is more: the little bit of dirt on my fingernail, or this great earth?”"
+    },
+    {
+      "from": "sn20.2:1.5",
+      "to": "sn20.2:1.7",
+      "en": "\"The great earth is much more, sir. The bit of dirt you've put on your fingernail is tiny. Next to the great earth, it doesn't count. It can't be compared. It isn't even a fraction.\"",
+      "pali": "“Etadeva, bhante, bahutaraṁ yadidaṁ mahāpathavī. Appamattakoyaṁ bhagavatā paritto nakhasikhāyaṁ paṁsu āropito. Saṅkhampi na upeti upanidhimpi na upeti kalabhāgampi na upeti mahāpathaviṁ upanidhāya bhagavatā paritto nakhasikhāyaṁ paṁsu āropito”ti.",
+      "sujato": "“Sir, the great earth is far more. The little bit of dirt on your fingernail is tiny. Compared to the great earth, it doesn’t count, there’s no comparison, it’s not worth a fraction.”"
+    },
+    {
+      "from": "sn20.2:1.8",
+      "to": "sn20.2:1.9",
+      "en": "\"In the same way, monks, few beings are reborn as humans. Many more are reborn as something other than human.",
+      "pali": "“Evameva kho, bhikkhave, appakā te sattā ye manussesu paccājāyanti; atha kho eteyeva bahutarā sattā ye aññatra manussehi paccājāyanti.",
+      "sujato": "“In the same way the sentient beings reborn as humans are few, while those not reborn as humans are many."
+    },
+    {
+      "from": "sn20.2:1.10",
+      "to": "sn20.2:1.12",
+      "en": "\"So train yourselves like this: 'We'll live with care.' That's how you should train, monks.\"",
+      "pali": "Tasmātiha, bhikkhave, evaṁ sikkhitabbaṁ: ‘appamattā viharissāmā’ti. Evañhi vo, bhikkhave, sikkhitabban”ti.",
+      "sujato": "So you should train like this: ‘We will stay diligent.’ That’s how you should train.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn20.2:1.13",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.11 appamattā: translated 'with care', matching the house use of 'care' in the published talks. Sujato has 'diligent'. The word covers both being careful and not being negligent, so 'We won't be careless' is another option.",
+      "1.8 paccājāyanti: taken as 'are reborn'. The Pāli doesn't say here where these beings were before, so the translation leaves that open.",
+      "1.11 appamattā viharissāma: the draft has 'We'll live with care', which matches 'practiced with care' in the published talks. Appamāda also carries the sense of not being careless or wasting the chance. Should the house wording for this term stay 'with care' across all the talks?"
+    ]
+  }
+}

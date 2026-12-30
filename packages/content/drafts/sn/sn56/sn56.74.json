@@ -1,0 +1,51 @@
+{
+  "uid": "sn56.74",
+  "status": "AI draft, not reviewed",
+  "title": "Few People Give Up Lying",
+  "subtitle": "The Buddha compares those who give up lying to a bit of dust on his fingernail. Told in plain modern English.",
+  "pali_name": "Musāvādasutta",
+  "category": "Everyday life",
+  "tags": [
+    "honesty",
+    "speech"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:45:02.174Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0789,
+    "output_tokens": 2365
+  },
+  "passages": [
+    {
+      "from": "sn56.74:1.1",
+      "to": "sn56.74:1.1",
+      "en": "The Buddha picked up a little dust on the tip of his fingernail and said to the monks:\n\n\"What do you think, monks? Which is more: this little bit of dust on my fingernail, or the whole earth?\"\n\n\"The earth is far more, sir. The dust on your fingernail is tiny. Next to the whole earth, it doesn't count. There's no comparison. It's not even a fraction.\"\n\n\"In the same way, monks, the living beings who give up lying are few. Those who don't give it up are far more.\n\n\"Why is that? Because they haven't seen the four noble truths: suffering, where it comes from, how it ends, and the way there.\n\n\"So, monks, work to understand: 'This is suffering. This is where it comes from. This is how it ends. This is the way there.'\"",
+      "pali": "… “Evameva kho, bhikkhave, appakā te sattā ye musāvādā paṭiviratā; atha kho eteva bahutarā sattā ye musāvādā appaṭiviratā …pe….",
+      "sujato": "“… the sentient beings who refrain from lying are few, while those who don’t refrain are many. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.74:1.2",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli given here is only one abbreviated sentence, with an ellipsis at each end. The opening (dust on the fingernail and the whole earth) and the ending (not having seen the four noble truths, and the call to work at understanding them) are filled in from memory of the pattern in this run of suttas, given in full at SN 56.61. Please check them against that text. If you want only what this segment says, keep just the paragraph that begins \"In the same way, monks\" and change the subtitle, which mentions the dust.",
+      "\"Paṭiviratā\" can mean those who refrain from lying or those who have given it up. \"Give up\" was chosen as the plainer wording.",
+      "The Pāli given for this sutta is only the one sentence about lying, with an ellipsis before it and …pe… after it. The dust and fingernail opening, the reason (not seeing the four noble truths) and the closing instruction are filled in from the pattern of the series, which I checked from memory of SN 56.61 and not against a supplied text. Please confirm the wording against that sutta.",
+      "The title says 'Few People', but the Pāli has sattā, 'living beings', which the passage itself translates correctly. Is 'People' acceptable in the title, or should it be something like 'Few Give Up Lying'?"
+    ]
+  }
+}

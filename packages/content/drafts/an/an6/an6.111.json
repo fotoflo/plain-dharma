@@ -1,0 +1,62 @@
+{
+  "uid": "an6.111",
+  "status": "AI draft, not reviewed",
+  "title": "Three Things to Give Up, Three to Grow",
+  "subtitle": "The Buddha names three harmful things and what to develop to give up each one. Told in plain modern English.",
+  "pali_name": "Dhātusutta",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "anger",
+    "kindness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:50:11.666Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0656,
+    "output_tokens": 1348
+  },
+  "passages": [
+    {
+      "from": "an6.111:1.1",
+      "to": "an6.111:1.4",
+      "en": "\"Monks, there are these three things. Which three?\n\n1. Wanting pleasure\n2. Ill will\n3. Cruelty\n\n\"Those are the three things.",
+      "pali": "“Tayome, bhikkhave, dhammā. Katame tayo? Kāmadhātu, byāpādadhātu, vihiṁsādhātu. Ime kho, bhikkhave, tayo dhammā.",
+      "sujato": "“Mendicants, there are these three things. What three? The elements of sensuality, malice, and cruelty. These are the three things."
+    },
+    {
+      "from": "an6.111:1.5",
+      "to": "an6.111:1.8",
+      "en": "\"To give up these three things, there are three things to develop. Which three?\n\n1. To give up wanting pleasure, develop letting go.\n2. To give up ill will, develop goodwill.\n3. To give up cruelty, develop doing no harm.\n\n\"Those are the three things to develop, to give up the other three.\"",
+      "pali": "Imesaṁ kho, bhikkhave, tiṇṇaṁ dhammānaṁ pahānāya tayo dhammā bhāvetabbā. Katame tayo? Kāmadhātuyā pahānāya nekkhammadhātu bhāvetabbā, byāpādadhātuyā pahānāya abyāpādadhātu bhāvetabbā, vihiṁsādhātuyā pahānāya avihiṁsādhātu bhāvetabbā. Imesaṁ kho, bhikkhave, tiṇṇaṁ dhammānaṁ pahānāya ime tayo dhammā bhāvetabbā”ti.",
+      "sujato": "To give up these three things you should develop three things. What three? You should develop the element of renunciation to give up the element of sensuality, the element of good will to give up the element of malice, and the element of harmlessness to give up the element of cruelty. These are the three things you should develop to give up those three things.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.111:1.9",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Each item in the Pāli is called a dhātu ('element'): kāmadhātu, byāpādadhātu, and so on. The draft leaves the word out because 'the element of ill will' is not plain English. Should an italic note mention it?",
+      "Kāmadhātu can also mean the realm of sense pleasure, a level of existence. Here it is paired with ill will and cruelty and opposed to nekkhamma, so it is read as the desire for sense pleasure.",
+      "Nekkhamma ('renunciation') is given as 'letting go', matching the published 'Two Kinds of Thought'. It can also mean leaving home life to become a monk, which this wording does not show.",
+      "Abyāpāda is literally 'non-ill-will'. 'Goodwill' follows the published 'Two Kinds of Thought', but it is a little more positive than the Pāli.",
+      "The Pāli of this short text does not name the speaker or give a setting, so no 'The Buddha said to the monks' line was added. The published talks on AN 5.177 and AN 8.80 do open with one. Should this one match?",
+      "The draft leaves \"dhātu\" (element, property) untranslated in all six terms (kāmadhātu, byāpādadhātu, vihiṁsādhātu, nekkhammadhātu, abyāpādadhātu, avihiṁsādhātu). Plain English loses little, but should the text or a short note show that the Pāli calls these \"elements\"?",
+      "\"Kāma\" in kāmadhātu is rendered \"wanting pleasure\". It can mean desire for sense pleasures or the pleasures themselves, and in other contexts kāmadhātu names the sense realm. The pairing with byāpāda and vihiṁsā supports the desire reading here. Is that the right choice?"
+    ]
+  }
+}

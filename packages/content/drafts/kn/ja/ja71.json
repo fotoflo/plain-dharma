@@ -1,0 +1,60 @@
+{
+  "uid": "ja71",
+  "status": "AI draft, not reviewed",
+  "title": "Putting Things Off",
+  "subtitle": "A four-line verse, from the stories of the Buddha's past lives, about leaving things until too late. Told in plain modern English.",
+  "pali_name": "1. Varuṇajātaka",
+  "category": "Working with your mind",
+  "tags": [
+    "laziness",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:31:42.840Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0653,
+    "output_tokens": 1708
+  },
+  "passages": [
+    {
+      "from": "ja71:1.1",
+      "to": "ja71:1.4",
+      "en": "> \"If there are things you should have done first,  \n> and you only want to do them later,  \n> you'll be sorry afterward,  \n> like the one who broke wood off a varuṇa tree.\"",
+      "pali": "“Yo pubbe karaṇīyāni, pacchā so kātumicchati; Varuṇakaṭṭhabhañjova, sa pacchā manutappatī”ti.",
+      "sujato": "Whoever wishes to do afterwards tasks they should have done before, like the one who broke a branch off the Warding Tree, afterwards is tormented by regrets."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja71:2.1",
+      "pali": "Varuṇajātakaṁ paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja71:1.1",
+        "problem": "\"Broke the varuṇa wood\" doesn't tell a reader that varuṇa is a tree, and the plural \"things to be done\" was made a single thing in an awkward opening line.",
+        "pali": "Yo pubbe karaṇīyāni … Varuṇakaṭṭhabhañjova",
+        "before": "> \"If you should have done a thing before,  \n> and only want to do it later,  \n> you'll be sorry later,  \n> like the one who broke the varuṇa wood.\""
+      }
+    ],
+    "open_questions": [
+      "The source given is only the verse. The story that explains it is in the later commentary: a lazy student naps when he should be gathering firewood, then hurriedly breaks a branch from a varuṇa tree, hurts his eye, and brings back green wood that won't burn. This is from memory and was not checked against the text. The translation leaves it out; should the page carry a short note so readers can follow the comparison?",
+      "Varuṇakaṭṭhabhañjo: read as 'one who broke varuṇa wood'. Kaṭṭha is wood or a stick, often firewood. Sujato has 'broke a branch off the Warding Tree', translating the tree's name. I kept the Pāli name varuṇa, a kind of tree (usually identified as Crateva). Would 'varuṇa tree' be clearer for readers?",
+      "The verse doesn't name its speaker. The closing 'ti' marks it as a quotation, so it is in quote marks with no speaker given. The subtitle's 'stories of the Buddha's past lives' comes from the collection title, Jātaka.",
+      "The comparison is in the third line of the Pāli and the regret in the fourth. They are swapped here so the English reads easily; all four lines are in one passage.",
+      "The verse depends on the Jātaka commentary's story of a student who dozed instead of gathering firewood, then hurriedly broke green wood from a varuṇa tree and hurt his eye. The segments given don't include that story. Should a short italic note tell it, marked as coming from the commentary?",
+      "Should varuṇa stay as the Pāli tree name, or be given an English equivalent? Sujato has \"Warding Tree\"; it is usually identified as Crataeva."
+    ]
+  }
+}

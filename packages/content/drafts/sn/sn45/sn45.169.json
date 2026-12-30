@@ -1,0 +1,65 @@
+{
+  "uid": "sn45.169",
+  "status": "AI draft, not reviewed",
+  "title": "Three Kinds of Feeling",
+  "subtitle": "The Buddha names three kinds of feeling, and the path to practice so you can understand them and let them go. Told in plain modern English.",
+  "pali_name": "Vedanāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:29:02.292Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0736,
+    "output_tokens": 1899
+  },
+  "passages": [
+    {
+      "from": "sn45.169:1.1",
+      "to": "sn45.169:1.4",
+      "en": "The Buddha said to the monks:\n\n\"There are three kinds of feeling. Which three?\n\n1. Pleasant feeling\n2. Painful feeling\n3. Feeling that's neither painful nor pleasant\n\n\"Those are the three kinds of feeling.",
+      "pali": "“Tisso imā, bhikkhave, vedanā. Katamā tisso? Sukhā vedanā, dukkhā vedanā, adukkhamasukhā vedanā— imā kho, bhikkhave, tisso vedanā.",
+      "sujato": "“Mendicants, there are these three feelings: What three? Pleasant, painful, and neutral feeling. These are the three feelings."
+    },
+    {
+      "from": "sn45.169:1.5",
+      "to": "sn45.169:1.5",
+      "en": "\"To know these three kinds of feeling directly, to understand them completely, to bring them to an end, and to give them up, you should develop this noble path with eight parts: seeing clearly, living with intention, speaking honestly, acting decently, earning a living that does no harm, making steady effort, staying mindful, and focusing deeply.\"\n\n*(This is often called the Noble Eightfold Path.)*",
+      "pali": "Imāsaṁ kho, bhikkhave, tissannaṁ vedanānaṁ abhiññāya pariññāya parikkhayāya pahānāya …pe… ayaṁ ariyo aṭṭhaṅgiko maggo bhāvetabbo”ti.",
+      "sujato": "The noble eightfold path should be developed for the direct knowledge, complete understanding, finishing, and giving up of these three feelings.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn45.169:1.6",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn45.169:1.5",
+        "problem": "\"There's a path to develop\" only says a path is available, but the Pāli says this path should be developed.",
+        "pali": "ayaṁ ariyo aṭṭhaṅgiko maggo bhāvetabbo",
+        "before": "\"To know these three kinds of feeling directly, to understand them completely, to bring them to an end, and to give them up, there's a path to develop. It's the noble path with eight parts: seeing clearly, living with intention, speaking honestly, acting decently, earning a living that does no harm, making steady effort, staying mindful, and focusing deeply.\"\n\n*(This is often called the Noble Eightfold Path.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli abbreviates with …pe… in 1.5. Following the pattern of this chapter, the full text would ask which eightfold path is meant and spell out its eight factors. I filled the gap by naming the eight. The full pattern also describes how each factor is developed (for example, relying on seclusion, fading away, and cessation, and ripening in letting go). I left that out because it isn't in the segments given and the wording varies between versions.",
+      "The opening line 'The Buddha said to the monks' is not in the segments. It is supplied from the address 'bhikkhave' and the usual setting, as in the published talks.",
+      "'Parikkhayāya' (finishing, using up) is translated 'to bring them to an end'. Applied to feelings, it could be read as the ending of feelings themselves or of attachment to them. The translation keeps to the literal object, the feelings.",
+      "The Pāli abbreviates with …pe… before 'ayaṁ ariyo aṭṭhaṅgiko maggo bhāvetabbo'. The draft fills this with the names of the eight parts. The fuller pattern earlier in this chapter (SN 45.161) also describes how each part is developed, such as relying on seclusion, fading away and cessation, and ripening in letting go. Should any of that be spelled out here, or is the list of eight enough?"
+    ]
+  }
+}

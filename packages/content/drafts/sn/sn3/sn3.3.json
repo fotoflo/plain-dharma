@@ -1,0 +1,78 @@
+{
+  "uid": "sn3.3",
+  "status": "AI draft, not reviewed",
+  "title": "Does Anyone Escape Old Age and Death?",
+  "subtitle": "King Pasenadi asks the Buddha if anyone who is born can avoid growing old and dying. Told in plain modern English.",
+  "pali_name": "Jarāmaraṇasutta",
+  "category": "Life and death",
+  "tags": [
+    "aging",
+    "death",
+    "impermanence",
+    "kings"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:57:26.529Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0981,
+    "output_tokens": 2353
+  },
+  "passages": [
+    {
+      "from": "sn3.3:1.1",
+      "to": "sn3.3:1.3",
+      "en": "The Buddha was at Sāvatthī. King Pasenadi of Kosala sat down to one side and asked him:\n\n\"Sir, once someone is born, is there any way around old age and death?\"",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho rājā pasenadi kosalo bhagavantaṁ etadavoca: “atthi nu kho, bhante, jātassa aññatra jarāmaraṇā”ti?",
+      "sujato": "At Sāvatthī. Seated to one side, King Pasenadi said to the Buddha, “Sir, for someone who has been reborn, is there any exemption from old age and death?”"
+    },
+    {
+      "from": "sn3.3:1.4",
+      "to": "sn3.3:1.7",
+      "en": "\"No, great king. Once someone is born, there's no way around old age and death.\n\n\"Take the leading nobles, who are rich, with great wealth and property, plenty of gold and silver, plenty of belongings, and plenty of money and grain. They were born, so for them too there's no way around old age and death.\n\n\"It's the same for the leading brahmins and the leading householders, with all their riches. They were born, so for them too there's no way around old age and death.",
+      "pali": "“Natthi kho, mahārāja, jātassa aññatra jarāmaraṇā. Yepi te, mahārāja, khattiyamahāsālā aḍḍhā mahaddhanā mahābhogā pahūtajātarūparajatā pahūtavittūpakaraṇā pahūtadhanadhaññā, tesampi jātānaṁ natthi aññatra jarāmaraṇā. Yepi te, mahārāja, brāhmaṇamahāsālā …pe… gahapatimahāsālā aḍḍhā mahaddhanā mahābhogā pahūtajātarūparajatā pahūtavittūpakaraṇā pahūtadhanadhaññā, tesampi jātānaṁ natthi aññatra jarāmaraṇā.",
+      "sujato": "“Great king, for someone who has been reborn, there’s no exemption from old age and death. Even for well-to-do aristocrats, brahmins, or householders—rich, affluent, and wealthy, with lots of gold and silver, lots of property and assets, and lots of money and grain—when they’re born, there’s no exemption from old age and death."
+    },
+    {
+      "from": "sn3.3:1.8",
+      "to": "sn3.3:1.8",
+      "en": "\"Then take the monks who are fully awakened. Everything that clouded their minds has ended. They've lived the holy life, done what had to be done, and put down the burden. They've reached their own true goal, ended what chained them to further existence, and been freed by understanding things rightly. Even their bodies are bound to break up and be laid down.\"",
+      "pali": "Yepi te, mahārāja, bhikkhū arahanto khīṇāsavā vusitavanto katakaraṇīyā ohitabhārā anuppattasadatthā parikkhīṇabhavasaṁyojanā sammadaññāvimuttā, tesampāyaṁ kāyo bhedanadhammo nikkhepanadhammo”ti.",
+      "sujato": "Even for mendicants who are perfected—who have ended the defilements, completed the spiritual journey, done what had to be done, laid down the burden, achieved their heart’s goal, utterly ended the fetter of continued existence, and are rightly freed through enlightenment—their bodies are liable to break up and be laid to rest.”"
+    },
+    {
+      "from": "sn3.3:1.9",
+      "to": "sn3.3:2.4",
+      "en": "That's what the Buddha said. Then he added this verse:\n\n> \"Kings' chariots, beautifully decorated, wear out,  \n> and the body, too, grows old.  \n> But the teaching of the good doesn't grow old.  \n> The good make this known to the good.\"",
+      "pali": "Idamavoca …pe… “Jīranti ve rājarathā sucittā, Atho sarīrampi jaraṁ upeti; Satañca dhammo na jaraṁ upeti, Santo have sabbhi pavedayantī”ti.",
+      "sujato": "That is what the Buddha said. … “Fancy chariots of kings wear out, and even this body gets old. But the truth of the good never gets old— so the good proclaim to the good.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn3.3:1.9",
+        "problem": "\"The king's bright chariots all wear out\" turns a general statement about kings' chariots into one king's, renders \"sucittā\" (beautifully decorated) as \"bright\", and adds \"all\".",
+        "pali": "Jīranti ve rājarathā sucittā",
+        "before": "That's what the Buddha said. Then he added this verse:\n\n> \"The king's bright chariots all wear out,  \n> and the body, too, grows old.  \n> But the teaching of the good does not grow old.  \n> The good make this known to the good.\""
+      }
+    ],
+    "open_questions": [
+      "2.3: 'satañca dhammo' can mean the teaching of the good, their truth, or their good quality. I chose 'the teaching of the good'. Sujato has 'the truth of the good'.",
+      "2.4: 'santo have sabbhi pavedayanti' is read here as the good making this known to the good, with 'sabbhi' as the people they speak to. It could also mean that the good teach it together with the good.",
+      "1.3: 'jātassa' is literally 'for one who is born'. Sujato has 'reborn'. I kept 'born', which is the plain sense of the word and does not rule out rebirth.",
+      "1.9: The Pāli abbreviates here (…pe…). I filled it in with the usual formula, in which the Buddha goes on to speak a verse.",
+      "In 2.3, \"satañca dhammo\" is rendered \"the teaching of the good\". Dhamma here could also mean the truth or the quality of good people, or point to nirvana, which does not age. Is \"teaching\" the best choice?",
+      "In 2.4, \"santo have sabbhi pavedayanti\" is read as the good making this known to the good. The form \"sabbhi\" could also be taken as \"together with the good\", that is, the good declaring it among themselves. Which reading should stand?"
+    ]
+  }
+}

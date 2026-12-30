@@ -1,0 +1,73 @@
+{
+  "uid": "sn35.19",
+  "status": "AI draft, not reviewed",
+  "title": "Delighting in the Senses",
+  "subtitle": "The Buddha says that delighting in the eye, the ear, or any of the six senses is delighting in suffering. Told in plain modern English.",
+  "pali_name": "Paṭhamābhinandasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "freedom",
+    "craving",
+    "body"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:49:05.136Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0733,
+    "output_tokens": 1167
+  },
+  "passages": [
+    {
+      "from": "sn35.19:1.1",
+      "to": "sn35.19:1.2",
+      "en": "\"Monks, whoever delights in the eye delights in suffering. And whoever delights in suffering isn't free from suffering, I say.",
+      "pali": "“Yo, bhikkhave, cakkhuṁ abhinandati, dukkhaṁ so abhinandati. Yo dukkhaṁ abhinandati, ‘aparimutto so dukkhasmā’ti vadāmi.",
+      "sujato": "“Mendicants, if you take pleasure in the eye, you take pleasure in suffering. If you take pleasure in suffering, you’re not free from suffering, I say."
+    },
+    {
+      "from": "sn35.19:1.3",
+      "to": "sn35.19:1.9",
+      "en": "\"It's the same with the ear, the nose, the tongue, the body, and the mind. Whoever delights in any of them delights in suffering. And whoever delights in suffering isn't free from suffering, I say.",
+      "pali": "Yo sotaṁ …pe… yo ghānaṁ …pe… yo jivhaṁ abhinandati, dukkhaṁ so abhinandati. Yo dukkhaṁ abhinandati, ‘aparimutto so dukkhasmā’ti vadāmi. Yo kāyaṁ …pe… yo manaṁ abhinandati, dukkhaṁ so abhinandati. Yo dukkhaṁ abhinandati, ‘aparimutto so dukkhasmā’ti vadāmi.",
+      "sujato": "If you take pleasure in the ear … nose … tongue … body … mind, you take pleasure in suffering. If you take pleasure in suffering, you’re not free from suffering, I say."
+    },
+    {
+      "from": "sn35.19:2.1",
+      "to": "sn35.19:2.2",
+      "en": "\"But whoever doesn't delight in the eye doesn't delight in suffering. And whoever doesn't delight in suffering is free from suffering, I say.",
+      "pali": "Yo ca kho, bhikkhave, cakkhuṁ nābhinandati, dukkhaṁ so nābhinandati. Yo dukkhaṁ nābhinandati, ‘parimutto so dukkhasmā’ti vadāmi.",
+      "sujato": "If you don’t take pleasure in the eye, you don’t take pleasure in suffering. If you don’t take pleasure in suffering, you’re free from suffering, I say."
+    },
+    {
+      "from": "sn35.19:2.3",
+      "to": "sn35.19:2.9",
+      "en": "\"It's the same with the ear, the nose, the tongue, the body, and the mind. Whoever doesn't delight in any of them doesn't delight in suffering. And whoever doesn't delight in suffering is free from suffering, I say.\"",
+      "pali": "Yo sotaṁ …pe… yo ghānaṁ …pe… yo jivhaṁ nābhinandati, dukkhaṁ so nābhinandati. Yo dukkhaṁ nābhinandati, ‘parimutto so dukkhasmā’ti vadāmi. Yo kāyaṁ …pe… yo manaṁ nābhinandati, dukkhaṁ so nābhinandati. Yo dukkhaṁ nābhinandati, ‘aparimutto so dukkhasmā’ti vadāmi.”",
+      "sujato": "If you don’t take pleasure in the ear … nose … tongue … body … mind, you don’t take pleasure in suffering. If you don’t take pleasure in suffering, you’re free from suffering, I say.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn35.19:2.10",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Segment 2.9: the Pāli given here reads 'aparimutto' (not free), which contradicts the parallel lines 2.2 and 2.6 ('parimutto', free) and the sense of the passage. I treated it as a textual slip and translated 'free', as Sujato does. Worth checking against another edition.",
+      "'Abhinandati' is translated 'delights in'. Sujato has 'take pleasure in'. The verb can also suggest welcoming or relishing something.",
+      "At 2.9 the Pāli given here reads 'aparimutto so dukkhasmā' (\"not free from suffering\"), but the parallel lines at 2.2 and 2.6 read 'parimutto' (\"free\"), and the sense of the passage requires \"free\". The draft and Sujato both follow 'parimutto'. This looks like a misprint in the source text; please confirm against another edition."
+    ]
+  }
+}

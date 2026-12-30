@@ -1,0 +1,71 @@
+{
+  "uid": "thag2.24",
+  "status": "AI draft, not reviewed",
+  "title": "Show Me the Path",
+  "subtitle": "A short poem by the monk Valliya, who promises to do the work and asks to be shown the way. Told in plain modern English.",
+  "pali_name": "Valliyattheragāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "effort",
+    "wisdom",
+    "freedom",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:14:30.070Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0746,
+    "output_tokens": 1931
+  },
+  "passages": [
+    {
+      "from": "thag2.24:1.1",
+      "to": "thag2.24:1.4",
+      "en": "> \"Whatever must be done with strong effort,  \n> whatever must be done by someone who wants to wake up,  \n> I'll do it. I won't fail.  \n> See my energy, see how hard I try!",
+      "pali": "“Yaṁ kiccaṁ daḷhavīriyena, yaṁ kiccaṁ boddhumicchatā; Karissaṁ nāvarajjhissaṁ, passa vīriyaṁ parakkamaṁ.",
+      "sujato": "The duty of one whose energy is strong; the duty of one who longs to wake up: that I’ll do, I won’t fail— see my energy and vigor!"
+    },
+    {
+      "from": "thag2.24:2.1",
+      "to": "thag2.24:2.4",
+      "en": "> \"And you, tell me the path,  \n> the straight way that leads to where there is no death.  \n> With wisdom I'll come to know it,  \n> as the Ganges comes to the sea.\"",
+      "pali": "Tvañca me maggamakkhāhi, añjasaṁ amatogadhaṁ; Ahaṁ monena monissaṁ, gaṅgāsotova sāgaran”ti.",
+      "sujato": "Teach me the path, the direct route whose objective is freedom from death. I’ll know it with wisdom, as the Ganges knows the ocean."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.24:2.5",
+      "pali": "… Valliyo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.24:2.1",
+        "problem": "\"The deathless\" is translators' jargon that a reader with no background won't follow the first time.",
+        "pali": "añjasaṁ amatogadhaṁ",
+        "before": "> \"And you, tell me the path,  \n> the straight way that leads to the deathless.  \n> With wisdom I'll come to know it,  \n> as the Ganges comes to the sea.\""
+      }
+    ],
+    "open_questions": [
+      "1.1: daḷhavīriyena can mean 'with strong effort' or 'by one whose effort is strong' (Sujato takes the second). I chose 'with strong effort'; the sense of the verse is nearly the same either way.",
+      "2.1: The Pāli doesn't say who 'you' is. It is presumably the Buddha or a teacher, but I left it unnamed.",
+      "2.2: amatogadha can mean 'ending in', 'grounded in' or 'plunging into' the deathless (amata, a name for nirvana). I used 'leads to the deathless'.",
+      "2.3: monena monissaṁ is a play on words related to muni (sage): roughly 'by sagely wisdom (or silence) I will know'. I took mona as wisdom, as Sujato does. The verb has no stated object; I supplied 'it', meaning the path or the deathless.",
+      "2.4: The Pāli only says 'as the Ganges stream, the ocean', with no separate verb for the river. I supplied 'comes to' and echoed it in 'come to know' to keep the comparison clear.",
+      "1.1: daḷhavīriyena can be read as \"with strong effort\" (the draft) or \"by someone whose energy is strong\" (Sujato, and parallel to boddhumicchatā in 1.2). Is the draft's reading acceptable?",
+      "2.3: monena monissaṁ has no stated object, and mona can mean wisdom or a sage's silence. The draft takes it as wisdom and supplies \"it\" (the path or the deathless). Is that the best reading?",
+      "2.4: the simile has no verb in the Pāli. The draft supplies \"comes to\", while Sujato supplies \"knows\". Which is better supported?"
+    ]
+  }
+}

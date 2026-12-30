@@ -1,0 +1,95 @@
+{
+  "uid": "iti34",
+  "status": "AI draft, not reviewed",
+  "title": "Effort and a Healthy Fear of Doing Wrong",
+  "subtitle": "Two things a monk can't wake up without. Told in plain modern English.",
+  "pali_name": "Ātāpīsutta",
+  "category": "Working with your mind",
+  "tags": [
+    "effort",
+    "laziness",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:24:54.207Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0903,
+    "output_tokens": 2052
+  },
+  "passages": [
+    {
+      "from": "iti34:1.1",
+      "to": "iti34:1.1",
+      "en": "This was said by the Buddha, the fully awakened one. This is how I heard it:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti34:2.1",
+      "to": "iti34:2.1",
+      "en": "\"Monks, a monk who makes no effort, and has no fear of doing wrong, can't wake up. He can't reach nirvana. He can't reach the highest safety, free from everything that ties us down.",
+      "pali": "“Anātāpī, bhikkhave, bhikkhu anottāpī abhabbo sambodhāya, abhabbo nibbānāya, abhabbo anuttarassa yogakkhemassa adhigamāya.",
+      "sujato": "“Mendicants, without being keen and prudent a mendicant can’t achieve awakening, extinguishment, and the supreme sanctuary from the yoke."
+    },
+    {
+      "from": "iti34:2.2",
+      "to": "iti34:2.2",
+      "en": "\"But a monk who works hard at the practice, and is afraid of doing wrong, can wake up. He can reach nirvana. He can reach the highest safety, free from everything that ties us down.\"",
+      "pali": "Ātāpī ca kho, bhikkhave, bhikkhu ottāpī bhabbo sambodhāya, bhabbo nibbānāya, bhabbo anuttarassa yogakkhemassa adhigamāyā”ti.",
+      "sujato": "But if a mendicant is keen and prudent they can achieve awakening, extinguishment, and the supreme sanctuary from the yoke.”"
+    },
+    {
+      "from": "iti34:2.3",
+      "to": "iti34:2.4",
+      "en": "That's what the Buddha said. And about this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti34:3.1",
+      "to": "iti34:3.6",
+      "en": "> \"He makes no effort, and has no fear of doing wrong.  \n> He's lazy, with little energy,  \n> full of dullness and drowsiness,  \n> with no shame and no respect.  \n> A monk like that can't reach  \n> the highest awakening.",
+      "pali": "“Anātāpī anottāpī, kusīto hīnavīriyo; Yo thinamiddhabahulo, ahirīko anādaro; Abhabbo tādiso bhikkhu, phuṭṭhuṁ sambodhimuttamaṁ.",
+      "sujato": "“Neither keen nor prudent, lazy, lacking energy, full of dullness and drowsiness, unconscientious, lacking regard for others, such a mendicant is incapable of experiencing the highest awakening."
+    },
+    {
+      "from": "iti34:4.1",
+      "to": "iti34:4.4",
+      "en": "> \"But someone who is mindful and wise, who meditates,  \n> who works hard, fears doing wrong, and takes care,  \n> can cut the chain of birth and old age  \n> and reach the highest awakening right here in this life.\"",
+      "pali": "Yo ca satimā nipako jhāyī, Ātāpī ottāpī ca appamatto; Saṁyojanaṁ jātijarāya chetvā, Idheva sambodhimanuttaraṁ phuse”ti.",
+      "sujato": "One who is mindful, alert, meditative, keen, prudent, and diligent, having cut the fetter of birth and old age, would experience supreme awakening <j>in this very life.”"
+    },
+    {
+      "from": "iti34:5.1",
+      "to": "iti34:5.1",
+      "en": "This too was said by the Buddha. That is how I heard it.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti34:5.2",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "ottāpī / anottāpī (2.1, 2.2, 3.1, 4.2): Sujato has 'prudent'. I took it from ottappa, the fear of doing wrong and of what follows from it, and said 'afraid of doing wrong'. The title adds 'healthy' to keep this from sounding like anxiety; the Pāli has no such word.",
+      "yogakkhema (2.1, 2.2): literally 'safety from the yoke' or 'yokes'. I wrote 'safety, free from everything that ties us down', which drops the yoke image and takes the yokes as whatever binds people to rebirth.",
+      "anādaro (3.4): this can mean lacking respect or lacking care. Sujato has 'lacking regard for others'. I wrote 'no respect' and left the object open, as the Pāli does.",
+      "phuse (4.4): this is an optative, 'would' or 'may' touch. I wrote 'can', to match bhabbo ('able to') in the prose.",
+      "iti34:4.3 \"Saṁyojanaṁ jātijarāya\": the draft reads it as \"the chain of birth and old age\". It could also mean the chain that ties a person to birth and old age. Is the shorter wording clear enough?"
+    ]
+  }
+}

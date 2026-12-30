@@ -1,0 +1,112 @@
+{
+  "uid": "an9.47",
+  "status": "AI draft, not reviewed",
+  "title": "Nirvana in This Very Life",
+  "subtitle": "One monk asks another what the Buddha meant when he said nirvana can be seen here and now. Told in plain modern English.",
+  "pali_name": "Sandiṭṭhikanibbānasutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "freedom",
+    "focus",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:42:22.489Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1489,
+    "output_tokens": 5143
+  },
+  "passages": [
+    {
+      "from": "an9.47:1.1",
+      "to": "an9.47:1.2",
+      "en": "\"Friend, people say, 'Nirvana can be seen in this very life. Nirvana can be seen in this very life.' How far does someone have to go before that's true, according to the Buddha?\"",
+      "pali": "“‘Sandiṭṭhikaṁ nibbānaṁ, sandiṭṭhikaṁ nibbānan’ti, āvuso, vuccati. Kittāvatā nu kho, āvuso, sandiṭṭhikaṁ nibbānaṁ vuttaṁ bhagavatā”ti?",
+      "sujato": "“Reverend, they say that ‘extinguishment is apparent in the present life’. In what way did the Buddha say extinguishment is apparent in the present life?”"
+    },
+    {
+      "from": "an9.47:2.1",
+      "to": "an9.47:2.1",
+      "en": "\"Take a monk who has stepped back from the pleasures of the senses and from everything harmful in the mind. He enters the first stage of deep stillness and stays there. He's still thinking and exploring, and he feels the joy and happiness that come from stepping back.\n\n*(These stages of deep stillness are often called the jhānas.)*",
+      "pali": "“Idhāvuso, bhikkhu vivicceva kāmehi …pe… paṭhamaṁ jhānaṁ upasampajja viharati.",
+      "sujato": "“First, take a mendicant who, quite secluded from sensual pleasures … enters and remains in the first absorption."
+    },
+    {
+      "from": "an9.47:2.2",
+      "to": "an9.47:2.2",
+      "en": "\"Even when a monk has come only this far, nirvana can be seen in this very life. The Buddha said so, but only in a limited sense.\n\n\"Then the monk goes further, one stage at a time.\n\n\"In the second stage, the thinking and exploring go quiet. His mind is confident and gathered into one, with the joy and happiness that come from stillness.\n\n\"In the third stage, the joy fades. He's balanced, mindful, and aware, and he feels happiness in his body.\n\n\"In the fourth stage, pleasure and pain are both gone. What's left is pure balance and mindfulness.\n\n\"Then he goes completely beyond perceiving physical form, and he stays in infinite space.\n\n\"He goes completely beyond that, and he stays in infinite awareness.\n\n\"He goes completely beyond that, and he stays in nothingness.\n\n\"He goes completely beyond that, and he stays where there is neither perception nor non-perception.\n\n\"Each time, when he has come that far, nirvana can be seen in this very life. The Buddha said so, but only in a limited sense.",
+      "pali": "Ettāvatāpi kho, āvuso, sandiṭṭhikaṁ nibbānaṁ vuttaṁ bhagavatā pariyāyena …pe….",
+      "sujato": "To this extent the Buddha said that extinguishment is apparent in the present life in a qualified sense. …"
+    },
+    {
+      "from": "an9.47:3.1",
+      "to": "an9.47:3.1",
+      "en": "\"Then the monk goes completely beyond the state of neither perception nor non-perception. He enters the state where perception and feeling stop, and he stays there. And because he has seen with wisdom, the deep flaws in his mind come to a complete end.",
+      "pali": "Puna caparaṁ, āvuso, bhikkhu sabbaso nevasaññānāsaññāyatanaṁ samatikkamma saññāvedayitanirodhaṁ upasampajja viharati, paññāya cassa disvā āsavā parikkhīṇā honti.",
+      "sujato": "Furthermore, take a mendicant who, going totally beyond the dimension of neither perception nor non-perception, enters and remains in the cessation of perception and feeling. And, having seen with wisdom, their defilements come to an end."
+    },
+    {
+      "from": "an9.47:3.2",
+      "to": "an9.47:3.2",
+      "en": "\"When a monk has come this far, nirvana can be seen in this very life. The Buddha said so, and this time in the full sense.\"",
+      "pali": "Ettāvatāpi kho, āvuso, sandiṭṭhikaṁ nibbānaṁ vuttaṁ bhagavatā nippariyāyenā”ti.",
+      "sujato": "To this extent the Buddha said that extinguishment is apparent in the present life in a definitive sense.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an9.47:3.3",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an9.47:1.1",
+        "problem": "The question asks how far one must go (kittāvatā) for nirvana to be visible in this life, which the answers then take up with ettāvatā (\"to this extent\"), but the draft turned it into a general \"What did the Buddha mean?\"",
+        "pali": "Kittāvatā nu kho, āvuso, sandiṭṭhikaṁ nibbānaṁ vuttaṁ bhagavatā",
+        "before": "\"Friend, people say, 'Nirvana can be seen in this very life.' What did the Buddha mean when he said that?\""
+      },
+      {
+        "from": "an9.47:2.2",
+        "problem": "\"Even at this point, the Buddha said\" sounds like the moment when the Buddha spoke, when ettāvatā marks how far the monk has come, and the numbered list, which the Pāli doesn't have, confusingly labels the second stage as 1.",
+        "pali": "Ettāvatāpi kho, āvuso, sandiṭṭhikaṁ nibbānaṁ vuttaṁ bhagavatā pariyāyena …pe…",
+        "before": "\"Even at this point, the Buddha said that nirvana can be seen in this very life, but only in a limited sense.\n\n\"Then the monk goes further, one stage at a time:\n\n1. \"In the **second stage**, the thinking and exploring go quiet. His mind is confident and gathered into one, with the joy and happiness that come from stillness.\n2. \"In the **third stage**, the joy fades. He's balanced, mindful, and aware, and he feels happiness in his body.\n3. \"In the **fourth stage**, pleasure and pain are both gone. What's left is pure balance and mindfulness.\n4. \"Then he goes completely beyond perceiving physical form, and he stays in **infinite space**.\n5. \"He goes completely beyond that, and he stays in **infinite awareness**.\n6. \"He goes completely beyond that, and he stays in **nothingness**.\n7. \"He goes completely beyond that, and he stays where there is **neither perception nor non-perception**.\n\n\"At each of these points too, the Buddha said that nirvana can be seen in this very life, but only in a limited sense."
+      },
+      {
+        "from": "an9.47:3.1",
+        "problem": "\"That kept his mind from being free\" is an explanation the Pāli doesn't give, and the draft loses the link between seeing with wisdom and the ending of the flaws.",
+        "pali": "paññāya cassa disvā āsavā parikkhīṇā honti",
+        "before": "\"Then the monk goes completely beyond the state of neither perception nor non-perception. He enters the state where perception and feeling stop, and he stays there. He sees with wisdom, and the deep flaws that kept his mind from being free are gone for good."
+      },
+      {
+        "from": "an9.47:3.2",
+        "problem": "\"At this point, the Buddha said\" again sounds like the time of speaking, and \"with no limits on it\" is an extra gloss on the single word nippariyāyena.",
+        "pali": "Ettāvatāpi kho, āvuso, sandiṭṭhikaṁ nibbānaṁ vuttaṁ bhagavatā nippariyāyena",
+        "before": "\"At this point, the Buddha said that nirvana can be seen in this very life, in the full sense, with no limits on it.\""
+      }
+    ],
+    "open_questions": [
+      "The speakers aren't named in this text. 'Āvuso' ('friend') suggests two monks, which is the basis for the subtitle. Earlier in the same chapter (AN 9.42), Udāyī puts questions to Ānanda, and this talk is usually read as continuing that exchange. Should we name them?",
+      "The Pāli abbreviates the first stage and skips from there to the cessation of perception and feeling. I filled in the missing stages in brief from the standard formula, working from memory. The wording should be checked against a full version of the formula.",
+      "'Pariyāyena' and 'nippariyāyena' are translated as 'in a limited sense' and 'in the full sense, with no limits on it'. They could also be read as 'in a manner of speaking' and 'literally'.",
+      "'Āsavā' is translated as 'the deep flaws that kept his mind from being free', which explains the term a little. The word literally suggests something that flows in or out, and it is traditionally listed as sensual desire, desire to exist, and ignorance. A house term would help.",
+      "'Sandiṭṭhika' is translated as 'can be seen in this very life'. It means visible or evident here and now, and the 'this very life' part follows the usual interpretation.",
+      "Pariyāyena / nippariyāyena: is \"in a limited sense\" / \"in the full sense\" the best pair, or would \"in a way\" / \"without qualification\" be closer?",
+      "Sandiṭṭhika can mean \"visible here and now\" or \"visible for oneself\". The draft's \"can be seen in this very life\" favors the first. Is that right here?",
+      "The speakers aren't named in this text. Nearby suttas in the same chapter suggest Udāyī asking Ānanda. Should the page say so, or keep \"one monk asks another\"?",
+      "The stages from the second onward are filled in from the standard formula behind …pe…. The step into infinite space leaves out two parts of that formula: the fading of perceptions of resistance, and not attending to perceptions of variety. Is the short form acceptable?",
+      "Āsavā is given as \"deep flaws in his mind\". Does this match the wording used for āsava in the other talks?"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "uid": "an3.153",
+  "status": "AI draft, not reviewed",
+  "title": "Unclean and Clean Actions",
+  "subtitle": "Three things that leave a person damaged, and three that keep a person whole. Told in plain modern English.",
+  "pali_name": "Catutthakhatasutta",
+  "category": "Everyday life",
+  "tags": [
+    "karma",
+    "speech"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:50:25.545Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0784,
+    "output_tokens": 2031
+  },
+  "passages": [
+    {
+      "from": "an3.153:1.1",
+      "to": "an3.153:1.1",
+      "en": "The Buddha said to the monks:\n\n\"A bad person, foolish and unskilled, has three things that keep him broken and damaged. He's at fault, wise people criticize him, and he makes a lot of bad karma. Which three?",
+      "pali": "“Tīhi, bhikkhave …pe…",
+      "sujato": "“When a foolish, incompetent untrue person has three qualities they keep themselves broken and damaged. …"
+    },
+    {
+      "from": "an3.153:1.2",
+      "to": "an3.153:1.2",
+      "en": "1. Unclean actions\n2. Unclean words\n3. Unclean thoughts\n\n\"With these three things, a bad person, foolish and unskilled, keeps himself broken and damaged. He's at fault, wise people criticize him, and he makes a lot of bad karma.",
+      "pali": "asucinā kāyakammena, asucinā vacīkammena, asucinā manokammena …pe….",
+      "sujato": "Impure deeds by way of body, speech, and mind. …"
+    },
+    {
+      "from": "an3.153:2.1",
+      "to": "an3.153:2.1",
+      "en": "\"A good person, wise and skilled, has three things that keep him whole and unharmed. He's not at fault, wise people don't criticize him, and he makes a lot of good karma. Which three?",
+      "pali": "Tīhi, bhikkhave …pe…",
+      "sujato": "When an astute, competent true person has three qualities they keep themselves intact and unscathed. …"
+    },
+    {
+      "from": "an3.153:2.2",
+      "to": "an3.153:2.3",
+      "en": "1. Clean actions\n2. Clean words\n3. Clean thoughts\n\n\"With these three things, a good person, wise and skilled, keeps himself whole and unharmed. He's not at fault, wise people don't criticize him, and he makes a lot of good karma.\"",
+      "pali": "sucinā kāyakammena, sucinā vacīkammena, sucinā manokammena— Imehi kho, bhikkhave, tīhi dhammehi samannāgato paṇḍito viyatto sappuriso akkhataṁ anupahataṁ attānaṁ pariharati, anavajjo ca hoti ananuvajjo ca viññūnaṁ, bahuñca puññaṁ pasavatī”ti.",
+      "sujato": "Pure deeds by way of body, speech, and mind. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.153:2.4",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli abbreviates the opening of each half and the close of the first half (…pe…). I filled these in from the full closing formula in 2.3 and its standard opposite (bālo abyatto asappuriso khataṁ upahataṁ attānaṁ pariharati, sāvajjo ca hoti sānuvajjo ca viññūnaṁ, bahuñca apuññaṁ pasavati), as found in the parallel suttas.",
+      "The abbreviated Pāli names no speaker. \"The Buddha said to the monks\" is supplied from the address \"bhikkhave\" and the collection's usual setting.",
+      "Puñña and apuñña (often \"merit\" and \"demerit\") are given as \"good karma\" and \"bad karma\". There is no house word for them, so an editor may want to settle on one.",
+      "Suci and asuci are given as \"clean\" and \"unclean\" (Sujato: \"pure\" and \"impure\"). The sense is moral cleanness, not physical or ritual cleanness.",
+      "Khata can mean \"dug up\" or \"injured\". I followed the usual reading, \"broken\", paired with upahata, \"damaged\".",
+      "The draft renders puñña / apuñña (\"bahuñca puññaṁ pasavatī\") as \"good karma\" / \"bad karma\". The Pāli word is puñña (merit), not kamma, which appears in this same talk in kāyakamma, vacīkamma and manokamma. Is \"karma\" the wording the site wants for puñña throughout?",
+      "The opening of each half is abbreviated in the Pāli (\"Tīhi, bhikkhave …pe…\"). The draft fills in the negative half from the parallel suttas in the same chapter (bālo abyatto asappuriso khataṁ upahataṁ attānaṁ pariharati, sāvajjo ca hoti sānuvajjo ca viññūnaṁ, bahuñca apuññaṁ pasavati). This matches the full closing line at 2.3, but a Pāli reader may want to confirm the expansion."
+    ]
+  }
+}

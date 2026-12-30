@@ -1,0 +1,64 @@
+{
+  "uid": "an6.108",
+  "status": "AI draft, not reviewed",
+  "title": "Three Bad Ways to Act, and What to Do Instead",
+  "subtitle": "Three things to give up, and the three things to practice in their place. Told in plain modern English.",
+  "pali_name": "Duccaritasutta",
+  "category": "Everyday life",
+  "tags": [
+    "effort",
+    "speech"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:50:00.884Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.067,
+    "output_tokens": 1394
+  },
+  "passages": [
+    {
+      "from": "an6.108:1.1",
+      "to": "an6.108:1.4",
+      "en": "\"Monks, there are these three things. Which three?\n\n1. Doing bad things with your body\n2. Saying bad things\n3. Thinking bad things\n\n\"Those are the three things.",
+      "pali": "“Tayome, bhikkhave, dhammā. Katame tayo? Kāyaduccaritaṁ, vacīduccaritaṁ, manoduccaritaṁ. Ime kho, bhikkhave, tayo dhammā.",
+      "sujato": "“Mendicants, there are these three things. What three? Bad conduct by way of body, speech, and mind. These are the three things."
+    },
+    {
+      "from": "an6.108:1.5",
+      "to": "an6.108:1.8",
+      "en": "\"To give up these three things, there are three things to practice. Which three?\n\n1. To give up doing bad things with your body, practice doing good things with your body.\n2. To give up saying bad things, practice saying good things.\n3. To give up thinking bad things, practice thinking good things.\n\n\"Those are the three things to practice, to give up those other three.\"",
+      "pali": "Imesaṁ kho, bhikkhave, tiṇṇaṁ dhammānaṁ pahānāya tayo dhammā bhāvetabbā. Katame tayo? Kāyaduccaritassa pahānāya kāyasucaritaṁ bhāvetabbaṁ, vacīduccaritassa pahānāya vacīsucaritaṁ bhāvetabbaṁ, manoduccaritassa pahānāya manosucaritaṁ bhāvetabbaṁ. Imesaṁ kho, bhikkhave, tiṇṇaṁ dhammānaṁ pahānāya ime tayo dhammā bhāvetabbā”ti.",
+      "sujato": "To give up these three things you should develop three things. What three? You should develop good bodily conduct to give up bad bodily conduct, good verbal conduct to give up bad verbal conduct, and good mental conduct to give up bad mental conduct. These are the three things you should develop to give up those three things.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.108:1.9",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an6.108:1.5",
+        "problem": "The meaning is right, but \"develop doing good things\" and \"develop saying good things\" are stiff, unnatural English that a reader would stumble over.",
+        "pali": "Kāyaduccaritassa pahānāya kāyasucaritaṁ bhāvetabbaṁ",
+        "before": "\"To give up these three things, there are three things to develop. Which three?\n\n1. To give up doing bad things with your body, develop doing good things with your body.\n2. To give up saying bad things, develop saying good things.\n3. To give up thinking bad things, develop thinking good things.\n\n\"Those are the three things to develop, to give up the other three.\""
+      }
+    ],
+    "open_questions": [
+      "The source gives no opening line naming the speaker, so none was added. The published talks often open with 'The Buddha said to the monks:'; an editor may want to add that for consistency.",
+      "Manoduccarita and manosucarita are bad and good conduct of mind. 'Thinking bad things' and 'thinking good things' is the plainest wording, but elsewhere in the canon mental conduct also covers greed, ill will and wrong view, which is wider than passing thoughts.",
+      "Is \"thinking bad things\" wide enough for manoduccarita? Elsewhere it is explained as covetousness, ill will and wrong view, which covers attitudes and beliefs as well as passing thoughts. This sutta does not define it, so the plain wording has been kept."
+    ]
+  }
+}

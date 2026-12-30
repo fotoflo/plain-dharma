@@ -1,0 +1,77 @@
+{
+  "uid": "sn36.27",
+  "status": "AI draft, not reviewed",
+  "title": "Holy Men Who Understand Feelings",
+  "subtitle": "The Buddha says what a holy man has to understand about feelings to deserve the name. Told in plain modern English.",
+  "pali_name": "Paṭhamasamaṇabrāhmaṇasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:54:23.948Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0965,
+    "output_tokens": 2502
+  },
+  "passages": [
+    {
+      "from": "sn36.27:1.1",
+      "to": "sn36.27:1.3",
+      "en": "\"Monks, there are three kinds of feelings. Which three?\n\n1. Pleasant feelings\n2. Painful feelings\n3. Feelings that are neither painful nor pleasant",
+      "pali": "“Tisso imā, bhikkhave, vedanā. Katamā tisso? Sukhā vedanā, dukkhā vedanā, adukkhamasukhā vedanā.",
+      "sujato": "“Mendicants, there are these three feelings. What three? Pleasant, painful, and neutral feeling."
+    },
+    {
+      "from": "sn36.27:1.4",
+      "to": "sn36.27:1.5",
+      "en": "\"Take any holy men and brahmins who don't understand these three feelings as they really are. They don't understand how feelings arise and how they pass away, what's enjoyable about them, what's wrong with them, and how to be free of them.\n\n*(Brahmins were the priestly class of the time.)*\n\n\"I don't count them as real holy men or real brahmins. They haven't reached the goal of being a holy man or a brahmin. They haven't come to know it and experience it for themselves, and they don't live in it, in this very life.",
+      "pali": "Ye hi keci, bhikkhave, samaṇā vā brāhmaṇā vā imāsaṁ tissannaṁ vedanānaṁ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṁ nappajānanti. Na me te, bhikkhave, samaṇā vā brāhmaṇā vā samaṇesu vā samaṇasammatā brāhmaṇesu vā brāhmaṇasammatā, na ca pana te āyasmanto sāmaññatthaṁ vā brahmaññatthaṁ vā diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharanti.",
+      "sujato": "There are ascetics and brahmins who don’t truly understand these three feelings’ gratification, drawback, and escape. I don’t deem them as true ascetics and brahmins. Those venerables don’t realize the goal of life as an ascetic or brahmin, and don’t live having realized it with their own insight in this very life."
+    },
+    {
+      "from": "sn36.27:1.6",
+      "to": "sn36.27:1.7",
+      "en": "\"But take any holy men and brahmins who do understand these three feelings as they really are. They understand how feelings arise and how they pass away, what's enjoyable about them, what's wrong with them, and how to be free of them.\n\n\"I do count them as real holy men and real brahmins. They have reached the goal of being a holy man and a brahmin. They've come to know it and experience it for themselves, and they live in it, in this very life.\"",
+      "pali": "Ye ca kho keci, bhikkhave, samaṇā vā brāhmaṇā vā imāsaṁ tissannaṁ vedanānaṁ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṁ pajānanti. Te kho me, bhikkhave, samaṇā vā brāhmaṇā vā samaṇesu ceva samaṇasammatā brāhmaṇesu ca brāhmaṇasammatā. Te ca panāyasmanto sāmaññatthañca brahmaññatthañca, diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharantī”ti.",
+      "sujato": "There are ascetics and brahmins who do truly understand these three feelings’ gratification, drawback, and escape. I deem them as true ascetics and brahmins. Those venerables realize the goal of life as an ascetic or brahmin, and live having realized it with their own insight.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn36.27:1.8",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn36.27:1.4",
+        "problem": "\"Some holy men\" loses the general rule in \"ye hi keci\" (any who), and \"They don't live having known it and experienced it\" is stiff English that cuts one Pāli statement into two.",
+        "pali": "Ye hi keci ... nappajānanti; sāmaññatthaṁ vā brahmaññatthaṁ vā diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharanti",
+        "before": "\"Some holy men and brahmins don't understand these three feelings as they really are. They don't understand how feelings arise and how they pass away, what's enjoyable about them, what's wrong with them, and how to be free of them.\n\n*(Brahmins were the priestly class of the time.)*\n\n\"I don't count them as real holy men or real brahmins. They haven't reached the goal of being a holy man or a brahmin. They don't live having known it and experienced it for themselves, in this very life."
+      },
+      {
+        "from": "sn36.27:1.6",
+        "problem": "The same two faults as in the negative half: \"some\" for \"ye keci\" (any who), and the stiff \"They live having known it and experienced it\".",
+        "pali": "Ye ca kho keci ... pajānanti; sāmaññatthañca brahmaññatthañca, diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharanti",
+        "before": "\"But some holy men and brahmins do understand these three feelings as they really are. They understand how feelings arise and how they pass away, what's enjoyable about them, what's wrong with them, and how to be free of them.\n\n\"I do count them as real holy men and real brahmins. They have reached the goal of being a holy man and a brahmin. They live having known it and experienced it for themselves, in this very life.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli lists five things to understand about feelings: how they arise (samudaya), how they pass away (atthaṅgama), their enjoyment (assāda), their drawback (ādīnava), and the escape from them (nissaraṇa). Sujato's English gives only the last three here. This version follows the Pāli and keeps all five.",
+      "\"Samaṇa\" is translated as \"holy man\", as in the published talks. The Pāli word covers anyone who has left home for a religious life, and the masculine is the grammatical default, so \"holy men\" may sound narrower than the original.",
+      "The Pāli names no speaker or place. The text opens directly with the address to the monks, so no opening line was added. Should short talks like this one get a standard line such as \"The Buddha said to the monks:\"?"
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "uid": "sn37.25",
+  "status": "AI draft, not reviewed",
+  "title": "Five Powers of a Woman",
+  "subtitle": "The Buddha lists five powers that let a woman live at home with confidence. Told in plain modern English.",
+  "pali_name": "Visāradasutta",
+  "category": "Everyday life",
+  "tags": [
+    "women",
+    "family"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:57:23.379Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0659,
+    "output_tokens": 1571
+  },
+  "passages": [
+    {
+      "from": "sn37.25:1.1",
+      "to": "sn37.25:1.2",
+      "en": "\"Monks, a woman has five powers. Which five?",
+      "pali": "“Pañcimāni, bhikkhave, mātugāmassa balāni. Katamāni pañca?",
+      "sujato": "“Mendicants, there are these five powers of a lady. What five?"
+    },
+    {
+      "from": "sn37.25:1.3",
+      "to": "sn37.25:1.3",
+      "en": "1. The power of beauty\n2. The power of wealth\n3. The power of relatives\n4. The power of children\n5. The power of good conduct",
+      "pali": "Rūpabalaṁ, bhogabalaṁ, ñātibalaṁ, puttabalaṁ, sīlabalaṁ—",
+      "sujato": "Attractiveness, wealth, relatives, children, and ethical behavior."
+    },
+    {
+      "from": "sn37.25:1.4",
+      "to": "sn37.25:1.5",
+      "en": "\"Those are a woman's five powers. A woman who has these five powers lives at home with confidence.\"",
+      "pali": "imāni kho, bhikkhave, pañca mātugāmassa balāni. Imehi kho, bhikkhave, pañcahi balehi samannāgato mātugāmo visārado agāraṁ ajjhāvasatī”ti.",
+      "sujato": "These are the five powers of a lady. A lady living at home with these five qualities is self-assured.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn37.25:1.6",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn37.25:1.3",
+        "problem": "\"Family\" is too broad for ñāti, which means relatives or kin, and it blurs into the separate fourth item, children.",
+        "pali": "ñātibalaṁ, puttabalaṁ",
+        "before": "1. The power of beauty\n2. The power of wealth\n3. The power of family\n4. The power of children\n5. The power of good conduct"
+      }
+    ],
+    "open_questions": [
+      "puttabala: putta can mean 'sons' in particular or 'children' in general. I chose 'children', as Sujato does, but in its original setting the power may have come mainly from having sons.",
+      "ñātibala: ñāti means relatives, probably her own kin more than her husband's household. 'Family' is plain but could be read as including her children, who are listed separately. 'Relatives' is the alternative.",
+      "agāraṁ ajjhāvasati: literally 'lives in a house', the usual phrase for household life. It can also suggest being in charge of the home. I kept the neutral 'lives at home'.",
+      "The Pāli does not name the speaker or give a setting in these segments, so none was added. The subtitle names the Buddha as the speaker, following the usual understanding of this collection.",
+      "puttabalaṁ (1.3): putta can mean \"sons\" or \"children\" in general. The draft's \"children\" is kept, but in this social setting sons may be what is meant.",
+      "agāraṁ ajjhāvasati (1.5): this is usually \"lives at home\", but the verb can also suggest being in charge of the household. Should the English hint at that?"
+    ]
+  }
+}

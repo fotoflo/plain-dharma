@@ -1,0 +1,60 @@
+{
+  "uid": "sn52.12",
+  "status": "AI draft, not reviewed",
+  "title": "Anuruddha's Psychic Powers",
+  "subtitle": "A monk named Anuruddha says what he can do because he practiced four kinds of mindfulness. Told in plain modern English.",
+  "pali_name": "Iddhividhasutta",
+  "category": "Meditation",
+  "tags": [
+    "mindfulness",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:14:20.849Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.088,
+    "output_tokens": 2735
+  },
+  "passages": [
+    {
+      "from": "sn52.12:1.1",
+      "to": "sn52.12:1.1",
+      "en": "\"And friends, it's because I've developed these four ways of staying mindful, and practiced them again and again, that I have many kinds of psychic power.\n\n*(The speaker is Anuruddha, one of the Buddha's monks. The four are watching the body, feelings, the mind, and the contents of experience. They're often called the Four Foundations of Mindfulness.)*\n\n\"I'm one person, and I become many. I'm many, and I become one again. I appear and disappear. I go straight through house walls, city walls, and mountains as if they were empty space. I dive into the earth and come up again as if it were water. I walk on water as if it were solid ground. I fly through the sky, sitting cross-legged, like a bird. With my hand I touch and stroke the sun and the moon, mighty and powerful though they are. I have power over my body even as far as the world of Brahmā.\"",
+      "pali": "“Imesañca panāhaṁ, āvuso, catunnaṁ satipaṭṭhānānaṁ bhāvitattā bahulīkatattā anekavihitaṁ iddhividhaṁ paccanubhomi—ekopi hutvā bahudhā homi …pe… yāva brahmalokāpi kāyena vasaṁ vattemī”ti.",
+      "sujato": "“… And it’s because of developing and cultivating these four kinds of mindfulness meditation that I wield the many kinds of psychic power: multiplying myself and becoming one again … controlling the body as far as the realm of divinity.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn52.12:1.2",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn52.12:1.1",
+        "problem": "The last two sentences needed fixing: \"as mighty and powerful as they are\" can be read as Anuruddha claiming to match the sun and moon, when the full formula calls the sun and moon mighty, and \"I have mastery with my body even as far as\" is stiff; \"ramparts\" is also not an everyday word.",
+        "pali": "yāva brahmalokāpi kāyena vasaṁ vattemi; and, in the stock passage behind …pe…, imepi candimasūriye evaṁmahiddhike evaṁmahānubhāve pāṇinā parimasāmi parimajjāmi",
+        "before": "\"And friends, it's because I've developed these four ways of staying mindful, and practiced them again and again, that I have many kinds of psychic power.\n\n*(The speaker is Anuruddha, one of the Buddha's monks. The four are watching the body, feelings, the mind, and the contents of experience. They're often called the Four Foundations of Mindfulness.)*\n\n\"I'm one person, and I become many. I'm many, and I become one again. I appear and disappear. I go straight through walls, ramparts, and mountains as if they were empty space. I dive into the earth and come up again as if it were water. I walk on water as if it were solid ground. I fly through the sky, sitting cross-legged, like a bird. I touch and stroke the sun and the moon with my hand, as mighty and powerful as they are. I have mastery with my body even as far as the world of Brahmā.\""
+      }
+    ],
+    "open_questions": [
+      "The segment names no speaker. I identified him as Anuruddha because this is the Anuruddha collection (SN 52) and he is the one who addresses the monks as 'friends' (āvuso) in it. Please confirm that the title, subtitle and note may name him.",
+      "The Pāli abbreviates the list of powers with '…pe…'. I filled it in from the standard formula found elsewhere in the canon (for example DN 2). Should the full list stay, or be shortened as in the source?",
+      "'Kāyena vasaṁ vatteti' can mean having mastery with the body or, as Sujato takes it, controlling the body, as far as the Brahmā world. I kept close to the instrumental 'kāyena': 'mastery with my body'.",
+      "The four kinds of mindfulness are not listed in this segment, only called 'these four'. I named them in an italic note, using the wording of the published mindfulness talk.",
+      "The Pāli here gives only the first and last items of the psychic powers formula, with …pe… between them. The middle items in the English come from the stock passage found in full elsewhere. Should they be spelled out here?",
+      "Does kāyena vasaṁ vattemi mean having power over the body as far as the Brahmā world, or using the body to exercise power as far as that world? The correction follows the first reading."
+    ]
+  }
+}

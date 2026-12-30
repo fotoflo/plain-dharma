@@ -1,0 +1,61 @@
+{
+  "uid": "ja17",
+  "status": "AI draft, not reviewed",
+  "title": "What Makes It Cold",
+  "subtitle": "A short verse about the moon, the wind, and an argument that nobody loses. Told in plain modern English.",
+  "pali_name": "7. Mālutajātaka",
+  "category": "Questions and debates",
+  "tags": [
+    "conflict",
+    "nature",
+    "cause and effect"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:29:14.801Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0695,
+    "output_tokens": 1927
+  },
+  "passages": [
+    {
+      "from": "ja17:1.1",
+      "to": "ja17:1.4",
+      "en": "> \"The moon may be waning, the moon may be growing:  \n> it's cold whenever the wind is blowing.  \n> The wind is what brings the cold,  \n> so on this point, neither of you has lost.\"",
+      "pali": "“Kāḷe vā yadi vā juṇhe, yadā vāyati māluto; Vātajāni hi sītāni, ubhotthamaparājitā”ti.",
+      "sujato": "Whether the moon is waning or waxing, it is cool when the gale blows. Since the wind brings the cool, both are undefeated in this instance."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja17:2.1",
+      "pali": "Mālutajātakaṁ sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja17:1.1",
+        "problem": "\"You see\" is filler that the Pāli doesn't have, and \"ettha\" (\"in this, on this point\") was left out of the last line.",
+        "pali": "Vātajāni hi sītāni, ubhotthamaparājitā (ubho ettha aparājitā)",
+        "before": "> \"The moon may be waning, the moon may be growing:  \n> it's cold whenever the wind is blowing.  \n> The wind is what brings the cold, you see,  \n> so neither of you has lost.\""
+      }
+    ],
+    "open_questions": [
+      "The source gives only the verse. The story that explains it is in the later Jātaka commentary: two friends, a lion and a tiger, argue over whether it gets cold in the dark or the bright half of the month, and the Buddha-to-be, then a hermit, settles it. I left this out of the translation because it isn't in the Pāli supplied. Should the page carry a short note about it, so readers know who 'you' are?",
+      "Kāḷe and juṇhe literally mean 'in the dark' and 'in the bright'. I read them as the two halves of the lunar month, when the moon is waning and when it is growing, as Sujato and the commentary do.",
+      "The Pāli of the second line says only 'whenever the wind blows'. 'It's cold' is supplied from the third line, 'for cold things are born of the wind'.",
+      "The last line literally says 'in this matter both are undefeated'. The Pāli has no word for 'you': ubho could be 'both of you' or 'both of them'. I chose 'neither of you' because the commentary has the verse spoken to the two friends.",
+      "The verse says only \"both are undefeated here\" (ubho ettha aparājitā). \"Neither of you\" assumes the speaker is addressing the two who are arguing, which comes from the commentary's background story, not from the verse. Should it stay, or be the more neutral \"neither side has lost\"?",
+      "The verse alone doesn't say who is arguing or what each side claimed. In the commentary's story, one says it's cold in the dark half of the month and the other says it's cold in the bright half. Should a short note, marked as coming from the commentary, explain this to readers?"
+    ]
+  }
+}

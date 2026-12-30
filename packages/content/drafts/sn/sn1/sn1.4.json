@@ -1,0 +1,80 @@
+{
+  "uid": "sn1.4",
+  "status": "AI draft, not reviewed",
+  "title": "Time Runs Out",
+  "subtitle": "A god and the Buddha give two different answers to the danger of death. Told in plain modern English.",
+  "pali_name": "Accentisutta",
+  "category": "Life and death",
+  "tags": [
+    "death",
+    "impermanence",
+    "peace",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:39:47.078Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0878,
+    "output_tokens": 2432
+  },
+  "passages": [
+    {
+      "from": "sn1.4:1.1",
+      "to": "sn1.4:1.2",
+      "en": "The Buddha was staying at Sāvatthī. A god stood to one side and spoke this verse in front of him:",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ ṭhitā kho sā devatā bhagavato santike imaṁ gāthaṁ abhāsi:",
+      "sujato": "At Sāvatthī. Standing to one side, that deity spoke this verse in the Buddha’s presence:"
+    },
+    {
+      "from": "sn1.4:2.1",
+      "to": "sn1.4:2.4",
+      "en": "> \"Time goes by, the nights hurry past,  \n> and each stage of life leaves us in its turn.  \n> If you see this danger in death,  \n> do good deeds, which bring happiness.\"",
+      "pali": "“Accenti kālā tarayanti rattiyo, Vayoguṇā anupubbaṁ jahanti; Etaṁ bhayaṁ maraṇe pekkhamāno, Puññāni kayirātha sukhāvahānī”ti.",
+      "sujato": "“Time flies, nights pass by, the stages of life leave us one by one. Seeing this peril in death, do good deeds that bring you joy.”"
+    },
+    {
+      "from": "sn1.4:3.1",
+      "to": "sn1.4:3.4",
+      "en": "The Buddha answered:\n\n> \"Time goes by, the nights hurry past,  \n> and each stage of life leaves us in its turn.  \n> If you see this danger in death  \n> and you're looking for peace, let go of the world's bait.\"",
+      "pali": "“Accenti kālā tarayanti rattiyo, Vayoguṇā anupubbaṁ jahanti; Etaṁ bhayaṁ maraṇe pekkhamāno, Lokāmisaṁ pajahe santipekkho”ti.",
+      "sujato": "“Time flies, nights pass by, the stages of life leave us one by one. Seeing this peril in death, a seeker of peace would drop the world’s bait.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.4:2.1",
+        "problem": "The second line, \"the stages of life leave us, one after another\", is almost word for word Sujato's \"the stages of life leave us one by one\".",
+        "pali": "Vayoguṇā anupubbaṁ jahanti",
+        "before": "> \"Time goes by, the nights hurry past,  \n> and the stages of life leave us, one after another.  \n> If you see this danger in death,  \n> do good deeds, which bring happiness.\""
+      },
+      {
+        "from": "sn1.4:3.1",
+        "problem": "The second line nearly copies Sujato, and \"look for peace\" is made a second command, when the Pāli describes the person who lets go as someone already looking for peace.",
+        "pali": "Vayoguṇā anupubbaṁ jahanti; Lokāmisaṁ pajahe santipekkho",
+        "before": "The Buddha answered:\n\n> \"Time goes by, the nights hurry past,  \n> and the stages of life leave us, one after another.  \n> If you see this danger in death,  \n> let go of the world's bait, and look for peace.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli does not name the speaker of the second verse. \"The Buddha answered\" was added so readers can follow the exchange; it rests on the usual pattern of this chapter, where the god speaks first and the Buddha replies.",
+      "Devatā is grammatically feminine but does not settle the speaker's sex. It is translated as \"a god\", with no pronoun.",
+      "The Pāli says \"that god\" (sā devatā), pointing back to the fuller opening of SN 1.1, which is abbreviated here. Since this talk stands alone, it is translated as \"a god\".",
+      "Tarayanti (2.1, 3.1) is literally \"carry across\" or \"hurry on\". It could mean that the nights hurry past or that they carry us along toward death. The first is used here.",
+      "Vayoguṇā (2.2, 3.2) is read as \"stages of life\", following the usual explanation (youth, middle age, old age). Guṇa could also suggest qualities or strands of life.",
+      "Lokāmisa (3.4) is literally \"the world's bait\" or \"the world's meat\", meaning worldly and material rewards. The image of bait is kept without explanation.",
+      "Santi (3.4) is translated as \"peace\". The traditional explanation takes it to mean nirvana, but the verse does not say so.",
+      "tarayanti rattiyo: the draft takes this as the nights themselves hurrying past. It can also be read as causative, with the nights hurrying us on toward death. Which reading should the verse follow?",
+      "lokāmisa: āmisa can mean bait, or flesh and material things more generally. \"The world's bait\" is a natural literal rendering but matches Sujato's words. Should it stay, or become something like \"what the world dangles in front of you\"?"
+    ]
+  }
+}

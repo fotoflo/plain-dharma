@@ -1,0 +1,104 @@
+{
+  "uid": "an5.241",
+  "status": "AI draft, not reviewed",
+  "title": "What Comes of Acting Badly, and of Acting Well",
+  "subtitle": "Five bad things that come from acting badly, and five good things that come from acting well. Told in plain modern English.",
+  "pali_name": "Paṭhamaduccaritasutta",
+  "category": "Life and death",
+  "tags": [
+    "karma",
+    "rebirth",
+    "heaven and hell",
+    "death"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:40:13.050Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0954,
+    "output_tokens": 2436
+  },
+  "passages": [
+    {
+      "from": "an5.241:1.1",
+      "to": "an5.241:1.2",
+      "heading": "Acting Badly",
+      "en": "The Buddha said to the monks:\n\n\"Monks, acting badly has five dangers. Which five?",
+      "pali": "“Pañcime, bhikkhave, ādīnavā duccarite. Katame pañca?",
+      "sujato": "“Mendicants, there are these five drawbacks of bad conduct. What five?"
+    },
+    {
+      "from": "an5.241:1.3",
+      "to": "an5.241:1.7",
+      "en": "1. \"Even you blame yourself.\n2. \"Wise people look into what you've done, and they criticize you.\n3. \"Word gets around that you're bad.\n4. \"You die confused.\n5. \"After you die and your body falls apart, you're reborn in misery, in a bad place, in a lower world, in hell.",
+      "pali": "Attāpi attānaṁ upavadati; anuvicca viññū garahanti; pāpako kittisaddo abbhuggacchati; sammūḷho kālaṁ karoti; kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjati.",
+      "sujato": "You blame yourself. After examination, sensible people criticize you. You get a bad reputation. You feel lost when you die. And when your body breaks up, after death, you’re reborn in a place of loss, a bad place, the underworld, hell."
+    },
+    {
+      "from": "an5.241:1.8",
+      "to": "an5.241:1.8",
+      "en": "\"Those are the five dangers of acting badly.",
+      "pali": "Ime kho, bhikkhave, pañca ādīnavā duccarite.",
+      "sujato": "These are the five drawbacks of bad conduct."
+    },
+    {
+      "from": "an5.241:2.1",
+      "to": "an5.241:2.2",
+      "heading": "Acting Well",
+      "en": "\"And acting well has five benefits. Which five?",
+      "pali": "Pañcime, bhikkhave, ānisaṁsā sucarite. Katame pañca?",
+      "sujato": "There are these five benefits of good conduct. What five?"
+    },
+    {
+      "from": "an5.241:2.3",
+      "to": "an5.241:2.7",
+      "en": "1. \"You don't blame yourself.\n2. \"Wise people look into what you've done, and they praise you.\n3. \"Word gets around that you're good.\n4. \"You die without confusion.\n5. \"After you die and your body falls apart, you're reborn in a good place, in heaven.",
+      "pali": "Attāpi attānaṁ na upavadati; anuvicca viññū pasaṁsanti; kalyāṇo kittisaddo abbhuggacchati; asammūḷho kālaṁ karoti; kāyassa bhedā paraṁ maraṇā sugatiṁ saggaṁ lokaṁ upapajjati.",
+      "sujato": "You don’t blame yourself. After examination, sensible people praise you. You get a good reputation. You don’t feel lost when you die. When your body breaks up, after death, you’re reborn in a good place, a heavenly realm."
+    },
+    {
+      "from": "an5.241:2.8",
+      "to": "an5.241:2.8",
+      "en": "\"Those are the five benefits of acting well.\"",
+      "pali": "Ime kho, bhikkhave, pañca ānisaṁsā sucarite”ti.",
+      "sujato": "These are the five benefits of good conduct.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.241:2.9",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.241:1.3",
+        "problem": "Item 5 repeats Sujato's wording almost word for word (\"when your body breaks up, after death, you're reborn in a place of loss, a bad place\"), and item 1 drops the emphasis of \"attāpi\" (even you yourself).",
+        "pali": "Attāpi attānaṁ upavadati; kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjati",
+        "before": "1. \"You blame yourself.\n2. \"Wise people look into what you've done, and they criticize you.\n3. \"Word gets around that you're bad.\n4. \"You die confused.\n5. \"When your body breaks up, after death, you're reborn in a place of loss, a bad place, a lower world, hell."
+      },
+      {
+        "from": "an5.241:2.3",
+        "problem": "Item 5 repeats Sujato's wording almost word for word (\"When your body breaks up, after death, you're reborn in a good place\"), and it should match the corrected item 5 in the first list.",
+        "pali": "kāyassa bhedā paraṁ maraṇā sugatiṁ saggaṁ lokaṁ upapajjati",
+        "before": "1. \"You don't blame yourself.\n2. \"Wise people look into what you've done, and they praise you.\n3. \"Word gets around that you're good.\n4. \"You die without confusion.\n5. \"When your body breaks up, after death, you're reborn in a good place, in heaven."
+      }
+    ],
+    "open_questions": [
+      "The Pāli here has no opening line naming the speaker. \"The Buddha said to the monks\" was added to match the other published talks (as in \"Trades\" and \"Eight Excuses to Lie Down\"). Keep or cut?",
+      "Duccarita and sucarita cover bad and good conduct in body, speech, and mind. \"Acting badly\" and \"acting well\" could be heard as physical actions only. This sutta doesn't spell out the three kinds, so no note was added.",
+      "Sammūḷho kālaṁ karoti is literally \"dies confused\" or \"dies bewildered\". It is taken here as the state of mind at the moment of death.",
+      "\"Ādīnavā\" is translated as \"dangers\". It can also mean \"drawbacks\" or \"bad results\", which may fit better with self-blame and a bad reputation. Is \"dangers\" the right plain word here?",
+      "The four terms apāya, duggati, vinipāta and niraya are near-synonyms for a bad rebirth. Is \"misery, a bad place, a lower world, hell\" a good enough set, given that vinipāta literally suggests a fall or ruin?"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "uid": "sn6.11",
+  "status": "AI draft, not reviewed",
+  "title": "Who Is the Best of All?",
+  "subtitle": "A god visits the Buddha late at night with a short verse about family and conduct. Told in plain modern English.",
+  "pali_name": "Sanaṅkumārasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "gods",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:12:30.720Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0923,
+    "output_tokens": 2343
+  },
+  "passages": [
+    {
+      "from": "sn6.11:1.1",
+      "to": "sn6.11:1.2",
+      "en": "The Buddha was staying near Rājagaha, on the bank of the Sappinī River.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā rājagahe viharati sappinītīre.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Rājagaha, on the bank of the Serpentine River."
+    },
+    {
+      "from": "sn6.11:1.3",
+      "to": "sn6.11:1.4",
+      "en": "Late one night, the god Brahmā Sanaṅkumāra came to see him. He was dazzlingly beautiful, and his light filled the whole riverbank.\n\n*(Brahmās are gods of a very high heaven. Sanaṅkumāra's name means \"forever young.\")*\n\nHe bowed to the Buddha, stood to one side, and spoke this verse:",
+      "pali": "Atha kho brahmā sanaṅkumāro abhikkantāya rattiyā abhikkantavaṇṇo kevalakappaṁ sappinītīraṁ obhāsetvā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ aṭṭhāsi. Ekamantaṁ ṭhito kho brahmā sanaṅkumāro bhagavato santike imaṁ gāthaṁ abhāsi:",
+      "sujato": "Then, late at night, the glorious divinity Sanaṅkumāra, lighting up the entire Serpentine riverbank, went up to the Buddha, bowed, stood to one side, and spoke this verse in the Buddha’s presence:"
+    },
+    {
+      "from": "sn6.11:2.1",
+      "to": "sn6.11:2.4",
+      "en": "> \"For people who go by family line,  \n> the warrior-noble is best.  \n> But someone complete in knowledge and conduct  \n> is best among gods and humans.\"",
+      "pali": "“Khattiyo seṭṭho janetasmiṁ, ye gottapaṭisārino; Vijjācaraṇasampanno, so seṭṭho devamānuse”ti.",
+      "sujato": "“The aristocrat is best among people who take clan as the standard. But one accomplished in knowledge and conduct is best among gods and humans.”"
+    },
+    {
+      "from": "sn6.11:3.1",
+      "to": "sn6.11:3.3",
+      "en": "That's what Brahmā Sanaṅkumāra said, and the Buddha approved.\n\nSanaṅkumāra thought, \"The Teacher approves of what I said.\" He bowed to the Buddha, walked around him respectfully, keeping him on his right, and vanished on the spot.",
+      "pali": "Idamavoca brahmā sanaṅkumāro. Samanuñño satthā ahosi. Atha kho brahmā sanaṅkumāro “samanuñño me satthā”ti bhagavantaṁ abhivādetvā padakkhiṇaṁ katvā tatthevantaradhāyīti.",
+      "sujato": "That is what the divinity Sanaṅkumāra said, and the Teacher concurred. Then the divinity Sanaṅkumāra, knowing that the Teacher concurred, bowed and respectfully circled the Buddha, keeping him on his right, before vanishing right there."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn6.11:1.3",
+        "problem": "The explanatory note sits between \"spoke this verse:\" and the verse itself, so the colon leads into the note and the reader loses the thread; the note belongs right after the god is introduced.",
+        "pali": "bhagavato santike imaṁ gāthaṁ abhāsi",
+        "before": "Late one night, the god Brahmā Sanaṅkumāra came to see him. He was dazzlingly beautiful, and his light filled the whole riverbank. He bowed to the Buddha, stood to one side, and spoke this verse:\n\n*(Brahmās are gods of a very high heaven. Sanaṅkumāra's name means \"forever young.\")*"
+      }
+    ],
+    "open_questions": [
+      "2.1-2.2: \"ye gottapaṭisārino\" is taken with \"janetasmiṁ\": the noble is best among those people who go by family line. This agrees with Sujato. The plural \"ye\" does not match the singular \"khattiyo\", so it is unlikely to describe the noble himself.",
+      "2.1: \"khattiyo\" is given as \"warrior-noble\" to show it is a class one is born into. The published talks use \"nobles\" for the group, so the editor may prefer plain \"noble\".",
+      "1.3: \"abhikkantāya rattiyā\" is read as \"late at night\", when the night was well along. The commentaries discuss which part of the night is meant.",
+      "1.2: The river name Sappinī is kept in Pāli, where Sujato translates it as \"Serpentine\".",
+      "sn6.11:2.1-2.2: \"janetasmiṁ ye gottapaṭisārino\" can mean that the khattiya is best in the eyes of people who go by clan (the draft's reading), or that he is best among those people. Is the draft's \"For people who go by family line\" the right choice?",
+      "sn6.11:2.1: \"khattiyo\" is given as \"warrior-noble\". Other published talks say \"nobles\". Should the site use one word for this class throughout?"
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "uid": "thag1.69",
+  "status": "AI draft, not reviewed",
+  "title": "Channa Sets Out on the Path",
+  "subtitle": "A short poem by the monk Channa about hearing the Buddha teach. Told in plain modern English.",
+  "pali_name": "Channattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "faith",
+    "teachers",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:11:20.669Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0736,
+    "output_tokens": 2065
+  },
+  "passages": [
+    {
+      "from": "thag1.69:1.1",
+      "to": "thag1.69:1.4",
+      "en": "> \"I heard the great man's teaching, so rich in flavor,  \n> taught by the one whose supreme knowledge takes in everything.  \n> I set out on the path to reach the deathless.  \n> He's a master of the way to safety from all that ties us down.\"",
+      "pali": "“Sutvāna dhammaṁ mahato mahārasaṁ, Sabbaññutaññāṇavarena desitaṁ; Maggaṁ papajjiṁ amatassa pattiyā, So yogakkhemassa pathassa kovido”ti.",
+      "sujato": "Hearing the sweet Dhamma taught by the master, all-knowing, of superb knowledge, I’ve entered the path to realize freedom from death— he is the expert on the road to sanctuary from the yoke."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.69:1.5",
+      "pali": "… Channo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.69:1.1",
+        "problem": "\"Superb knowledge\" repeats Sujato's wording, and \"knows the way\" is too weak for kovido, which means skilled or expert.",
+        "pali": "Sabbaññutaññāṇavarena desitaṁ; So yogakkhemassa pathassa kovido",
+        "before": "> \"I heard the great man's teaching, so rich in flavor,  \n> taught by the one whose superb knowledge takes in everything.  \n> I set out on the path to reach the deathless.  \n> He knows the way to safety from all that ties us down.\""
+      }
+    ],
+    "open_questions": [
+      "Line 1: 'mahato' is read as 'of the great one' (the Buddha), with 'mahārasaṁ' ('of great flavor') describing the teaching. Sujato has 'sweet' and 'the master'.",
+      "Line 4: 'so' ('he') is taken as the Buddha, as Sujato does. Grammatically it could also refer back to the speaker ('I, being such a one, am skilled in the way'), which would make the line about Channa himself.",
+      "Line 4: 'yogakkhema' is literally 'safety from the yoke' (or yokes), a name for nirvana. 'All that ties us down' puts the yoke image in plain words. Should the yoke itself be kept?",
+      "Line 3: 'amata' is kept as 'the deathless', another name for nirvana. An italic note could explain it if readers find it unclear.",
+      "In the last line, does \"so\" mean the Buddha (\"he is the expert on the path\"), as the draft and Sujato take it, or could it refer back to the speaker of \"papajjiṁ\" (\"and so I am skilled in the path\")? The draft's reading is kept here."
+    ]
+  }
+}

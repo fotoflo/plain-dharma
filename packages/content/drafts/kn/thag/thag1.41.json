@@ -1,0 +1,62 @@
+{
+  "uid": "thag1.41",
+  "status": "AI draft, not reviewed",
+  "title": "Lightning on the Mountain",
+  "subtitle": "A short poem by the monk Sirivaḍḍha about meditating in a mountain cleft while lightning strikes. Told in plain modern English.",
+  "pali_name": "Sirivaḍḍhattheragāthā",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "nature",
+    "solitude"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:10:07.493Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0691,
+    "output_tokens": 1821
+  },
+  "passages": [
+    {
+      "from": "thag1.41:1.1",
+      "to": "thag1.41:1.4",
+      "en": "> Lightning strikes down into the cleft  \n> between Vebhāra and Paṇḍava.  \n> And inside the mountain cleft he meditates,  \n> the son of the one who has no equal, the one nothing can shake.\n\n*(Vebhāra and Paṇḍava are mountains near Rājagaha. \"The one who has no equal\" is the Buddha, and his \"son\" here is a monk who follows him.)*",
+      "pali": "“Vivaramanupatanti vijjutā, Vebhārassa ca paṇḍavassa ca; Nagavivaragato ca jhāyati, Putto appaṭimassa tādino”ti.",
+      "sujato": "Lightning flashes down on the cleft of Vebhāra and Paṇḍava. But in the mountain cleft he is absorbed in jhāna— the son of the Buddha, inimitable and unaffected."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.41:1.5",
+      "pali": "… Sirivaḍḍho thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.41:1.1",
+        "problem": "\"Deep\" is not in the Pāli, which only says he has gone into the mountain cleft, and the last line leaves it unclear whether the son or the Buddha is the steady one, though the Pāli grammar gives both descriptions to the Buddha.",
+        "pali": "Nagavivaragato ca jhāyati, Putto appaṭimassa tādino",
+        "before": "> Lightning strikes down into the cleft  \n> between Vebhāra and Paṇḍava.  \n> Deep in the mountain cleft, he meditates,  \n> the son of the one who has no equal, who stays steady through everything.\n\n*(Vebhāra and Paṇḍava are mountains near Rājagaha. \"The one who has no equal\" is the Buddha, and his \"son\" here is a monk who follows him.)*"
+      }
+    ],
+    "open_questions": [
+      "Line 4: appaṭimassa and tādino are both genitive, so they describe the Buddha, not the son. Sujato's English can be read as describing the son. The translation follows the Pāli grammar.",
+      "Line 4: tādino (tādin) literally means 'such', and is used of someone who stays the same whether things go well or badly. It is rendered here as 'who stays steady through everything'.",
+      "Line 1: vivaram is singular, with the two mountain names in the genitive. It is read here as the one cleft between the two mountains, but it could also mean a cleft in each.",
+      "Line 3: jhāyati can mean 'meditates' in general or 'is absorbed in jhāna' in particular, as Sujato takes it. The plain word 'meditates' is used.",
+      "The verse speaks of 'he' and does not name the meditator. The subtitle credits the poem to Sirivaḍḍha from the Pāli title, and he is traditionally taken to be speaking of himself.",
+      "The Pāli has only the genitive, \"the cleft of Vebhāra and Paṇḍava\" (vivaraṃ ... Vebhārassa ca paṇḍavassa ca). Is \"between\" the two mountains right, or could it mean clefts in each of them?",
+      "Tādino is taken here as describing the Buddha as steady and unaffected (\"the one nothing can shake\"). Is that the best plain wording for tādi, which literally means \"such\"?"
+    ]
+  }
+}

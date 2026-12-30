@@ -1,0 +1,70 @@
+{
+  "uid": "sn48.32",
+  "status": "AI draft, not reviewed",
+  "title": "Five Feelings and the Stream",
+  "subtitle": "The Buddha says what a person must understand about five kinds of feeling to be sure of waking up. Told in plain modern English.",
+  "pali_name": "Sotāpannasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "freedom",
+    "happiness",
+    "pain",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:56:02.048Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0844,
+    "output_tokens": 2333
+  },
+  "passages": [
+    {
+      "from": "sn48.32:1.1",
+      "to": "sn48.32:1.3",
+      "en": "The Buddha said to the monks:\n\n\"Monks, you have five faculties. Which five?\n\n1. Pleasure\n2. Pain\n3. Happiness\n4. Sadness\n5. Neutral feeling\n\n*(A \"faculty\" here is a power that takes the lead in what you experience. Pleasure and pain are felt in the body, happiness and sadness in the mind. Neutral feeling can be in either.)*",
+      "pali": "“Pañcimāni, bhikkhave, indriyāni. Katamāni pañca? Sukhindriyaṁ, dukkhindriyaṁ, somanassindriyaṁ, domanassindriyaṁ, upekkhindriyaṁ.",
+      "sujato": "“Mendicants, there are these five faculties. What five? The faculties of pleasure, pain, happiness, sadness, and equanimity."
+    },
+    {
+      "from": "sn48.32:1.4",
+      "to": "sn48.32:1.5",
+      "en": "\"Take a noble disciple who truly understands these five faculties: how they arise, how they pass away, what's enjoyable about them, what's wrong with them, and how to be free of them. That noble disciple is called a stream-enterer. They can't be reborn in the lower worlds. Their course is set, and they're headed for awakening.\"\n\n*(The \"stream\" is the eightfold path, which carries a person to nirvana.)*",
+      "pali": "Yato kho, bhikkhave, ariyasāvako imesaṁ pañcannaṁ indriyānaṁ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṁ pajānāti— ayaṁ vuccati, bhikkhave, ariyasāvako sotāpanno avinipātadhammo niyato sambodhiparāyaṇo”ti.",
+      "sujato": "A noble disciple comes to truly understand these five faculties’ origin, disappearance, gratification, drawback, and escape. Such a noble disciple is called a stream-enterer, not liable to be reborn in the underworld, assured, destined for awakening.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn48.32:1.6",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn48.32:1.1",
+        "problem": "The opening repeats Sujato's 'there are these five faculties' and never says who is speaking, and 'Equanimity' is a stiff word that suggests the virtue of a balanced mind, when here it means neutral feeling.",
+        "pali": "Pañcimāni, bhikkhave, indriyāni ... upekkhindriyaṁ",
+        "before": "\"Monks, there are these five faculties. Which five?\n\n1. Pleasure\n2. Pain\n3. Happiness\n4. Sadness\n5. Equanimity, feeling neither good nor bad\n\n*(A \"faculty\" here is a power that takes the lead in what you experience. Pleasure and pain are felt in the body, happiness and sadness in the mind.)*"
+      }
+    ],
+    "open_questions": [
+      "Indriya is kept as \"faculty\" and explained in a note, because these five are kinds of feeling and not abilities. Would the site prefer a plainer house word?",
+      "Upekkhindriya is glossed as \"feeling neither good nor bad\", and the note splits bodily pleasure and pain from mental happiness and sadness. Both follow the definitions elsewhere in this same chapter (SN 48.36-38), not the wording of this sutta.",
+      "Avinipātadhammo literally means \"not liable to fall to ruin\". It is translated as not being reborn in the lower worlds, the usual understanding (hell, the animal realm and the ghost realm).",
+      "The note explaining the \"stream\" as the eightfold path relies on SN 55.5, not on this sutta.",
+      "Is 'faculties' the best house word for indriya here, explained in a note, or should the series use something plainer?",
+      "Upekkhindriya is rendered 'neutral feeling', following the definition in SN 48.36 and the talks after it (feeling, in body or mind, that is neither pleasant nor unpleasant). Should the more familiar 'equanimity' also appear in the note?"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "uid": "sn37.15",
+  "status": "AI draft, not reviewed",
+  "title": "Five Qualities That Lead a Woman to Heaven",
+  "subtitle": "Anuruddha asks the Buddha why he sees some women reborn in heaven. Told in plain modern English.",
+  "pali_name": "Akkodhanasutta",
+  "category": "Life and death",
+  "tags": [
+    "women",
+    "heaven and hell",
+    "rebirth",
+    "karma",
+    "faith"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:56:26.952Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0935,
+    "output_tokens": 2460
+  },
+  "passages": [
+    {
+      "from": "sn37.15:1.1",
+      "to": "sn37.15:1.3",
+      "en": "A monk named Anuruddha went to see the Buddha. He bowed, sat down respectfully to one side, and said:\n\n\"Sir, I have the divine eye, which is pure and sees more than human eyes can. With it, I see a woman whose body breaks up, and after death she's reborn in a good place, in heaven. How many qualities does a woman need to have, sir, to be reborn in a good place, in heaven, after death, when her body breaks up?\"",
+      "pali": "Atha kho āyasmā anuruddho yena bhagavā tenupasaṅkami; upasaṅkamitvā …pe… ekamantaṁ nisinno kho āyasmā anuruddho bhagavantaṁ etadavoca: “idhāhaṁ, bhante, mātugāmaṁ passāmi dibbena cakkhunā visuddhena atikkantamānusakena kāyassa bhedā paraṁ maraṇā sugatiṁ saggaṁ lokaṁ upapajjantaṁ. Katīhi nu kho, bhante, dhammehi samannāgato mātugāmo kāyassa bhedā paraṁ maraṇā sugatiṁ saggaṁ lokaṁ upapajjatī”ti?",
+      "sujato": "Then Venerable Anuruddha went up to the Buddha … and asked him, “Sometimes, sir, with my clairvoyance that is purified and superhuman, I see that a female—when her body breaks up, after death—is reborn in a good place, a heavenly realm. How many qualities do ladies have so that they’re reborn in a good place, a heavenly realm?”"
+    },
+    {
+      "from": "sn37.15:2.1",
+      "to": "sn37.15:2.4",
+      "en": "\"Five, Anuruddha. When her body breaks up, after death, a woman with five qualities is reborn in a good place, in heaven. Which five?\n\n1. \"She has faith.\n2. \"She'd be ashamed to do wrong.\n3. \"She's afraid of what doing wrong would bring.\n4. \"She doesn't get angry.\n5. \"She's wise.\n\n\"When her body breaks up, after death, a woman with these five qualities, Anuruddha, is reborn in a good place, in heaven.\"",
+      "pali": "“Pañcahi kho, anuruddha, dhammehi samannāgato mātugāmo kāyassa bhedā paraṁ maraṇā sugatiṁ saggaṁ lokaṁ upapajjati. Katamehi pañcahi? Saddho ca hoti, hirimā ca hoti, ottappī ca hoti, akkodhano ca hoti, paññavā ca hoti— imehi kho, anuruddha, pañcahi dhammehi samannāgato mātugāmo kāyassa bhedā paraṁ maraṇā sugatiṁ saggaṁ lokaṁ upapajjatī”ti.",
+      "sujato": "“Anuruddha, when ladies have five qualities, when their body breaks up, after death, they are reborn in a good place, a heavenly realm. What five? They’re faithful, conscientious, prudent, loving, and wise. When ladies possess these five qualities, when their body breaks up, after death, they are reborn in a good place, a heavenly realm.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn37.15:2.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn37.15:1.1",
+        "problem": "\"Sometimes\" comes from Sujato and is not in the Pāli, \"when her body breaks up after death\" sounds like a corpse decaying rather than the moment of dying, and \"when that happens to her\" blurs the question, which is what qualities a woman has to be reborn in heaven.",
+        "pali": "idhāhaṁ, bhante, mātugāmaṁ passāmi … kāyassa bhedā paraṁ maraṇā … Katīhi nu kho, bhante, dhammehi samannāgato mātugāmo … saggaṁ lokaṁ upapajjatī",
+        "before": "A monk named Anuruddha went to see the Buddha. He bowed, sat down respectfully to one side, and said:\n\n\"Sir, I have the divine eye, which is pure and sees more than human eyes can. With it, I sometimes see a woman who, when her body breaks up after death, is reborn in a good place, in heaven. How many qualities does a woman have, sir, when that happens to her?\""
+      },
+      {
+        "from": "sn37.15:2.1",
+        "problem": "\"When her body breaks up after death\" runs two phrases together, so it sounds as if the body decays first and rebirth comes later.",
+        "pali": "kāyassa bhedā paraṁ maraṇā sugatiṁ saggaṁ lokaṁ upapajjati",
+        "before": "\"Five, Anuruddha. A woman with five qualities is reborn in a good place, in heaven, when her body breaks up after death. Which five?\n\n1. She has faith.\n2. She'd be ashamed to do wrong.\n3. She's afraid of what doing wrong would bring.\n4. She doesn't get angry.\n5. She's wise.\n\n\"A woman with these five qualities, Anuruddha, is reborn in a good place, in heaven, when her body breaks up after death.\""
+      }
+    ],
+    "open_questions": [
+      "1.1: The Pāli abbreviates Anuruddha's arrival (…pe…). I filled it in with the standard formula: he bowed and sat down to one side.",
+      "2.3: hirimā and ottappī are close in meaning. I followed the common traditional distinction: hiri as shame at doing wrong, ottappa as fear of its consequences. Sujato has 'conscientious' and 'prudent'.",
+      "2.3: akkodhano literally means 'without anger'. Sujato has 'loving'; I kept the literal negative.",
+      "1.2: dibba cakkhu is given literally as 'the divine eye'. Sujato has 'clairvoyance'. A house wording may be wanted for this term.",
+      "The subtitle says Anuruddha asks \"why\" he sees some women reborn in heaven, but the Pāli has him ask how many qualities lead there (katīhi dhammehi samannāgato). Should it read something like \"Anuruddha asks the Buddha what qualities lead a woman to be reborn in heaven\"?",
+      "Ottappī is given as fear of what doing wrong would bring, following the usual contrast with hirimā (inner shame). Is that right here, or would a broader \"she's afraid to do wrong\" be safer, since the Pāli does not spell out the object of the fear?"
+    ]
+  }
+}

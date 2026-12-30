@@ -1,0 +1,55 @@
+{
+  "uid": "ja4",
+  "status": "AI draft, not reviewed",
+  "title": "Starting with a Little",
+  "subtitle": "A four-line verse, from a story of the Buddha's past lives, about building yourself up from almost nothing. Told in plain modern English.",
+  "pali_name": "4. Cūḷaseṭṭhijātaka",
+  "category": "Everyday life",
+  "tags": [
+    "money",
+    "work",
+    "wisdom",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:28:33.081Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0581,
+    "output_tokens": 1346
+  },
+  "passages": [
+    {
+      "from": "ja4:1.1",
+      "to": "ja4:1.4",
+      "en": "> \"Even with only a little money to start with,  \n> someone wise and sharp-eyed  \n> can raise himself up,  \n> like a person blowing a tiny fire into a blaze.\"",
+      "pali": "“Appakenapi medhāvī, pābhatena vicakkhaṇo; Samuṭṭhāpeti attānaṁ, aṇuṁ aggiṁva sandhaman”ti.",
+      "sujato": "Even with a little capital the intelligent and clear-seeing man uplifts himself, like a tiny flame when fanned."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja4:2.1",
+      "pali": "Cūḷaseṭṭhijātakaṁ catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The source gives only the verse. The story that goes with it (the young man who starts with a dead mouse and grows rich) is in the commentary, so it is left out and not mentioned in the text. Do you want a short italic note about it?",
+      "The verse does not name a speaker, so none is given. The commentary supplies one.",
+      "\"Pābhata\" literally means something brought, such as a gift; here it is read as starting money or capital, following the commentary and Sujato.",
+      "\"Sandhamaṁ\" is a present participle, 'blowing on', agreeing with the wise person, so the simile is of someone blowing up a small fire. Sujato makes the flame itself the point of comparison. \"Into a blaze\" spells out the result implied by 'raises up' (samuṭṭhāpeti), which carries over to the fire.",
+      "The Pāli title, Cūḷaseṭṭhijātaka, means roughly 'The Little Financier'. The title here describes the verse instead, since the financier does not appear in it.",
+      "\"Into a blaze\" is not a separate word in the Pāli. The draft gets it by carrying the verb samuṭṭhāpeti (\"raises up\") over to the tiny fire (aṇuṁ aggiṁva sandhamaṁ). This seems the natural sense of the simile, but a Pāli reader may want to confirm it."
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "uid": "thag1.20",
+  "status": "AI draft, not reviewed",
+  "title": "Ajita: No Fear of Death",
+  "subtitle": "A four-line poem by Ajita, one of the senior monks, about facing death. Told in plain modern English.",
+  "pali_name": "Ajitattheragāthā",
+  "category": "Life and death",
+  "tags": [
+    "death",
+    "fear",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:09:02.876Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0565,
+    "output_tokens": 1274
+  },
+  "passages": [
+    {
+      "from": "thag1.20:1.1",
+      "to": "thag1.20:1.4",
+      "en": "> \"I'm not afraid of dying,  \n> and I'm not attached to living.  \n> I'll put this body down  \n> clearly aware and mindful.\"",
+      "pali": "“Maraṇe me bhayaṁ natthi, nikanti natthi jīvite; Sandehaṁ nikkhipissāmi, sampajāno paṭissato”ti.",
+      "sujato": "I do not fear death; nor do I long for life. I’ll lay down this body, aware and mindful."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.20:1.5",
+      "pali": "… Ajito thero …"
+    },
+    {
+      "id": "thag1.20:1.6",
+      "pali": "vaggo dutiyo."
+    },
+    {
+      "id": "thag1.20:2.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "thag1.20:2.1",
+      "pali": "Cūḷavaccho mahāvaccho,"
+    },
+    {
+      "id": "thag1.20:2.2",
+      "pali": "vanavaccho ca sīvako;"
+    },
+    {
+      "id": "thag1.20:2.3",
+      "pali": "Kuṇḍadhāno ca belaṭṭhi,"
+    },
+    {
+      "id": "thag1.20:2.4",
+      "pali": "dāsako ca tatopari;"
+    },
+    {
+      "id": "thag1.20:2.5",
+      "pali": "Siṅgālapitiko thero,"
+    },
+    {
+      "id": "thag1.20:2.6",
+      "pali": "kulo ca ajito dasāti."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Sandeha (1.3) can mean 'body' (literally a heap or accumulation) or 'doubt'. With nikkhipissāmi, 'I will lay down', and the lines on death and life, 'body' is the best-supported reading, and Sujato reads it the same way.",
+      "The Pāli has no word for 'this' in 1.3. It is added because English needs a determiner; 'my body' would also be possible.",
+      "The verse itself does not name its speaker. The name Ajita in the title and subtitle comes from the Pāli title line, Ajitattheragāthā.",
+      "In 1.3, \"sandehaṁ\" can mean either \"body\" or \"doubt\". The draft takes it as \"body\", which fits \"nikkhipissāmi\" (I'll lay down) and the lines about death and life, and Sujato reads it the same way. A Pāli reader may want to confirm this."
+    ]
+  }
+}

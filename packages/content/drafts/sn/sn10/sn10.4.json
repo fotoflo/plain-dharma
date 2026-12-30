@@ -1,0 +1,64 @@
+{
+  "uid": "sn10.4",
+  "status": "AI draft, not reviewed",
+  "title": "Is It Enough to Be Mindful?",
+  "subtitle": "A spirit recites a verse in praise of mindfulness, and the Buddha corrects its last line. Told in plain modern English.",
+  "pali_name": "Maṇibhaddasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "mindfulness",
+    "kindness",
+    "anger"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:23:40.024Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0822,
+    "output_tokens": 1881
+  },
+  "passages": [
+    {
+      "from": "sn10.4:1.1",
+      "to": "sn10.4:1.2",
+      "en": "The Buddha was once staying in the land of Magadha, at the Maṇimālika Shrine, the home of a spirit named Maṇibhadda.\n\n*(The original calls him a yakkha: a powerful spirit, often tied to one place, that local people might worship.)*\n\nMaṇibhadda went up to the Buddha and spoke this verse in front of him:",
+      "pali": "Ekaṁ samayaṁ bhagavā magadhesu viharati maṇimālike cetiye maṇibhaddassa yakkhassa bhavane. Atha kho maṇibhaddo yakkho yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavato santike imaṁ gāthaṁ abhāsi:",
+      "sujato": "At one time the Buddha was staying in the land of the Magadhans at the Maṇimālika Shrine, the haunt of the native spirit Maṇibhadda. Then the native spirit Maṇibhadda went up to the Buddha, and spoke this verse in the Buddha’s presence:"
+    },
+    {
+      "from": "sn10.4:2.1",
+      "to": "sn10.4:2.4",
+      "en": "> \"Things always go well for the mindful.  \n> The mindful grow in happiness.  \n> For the mindful, tomorrow is better,  \n> and they are free from hatred.\"",
+      "pali": "“Satīmato sadā bhaddaṁ, satimā sukhamedhati; Satīmato suve seyyo, verā ca parimuccatī”ti.",
+      "sujato": "“It’s always auspicious for the mindful; the mindful prosper in happiness. Each new day is better for the mindful, and they are freed from enmity.”"
+    },
+    {
+      "from": "sn10.4:3.1",
+      "to": "sn10.4:4.4",
+      "en": "The Buddha answered:\n\n> \"Things always go well for the mindful.  \n> The mindful grow in happiness.  \n> For the mindful, tomorrow is better,  \n> but they are not free from hatred.\n>\n> \"Someone whose mind, all day and all night,  \n> delights in doing no harm,  \n> with love for all living beings,  \n> has no hatred for anyone.\"",
+      "pali": "“Satīmato sadā bhaddaṁ, satimā sukhamedhati; Satīmato suve seyyo, verā na parimuccati. Yassa sabbamahorattaṁ, ahiṁsāya rato mano; Mettaṁso sabbabhūtesu, veraṁ tassa na kenacī”ti.",
+      "sujato": "“It’s always auspicious for the mindful; the mindful prosper in happiness. Each new day is better for the mindful, but they’re not freed from enmity. But someone whose mind delights in harmlessness, all day and all night, with love for all living creatures— they have no enmity for anyone.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "3.1: The Pāli does not name the speaker of the second set of verses. The reply is given to the Buddha, as the context and the usual pattern of these talks suggest, and 'The Buddha answered' was added so the reader can follow.",
+      "2.4, 3.4, 4.4: 'Vera' can mean hatred, enmity or hostility, and may cover both what a person feels and what others feel toward them. 'Hatred' was chosen as the plainest word. The last line, 'veraṁ tassa na kenaci', could also be read as 'has no enmity with anyone'.",
+      "2.3, 3.3: 'Suve seyyo' is literally 'better tomorrow'. It is read here as each tomorrow being better for the mindful; Sujato has 'each new day is better'.",
+      "4.3: 'Mettaṁso' is an unusual form. It is read here as 'having love' for all beings. The commentary also mentions a reading as mettā plus aṁsa, 'a share', so 'one who has a share of love'.",
+      "Lines 2.4, 3.4 and 4.4: does vera mean the hatred a person feels, or hostility between people, including hostility from others? The draft uses 'hatred' throughout, which fits the last line about a mind of love, but 'verā parimuccati' could also mean being freed from enmity more broadly.",
+      "Lines 2.3 and 3.3: does 'suve seyyo' mean simply 'tomorrow is better', as in the draft, or 'better day after day'? The draft follows the literal words.",
+      "Line 4.3: is mettaṁso best taken as 'having love' or as 'having a share (aṁsa) of love'? The draft's 'with love for all living beings' follows the general sense, which is the same either way."
+    ]
+  }
+}

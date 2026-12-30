@@ -1,0 +1,66 @@
+{
+  "uid": "sn25.6",
+  "status": "AI draft, not reviewed",
+  "title": "Perceptions Don't Last",
+  "subtitle": "The Buddha says that all six kinds of perception change, and describes three people who take that in. Told in plain modern English.",
+  "pali_name": "Rūpasaññāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "faith",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:30:58.585Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0992,
+    "output_tokens": 3001
+  },
+  "passages": [
+    {
+      "from": "sn25.6:1.1",
+      "to": "sn25.6:1.7",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, the perception of sights doesn't last. It changes, and it becomes something else.\n\n\"The same is true of the other five:\n\n1. The perception of sounds\n2. The perception of smells\n3. The perception of tastes\n4. The perception of things you touch\n5. The perception of things in the mind\n\n\"None of them last. They change, and they become something else.",
+      "pali": "Sāvatthinidānaṁ. “Rūpasaññā, bhikkhave, aniccā vipariṇāmī aññathābhāvī; saddasaññā … gandhasaññā … rasasaññā … phoṭṭhabbasaññā … dhammasaññā aniccā vipariṇāmī aññathābhāvī.",
+      "sujato": "At Sāvatthī. “Mendicants, perception of sights is impermanent, decaying, and perishing. Perception of sounds, perception of smells, perception of tastes, perception of touches, and perception of ideas are impermanent, decaying, and perishing."
+    },
+    {
+      "from": "sn25.6:1.8",
+      "to": "sn25.6:1.8",
+      "en": "\"Someone who has faith in these teachings, and is sure of them, is called a **follower by faith**. They've entered the right path, the one that's certain to reach its goal. They've reached the level of good people and left the level of ordinary people behind. They can't do anything that would get them reborn in hell, as an animal, or as a ghost. And they can't die without first experiencing the fruit of entering the stream.\n\n\"Someone who accepts these teachings after thinking them over with some wisdom is called a **follower of the teaching**. They too have entered the right path, reached the level of good people, and left the level of ordinary people behind. They too can't do anything that would get them reborn in hell, as an animal, or as a ghost, and they can't die without first experiencing the fruit of entering the stream.\n\n\"Someone who knows and sees these teachings this way is called a **stream-enterer**. They can't fall into the lower worlds anymore. They're certain to wake up.\"\n\n*(Entering the stream is the first of four stages of awakening.)*",
+      "pali": "Yo, bhikkhave, ime dhamme evaṁ saddahati adhimuccati, ayaṁ vuccati ‘saddhānusārī …pe…",
+      "sujato": "Someone who has faith and confidence in these teachings is called a follower by faith. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn25.6:1.9",
+      "pali": "sambodhiparāyano’”ti."
+    },
+    {
+      "id": "sn25.6:1.10",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Segment 1.8 is cut short in the Pāli (…pe…). The rest of the follower by faith, the follower of the teaching, and the stream-enterer is filled in from memory of the full wording in SN 25.1, the first talk in this chapter. Please check it against that text.",
+      "'Sammattaniyāma' (in the filled-in part) is difficult. It is translated here as 'the right path, the one that's certain to reach its goal'. Others read it as 'the fixed course of rightness'.",
+      "'Dhammasaññā' is translated as perception of 'things in the mind'. Sujato has 'ideas'; others have 'mental phenomena'.",
+      "'Aññathābhāvī' literally means 'becoming otherwise', so this version says 'becomes something else'. Sujato has 'perishing', which goes further than the literal sense.",
+      "The Pāli of 1.8 breaks off at \"saddhānusārī …pe…\". The draft fills in the rest, including the follower of the teaching and the stream-enterer, from the full wording of SN 25.1, the first talk in this set. I checked that expansion from memory, since the SN 25.1 text was not supplied, so please compare it with the source.",
+      "\"Sammattaniyāma\" (in the text supplied from SN 25.1) is rendered as \"the right path, the one that's certain to reach its goal\". It literally means something like \"the fixed course of rightness\", so a Pāli reader should confirm this plain wording.",
+      "\"Paññāya mattaso nijjhānaṁ khamanti\" (also from SN 25.1) is rendered as \"accepts these teachings after thinking them over with some wisdom\". \"Mattaso\" could mean a limited degree of wisdom or a sufficient degree. The draft's \"some\" leans towards the first."
+    ]
+  }
+}

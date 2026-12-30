@@ -1,0 +1,82 @@
+{
+  "uid": "sn7.20",
+  "status": "AI draft, not reviewed",
+  "title": "Begging Doesn't Make You a Monk",
+  "subtitle": "A brahmin who begs for his living asks the Buddha what the difference is between them. Told in plain modern English.",
+  "pali_name": "Bhikkhakasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "simple living",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:17:45.657Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1173,
+    "output_tokens": 3388
+  },
+  "passages": [
+    {
+      "from": "sn7.20:1.1",
+      "to": "sn7.20:1.4",
+      "en": "The Buddha was staying at Sāvatthī when a brahmin who lived by begging came to see him. They exchanged friendly greetings. Then the brahmin sat down to one side and said:\n\n\"Master Gotama, I'm a beggar, and you're a beggar too. So what's the difference between us?\"\n\n*(The Pāli word for a monk, \"bhikkhu,\" is closely related to the word for a beggar, \"bhikkhaka.\")*",
+      "pali": "Sāvatthinidānaṁ. Atha kho bhikkhako brāhmaṇo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavatā saddhiṁ sammodi. Sammodanīyaṁ kathaṁ sāraṇīyaṁ vītisāretvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho bhikkhako brāhmaṇo bhagavantaṁ etadavoca: “ahampi kho, bho gotama, bhikkhako, bhavampi bhikkhako, idha no kiṁ nānākaraṇan”ti?",
+      "sujato": "At Sāvatthī. Then a brahmin almsman went up to the Buddha, and exchanged greetings with him. When the greetings and polite conversation were over, he sat down to one side and said to the Buddha, “Worthy Gotama, both you and I are almsmen. What, then, is the difference between us?”"
+    },
+    {
+      "from": "sn7.20:2.1",
+      "to": "sn7.20:2.4",
+      "en": "The Buddha answered:\n\n> \"You're not a beggar  \n> just because you beg from others.  \n> If you've taken on the ways of a householder,  \n> that much doesn't make you a monk.",
+      "pali": "“Na tena bhikkhako hoti, yāvatā bhikkhate pare; Vissaṁ dhammaṁ samādāya, bhikkhu hoti na tāvatā.",
+      "sujato": "“You don’t become an almsman just by begging alms from others. One who has undertaken domestic duties has not yet become a mendicant."
+    },
+    {
+      "from": "sn7.20:3.1",
+      "to": "sn7.20:3.4",
+      "en": "> \"But someone who lives the holy life,  \n> who has put aside both good deeds and bad,  \n> and goes through the world with understanding:  \n> that's who is really called a monk.\"",
+      "pali": "Yodha puññañca pāpañca, bāhitvā brahmacariyaṁ; Saṅkhāya loke carati, sa ve bhikkhūti vuccatī”ti.",
+      "sujato": "But one living a spiritual life who has banished both merit and evil, and wanders having appraised the world, is said to be a mendicant.”"
+    },
+    {
+      "from": "sn7.20:4.1",
+      "to": "sn7.20:4.3",
+      "en": "When he heard this, the brahmin said, \"Wonderful, Master Gotama! Wonderful! It's as if you'd picked up something that had been knocked over, uncovered something hidden, shown the way to someone who was lost, or brought a lamp into the dark so people could see. I look to you, your teaching, and your community of monks for guidance. Please accept me as a follower, from today, for as long as I live.\"",
+      "pali": "Evaṁ vutte, bhikkhako brāhmaṇo bhagavantaṁ etadavoca: “abhikkantaṁ, bho gotama, abhikkantaṁ, bho gotama …pe… upāsakaṁ maṁ bhavaṁ gotamo dhāretu ajjatagge pāṇupetaṁ saraṇaṁ gatan”ti.",
+      "sujato": "When he had spoken, the brahmin almsman said to the Buddha, “Excellent, worthy Gotama! Excellent! … From this day forth, may the worthy Gotama remember me as a lay follower who has gone for refuge for life.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn7.20:2.1",
+        "problem": "The draft drops the 'not merely by that much' sense, so it flatly denies that begging has anything to do with being a beggar, and its 'not a monk yet' follows Sujato's 'has not yet become' where the Pāli says 'not by that much'.",
+        "pali": "Na tena bhikkhako hoti, yāvatā bhikkhate pare; ... bhikkhu hoti na tāvatā",
+        "before": "The Buddha answered:\n\n> \"Begging from other people  \n> isn't what makes you a beggar.  \n> If you've taken on the ways of a householder,  \n> you're not a monk yet."
+      },
+      {
+        "from": "sn7.20:3.1",
+        "problem": "'Merit' is a technical word a new reader won't follow, and 'merit and wrongdoing' blurs the exact pair of opposites, good and bad.",
+        "pali": "Yodha puññañca pāpañca, bāhitvā",
+        "before": "> \"But someone who lives the holy life,  \n> who has put aside both merit and wrongdoing,  \n> and goes through the world with understanding:  \n> that's who is really called a monk.\""
+      }
+    ],
+    "open_questions": [
+      "2.3 \"vissaṁ dhammaṁ\": the meaning is disputed. I read \"vissa\" as \"domestic\" (Sanskrit veśma), supported by the Sanskrit parallel in the Udānavarga and by Sujato. The Pāli commentary takes it as \"foul-smelling\", meaning bad conduct, which would give \"If you've taken on foul ways\". Others read it as \"all\" or \"whole\". The same verse is Dhammapada 266.",
+      "3.1-3.2 \"puññañca pāpañca bāhitvā\": this says the monk has put aside merit as well as wrongdoing. I kept \"merit\" because \"good deeds\" could suggest that he stops doing good. Should it have a short note?",
+      "3.3 \"saṅkhāya\": I read this as \"with understanding\". Sujato takes it as having appraised the world. The grammar allows either.",
+      "4.2: the Pāli abbreviates the brahmin's praise. I filled it in with the standard formula, using the wording of the published talks.",
+      "2.3 'vissaṁ dhammaṁ': the draft and Sujato take it as household or domestic ways. The commentary explains it as foul-smelling, that is, bad or harmful conduct, and others read 'vissa' as 'all' or 'whole'. The same line is in Dhammapada 266. Should the householder reading stand?",
+      "3.1 'puññañca pāpañca bāhitvā': is 'put aside both good deeds and bad' clear enough? It could be misheard as no longer doing good, when the usual understanding is being beyond making good or bad karma."
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "uid": "iti56",
+  "status": "AI draft, not reviewed",
+  "title": "Three Things That Keep Flowing",
+  "subtitle": "The Buddha names three deep-rooted tendencies of the mind, and says in a short verse what happens when they end. Told in plain modern English.",
+  "pali_name": "Paṭhamaāsavasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "freedom",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:28:10.452Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.103,
+    "output_tokens": 2928
+  },
+  "passages": [
+    {
+      "from": "iti56:1.1",
+      "to": "iti56:1.1",
+      "en": "This was said by the Buddha, the perfected one. That's what I heard:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti56:2.1",
+      "to": "iti56:2.4",
+      "en": "\"Monks, there are three streams. Which three?\n\n1. The stream of wanting pleasure\n2. The stream of wanting to go on existing\n3. The stream of not understanding\n\n\"Those are the three streams.\"\n\n*(The Pāli word is āsava, something that flows in or oozes out. It's often translated as \"defilement\" or \"taint.\")*",
+      "pali": "“Tayome, bhikkhave, āsavā. Katame tayo? Kāmāsavo, bhavāsavo, avijjāsavo— ime kho, bhikkhave, tayo āsavā”ti.",
+      "sujato": "“Mendicants, there are these three defilements. What three? The defilements of sensuality, desire to be reborn, and ignorance. These are the three defilements.”"
+    },
+    {
+      "from": "iti56:2.5",
+      "to": "iti56:2.6",
+      "en": "That's what the Buddha said. And about this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti56:3.1",
+      "to": "iti56:4.4",
+      "en": "> \"With a still mind, fully aware,  \n> a mindful follower of the Buddha  \n> understands the streams,  \n> and where they come from,\n>\n> and where they end,  \n> and the path to their ending.  \n> When the streams have ended, a monk  \n> has no more hunger. He has fully reached nirvana.\"",
+      "pali": "“Samāhito sampajāno, sato buddhassa sāvako; Āsave ca pajānāti, āsavānañca sambhavaṁ. Yattha cetā nirujjhanti, maggañca khayagāminaṁ; Āsavānaṁ khayā bhikkhu, nicchāto parinibbuto”ti.",
+      "sujato": "“Stilled, aware, a mindful disciple of the Buddha understands defilements, the cause of defilements, where they cease, and the path that leads to their ending. With the ending of defilements, a mendicant is hungerless, quenched.”"
+    },
+    {
+      "from": "iti56:5.1",
+      "to": "iti56:5.1",
+      "en": "This too was said by the Buddha. That's what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti56:5.2",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti56:2.1",
+        "problem": "\"That flow in the mind\" is an explanation added to the Buddha's words; the Pāli only says there are three āsavas, and the note already explains the image.",
+        "pali": "Tayome, bhikkhave, āsavā.",
+        "before": "\"Monks, there are three streams that flow in the mind. Which three?\n\n1. The stream of wanting pleasure\n2. The stream of wanting to go on existing\n3. The stream of not understanding\n\n\"Those are the three streams.\"\n\n*(The Pāli word is āsava, something that flows in or oozes out. It's often translated as \"defilement\" or \"taint.\")*"
+      },
+      {
+        "from": "iti56:3.1",
+        "problem": "\"Completely at peace\" softens parinibbuto, which says the monk has fully reached nirvana, and \"and the path that leads to their ending\" repeats Sujato's line word for word.",
+        "pali": "maggañca khayagāminaṁ; … nicchāto parinibbuto",
+        "before": "> \"With a still mind, fully aware,  \n> a mindful follower of the Buddha  \n> understands the streams,  \n> and where they come from,\n>\n> and where they end,  \n> and the path that leads to their ending.  \n> When the streams have ended, a monk  \n> has no more hunger. He is completely at peace.\""
+      }
+    ],
+    "open_questions": [
+      "Āsava has no settled plain English word, and the house list doesn't give one. I used \"stream,\" from the root sense of flowing, with a note. Sujato has \"defilements,\" and others use \"taints\" or \"effluents.\" The choice should match any other talks that mention āsavas.",
+      "Bhavāsava is translated as \"wanting to go on existing.\" Sujato has \"desire to be reborn.\" Bhava covers existence in this life and future lives, so the wording is meant to leave room for both.",
+      "Parinibbuto literally means \"fully quenched\" or \"fully extinguished,\" and is related to the word nirvana. Here it describes a living monk whose āsavas have ended, so I used \"completely at peace.\" This loses the image of a fire going out.",
+      "Is \"streams\" the best plain word for āsava? It keeps the image of flowing, but it could be confused with the \"stream\" of stream-entry (sota), which is a good thing. The choice should match the other talks that mention the āsavas.",
+      "The subtitle calls the āsavas \"deep-rooted tendencies of the mind\". That is an interpretation, and it sounds closer to anusaya (underlying tendencies). Would \"The Buddha names three streams, and says in a short verse what happens when they end\" be safer?",
+      "Parinibbuto here describes a living monk whose āsavas have ended, not someone who has died. Is \"has fully reached nirvana\" clear enough, or should the image of a fire gone out be kept?",
+      "The opening and closing formulas are close to Sujato's wording, mostly because the Pāli is itself a fixed formula. They were left alone so that one wording can be chosen for all the Itivuttaka talks."
+    ]
+  }
+}

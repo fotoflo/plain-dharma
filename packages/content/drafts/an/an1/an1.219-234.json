@@ -1,0 +1,71 @@
+{
+  "uid": "an1.219-234",
+  "status": "AI draft, not reviewed",
+  "title": "Ānanda and Eleven Other Outstanding Monks",
+  "subtitle": "The Buddha names the monks who are best at sixteen different things, and Ānanda comes first in five of them. Told in plain modern English.",
+  "pali_name": "17. Catutthavagga",
+  "category": "The Buddha and his students",
+  "tags": [
+    "community",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:53:19.262Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1138,
+    "output_tokens": 3277
+  },
+  "passages": [
+    {
+      "from": "an1.219:1.1",
+      "to": "an1.223:1.1",
+      "en": "The Buddha said:\n\n\"Monks, of all the monks who are my students:\n\n1. The best of those who have learned a lot is Ānanda.\n2. The best of those with a good memory is Ānanda.\n3. The best of those who are quick to grasp things is Ānanda.\n4. The best of those with determination is Ānanda.\n5. The best of those who serve as attendants is Ānanda.",
+      "pali": "“Etadaggaṁ, bhikkhave, mama sāvakānaṁ bhikkhūnaṁ bahussutānaṁ yadidaṁ ānando. … Satimantānaṁ yadidaṁ ānando. … Gatimantānaṁ yadidaṁ ānando. … Dhitimantānaṁ yadidaṁ ānando. … Upaṭṭhākānaṁ yadidaṁ ānando.",
+      "sujato": "“The foremost of my monk disciples who are very learned is Ānanda.” “… in memory is Ānanda.” “… in rememberance is Ānanda.” “… in retention is Ānanda.” “… as a personal attendant is Ānanda.”"
+    },
+    {
+      "from": "an1.224:1.1",
+      "to": "an1.234:1.1",
+      "en": "6. The best of those with a large following is Kassapa of Uruvelā.\n7. The best of those who inspire trust in families is Kāḷudāyī.\n8. The best of those with good health is Bākula.\n9. The best of those who remember their past lives is Sobhita.\n10. The best of those who know the monastic rules by heart is Upāli.\n11. The best of those who advise the nuns is Nandaka.\n12. The best of those who guard their senses is Nanda.\n13. The best of those who advise the monks is Mahākappina.\n14. The best of those skilled with the element of fire is Sāgata.\n15. The best of those who inspire others to teach is Rādha.\n16. The best of those who wear rough robes is Mogharāja.\"",
+      "pali": "… Mahāparisānaṁ yadidaṁ uruvelakassapo. … Kulappasādakānaṁ yadidaṁ kāḷudāyī. … Appābādhānaṁ yadidaṁ bākulo. … Pubbenivāsaṁ anussarantānaṁ yadidaṁ sobhito. … Vinayadharānaṁ yadidaṁ upāli. … Bhikkhunovādakānaṁ yadidaṁ nandako. … Indriyesu guttadvārānaṁ yadidaṁ nando. … Bhikkhuovādakānaṁ yadidaṁ mahākappino. … Tejodhātukusalānaṁ yadidaṁ sāgato. … Paṭibhāneyyakānaṁ yadidaṁ rādho. … Lūkhacīvaradharānaṁ yadidaṁ mogharājā”ti.",
+      "sujato": "“… with a large congregation is Kassapa of Uruvelā.” “… who impress lay families is Kāḷudāyī.” “… with good health is Bakkula.” “… who recollect past lives is Sobhita.” “… who have memorized the monastic law is Upāli.” “… who advise the nuns is Nandaka.” “… who guard the sense doors is Nanda.” “… who advise the monks is Mahākappina.” “… who are skilled in the fire element is Sāgata.” “… who inspire eloquent teachings is Rādha.” “… who wear coarse robes is Mogharāja.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an1.234:1.2",
+      "pali": "Vaggo catuttho."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an1.219:1.1",
+        "problem": "Item 5 reads awkwardly because \"those who serve as an attendant\" mixes plural and singular, while the Pāli is a plain plural.",
+        "pali": "Upaṭṭhākānaṁ yadidaṁ ānando",
+        "before": "The Buddha said:\n\n\"Monks, of all the monks who are my students:\n\n1. The best of those who have learned a lot is Ānanda.\n2. The best of those with a good memory is Ānanda.\n3. The best of those who are quick to grasp things is Ānanda.\n4. The best of those with determination is Ānanda.\n5. The best of those who serve as an attendant is Ānanda."
+      }
+    ],
+    "open_questions": [
+      "an1.220: satimant can mean mindful or having a good memory. I chose memory, which fits beside great learning and agrees with Sujato.",
+      "an1.221: gatimant is a rare word. I took it as quickness in grasping and following what is taught. Sujato has 'rememberance'.",
+      "an1.222: dhitimant usually means steadfast or resolute, so I used 'determination'. Sujato reads it as 'retention', which fits the run of memory-related qualities.",
+      "an1.225: kulappasādaka could mean pleasing or impressing families, or giving them confidence in the teaching. 'Inspire trust in' follows the sense of pasāda.",
+      "an1.226: the Pāli given here spells the name Bākula, while Sujato has Bakkula. I followed the Pāli.",
+      "an1.232: tejodhātu is the fire element, understood as a meditative skill linked with psychic power over fire. The Pāli doesn't explain it, so I left it literal.",
+      "an1.233: paṭibhāneyyaka is unclear. I followed the reading that Rādha prompted others, especially the Buddha, to teach. It could also mean that he was himself quick or eloquent in speaking.",
+      "an1.221 gatimantānaṁ: the draft has \"quick to grasp things\", while Sujato takes it as a kind of memory. The word is rare and its sense is uncertain. Is quickness of understanding the best reading?",
+      "an1.222 dhitimantānaṁ: the draft has \"determination\" (dhiti as steadiness or resolve), while Sujato has \"retention\". Should this be firmness of effort, or holding on to what has been learned?",
+      "an1.233 paṭibhāneyyakānaṁ: the draft has \"inspire others to teach\". The word could also mean being ready or eloquent in speech oneself. The traditional explanation is that Rādha prompted the Buddha to teach. Is that the reading to keep?"
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "uid": "ja26",
+  "status": "AI draft, not reviewed",
+  "title": "The Elephant Who Listened",
+  "subtitle": "A short verse about an elephant named Mahiḷāmukha, who changed with the talk he heard. Told in plain modern English.",
+  "pali_name": "6. Mahiḷāmukhajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "friendship",
+    "speech",
+    "violence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:29:48.618Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0804,
+    "output_tokens": 2416
+  },
+  "passages": [
+    {
+      "from": "ja26:1.1",
+      "to": "ja26:1.4",
+      "en": "> \"He listened to the talk of the thieves who came before,  \n> and Mahiḷāmukha went around dealing out blows.  \n> He listened to the talk of people with real self-control,  \n> and that finest of elephants stood firm in everything good.\"\n\n*(The elephant's name means \"Woman's Face.\")*",
+      "pali": "“Purāṇacorāna vaco nisamma, Mahiḷāmukho pothayamanvacārī; Susaññatānañhi vaco nisamma, Gajuttamo sabbaguṇesu aṭṭhā”ti.",
+      "sujato": "Before, hearing the speech of the bandits, Ladyface went on a rampage. But hearing the speech of the well-restrained, the supreme elephant is established <j>in all good qualities."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja26:2.1",
+      "pali": "Mahiḷāmukhajātakaṁ chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja26:1.1",
+        "problem": "\"Battering people\" adds an object the Pāli doesn't state, \"old thieves\" reads as elderly thieves when purāṇa here most likely means \"former\", and \"Lady Face\" in the note repeats Sujato's rendering of the name.",
+        "pali": "Purāṇacorāna vaco nisamma, Mahiḷāmukho pothayamanvacārī",
+        "before": "> \"He listened to the talk of old thieves,  \n> and Mahiḷāmukha went around battering people.  \n> He listened to the talk of people with real self-control,  \n> and that finest of elephants stood firm in everything good.\"\n\n*(The elephant's name means \"Lady Face.\")*"
+      }
+    ],
+    "open_questions": [
+      "\"Purāṇacorāna\" (1.1): \"purāṇa\" can mean old or former, so this could be \"old thieves\" or \"the thieves from before\". Sujato puts the \"before\" into the timing of the events. I kept it with the thieves, because in the Pāli it is part of that compound.",
+      "\"Pothayamanvacārī\" (1.2) means \"went about striking\", with no object stated. I supplied \"people\", which fits the traditional prose story, where the elephant attacks his keepers. Please confirm this small addition is acceptable.",
+      "The source here is only the verse. The story around it (thieves talking near the elephant's stall, then good people brought in to talk there instead) comes from the commentary, so I left it out. Without it, readers may want a short introduction. The verse also doesn't say who is speaking.",
+      "ja26:1.1 purāṇacorāna: does purāṇa mean \"former, earlier\" (the thieves who came before the self-controlled people), \"of long ago\", or \"old, seasoned\" thieves? Sujato takes it as an adverb, \"before\". The correction uses \"who came before\".",
+      "ja26:1.2 pothayamanvacārī: the verse gives no object for the beating. Should the translation stay open, or name the victims from the prose story, which is not part of the source given here?"
+    ]
+  }
+}

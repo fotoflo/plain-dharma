@@ -1,0 +1,60 @@
+{
+  "uid": "ja54",
+  "status": "AI draft, not reviewed",
+  "title": "The What's-That Fruit",
+  "subtitle": "A four-line verse, from a story of a past life, about how to tell that a tree's fruit is no good. Told in plain modern English.",
+  "pali_name": "4. Kiṁphalajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "wisdom",
+    "food"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:30:54.174Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0607,
+    "output_tokens": 1487
+  },
+  "passages": [
+    {
+      "from": "ja54:1.1",
+      "to": "ja54:1.4",
+      "en": "> \"This tree isn't hard to climb,  \n> and it isn't far from the village.  \n> That's how I know  \n> the fruit on this tree isn't sweet.\"",
+      "pali": "“Nāyaṁ rukkho durāruho, napi gāmato ārakā; Ākāraṇena jānāmi, nāyaṁ sāduphalo dumo”ti.",
+      "sujato": "This tree is not hard to climb, nor is it far from the village. For this reason I know this tree is not sweet-fruited."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja54:2.1",
+      "pali": "Kiṁphalajātakaṁ catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja54:1.1",
+        "problem": "\"Isn't good\" is too vague for sādu, which means sweet or pleasant to taste; it reads as if the word were sādhu (good).",
+        "pali": "nāyaṁ sāduphalo dumo",
+        "before": "> \"This tree isn't hard to climb,  \n> and it isn't far from the village.  \n> That's how I know  \n> the fruit on this tree isn't good.\""
+      }
+    ],
+    "open_questions": [
+      "The source gives only the verse. The story around it, including who is speaking and that the fruit is poisonous, comes from the later commentary, so it is left out. Should the published page carry a short note giving that background?",
+      "Ākāraṇena (1.3) is an unusual form. It is read here as 'for this reason' (like kāraṇena), which fits the logic of the verse and agrees with Sujato. Other editions may read it differently; this was not checked.",
+      "Sāduphalo (1.4) literally means 'having sweet or tasty fruit'. 'Good' is used because it covers both taste and being fit to eat. 'Sweet' would be the narrower choice.",
+      "The title Kiṁphala literally means 'what fruit'. It is also close to kimpakka, the name of a poisonous fruit, so the title may be a name rather than a question. 'The What's-That Fruit' follows the literal sense.",
+      "The subtitle says the fruit is \"no good\". The verse itself only says it isn't sweet (sādu); that the fruit is poisonous comes from the prose story in the commentary. Should the subtitle say \"isn't sweet\" to match the verse?",
+      "The verse leaves its reasoning unstated: an easy tree near a village would have been picked bare if its fruit were sweet. Should a short italic note, marked as coming from the commentary's story, explain this, or should the verse stand alone?"
+    ]
+  }
+}

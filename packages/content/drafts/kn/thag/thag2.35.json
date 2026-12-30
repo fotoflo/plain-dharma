@@ -1,0 +1,60 @@
+{
+  "uid": "thag2.35",
+  "status": "AI draft, not reviewed",
+  "title": "Alone in a Frightening Cave",
+  "subtitle": "A short poem by the monk Sambulakaccāna, alone in a cave while the sky rains and thunders. Told in plain modern English.",
+  "pali_name": "Sambulakaccānattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "fear",
+    "solitude"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:15:00.437Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0632,
+    "output_tokens": 1327
+  },
+  "passages": [
+    {
+      "from": "thag2.35:1.1",
+      "to": "thag2.35:1.4",
+      "en": "> \"The sky rains, and the sky rumbles,  \n> and I live alone in a frightening cave.  \n> But as I live alone in this frightening cave,  \n> I have no fear, no dread, no hair standing on end.",
+      "pali": "“Devo ca vassati, devo ca gaḷagaḷāyati, Ekako cāhaṁ bherave bile viharāmi; Tassa mayhaṁ ekakassa bherave bile viharato, Natthi bhayaṁ vā chambhitattaṁ vā lomahaṁso vā.",
+      "sujato": "The heavens rain, the heavens pour, I’m staying alone in a frightful hole. But while I’m staying alone in that frightful hole, I’ve no fear, no dread, no goosebumps."
+    },
+    {
+      "from": "thag2.35:2.1",
+      "to": "thag2.35:2.4",
+      "en": "> \"This is how it naturally is for me  \n> as I live alone in a frightening cave:  \n> I have no fear,  \n> no dread, no hair standing on end.\"",
+      "pali": "Dhammatā mamesā yassa me, Ekakassa bherave bile; Viharato natthi bhayaṁ vā, Chambhitattaṁ vā lomahaṁso vā”ti.",
+      "sujato": "This is my normal state while staying alone in a frightful hole: I’ve no fear, no dread, no goosebumps."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.35:2.5",
+      "pali": "… Sambulakaccāno thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.1 gaḷagaḷāyati: an imitative verb. It can describe the noise of heavy rain or of thunder. I chose 'rumbles' because the line already has a separate verb for raining; Sujato has 'pours'.",
+      "1.1 devo: literally 'god', and the usual word for the sky or the rain-god when it rains. I translated it as 'the sky', the normal idiomatic sense.",
+      "1.2 bila: literally a hole, burrow or hollow. I chose 'cave' as a place a monk could live in; Sujato keeps 'hole'.",
+      "2.1 dhammatā: 'the way things naturally are'. I took it as his settled, natural state, as Sujato does. It could also hint that this is the natural result of practice, but the verse does not say so.",
+      "bila (1.2, 1.3, 2.2) literally means a hole or hollow. The draft says \"cave\", which suits a monk's shelter, while Sujato has \"hole\". Is \"cave\" the better choice here?",
+      "dhammatā mamesā (2.1) could mean \"this is how it naturally is for me\" (as drafted) or, more pointedly, that fearlessness is the settled nature of someone who is awakened. The draft leaves this open, which seems right, but a Pāli reader may want to confirm it."
+    ]
+  }
+}

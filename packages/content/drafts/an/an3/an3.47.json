@@ -1,0 +1,71 @@
+{
+  "uid": "an3.47",
+  "status": "AI draft, not reviewed",
+  "title": "Three Signs of What Is Made",
+  "subtitle": "How to tell what is made by causes from what isn't, in three signs each. Told in plain modern English.",
+  "pali_name": "Saṅkhatalakkhaṇasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "cause and effect"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T21:10:59.985Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0827,
+    "output_tokens": 2090
+  },
+  "passages": [
+    {
+      "from": "an3.47:1.1",
+      "to": "an3.47:1.5",
+      "en": "The Buddha said to the monks:\n\n\"Whatever is made by causes has three signs that show it is made. Which three?\n\n1. You can see it arise.\n2. You can see it pass away.\n3. You can see it change while it lasts.\n\n\"Those are the three signs of what is made.\"\n\n*(The Pāli word for \"made\" here is saṅkhata, often translated as \"conditioned.\")*",
+      "pali": "“Tīṇimāni, bhikkhave, saṅkhatassa saṅkhatalakkhaṇāni. Katamāni tīṇi? Uppādo paññāyati, vayo paññāyati, ṭhitassa aññathattaṁ paññāyati. Imāni kho, bhikkhave, tīṇi saṅkhatassa saṅkhatalakkhaṇānī”ti. Sattamaṁ.",
+      "sujato": "“Mendicants, the conditioned has these three characteristics. What three? Arising is evident, vanishing is evident, and change while persisting is evident. These are the three characteristics of the conditioned.”"
+    },
+    {
+      "from": "an3.47:2.0",
+      "to": "an3.47:2.4",
+      "heading": "What Is Not Made",
+      "en": "\"What is not made by causes also has three signs that show it is not made. Which three?\n\n1. No arising can be seen.\n2. No passing away can be seen.\n3. No change while it lasts can be seen.\n\n\"Those are the three signs of what is not made.\"\n\n*(This is often called \"the unconditioned,\" another name for nirvana.)*",
+      "pali": "Asaṅkhatalakkhaṇasutta “Tīṇimāni, bhikkhave, asaṅkhatassa asaṅkhatalakkhaṇāni. Katamāni tīṇi? Na uppādo paññāyati, na vayo paññāyati, na ṭhitassa aññathattaṁ paññāyati. Imāni kho, bhikkhave, tīṇi asaṅkhatassa asaṅkhatalakkhaṇānī”ti.",
+      "sujato": "Characteristics of the Unconditioned “The unconditioned has these three characteristics. What three? No arising is evident, no vanishing is evident, and no change while persisting is evident. These are the three characteristics of the unconditioned.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.47:2.5",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an3.47:2.0",
+        "problem": "\"You can't see it arise\" can be read as saying that it does arise, pass away and change but nobody can see it, while the Pāli says that no arising, passing away or change is found at all.",
+        "pali": "Na uppādo paññāyati, na vayo paññāyati, na ṭhitassa aññathattaṁ paññāyati.",
+        "before": "\"What is not made by causes also has three signs that show it is not made. Which three?\n\n1. You can't see it arise.\n2. You can't see it pass away.\n3. You can't see it change while it lasts.\n\n\"Those are the three signs of what is not made.\"\n\n*(This is often called \"the unconditioned,\" another name for nirvana.)*"
+      }
+    ],
+    "open_questions": [
+      "Saṅkhata / asaṅkhata: rendered 'made by causes' / 'not made by causes' instead of the usual 'conditioned' / 'unconditioned'. 'By causes' is spelled out for clarity; the Pāli has only the one word. Is this the wording you want as a house term?",
+      "Paññāyati means 'is evident' or 'is found'. 'You can see it' is plain, but in the second half 'You can't see it arise' could be misread as an arising that is merely hidden. The sense is that no arising is found at all. 'No arising is found' would be safer but stiffer.",
+      "Ṭhitassa aññathattaṁ: read as 'change while it lasts', in agreement with Sujato. Later Abhidhamma traditions debated whether this implies a separate phase of lasting between arising and passing away. The translation takes no side.",
+      "In the negative version, 'You can't see it change while it lasts' could suggest that the unmade lasts through time. The Pāli only denies that any such change is evident.",
+      "The opening line 'The Buddha said to the monks' is not in these segments. It is supplied from the address 'bhikkhave' and the style of the published talks.",
+      "The source treats these as two short suttas (Saṅkhatalakkhaṇa and Asaṅkhatalakkhaṇa) under one number. They are joined here as one talk with a heading, and 'also' was added to link them. 'Sattamaṁ' ('the seventh') is only a chapter count and is left out.",
+      "The note calling the unconditioned another name for nirvana is not stated in this sutta. It rests on other texts, such as SN 43, and can be cut if you want no outside explanation.",
+      "ṭhitassa aññathattaṁ: the draft takes this as change in a thing while it lasts, which is the usual reading. Some readers take it as the change (aging) of what has already come to be, without a separate phase of lasting. Is \"change while it lasts\" the right choice?",
+      "The closing note says the unconditioned is another name for nirvana. This is the standard Theravāda understanding and fits other suttas (such as SN 43), but this sutta does not say it. Should the note stay?"
+    ]
+  }
+}

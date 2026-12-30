@@ -1,0 +1,70 @@
+{
+  "uid": "sn20.12",
+  "status": "AI draft, not reviewed",
+  "title": "The Grateful Jackal",
+  "subtitle": "The Buddha hears an old jackal howl before dawn and talks to his monks about gratitude. Told in plain modern English.",
+  "pali_name": "Dutiyasiṅgālasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "gratitude"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:53:08.750Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1,
+    "output_tokens": 2728
+  },
+  "passages": [
+    {
+      "from": "sn20.12:1.1",
+      "to": "sn20.12:1.3",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, did you hear an old jackal howling just before dawn?\"\n\n\"Yes, sir.\"",
+      "pali": "Sāvatthiyaṁ viharati. “Assuttha no tumhe, bhikkhave, rattiyā paccūsasamayaṁ jarasiṅgālassa vassamānassā”ti? “Evaṁ, bhante”.",
+      "sujato": "At Sāvatthī. “Mendicants, did you hear an old jackal howling at the crack of dawn?” “Yes, sir.”"
+    },
+    {
+      "from": "sn20.12:1.4",
+      "to": "sn20.12:1.4",
+      "en": "\"There may be some gratitude in that old jackal, some thanks for what's been done for him. But there's a certain person here who claims to be a follower of the Sakyan, and in him there's none at all.\"\n\n*(\"The Sakyan\" is the Buddha himself. The Sakyans were his people.)*",
+      "pali": "“Siyā kho, bhikkhave, tasmiṁ jarasiṅgāle yā kāci kataññutā kataveditā, na tveva idhekacce sakyaputtiyapaṭiññe siyā yā kāci kataññutā kataveditā.",
+      "sujato": "“There might be some gratitude and thankfulness in that old jackal, but there is none in a certain person here who claims to follow the Sakyan."
+    },
+    {
+      "from": "sn20.12:1.5",
+      "to": "sn20.12:2.5",
+      "en": "\"So train yourselves like this, monks: 'We'll be grateful, and we'll show our thanks. We won't forget even a small thing that's been done for us.'\n\n\"That's how you should train.\"",
+      "pali": "Tasmātiha, bhikkhave, evaṁ sikkhitabbaṁ: ‘kataññuno bhavissāma katavedino; na ca no amhesu appakampi kataṁ nassissatī’ti. Evañhi vo, bhikkhave, sikkhitabban”ti. Dvādasamaṁ. Opammavaggo paṭhamo. Tassuddānaṁ Kūṭaṁ nakhasikhaṁ kulaṁ, okkhā satti dhanuggaho; Āṇi kaliṅgaro nāgo, biḷāro dve siṅgālakāti. Opammasaṁyuttaṁ samattaṁ.",
+      "sujato": "So you should train like this: ‘We will be grateful and thankful. We won’t forget even a small thing done for us.’ That’s how you should train.” The Linked Discourses with similes are complete."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn20.12:1.4",
+        "problem": "\"There may be none at all\" softens the rebuke: the Pāli allows that the jackal may have some gratitude but flatly denies that this person has any.",
+        "pali": "na tveva idhekacce sakyaputtiyapaṭiññe siyā yā kāci kataññutā kataveditā",
+        "before": "\"There may be some gratitude in that old jackal, some thanks for what's been done for him. But there's a certain person here who claims to be a follower of the Sakyan, and in him there may be none at all.\"\n\n*(\"The Sakyan\" is the Buddha himself. The Sakyans were his people.)*"
+      }
+    ],
+    "open_questions": [
+      "Segments 1.9 to 2.5 are not part of the talk. They hold the sutta number, the chapter ending, a memory verse listing the chapter's sutta titles, and the closing line of the collection. They are included in the last passage's range but not translated. Should the site show them?",
+      "1.4: The Pāli doesn't name the 'certain person here'. The commentary is generally understood to mean Devadatta, but this was not checked against its text, so the translation leaves him unnamed.",
+      "1.4: 'Siyā' can mean 'there may be' or 'there might be'. The verb is repeated in the negative half, so this version says 'there may be none at all', where Sujato says flatly 'there is none'.",
+      "1.4: 'Jarasiṅgāla' is read as 'old jackal', from jara (old age). Some readers take it as a sick or mangy jackal.",
+      "1.4 and 1.6: 'Kataññutā' and 'kataveditā' are close in meaning: knowing what has been done for you, and acknowledging it. They are rendered as gratitude and showing thanks.",
+      "The title \"The Grateful Jackal\" says more than the Pāli, which only says there may be some gratitude in the jackal (siyā). Would something like \"The Old Jackal and Gratitude\" be better?",
+      "The text does not name the \"certain person here\" (idhekacce sakyaputtiyapaṭiññe). The commentarial tradition is usually said to take him as Devadatta. Should that be checked and mentioned in a note, or left out as it is now?",
+      "Sakyaputtiya normally refers to the Buddha's monks. Is \"follower of the Sakyan\" clear enough, or should it say \"one of the Sakyan's monks\"?"
+    ]
+  }
+}

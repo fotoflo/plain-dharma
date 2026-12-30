@@ -1,0 +1,70 @@
+{
+  "uid": "an10.187",
+  "status": "AI draft, not reviewed",
+  "title": "What Ends in Suffering, What Ends in Happiness",
+  "subtitle": "Ten things that lead to suffering, and ten that lead to happiness. Told in plain modern English.",
+  "pali_name": "Dukkhudrayasutta",
+  "category": "Everyday life",
+  "tags": [
+    "karma",
+    "happiness",
+    "suffering",
+    "speech"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:57:24.709Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0857,
+    "output_tokens": 2265
+  },
+  "passages": [
+    {
+      "from": "an10.187:1.1",
+      "to": "an10.187:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Monks, I'll teach you what ends in suffering, and what ends in happiness. Listen, and pay close attention.",
+      "pali": "“Dukkhudrayañca vo, bhikkhave, dhammaṁ desessāmi sukhudrayañca. Taṁ suṇātha …pe…",
+      "sujato": "“I will teach you the principle that has suffering as outcome, and that which has happiness as outcome. …"
+    },
+    {
+      "from": "an10.187:1.3",
+      "to": "an10.187:1.6",
+      "en": "\"What ends in suffering?\n\n1. Killing living beings\n2. Stealing\n3. Sexual misconduct\n4. Lying\n5. Saying things that turn people against each other\n6. Speaking harshly\n7. Talking nonsense\n8. Wanting what belongs to others\n9. Ill will\n10. Seeing things wrongly\n\n\"This is what ends in suffering.",
+      "pali": "katamo ca, bhikkhave, dukkhudrayo dhammo? Pāṇātipāto …pe… micchādiṭṭhi— ayaṁ vuccati, bhikkhave, dukkhudrayo dhammo.",
+      "sujato": "And what is the principle whose outcome is suffering? Killing living creatures … wrong view. This is the principle whose outcome is suffering."
+    },
+    {
+      "from": "an10.187:2.1",
+      "to": "an10.187:2.4",
+      "en": "\"And what ends in happiness?\n\n1. Not killing living beings\n2. Not stealing\n3. No sexual misconduct\n4. Not lying\n5. Not saying things that turn people against each other\n6. Not speaking harshly\n7. Not talking nonsense\n8. Not wanting what belongs to others\n9. Having no ill will\n10. Seeing clearly\n\n\"This is what ends in happiness.\"\n\n*(Seeing clearly is often called Right View, the first step of the Noble Eightfold Path. Seeing things wrongly is called wrong view.)*",
+      "pali": "Katamo ca, bhikkhave, sukhudrayo dhammo? Pāṇātipātā veramaṇī …pe… sammādiṭṭhi— ayaṁ vuccati, bhikkhave, sukhudrayo dhammo”ti.",
+      "sujato": "And what is the principle whose outcome is happiness? Not killing living creatures … right view. This is the principle whose outcome is happiness.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.187:2.5",
+      "pali": "Dasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli gives only the first and last items of each list (…pe…). The eight in between are filled in from the standard list of ten ways of acting used throughout this part of the Aṅguttara Nikāya. Should they be written out in full, as here?",
+      "The Pāli shortens the opening to \"Listen to this …pe…\". \"Pay close attention\" comes from the standard full formula (sādhukaṁ manasi karotha). The formula's closing \"I will speak\" and the monks' reply are left out.",
+      "The source has no opening narration. \"The Buddha said to the monks\" is supplied from the address \"bhikkhave\", as in the published short talks.",
+      "\"Dhamma\" is singular here (\"the principle\" in Sujato), covering all ten items together. It is translated simply as \"what ends in...\", since \"principle\" adds little for a general reader.",
+      "\"Udraya\" means outcome or result. \"Ends in\" is meant in the sense of \"results in\"; \"leads to\" is a possible alternative.",
+      "The Pāli abbreviates both lists with …pe…, naming only the first and last items (pāṇātipāto … micchādiṭṭhi; pāṇātipātā veramaṇī … sammādiṭṭhi). The draft fills in the standard ten ways of acting from the neighbouring suttas. Is it fine to print all ten without a note?",
+      "Dukkhudraya and sukhudraya mean having suffering or happiness as the outcome. Is 'ends in' the best plain wording, and should it be kept distinct from the wording used for dukkhavipāka and sukhavipāka in the neighbouring sutta?"
+    ]
+  }
+}

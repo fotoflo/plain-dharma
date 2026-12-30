@@ -1,0 +1,76 @@
+{
+  "uid": "an7.5",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Kinds of Wealth",
+  "subtitle": "The Buddha lists seven kinds of wealth, and says who isn't poor. Told in plain modern English.",
+  "pali_name": "Saṅkhittadhanasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "faith",
+    "generosity",
+    "wisdom",
+    "money"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:50:56.464Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0784,
+    "output_tokens": 1652
+  },
+  "passages": [
+    {
+      "from": "an7.5:1.1",
+      "to": "an7.5:1.4",
+      "en": "\"Monks, there are seven kinds of wealth. Which seven?\n\n1. Faith\n2. Good conduct\n3. A sense of shame about doing wrong\n4. A fear of doing wrong\n5. Learning\n6. Generosity\n7. Wisdom\n\n\"Those are the seven kinds of wealth.",
+      "pali": "“Sattimāni, bhikkhave, dhanāni. Katamāni satta? Saddhādhanaṁ, sīladhanaṁ, hirīdhanaṁ, ottappadhanaṁ, sutadhanaṁ, cāgadhanaṁ, paññādhanaṁ. Imāni kho, bhikkhave, satta dhanānīti.",
+      "sujato": "“Mendicants, there are these seven kinds of wealth. What seven? The wealth of faith, ethics, conscience, prudence, learning, generosity, and wisdom. These are the seven kinds of wealth."
+    },
+    {
+      "from": "an7.5:2.1",
+      "to": "an7.5:2.4",
+      "en": "> \"The wealth of faith, the wealth of good conduct,  \n> the wealth of shame and of fear of doing wrong,  \n> the wealth of learning, and generosity,  \n> and wisdom, the seventh kind of wealth:",
+      "pali": "Saddhādhanaṁ sīladhanaṁ, hirī ottappiyaṁ dhanaṁ; Sutadhanañca cāgo ca, paññā ve sattamaṁ dhanaṁ.",
+      "sujato": "Faith and ethical conduct are kinds of wealth, as are conscience and prudence, learning and generosity, and wisdom is the seventh kind of wealth."
+    },
+    {
+      "from": "an7.5:3.1",
+      "to": "an7.5:3.4",
+      "en": "> \"whoever has these kinds of wealth,  \n> whether a woman or a man,  \n> is not poor, people say.  \n> Their life is not wasted.",
+      "pali": "Yassa ete dhanā atthi, itthiyā purisassa vā; Adaliddoti taṁ āhu, amoghaṁ tassa jīvitaṁ.",
+      "sujato": "When a woman or man has these kinds of wealth, they’re said to be prosperous, their life is not in vain."
+    },
+    {
+      "from": "an7.5:4.1",
+      "to": "an7.5:4.4",
+      "en": "> \"So if you're wise, give yourself  \n> to faith and good conduct,  \n> to trust, and to seeing the teaching,  \n> remembering what the Buddhas taught.\"",
+      "pali": "Tasmā saddhañca sīlañca, Pasādaṁ dhammadassanaṁ; Anuyuñjetha medhāvī, Saraṁ buddhāna sāsanan”ti.",
+      "sujato": "So let the wise devote themselves to faith, ethical behavior, confidence, and insight into the teaching, remembering the instructions of the Buddhas.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.5:4.5",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Hirī and ottappa (1.3, 2.2): these are close in meaning. I followed the usual distinction, shame about doing wrong and fear of doing wrong. Sujato has 'conscience' and 'prudence'.",
+      "Pasādaṁ (4.2): this can mean confidence, trust, or a clear and settled heart. Since it stands beside saddhā (faith), I used 'trust' to keep the two separate.",
+      "Dhammadassanaṁ (4.2): this could be seeing the teaching or seeing the truth of how things are. I chose 'seeing the teaching', which is close to Sujato's reading.",
+      "Adaliddo (3.3): this literally means 'not poor'. I kept the negative, where Sujato has 'prosperous'.",
+      "an7.5:4.2 dhammadassanaṁ: the draft has \"seeing the teaching\". It could also mean seeing the truth, or how things are (the insight of a stream-enterer). Is \"the teaching\" the best choice here?",
+      "an7.5:4.2 pasādaṁ: the draft has \"trust\", next to \"faith\" for saddhā. Is that distinct enough, or would \"confidence\" be clearer for a settled, clear trust?"
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "uid": "sn48.24",
+  "status": "AI draft, not reviewed",
+  "title": "Five Strengths and Twelve Kinds of People",
+  "subtitle": "The Buddha ranks people on the path by how strong five inner abilities are in them, from the fully awakened down to those who follow by faith. Told in plain modern English.",
+  "pali_name": "Ekabījīsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "faith",
+    "wisdom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:55:23.944Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1317,
+    "output_tokens": 4401
+  },
+  "passages": [
+    {
+      "from": "sn48.24:1.1",
+      "to": "sn48.24:1.4",
+      "en": "The Buddha said to the monks:\n\n\"There are five abilities. Which five?\n\n1. \"Faith\n2. \"Energy\n3. \"Mindfulness\n4. \"Deep focus\n5. \"Wisdom\n\n\"Those are the five abilities.",
+      "pali": "“Pañcimāni, bhikkhave, indriyāni. Katamāni pañca? Saddhindriyaṁ …pe… paññindriyaṁ— imāni kho, bhikkhave, pañcindriyāni.",
+      "sujato": "“Mendicants, there are these five faculties. What five? The faculties of faith, energy, mindfulness, immersion, and wisdom. These are the five faculties."
+    },
+    {
+      "from": "sn48.24:1.5",
+      "to": "sn48.24:1.5",
+      "en": "\"When these five are complete and full in someone, that person is fully awakened. That's the top of this list. With each step down, the five are weaker than in the step before:\n\n1. \"Someone who is **fully awakened**.\n2. \"Someone who reaches final nirvana **in the gap between lives**.\n3. \"Someone who reaches final nirvana **on landing** in the next life.\n4. \"Someone who reaches final nirvana **without having to work hard at it**.\n5. \"Someone who reaches final nirvana **by working hard at it**.\n6. \"Someone who **goes upstream**, all the way to the Akaniṭṭha heaven.\n7. \"Someone who will **come back to this world just once**.\n8. \"Someone with **one seed**.\n9. \"Someone who goes **from one family to another**.\n10. \"Someone who will be reborn **seven times at most**.\n11. \"Someone who **follows the teaching**.\n12. \"Someone who **follows by faith**.\"\n\n*(Numbers 2 to 6 are the \"non-returners,\" who never come back to this world. Akaniṭṭha is the highest of the heavens where they can be reborn.)*\n\n*(Other talks explain that \"one seed\" means one more human life, and \"from one family to another\" means two or three more lives.)*",
+      "pali": "Imesaṁ kho, bhikkhave, pañcannaṁ indriyānaṁ samattā paripūrattā arahaṁ hoti, tato mudutarehi antarāparinibbāyī hoti, tato mudutarehi upahaccaparinibbāyī hoti, tato mudutarehi asaṅkhāraparinibbāyī hoti, tato mudutarehi sasaṅkhāraparinibbāyī hoti, tato mudutarehi uddhaṁsoto hoti akaniṭṭhagāmī, tato mudutarehi sakadāgāmī hoti, tato mudutarehi ekabījī hoti, tato mudutarehi kolaṅkolo hoti, tato mudutarehi sattakkhattuparamo hoti, tato mudutarehi dhammānusārī hoti, tato mudutarehi saddhānusārī hotī”ti.",
+      "sujato": "Someone who has completed and fulfilled these five faculties is a perfected one. If they are weaker than that, they’re one who is extinguished between one life and the next … one who is extinguished upon landing … one who is extinguished without extra effort … one who is extinguished with extra effort … one who heads upstream, going to the Akaniṭṭha realm … a once-returner … a one-seeder … one who goes from family to family … one who has seven rebirths at most … a follower of teachings … a follower by faith.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn48.24:1.6",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn48.24:1.5",
+        "problem": "The lead-in is stiff and hard to follow (\"the person is the next one on this list, and so on down\"), \"comes back once\" doesn't say where to, and several items repeat Sujato's wording (\"between one life and the next\", \"without extra effort\", \"with extra effort\", \"heads upstream, going\", \"goes from family to family\").",
+        "pali": "samattā paripūrattā arahaṁ hoti, tato mudutarehi antarāparinibbāyī hoti … asaṅkhāraparinibbāyī … sasaṅkhāraparinibbāyī … uddhaṁsoto hoti akaniṭṭhagāmī … sakadāgāmī … kolaṅkolo",
+        "before": "\"Someone in whom these five are complete and full is fully awakened. If they're weaker than that, the person is the next one on this list, and so on down, with the five abilities weaker at each step:\n\n1. \"Someone **fully awakened**.\n2. \"Someone who reaches final nirvana **between one life and the next**.\n3. \"Someone who reaches final nirvana **on landing** in the next life.\n4. \"Someone who reaches final nirvana **without extra effort**.\n5. \"Someone who reaches final nirvana **with extra effort**.\n6. \"Someone who **heads upstream**, going all the way to the Akaniṭṭha heaven.\n7. \"Someone who **comes back once**.\n8. \"Someone with **one seed left**.\n9. \"Someone who **goes from family to family**.\n10. \"Someone who will be reborn **seven times at most**.\n11. \"Someone who **follows the teaching**.\n12. \"Someone who **follows by faith**.\"\n\n*(Numbers 2 to 6 are the \"non-returners,\" who never come back to this world. Akaniṭṭha is the highest of the heavens where they can be reborn.)*\n\n*(Other talks explain that \"one seed\" means one more human life, and \"from family to family\" means two or three more lives.)*"
+      }
+    ],
+    "open_questions": [
+      "antarāparinibbāyī: taken as reaching final nirvana between one life and the next, the natural sense of antarā and Sujato's reading. The Theravāda commentaries instead say it happens in the first half of the next life, in a pure abode.",
+      "upahaccaparinibbāyī: taken as 'on landing', following the simile of the flying spark in AN 7.55. The commentaries explain it as after the midpoint of that life.",
+      "asaṅkhāra / sasaṅkhāra: translated as 'without / with extra effort'. AN 4.169 links the difference to the kind of practice used, so the exact sense of saṅkhāra here is open to debate.",
+      "dhammānusārī: 'follows the teaching' takes dhamma as the teaching. It could also mean one who follows principles or their own understanding, in contrast with one who follows by faith.",
+      "indriya: translated as 'abilities', since the house word list gives no term (often 'faculties'). The title uses 'strengths' informally, which could be confused with the five powers (bala). Should the site settle on one word for both the title and the text?",
+      "The setting line 'The Buddha said to the monks' is supplied from the address 'bhikkhave', as in the published talks. The Pāli of this sutta gives no speaker or place.",
+      "antarāparinibbāyī and upahaccaparinibbāyī: the draft reads these as reaching final nirvana between lives and on landing in the next life, which fits the spark similes in AN 7.55. The Theravāda commentaries instead take them as reaching it in the first half of the next life, and after its midpoint. Which reading should the site follow?",
+      "asaṅkhāraparinibbāyī and sasaṅkhāraparinibbāyī: is \"without having to work hard at it\" / \"by working hard at it\" the best plain wording? AN 4.169 links the difference to the kind of practice: pleasant deep meditation, or reflecting on things like the body's ugliness and death.",
+      "The title says \"Five Strengths\" but the text says \"abilities\" for indriya. \"Strengths\" could be confused with the five powers (bala), a separate list. Consider \"Five Abilities and Twelve Kinds of People\"."
+    ]
+  }
+}

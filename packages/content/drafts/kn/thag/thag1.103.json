@@ -1,0 +1,53 @@
+{
+  "uid": "thag1.103",
+  "status": "AI draft, not reviewed",
+  "title": "No Need of This",
+  "subtitle": "A short poem by the monk Bandhura, who has tasted something better. Told in plain modern English.",
+  "pali_name": "Bandhurattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "simple living",
+    "happiness",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:12:35.288Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0569,
+    "output_tokens": 1266
+  },
+  "passages": [
+    {
+      "from": "thag1.103:1.1",
+      "to": "thag1.103:1.4",
+      "en": "> \"I don't need this.  \n> I'm happy, filled with the taste of the teaching.  \n> I've drunk the finest taste, the best there is,  \n> and I won't have anything to do with poison.\"",
+      "pali": "“Nāhaṁ etena atthiko, Sukhito dhammarasena tappito; Pitvā rasaggamuttamaṁ, Na ca kāhāmi visena santhavan”ti.",
+      "sujato": "I have no need of this— I’m happy and satisfied with the sweet teaching. I’ve drunk the best, the supreme nectar: I won’t go near poison."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.103:1.5",
+      "pali": "… Bandhuro thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The verse doesn't say what \"this\" (etena) refers to, or who Bandhura is speaking to. The translation leaves it open. Should the page add a note from the traditional commentary, once that has been checked?",
+      "\"Rasa\" can mean taste, flavour, juice or essence. It is translated as \"taste\" both times, to keep the link between dhammarasena and rasaggamuttamaṁ. Sujato has \"sweet teaching\" and \"nectar\".",
+      "\"Santhava\" means closeness or familiarity, so the last line is literally \"I will not make friends with poison\". \"Won't have anything to do with\" keeps that sense. The verse doesn't explain what the poison stands for.",
+      "The verse never says what \"this\" (etena) is. As I recall, the commentary's background story has Bandhura turning down material support, but I haven't checked the text. Should an italic note say so, or should \"this\" stay open as in the Pāli?",
+      "\"Visena santhavaṁ\" is literally closeness or familiarity with poison. The draft's \"won't have anything to do with poison\" fits, but a Pāli reader may want to confirm that \"poison\" should stay an unexplained image for worldly pleasures or gains."
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "uid": "sn10.9",
+  "status": "AI draft, not reviewed",
+  "title": "The Nun Sukkā and the Sleeping City",
+  "subtitle": "A spirit goes through the streets of Rājagaha, asking why people sleep while a nun is teaching. Told in plain modern English.",
+  "pali_name": "Paṭhamasukkāsutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "women",
+    "teachers",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:24:26.318Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0985,
+    "output_tokens": 2737
+  },
+  "passages": [
+    {
+      "from": "sn10.9:1.1",
+      "to": "sn10.9:1.2",
+      "en": "The Buddha was staying near Rājagaha, in the Bamboo Grove, at a place where people fed the squirrels. At that time a nun named Sukkā was teaching, with a large crowd gathered around her.",
+      "pali": "Ekaṁ samayaṁ bhagavā rājagahe viharati veḷuvane kalandakanivāpe. Tena kho pana samayena sukkā bhikkhunī mahatiyā parisāya parivutā dhammaṁ deseti.",
+      "sujato": "At one time the Buddha was staying near Rājagaha in the Bamboo Grove, the squirrels’ feeding ground. Now, at that time the nun Sukkā was teaching Dhamma, surrounded by a large assembly."
+    },
+    {
+      "from": "sn10.9:1.3",
+      "to": "sn10.9:1.3",
+      "en": "A spirit who had great faith in Sukkā went through Rājagaha, from street to street and from square to square, speaking these verses:\n\n*(The Pāli word for this kind of spirit is \"yakkha.\")*",
+      "pali": "Atha kho sukkāya bhikkhuniyā abhippasanno yakkho rājagahe rathikāya rathikaṁ siṅghāṭakena siṅghāṭakaṁ upasaṅkamitvā tāyaṁ velāyaṁ imā gāthāyo abhāsi:",
+      "sujato": "Then a native spirit was so devoted to Sukkā that he went from street to street and from square to square, and on that occasion recited these verses:"
+    },
+    {
+      "from": "sn10.9:2.1",
+      "to": "sn10.9:2.4",
+      "en": "> \"What's wrong with these people in Rājagaha?  \n> They lie there as if they're drunk on honey wine!  \n> They don't go to sit with Sukkā  \n> while she teaches the deathless state.",
+      "pali": "“Kiṁ me katā rājagahe manussā, Madhupītāva seyare; Ye sukkaṁ na payirupāsanti, Desentiṁ amataṁ padaṁ.",
+      "sujato": "“What’s up with these people in Rājagaha? They sleep like they’ve been drinking mead! They don’t attend on Sukkā as she’s teaching the state free of death."
+    },
+    {
+      "from": "sn10.9:3.1",
+      "to": "sn10.9:3.4",
+      "en": "> \"But it's a teaching you'd never turn away from.  \n> It's delicious just as it is, and it gives strength.  \n> The wise, I think, drink it in,  \n> like travelers drinking rain from a cloud.\"",
+      "pali": "Tañca pana appaṭivānīyaṁ, Asecanakamojavaṁ; Pivanti maññe sappaññā, Valāhakamiva panthagū”ti.",
+      "sujato": "But the wise— it’s as if they drink it up, so irresistible, delectable, and nutritious, like travelers enjoying a cool cloud.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn10.9:2.1",
+        "problem": "\"The way to the deathless\" adds a path that the Pāli doesn't mention: she is teaching the deathless state itself.",
+        "pali": "Desentiṁ amataṁ padaṁ",
+        "before": "> \"What's wrong with these people in Rājagaha?  \n> They lie there as if they're drunk on honey wine!  \n> They don't go to sit with Sukkā  \n> while she teaches the way to the deathless."
+      },
+      {
+        "from": "sn10.9:3.1",
+        "problem": "\"No one could turn that teaching away\" sounds as if the teaching can't be stopped or sent off, but the word means that it never makes a listener want to turn away from it.",
+        "pali": "Tañca pana appaṭivānīyaṁ",
+        "before": "> \"But no one could turn that teaching away.  \n> It's delicious just as it is, and it gives strength.  \n> The wise, I think, drink it in,  \n> like travelers drinking rain from a cloud.\""
+      }
+    ],
+    "open_questions": [
+      "2.4 amataṁ padaṁ: 'pada' can mean a state, a place, or a path or step. Sujato has 'the state free of death'. The draft says 'the way to the deathless'; 'the deathless state' is equally possible and may be closer.",
+      "3.1 appaṭivānīyaṁ: read as 'not to be turned away or refused', said of the teaching. It could also mean that one never tires of it. Sujato has 'irresistible'.",
+      "3.2 asecanakaṁ: literally 'unmixed', needing nothing added, and so delicious in itself. The draft gives both senses with 'delicious just as it is'. Ojavaṁ is taken as 'nourishing, strength-giving'.",
+      "3.4 valāhakamiva panthagū: the Pāli only says 'like travelers a cloud'. The draft takes the verb 'drink' from the line before and supplies 'rain'. Sujato has travelers enjoying a cool cloud.",
+      "2.2 madhupītāva: madhu can mean honey or a sweet alcoholic drink. The draft uses 'honey wine', since the point is that they lie there as if drunk.",
+      "amataṁ padaṁ (2.4): pada can mean 'state', 'place' or 'path'. Because amataṁ is an adjective here, I read it as 'the deathless state'. Should 'the way to the deathless' be kept as an alternative?",
+      "appaṭivānīyaṁ (3.1): I read this as something a listener never turns away from or tires of, which fits the food and drink image. It could also be taken as 'irresistible' or 'not to be refused'. Which should the plain wording favour?",
+      "maññe (3.3): this can be 'I think', as in the draft, or 'as if' ('it's as if the wise drink it'). Which is better here?"
+    ]
+  }
+}

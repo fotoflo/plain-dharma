@@ -1,0 +1,101 @@
+{
+  "uid": "iti14",
+  "status": "AI draft, not reviewed",
+  "title": "The Thing That Keeps Us Wandering",
+  "subtitle": "The Buddha names the one thing that does most to keep people going from life to life. Told in plain modern English.",
+  "pali_name": "Avijjānīvaraṇasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "rebirth",
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:22:11.096Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0903,
+    "output_tokens": 2229
+  },
+  "passages": [
+    {
+      "from": "iti14:1.1",
+      "to": "iti14:1.1",
+      "en": "This was said by the Buddha, the fully awakened one. This is how I heard it:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti14:2.1",
+      "to": "iti14:2.2",
+      "en": "\"Monks, I don't see any other single thing that covers people over and keeps them running on and wandering from life to life for so long, the way ignorance does. Covered over by ignorance, people run on and wander from life to life for a very long time.\"\n\n*(Ignorance here means not understanding how things really are.)*",
+      "pali": "“Nāhaṁ, bhikkhave, aññaṁ ekanīvaraṇampi samanupassāmi yena nīvaraṇena nivutā pajā dīgharattaṁ sandhāvanti saṁsaranti yathayidaṁ, bhikkhave, avijjānīvaraṇaṁ. Avijjānīvaraṇena hi, bhikkhave, nivutā pajā dīgharattaṁ sandhāvanti saṁsarantī”ti.",
+      "sujato": "“Mendicants, I do not see a single shroud, shrouded by which people wander and transmigrate for a long time like the shroud of ignorance. Shrouded by ignorance, people wander and transmigrate for a long time.”"
+    },
+    {
+      "from": "iti14:2.3",
+      "to": "iti14:2.4",
+      "en": "That's what the Buddha said. And about this, there's a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti14:3.1",
+      "to": "iti14:3.4",
+      "en": "> \"There is no other single thing  \n> that covers people the way confusion does.  \n> Wrapped up in it,  \n> they wander on, day and night.",
+      "pali": "“Natthañño ekadhammopi, yenevaṁ nivutā pajā; Saṁsaranti ahorattaṁ, yathā mohena āvutā.",
+      "sujato": "“There is no other thing that shrouds people like ignorance. Veiled by delusion, they transmigrate day and night."
+    },
+    {
+      "from": "iti14:4.1",
+      "to": "iti14:4.4",
+      "en": "> \"But those who have let confusion go  \n> and broken through the mass of darkness  \n> don't wander on again.  \n> The cause of it isn't found in them.\"",
+      "pali": "Ye ca mohaṁ pahantvāna, tamokhandhaṁ padālayuṁ; Na te puna saṁsaranti, hetu tesaṁ na vijjatī”ti.",
+      "sujato": "Those who have given up delusion, shattering the mass of darkness, wander no more, the root is not found in them.”"
+    },
+    {
+      "from": "iti14:5.1",
+      "to": "iti14:5.1",
+      "en": "This too was said by the Buddha. That is how I heard it.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti14:5.2",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti14:1.1",
+        "problem": "\"He was fully awakened when he said it\" turns a title of the Buddha into a claim about the time of speaking, which the Pāli does not make.",
+        "pali": "vuttaṁ hetaṁ bhagavatā vuttamarahatā",
+        "before": "The Buddha said this. He was fully awakened when he said it, and this is how I heard it:"
+      },
+      {
+        "from": "iti14:3.1",
+        "problem": "\"Covers people so and keeps them wandering day and night as being wrapped in confusion\" is tangled English that a reader would not follow the first time, and it hides the plain comparison with confusion.",
+        "pali": "yenevaṁ nivutā pajā; saṁsaranti ahorattaṁ, yathā mohena āvutā",
+        "before": "> \"There is no other single thing  \n> that covers people so  \n> and keeps them wandering day and night  \n> as being wrapped in confusion."
+      }
+    ],
+    "open_questions": [
+      "Nīvaraṇa can mean a covering or an obstacle (it is the word used for the five hindrances). I chose 'covers over' because nivutā ('covered, enveloped') and āvutā in the verse support it.",
+      "In 4.4, hetu ('cause') is not specified. I take it as the cause of wandering on, which is ignorance or confusion, and translate it as 'the cause of it'.",
+      "Saṁsaranti literally means 'wander on'. I added 'from life to life' in the prose to make the reference to rebirth clear to a new reader.",
+      "Avijjā is translated as 'ignorance' and moha as 'confusion', to keep the two Pāli words distinct. The verse uses moha for what the prose calls avijjā.",
+      "nīvaraṇa is the usual word for a 'hindrance' or 'obstacle', but with nivuta it can also mean a covering. The draft uses 'covers over', which fits the verse's āvuta ('wrapped'). Should the sense of an obstacle be brought out as well?"
+    ]
+  }
+}

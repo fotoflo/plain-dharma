@@ -1,0 +1,105 @@
+{
+  "uid": "ud2.7",
+  "status": "AI draft, not reviewed",
+  "title": "The Death of an Only Son",
+  "subtitle": "A grieving father and his friends come to the Buddha with wet clothes and wet hair. Told in plain modern English.",
+  "pali_name": "Ekaputtakasutta",
+  "category": "Life and death",
+  "tags": [
+    "grief",
+    "death",
+    "craving",
+    "family"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:08:36.633Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1184,
+    "output_tokens": 3265
+  },
+  "passages": [
+    {
+      "from": "ud2.7:1.1",
+      "to": "ud2.7:1.3",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery given by Anāthapiṇḍika. At that time, the only son of one of his followers, an ordinary man and not a monk, had just died. The man had loved him dearly.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena aññatarassa upāsakassa ekaputtako piyo manāpo kālaṅkato hoti.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Now at that time a certain lay follower’s dear and beloved only child passed away."
+    },
+    {
+      "from": "ud2.7:2.1",
+      "to": "ud2.7:2.2",
+      "en": "In the middle of the day, a number of the Buddha's followers came to see him. Their clothes were wet, and so was their hair. They bowed and sat down respectfully to one side.\n\n\"Why have you come here in the middle of the day,\" the Buddha asked them, \"with wet clothes and wet hair?\"",
+      "pali": "Atha kho sambahulā upāsakā allavatthā allakesā divā divassa yena bhagavā tenupasaṅkamiṁsu; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdiṁsu. Ekamantaṁ nisinne kho te upāsake bhagavā etadavoca: “kiṁ nu kho tumhe, upāsakā, allavatthā allakesā idhūpasaṅkamantā divā divassā”ti?",
+      "sujato": "Then in the middle of the day several lay followers with wet clothes and hair went up to the Buddha, bowed, and sat down to one side. The Buddha said to them: “Why, lay followers, have you come here in the middle of the day with wet clothes and hair?”"
+    },
+    {
+      "from": "ud2.7:3.1",
+      "to": "ud2.7:3.3",
+      "en": "The father answered, \"Sir, my only son has died. I loved him dearly. That's why we've come here in the middle of the day with wet clothes and wet hair.\"",
+      "pali": "Evaṁ vutte, so upāsako bhagavantaṁ etadavoca: “mayhaṁ kho, bhante, ekaputtako piyo manāpo kālaṅkato. Tena mayaṁ allavatthā allakesā idhūpasaṅkamantā divā divassā”ti.",
+      "sujato": "The lay follower replied, “Sir, my dear and beloved only child has passed away. That’s why we came here in the middle of the day with wet clothes and hair.”"
+    },
+    {
+      "from": "ud2.7:4.1",
+      "to": "ud2.7:4.1",
+      "en": "The Buddha understood what this meant, and he spoke these lines from the heart:",
+      "pali": "Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi:",
+      "sujato": "Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment:"
+    },
+    {
+      "from": "ud2.7:5.1",
+      "to": "ud2.7:5.4",
+      "en": "> \"Tied to the pleasure of what seems dear,  \n> crowds of gods, and many human beings,  \n> miserable and worn out,  \n> fall into the power of the King of Death.",
+      "pali": "“Piyarūpassādagadhitāse, Devakāyā puthu manussā ca; Aghāvino parijunnā, Maccurājassa vasaṁ gacchanti.",
+      "sujato": "“Hosts of gods and most human beings are bound to what seems dear and pleasant. Gloomy and exhausted, they fall under the sway of the King of Death."
+    },
+    {
+      "from": "ud2.7:6.1",
+      "to": "ud2.7:6.4",
+      "en": "> \"But those who take care, day and night,  \n> and let go of what seems dear,  \n> dig up the root of misery,  \n> Death's bait, so hard to get past.\"",
+      "pali": "Ye ve divā ca ratto ca, Appamattā jahanti piyarūpaṁ; Te ve khaṇanti aghamūlaṁ, Maccuno āmisaṁ durativattan”ti.",
+      "sujato": "The diligent, who day and night give up what seems pleasant, dig out the root of gloom— Death’s bait so hard to escape.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud2.7:6.5",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ud2.7:2.1",
+        "problem": "\"These followers\" points back to a group that hasn't been introduced (only one follower has been mentioned), while the Pāli simply brings in several lay followers here.",
+        "pali": "sambahulā upāsakā",
+        "before": "In the middle of the day, a number of these followers came to see the Buddha. Their clothes were wet, and so was their hair. They bowed and sat down respectfully to one side.\n\n\"Why have you come here in the middle of the day,\" the Buddha asked them, \"with wet clothes and wet hair?\""
+      },
+      {
+        "from": "ud2.7:5.1",
+        "problem": "\"Most human beings\" repeats Sujato's wording and claims a majority, but \"puthu\" means many or various.",
+        "pali": "Devakāyā puthu manussā ca",
+        "before": "> \"Tied to the pleasure of what seems dear,  \n> crowds of gods, and most human beings,  \n> miserable and worn out,  \n> fall into the power of the King of Death."
+      }
+    ],
+    "open_questions": [
+      "Ekaputtaka can mean 'only son' or 'only child'. I chose 'son', the usual sense of putta and the sense of Sujato's title, though his text says 'only child'.",
+      "The Pāli doesn't say why their clothes and hair are wet. The usual explanation is that they had bathed after the funeral. I left this out of the text; an editor may want to add a short italic note.",
+      "In 5.2, puthu ('many', 'most' or 'ordinary') can be taken with the gods or with the human beings. I followed the reading 'most human beings', as Sujato does.",
+      "In 5.1, the text reads piyarūpassāda-, 'the pleasure (assāda) of what seems dear'. Some editions have piyarūpasāta-, 'what seems dear and pleasant', which is closer to Sujato's English. I translated the text as given.",
+      "In 5.3 and 6.3, agha can mean misery, pain or wrong. I used 'miserable' and 'misery' to keep the link between the two verses.",
+      "In 5.2, should \"puthu\" be read as \"many\" (chosen here), or as \"ordinary, unawakened\" people, as in \"puthujjana\"? Sujato has \"most\".",
+      "The subtitle calls the others the father's \"friends\", but the Pāli only says they were lay followers. Would \"A grieving father and other followers come to the Buddha...\" be safer?",
+      "The talk never says why their clothes and hair are wet. It is usually understood as bathing after the funeral. Should a short italic note say so, or should it stay unexplained as in the Pāli?"
+    ]
+  }
+}

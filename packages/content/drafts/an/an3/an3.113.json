@@ -1,0 +1,78 @@
+{
+  "uid": "an3.113",
+  "status": "AI draft, not reviewed",
+  "title": "Three People Headed for Hell",
+  "subtitle": "The Buddha names three people who will go to hell unless they give up what they're doing. Told in plain modern English.",
+  "pali_name": "Āpāyikasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "sex",
+    "heaven and hell",
+    "honesty",
+    "speech",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:44:30.977Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0764,
+    "output_tokens": 1925
+  },
+  "passages": [
+    {
+      "from": "an3.113:1.1",
+      "to": "an3.113:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Three people are headed for a place of misery, headed for hell, if they don't give this up. Which three?",
+      "pali": "“Tayome, bhikkhave, āpāyikā nerayikā idamappahāya. Katame tayo?",
+      "sujato": "“Mendicants, these three are bound for a place of loss, bound for hell, if they don’t give up this fault. What three?"
+    },
+    {
+      "from": "an3.113:1.3",
+      "to": "an3.113:1.5",
+      "en": "1. \"Someone who isn't celibate, but claims to be.\n2. \"Someone who makes a baseless accusation that a person has broken their celibacy, when that person is living a pure, celibate life.\n3. \"Someone who says and believes, 'There's no harm in chasing pleasure,' and so dives right into it.",
+      "pali": "Yo ca abrahmacārī brahmacāripaṭiñño, yo ca suddhaṁ brahmacariyaṁ carantaṁ amūlakena abrahmacariyena anuddhaṁseti, yo cāyaṁ evaṁvādī evaṁdiṭṭhi: ‘natthi kāmesu doso’ti, so tāya kāmesu pātabyataṁ āpajjati.",
+      "sujato": "Someone who is unchaste, but claims to be chaste; someone who makes a groundless accusation of unchastity against a person whose chastity is pure; and someone who has the view, ‘There is nothing wrong with sensual pleasures,’ so they throw themselves into sensual pleasures."
+    },
+    {
+      "from": "an3.113:1.6",
+      "to": "an3.113:1.6",
+      "en": "\"Those are the three people who are headed for a place of misery, headed for hell, if they don't give this up.\"",
+      "pali": "Ime kho, bhikkhave, tayo āpāyikā nerayikā idamappahāyā”ti.",
+      "sujato": "These are the three who are bound for a place of loss, bound for hell, if they don’t give up this fault.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.113:1.7",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an3.113:1.3",
+        "problem": "In item 2 \"completely\" is not in the Pāli and \"with no grounds for it\" can be misread as attached to celibacy, while in item 3 \"There's nothing wrong with sensory pleasures\" is stiff and nearly repeats Sujato's line.",
+        "pali": "suddhaṁ brahmacariyaṁ carantaṁ amūlakena abrahmacariyena anuddhaṁseti; natthi kāmesu doso",
+        "before": "1. \"Someone who isn't celibate, but claims to be.\n2. \"Someone who accuses a person of breaking celibacy, with no grounds for it, when that person is living a completely pure celibate life.\n3. \"Someone who says and believes, 'There's nothing wrong with sensory pleasures,' and so dives right into them."
+      }
+    ],
+    "open_questions": [
+      "1.1: The segments given have no opening line naming the speaker. \"The Buddha said to the monks\" is supplied from the address \"bhikkhave\" and the form of the published talks.",
+      "1.1 and 1.6: \"idamappahāya\" says only \"not having given this up\". It is kept as \"this\", where Sujato adds \"fault\". It is read as covering each person's own conduct or view.",
+      "1.3 and 1.4: \"brahmacariya\" can mean the holy life in general or celibacy in particular. Celibacy is chosen because \"abrahmacariya\" as the content of an accusation normally means sexual activity.",
+      "1.5: \"kāmesu\" can mean sensory pleasures in general or sex in particular. The general sense is kept, though the first two items suggest sex is prominent.",
+      "1.5: \"pātabyataṁ\" is an uncommon word. It is usually explained as \"drinking down\" or indulging without restraint, and some connect it with falling into. \"Dives right into them\" follows the general sense of unrestrained indulgence.",
+      "In 1.5, does kāmesu mean pleasures of the senses in general, or mainly sex, given that the first two items are about celibacy? The correction keeps the general sense, \"pleasure\".",
+      "In 1.5, pātabyataṁ is read here as throwing oneself into pleasures, from the idea of drinking or gulping them down. Is \"dives right into it\" strong enough?"
+    ]
+  }
+}

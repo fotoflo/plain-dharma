@@ -1,0 +1,66 @@
+{
+  "uid": "sn23.11",
+  "status": "AI draft, not reviewed",
+  "title": "What Is Māra?",
+  "subtitle": "A monk named Rādha asks the Buddha what people mean by \"Māra.\" Told in plain modern English.",
+  "pali_name": "Mārasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "not-self"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:21:11.314Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0731,
+    "output_tokens": 1504
+  },
+  "passages": [
+    {
+      "from": "sn23.11:1.1",
+      "to": "sn23.11:1.4",
+      "en": "The Buddha was staying at Sāvatthī. A monk named Rādha, sitting respectfully to one side, said to him:\n\n\"Sir, people talk about 'Māra, Māra.' What is Māra?\"\n\n*(Māra is the tempter in these talks, the one who tries to keep people from waking up.)*",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho āyasmā rādho bhagavantaṁ etadavoca: “‘māro, māro’ti, bhante, vuccati. Katamo nu kho, bhante, māro”ti?",
+      "sujato": "At Sāvatthī. Seated to one side, Venerable Rādha said to the Buddha: “Sir, they speak of ‘Māra’. How is Māra defined?”"
+    },
+    {
+      "from": "sn23.11:1.5",
+      "to": "sn23.11:1.5",
+      "en": "\"The body is Māra, Rādha. Feelings are Māra. Perceptions are Māra. Impulses are Māra. Awareness is Māra.",
+      "pali": "“Rūpaṁ kho, rādha, māro, vedanā māro, saññā māro, saṅkhārā māro, viññāṇaṁ māro.",
+      "sujato": "“Rādha, form is Māra, feeling is Māra, perception is Māra, choices are Māra, consciousness is Māra."
+    },
+    {
+      "from": "sn23.11:1.6",
+      "to": "sn23.11:1.8",
+      "en": "\"When a noble disciple who has learned the teaching sees this, they lose interest in the body. They lose interest in feelings, in perceptions, in impulses, and in awareness.\n\n\"When they lose interest, their wanting fades away. When it fades away, they're free. And when they're free, they know they're free. They know: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "Evaṁ passaṁ, rādha, sutavā ariyasāvako rūpasmimpi nibbindati, vedanāyapi nibbindati, saññāyapi nibbindati, saṅkhāresupi nibbindati, viññāṇasmimpi nibbindati. Nibbindaṁ virajjati; virāgā vimuccati. Vimuttasmiṁ vimuttamiti ñāṇaṁ hoti. ‘Khīṇā jāti, vusitaṁ brahmacariyaṁ, kataṁ karaṇīyaṁ, nāparaṁ itthattāyā’ti pajānātī”ti.",
+      "sujato": "Seeing this, a learned noble disciple grows disillusioned with form, feeling, perception, choices, and consciousness. Being disillusioned, desire fades away. When desire fades away they’re freed. When they’re freed, they know they’re freed. They understand: ‘Rebirth is ended, the spiritual journey has been completed, what had to be done has been done, there is nothing further for this place.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn23.11:1.9",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "nibbindati (1.6) is translated as 'lose interest in'. The Pāli can be stronger, closer to 'be disenchanted with' or even 'be repelled by'. The published talk on not-self uses 'stop being so gripped by'.",
+      "nāparaṁ itthattāya (1.8) follows the wording of the published talks, 'there is no more becoming'. More literally it is 'there is nothing further for this state of being', and the exact sense of the phrase is debated.",
+      "virajjati / virāgā (1.7) has no stated object in the Pāli. 'Their wanting fades away' takes it as the fading of desire, as Sujato does; it can also be read as the person becoming dispassionate.",
+      "1.6 nibbindati: the draft has \"lose interest in\", which is plain and defensible, but the Pāli can be stronger (growing weary of something, or disenchanted with it). Should it be \"grow tired of\" instead? Whichever is chosen should be used the same way across the Rādha talks.",
+      "1.3–1.5 māro: the word can mean the tempter as a being, or death (from the root mar, \"to die\"). The note gives only the tempter, matching the published talks. Should it also mention the link with death, since here Māra is identified with the five khandhas?"
+    ]
+  }
+}

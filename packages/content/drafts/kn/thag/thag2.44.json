@@ -1,0 +1,61 @@
+{
+  "uid": "thag2.44",
+  "status": "AI draft, not reviewed",
+  "title": "Mogharāja on Cold Winter Nights",
+  "subtitle": "A monk with bad skin and a good heart is asked how he'll get through the winter. Told in plain modern English.",
+  "pali_name": "Mogharājattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "simple living",
+    "happiness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:15:27.422Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0767,
+    "output_tokens": 2035
+  },
+  "passages": [
+    {
+      "from": "thag2.44:1.1",
+      "to": "thag2.44:1.4",
+      "en": "> \"Your skin is bad, but your heart is good,  \n> Mogharāja, and your mind is always still.  \n> But the winter nights are cold and dark.  \n> You're a monk. How will you manage?\"",
+      "pali": "“Chavipāpaka cittabhaddaka, Mogharāja satataṁ samāhito; Hemantikasītakālarattiyo, Bhikkhu tvaṁsi kathaṁ karissasi”.",
+      "sujato": "“Your skin is nasty but your heart is good; Mogharāja, you’re always immersed in samādhi. But in the nights of winter, so dark and cold, how will you get by, monk?”"
+    },
+    {
+      "from": "thag2.44:2.1",
+      "to": "thag2.44:2.4",
+      "en": "> \"The fields of Magadha are rich with grain,  \n> all of them, or so I've heard.  \n> I'll sleep covered in straw,  \n> like others who live in comfort.\"",
+      "pali": "“Sampannasassā magadhā, kevalā iti me sutaṁ; Palālacchannako seyyaṁ, yathaññe sukhajīvino”ti.",
+      "sujato": "“I’ve heard that all the Magadhans have an abundance of grain. I’ll make my bed under a thatched roof, just like those who live in comfort.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.44:2.5",
+      "pali": "… Mogharājā thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.1-1.4: The Pāli doesn't name the speaker of the first verse. The commentary says it is the Buddha. The translation leaves the speaker unnamed.",
+      "1.3: In 'hemantikasītakālarattiyo', 'kāla' can mean 'dark' or 'time' (so 'nights of the cold season'). I followed 'cold and dark', as Sujato does.",
+      "2.3: 'Palālacchannako' literally means 'covered with straw'. I took it as Mogharāja himself being covered in straw, which fits the question about the cold and the mention of plentiful grain. Sujato takes it as sleeping under a thatched roof.",
+      "2.4: 'Yathaññe sukhajīvino' could mean 'like others who live in comfort' (possibly other monks with good lodgings) or 'as comfortably as others do'. The translation keeps the literal comparison and doesn't say who the others are.",
+      "2.3 palālacchannako seyyaṁ: the draft takes this as the monk himself lying down covered in straw (seyyaṁ as a verb, 'I would lie down'). Sujato takes it as a bed under a thatched roof. The draft's reading fits the grammar well, but a Pāli reader should confirm it.",
+      "1.3 hemantikasītakālarattiyo: kāla can mean 'dark' or 'time' ('nights of the cold winter season'). The draft follows 'dark', as Sujato does. Is that the better reading?",
+      "The verses don't name who asks the question. The commentarial tradition says it is the Buddha. The draft leaves the speaker unnamed, which is faithful to the text; should a short note mention the tradition?"
+    ]
+  }
+}

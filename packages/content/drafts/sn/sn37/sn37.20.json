@@ -1,0 +1,55 @@
+{
+  "uid": "sn37.20",
+  "status": "AI draft, not reviewed",
+  "title": "A Woman Who Lives Decently",
+  "subtitle": "The Buddha lists five qualities that lead a woman to be reborn in heaven. Told in plain modern English.",
+  "pali_name": "Susīlasutta",
+  "category": "Life and death",
+  "tags": [
+    "women",
+    "heaven and hell",
+    "rebirth",
+    "faith",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:56:58.130Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0769,
+    "output_tokens": 2360
+  },
+  "passages": [
+    {
+      "from": "sn37.20:1.1",
+      "to": "sn37.20:1.1",
+      "en": "\"When a woman has five qualities, Anuruddha, then after her body breaks up, after death, she's reborn in a good place, in heaven. Which five?\n\n1. She has faith.\n2. She has a sense of shame about doing wrong.\n3. She's afraid of doing wrong.\n4. She lives decently.\n5. She's wise.\n\n\"When a woman has these five qualities, she's reborn in heaven after death.\"",
+      "pali": "“Sīlavā ca hoti, paññavā ca hoti …pe….",
+      "sujato": "“… They’re faithful, conscientious, prudent, ethical, and wise. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn37.20:1.2",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli of this sutta gives only 'she is ethical, and she is wise …pe…'. The rest (Anuruddha as the listener, the rebirth in heaven, and the first three qualities: saddho, hirimā, ottappī) is filled in from memory of the full pattern at the start of this series (SN 37.15), which was not supplied. Sujato's line confirms the five qualities, but not the frame. Please check the frame against SN 37.15.",
+      "Sujato uses 'they', and the supplied Pāli line names no subject. 'A woman' comes from the series, which is about women (mātugāma). Please confirm that you want it stated here.",
+      "'Lives decently' translates sīlavā, which covers ethical conduct as a whole, in speech as well as action. It is close to the house phrase 'acting decently', which is one step of the eightfold path. 'Ethical' would avoid the overlap but is less plain.",
+      "The Pāli given here is only \"Sīlavā ca hoti, paññavā ca hoti …pe…\". The draft fills in the address to Anuruddha, the first three qualities (faith, shame, fear of doing wrong) and the rebirth in heaven from the parallel talks nearby, starting with SN 37.15. This matches my memory of that pattern, but the full text was not supplied, so someone should check it against SN 37.15.",
+      "The passage names Anuruddha but, because the source is abbreviated, never says who is speaking or who he is. Only the subtitle identifies the Buddha as the speaker. Should the site add a short opening line taken from SN 37.15?"
+    ]
+  }
+}

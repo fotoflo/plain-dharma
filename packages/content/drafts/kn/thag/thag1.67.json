@@ -1,0 +1,52 @@
+{
+  "uid": "thag1.67",
+  "status": "AI draft, not reviewed",
+  "title": "No More Lives to Come",
+  "subtitle": "A four-line poem by Ekadhammasavanīya, a senior monk, on being free from rebirth. Told in plain modern English.",
+  "pali_name": "Ekadhammasavanīyattheragāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:11:13.734Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.063,
+    "output_tokens": 1558
+  },
+  "passages": [
+    {
+      "from": "thag1.67:1.1",
+      "to": "thag1.67:1.4",
+      "en": "> \"Everything that stained my mind is burned away.  \n> Every kind of existence is rooted out.  \n> The wandering from birth to birth is over.  \n> Now there are no more lives to come.\"",
+      "pali": "“Kilesā jhāpitā mayhaṁ, bhavā sabbe samūhatā; Vikkhīṇo jātisaṁsāro, natthi dāni punabbhavo”ti.",
+      "sujato": "My defilements have been burnt away <j>by practicing absorption— rebirth into all states of existence is eradicated, transmigration through births is finished, now there’ll be no more future lives."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.67:1.5",
+      "pali": "… Ekadhammasavanīyo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.1 jhāpitā: this is the ordinary Pāli word for 'burned', and I translated only that. It sounds like jhāna (deep meditation), and Sujato brings out the possible wordplay with 'by practicing absorption'. The line doesn't state that method outright, so I left it out.",
+      "1.1 kilesā: usually 'defilements', which the house style avoids. I used 'everything that stained my mind'. Should there be one fixed house wording for this term?",
+      "1.2 bhavā sabbe: literally 'all existences' or 'all states of becoming'. I took it as every kind of existence a being could be reborn into, which agrees with Sujato's reading.",
+      "The verse itself doesn't name its speaker. The name in the subtitle comes from the Pāli title, and 'senior monk' from the name of the collection.",
+      "Line 1.1, \"jhāpitā\": the plain meaning is \"burned\", which the draft follows. Sujato adds \"by practicing absorption\", hearing a play on jhāna (meditation). Should the wordplay be mentioned in a note, or left out as it is now?"
+    ]
+  }
+}

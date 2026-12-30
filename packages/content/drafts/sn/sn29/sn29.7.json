@@ -1,0 +1,57 @@
+{
+  "uid": "sn29.7",
+  "status": "AI draft, not reviewed",
+  "title": "Why Some People Are Reborn as Egg-Born Nāgas",
+  "subtitle": "A monk asks the Buddha how someone comes to be reborn among the nāgas that hatch from eggs. Told in plain modern English.",
+  "pali_name": "Sutasutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:36:39.418Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0695,
+    "output_tokens": 1183
+  },
+  "passages": [
+    {
+      "from": "sn29.7:1.1",
+      "to": "sn29.7:1.3",
+      "en": "This took place at Sāvatthī. A monk sat down to one side and asked the Buddha:\n\n\"Sir, why is it that some people, when their body breaks up after death, are reborn among the egg-born nāgas?\"\n\n*(Nāgas are powerful serpent beings, sometimes called dragons in English. Some of them are born from eggs.)*",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho so bhikkhu bhagavantaṁ etadavoca: “ko nu kho, bhante, hetu, ko paccayo, yena midhekacco kāyassa bhedā paraṁ maraṇā aṇḍajānaṁ nāgānaṁ sahabyataṁ upapajjatī”ti?",
+      "sujato": "At Sāvatthī. Seated to one side, that mendicant said to the Buddha: “Sir, what is the cause, what is the reason why someone, when their body breaks up, after death, is reborn in the company of the egg-born dragons?”"
+    },
+    {
+      "from": "sn29.7:2.1",
+      "to": "sn29.7:2.7",
+      "en": "\"Take someone who does both kinds of things, good and bad, with their body, their words, and their mind. They've heard, 'The egg-born nāgas live long, they're beautiful, and they're very happy.' And they think, 'If only I could be reborn among the egg-born nāgas when my body breaks up after death!'\n\n\"Then, when their body breaks up after death, they are reborn among the egg-born nāgas.\n\n\"That, monk, is why some people are reborn among the egg-born nāgas when their body breaks up after death.\"",
+      "pali": "“Idha, bhikkhu, ekacco kāyena dvayakārī hoti, vācāya dvayakārī hoti, manasā dvayakārī hoti. Tassa sutaṁ hoti: ‘aṇḍajā nāgā dīghāyukā vaṇṇavanto sukhabahulā’ti. Tassa evaṁ hoti: ‘aho vatāhaṁ kāyassa bhedā paraṁ maraṇā aṇḍajānaṁ nāgānaṁ sahabyataṁ upapajjeyyan’ti. So kāyassa bhedā paraṁ maraṇā aṇḍajānaṁ nāgānaṁ sahabyataṁ upapajjati. Ayaṁ kho, bhikkhu, hetu, ayaṁ paccayo, yena midhekacco kāyassa bhedā paraṁ maraṇā aṇḍajānaṁ nāgānaṁ sahabyataṁ upapajjatī”ti.",
+      "sujato": "“Mendicant, it’s when someone does both kinds of deeds by body, speech, and mind. And they’ve heard: ‘The egg-born dragons are long-lived, beautiful, and very happy.’ They think: ‘If only, when my body breaks up, after death, I would be reborn in the company of the egg-born dragons!’ When their body breaks up, after death, they’re reborn in the company of the egg-born dragons. This is the cause, this is the reason why someone, when their body breaks up, after death, is reborn in the company of the egg-born dragons.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn29.7:2.8",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "\"Dvayakārī\" literally means \"a doer of both\" or \"a doer of two kinds\". The Pāli here doesn't name the two. I followed the usual reading, good and bad deeds, and spelled it out as \"good and bad\" so the sentence makes sense to a new reader.",
+      "I kept \"nāga\" and explained it in a note, where Sujato has \"dragon\". Should the site use \"nāga\", \"dragon\", or \"serpent\" across all the talks in this chapter?",
+      "At 2.1 the Pāli says only dvayakārī, 'a doer of both kinds' or 'one who acts in two ways'. The draft adds 'good and bad' to make this clear. That is the usual understanding, but the words are not in the Pāli: should they stay in the text or move to an italic note?"
+    ]
+  }
+}

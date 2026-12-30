@@ -1,0 +1,52 @@
+{
+  "uid": "thag1.82",
+  "status": "AI draft, not reviewed",
+  "title": "Go Where It's Safe",
+  "subtitle": "A four-line poem from the monk Kassapa's verses, sending a child off with a wish. Told in plain modern English.",
+  "pali_name": "Kassapattheragāthā",
+  "category": "Everyday life",
+  "tags": [
+    "family",
+    "grief"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:11:51.870Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0576,
+    "output_tokens": 1323
+  },
+  "passages": [
+    {
+      "from": "thag1.82:1.1",
+      "to": "thag1.82:1.4",
+      "en": "> \"Wherever there's plenty to eat,  \n> wherever it's peaceful and there's nothing to fear,  \n> go there, my child.  \n> Don't let grief strike you down.\"",
+      "pali": "“Yena yena subhikkhāni, sivāni abhayāni ca; Tena puttaka gacchassu, mā sokāpahato bhavā”ti.",
+      "sujato": "Go, child, to any place where there’s plenty of food, where it’s safe and free of peril— may you not be overcome by sorrow!"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.82:1.5",
+      "pali": "… Kassapo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The verse doesn't say who is speaking. It is listed as Kassapa's, but it addresses someone as 'puttaka' (little son, dear child). The traditional commentary, as I recall it, says these are his mother's words to him as he set out on a journey, which he later repeated as his own verse. I haven't checked this against the commentary, so the talk doesn't name a speaker beyond the subtitle's 'from the monk Kassapa's verses'.",
+      "'Puttaka' is literally 'little son' but is also a general term of affection. I used 'my child', which leaves the relationship open. If the mother's voice is accepted, 'my son' would also work.",
+      "'Sokāpahato' is read here as 'struck down by grief' (soka + apahata). Sujato has 'overcome by sorrow'. The meaning is close either way.",
+      "\"puttaka\" is an affectionate form of \"son\". \"My child\" is acceptable, but \"my son\" would be closer, and as I recall the commentary has the words spoken by Kassapa's mother to her grown son as he sets out. Should the verse say \"my son\", and should the subtitle say \"sending a son off\" instead of \"a child\", which suggests someone young?",
+      "The Pāli verse doesn't say who is speaking. Should the page mention the commentary's story that these are his mother's words, or leave the speaker unnamed as the draft does?"
+    ]
+  }
+}

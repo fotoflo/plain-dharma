@@ -1,0 +1,64 @@
+{
+  "uid": "thag1.7",
+  "status": "AI draft, not reviewed",
+  "title": "Bhalliya's Poem",
+  "subtitle": "A senior monk's short poem about someone who has beaten the army of Death. Told in plain modern English.",
+  "pali_name": "Bhalliyattheragāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "death",
+    "fear",
+    "peace"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:08:20.807Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0735,
+    "output_tokens": 1956
+  },
+  "passages": [
+    {
+      "from": "thag1.7:1.1",
+      "to": "thag1.7:1.4",
+      "en": "> He drove off the army of the King of Death,  \n> the way a great flood sweeps away a flimsy reed bridge.  \n> He has won, and his fears are gone.  \n> He is tamed, he has reached nirvana, and he stands steady.",
+      "pali": "“Yopānudī maccurājassa senaṁ, Naḷasetuṁva sudubbalaṁ mahogho; Vijitāvī apetabheravo hi, Danto so parinibbuto ṭhitatto”ti.",
+      "sujato": "He has cast aside the army of the King of Death, as a fragile bridge of reeds by a great flood. Victorious since his fears have vanished: tame and steadfast, he has become quenched."
+    },
+    {
+      "from": "thag1.7:1.5",
+      "to": "thag1.7:1.5",
+      "en": "That is the poem spoken by the senior monk Bhalliya.",
+      "pali": "Itthaṁ sudaṁ āyasmā bhalliyo thero gāthaṁ abhāsitthāti.",
+      "sujato": "That is how this verse was recited by the senior venerable Bhalliya."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.7:1.1",
+        "problem": "\"Completely at peace\" softens parinibbuto, which says he has reached nirvana, and the note then has to repair it with a Pāli word and an explanation about \"the fires of craving\" that the verse does not contain; the last line also changed the order of the three qualities.",
+        "pali": "Danto so parinibbuto ṭhitatto",
+        "before": "> He drove off the army of the King of Death,  \n> the way a great flood sweeps off a flimsy bridge of reeds.  \n> He has won, and his fears are gone.  \n> He is tamed, steady in himself, and completely at peace.\n\n*(\"Completely at peace\" is parinibbuto in the Pāli, a word related to nirvana: the fires of craving have gone out.)*"
+      }
+    ],
+    "open_questions": [
+      "parinibbuto (1.4): this can describe someone fully awakened and still alive, or someone who has died after awakening. I took it as awakening in life, since it stands beside 'tamed' and 'steady', and explained the word in a note.",
+      "The verse doesn't say who 'he' is. It may be Bhalliya speaking of himself in the third person, or of any awakened person, or of the Buddha. I left it open.",
+      "hi (1.3): Sujato reads it as causal ('since his fears have vanished'). It can also be simply emphatic, so I put the victory and the loss of fear side by side without stating a cause.",
+      "setu (1.2) can mean a bridge or a dam/causeway. I chose 'bridge', as Sujato does; the image of a flood sweeping away something weak works either way.",
+      "parinibbuto (1.4): I read this as nirvana reached in this life, since the verse describes someone tamed and steady. Should it be \"has reached nirvana\", or a more literal \"has gone out, like a fire\"?",
+      "The verse is in the third person (yo ... so). Should it stay \"he\", or be read as a general statement, \"whoever drives off the army of the King of Death\"?"
+    ]
+  }
+}

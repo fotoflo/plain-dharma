@@ -1,0 +1,67 @@
+{
+  "uid": "sn1.63",
+  "status": "AI draft, not reviewed",
+  "title": "What Pulls the World Along",
+  "subtitle": "A short exchange in verse about the one thing that everyone obeys. Told in plain modern English.",
+  "pali_name": "Taṇhāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:49:12.710Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0693,
+    "output_tokens": 1754
+  },
+  "passages": [
+    {
+      "from": "sn1.63:1.1",
+      "to": "sn1.63:1.4",
+      "en": "> \"What is the world led by?  \n> What is it pulled around by?  \n> What one thing  \n> has everyone in its power?\"",
+      "pali": "“Kenassu nīyati loko, kenassu parikassati; Kissassu ekadhammassa, sabbeva vasamanvagū”ti.",
+      "sujato": "“What leads the world on? What drags it around? What is the one thing that has everything under its sway?”"
+    },
+    {
+      "from": "sn1.63:2.1",
+      "to": "sn1.63:2.4",
+      "en": "> \"The world is led by craving.  \n> It's pulled around by craving.  \n> One thing, craving,  \n> has everyone in its power.\"",
+      "pali": "“Taṇhāya nīyati loko, taṇhāya parikassati; Taṇhāya ekadhammassa, sabbeva vasamanvagū”ti.",
+      "sujato": "“Craving leads the world on. Craving drags it around. Craving is the one thing that has everything under its sway.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.63:1.1",
+        "problem": "The third line, \"What is the one thing\", is word for word Sujato's line, though the meaning is right.",
+        "pali": "Kissassu ekadhammassa, sabbeva vasamanvagū",
+        "before": "> \"What is the world led by?  \n> What is it pulled around by?  \n> What is the one thing  \n> that has everyone in its power?\""
+      },
+      {
+        "from": "sn1.63:2.1",
+        "problem": "The third line, \"Craving is the one thing\", is word for word Sujato's line, and it needs to match the reworded question.",
+        "pali": "Taṇhāya ekadhammassa, sabbeva vasamanvagū",
+        "before": "> \"The world is led by craving.  \n> It's pulled around by craving.  \n> Craving is the one thing  \n> that has everyone in its power.\""
+      }
+    ],
+    "open_questions": [
+      "sabbeva (1.4, 2.4) is a masculine plural, 'all' with emphasis. I read it as all beings, so 'everyone'. Sujato has 'everything', which is also possible.",
+      "The Pāli given here doesn't name the speakers. In this part of the Saṁyutta Nikāya, a god asks and the Buddha answers. I left the verses unattributed; you may want to add a short note saying who is speaking.",
+      "parikassati (1.2, 2.2) means 'is dragged or pulled about'. I read it, like nīyati, as passive with 'the world' as its subject.",
+      "sabbeva (sabbe eva, \"all\") is taken here as \"everyone\", meaning all beings; Sujato has \"everything\". The masculine plural fits \"everyone\", but a Pāli reader should confirm.",
+      "The Pāli given does not name the speakers. In this part of the Saṃyutta the questioner is understood to be a deity and the one answering the Buddha. Should the page say so outside the translated text?"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "uid": "an10.143",
+  "status": "AI draft, not reviewed",
+  "title": "What Ends in Suffering, What Ends in Happiness",
+  "subtitle": "Ten things that lead to suffering when they're wrong, and to happiness when they're right. Told in plain modern English.",
+  "pali_name": "Dukkhudrayasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "suffering",
+    "happiness",
+    "cause and effect"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:55:34.063Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.079,
+    "output_tokens": 1892
+  },
+  "passages": [
+    {
+      "from": "an10.143:1.1",
+      "to": "an10.143:1.2",
+      "en": "The Buddha said to the monks:\n\n\"I'll teach you what ends in suffering, and what ends in happiness. Listen, and pay close attention.",
+      "pali": "“Dukkhudrayañca vo, bhikkhave, dhammaṁ desessāmi sukhudrayañca. Taṁ suṇātha …pe…",
+      "sujato": "“I will teach you the principle that has suffering as outcome, and that which has happiness as outcome. …"
+    },
+    {
+      "from": "an10.143:1.3",
+      "to": "an10.143:1.5",
+      "en": "\"What ends in suffering?\n\n1. Seeing wrongly\n2. Living with the wrong intention\n3. Speaking wrongly\n4. Acting wrongly\n5. Earning a living in the wrong way\n6. Making the wrong kind of effort\n7. Being mindful in the wrong way\n8. Focusing in the wrong way\n9. Wrong knowledge\n10. Wrong freedom\n\n\"Monks, this is what ends in suffering.",
+      "pali": "katamo ca, bhikkhave, dukkhudrayo dhammo? Micchādiṭṭhi …pe… micchāvimutti— ayaṁ vuccati, bhikkhave, dukkhudrayo dhammo.",
+      "sujato": "And what is the principle whose outcome is suffering? Wrong view, wrong purpose, wrong speech, wrong action, wrong livelihood, wrong effort, wrong mindfulness, wrong immersion, wrong knowledge, and wrong freedom. This is the principle whose outcome is suffering."
+    },
+    {
+      "from": "an10.143:1.6",
+      "to": "an10.143:1.8",
+      "en": "\"And what ends in happiness?\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n9. Right knowledge\n10. Right freedom\n\n\"Monks, this is what ends in happiness.\"\n\n*(The first eight are often called the Noble Eightfold Path. Here two more are added: right knowledge and right freedom.)*",
+      "pali": "Katamo ca, bhikkhave, sukhudrayo dhammo? Sammādiṭṭhi …pe… sammāvimutti— ayaṁ vuccati, bhikkhave, sukhudrayo dhammo”ti.",
+      "sujato": "And what is the principle whose outcome is happiness? Right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, right immersion, right knowledge, and right freedom. This is the principle whose outcome is happiness.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.143:1.9",
+      "pali": "Dasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.143:1.1",
+        "problem": "The passage closes the quotation although the Buddha keeps speaking without a break into the next passage, so the closing quote mark wrongly suggests a new speaker.",
+        "pali": "Taṁ suṇātha …pe… katamo ca, bhikkhave, dukkhudrayo dhammo?",
+        "before": "The Buddha said to the monks:\n\n\"I'll teach you what ends in suffering, and what ends in happiness. Listen, and pay close attention.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli abbreviates both lists (micchādiṭṭhi …pe… micchāvimutti, and sammādiṭṭhi …pe… sammāvimutti). The eight middle items in each are filled in from the standard list of ten, as Sujato also does.",
+      "The Pāli abbreviates the opening after 'Taṁ suṇātha' ('listen to this'). 'Pay close attention' is filled in from the standard formula. The line 'The Buddha said to the monks' is also supplied, since the text opens directly with his words to the monks.",
+      "Dukkhudraya and sukhudraya mean having suffering or happiness as the outcome. 'Ends in' is used for this. It should not be read as saying that suffering or happiness comes to an end.",
+      "The singular 'dhammo' (principle, thing) covers all ten items together. It is rendered simply as 'what'.",
+      "The house wording for the eightfold path doesn't carry the word 'right' (sammā), so the exact wrong/right pairing with the first list is less visible in items 1 to 8. The closing note partly makes up for this."
+    ]
+  }
+}

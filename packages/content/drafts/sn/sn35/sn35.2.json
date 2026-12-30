@@ -1,0 +1,80 @@
+{
+  "uid": "sn35.2",
+  "status": "AI draft, not reviewed",
+  "title": "The Six Senses Are Suffering",
+  "subtitle": "A short talk on why the eye, the ear, and the other senses aren't your self. Told in plain modern English.",
+  "pali_name": "Ajjhattadukkhasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "not-self",
+    "suffering",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:46:53.307Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1024,
+    "output_tokens": 2991
+  },
+  "passages": [
+    {
+      "from": "sn35.2:1.1",
+      "to": "sn35.2:1.3",
+      "en": "\"Monks, the eye is suffering. Whatever is suffering is not self. And whatever is not self, look at it with clear understanding and see it as it really is: 'This isn't mine. This isn't what I am. This isn't my self.'",
+      "pali": "“Cakkhuṁ, bhikkhave, dukkhaṁ. Yaṁ dukkhaṁ tadanattā; yadanattā taṁ ‘netaṁ mama, nesohamasmi, na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ.",
+      "sujato": "“Mendicants, the eye is suffering. What’s suffering is not-self. And what’s not-self should be truly seen with right understanding like this: ‘This is not mine, I am not this, this is not my self.’"
+    },
+    {
+      "from": "sn35.2:1.4",
+      "to": "sn35.2:1.10",
+      "en": "\"The ear is suffering. The nose is suffering. The tongue is suffering. The body is suffering. The mind is suffering. Whatever is suffering is not self. And whatever is not self, look at it with clear understanding and see it as it really is: 'This isn't mine. This isn't what I am. This isn't my self.'",
+      "pali": "Sotaṁ dukkhaṁ …pe… ghānaṁ dukkhaṁ … jivhā dukkhā … kāyo dukkho … mano dukkho. Yaṁ dukkhaṁ tadanattā; yadanattā taṁ ‘netaṁ mama, nesohamasmi, na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ.",
+      "sujato": "The ear, nose, tongue, body, and mind are suffering. What’s suffering is not-self. And what’s not-self should be truly seen with right understanding like this: ‘This is not mine, I am not this, this is not my self.’"
+    },
+    {
+      "from": "sn35.2:1.11",
+      "to": "sn35.2:1.12",
+      "en": "\"When a well-taught student of the noble ones sees this, they've had enough of the eye, the ear, the nose, the tongue, the body, and the mind. Having had enough, they stop wanting. When the wanting fades, they're free. Once they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "Evaṁ passaṁ …pe… nāparaṁ itthattāyāti pajānātī”ti.",
+      "sujato": "Seeing this … They understand: ‘… there is nothing further for this place.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn35.2:1.13",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn35.2:1.1",
+        "problem": "The last sentence follows Sujato almost word for word (\"what's not-self should be ... seen with right understanding like this\") and is stiff, scholarly English.",
+        "pali": "yadanattā taṁ ... evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ",
+        "before": "\"Monks, the eye is suffering. What is suffering is not self. And what is not self should be seen as it really is, with right understanding, like this: 'This isn't mine. I'm not this. This isn't my self.'"
+      },
+      {
+        "from": "sn35.2:1.4",
+        "problem": "The same sentence is repeated here, again close to Sujato's wording and stiff, and it needs to match the corrected first passage.",
+        "pali": "yadanattā taṁ ... evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ",
+        "before": "\"The ear is suffering. The nose is suffering. The tongue is suffering. The body is suffering. The mind is suffering. What is suffering is not self. And what is not self should be seen as it really is, with right understanding, like this: 'This isn't mine. I'm not this. This isn't my self.'"
+      }
+    ],
+    "open_questions": [
+      "The Pāli abbreviates the ending (Evaṁ passaṁ …pe… nāparaṁ itthattāyāti pajānāti). I filled it in from the standard passage given in full in the talk just before it, SN 35.1. Please check it against that text.",
+      "The segments have no opening scene and no named speaker, so the talk starts directly with \"Monks\". Do you want a line such as \"The Buddha said to the monks:\" added, as in the other short talks?",
+      "\"Nāparaṁ itthattāya\" is literally \"nothing further for this state of being\". I used the site's usual wording, \"there is no more becoming\".",
+      "\"Nibbindati\" is given as \"had enough of\". Other translations use \"disenchanted\" or \"disillusioned\", and some use \"revulsion\".",
+      "At 1.11 the Pāli abbreviates (Evaṁ passaṁ …pe…). The draft fills the gap with the stock passage about the well-taught student, as in the preceding talk, SN 35.1. Please confirm that this is the intended expansion."
+    ]
+  }
+}

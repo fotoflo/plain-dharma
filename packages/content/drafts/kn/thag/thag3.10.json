@@ -1,0 +1,83 @@
+{
+  "uid": "thag3.10",
+  "status": "AI draft, not reviewed",
+  "title": "You Used to Have Faith",
+  "subtitle": "The monk Sāṭimattiya's short poem to someone who has lost faith. Told in plain modern English.",
+  "pali_name": "Sāṭimattiyattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "faith",
+    "impermanence",
+    "simple living",
+    "food"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:16:19.920Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0838,
+    "output_tokens": 2218
+  },
+  "passages": [
+    {
+      "from": "thag3.10:1.1",
+      "to": "thag3.10:1.4",
+      "en": "> \"You used to have faith.  \n> Today you have none.  \n> What's yours is yours.  \n> I've done nothing wrong.",
+      "pali": "“Ahu tuyhaṁ pure saddhā, sā te ajja na vijjati; Yaṁ tuyhaṁ tuyhamevetaṁ, natthi duccaritaṁ mama.",
+      "sujato": "In the past you had faith, today you have none. What’s yours is yours alone— I’ve done nothing wrong."
+    },
+    {
+      "from": "thag3.10:2.1",
+      "to": "thag3.10:2.4",
+      "en": "> \"Faith doesn't last. It wavers.  \n> I've seen that for myself.  \n> People grow fond, then their fondness fades.  \n> Why should a sage wear himself down over that?",
+      "pali": "Aniccā hi calā saddhā, evaṁ diṭṭhā hi sā mayā; Rajjantipi virajjanti, tattha kiṁ jiyyate muni.",
+      "sujato": "Faith is impermanent, fickle: or so I have seen. Passions wax and wane: why would a sage waste away on that account?"
+    },
+    {
+      "from": "thag3.10:3.1",
+      "to": "thag3.10:3.4",
+      "en": "> \"A sage's meal is being cooked,  \n> a little here, a little there, in one home after another.  \n> I'll walk to collect my food.  \n> There's strength in my legs.\"",
+      "pali": "Paccati munino bhattaṁ, Thokaṁ thokaṁ kule kule; Piṇḍikāya carissāmi, Atthi jaṅghabalaṁ mamā”ti.",
+      "sujato": "The meal of a sage is cooked bit by bit in this family or that. I’ll walk for alms, for my legs are strong."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag3.10:3.5",
+      "pali": "… Sāṭimattiyo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag3.10:2.1",
+        "problem": "The last line repeats Sujato's \"why would a sage waste away on that account\" almost word for word, and \"waste away\" is not everyday English here.",
+        "pali": "tattha kiṁ jiyyate muni",
+        "before": "> \"Faith doesn't last. It wavers.  \n> I've seen that for myself.  \n> People grow fond, then their fondness fades.  \n> Why should a sage waste away over that?"
+      },
+      {
+        "from": "thag3.10:3.1",
+        "problem": "\"Still\" is added: the Pāli only says there is strength in his legs, with no hint of age or of strength that might have gone.",
+        "pali": "Atthi jaṅghabalaṁ mama",
+        "before": "> \"A sage's meal is being cooked,  \n> a little here, a little there, in one home after another.  \n> I'll walk to collect my food.  \n> My legs are still strong.\""
+      }
+    ],
+    "open_questions": [
+      "The verses don't say who is being spoken to. The \"you\" is singular (tuyhaṁ, te). The commentary's background story concerns a family that supported the monk and then lost faith in him after a false suspicion. The translation leaves this out, and the subtitle says only \"someone who has lost faith.\"",
+      "1.3 \"Yaṁ tuyhaṁ tuyhamevetaṁ\" is terse. It could mean that the loss of faith is the listener's own affair, or that the listener's belongings (such as food given) remain theirs. \"What's yours is yours\" keeps both open.",
+      "2.3 \"Rajjantipi virajjanti\" has no stated subject. It is read here as people growing fond and then losing their fondness, which suits the lines about faith. Sujato takes it as passions waxing and waning.",
+      "2.4 \"jiyyate\" can mean \"wastes away\" or \"is worn down\", and some take it as \"loses\" (what does a sage lose by that?). \"Waste away\" is chosen here, in agreement with Sujato.",
+      "3.4 The Pāli says only \"there is strength in my legs\"; \"still\" is a small addition for natural English and can be cut if a stricter line is wanted.",
+      "In 2.4, does jiyyate mean \"wears away, is worn down\" (from jarati/jīrati) or \"loses, is deprived\" (from the root ji/jyā)? The second would give \"What does a sage lose by that?\"",
+      "In 2.3, rajjanti and virajjanti have no stated subject. The draft takes it as people in general, who grow fond and then lose their fondness; Sujato makes the passions themselves the subject. Is \"people\" the best reading?"
+    ]
+  }
+}

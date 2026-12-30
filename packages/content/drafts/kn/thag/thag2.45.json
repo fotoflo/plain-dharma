@@ -1,0 +1,71 @@
+{
+  "uid": "thag2.45",
+  "status": "AI draft, not reviewed",
+  "title": "Don't Praise Yourself",
+  "subtitle": "Two short verses by the monk Visākha Pañcālaputta on how to treat others, how to speak, and who finds nirvana. Told in plain modern English.",
+  "pali_name": "Visākhapañcālaputtattheragāthā",
+  "category": "Everyday life",
+  "tags": [
+    "pride",
+    "speech",
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:15:40.248Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.106,
+    "output_tokens": 3424
+  },
+  "passages": [
+    {
+      "from": "thag2.45:1.1",
+      "to": "thag2.45:1.4",
+      "en": "> \"Don't raise yourself up, and don't put others down.  \n> Don't belittle or attack someone who has reached the far shore.  \n> Don't sing your own praises in front of a crowd.  \n> Don't be restless. Measure your words, and keep your vows well.",
+      "pali": "“Na ukkhipe no ca parikkhipe pare, Na okkhipe pāragataṁ na eraye; Na cattavaṇṇaṁ parisāsu byāhare, Anuddhato sammitabhāṇi subbato.",
+      "sujato": "One should not suspend others from the Saṅgha, <j>nor raise objections against them; and neither disparage nor raise one’s voice against <j>one who has crossed to the further shore. One should not praise oneself among the assemblies, not restless, measured in speech, <j>and true to your vows."
+    },
+    {
+      "from": "thag2.45:2.1",
+      "to": "thag2.45:2.4",
+      "en": "> \"If you see meanings that are extremely fine and delicate,  \n> if you think with skill and act with humility,  \n> if you've made mature, decent conduct your habit,  \n> then nirvana isn't hard to find.\"",
+      "pali": "Susukhumanipuṇatthadassinā, Matikusalena nivātavuttinā; Saṁsevitavuddhasīlinā, Nibbānaṁ na hi tena dullabhan”ti.",
+      "sujato": "For one who sees the meaning <j>so very subtle and fine, who is skilled in thought and placid in manner, who has cultivated mature ethics— it’s not hard to gain extinguishment."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.45:2.5",
+      "pali": "… Visākho pañcālaputto thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.45:2.1",
+        "problem": "\"Of the wise\" is not in the Pāli, \"attha\" (meaning) was dropped, and \"very subtle and fine\", \"skilled in thought\" and \"in manner\" repeat Sujato's wording.",
+        "pali": "Susukhumanipuṇatthadassinā, Matikusalena nivātavuttinā; Saṁsevitavuddhasīlinā",
+        "before": "> \"If you see what is very subtle and fine,  \n> if you're skilled in thought and humble in manner,  \n> if you've made the mature conduct of the wise your own,  \n> then nirvana isn't hard to find.\""
+      }
+    ],
+    "open_questions": [
+      "1.1: 'ukkhipe' and 'parikkhipe' have no stated object except 'pare' (others). I read them as raising oneself up and putting others down, which I recall as the traditional reading but have not checked against the commentary. Sujato takes both as acts against others in monastic procedure: suspending them and raising objections against them.",
+      "1.2: 'eraye' literally means to stir, move, or utter. I took it as attacking the person who has crossed over. Sujato has raising one's voice against them.",
+      "1.2: 'The far shore' (pāragata, one who has gone across) is an image for someone fully awakened. It is left unexplained in the text. Would an italic note help readers?",
+      "2.3: 'vuddhasīlin' could mean having mature conduct, or having the conduct of elders or wise people. 'The mature conduct of the wise' leans on both senses. Sujato has 'mature ethics'. A variant reading 'buddha-' may also exist and should be checked.",
+      "2.2: 'nivātavutti' is translated as 'humble in manner', its usual sense. Sujato has 'placid in manner'.",
+      "1.1: \"ukkhipe\" has no stated object. The draft takes it as raising yourself up, which fits the contrast with \"pare\" (others) and the line about self-praise. Sujato takes it as the monastic legal act of suspending someone, with \"parikkhipe\" as raising objections. The draft's reading seems better supported, but a Pāli reader should confirm it.",
+      "1.2: \"na eraye\" could mean not raising your voice against someone who has reached the far shore, or more broadly not provoking or attacking them. The draft's \"attack\" covers both loosely. Is that acceptable?",
+      "2.3: \"vuddhasīla\" could mean conduct that is itself mature, or the conduct of those who are mature (elders). The correction uses the first. Please also check whether other editions read \"buddhasīlinā\" here, which would change the meaning."
+    ]
+  }
+}

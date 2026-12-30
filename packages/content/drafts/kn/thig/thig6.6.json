@@ -1,0 +1,116 @@
+{
+  "uid": "thig6.6",
+  "status": "AI draft, not reviewed",
+  "title": "The Verses of the Woman Who Raised the Buddha",
+  "subtitle": "Mahāpajāpatī Gotamī, the Buddha's aunt and foster mother, honors him and says what she has done. Told in plain modern English.",
+  "pali_name": "Mahāpajāpatigotamītherīgāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "gratitude",
+    "women",
+    "freedom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:06:06.726Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1366,
+    "output_tokens": 4212
+  },
+  "passages": [
+    {
+      "from": "thig6.6:1.1",
+      "to": "thig6.6:1.4",
+      "en": "*(These are the words of Mahāpajāpatī Gotamī, a senior nun. She was the sister of Māyā, the Buddha's mother, and she raised him after Māyā died.)*\n\n> Buddha, hero, I bow to you,  \n> highest of all living beings.  \n> You set me free from suffering,  \n> and many other people too.",
+      "pali": "“Buddha vīra namo tyatthu, sabbasattānamuttama; Yo maṁ dukkhā pamocesi, aññañca bahukaṁ janaṁ.",
+      "sujato": "Oh Buddha, my hero: homage to you! Supreme among all beings, who released me from suffering, and many other beings as well."
+    },
+    {
+      "from": "thig6.6:2.1",
+      "to": "thig6.6:2.4",
+      "en": "> I've fully understood all suffering.  \n> Craving, its cause, has dried up.  \n> I've developed the eightfold path.  \n> I've touched the end of suffering.",
+      "pali": "Sabbadukkhaṁ pariññātaṁ, Hetutaṇhā visositā; Bhāvito aṭṭhaṅgiko maggo, Nirodho phusito mayā.",
+      "sujato": "All suffering is fully understood; craving—its cause—is dried up; the eightfold path has been developed; and cessation has been realized by me."
+    },
+    {
+      "from": "thig6.6:3.1",
+      "to": "thig6.6:3.4",
+      "en": "> In past lives I was a mother, a son,  \n> a father, a brother, a grandmother.  \n> I didn't know things as they really are,  \n> so I wandered from life to life, finding nothing.",
+      "pali": "Mātā putto pitā bhātā, ayyakā ca pure ahuṁ; Yathābhuccamajānantī, saṁsariṁhaṁ anibbisaṁ.",
+      "sujato": "Previously I was a mother, a son, a father, a brother, and a grandmother. Failing to grasp the true nature of things, I transmigrated without reward."
+    },
+    {
+      "from": "thig6.6:4.1",
+      "to": "thig6.6:4.4",
+      "en": "> Because I have seen the Buddha,  \n> this body is my last.  \n> The round of birth after birth is finished.  \n> Now there are no more lives to come.",
+      "pali": "Diṭṭho hi me so bhagavā, antimoyaṁ samussayo; Vikkhīṇo jātisaṁsāro, natthi dāni punabbhavo.",
+      "sujato": "Since I have seen the Blessed One, this bag of bones is my last. Transmigration through births is finished, now there’ll be no more future lives."
+    },
+    {
+      "from": "thig6.6:5.1",
+      "to": "thig6.6:5.4",
+      "en": "> Look at the followers, together in harmony,  \n> full of energy and determined,  \n> always strong in their effort:  \n> this is how to honor the Buddhas.",
+      "pali": "Āraddhavīriye pahitatte, Niccaṁ daḷhaparakkame; Samagge sāvake passe, Esā buddhāna vandanā.",
+      "sujato": "I see the disciples in harmony, energetic and resolute, always staunchly vigorous— this is homage to the Buddhas!"
+    },
+    {
+      "from": "thig6.6:6.1",
+      "to": "thig6.6:6.4",
+      "en": "> Truly, Māyā gave birth to Gotama  \n> for the good of many people.  \n> They were struck by sickness and death,  \n> and he drove away their mass of suffering.",
+      "pali": "Bahūnaṁ vata atthāya, Māyā janayi gotamaṁ; Byādhimaraṇatunnānaṁ, Dukkhakkhandhaṁ byapānudī”ti.",
+      "sujato": "It was truly for the benefit of many that Māyā gave birth to Gotama. He swept away the mass of suffering for those stricken by sickness and death."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig6.6:7.1",
+      "pali": "… Mahāpajāpatigotamī therī …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig6.6:3.1",
+        "problem": "\"Never found what I needed\" supplies an object and a motive that the Pāli does not have; it only says she wandered on without finding.",
+        "pali": "saṁsariṁhaṁ anibbisaṁ",
+        "before": "> In past lives I was a mother, a son,  \n> a father, a brother, a grandmother.  \n> I didn't know things as they really are,  \n> so I went from life to life and never found what I needed."
+      },
+      {
+        "from": "thig6.6:4.1",
+        "problem": "The first \"Now\" is not in the Pāli, and the word \"hi\" (because), which gives seeing the Buddha as the reason, was dropped.",
+        "pali": "Diṭṭho hi me so bhagavā, antimoyaṁ samussayo",
+        "before": "> Now I have seen the Buddha,  \n> and this body is my last.  \n> The round of birth after birth is finished.  \n> Now there are no more lives to come."
+      },
+      {
+        "from": "thig6.6:5.1",
+        "problem": "The verse opened with \"They're\" before saying who \"they\" are, so a reader could not follow it, and it split one description of the followers into a separate statement.",
+        "pali": "Āraddhavīriye pahitatte, niccaṁ daḷhaparakkame; samagge sāvake passe",
+        "before": "> They're full of energy and determined,  \n> always strong in their effort.  \n> See his followers, together in harmony:  \n> this is how to honor the Buddhas."
+      },
+      {
+        "from": "thig6.6:6.1",
+        "problem": "The wording was nearly identical to Sujato's (\"It was truly for the... of many that Māyā gave birth to Gotama\", \"he swept away the... mass of suffering\"), and \"whole\" is not in the Pāli.",
+        "pali": "Bahūnaṁ vata atthāya, Māyā janayi gotamaṁ; ... Dukkhakkhandhaṁ byapānudī",
+        "before": "> It was truly for the good of many  \n> that Māyā gave birth to Gotama.  \n> For people struck down by sickness and death,  \n> he swept away the whole mass of suffering."
+      }
+    ],
+    "open_questions": [
+      "3.4 anibbisaṁ: read here as 'not finding' (the goal, or a way out), spelled out as 'never found what I needed'. Sujato takes it as 'without reward'. The Pāli gives no object, so the supplied words need a check.",
+      "5.3 passe: this can be 'I see', 'one should see' or 'see!'. I chose 'See', which fits the next line, where seeing the followers in harmony is itself the way to honor the Buddhas. Sujato has 'I see'.",
+      "2.4 nirodho: the Pāli says only 'cessation'. I wrote 'the end of suffering' because the verse runs through the four truths: suffering, its cause, the path and its ending.",
+      "The opening note identifies the speaker as Māyā's sister and the Buddha's foster mother. This comes from the wider tradition, not from these verses, which name only Māyā and Gotama.",
+      "3.4 anibbisaṁ: it has no stated object. Is it best read as \"not finding\" (as in Dhammapada 153), with the object left open, or as \"without reward\", as Sujato takes it?",
+      "5.3 passe: is it \"look at\" / \"one should see\" (optative, as here) or \"I see\" (as Sujato has it)?",
+      "5.4 esā buddhāna vandanā: is the homage the act of seeing the followers in harmony, or the followers' own energetic and united practice? The English leaves both open."
+    ]
+  }
+}

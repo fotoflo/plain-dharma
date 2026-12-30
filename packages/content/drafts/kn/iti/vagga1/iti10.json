@@ -1,0 +1,122 @@
+{
+  "uid": "iti10",
+  "status": "AI draft, not reviewed",
+  "title": "Understanding Hatred",
+  "subtitle": "A very short talk on why you can't end suffering until you understand hatred and give it up. Told in plain modern English.",
+  "pali_name": "Dosapariññāsutta",
+  "category": "Working with your mind",
+  "tags": [
+    "anger",
+    "suffering",
+    "freedom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:21:41.606Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0912,
+    "output_tokens": 2375
+  },
+  "passages": [
+    {
+      "from": "iti10:1.1",
+      "to": "iti10:1.1",
+      "en": "This was said by the Buddha, the awakened one. This is what I heard:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti10:2.1",
+      "to": "iti10:2.1",
+      "en": "\"Monks, if you don't know hatred directly and understand it completely, and if your mind doesn't lose its taste for it and give it up, you can't end suffering.",
+      "pali": "“Dosaṁ, bhikkhave, anabhijānaṁ aparijānaṁ tattha cittaṁ avirājayaṁ appajahaṁ abhabbo dukkhakkhayāya.",
+      "sujato": "“Mendicants, without directly knowing and completely understanding hate, without dispassion for it and giving it up, you can’t end suffering."
+    },
+    {
+      "from": "iti10:2.2",
+      "to": "iti10:2.2",
+      "en": "\"But if you do know hatred directly and understand it completely, and your mind loses its taste for it and gives it up, you can end suffering.\"",
+      "pali": "Dosañca kho, bhikkhave, abhijānaṁ parijānaṁ tattha cittaṁ virājayaṁ pajahaṁ bhabbo dukkhakkhayāyā”ti.",
+      "sujato": "By directly knowing and completely understanding hate, having dispassion for it and giving it up, you can end suffering.”"
+    },
+    {
+      "from": "iti10:2.3",
+      "to": "iti10:2.4",
+      "en": "That's what the Buddha said. And about this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti10:3.1",
+      "to": "iti10:3.6",
+      "en": "> \"Full of hatred, and because of it,  \n> beings are reborn in a bad place.  \n> Those who see clearly  \n> understand that hatred rightly, and give it up.  \n> After giving it up,  \n> they never come back to this world.\"",
+      "pali": "“Yena dosena duṭṭhāse, sattā gacchanti duggatiṁ; Taṁ dosaṁ sammadaññāya, pajahanti vipassino; Pahāya na punāyanti, imaṁ lokaṁ kudācanan”ti.",
+      "sujato": "“When overcome by hate beings go to a bad place. Having rightly understood that hate, the discerning give it up. Once they’ve given it up, they never return to this world.”"
+    },
+    {
+      "from": "iti10:4.1",
+      "to": "iti10:4.1",
+      "en": "This too was said by the Buddha. This is what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti10:4.2",
+      "pali": "Dasamaṁ."
+    },
+    {
+      "id": "iti10:4.3",
+      "pali": "Pāṭibhogavaggo paṭhamo."
+    },
+    {
+      "id": "iti10:5.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "iti10:5.1",
+      "pali": "Rāgadosā atha moho,"
+    },
+    {
+      "id": "iti10:5.2",
+      "pali": "Kodhamakkhā mānaṁ sabbaṁ;"
+    },
+    {
+      "id": "iti10:5.3",
+      "pali": "Mānato rāgadosā puna dve,"
+    },
+    {
+      "id": "iti10:5.4",
+      "pali": "Pakāsitā vaggamāhu paṭhamanti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti10:3.1",
+        "problem": "The line \"Once they've given it up,\" is word for word Sujato's, and the opening lost the link that it is this very hatred that takes beings to a bad place.",
+        "pali": "Yena dosena duṭṭhāse, sattā gacchanti duggatiṁ; Taṁ dosaṁ ... Pahāya na punāyanti",
+        "before": "> \"Beings who are full of hate  \n> are reborn in a bad place.  \n> Those who see clearly  \n> understand that hatred rightly, and give it up.  \n> Once they've given it up,  \n> they never come back to this world.\""
+      }
+    ],
+    "open_questions": [
+      "3.1 duṭṭhāse: read as the nominative plural of duṭṭha (from dussati), 'hateful, full of hate', agreeing with sattā. The word can also be taken as 'corrupted' or 'spoiled'. Sujato has 'overcome by hate'.",
+      "3.2 duggatiṁ: literally 'a bad destination', meaning a bad rebirth. 'Reborn' makes explicit what the Pāli term implies. Should the site use this wording throughout?",
+      "3.4 vipassino: rendered 'those who see clearly'. This is close to the house phrase 'seeing clearly' for sammādiṭṭhi, though the Pāli word here is related to vipassanā. Is the overlap acceptable?",
+      "3.5-3.6 na punāyanti imaṁ lokaṁ: 'never come back to this world' may point to the non-returner, who is not reborn in this world, or to full awakening. The translation leaves this open, as the Pāli does.",
+      "1.1 arahatā: rendered 'the awakened one', though arahant literally means 'worthy one' or 'perfected one'. Is there a preferred house word for this Itivuttaka opening formula?",
+      "In 1.1, \"arahatā\" is given as \"the awakened one\". That is close to the meaning of \"Buddha\" itself, so should the series use a different plain phrase for arahant, such as \"the fully awakened one\" or \"the perfected one\"?",
+      "In 3.5-3.6, \"na punāyanti imaṁ lokaṁ\" may mean non-return (no rebirth in this world, the third stage of awakening) or complete freedom from rebirth. The draft keeps the literal wording; should a note explain it?"
+    ]
+  }
+}

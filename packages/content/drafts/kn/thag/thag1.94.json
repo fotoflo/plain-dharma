@@ -1,0 +1,50 @@
+{
+  "uid": "thag1.94",
+  "status": "AI draft, not reviewed",
+  "title": "Mettaji Honors the Buddha",
+  "subtitle": "A short poem by the monk Mettaji in praise of the Buddha and what he taught. Told in plain modern English.",
+  "pali_name": "Mettajittheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "faith",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:12:13.368Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0494,
+    "output_tokens": 915
+  },
+  "passages": [
+    {
+      "from": "thag1.94:1.1",
+      "to": "thag1.94:1.4",
+      "en": "> I bow to the Buddha,  \n> the glorious son of the Sakyans.  \n> He reached the highest,  \n> and he taught this highest teaching well.",
+      "pali": "“Namo hi tassa bhagavato, sakyaputtassa sirīmato; Tenāyaṁ aggappattena, aggadhammo sudesito”ti.",
+      "sujato": "Homage to that Blessed One, the glorious Sakyan! Having reached the best, he beautifully taught the best teaching."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.94:1.5",
+      "pali": "… Mettaji thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The name: the Pāli title Mettajittheragāthā gives the monk's name in its stem form, Mettaji. Some editions and translations use Mettajī, with a long final vowel. I followed Sujato's Mettaji.",
+      "\"Aggappattena\" (1.3) means \"by the one who reached the highest\" and does not say what the highest is. It is usually understood as awakening. I left it unstated, as the Pāli does.",
+      "\"Ayaṁ\" (1.3, in tenāyaṁ) goes with \"aggadhammo\" (1.4), so I translated \"this highest teaching\". Sujato leaves out \"this\"."
+    ]
+  }
+}

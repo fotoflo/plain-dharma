@@ -1,0 +1,88 @@
+{
+  "uid": "sn33.11-15",
+  "status": "AI draft, not reviewed",
+  "title": "Why People Hold So Many Views About the World",
+  "subtitle": "In five short talks, the Buddha tells Vaccha what people fail to understand when they take up views about the world, the soul, and life after death. Told in plain modern English.",
+  "pali_name": "Rūpaanabhisamayādisuttapañcaka",
+  "category": "Questions and debates",
+  "tags": [
+    "belief",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:41:17.408Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.108,
+    "output_tokens": 3211
+  },
+  "passages": [
+    {
+      "from": "sn33.11:1.1",
+      "to": "sn33.11:1.2",
+      "heading": "The Body",
+      "en": "The Buddha was at Sāvatthī. He said to Vaccha:\n\n\"It's because people don't fully understand the body, Vaccha. They don't fully understand where it comes from, how it ends, or the way that leads to its ending. That's why all these different views come up in the world:\n\n1. 'The world is eternal.'\n2. 'The world is not eternal.'\n3. 'The world is finite.'\n4. 'The world is infinite.'\n5. 'The soul and the body are the same thing.'\n6. 'The soul is one thing and the body is another.'\n7. 'A Buddha exists after death.'\n8. 'A Buddha doesn't exist after death.'\n9. 'A Buddha both exists and doesn't exist after death.'\n10. 'A Buddha neither exists nor doesn't exist after death.'\n\n\"That's the cause, Vaccha. That's the reason all these different views come up in the world.\"\n\n*(In the last four views, the original says \"the Tathāgata,\" the Buddha's name for himself and for every Buddha.)*",
+      "pali": "Sāvatthinidānaṁ. “Rūpe kho, vaccha, anabhisamayā …pe… rūpanirodhagāminiyā paṭipadāya anabhisamayā …pe….",
+      "sujato": "At Sāvatthī. “Vaccha, it is because of not comprehending form …"
+    },
+    {
+      "from": "sn33.12:1.1",
+      "to": "sn33.12:1.2",
+      "heading": "Feelings",
+      "en": "At Sāvatthī, the Buddha said:\n\n\"It's because people don't fully understand feelings, Vaccha. They don't fully understand where feelings come from, how they end, or the way that leads to their ending. That's why all these different views come up in the world.\"",
+      "pali": "Sāvatthinidānaṁ. “Vedanāya kho, vaccha, anabhisamayā …pe….",
+      "sujato": "feeling …"
+    },
+    {
+      "from": "sn33.13:1.1",
+      "to": "sn33.13:1.2",
+      "heading": "Perceptions",
+      "en": "At Sāvatthī, the Buddha said:\n\n\"It's because people don't fully understand perceptions, Vaccha. They don't fully understand where perceptions come from, how they end, or the way that leads to their ending. That's why all these different views come up in the world.\"",
+      "pali": "Sāvatthinidānaṁ. “Saññāya kho, vaccha, anabhisamayā …pe….",
+      "sujato": "perception …"
+    },
+    {
+      "from": "sn33.14:1.1",
+      "to": "sn33.14:1.2",
+      "heading": "Impulses",
+      "en": "At Sāvatthī, the Buddha said:\n\n\"It's because people don't fully understand impulses, Vaccha. They don't fully understand where impulses come from, how they end, or the way that leads to their ending. That's why all these different views come up in the world.\"",
+      "pali": "Sāvatthinidānaṁ. “Saṅkhāresu kho, vaccha, anabhisamayā …pe….",
+      "sujato": "choices …"
+    },
+    {
+      "from": "sn33.15:1.1",
+      "to": "sn33.15:1.2",
+      "heading": "Awareness",
+      "en": "At Sāvatthī, the Buddha said:\n\n\"It's because people don't fully understand awareness, Vaccha. They don't fully understand where awareness comes from, how it ends, or the way that leads to its ending. That's why all these different views come up in the world.\"",
+      "pali": "Sāvatthinidānaṁ. “Viññāṇe kho, vaccha, anabhisamayā …pe….",
+      "sujato": "consciousness …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn33.15:1.3",
+      "pali": "Pannarasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli here is heavily abbreviated (…pe…). The origin, the ten views, and the closing line about the cause are filled in from memory of the full pattern in SN 33.1, which was not supplied. Please check them against that text.",
+      "Vaccha's question (why do all these different views come up in the world?) is not in these segments, so each talk opens with the Buddha's answer. Should the question be supplied from SN 33.1?",
+      "The Pāli names no speaker in these segments. The Buddha is supplied as the speaker from the pattern of the chapter.",
+      "Anabhisamaya is translated as 'don't fully understand'. The neighbouring talks in this chapter use near-synonyms such as not knowing (aññāṇa) and not seeing (adassana), so the wording should be kept distinct across the set.",
+      "Tathāgata in the last four views is translated as 'a Buddha', following the published talks. Some commentaries take it in this context to mean a living being in general.",
+      "SN 33 runs the same talk through a series of near-synonyms (aññāṇā, adassanā, anabhisamayā and so on). Is \"don't fully understand\" the best plain wording for anabhisamayā, and is it distinct from the wording used for the neighbouring talks in the chapter?",
+      "The Pāli here is heavily abbreviated (…pe…). The draft fills in the origin, the ending, the ten views and the closing line from the full pattern in SN 33.1, but leaves out Vaccha's opening question. Should that question be restored, or is it enough to begin with the Buddha's answer, as the abbreviated text does?",
+      "In the last four views, \"tathāgata\" is given as \"a Buddha\", with a note. Some readers of the Pāli take the word in this set of questions more broadly, as any awakened person or even any being. Should the note mention this?"
+    ]
+  }
+}

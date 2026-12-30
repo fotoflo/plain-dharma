@@ -1,0 +1,84 @@
+{
+  "uid": "sn12.71",
+  "status": "AI draft, not reviewed",
+  "title": "Understanding Aging and Death",
+  "subtitle": "The Buddha says which holy men and brahmins he counts as the real thing. Told in plain modern English.",
+  "pali_name": "Jarāmaraṇasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "aging",
+    "death",
+    "wisdom",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:44:51.858Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.089,
+    "output_tokens": 2123
+  },
+  "passages": [
+    {
+      "from": "sn12.71:1.1",
+      "to": "sn12.71:1.3",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery that Anāthapiṇḍika had given, and he said to the monks:",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tatra kho bhagavā …pe…",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery."
+    },
+    {
+      "from": "sn12.71:1.4",
+      "to": "sn12.71:1.5",
+      "en": "\"Monks, take any holy men or brahmins who don't understand aging and death. They don't understand where aging and death come from, how they end, or the way to end them.\n\n*(Brahmins were the hereditary priests of the time.)*\n\n\"I don't count them as true holy men or true brahmins. They haven't reached the goal of being a holy man or a brahmin. They haven't come to know it and experience it for themselves, and they don't live in it, in this very life.",
+      "pali": "“ye hi keci, bhikkhave, samaṇā vā brāhmaṇā vā jarāmaraṇaṁ nappajānanti, jarāmaraṇasamudayaṁ nappajānanti, jarāmaraṇanirodhaṁ nappajānanti, jarāmaraṇanirodhagāminiṁ paṭipadaṁ nappajānanti, na me te, bhikkhave, samaṇā vā brāhmaṇā vā samaṇesu vā samaṇasammatā brāhmaṇesu vā brāhmaṇasammatā, na ca pana te āyasmanto sāmaññatthaṁ vā brahmaññatthaṁ vā diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharanti.",
+      "sujato": "“Mendicants, there are ascetics and brahmins who don’t understand old age and death, their origin, their cessation, and the practice that leads to their cessation. I don’t deem them as true ascetics and brahmins. Those venerables don’t realize the goal of life as an ascetic or brahmin, and don’t live having realized it with their own insight in this very life."
+    },
+    {
+      "from": "sn12.71:2.1",
+      "to": "sn12.71:2.2",
+      "en": "\"But take any holy men or brahmins who do understand aging and death. They understand where aging and death come from, how they end, and the way to end them.\n\n\"I do count them as true holy men and true brahmins. They have reached the goal of being a holy man and a brahmin. They have come to know it and experience it for themselves, and they live in it, in this very life.\"",
+      "pali": "Ye ca kho keci, bhikkhave, samaṇā vā brāhmaṇā vā jarāmaraṇaṁ pajānanti …pe… paṭipadaṁ pajānanti, te kho me, bhikkhave, samaṇā vā brāhmaṇā vā samaṇesu ceva samaṇasammatā brāhmaṇesu ca brāhmaṇasammatā, te ca panāyasmanto sāmaññatthañca brahmaññatthañca diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharantī”ti.",
+      "sujato": "There are ascetics and brahmins who do understand old age and death, their origin, their cessation, and the practice that leads to their cessation. I deem them as true ascetics and brahmins. Those venerables realize the goal of life as an ascetic or brahmin, and live having realized it with their own insight.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn12.71:2.3",
+      "pali": "(Suttanto eko.)"
+    },
+    {
+      "id": "sn12.71:2.4",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn12.71:1.4",
+        "problem": "\"There are holy men and brahmins who don't understand\" follows Sujato's sentence shape and loses the Pāli's general rule (any who don't understand), and \"They don't live having known it\" is stiff, unnatural English.",
+        "pali": "ye hi keci … samaṇā vā brāhmaṇā vā … nappajānanti … na me te; sayaṁ abhiññā sacchikatvā upasampajja viharanti",
+        "before": "\"Monks, there are holy men and brahmins who don't understand aging and death. They don't understand where aging and death come from, how they end, or the way to end them.\n\n*(Brahmins were the hereditary priests of the time.)*\n\n\"I don't count them as true holy men or true brahmins. They haven't reached the goal of being a holy man or a brahmin. They don't live having known it and experienced it for themselves, in this very life."
+      },
+      {
+        "from": "sn12.71:2.1",
+        "problem": "\"There are holy men and brahmins who do understand\" again follows Sujato's sentence shape instead of the Pāli's general \"any who do\", and \"They live having known it\" is stiff, unnatural English.",
+        "pali": "Ye ca kho keci … samaṇā vā brāhmaṇā vā jarāmaraṇaṁ pajānanti … te kho me; sayaṁ abhiññā sacchikatvā upasampajja viharanti",
+        "before": "\"But there are holy men and brahmins who do understand aging and death. They understand where aging and death come from, how they end, and the way to end them.\n\n\"I do count them as true holy men and true brahmins. They have reached the goal of being a holy man and a brahmin. They live having known it and experienced it for themselves, in this very life.\""
+      }
+    ],
+    "open_questions": [
+      "1.3: The Pāli abbreviates the opening (Tatra kho bhagavā …pe…). It is filled in here as the Buddha speaking to the monks, which the address 'bhikkhave' in 1.4 supports.",
+      "1.4: 'Samaṇa' is translated 'holy man', following the published talks. The Pāli word means someone who has left home for a religious life, and it does not include brahmins, who are named separately.",
+      "1.5 and 2.2: The Pāli calls these people 'āyasmanto', a term of respect, even when saying they fall short. It is translated simply as 'they', since the style guide avoids 'venerable'.",
+      "2.2: Sujato's English leaves out 'in this very life' here, but the Pāli repeats 'diṭṭheva dhamme', so it is kept."
+    ]
+  }
+}

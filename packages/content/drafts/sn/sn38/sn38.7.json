@@ -1,0 +1,85 @@
+{
+  "uid": "sn38.7",
+  "status": "AI draft, not reviewed",
+  "title": "Three Kinds of Feeling",
+  "subtitle": "Jambukhādaka, a wanderer from another tradition, asks Sāriputta what feeling is and how to understand it completely. Told in plain modern English.",
+  "pali_name": "Vedanāpañhāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:59:08.394Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0933,
+    "output_tokens": 2296
+  },
+  "passages": [
+    {
+      "from": "sn38.7:1.1",
+      "to": "sn38.7:1.2",
+      "en": "Jambukhādaka the wanderer asked Sāriputta, one of the Buddha's leading monks:\n\n\"Sāriputta, my friend, people talk about 'feeling.' What is feeling?\"",
+      "pali": "“‘Vedanā, vedanā’ti, āvuso sāriputta, vuccati. Katamā nu kho, āvuso, vedanā”ti?",
+      "sujato": "“Reverend Sāriputta, they speak of this thing called ‘feeling’. What is feeling?”"
+    },
+    {
+      "from": "sn38.7:1.3",
+      "to": "sn38.7:1.6",
+      "en": "\"There are three kinds of feeling, my friend. Which three?\n\n1. Pleasant feeling\n2. Painful feeling\n3. Feeling that's neither painful nor pleasant\n\n\"Those are the three kinds of feeling.\"",
+      "pali": "“Tisso imāvuso, vedanā. Katamā tisso? Sukhā vedanā, dukkhā vedanā, adukkhamasukhā vedanā— imā kho, āvuso, tisso vedanā”ti.",
+      "sujato": "“Reverend, there are three feelings. What three? Pleasant, painful, and neutral feeling. These are the three feelings.”"
+    },
+    {
+      "from": "sn38.7:1.7",
+      "to": "sn38.7:1.8",
+      "en": "\"But is there a path, my friend, a way to practice, that leads to completely understanding these three kinds of feeling?\"\n\n\"There is, my friend. There is a path, and there is a way to practice.\"",
+      "pali": "“Atthi panāvuso, maggo atthi paṭipadā, etāsaṁ tissannaṁ vedanānaṁ pariññāyā”ti? “Atthi kho, āvuso, maggo atthi paṭipadā, etāsaṁ tissannaṁ vedanānaṁ pariññāyā”ti.",
+      "sujato": "“But reverend, is there a path and a practice for completely understanding these three feelings?” “There is.” …"
+    },
+    {
+      "from": "sn38.7:1.9",
+      "to": "sn38.7:1.12",
+      "en": "\"What is that path? What is that way to practice?\"\n\n\"It's the noble eightfold path, my friend: seeing clearly, living with intention, speaking honestly, acting decently, earning a living that does no harm, making steady effort, staying mindful, and focusing deeply. That's the path, and that's the way to practice, for completely understanding these three kinds of feeling.\"",
+      "pali": "“Katamo panāvuso, maggo katamā paṭipadā, etāsaṁ tissannaṁ vedanānaṁ pariññāyā”ti? “Ayameva kho, āvuso, ariyo aṭṭhaṅgiko maggo, etāsaṁ tissannaṁ vedanānaṁ pariññāya, seyyathidaṁ— sammādiṭṭhi …pe… sammāsamādhi. Ayaṁ kho, āvuso, maggo ayaṁ paṭipadā, etāsaṁ tissannaṁ vedanānaṁ pariññāyā”ti.",
+      "sujato": ""
+    },
+    {
+      "from": "sn38.7:1.13",
+      "to": "sn38.7:1.13",
+      "en": "\"It's a good path, my friend, and a good way to practice, for completely understanding these three kinds of feeling.\"",
+      "pali": "“Bhaddako, āvuso, maggo bhaddikā paṭipadā, etāsaṁ tissannaṁ vedanānaṁ pariññāya.",
+      "sujato": ""
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn38.7:1.14",
+      "pali": "Alañca panāvuso sāriputta, appamādāyā”ti."
+    },
+    {
+      "id": "sn38.7:1.15",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The segments never name the questioner. I took Jambukhādaka from the chapter title (Jambukhādakavagga), and the description of him as a wanderer from the opening talk of the same chapter (SN 38.1). Please confirm you're happy naming him in the first passage and the subtitle.",
+      "The last segment (1.13) has no closing quote mark in the Pāli, so the text supplied may stop early. Parallel talks in this chapter end with a further line, roughly 'and that's reason enough to be diligent, Sāriputta.' I left it out because it isn't in the segments. Please check whether a segment 1.14 is missing.",
+      "The Pāli shortens the eightfold path to its first and last steps (…pe…). I listed all eight using the house wording.",
+      "Adukkhamasukhā is translated literally as 'neither painful nor pleasant.' The published talks usually say 'neutral,' which could be used instead for consistency.",
+      "The supplied Pāli stops at 1.13, but the parallel talks with Jambukhādaka normally end with one more line, \"Alañca panāvuso sāriputta, appamādāyā\"ti (roughly, \"and it's well worth being careful about, Sāriputta\"). Check whether a final segment was cut off from the source; if so, it needs translating as part of Jambukhādaka's last speech.",
+      "The supplied segments name only Sāriputta. Jambukhādaka the wanderer comes from the opening of the chapter (SN 38.1), not from this text. The draft names him so the reader knows who is asking; confirm that this is acceptable."
+    ]
+  }
+}

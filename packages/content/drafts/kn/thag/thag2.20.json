@@ -1,0 +1,92 @@
+{
+  "uid": "thag2.20",
+  "status": "AI draft, not reviewed",
+  "title": "Empty Praise, Empty Blame",
+  "subtitle": "A short poem by the monk Sirima about what other people say and what your mind is really like. Told in plain modern English.",
+  "pali_name": "Sirimattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "focus",
+    "speech",
+    "pride"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:14:14.836Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0596,
+    "output_tokens": 1262
+  },
+  "passages": [
+    {
+      "from": "thag2.20:1.1",
+      "to": "thag2.20:1.4",
+      "en": "> Others may sing your praises,  \n> but if your own mind isn't still,  \n> their praise is empty,  \n> because your mind isn't still.",
+      "pali": "“Pare ca naṁ pasaṁsanti, attā ce asamāhito; Moghaṁ pare pasaṁsanti, attā hi asamāhito.",
+      "sujato": "If others praise one who has no immersion, they praise in vain, as one has no immersion."
+    },
+    {
+      "from": "thag2.20:2.1",
+      "to": "thag2.20:2.4",
+      "en": "> Others may find fault with you,  \n> but if your own mind is truly still,  \n> their blame is empty,  \n> because your mind is truly still.",
+      "pali": "Pare ca naṁ garahanti, attā ce susamāhito; Moghaṁ pare garahanti, attā hi susamāhito”ti.",
+      "sujato": "If others criticize one who does have immersion, they criticize in vain, as one does have immersion."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.20:2.5",
+      "pali": "… Sirimā thero …."
+    },
+    {
+      "id": "thag2.20:2.6",
+      "pali": "vaggo dutiyo."
+    },
+    {
+      "id": "thag2.20:3.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "thag2.20:3.1",
+      "pali": "Cundo ca jotidāso ca,"
+    },
+    {
+      "id": "thag2.20:3.2",
+      "pali": "thero heraññakāni ca;"
+    },
+    {
+      "id": "thag2.20:3.3",
+      "pali": "Somamitto sabbamitto,"
+    },
+    {
+      "id": "thag2.20:3.4",
+      "pali": "kāḷo tisso ca kimilo;"
+    },
+    {
+      "id": "thag2.20:3.5",
+      "pali": "Nando ca sirimā ceva,"
+    },
+    {
+      "id": "thag2.20:3.6",
+      "pali": "dasa therā mahiddhikāti."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli attā (\"oneself\") is the subject of asamāhito / susamāhito (\"not collected\" / \"well collected\"). This draft says \"your own mind\", since samāhita describes a settled, concentrated mind. A more literal version would be \"if you yourself aren't settled\".",
+      "samāhita is related to samādhi, which the house style calls \"focusing deeply\". \"Still\" was chosen because it reads better in verse and matches \"your mind settles and grows still\" in the published talks. Should it be \"deeply focused\" instead?",
+      "The Pāli is in the third person (naṁ, \"him\" or \"one\"). It is read here as a general rule and put as \"you\".",
+      "The monk's name appears only in the title (Sirimattheragāthā). It is given as Sirima, following Sujato; the form Sirimā is also possible. Please confirm the spelling for the site.",
+      "The Pāli says attā (\"oneself\") is samāhito or not, without a separate word for \"mind\". The draft's \"your own mind is still\" is a natural reading of samāhita, but a Pāli reader may want to confirm it over \"you yourself are not settled\"."
+    ]
+  }
+}

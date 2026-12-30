@@ -1,0 +1,73 @@
+{
+  "uid": "thag3.4",
+  "status": "AI draft, not reviewed",
+  "title": "Dhaniya on Living Happily as a Monk",
+  "subtitle": "A short poem by the monk Dhaniya on robes, food, and a place to sleep. Told in plain modern English.",
+  "pali_name": "Dhaniyattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "simple living",
+    "happiness",
+    "community"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:15:57.844Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0728,
+    "output_tokens": 1654
+  },
+  "passages": [
+    {
+      "from": "thag3.4:1.1",
+      "to": "thag3.4:1.4",
+      "en": "> \"If you want to live happily,  \n> and you care about the monk's life,  \n> don't look down on the robes, the food, and the drink  \n> that belong to the community of monks.",
+      "pali": "“Sukhañce jīvituṁ icche, sāmaññasmiṁ apekkhavā; Saṅghikaṁ nātimaññeyya, cīvaraṁ pānabhojanaṁ.",
+      "sujato": "If you wish to live in happiness, longing for the ascetic life, don’t look down on the Saṅgha’s robes, or its food and drinks."
+    },
+    {
+      "from": "thag3.4:2.1",
+      "to": "thag3.4:2.4",
+      "en": "> \"If you want to live happily,  \n> and you care about the monk's life,  \n> use your lodgings  \n> the way a snake uses a mouse's hole.",
+      "pali": "Sukhañce jīvituṁ icche, sāmaññasmiṁ apekkhavā; Ahi mūsikasobbhaṁva, sevetha sayanāsanaṁ.",
+      "sujato": "If you wish to live in happiness, longing for the ascetic life, stay in the Saṅgha’s lodgings like a snake making use of a mouse’s hole."
+    },
+    {
+      "from": "thag3.4:3.1",
+      "to": "thag3.4:3.4",
+      "en": "> \"If you want to live happily,  \n> and you care about the monk's life,  \n> be content with whatever you get,  \n> and develop one quality.\"",
+      "pali": "Sukhañce jīvituṁ icche, sāmaññasmiṁ apekkhavā; Itarītarena tusseyya, ekadhammañca bhāvaye”ti.",
+      "sujato": "If you wish to live in happiness, longing for the ascetic life, develop this one quality: be content with whatever is offered."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag3.4:3.5",
+      "pali": "… Dhaniyo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag3.4:3.1",
+        "problem": "\"This one quality\" adds a \"this\" that the Pāli doesn't have, and it points back to contentment while \"and\" presents the quality as something further, so the reader can't tell what is meant.",
+        "pali": "Itarītarena tusseyya, ekadhammañca bhāvaye",
+        "before": "> \"If you want to live happily,  \n> and you care about the monk's life,  \n> be content with whatever you get,  \n> and develop this one quality.\""
+      }
+    ],
+    "open_questions": [
+      "1.3 saṅghikaṁ: taken as an adjective with cīvaraṁ pānabhojanaṁ, 'robes, food and drink belonging to the community'. 'Community of monks' follows the wording of the published talks; the Pāli says only Saṅgha.",
+      "2.3-2.4: the Pāli does not say what the snake simile means. It is probably about using a lodging without owning it or being attached to it, since a snake doesn't dig the hole it stays in. The translation leaves this unexplained. Sujato adds 'the Saṅgha's' to the lodgings from the first verse; this verse has only sayanāsanaṁ, so it is left out here.",
+      "3.4 ekadhammaṁ: 'one quality' is read as the contentment named in the line before, as Sujato does. The commentary may instead take it as heedfulness (appamāda), a separate thing to develop; this was not checked against the text. The Pāli joins the two lines with 'ca' (and), so the translation keeps 'and'.",
+      "In 3.4, what is the \"one quality\" (ekadhamma)? Sujato takes it to be the contentment of 3.3. The \"ca\" (\"and\") more naturally makes it something further, and as I recall, without having checked the text, the commentary explains it as heedfulness (appamāda). The corrected passage leaves it unnamed, as the Pāli does. Should a short italic note say what it is?"
+    ]
+  }
+}

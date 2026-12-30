@@ -1,0 +1,109 @@
+{
+  "uid": "sn21.6",
+  "status": "AI draft, not reviewed",
+  "title": "Bhaddiya the Dwarf",
+  "subtitle": "The Buddha tells his monks what they're missing about a monk they look down on. Told in plain modern English.",
+  "pali_name": "Lakuṇḍakabhaddiyasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "body",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:54:12.871Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1177,
+    "output_tokens": 3242
+  },
+  "passages": [
+    {
+      "from": "sn21.6:1.1",
+      "to": "sn21.6:1.4",
+      "en": "The Buddha was staying at Sāvatthī when a monk named Bhaddiya, known as Bhaddiya the Dwarf, came to see him. The Buddha saw him coming in the distance, and he said to the monks:",
+      "pali": "Sāvatthiyaṁ viharati. Atha kho āyasmā lakuṇḍakabhaddiyo yena bhagavā tenupasaṅkami. Addasā kho bhagavā āyasmantaṁ lakuṇḍakabhaddiyaṁ dūratova āgacchantaṁ. Disvāna bhikkhū āmantesi:",
+      "sujato": "At Sāvatthī. Then Venerable Bhaddiya the Dwarf went to the Buddha. The Buddha saw him coming off in the distance, and addressed the mendicants:"
+    },
+    {
+      "from": "sn21.6:1.5",
+      "to": "sn21.6:1.6",
+      "en": "\"Monks, do you see that monk coming? He's ugly, hard to look at, and stunted, and the other monks look down on him.\"\n\n\"Yes, sir.\"",
+      "pali": "“passatha no tumhe, bhikkhave, etaṁ bhikkhuṁ āgacchantaṁ dubbaṇṇaṁ duddasikaṁ okoṭimakaṁ bhikkhūnaṁ paribhūtarūpan”ti? “Evaṁ, bhante”.",
+      "sujato": "“Mendicants, do you see this monk coming—ugly, unsightly, deformed, and despised by the mendicants?” “Yes, sir.”"
+    },
+    {
+      "from": "sn21.6:1.7",
+      "to": "sn21.6:1.8",
+      "en": "\"That monk has great psychic powers and great might. It wouldn't be easy to find a state of deep meditation that he hasn't already reached. And he has reached the highest goal of the holy life, the one that leads people to leave home and become monks. He has experienced it for himself, in this very life, and he lives in it.\"",
+      "pali": "“Eso kho, bhikkhave, bhikkhu mahiddhiko mahānubhāvo, na ca sā samāpatti sulabharūpā yā tena bhikkhunā asamāpannapubbā. Yassa catthāya kulaputtā sammadeva agārasmā anagāriyaṁ pabbajanti, tadanuttaraṁ brahmacariyapariyosānaṁ diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharatī”ti.",
+      "sujato": "“That mendicant is very mighty and powerful. It’s not easy to find an attainment that he has not already attained. And he has realized the supreme culmination of the spiritual path in this very life. He lives having achieved with his own insight the goal for which gentlemen rightly go forth from the lay life to homelessness.”"
+    },
+    {
+      "from": "sn21.6:1.9",
+      "to": "sn21.6:1.10",
+      "en": "That's what the Buddha said. Then he, the Teacher, went on:",
+      "pali": "Idamavoca bhagavā …pe… satthā:",
+      "sujato": "That is what the Buddha said. Then the Holy One, the Teacher, went on to say:"
+    },
+    {
+      "from": "sn21.6:2.1",
+      "to": "sn21.6:2.4",
+      "en": "> \"The goose, the crane, the peacock,  \n> the elephant, the spotted deer:  \n> all of them fear the lion.  \n> The size of the body is no measure.",
+      "pali": "“Haṁsā koñcā mayūrā ca, hatthayo pasadā migā; Sabbe sīhassa bhāyanti, natthi kāyasmiṁ tulyatā.",
+      "sujato": "“Geese, herons, and peacocks, elephants and spotted deer— though their bodies are not equal, they all fear the lion."
+    },
+    {
+      "from": "sn21.6:3.1",
+      "to": "sn21.6:3.4",
+      "en": "> \"It's the same with human beings.  \n> Even someone small, if they're wise,  \n> is the one who is great among them,  \n> not the fool with a big body.\"",
+      "pali": "Evameva manussesu, daharo cepi paññavā; So hi tattha mahā hoti, neva bālo sarīravā”ti.",
+      "sujato": "So it is for humans— if a little person is wise, they’re the truly great one, not the fool with a good body.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn21.6:3.5",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn21.6:1.7",
+        "problem": "\"Great power and might\" hides the psychic powers that the Pāli term points to, and sounds like physical or political strength.",
+        "pali": "mahiddhiko mahānubhāvo",
+        "before": "\"That monk has great power and might. It wouldn't be easy to find a state of deep meditation that he hasn't already reached. And he has reached the highest goal of the holy life, the one that leads people to leave home and become monks. He has experienced it for himself, in this very life, and he lives in it.\""
+      },
+      {
+        "from": "sn21.6:2.1",
+        "problem": "The first two lines repeat Sujato's wording word for word.",
+        "pali": "Haṁsā koñcā mayūrā ca, hatthayo pasadā migā",
+        "before": "> \"Geese, herons, and peacocks,  \n> elephants and spotted deer:  \n> all of them fear the lion.  \n> The size of the body is no measure."
+      },
+      {
+        "from": "sn21.6:3.1",
+        "problem": "\"Fine\" is added: the Pāli only says the fool has a body, meaning a big one, in contrast to the small wise person.",
+        "pali": "neva bālo sarīravā",
+        "before": "> \"It's the same with human beings.  \n> Even someone small, if they're wise,  \n> is the one who is great among them,  \n> not the fool with a fine big body.\""
+      }
+    ],
+    "open_questions": [
+      "1.5 okoṭimaka: the exact meaning is uncertain. It is usually taken as dwarfish or stunted, while Sujato has 'deformed'. I chose 'stunted', which fits his name and the verses about size.",
+      "1.7 samāpatti: literally 'attainment'. I took it as the meditative attainments and wrote 'a state of deep meditation'.",
+      "2.4 natthi kāyasmiṁ tulyatā: literally 'there is no equality in the body'. It could mean that the animals' bodies are unequal (Sujato), or that the body is no basis for comparison. I chose the second, because it leads into the next verse. The word 'size' is supplied from context.",
+      "3.2 daharo: usually 'young', but here it seems to mean 'small', given Bhaddiya's stature and the contrast with sarīravā. 'Even someone young' is possible.",
+      "3.4 sarīravā: literally 'having a body'. I took it as having a big, impressive body, in contrast with daharo. Sujato has 'with a good body'.",
+      "3.2 daharo usually means \"young\". \"Small\" is chosen here because the verse is about Bhaddiya's body and contrasts with sarīravā. Should it be \"young\" instead?",
+      "2.4 natthi kāyasmiṁ tulyatā is literally \"there is no equality in the body\". It is read here as \"the size of the body is no measure\"; it could also mean \"though their bodies are not equal\", as Sujato takes it.",
+      "2.1 koñca is translated by some as \"heron\" and by others as \"crane\". \"Crane\" is used in the correction; please confirm."
+    ]
+  }
+}

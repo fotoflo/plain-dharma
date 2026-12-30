@@ -1,0 +1,58 @@
+{
+  "uid": "ja69",
+  "status": "AI draft, not reviewed",
+  "title": "Swallowing Back the Poison",
+  "subtitle": "A four-line verse from the stories of past lives, about choosing death over taking back vomited poison. Told in plain modern English.",
+  "pali_name": "9. Visavantajātaka",
+  "category": "Life and death",
+  "tags": [
+    "death"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:31:40.661Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0797,
+    "output_tokens": 2431
+  },
+  "passages": [
+    {
+      "from": "ja69:1.1",
+      "to": "ja69:1.4",
+      "en": "> \"Shame on that poison I threw up,  \n> if, just to stay alive,  \n> I'm going to swallow it back again!  \n> I'd be better off dead than alive.\"",
+      "pali": "“Dhiratthu taṁ visaṁ vantaṁ, yamahaṁ jīvitakāraṇā; Vantaṁ paccāvamissāmi, mataṁ me jīvitā varan”ti.",
+      "sujato": "Curse that vomited poison, which I vomited for the sake of life and now shall consume again. Death is better for me than life!"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja69:2.1",
+      "pali": "Visavantajātakaṁ navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja69:1.1",
+        "problem": "The first line nearly repeats Sujato's \"Curse that vomited poison\", and \"I'd have to\" adds a compulsion the Pāli doesn't state: it has a plain future, \"I will swallow back\", in a clause that depends on the poison.",
+        "pali": "Dhiratthu taṁ visaṁ vantaṁ, yamahaṁ jīvitakāraṇā; Vantaṁ paccāvamissāmi",
+        "before": "> \"A curse on that vomited poison!  \n> Just to stay alive,  \n> I'd have to swallow back what I threw up.  \n> I'd be better off dead than alive.\""
+      }
+    ],
+    "open_questions": [
+      "\"Just to stay alive\" (jīvitakāraṇā) can go with swallowing the poison back or with having vomited it. Sujato takes it with the vomiting. I took it with the swallowing, because vantaṁ describes the poison, the only finite verb for \"I\" is paccāvamissāmi, and this fits the last line, where the speaker would rather die.",
+      "paccāvamissāmi is a plain future, \"I will swallow back\". I wrote \"I'd have to\" because the last line shows the speaker refusing. Is that acceptable, or should it stay a plain future?",
+      "The verse doesn't say who is speaking. In the traditional commentary's story, it is a snake told to suck its venom back out of a man it has bitten, or be burned in a fire. That story isn't in the segments, so I left it out. Would you like a short italic note giving it, since the verse is hard to follow alone?",
+      "The verse doesn't say who is speaking. In the commentary's story it is a snake told to suck its venom back out of a man it has bitten, so \"vanta\" may mean venom the snake put out, not something vomited. Should \"threw up\" stay, or be \"spat out\"? Should an italic note name the snake?",
+      "\"Dhiratthu\" can be read as \"shame on\" or \"a curse on\". The correction uses \"shame on\"; is that strong enough here?"
+    ]
+  }
+}

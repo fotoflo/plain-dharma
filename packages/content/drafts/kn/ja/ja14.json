@@ -1,0 +1,62 @@
+{
+  "uid": "ja14",
+  "status": "AI draft, not reviewed",
+  "title": "The Wind-Deer",
+  "subtitle": "A short verse about a wild deer caught by its love of tasty food. Told in plain modern English.",
+  "pali_name": "4. Vātamigajātaka",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "food",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:29:15.480Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0831,
+    "output_tokens": 2587
+  },
+  "passages": [
+    {
+      "from": "ja14:1.1",
+      "to": "ja14:1.4",
+      "en": "> \"They say nothing is worse than tastes,  \n> worse even than homes or friends.  \n> The wind-deer kept to the thicket,  \n> but Sañjaya used tastes to bring it under his control.\"",
+      "pali": "“Na kiratthi rasehi pāpiyo, Āvāsehi va santhavehi vā; Vātamigaṁ gahananissitaṁ, Vasamānesi rasehi sañjayo”ti.",
+      "sujato": "Nothing, it seems, is worse than tastes in monasteries or meeting places. The domesticated Wind-deer was brought under Victor’s sway by tastes."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja14:2.1",
+      "pali": "Vātamigajātakaṁ catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja14:1.1",
+        "problem": "\"Deep\" is added, since the Pāli only says the deer lived in or kept to the thicket, and \"but with tastes, Sañjaya\" reads stiffly.",
+        "pali": "Vātamigaṁ gahananissitaṁ, / Vasamānesi rasehi sañjayo",
+        "before": "> \"They say nothing is worse than tastes,  \n> worse even than homes or friends.  \n> The wind-deer lived deep in the thicket,  \n> but with tastes, Sañjaya brought it under his control.\""
+      }
+    ],
+    "open_questions": [
+      "1.2 āvāsehi vā santhavehi vā: I read these as a second comparison (tastes are worse even than attachment to homes or to friends), which fits the case endings and, as I recall it, the traditional commentary. Sujato takes them as places where tastes are a danger ('in monasteries or meeting places').",
+      "1.3 gahananissitaṁ: I read this as 'living in the thicket', from gahana, 'thicket' or 'dense growth'. Sujato has 'domesticated', which may rest on a different reading or interpretation. The wild sense also gives the contrast with being brought under control.",
+      "1.4 Sañjaya: I kept the Pāli name, where Sujato translates it as 'Victor'. In the commentary's story he is the king's gardener, who lures the deer with honey spread on grass. The verse doesn't say this, so I left it out. You may want a short italic note, since the verse is hard to follow without the story.",
+      "The verse doesn't name its speaker. I kept the quotation marks from the Pāli and did not add a speaker.",
+      "Lines 1-2: \"āvāsehi va santhavehi vā\" is read here, with the commentary, as a further comparison (tastes are worse even than attachment to homes or to friends). Sujato takes it as where the tastes are found (\"in monasteries or meeting places\"). Is the commentary's reading the one to keep?",
+      "\"Santhava\" means closeness or intimacy with people. Is \"friends\" close enough, or would \"close ties\" be better?",
+      "The verse does not say who Sañjaya is. The Jātaka prose story makes him the king's gardener, who lured the deer with honey-smeared grass. Should a short italic note say so?"
+    ]
+  }
+}

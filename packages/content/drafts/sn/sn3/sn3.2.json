@@ -1,0 +1,72 @@
+{
+  "uid": "sn3.2",
+  "status": "AI draft, not reviewed",
+  "title": "Three Things That Hurt Us from Inside",
+  "subtitle": "A king asks the Buddha what comes up inside a person and does them harm. Told in plain modern English.",
+  "pali_name": "Purisasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "greed",
+    "anger",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:57:21.972Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1139,
+    "output_tokens": 3230
+  },
+  "passages": [
+    {
+      "from": "sn3.2:1.1",
+      "to": "sn3.2:1.3",
+      "en": "The Buddha was staying at Sāvatthī when Pasenadi, the king of Kosala, came to see him. The king bowed, sat down to one side, and asked:\n\n\"Sir, how many things come up inside a person that bring them harm, suffering, and a hard life?\"",
+      "pali": "Sāvatthinidānaṁ. Atha kho rājā pasenadi kosalo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho rājā pasenadi kosalo bhagavantaṁ etadavoca: “kati nu kho, bhante, purisassa dhammā ajjhattaṁ uppajjamānā uppajjanti ahitāya dukkhāya aphāsuvihārāyā”ti?",
+      "sujato": "At Sāvatthī. Then King Pasenadi of Kosala went up to the Buddha, bowed, sat down to one side, and said to him, “Sir, how many things arise inside a person for their harm, suffering, and discomfort?”"
+    },
+    {
+      "from": "sn3.2:2.1",
+      "to": "sn3.2:2.6",
+      "en": "\"Three things, great king. Which three?\n\n1. **Greed** comes up inside a person, and it brings them harm, suffering, and a hard life.\n2. **Hatred** comes up inside a person, and it brings them harm, suffering, and a hard life.\n3. **Confusion** comes up inside a person, and it brings them harm, suffering, and a hard life.\n\n\"Those are the three things that come up inside a person and bring them harm, suffering, and a hard life.\"",
+      "pali": "“Tayo kho, mahārāja, purisassa dhammā ajjhattaṁ uppajjamānā uppajjanti ahitāya dukkhāya aphāsuvihārāya. Katame tayo? Lobho kho, mahārāja, purisassa dhammo ajjhattaṁ uppajjamāno uppajjati ahitāya dukkhāya aphāsuvihārāya. Doso kho, mahārāja, purisassa dhammo ajjhattaṁ uppajjamāno uppajjati ahitāya dukkhāya aphāsuvihārāya. Moho kho, mahārāja, purisassa dhammo ajjhattaṁ uppajjamāno uppajjati ahitāya dukkhāya aphāsuvihārāya. Ime kho, mahārāja, tayo purisassa dhammā ajjhattaṁ uppajjamānā uppajjanti ahitāya dukkhāya aphāsuvihārāyā”ti.",
+      "sujato": "“Great king, three things arise inside a person for their harm, suffering, and discomfort. What three? Greed, hate, and delusion. These three things arise inside a person for their harm, suffering, and discomfort.”"
+    },
+    {
+      "from": "sn3.2:2.7",
+      "to": "sn3.2:3.4",
+      "en": "That's what the Buddha said. Then he added this verse:\n\n> \"Greed, hatred, and confusion,  \n> born inside a person whose mind is bad,  \n> hurt that same person,  \n> as a bamboo is hurt by its own fruit.\"\n\n*(Most bamboos die after they flower and fruit.)*",
+      "pali": "Idamavoca …pe… “Lobho doso ca moho ca, purisaṁ pāpacetasaṁ; Hiṁsanti attasambhūtā, tacasāraṁva samphalan”ti.",
+      "sujato": "That is what the Buddha said. … “When greed, hate, and delusion, originate inside oneself, they harm a person of wicked heart, as a bamboo is destroyed by its own fruit.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn3.2:2.7",
+        "problem": "The verse reads as if greed, hatred and confusion are born in one person and hurt another (\"a person\" ... \"the one whose mind is bad\"), but in the Pāli they hurt the very person they arise in, which is the point of the bamboo simile.",
+        "pali": "purisaṁ pāpacetasaṁ; Hiṁsanti attasambhūtā",
+        "before": "That's what the Buddha said. Then he added this verse:\n\n> \"Greed, hatred, and confusion,  \n> born inside a person,  \n> hurt the one whose mind is bad,  \n> as a bamboo is hurt by its own fruit.\"\n\n*(Most bamboos die after they flower and fruit.)*"
+      }
+    ],
+    "open_questions": [
+      "sn3.2:3.4: tacasāra means 'having its strength in its bark', a name for bamboo, though it can also cover reeds and similar plants. I followed the usual reading, bamboo, which dies after fruiting. The closing note explaining this is ours, not in the Pāli.",
+      "sn3.2:2.7: the Pāli abbreviates here (…pe…). I filled it with the usual formula, that the Buddha said this and then spoke a verse.",
+      "sn3.2:3.3: attasambhūtā could mean 'born in oneself' or 'born from oneself'. I chose 'born inside a person', matching ajjhattaṁ ('inside') in the prose, but the bamboo's own fruit also suggests 'from oneself'.",
+      "sn3.2:2.3: lobha is 'greed' here, while some published talks use 'wanting' for the first of the three. I chose 'greed' because the word is stronger and more specific. Change it if the site wants one term throughout.",
+      "aphāsuvihārāya (1.3, 2.1-2.6) literally means living without ease or comfort. The draft's \"a hard life\" is plain and keeps the sense of vihāra, but it could suggest poverty or toil. Would \"an uneasy life\" be closer?",
+      "attasambhūtā (3.3) can mean \"arisen within oneself\" or \"arisen from oneself\". The verse uses \"born inside\", matching ajjhattaṁ in the prose. Should it say \"born from\" instead?",
+      "tacasāra (3.4) literally means a plant whose strength is in its bark or skin. It is taken here as bamboo, but it may also cover reeds. Is \"bamboo\" the best choice?",
+      "The closing note about bamboos dying after they fruit is not in the Pāli. It is kept, in italics, because the simile is hard to follow without it. Is that acceptable under the house rules?"
+    ]
+  }
+}

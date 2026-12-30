@@ -1,0 +1,104 @@
+{
+  "uid": "iti68",
+  "status": "AI draft, not reviewed",
+  "title": "Caught in Māra's Trap",
+  "subtitle": "The Buddha on who is caught in Māra's trap, and who is out of it. Told in plain modern English.",
+  "pali_name": "Paṭhamarāgasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "desire",
+    "anger"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:29:45.532Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1131,
+    "output_tokens": 3277
+  },
+  "passages": [
+    {
+      "from": "iti68:1.1",
+      "to": "iti68:1.1",
+      "en": "This was said by the Buddha, the awakened one. This is what I heard:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti68:2.1",
+      "to": "iti68:2.2",
+      "en": "\"Monks, take anyone who hasn't let go of wanting, hatred, and confusion. That person is called a prisoner of Māra. Māra's trap is fastened on them, and the Evil One can do whatever he likes with them.\n\n*(Māra, also called the Evil One, is the tempter in these talks, the one who tries to keep people from waking up.)*",
+      "pali": "“Yassa kassaci, bhikkhave, rāgo appahīno, doso appahīno, moho appahīno— ayaṁ vuccati, bhikkhave, ‘baddho mārassa paṭimukkassa mārapāso yathākāmakaraṇīyo pāpimato’.",
+      "sujato": "“Whoever has not given up greed, hate, and delusion is said to be trapped. They’re caught in Māra’s snare, and the Wicked One can do with them what he wants."
+    },
+    {
+      "from": "iti68:2.3",
+      "to": "iti68:2.4",
+      "en": "\"Now take anyone who has let go of wanting, hatred, and confusion. That person, it's said, is not a prisoner of Māra. Māra's trap has been taken off them, and the Evil One can't do whatever he likes with them.\"",
+      "pali": "Yassa kassaci, bhikkhave, rāgo pahīno, doso pahīno, moho pahīno— ayaṁ vuccati, bhikkhave, ‘abaddho mārassa omukkassa mārapāso na yathākāmakaraṇīyo pāpimato’”ti.",
+      "sujato": "Whoever has given up greed, hate, and delusion is said to be free. They’re released from Māra’s snare, and the Wicked One cannot do with them what he wants.”"
+    },
+    {
+      "from": "iti68:2.5",
+      "to": "iti68:2.6",
+      "en": "That's what the Buddha said. And about this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti68:3.1",
+      "to": "iti68:3.6",
+      "en": "> \"When someone's wanting and hatred  \n> and not understanding have faded away,  \n> they call that person one of those who have trained themselves,  \n> one who has become holy, a Tathāgata,  \n> awakened, beyond hostility and fear,  \n> one who has let go of everything.\"\n\n*(\"Tathāgata\" is usually the Buddha's name for himself and for every Buddha. Here it seems to mean anyone who is fully free.)*",
+      "pali": "“Yassa rāgo ca doso ca, avijjā ca virājitā; Taṁ bhāvitattaññataraṁ, brahmabhūtaṁ tathāgataṁ; Buddhaṁ verabhayātītaṁ, āhu sabbappahāyinan”ti.",
+      "sujato": "“Those in whom greed, hate, and ignorance have faded away, belong with those who are evolved; A manifestation of divinity, realized, awakened, beyond enmities and fears, they’ve given up everything, they say.”"
+    },
+    {
+      "from": "iti68:4.1",
+      "to": "iti68:4.1",
+      "en": "This too was said by the Buddha. This is what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti68:4.2",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti68:2.3",
+        "problem": "\"Is called no prisoner of Māra\" is stiff English that a reader may stumble on; the Pāli simply says the person is said to be not bound.",
+        "pali": "ayaṁ vuccati, bhikkhave, ‘abaddho mārassa",
+        "before": "\"Now take anyone who has let go of wanting, hatred, and confusion. That person is called no prisoner of Māra. Māra's trap has been taken off them, and the Evil One can't do whatever he likes with them.\""
+      },
+      {
+        "from": "iti68:3.1",
+        "problem": "\"That person\" had nothing to refer back to because \"yassa\" (whose) was dropped, and \"hatred\" was used for both dosa and vera, which are different words in the Pāli.",
+        "pali": "Yassa rāgo ca doso ca … Taṁ bhāvitattaññataraṁ … verabhayātītaṁ",
+        "before": "> \"When wanting and hatred  \n> and not understanding have faded away,  \n> they call that person one of those who have trained themselves,  \n> one who has become holy, a Tathāgata,  \n> awakened, beyond hatred and fear,  \n> one who has let go of everything.\"\n\n*(\"Tathāgata\" is usually the Buddha's name for himself and for every Buddha. Here it seems to mean anyone who is fully free.)*"
+      }
+    ],
+    "open_questions": [
+      "3.4 tathāgataṁ: read here as describing anyone who has let go of wanting, hatred, and not understanding, since the verse answers 'yassa' (whoever). It could instead point to the Buddha himself. The note says 'seems' for this reason.",
+      "3.4 brahmabhūtaṁ: literally 'become Brahmā' or 'become brahma'. Rendered 'become holy', taking brahma in the sense of holy or highest, as in 'the holy life'. Sujato takes it as a manifestation of divinity.",
+      "3.3 bhāvitattaññataraṁ: read as bhāvitatta + aññatara, 'one of those who have developed themselves'. 'Trained themselves' is a plain rendering of bhāvitatta, which could also be 'developed'.",
+      "2.2 and 2.4: the Pāli can be divided as 'baddho mārassa' (bound by Māra) or with mārassa taken more loosely with what follows. Sujato leaves Māra out of the first phrase. I kept him in it.",
+      "1.1 arahatā: rendered 'the awakened one'. The word is arahant, 'worthy' or 'perfected', and has no fixed house word. Please confirm the choice for the opening formula across the Itivuttaka.",
+      "3.4–3.5: do \"tathāgataṁ\" and \"buddhaṁ\" describe anyone who is fully free, as the draft's note says, or the Buddha in particular? The opening \"yassa\" and \"bhāvitattaññataraṁ\" (one of those who have developed themselves) favour the general reading.",
+      "3.4: \"brahmabhūtaṁ\" is translated \"become holy\". It could also be read as \"become Brahmā\" or \"become divine\". Is \"holy\" strong enough?",
+      "1.1: \"arahatā\" is translated \"the awakened one\", which nearly repeats \"the Buddha\". Would \"the perfected one\" or \"the worthy one\" be better as the fixed wording for all the Itivuttaka openings?"
+    ]
+  }
+}

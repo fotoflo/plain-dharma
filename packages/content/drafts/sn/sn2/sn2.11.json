@@ -1,0 +1,66 @@
+{
+  "uid": "sn2.11",
+  "status": "AI draft, not reviewed",
+  "title": "Like Deer, Like Fish",
+  "subtitle": "A god visits the Buddha late at night, and they trade verses about people who reach deep stillness. Told in plain modern English.",
+  "pali_name": "Candimasasutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "focus",
+    "mindfulness",
+    "freedom",
+    "gods"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:52:55.513Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0854,
+    "output_tokens": 2173
+  },
+  "passages": [
+    {
+      "from": "sn2.11:1.1",
+      "to": "sn2.11:1.3",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove. Late one night, a young god named Candimasa came to see him. He was dazzlingly beautiful, and his light filled the whole grove. He bowed, stood to one side, and spoke this verse in front of the Buddha:",
+      "pali": "Sāvatthinidānaṁ. Atha kho candimaso devaputto abhikkantāya rattiyā abhikkantavaṇṇo kevalakappaṁ jetavanaṁ obhāsetvā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ aṭṭhāsi. Ekamantaṁ ṭhito kho candimaso devaputto bhagavato santike imaṁ gāthaṁ abhāsi:",
+      "sujato": "At Sāvatthī. Then, late at night, the glorious godling Candimasa, lighting up the entire Jeta’s Grove, went up to the Buddha, bowed, stood to one side, and spoke this verse in the Buddha’s presence:"
+    },
+    {
+      "from": "sn2.11:2.1",
+      "to": "sn2.11:2.4",
+      "en": "> \"They will get to safety,  \n> like deer in a marsh with no mosquitoes,  \n> those who have entered the states of deep stillness,  \n> with minds gathered, wise and mindful.\"\n\n*(These states of deep stillness are called the jhānas.)*",
+      "pali": "“Te hi sotthiṁ gamissanti, kacchevāmakase magā; Jhānāni upasampajja, ekodi nipakā satā”ti.",
+      "sujato": "“Like deer in a mosquito-free marsh, they will reach a safe place having entered the absorptions, unified, alert, and mindful.”"
+    },
+    {
+      "from": "sn2.11:3.1",
+      "to": "sn2.11:3.4",
+      "en": "The Buddha answered:\n\n> \"They will get to the far shore,  \n> like a fish that has cut through the net,  \n> those who have entered the states of deep stillness,  \n> careful, with conflict left behind.\"",
+      "pali": "“Te hi pāraṁ gamissanti, chetvā jālaṁva ambujo; Jhānāni upasampajja, appamattā raṇañjahā”ti.",
+      "sujato": "“Like fish when the net is cut, they will reach the far shore having entered the absorptions, diligent, with strife discarded.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "3.1: The Pāli does not name the speaker of the second verse. The closing quotation at 2.4 and the new one at 3.1 point to a reply by the Buddha, so 'The Buddha answered' was added to make the change of speaker clear.",
+      "3.4: raṇañjahā means 'having given up raṇa'. Raṇa can mean conflict or strife, but it is also traditionally explained as the mind's corruptions (kilesa). 'Conflict' was chosen as the plain sense of the word.",
+      "3.2: chetvā jālaṁva ambujo is read as the fish itself having cut through the net. Sujato leaves open who cuts it ('when the net is cut').",
+      "2.2: kaccha can mean a marsh, or grassy land beside a river or mountain. 'Marsh' was chosen. Magā can mean deer or wild animals in general; 'deer' was chosen.",
+      "2.4: nipakā can be taken as 'wise' or 'alert'. 'Wise' was chosen, where Sujato has 'alert'.",
+      "The Pāli does not name the speaker of the second verse (3.1–3.4). The draft gives it to the Buddha (\"The Buddha answered\"), which fits the closing \"ti\" after the first verse and the usual pattern of these exchanges, but it is an inference.",
+      "raṇañjahā (3.4): raṇa can mean conflict or strife, as the draft has it, or be read as the mind's corruptions, the inner faults that are given up. Should \"conflict left behind\" stand?"
+    ]
+  }
+}

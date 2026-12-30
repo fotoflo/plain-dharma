@@ -1,0 +1,95 @@
+{
+  "uid": "sn22.18",
+  "status": "AI draft, not reviewed",
+  "title": "Made from What Doesn't Last",
+  "subtitle": "The Buddha explains why nothing that makes up a person can last: its causes don't last either. Told in plain modern English.",
+  "pali_name": "Sahetuaniccasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "cause and effect",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:58:07.442Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0923,
+    "output_tokens": 2152
+  },
+  "passages": [
+    {
+      "from": "sn22.18:1.1",
+      "to": "sn22.18:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthinidānaṁ.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn22.18:1.2",
+      "to": "sn22.18:1.4",
+      "en": "\"Monks, the body doesn't last. Whatever causes the body to arise, whatever it depends on to arise, doesn't last either. The body comes from what doesn't last, so how could it last forever?",
+      "pali": "“Rūpaṁ, bhikkhave, aniccaṁ. Yopi hetu, yopi paccayo rūpassa uppādāya, sopi anicco. Aniccasambhūtaṁ, bhikkhave, rūpaṁ kuto niccaṁ bhavissati.",
+      "sujato": "“Mendicants, form is impermanent. The cause and reason that gives rise to form is also impermanent. Since form is produced by what is impermanent, how could it be permanent?"
+    },
+    {
+      "from": "sn22.18:1.5",
+      "to": "sn22.18:1.7",
+      "en": "\"Feelings don't last. Whatever causes feelings to arise, whatever they depend on to arise, doesn't last either. Feelings come from what doesn't last, so how could they last forever?",
+      "pali": "Vedanā aniccā. Yopi hetu, yopi paccayo vedanāya uppādāya, sopi anicco. Aniccasambhūtā, bhikkhave, vedanā kuto niccā bhavissati.",
+      "sujato": "Feeling is impermanent …"
+    },
+    {
+      "from": "sn22.18:1.8",
+      "to": "sn22.18:1.8",
+      "en": "\"Perceptions don't last, and it's the same with them.",
+      "pali": "Saññā aniccā …",
+      "sujato": "Perception is impermanent …"
+    },
+    {
+      "from": "sn22.18:1.9",
+      "to": "sn22.18:1.11",
+      "en": "\"Impulses don't last. Whatever causes impulses to arise, whatever they depend on to arise, doesn't last either. Impulses come from what doesn't last, so how could they last forever?",
+      "pali": "saṅkhārā aniccā. Yopi hetu yopi paccayo saṅkhārānaṁ uppādāya, sopi anicco. Aniccasambhūtā, bhikkhave, saṅkhārā kuto niccā bhavissanti.",
+      "sujato": "Choices are impermanent …"
+    },
+    {
+      "from": "sn22.18:1.12",
+      "to": "sn22.18:1.14",
+      "en": "\"Awareness doesn't last. Whatever causes awareness to arise, whatever it depends on to arise, doesn't last either. Awareness comes from what doesn't last, so how could it last forever?\"\n\n*(These five, from the body to awareness, are often called the Five Aggregates: everything we take to be ourselves.)*",
+      "pali": "Viññāṇaṁ aniccaṁ. Yopi hetu yopi paccayo viññāṇassa uppādāya, sopi anicco. Aniccasambhūtaṁ, bhikkhave, viññāṇaṁ kuto niccaṁ bhavissati.",
+      "sujato": "Consciousness is impermanent. The cause and reason that gives rise to consciousness is also impermanent. Since consciousness is produced by what is impermanent, how could it be permanent?"
+    },
+    {
+      "from": "sn22.18:1.15",
+      "to": "sn22.18:1.16",
+      "en": "\"When a well-taught student of the noble ones sees this, they lose their fascination with the body, feelings, perceptions, impulses, and awareness. With that gone, their wanting fades away. When it fades, they're free. And when they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "Evaṁ passaṁ …pe… nāparaṁ itthattāyā’ti pajānātī”ti.",
+      "sujato": "Seeing this … They understand: ‘… there is nothing further for this place.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn22.18:1.17",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.15: The Pāli abbreviates the ending (Evaṁ passaṁ …pe…). It is filled in here from the standard passage used in the neighbouring talks (sutavā ariyasāvako … nibbindati, virajjati, vimuccati). Please check the wording against the full version.",
+      "1.15: 'Lose their fascination with' translates nibbindati, which is supplied from the abbreviated passage. Others translate it as 'grow disillusioned with' or 'feel revulsion toward'.",
+      "1.3: Hetu and paccayo are close to synonyms here. They are translated as 'whatever causes' and 'whatever it depends on' to keep both words, without implying a technical difference.",
+      "1.16: Nāparaṁ itthattāya is given in the house wording, 'there is no more becoming'. More literally it is 'there is nothing further for this state of existence'.",
+      "sn22.18:1.15: the Pāli shortens the ending to \"Evaṁ passaṁ …pe…\". The draft fills it in from the stock passage (sutavā ariyasāvako … nibbindati … virajjati … vimuccati). Is \"lose their fascination with\" strong enough for nibbindati, which can also mean growing weary of or turning away from something? Whatever is chosen should match the other talks that use this ending."
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "uid": "an7.36",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Signs of a Good Friend",
+  "subtitle": "The Buddha lists seven things to look for in a friend, then says it again in verse. Told in plain modern English.",
+  "pali_name": "Paṭhamamittasutta",
+  "category": "Everyday life",
+  "tags": [
+    "friendship",
+    "patience",
+    "generosity"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:52:55.306Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0921,
+    "output_tokens": 2273
+  },
+  "passages": [
+    {
+      "from": "an7.36:1.1",
+      "to": "an7.36:1.2",
+      "en": "The Buddha said to the monks:\n\n\"If a friend has these seven qualities, stay close to them. Which seven?",
+      "pali": "“Sattahi, bhikkhave, aṅgehi samannāgato mitto sevitabbo. Katamehi sattahi?",
+      "sujato": "“Mendicants, you should associate with a friend who has seven factors. What seven?"
+    },
+    {
+      "from": "an7.36:1.3",
+      "to": "an7.36:1.3",
+      "en": "1. They give what's hard to give.\n2. They do what's hard to do.\n3. They put up with what's hard to put up with.\n4. They tell you their secrets.\n5. They keep your secrets.\n6. They don't leave you when you're in trouble.\n7. They don't look down on you when you've lost everything.",
+      "pali": "Duddadaṁ dadāti, dukkaraṁ karoti, dukkhamaṁ khamati, guyhamassa āvi karoti, guyhamassa pariguhati, āpadāsu na jahati, khīṇena nātimaññati.",
+      "sujato": "They give what is hard to give. They do what is hard to do. They endure what is hard to endure. They reveal their secrets to you. They keep your secrets. They don’t abandon you in times of trouble. They don’t look down on you in times of loss."
+    },
+    {
+      "from": "an7.36:1.4",
+      "to": "an7.36:1.4",
+      "en": "\"If a friend has these seven qualities, stay close to them.",
+      "pali": "Imehi kho, bhikkhave, sattahi aṅgehi samannāgato mitto sevitabboti.",
+      "sujato": "You should associate with a friend who has these seven factors."
+    },
+    {
+      "from": "an7.36:2.1",
+      "to": "an7.36:2.4",
+      "en": "> \"A friend gives what's hard to give,  \n> and does what's hard to do.  \n> They forgive the harsh words you say,  \n> and bear what's hard to bear.",
+      "pali": "Duddadaṁ dadāti mitto, dukkarañcāpi kubbati; Athopissa duruttāni, khamati dukkhamāni ca.",
+      "sujato": "A friend gives what is hard to give, and does what’s hard to do. They put up with your harsh words, and with things hard to endure."
+    },
+    {
+      "from": "an7.36:3.1",
+      "to": "an7.36:3.4",
+      "en": "> \"They tell you their own secrets,  \n> and keep the ones you tell.  \n> They don't leave you when you're in trouble,  \n> or look down on you when all you had is gone.",
+      "pali": "Guyhañca tassa akkhāti, guyhassa parigūhati; Āpadāsu na jahāti, khīṇena nātimaññati.",
+      "sujato": "They tell you their secrets, and keep your secrets for you. They don’t abandon you in times of trouble, or look down on you in times of loss."
+    },
+    {
+      "from": "an7.36:4.1",
+      "to": "an7.36:4.4",
+      "en": "> \"When you find these things in someone,  \n> that person is a friend.  \n> If a friend is what you want,  \n> stay close to someone like that.\"",
+      "pali": "Yamhi etāni ṭhānāni, saṁvijjantīdha puggale; So mitto mittakāmena, bhajitabbo tathāvidho”ti.",
+      "sujato": "The individual in whom these things are found is your friend. If you want to have a friend, you should keep company with that sort.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.36:4.5",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.1: The Pāli given here has no opening scene. \"The Buddha said to the monks\" is added from the address \"bhikkhave\", to match the published talks.",
+      "1.3 and 3.4: \"khīṇena\" literally means \"because of what is used up\". It is read here as the loss of your wealth, so \"when you've lost everything\" and \"when all you had is gone\". A broader reading is \"in times of loss\", which would not say that everything is gone.",
+      "2.3-2.4: \"khamati\" can mean \"forgive\" or \"put up with\". It governs both the harsh words and the things hard to bear, so it is split here into \"forgive\" and \"bear\". \"Put up with\" would be the more neutral choice for the harsh words.",
+      "The Pāli uses the masculine singular for the friend. \"They\" is used here because the advice reads as general.",
+      "1.3 and 3.4, khīṇena nātimaññati: the Pāli only says 'when (things are) used up', most naturally your wealth. The draft has 'when you've lost everything' and 'when all you had is gone'. Is that total loss acceptable, or would 'when your money runs out' be closer?",
+      "2.3–2.4, duruttāni khamati: one verb, khamati, covers both the harsh words and the things hard to bear. The draft splits it into 'forgive' and 'bear'. Both senses are possible for khamati, but should the harsh words be 'put up with' rather than 'forgiven', to match dukkhamaṁ khamati in the prose list?"
+    ]
+  }
+}

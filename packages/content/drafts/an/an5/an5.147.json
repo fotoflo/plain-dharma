@@ -1,0 +1,60 @@
+{
+  "uid": "an5.147",
+  "status": "AI draft, not reviewed",
+  "title": "How Good and Bad People Give",
+  "subtitle": "Five ways a bad person gives, and five ways a good person does. Told in plain modern English.",
+  "pali_name": "Asappurisadānasutta",
+  "category": "Everyday life",
+  "tags": [
+    "generosity",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:34:18.483Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0683,
+    "output_tokens": 1482
+  },
+  "passages": [
+    {
+      "from": "an5.147:1.1",
+      "to": "an5.147:1.4",
+      "en": "\"Monks, there are five ways a bad person gives. Which five?\n\n1. They give carelessly.\n2. They give without respect.\n3. They don't give with their own hands.\n4. They give what they'd throw away.\n5. They give without believing that anything will come of it.\n\n\"Those are the five ways a bad person gives.",
+      "pali": "“Pañcimāni, bhikkhave, asappurisadānāni. Katamāni pañca? Asakkaccaṁ deti, acittīkatvā deti, asahatthā deti, apaviddhaṁ deti, anāgamanadiṭṭhiko deti. Imāni kho, bhikkhave, pañca asappurisadānāni.",
+      "sujato": "“Mendicants, there are these five gifts of an untrue person. What five? They give carelessly. They give thoughtlessly. They don’t give with their own hand. They give the dregs. They give without consideration for consequences. These are the five gifts of an untrue person."
+    },
+    {
+      "from": "an5.147:2.1",
+      "to": "an5.147:2.4",
+      "en": "\"And there are five ways a good person gives. Which five?\n\n1. They give with care.\n2. They give with respect.\n3. They give with their own hands.\n4. They don't give what they'd throw away.\n5. They give believing that something will come of it.\n\n\"Those are the five ways a good person gives.\"",
+      "pali": "Pañcimāni, bhikkhave, sappurisadānāni. Katamāni pañca? Sakkaccaṁ deti, cittīkatvā deti, sahatthā deti, anapaviddhaṁ deti, āgamanadiṭṭhiko deti. Imāni kho, bhikkhave, pañca sappurisadānānī”ti.",
+      "sujato": "There are these five gifts of a true person. What five? They give carefully. They give thoughtfully. They give with their own hand. They don’t give the dregs. They give with consideration for consequences. These are the five gifts of a true person.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.147:2.5",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "acittīkatvā / cittīkatvā: Sujato has 'thoughtlessly' / 'thoughtfully'. I read cittīkaroti in its usual sense of honouring or esteeming, so 'without respect' / 'with respect'. The word doesn't say whether the respect is for the gift or for the person receiving it, and the English leaves that open too.",
+      "apaviddhaṁ: literally 'thrown away' or 'discarded'. It can describe the gift (cast-offs, as Sujato's 'dregs') or the manner of giving (as if tossing it away). I took it as describing the gift.",
+      "anāgamanadiṭṭhiko / āgamanadiṭṭhiko: literally 'with the view that it doesn't come' / 'that it does come'. I took this as belief about whether giving brings results in the future, which is stronger than Sujato's 'consideration for consequences'. The Pāli doesn't spell out what comes, or that it may come in a future life, so the English doesn't either.",
+      "asappurisa / sappurisa: rendered 'bad person' / 'good person' (Sujato: 'untrue' / 'true person'). Check that this matches other talks, since bad / good is also the house wording for akusala / kusala.",
+      "apaviddhaṁ deti (1.3, 2.3): the draft takes this as what is given (things they'd throw away). It could also describe the manner of giving, as if tossing the gift away, and the commentary, as I recall it, also offers 'not giving regularly'. Is 'what they'd throw away' the best choice?",
+      "anāgamanadiṭṭhiko / āgamanadiṭṭhiko (1.3, 2.3): the draft follows the usual explanation, a view that the result of the gift will come back to the giver. Is 'anything will come of it' clear enough that this means the fruit of the deed (karma), or should it say that something will come back to them?"
+    ]
+  }
+}

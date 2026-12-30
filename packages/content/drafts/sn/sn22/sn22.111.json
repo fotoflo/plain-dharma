@@ -1,0 +1,86 @@
+{
+  "uid": "sn22.111",
+  "status": "AI draft, not reviewed",
+  "title": "Giving Up Desire",
+  "subtitle": "A very short talk on letting go of desire for the five things that make up a person. Told in plain modern English.",
+  "pali_name": "Chandappahānasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "desire",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:13:19.502Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0845,
+    "output_tokens": 2164
+  },
+  "passages": [
+    {
+      "from": "sn22.111:1.1",
+      "to": "sn22.111:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthinidānaṁ.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn22.111:1.2",
+      "to": "sn22.111:1.3",
+      "en": "\"Monks, whatever desire you have for the **body**, whatever greed, delight, or craving, give it up. Then the body will be given up too. It will be cut off at the root, like a palm tree reduced to a bare stump. It will be gone completely, and it won't be able to come up again.",
+      "pali": "“Rūpe, bhikkhave, yo chando yo rāgo yā nandī yā taṇhā, taṁ pajahatha. Evaṁ taṁ rūpaṁ pahīnaṁ bhavissati ucchinnamūlaṁ tālāvatthukataṁ anabhāvaṅkataṁ āyatiṁ anuppādadhammaṁ.",
+      "sujato": "“Mendicants, you should give up any desire, greed, relishing, and craving for form. Thus that form will be given up, cut off at the root, made like a palm stump, obliterated, and unable to arise in the future."
+    },
+    {
+      "from": "sn22.111:1.4",
+      "to": "sn22.111:1.6",
+      "en": "\"Whatever desire you have for **feelings**, whatever greed, delight, or craving, give it up. Do the same with **perceptions**, and the same with **impulses**. Then each of these will be given up too, in just the same way: cut off at the root like the palm tree, gone completely, and unable to come up again.",
+      "pali": "Vedanāya …pe… saññāya … saṅkhāresu …",
+      "sujato": "You should give up any desire, greed, relishing, and craving for feeling … perception … choices …"
+    },
+    {
+      "from": "sn22.111:1.7",
+      "to": "sn22.111:1.8",
+      "en": "\"And whatever desire you have for **awareness**, whatever greed, delight, or craving, give it up. Then awareness will be given up too. It will be cut off at the root, like a palm tree reduced to a bare stump. It will be gone completely, and it won't be able to come up again.\"\n\n*(Body, feelings, perceptions, impulses, and awareness are often called the Five Aggregates.)*",
+      "pali": "viññāṇe yo chando yo rāgo yā nandī yā taṇhā, taṁ pajahatha. Evaṁ taṁ viññāṇaṁ pahīnaṁ bhavissati ucchinnamūlaṁ tālāvatthukataṁ anabhāvaṅkataṁ āyatiṁ anuppādadhamman”ti.",
+      "sujato": "consciousness. Thus that consciousness will be given up, cut off at the root, made like a palm stump, obliterated, and unable to arise in the future.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn22.111:1.9",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn22.111:1.2",
+        "problem": "The passage ends with a closing quote mark, but the Buddha's speech carries on without a break until 1.8, so only the last paragraph should close it.",
+        "pali": "The quotation ends only at 1.8: anuppādadhamman”ti",
+        "before": "\"Monks, whatever desire you have for the **body**, whatever greed, delight, or craving, give it up. Then the body will be given up too. It will be cut off at the root, like a palm tree reduced to a bare stump. It will be gone completely, and it won't be able to come up again.\""
+      },
+      {
+        "from": "sn22.111:1.4",
+        "problem": "The passage closes the quotation in the middle of the speech, and its shortened result drops the palm stump and 'gone completely', as if the result were weaker for these three than for the body and awareness.",
+        "pali": "Vedanāya …pe… saññāya … saṅkhāresu … (standing for the full formula: ucchinnamūlaṁ tālāvatthukataṁ anabhāvaṅkataṁ āyatiṁ anuppādadhammaṁ)",
+        "before": "\"Whatever desire you have for **feelings**, whatever greed, delight, or craving, give it up. Do the same with **perceptions**, and the same with **impulses**. Then each of these will be given up too, cut off at the root, and won't be able to come up again.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli says that the body (rūpa) itself, and each of the other four, 'will be given up' once desire for it is given up, not only that the desire will be. The translation keeps this literally. Some readers may take it to mean only that attachment to them ends.",
+      "The opening is just 'Sāvatthinidānaṁ' (set at Sāvatthī). 'The Buddha was staying' and 'he said to the monks' are filled in from the standard opening and from the address 'bhikkhave'.",
+      "'Tālāvatthukata' is explained in more than one way: made like a palm stump, or made like the bare ground where a palm once stood. The translation follows the palm stump reading.",
+      "The Pāli says that the body itself (taṁ rūpaṁ), and likewise awareness (taṁ viññāṇaṁ), is given up and can't arise again, not just the desire for it. The draft keeps this literally. Should a short note say whether this means the end of attachment to them, or their not arising again in a future life?"
+    ]
+  }
+}

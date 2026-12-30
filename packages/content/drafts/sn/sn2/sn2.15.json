@@ -1,0 +1,74 @@
+{
+  "uid": "sn2.15",
+  "status": "AI draft, not reviewed",
+  "title": "How to Cross the Flood",
+  "subtitle": "A young god asks the Buddha how to cross deep water without sinking. Told in plain modern English.",
+  "pali_name": "Candanasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "craving",
+    "effort",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:53:46.740Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0998,
+    "output_tokens": 2924
+  },
+  "passages": [
+    {
+      "from": "sn2.15:1.1",
+      "to": "sn2.15:1.1",
+      "en": "A young god named Candana stood to one side and spoke to the Buddha in verse:",
+      "pali": "Ekamantaṁ ṭhito kho candano devaputto bhagavantaṁ gāthāya ajjhabhāsi:",
+      "sujato": "Standing to one side, the godling Candana addressed the Buddha in verse:"
+    },
+    {
+      "from": "sn2.15:2.1",
+      "to": "sn2.15:2.4",
+      "en": "> \"How do you cross the flood,  \n> never tiring, day or night?  \n> With nowhere to stand and nothing to hold,  \n> who doesn't sink in the deep?\"",
+      "pali": "“Kathaṁsu tarati oghaṁ, rattindivamatandito; Appatiṭṭhe anālambe, ko gambhīre na sīdatī”ti.",
+      "sujato": "“Who here crosses the flood, tireless all day and night? Who, not standing and unsupported, does not sink in the deep?”"
+    },
+    {
+      "from": "sn2.15:3.1",
+      "to": "sn2.15:3.4",
+      "en": "The Buddha answered:\n\n> \"Someone who always lives ethically,  \n> who is wise, with a mind that's deeply focused,  \n> who is full of energy and determined,  \n> crosses the flood that's so hard to cross.",
+      "pali": "“Sabbadā sīlasampanno, Paññavā susamāhito; Āraddhavīriyo pahitatto, Oghaṁ tarati duttaraṁ.",
+      "sujato": "“Someone who is always endowed with ethics, wise and serene, energetic and resolute, crosses the flood so hard to cross."
+    },
+    {
+      "from": "sn2.15:4.1",
+      "to": "sn2.15:4.4",
+      "en": "> \"Someone who has turned away from thoughts of pleasure,  \n> who has gone beyond the chain that binds us to form,  \n> whose delight and desire are used up,  \n> doesn't sink in the deep.\"",
+      "pali": "Virato kāmasaññāya, rūpasaṁyojanātigo; Nandīrāgaparikkhīṇo, so gambhīre na sīdatī”ti.",
+      "sujato": "Someone who desists from sensual perception, has moved past the fetter of form, and has finished with relishing and greed does not sink in the deep.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "2.1: The Pāli given here reads kathaṁsu, 'how', so the first question is 'How do you cross the flood?' Sujato has 'Who here crosses', which would fit a reading such as ko sudha. I followed the Pāli as given.",
+      "2.3: I took appatiṭṭhe anālambe as locatives describing the deep (gambhīre): water with no footing and nothing to hold. Sujato applies them to the person ('not standing and unsupported').",
+      "4.1: kāmasaññā is literally 'perception of sensual pleasure'. 'Thoughts of pleasure' is plainer but slightly looser, since saññā is perception rather than thinking.",
+      "4.2: rūpasaṁyojana, 'the chain of form', probably means attachment to the realm of form, the refined existence above the sensual world, and not only to physical things. I kept 'form' and left it unexplained. Would a short note help readers?",
+      "4.3: The Pāli given here reads nandīrāga, 'delight and desire'. Some editions may read nandībhava, 'delight and continued existence'; this should be checked against them.",
+      "3.1: The Pāli doesn't name the speaker of the reply. I added 'The Buddha answered:' because the verses are clearly his answer to Candana.",
+      "sn2.15:4.2 rūpasaṁyojanātigo: the draft keeps the literal \"the chain that binds us to form\". \"Form\" may puzzle a new reader. It could mean attachment to physical form in general, or the tie to rebirth in the realm of form, which fits its place after kāmasaññā. Should the wording stay literal, or point to one of these?",
+      "sn2.15:4.1 kāmasaññāya: the draft has \"thoughts of pleasure\". Saññā is strictly perception, and the published talks use \"thoughts\" for vitakka. Is \"thoughts\" close enough here, or should the line keep the idea of perceiving things in terms of pleasure?",
+      "sn2.15:4.3 nandīrāgaparikkhīṇo: the draft reads nandīrāga as a pair, \"delight and desire\". It could also be read as desire for delight. A similar verse elsewhere has nandībhava (delight in existence), so it may be worth checking whether any edition reads that here."
+    ]
+  }
+}

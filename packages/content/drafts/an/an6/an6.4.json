@@ -1,0 +1,78 @@
+{
+  "uid": "an6.4",
+  "status": "AI draft, not reviewed",
+  "title": "Five Powers and a Free Mind",
+  "subtitle": "Six qualities that make a monk worthy of gifts and respect. Told in plain modern English.",
+  "pali_name": "Balasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "faith",
+    "effort",
+    "mindfulness",
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:41:55.407Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0855,
+    "output_tokens": 2265
+  },
+  "passages": [
+    {
+      "from": "an6.4:1.1",
+      "to": "an6.4:1.2",
+      "en": "The Buddha said to the monks:\n\n\"A monk with six qualities is worthy of offerings, worthy of hospitality, worthy of gifts, and worthy of being greeted with joined palms. He's the best field in the world for planting good deeds. Which six?",
+      "pali": "“Chahi, bhikkhave, dhammehi samannāgato bhikkhu āhuneyyo hoti …pe… anuttaraṁ puññakkhettaṁ lokassa. Katamehi chahi?",
+      "sujato": "“Mendicants, a mendicant with six qualities is worthy of offerings dedicated to the gods, worthy of hospitality, worthy of a religious donation, worthy of veneration with cupped palms, and is the supreme field of merit for the world. What six?"
+    },
+    {
+      "from": "an6.4:1.3",
+      "to": "an6.4:1.3",
+      "en": "1. \"He has the power of **faith**.\n2. \"He has the power of **energy**.\n3. \"He has the power of **mindfulness**.\n4. \"He has the power of **deep focus**.\n5. \"He has the power of **wisdom**.\n6. \"Everything that taints the mind has ended in him, so his mind is **free**, with no taint left, and he's free through wisdom. He has reached this freedom in this very life, he has known and experienced it for himself, and he lives in it.",
+      "pali": "Saddhābalena, vīriyabalena, satibalena, samādhibalena, paññābalena, āsavānaṁ khayā anāsavaṁ cetovimuttiṁ paññāvimuttiṁ diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharati.",
+      "sujato": "The powers of faith, energy, mindfulness, immersion, and wisdom. And they realize the undefiled freedom of heart and freedom by wisdom, and live having realized it with their own insight in this very life due to the ending of defilements."
+    },
+    {
+      "from": "an6.4:1.4",
+      "to": "an6.4:1.4",
+      "en": "\"A monk with these six qualities is worthy of offerings, worthy of hospitality, worthy of gifts, and worthy of being greeted with joined palms. He's the best field in the world for planting good deeds.\"\n\n*(People gave food and other gifts to monks to make merit: good deeds that bear good results, the way seeds grow in a good field.)*",
+      "pali": "Imehi kho, bhikkhave, chahi dhammehi samannāgato bhikkhu āhuneyyo hoti …pe… anuttaraṁ puññakkhettaṁ lokassā”ti.",
+      "sujato": "A mendicant with these six qualities is worthy of offerings dedicated to the gods, worthy of hospitality, worthy of a religious donation, worthy of veneration with cupped palms, and is the supreme field of merit for the world.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.4:1.5",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an6.4:1.3",
+        "problem": "\"Deep impulses\" uses the house word for saṅkhārā (one of the five khandhas) to translate āsavā, which is a different term, so readers would confuse the two.",
+        "pali": "āsavānaṁ khayā anāsavaṁ cetovimuttiṁ paññāvimuttiṁ",
+        "before": "1. \"He has the power of **faith**.\n2. \"He has the power of **energy**.\n3. \"He has the power of **mindfulness**.\n4. \"He has the power of **deep focus**.\n5. \"He has the power of **wisdom**.\n6. \"The deep impulses that cloud the mind have ended, so his mind is **free** of them, and he's free through wisdom. He has reached this freedom in this very life, he has known and experienced it for himself, and he lives in it."
+      }
+    ],
+    "open_questions": [
+      "The segments have no opening line saying who is speaking. 'The Buddha said to the monks' is supplied from the address 'bhikkhave' and the style of the published talks.",
+      "The Pāli abbreviates the list of what the monk is worthy of (…pe…). It is filled in from the standard formula: āhuneyyo, pāhuneyyo, dakkhiṇeyyo, añjalikaraṇīyo. Sujato takes āhuneyya as 'offerings dedicated to the gods', from its Vedic background. The plainer 'offerings' is used here because the word itself doesn't mention gods.",
+      "Āsavā has no house word. It is given as 'the deep impulses that cloud the mind'. 'Impulses' is also the house word for saṅkhārā, so you may want to settle on a different term for use across the talks.",
+      "Cetovimutti and paññāvimutti are read as two sides of one freedom, 'his mind is free' and 'free through wisdom'. Some interpreters treat them as two distinct kinds of liberation.",
+      "The closing note on merit is an editorial addition to explain 'field of merit' (puññakkhetta). It can be cut if the image is clear enough without it.",
+      "Āsavā has no fixed house word. \"Everything that taints the mind\" is used here; a human should settle one plain rendering for use across all the talks.",
+      "Cetovimutti and paññāvimutti are rendered as the mind being free and being free through wisdom. Should they read as two aspects of one freedom, as here, or as two named kinds of freedom?"
+    ]
+  }
+}

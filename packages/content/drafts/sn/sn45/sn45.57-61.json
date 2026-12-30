@@ -1,0 +1,82 @@
+{
+  "uid": "sn45.57-61",
+  "status": "AI draft, not reviewed",
+  "title": "Five More Signs, Like Dawn Before Sunrise",
+  "subtitle": "Five short talks on what comes first, before the eightfold path. Told in plain modern English.",
+  "pali_name": "Dutiyasīlasampadādisuttapañcaka",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:21:29.351Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1254,
+    "output_tokens": 4258
+  },
+  "passages": [
+    {
+      "from": "sn45.57-61:1.1",
+      "to": "sn45.57-61:1.1",
+      "en": "The Buddha said to the monks:\n\n\"Before the sun rises, something comes first, as a sign that it's on the way: the dawn.",
+      "pali": "“Sūriyassa, bhikkhave, udayato etaṁ pubbaṅgamaṁ etaṁ pubbanimittaṁ, yadidaṁ—aruṇuggaṁ;",
+      "sujato": "“Mendicants, the dawn is the forerunner and harbinger of the sunrise."
+    },
+    {
+      "from": "sn45.57-61:1.2",
+      "to": "sn45.57-61:1.2",
+      "en": "\"In the same way, monks, before the noble eightfold path arises in a monk, something comes first, as a sign that it's on the way: fully developed **good conduct**.\n\n\"When a monk's good conduct is fully developed, you can expect him to develop the noble eightfold path and practice it often.\n\n\"How does he do that? He develops seeing clearly, living with intention, speaking honestly, acting decently, earning a living that does no harm, making steady effort, staying mindful, and focusing deeply. He develops each one so that it ends with wanting removed, hatred removed, and confusion removed. That's how he does it.\"",
+      "pali": "evameva kho, bhikkhave, bhikkhuno ariyassa aṭṭhaṅgikassa maggassa uppādāya etaṁ pubbaṅgamaṁ etaṁ pubbanimittaṁ, yadidaṁ—sīlasampadā …pe…",
+      "sujato": "In the same way accomplishment in ethics is the forerunner and harbinger of the noble eightfold path for a mendicant. …”"
+    },
+    {
+      "from": "sn45.57-61:1.3",
+      "to": "sn45.57-61:1.6",
+      "en": "In four more talks, the Buddha said the same thing, each time naming a different sign that comes first, like the dawn:\n\n1. fully developed **eagerness**\n2. a fully developed **self**\n3. a fully developed **view of things**\n4. fully developed **carefulness**\n\nWith each of these, too, you can expect a monk to develop the noble eightfold path and practice it often. He develops all eight parts in the same way, so that each one ends with wanting removed, hatred removed, and confusion removed.",
+      "pali": "yadidaṁ—chandasampadā …pe… yadidaṁ—attasampadā …pe… yadidaṁ—diṭṭhisampadā …pe… yadidaṁ—appamādasampadā …pe….",
+      "sujato": "“… accomplishment in enthusiasm …” “… accomplishment in self-development …” “… accomplishment in view …” “… accomplishment in diligence …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn45.57-61:1.7",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn45.57-61:1.2",
+        "problem": "\"Being accomplished in ethics\" is stiff and follows Sujato's \"accomplishment in ethics\" too closely; the Pāli means having good conduct in full.",
+        "pali": "sīlasampadā",
+        "before": "\"In the same way, monks, before the noble eightfold path arises in a monk, something comes first, as a sign that it's on the way: being accomplished in **ethics**.\n\n\"When a monk is accomplished in ethics, you can expect him to develop the noble eightfold path and practice it often.\n\n\"How does he do that? He develops seeing clearly, living with intention, speaking honestly, acting decently, earning a living that does no harm, making steady effort, staying mindful, and focusing deeply. He develops each one so that it ends with wanting removed, hatred removed, and confusion removed. That's how he does it.\""
+      },
+      {
+        "from": "sn45.57-61:1.3",
+        "problem": "The four items repeat Sujato's \"accomplishment in enthusiasm / self-development\" in stiff English, \"developing yourself\" turns the state attasampadā into an activity, and \"how you see things\" is too neutral for a view that is sound and complete.",
+        "pali": "chandasampadā … attasampadā … diṭṭhisampadā … appamādasampadā",
+        "before": "In four more talks, the Buddha said the same thing, each time naming a different sign that comes first, like the dawn:\n\n- being accomplished in **enthusiasm**\n- being accomplished in **developing yourself**\n- being accomplished in **how you see things**\n- being accomplished in **taking care** with the practice\n\nWith each of these, too, you can expect a monk to develop the noble eightfold path and practice it often, until wanting, hatred, and confusion are removed."
+      }
+    ],
+    "open_questions": [
+      "The Pāli breaks off with …pe… after each item. I filled in the ending from the pattern of the full talk that opens this second series (SN 45.56), where each path factor ends in the removal of greed, hatred, and delusion (rāgavinaya, dosavinaya, mohavinaya). This was from memory, since that text was not in the segments supplied, so please check it against SN 45.56.",
+      "Attasampadā (1.4) is literally 'accomplishment in self', and its meaning is debated. The commentary is usually cited as taking it to mean having an accomplished mind. I followed the 'self-development' reading, which is also Sujato's.",
+      "Chandasampadā (1.3): chanda can mean desire, wish, or enthusiasm. Here it is a good quality that leads to the path, so I used 'enthusiasm' to keep it apart from craving.",
+      "Diṭṭhisampadā (1.5) is rendered 'how you see things' rather than the house phrase 'seeing clearly', so that this sign isn't confused with sammādiṭṭhi, the first factor of the path.",
+      "The source gives no opening frame or named speaker. 'The Buddha said to the monks' is supplied from the address 'bhikkhave' and the style of the published talks. 'In four more talks' reflects the title, which counts these as five separate suttas.",
+      "attasampadā (1.4) is literally \"completeness of self\". The commentary takes it as having an accomplished mind, while Sujato has \"self-development\". Is \"a fully developed self\" the best plain wording, or would \"mind\" be clearer, given the teaching on not-self?",
+      "chandasampadā (1.3) does not say what the eagerness is for. The commentary explains it as the wish to do what is good. Should the translation stay with plain \"eagerness\" or say \"eagerness to do good\"?",
+      "The segments given are abbreviated (…pe…). The draft fills them in with the \"ends with the removal of wanting, hatred, and confusion\" formula (rāgavinayapariyosāna), which fits this second sunrise series beginning at SN 45.56, not the \"relying on seclusion\" formula of SN 45.49-55. Please confirm against the full text of SN 45.56."
+    ]
+  }
+}

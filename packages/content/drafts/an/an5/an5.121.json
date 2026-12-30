@@ -1,0 +1,85 @@
+{
+  "uid": "an5.121",
+  "status": "AI draft, not reviewed",
+  "title": "Five Things for a Sick Monk",
+  "subtitle": "The Buddha visits the sick and names five practices that can lead a weak, ill monk to freedom. Told in plain modern English.",
+  "pali_name": "Gilānasutta",
+  "category": "Life and death",
+  "tags": [
+    "sickness",
+    "death",
+    "impermanence",
+    "body",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:33:06.066Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0967,
+    "output_tokens": 2283
+  },
+  "passages": [
+    {
+      "from": "an5.121:1.1",
+      "to": "an5.121:1.5",
+      "en": "The Buddha was staying near Vesālī, in the Great Wood, in a hall with a pointed roof. Late in the afternoon, he finished meditating and went to the hall where the sick were cared for. There he saw a monk who was weak and ill. He sat down on the seat laid out for him and said to the monks:",
+      "pali": "Ekaṁ samayaṁ bhagavā vesāliyaṁ viharati mahāvane kūṭāgārasālāyaṁ. Atha kho bhagavā sāyanhasamayaṁ paṭisallānā vuṭṭhito yena gilānasālā tenupasaṅkami. Addasā kho bhagavā aññataraṁ bhikkhuṁ dubbalaṁ gilānakaṁ; disvā paññatte āsane nisīdi. Nisajja kho bhagavā bhikkhū āmantesi:",
+      "sujato": "At one time the Buddha was staying near Vesālī, at the Great Wood, in the hall with the peaked roof. Then in the late afternoon, the Buddha came out of retreat and went to the infirmary, where he saw a certain mendicant who was weak and sick. He sat down on the seat spread out, and addressed the mendicants:"
+    },
+    {
+      "from": "an5.121:2.1",
+      "to": "an5.121:2.2",
+      "en": "\"Monks, if a monk is weak and ill, but five things don't leave him, this is what you can expect: before long, he'll end everything that keeps the mind stuck. His heart will be free, and he'll be free through wisdom. He'll know this for himself, in this very life, and live in that freedom.",
+      "pali": "“Yaṁ kiñci, bhikkhave, bhikkhuṁ dubbalaṁ gilānakaṁ pañca dhammā na vijahanti, tassetaṁ pāṭikaṅkhaṁ: ‘nacirasseva āsavānaṁ khayā anāsavaṁ cetovimuttiṁ paññāvimuttiṁ diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharissatī’ti.",
+      "sujato": "“Mendicants, if a weak and sick mendicant does not neglect five things, it can be expected that they will soon realize the undefiled freedom of heart and freedom by wisdom, and live having realized it with their own insight in this very life due to the ending of defilements."
+    },
+    {
+      "from": "an5.121:3.1",
+      "to": "an5.121:3.2",
+      "en": "\"Which five?\n\n1. \"He keeps seeing that the body isn't beautiful.\n2. \"He sees food as disgusting.\n3. \"He finds no delight in anything in the whole world.\n4. \"He keeps seeing that everything that comes from causes is impermanent.\n5. \"He keeps the thought of death firmly in place within himself.",
+      "pali": "Katame pañca? Idha, bhikkhave, bhikkhu asubhānupassī kāye viharati, āhāre paṭikūlasaññī, sabbaloke anabhiratasaññī, sabbasaṅkhāresu aniccānupassī, maraṇasaññā kho panassa ajjhattaṁ sūpaṭṭhitā hoti.",
+      "sujato": "What five? It’s when a mendicant meditates observing the ugliness of the body, perceives the repulsiveness of food, perceives dissatisfaction with the whole world, observes the impermanence of all conditions, and has well established the perception of their own death."
+    },
+    {
+      "from": "an5.121:3.3",
+      "to": "an5.121:3.4",
+      "en": "\"If a monk is weak and ill, but these five things don't leave him, this is what you can expect: before long, he'll end everything that keeps the mind stuck. His heart will be free, and he'll be free through wisdom. He'll know this for himself, in this very life, and live in that freedom.\"",
+      "pali": "Yaṁ kiñci, bhikkhave, bhikkhuṁ dubbalaṁ gilānakaṁ ime pañca dhammā na vijahanti, tassetaṁ pāṭikaṅkhaṁ: ‘nacirasseva āsavānaṁ khayā …pe… sacchikatvā upasampajja viharissatī’”ti.",
+      "sujato": "If a weak and sick mendicant does not neglect these five things, it can be expected that they will soon realize the undefiled freedom of heart and freedom by wisdom, and live having realized it with their own insight in this very life due to the ending of defilements.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.121:3.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.121:1.1",
+        "problem": "\"In the hall with the peaked roof\" repeats Sujato's phrase word for word.",
+        "pali": "mahāvane kūṭāgārasālāyaṁ",
+        "before": "The Buddha was staying near Vesālī, in the Great Wood, in the hall with the peaked roof. Late in the afternoon, he finished meditating and went to the hall where the sick were cared for. There he saw a monk who was weak and ill. He sat down on the seat laid out for him and said to the monks:"
+      }
+    ],
+    "open_questions": [
+      "2.1 and 3.3: In \"pañca dhammā na vijahanti\" the five things are the grammatical subject, so the Pāli says they \"don't leave\" the monk. Sujato makes the monk the subject (\"does not neglect\"). I followed the Pāli grammar.",
+      "2.2 and 3.4: \"Āsava\" has no house word. I used \"everything that keeps the mind stuck\", which is a loose paraphrase. Please confirm it or choose a standard wording.",
+      "3.2: \"Asubha\" is literally \"not beautiful\". I used \"isn't beautiful\"; Sujato has the stronger \"ugliness\".",
+      "3.2: \"Maraṇasaññā ... ajjhattaṁ sūpaṭṭhitā\" says the perception of death is well established within him. Sujato takes this as his own death. I kept \"within himself\" and left whose death it is unstated.",
+      "āsavānaṁ khayā (2.2, 3.4): the draft has \"end everything that keeps the mind stuck\". This is a loose gloss of āsava (literally inflows or outflows, often 'defilements' or 'taints'). Is it the wording the site wants to use throughout?",
+      "asubhānupassī kāye (3.2): the draft has \"isn't beautiful\", which is literal for a-subha. Some translators read it more strongly, as 'ugly' or 'foul'. Is the milder wording strong enough?",
+      "maraṇasaññā ajjhattaṁ sūpaṭṭhitā (3.2): the Pāli says the perception of death is well established 'internally'. Sujato takes this as the monk's own death, while the draft keeps the literal 'within himself'. Should 'his own death' be made explicit?"
+    ]
+  }
+}

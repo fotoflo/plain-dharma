@@ -1,0 +1,52 @@
+{
+  "uid": "thag1.26",
+  "status": "AI draft, not reviewed",
+  "title": "Like an Arrow Hitting the Tip of a Hair",
+  "subtitle": "A short poem by a monk named Abhaya about the moment he understood. Told in plain modern English.",
+  "pali_name": "Abhayattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "wisdom",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:09:18.969Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0596,
+    "output_tokens": 1378
+  },
+  "passages": [
+    {
+      "from": "thag1.26:1.1",
+      "to": "thag1.26:1.4",
+      "en": "> I heard the well-spoken words  \n> of the Buddha, Kinsman of the Sun,  \n> and I pierced what is subtle,  \n> the way an arrow pierces the tip of a hair.\n\n*(\"Kinsman of the Sun\" is a name for the Buddha. His family was said to descend from the sun.)*",
+      "pali": "“Sutvā subhāsitaṁ vācaṁ, buddhassādiccabandhuno; Paccabyadhiṁ hi nipuṇaṁ, vālaggaṁ usunā yathā”ti.",
+      "sujato": "Having heard the fine words of the Buddha, Kinsman of the Sun, I penetrated the subtle truth, like a hair-tip with an arrow."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.26:1.5",
+      "pali": "… Abhayo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli says only 'the subtle' (nipuṇaṁ) and doesn't name what was pierced. Sujato supplies 'truth'. I kept it open as 'what is subtle'. It could also be read as an adverb, 'I pierced subtly'.",
+      "The verse doesn't say who Abhaya was. The commentary's tradition identifies the Abhaya of this verse with Prince Abhaya of MN 58, but the collection has another monk named Abhaya (Thag 1.98), so I left the identification out. Should the page link to 'With Prince Abhaya'?",
+      "The title lines give only the monk's name, so the title is taken from the poem's simile.",
+      "`nipuṇaṁ` (\"subtle, fine\") has no noun in the Pāli. The draft keeps it open as \"what is subtle\", while Sujato supplies \"truth\". Should the plain version stay open, or name the truth or the teaching as what was pierced?",
+      "The subtitle names the monk as Abhaya, which is not in the segments given. The commentary tradition identifies him with Prince Abhaya of MN 58. Should the talk mention or link to that, given that it rests on the commentary and not on the verse?"
+    ]
+  }
+}

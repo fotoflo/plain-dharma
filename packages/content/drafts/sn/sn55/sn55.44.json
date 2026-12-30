@@ -1,0 +1,75 @@
+{
+  "uid": "sn55.44",
+  "status": "AI draft, not reviewed",
+  "title": "Four Things That Make You Rich",
+  "subtitle": "The Buddha names four things that make a noble follower wealthy. Told in plain modern English.",
+  "pali_name": "Paṭhamamahaddhanasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "faith",
+    "money"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:30:57.429Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1142,
+    "output_tokens": 3618
+  },
+  "passages": [
+    {
+      "from": "sn55.44:1.1",
+      "to": "sn55.44:2.1",
+      "en": "The Buddha said to the monks:\n\n\"Monks, a noble follower who has four things is called rich, with great wealth and plenty of possessions. Which four?",
+      "pali": "“Catūhi, bhikkhave, dhammehi samannāgato ariyasāvako ‘aḍḍho mahaddhano mahābhogo’ti vuccati. Katamehi catūhi?",
+      "sujato": "“Mendicants, a noble disciple who has four things is said to be rich, affluent, and wealthy. What four?"
+    },
+    {
+      "from": "sn55.44:2.2",
+      "to": "sn55.44:2.6",
+      "en": "1. \"A noble follower has **confidence in the Buddha**, based on what they've seen for themselves: 'He is perfected and fully awakened. His knowledge and his conduct are complete. He has gone the good way, and he knows the world. No one is better at training people who can be trained. He teaches gods and humans. He is awakened. He is the Buddha.'\n2. \"They have the same **confidence in the teaching**: 'The Buddha has explained it well. You can see it in this very life. It works without delay. It invites you to come and look. It leads you onward. Wise people can know it for themselves.'\n3. \"They have the same **confidence in the community** of the Buddha's noble followers: 'They practice well, honestly, rightly, and properly. There are four pairs of them, eight kinds of people in all. They deserve gifts, hospitality, offerings, and respect. There is no better field in the world for planting good deeds.'\n4. \"And they have **the good conduct that noble people love**. It's unbroken, with no holes, spots, or stains. It sets you free, wise people praise it, and they don't cling to it. It leads to a deeply focused mind.",
+      "pali": "Idha, bhikkhave, ariyasāvako buddhe aveccappasādena samannāgato hoti— itipi so bhagavā …pe… satthā devamanussānaṁ buddho bhagavāti; dhamme …pe… saṅghe …pe… ariyakantehi sīlehi samannāgato hoti akhaṇḍehi …pe… samādhisaṁvattanikehi.",
+      "sujato": "It’s when a noble disciple has experiential confidence in the Buddha … the teaching … the Saṅgha … And they have the ethical conduct loved by the noble ones … leading to immersion."
+    },
+    {
+      "from": "sn55.44:2.7",
+      "to": "sn55.44:2.7",
+      "en": "\"A noble follower who has these four things is called rich, with great wealth and plenty of possessions.\"\n\n*(\"Noble\" here has nothing to do with family or rank. It means someone who has reached one of the stages of awakening, or is on the way to one.)*",
+      "pali": "Imehi kho, bhikkhave, catūhi dhammehi samannāgato ariyasāvako ‘aḍḍho mahaddhano mahābhogo’ti vuccatī”ti.",
+      "sujato": "A noble disciple who has these four things is said to be rich, affluent, and wealthy.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn55.44:2.8",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn55.44:2.2",
+        "problem": "\"It isn't something to cling to\" turns a description of this person's conduct (not clung to) into a general warning about conduct.",
+        "pali": "akhaṇḍehi …pe… samādhisaṁvattanikehi (the abbreviated standard list includes aparāmaṭṭhehi, \"not grasped\")",
+        "before": "1. \"A noble follower has **confidence in the Buddha**, based on what they've seen for themselves: 'He is perfected and fully awakened. His knowledge and his conduct are complete. He has gone the good way, and he knows the world. No one is better at training people who can be trained. He teaches gods and humans. He is awakened. He is the Buddha.'\n2. \"They have the same **confidence in the teaching**: 'The Buddha has explained it well. You can see it in this very life. It works without delay. It invites you to come and look. It leads you onward. Wise people can know it for themselves.'\n3. \"They have the same **confidence in the community** of the Buddha's noble followers: 'They practice well, honestly, rightly, and properly. There are four pairs of them, eight kinds of people in all. They deserve gifts, hospitality, offerings, and respect. There is no better field in the world for planting good deeds.'\n4. \"And they have **the good conduct that noble people love**. It's unbroken, with no holes, spots, or stains. It sets you free, wise people praise it, and it isn't something to cling to. It leads to a deeply focused mind."
+      }
+    ],
+    "open_questions": [
+      "The Pāli abbreviates the descriptions of the Buddha, the teaching, the community and good conduct (…pe…). They are filled in here from the standard full formulas found elsewhere in this collection. Should they stay in full or be shortened?",
+      "aveccappasāda is read as confidence that comes from having understood or seen for oneself (avecca, 'having understood'). Some translators follow the commentary and give 'unwavering' or 'confirmed' confidence.",
+      "aparāmaṭṭha, from the filled-in formula for good conduct, is read as 'not clung to'. It could also be taken as 'untarnished' or 'not mishandled'.",
+      "The Pāli names no speaker or setting in this short talk. 'The Buddha said to the monks' is supplied from the address 'bhikkhave' and the convention of the collection.",
+      "The closing note explains ariyasāvaka by the stages of awakening, which fits the four qualities listed here (elsewhere the marks of a stream-enterer). Some scholars read the term more broadly as 'a disciple of the noble ones'.",
+      "aparāmaṭṭha (in the abbreviated part of 2.6) literally means \"not grasped\" or \"not held on to\". The commentaries take it as untouched by craving and wrong views, while others read it as \"not misapprehended\". Is \"they don't cling to it\" the best plain wording?",
+      "aveccappasāda (2.2) is rendered as confidence \"based on what they've seen for themselves\". Some scholars prefer \"unshakable\" or \"confirmed\" confidence. Should the wording stay as it is?"
+    ]
+  }
+}

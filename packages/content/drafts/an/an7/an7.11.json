@@ -1,0 +1,78 @@
+{
+  "uid": "an7.11",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Hidden Habits of Mind",
+  "subtitle": "A short list of seven tendencies that lie beneath the surface of the mind. Told in plain modern English.",
+  "pali_name": "Paṭhamaanusayasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "doubt",
+    "pride",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:51:19.388Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0699,
+    "output_tokens": 1803
+  },
+  "passages": [
+    {
+      "from": "an7.11:1.1",
+      "to": "an7.11:1.2",
+      "en": "\"Monks, there are seven tendencies that lie deep in the mind. Which seven?",
+      "pali": "“Sattime, bhikkhave, anusayā. Katame satta?",
+      "sujato": "“Mendicants, there are these seven underlying tendencies. What seven?"
+    },
+    {
+      "from": "an7.11:1.3",
+      "to": "an7.11:1.3",
+      "en": "1. The tendency to want pleasure\n2. The tendency to push away what we don't like\n3. The tendency to hold on to views\n4. The tendency to doubt\n5. The tendency to feel pride\n6. The tendency to want to go on existing\n7. The tendency to not understand how things really are",
+      "pali": "Kāmarāgānusayo, paṭighānusayo, diṭṭhānusayo, vicikicchānusayo, mānānusayo, bhavarāgānusayo, avijjānusayo.",
+      "sujato": "The underlying tendencies of sensual desire, aversion, views, doubt, conceit, desire for continued existence, and ignorance."
+    },
+    {
+      "from": "an7.11:1.4",
+      "to": "an7.11:1.4",
+      "en": "\"Those are the seven tendencies that lie deep in the mind.\"",
+      "pali": "Ime kho, bhikkhave, satta anusayā”ti.",
+      "sujato": "These are the seven underlying tendencies.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.11:1.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an7.11:1.3",
+        "problem": "\"Fixed\" is added, since the Pāli just says \"views\"; māna is \"pride\" in our house wording, not being \"conceited\".",
+        "pali": "diṭṭhānusayo ... mānānusayo",
+        "before": "1. The tendency to want pleasure\n2. The tendency to push away what we don't like\n3. The tendency to hold fixed views\n4. The tendency to doubt\n5. The tendency to be conceited\n6. The tendency to want to go on existing\n7. The tendency to not understand how things really are"
+      }
+    ],
+    "open_questions": [
+      "Anusaya: the word suggests something that 'lies along with' or lies dormant. 'Tendencies that lie deep in the mind' spells out that sense; 'in the mind' is not a separate word in the Pāli.",
+      "Diṭṭhi is just 'views' in the Pāli. 'Hold fixed views' is an interpretation, since here it means mistaken views that people cling to. Should it be plain 'views'?",
+      "Paṭigha (aversion) is given as 'push away what we don't like'. It can also be read more strongly, as irritation or anger.",
+      "Māna is given as 'conceited', but elsewhere it also covers thinking of yourself as equal to or worse than others, not only better.",
+      "The talk names no speaker or place. The Pāli given here opens directly with the speech, so no 'The Buddha said' was added.",
+      "Anusaya: does \"tendencies that lie deep in the mind\" capture the sense of something lying dormant until it is stirred up, or would \"hidden tendencies\" be closer?",
+      "Diṭṭhi stands alone here with no word for \"wrong\". Should the item say \"views\", as the Pāli does, or \"wrong views\", as it is often understood in lists like this?",
+      "Paṭigha can mean anything from irritation or resistance to ill will. Is \"push away what we don't like\" strong enough?"
+    ]
+  }
+}

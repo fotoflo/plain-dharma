@@ -1,0 +1,88 @@
+{
+  "uid": "iti2",
+  "status": "AI draft, not reviewed",
+  "title": "Give Up Hatred",
+  "subtitle": "The Buddha names one thing to give up, and guarantees what will follow. Told in plain modern English.",
+  "pali_name": "Dosasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "anger",
+    "rebirth",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:20:44.885Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0897,
+    "output_tokens": 2303
+  },
+  "passages": [
+    {
+      "from": "iti2:1.1",
+      "to": "iti2:1.1",
+      "en": "This was said by the Buddha, the fully awakened one. This is what I heard:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti2:2.1",
+      "to": "iti2:2.5",
+      "en": "\"Monks, give up one thing, and I guarantee you'll be a non-returner. What one thing? Hatred. Give up that one thing, monks, and I guarantee you'll be a non-returner.\"\n\n*(A non-returner is someone who will never be reborn in this world. It's the last stage before full awakening.)*",
+      "pali": "“Ekadhammaṁ, bhikkhave, pajahatha; ahaṁ vo pāṭibhogo anāgāmitāya. Katamaṁ ekadhammaṁ? Dosaṁ, bhikkhave, ekadhammaṁ pajahatha; ahaṁ vo pāṭibhogo anāgāmitāyā”ti.",
+      "sujato": "“Mendicants, give up one thing and I guarantee you non-return. What one thing? Hate is the one thing. Give it up, and I guarantee you non-return.”"
+    },
+    {
+      "from": "iti2:2.6",
+      "to": "iti2:2.7",
+      "en": "That's what the Buddha said. About this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti2:3.1",
+      "to": "iti2:3.6",
+      "en": "> \"Filled with hatred,  \n> beings are reborn in a bad place.  \n> Those who see clearly  \n> understand that hatred rightly, and give it up.  \n> After giving it up,  \n> they never come back to this world.\"",
+      "pali": "“Yena dosena duṭṭhāse, sattā gacchanti duggatiṁ; Taṁ dosaṁ sammadaññāya, pajahanti vipassino; Pahāya na punāyanti, imaṁ lokaṁ kudācanan”ti.",
+      "sujato": "“When overcome by hate beings go to a bad place. Having rightly understood that hate, the discerning give it up. Once they’ve given it up, they never return to this world.”"
+    },
+    {
+      "from": "iti2:4.1",
+      "to": "iti2:4.1",
+      "en": "This too was said by the Buddha. This is what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti2:4.2",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti2:3.1",
+        "problem": "The line \"Once they've given it up,\" repeats Sujato's wording exactly.",
+        "pali": "Pahāya na punāyanti, imaṁ lokaṁ kudācanan",
+        "before": "> \"Filled with hatred,  \n> beings are reborn in a bad place.  \n> Those who see clearly  \n> understand that hatred rightly, and give it up.  \n> Once they've given it up,  \n> they never come back to this world.\""
+      }
+    ],
+    "open_questions": [
+      "\"Duggatiṁ\" (3.2) is literally \"a bad destination\". I made the rebirth explicit with \"reborn in a bad place\", since that is the standard sense of the word. Is that preferred to the more literal \"go to a bad place\"?",
+      "\"Arahatā\" (1.1) is given as \"the fully awakened one\", in line with how the Kassapa talk renders arahant. \"The Perfected One\" or \"the Worthy One\" would be closer to a title.",
+      "\"Vipassino\" (3.4) is given as \"those who see clearly\". This overlaps with the house wording for Right View (sammādiṭṭhi), though the Pāli word here is a different one, related to vipassanā (insight).",
+      "\"Tatthetaṁ iti vuccati\" (2.7) is literally \"on this, it is said\". I added the word \"verse\" so readers know what follows. The Pāli doesn't say outright who speaks the verse, though 4.1 credits the whole to the Buddha.",
+      "In iti2:1.1, arahatā is rendered \"the fully awakened one\". This fits the house use of \"fully awakened\" for an arahant, but it could be mistaken for sammāsambuddha, which is not in the Pāli here. Should the Itivuttaka opening formula use something else, and the same wording in every talk?"
+    ]
+  }
+}

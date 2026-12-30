@@ -1,0 +1,60 @@
+{
+  "uid": "sn56.126-128",
+  "status": "AI draft, not reviewed",
+  "title": "Few Ghosts Are Reborn as Humans",
+  "subtitle": "The Buddha compares how many ghosts are reborn as humans with how many are reborn in hell, as animals, or as ghosts again. Told in plain modern English.",
+  "pali_name": "Pettimanussanirayādisutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "heaven and hell",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:49:47.371Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0927,
+    "output_tokens": 3010
+  },
+  "passages": [
+    {
+      "from": "sn56.126-128:1.1",
+      "to": "sn56.126-128:1.1",
+      "en": "\"In the same way, monks, only a few beings who die as ghosts are reborn as humans. Far more of those who die as ghosts are reborn in hell.\n\n\"Only a few are reborn as humans. Far more are reborn as animals.\n\n\"Only a few are reborn as humans. Far more are reborn as ghosts again.\n\n\"Why? Because they haven't seen the four noble truths: suffering, where it comes from, how it ends, and the way there. So work at seeing: 'This is suffering. This is where it comes from. This is how it ends. This is the way there.'\"\n\n*(The original is three short talks, cut down to a few words. \"In the same way\" points back to a comparison in an earlier talk: a little dust on the Buddha's fingernail, next to the whole earth. The ending is also filled in from the other talks in this set.)*",
+      "pali": "… “Evameva kho, bhikkhave, appakā te sattā ye pettivisayā cutā manussesu paccājāyanti; atha kho eteva bahutarā sattā ye pettivisayā cutā niraye paccājāyanti …pe… tiracchānayoniyā paccājāyanti …pe… pettivisaye paccājāyanti …pe….",
+      "sujato": "“… the sentient beings who die as ghosts and are reborn as humans are few, while those who die as ghosts and are reborn in hell, or the animal realm, or the ghost realm are many.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.126-128:1.2",
+      "pali": "Sattavīsatimaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn56.126-128:1.1",
+        "problem": "The closing …pe… is left unfinished, so the talk loses its point (the reason, not having seen the four truths, and the call to practice), and the bare \"Far more are reborn as animals\" can be misread as more than those reborn in hell, when each group is compared with the few reborn as humans.",
+        "pali": "appakā te sattā ye pettivisayā cutā manussesu paccājāyanti; atha kho eteva bahutarā sattā ye pettivisayā cutā niraye paccājāyanti …pe… tiracchānayoniyā paccājāyanti …pe… pettivisaye paccājāyanti …pe…",
+        "before": "\"In the same way, monks, only a few beings who die as ghosts are reborn as humans. Far more of those who die as ghosts are reborn in hell.\n\n\"Far more are reborn as animals.\n\n\"And far more are reborn as ghosts again.\"\n\n*(The original is shortened here. \"In the same way\" points back to a comparison in an earlier talk: a little dust on the Buddha's fingernail, next to the whole earth.)*"
+      }
+    ],
+    "open_questions": [
+      "The source opens with an ellipsis, and \"evameva kho\" (\"in the same way\") refers to a comparison not in the supplied text. I took it to be the dust on the fingernail and the great earth, from the opening of this series (SN 56.102), and explained it in an italic note from memory of that sutta. Please check the reference, and decide whether to keep the note or tell the comparison in full.",
+      "The …pe… after each destination probably also stands for the series' standard ending: this is because they haven't seen the four noble truths, so the monks should make an effort to understand them. That ending isn't in the supplied segment, so I left it out. Should it be restored?",
+      "This one segment covers three suttas (SN 56.126, 127 and 128), one each for hell, the animal realm and the ghost realm. I kept them as three short statements, where Sujato combines them into one sentence. Should they be numbered separately?",
+      "The final …pe… is filled in from the pattern of the neighbouring suttas (Taṁ kissa hetu? Adiṭṭhattā, bhikkhave, catunnaṁ ariyasaccānaṁ … yogo karaṇīyo). That wording was supplied from memory, not from the segment given here, so please check it against the full text at SN 56.102 and SN 56.131.",
+      "Should the reason and the call to practice be written out in each of these abbreviated suttas, or only in the last one of the series, with a note pointing to it?"
+    ]
+  }
+}

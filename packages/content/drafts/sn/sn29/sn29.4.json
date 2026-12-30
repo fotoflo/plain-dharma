@@ -1,0 +1,75 @@
+{
+  "uid": "sn29.4",
+  "status": "AI draft, not reviewed",
+  "title": "Why Some Womb-Born Nāgas Keep the Holy Day",
+  "subtitle": "A monk asks why some nāgas, born from a womb, keep the holy day and stop guarding their bodies. Told in plain modern English.",
+  "pali_name": "Dutiyauposathasutta",
+  "category": "Life and death",
+  "tags": [
+    "karma",
+    "rebirth",
+    "heaven and hell"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:36:29.361Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1035,
+    "output_tokens": 3259
+  },
+  "passages": [
+    {
+      "from": "sn29.4:1.1",
+      "to": "sn29.4:1.3",
+      "en": "The Buddha was staying at Sāvatthī when a monk came to see him. The monk bowed, sat down respectfully to one side, and asked:\n\n\"Sir, why do some womb-born nāgas keep the holy day, and give up all concern for their bodies?\"\n\n*(Nāgas are powerful serpent beings, sometimes called dragons. The holy day, the uposatha, comes around with the phases of the moon. People keep it by following extra rules.)*",
+      "pali": "Sāvatthinidānaṁ. Atha kho aññataro bhikkhu yena bhagavā …pe… ekamantaṁ nisinno kho so bhikkhu bhagavantaṁ etadavoca: “ko nu kho, bhante, hetu, ko paccayo, yena m’idhekacce jalābujā nāgā uposathaṁ upavasanti vossaṭṭhakāyā ca bhavantī”ti?",
+      "sujato": "At Sāvatthī. Then a mendicant went up to the Buddha … and asked him, “Sir, what is the cause, what is the reason why some womb-born dragons keep the sabbath, having transformed their bodies?”"
+    },
+    {
+      "from": "sn29.4:1.4",
+      "to": "sn29.4:1.4",
+      "en": "\"Monk,\" said the Buddha, \"some womb-born nāgas think, 'In the past, we did both good and bad in what we did, what we said, and what we thought. Because of that, when our bodies broke up after death, we were reborn among the womb-born nāgas. If we do good now in what we do, say, and think, then when our bodies break up after death, we'll be reborn in a good place, in heaven. So let's do good now, in what we do, what we say, and what we think.'",
+      "pali": "(Sabbaṁ vitthāretabbaṁ.)",
+      "sujato": "(Tell all in full.)"
+    },
+    {
+      "from": "sn29.4:1.5",
+      "to": "sn29.4:1.5",
+      "en": "\"That's why some womb-born nāgas keep the holy day, and give up all concern for their bodies.\"",
+      "pali": "“Ayaṁ kho, bhikkhu, hetu, ayaṁ paccayo, yena m’idhekacce jalābujā nāgā uposathaṁ upavasanti vossaṭṭhakāyā ca bhavantī”ti.",
+      "sujato": ""
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn29.4:1.6",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn29.4:1.4",
+        "problem": "The passage closes its quotation although the Buddha is still speaking in the next passage, and nothing shows that the speaker has changed from the monk to the Buddha, who addresses him as 'monk'.",
+        "pali": "(Sabbaṁ vitthāretabbaṁ.) … Ayaṁ kho, bhikkhu, hetu, ayaṁ paccayo",
+        "before": "\"Some womb-born nāgas think, 'In the past, we did both good and bad in what we did, what we said, and what we thought. Because of that, when our bodies broke up after death, we were reborn among the womb-born nāgas. If we do good now in what we do, say, and think, then when our bodies break up after death, we'll be reborn in a good place, in heaven. So let's do good now, in what we do, what we say, and what we think.'"
+      }
+    ],
+    "open_questions": [
+      "1.3 and 1.5, vossaṭṭhakāyā: literally 'with bodies given up'. I took it as giving up concern for the body, which fits the usual sense of vossaṭṭha and, as I recall, the commentary's explanation (they don't worry about being caught by snake charmers). Sujato has 'having transformed their bodies'. Please check the commentary.",
+      "1.4: the Pāli here only says 'Tell all in full'. I filled in the Buddha's answer from the parallel talk on egg-born nāgas, SN 29.3, changing egg-born to womb-born. That Pāli was not supplied, so I worked from memory. Please check it against SN 29.3.",
+      "1.2: the Pāli abbreviates the monk's arrival (…pe…). I filled in the standard bow; sitting to one side is in the text.",
+      "I kept 'nāgas' with a note, where Sujato has 'dragons', and used 'holy day' for uposatha, where he has 'sabbath'. These choices should match the other talks in SN 29.",
+      "vossaṭṭhakāyā (1.3, 1.5): the draft takes it as having given up concern for the body, which fits the literal sense 'with body relinquished'. Sujato has 'having transformed their bodies'. A Pāli reader should confirm the choice.",
+      "sabbaṁ vitthāretabbaṁ (1.4) only says to give the text in full. The draft supplies the nāgas' reasoning from the parallel talk on egg-born nāgas (SN 29.3), changing egg-born to womb-born. Please check the wording against that talk, which was not among the segments supplied."
+    ]
+  }
+}

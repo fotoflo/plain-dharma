@@ -1,0 +1,96 @@
+{
+  "uid": "an7.37",
+  "status": "AI draft, not reviewed",
+  "title": "A Friend Worth Keeping",
+  "subtitle": "Seven qualities of a friend to stay close to, even if he sends you away. Told in plain modern English.",
+  "pali_name": "Dutiyamittasutta",
+  "category": "Everyday life",
+  "tags": [
+    "friendship",
+    "speech"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:53:11.955Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0986,
+    "output_tokens": 2612
+  },
+  "passages": [
+    {
+      "from": "an7.37:1.1",
+      "to": "an7.37:1.2",
+      "en": "The Buddha said to the monks:\n\n\"When a monk has seven qualities, he's a friend to stay close to. Spend time with him, keep him company, and stay near him with respect, even if he pushes you away. Which seven?",
+      "pali": "“Sattahi, bhikkhave, dhammehi samannāgato bhikkhu mitto sevitabbo bhajitabbo payirupāsitabbo api panujjamānenapi. Katamehi sattahi?",
+      "sujato": "“Mendicants, when a friend has seven qualities you should associate with, accompany, and attend them, even if they drive you away. What seven?"
+    },
+    {
+      "from": "an7.37:1.3",
+      "to": "an7.37:1.3",
+      "en": "1. \"He's likable and pleasant.\n2. \"He's respected.\n3. \"He's admired.\n4. \"He tells you when you're doing something wrong.\n5. \"He lets others tell him the same.\n6. \"He talks about deep things.\n7. \"He doesn't push you to do what you shouldn't.",
+      "pali": "Piyo ca hoti manāpo ca garu ca bhāvanīyo ca vattā ca vacanakkhamo ca gambhīrañca kathaṁ kattā hoti, no ca aṭṭhāne niyojeti.",
+      "sujato": "They’re liked, agreeable, respected, and admired. They admonish you and they accept admonishment. They speak on deep matters. And they don’t urge you to do bad things."
+    },
+    {
+      "from": "an7.37:1.4",
+      "to": "an7.37:1.4",
+      "en": "\"When a monk has these seven qualities, he's a friend to stay close to. Spend time with him, keep him company, and stay near him with respect, even if he pushes you away.",
+      "pali": "Imehi kho, bhikkhave, sattahi dhammehi samannāgato bhikkhu mitto sevitabbo bhajitabbo payirupāsitabbo api panujjamānenapīti.",
+      "sujato": "When a friend has these seven qualities you should associate with, accompany, and attend them, even if they drive you away."
+    },
+    {
+      "from": "an7.37:2.1",
+      "to": "an7.37:2.4",
+      "en": "> \"Likable, respected, admired,  \n> he corrects you, and he can take correction.  \n> He talks about deep things,  \n> and he doesn't push you to do what you shouldn't.",
+      "pali": "Piyo garu bhāvanīyo, vattā ca vacanakkhamo; Gambhīrañca kathaṁ kattā, no caṭṭhāne niyojako.",
+      "sujato": "They’re liked, respected, and admired, an admonisher who accepts admonishment, speaks on deep matters, and doesn’t urge you to do bad."
+    },
+    {
+      "from": "an7.37:3.1",
+      "to": "an7.37:3.6",
+      "en": "> \"When you find these things  \n> in someone here,  \n> that's a friend. If you want a friend,  \n> one who cares and wants what's good for you,  \n> then even if he chases you away,  \n> stay close to someone like that.\"",
+      "pali": "Yamhi etāni ṭhānāni, saṁvijjantīdha puggale; So mitto mittakāmena, atthakāmānukampato; Api nāsiyamānena, bhajitabbo tathāvidho”ti.",
+      "sujato": "The individual in whom these things are found is your friend. If you want to have a friend, benevolent and sympathetic, then even if they chase you away, you should keep company with that sort.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.37:3.7",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an7.37:1.1",
+        "problem": "\"Look after him\" suggests caring for someone in need, but the Pāli means staying near him with respect; and \"sends you away\" is too mild for being pushed away.",
+        "pali": "payirupāsitabbo api panujjamānenapi",
+        "before": "The Buddha said to the monks:\n\n\"When a monk has seven qualities, he's a friend to stay close to. Spend time with him, keep him company, and look after him, even if he sends you away. Which seven?"
+      },
+      {
+        "from": "an7.37:1.4",
+        "problem": "The same two errors as in the opening: \"look after him\" is the wrong sense, and \"sends you away\" is too mild.",
+        "pali": "payirupāsitabbo api panujjamānenapīti",
+        "before": "\"When a monk has these seven qualities, he's a friend to stay close to. Spend time with him, keep him company, and look after him, even if he sends you away."
+      }
+    ],
+    "open_questions": [
+      "1.3: The Pāli lists eight terms for seven qualities and doesn't number them. I counted piyo and manāpo (likable and pleasant) as one, since the verse drops manāpo and keeps the other seven.",
+      "1.3: Bhāvanīyo can mean 'admired' or 'esteemed', or 'someone to be developed or emulated'. I followed 'admired', as Sujato does.",
+      "1.3: Aṭṭhāne is literally 'in what is not the place', so 'what is improper or groundless'. I used 'what you shouldn't' rather than the stronger 'bad things'.",
+      "3.4: Atthakāmānukampato is grammatically unclear. It could describe the friend (caring and wanting your good) or the reason for keeping him company (out of care for your own good). I took it as describing the friend, as Sujato does.",
+      "1.1: The source opens directly with the Buddha's speech. 'The Buddha said to the monks' is added as a frame, based on the address 'bhikkhave' and the style of the published talks.",
+      "The subtitle also says \"even if he sends you away\". It should change to \"even if he pushes you away\" to match the corrected passages (panujjamānenapi).",
+      "1.3 has eight terms for seven qualities. The draft joins piyo and manāpo as the first, which the verse supports by leaving out manāpo. Is that the best way to count them?",
+      "3.4 atthakāmānukampato: does this describe the friend, who cares and wants what's good for you (as in the draft), or the reason or attitude of the person seeking the friend?"
+    ]
+  }
+}

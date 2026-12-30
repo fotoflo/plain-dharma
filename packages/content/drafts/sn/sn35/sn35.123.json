@@ -1,0 +1,120 @@
+{
+  "uid": "sn35.123",
+  "status": "AI draft, not reviewed",
+  "title": "What We Cling To",
+  "subtitle": "The Buddha separates the things we cling to from the clinging itself. Told in plain modern English.",
+  "pali_name": "Upādāniyadhammasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:35:01.255Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.091,
+    "output_tokens": 2369
+  },
+  "passages": [
+    {
+      "from": "sn35.123:1.1",
+      "to": "sn35.123:1.3",
+      "en": "The Buddha said to the monks:\n\n\"Monks, I'll teach you about the things that people cling to, and about clinging. Listen.\n\n\"What are the things that people cling to? And what is clinging?",
+      "pali": "“Upādāniye ca, bhikkhave, dhamme desessāmi upādānañca. Taṁ suṇātha. Katame ca, bhikkhave, upādāniyā dhammā, katamañca upādānaṁ?",
+      "sujato": "“Mendicants, I will teach you the things that fuel grasping, and the grasping. Listen … What are the things that fuel grasping? And what is the grasping?"
+    },
+    {
+      "from": "sn35.123:1.4",
+      "to": "sn35.123:1.6",
+      "en": "\"There are sights that the eye knows that are likable, lovely, pleasing, and dear to us. They're tied up with pleasure, and they stir up wanting. These are called the things that people cling to. The desire and wanting you have for them is the clinging.",
+      "pali": "Santi, bhikkhave, cakkhuviññeyyā rūpā iṭṭhā kantā manāpā piyarūpā kāmūpasaṁhitā rajanīyā. Ime vuccanti, bhikkhave, upādāniyā dhammā. Yo tattha chandarāgo, taṁ tattha upādānaṁ …pe…",
+      "sujato": "There are sights known by the eye, which are likable, desirable, agreeable, pleasant, sensual, and arousing. These are called the things that fuel grasping. The desire and greed for them is the grasping."
+    },
+    {
+      "from": "sn35.123:1.7",
+      "to": "sn35.123:1.7",
+      "en": "\"It's the same with the sounds that the ear knows, the smells that the nose knows, the tastes that the tongue knows, and the touches that the body knows. When they're likable and stir up wanting in this way, they're called the things that people cling to. The desire and wanting you have for them is the clinging.",
+      "pali": "santi, bhikkhave, jivhāviññeyyā rasā …pe…",
+      "sujato": "There are sounds … smells … tastes … touches …"
+    },
+    {
+      "from": "sn35.123:1.8",
+      "to": "sn35.123:1.10",
+      "en": "\"And there are thoughts that the mind knows that are likable, lovely, pleasing, and dear to us. They're tied up with pleasure, and they stir up wanting. These are called the things that people cling to. The desire and wanting you have for them is the clinging.\"",
+      "pali": "santi, bhikkhave, manoviññeyyā dhammā iṭṭhā kantā manāpā piyarūpā kāmūpasaṁhitā rajanīyā. Ime vuccanti, bhikkhave, upādāniyā dhammā. Yo tattha chandarāgo taṁ tattha upādānan”ti.",
+      "sujato": "ideas known by the mind, which are likable, desirable, agreeable, pleasant, sensual, and arousing. These are called the things that fuel grasping. The desire and greed for them is the grasping.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn35.123:1.11",
+      "pali": "Dasamaṁ."
+    },
+    {
+      "id": "sn35.123:1.12",
+      "pali": "Lokakāmaguṇavaggo dutiyo."
+    },
+    {
+      "id": "sn35.123:2.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "sn35.123:2.1",
+      "pali": "Mārapāsena dve vuttā,"
+    },
+    {
+      "id": "sn35.123:2.2",
+      "pali": "lokakāmaguṇena ca;"
+    },
+    {
+      "id": "sn35.123:2.3",
+      "pali": "Sakko pañcasikho ceva,"
+    },
+    {
+      "id": "sn35.123:2.4",
+      "pali": "sāriputto ca rāhulo;"
+    },
+    {
+      "id": "sn35.123:2.5",
+      "pali": "Saṁyojanaṁ upādānaṁ,"
+    },
+    {
+      "id": "sn35.123:2.6",
+      "pali": "vaggo tena pavuccatīti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn35.123:1.4",
+        "problem": "Splitting the sentence makes it say that all sights are likable, when the Pāli picks out the ones that are, and \"nice to look at\" misreads piyarūpā, which means pleasant or dear in nature and has nothing to do with looking.",
+        "pali": "Santi, bhikkhave, cakkhuviññeyyā rūpā iṭṭhā kantā manāpā piyarūpā kāmūpasaṁhitā rajanīyā",
+        "before": "\"There are sights that the eye knows. They're likable, lovely, and pleasing. They're nice to look at, tied up with pleasure, and they stir up wanting. These are called the things that people cling to. The desire and wanting you have for them is the clinging."
+      },
+      {
+        "from": "sn35.123:1.8",
+        "problem": "Splitting the sentence makes it say that all thoughts are likable, when the Pāli picks out the ones that are, and \"nice to think about\" is added: the word is the same piyarūpā used for sights.",
+        "pali": "santi, bhikkhave, manoviññeyyā dhammā iṭṭhā kantā manāpā piyarūpā kāmūpasaṁhitā rajanīyā",
+        "before": "\"And there are thoughts that the mind knows. They're likable, lovely, and pleasing. They're nice to think about, tied up with pleasure, and they stir up wanting. These are called the things that people cling to. The desire and wanting you have for them is the clinging.\""
+      }
+    ],
+    "open_questions": [
+      "upādāniyā dhammā (1.1, 1.3, 1.5, 1.9): read as 'things that people cling to', that is, things that can be clung to. Sujato takes it as things that 'fuel' grasping, since upādāna also means fuel. The plain reading follows the house word 'clinging' and the talk's own contrast between the objects and the desire for them, but it loses the fuel image.",
+      "dhammā as the object of the mind (1.8): given as 'thoughts', matching the published talks. The Pāli is broader and covers anything the mind can know, so 'ideas' or 'things' are also possible.",
+      "piyarūpā (1.4, 1.8): literally 'of a pleasant or dear nature'. It is given as 'nice to look at' for sights and 'nice to think about' for thoughts, which fits the wording to each sense where the Pāli repeats one word.",
+      "The opening line 'The Buddha said to the monks' is not in the segments given. It is supplied from the address 'bhikkhave' and the usual setting, as in the published talks.",
+      "1.6 and 1.7 are abbreviated in the Pāli (…pe…), and only tastes are named in 1.7. Sounds, smells and touches are filled in from the standard list of six senses.",
+      "Upādāniyā dhammā can mean things that can be clung to, things that invite clinging, or (as Sujato takes it) things that fuel it. The draft's \"things that people cling to\" is plain and defensible, but it leans toward things already being clung to. Is that acceptable?",
+      "Dhammā as the objects of the mind is given as \"thoughts\", matching the Fire Sermon on the site. The Pāli term is wider and covers anything the mind can know. Should it stay \"thoughts\"?"
+    ]
+  }
+}

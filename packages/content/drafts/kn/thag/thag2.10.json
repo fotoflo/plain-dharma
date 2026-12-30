@@ -1,0 +1,106 @@
+{
+  "uid": "thag2.10",
+  "status": "AI draft, not reviewed",
+  "title": "Dark on the Inside",
+  "subtitle": "A short poem by the monk Vasabha about the harm we do to ourselves and what makes someone a true brahmin. Told in plain modern English.",
+  "pali_name": "Vasabhattheragāthā",
+  "category": "Everyday life",
+  "tags": [
+    "karma",
+    "violence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:14:08.247Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1009,
+    "output_tokens": 3240
+  },
+  "passages": [
+    {
+      "from": "thag2.10:1.1",
+      "to": "thag2.10:1.4",
+      "en": "> \"First he kills himself,  \n> and then he kills others.  \n> He kills himself, well and truly,  \n> like a bird catcher who kills with a decoy bird.",
+      "pali": "“Pubbe hanati attānaṁ, pacchā hanati so pare; Suhataṁ hanti attānaṁ, vītaṁseneva pakkhimā.",
+      "sujato": "First one kills oneself, then one kills others. One kills oneself, really dead, like one who kills birds using a dead bird as a decoy."
+    },
+    {
+      "from": "thag2.10:2.1",
+      "to": "thag2.10:2.4",
+      "en": "> \"It isn't outer color that makes a brahmin.  \n> A brahmin has his color within.  \n> Whoever has bad deeds inside him,  \n> he is truly the dark one, Sujampati.\"\n\n*(Brahmins were the priestly class. Sujampati is another name for Sakka, the king of the gods.)*",
+      "pali": "Na brāhmaṇo bahivaṇṇo, anto vaṇṇo hi brāhmaṇo; Yasmiṁ pāpāni kammāni, sa ve kaṇho sujampatī”ti.",
+      "sujato": "A brahmin’s color is not on the outside; a brahmin is colored on the inside. Whoever harbors bad deeds is truly a dark one, Sujampati."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.10:2.5",
+      "pali": "… Vasabho thero …"
+    },
+    {
+      "id": "thag2.10:2.6",
+      "pali": "vaggo paṭhamo."
+    },
+    {
+      "id": "thag2.10:3.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "thag2.10:3.1",
+      "pali": "Uttaro ceva piṇḍolo,"
+    },
+    {
+      "id": "thag2.10:3.2",
+      "pali": "valliyo tīriyo isi;"
+    },
+    {
+      "id": "thag2.10:3.3",
+      "pali": "Ajino ca meḷajino,"
+    },
+    {
+      "id": "thag2.10:3.4",
+      "pali": "rādho surādho gotamo;"
+    },
+    {
+      "id": "thag2.10:3.5",
+      "pali": "Vasabhena ime honti,"
+    },
+    {
+      "id": "thag2.10:3.6",
+      "pali": "dasa therā mahiddhikāti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.10:1.1",
+        "problem": "\"For good and all\" means \"permanently\", but suhataṁ means \"thoroughly killed\", and the clipped last line doesn't tell the reader what the bird catcher does with the decoy.",
+        "pali": "Suhataṁ hanti attānaṁ, vītaṁseneva pakkhimā",
+        "before": "> \"First he kills himself,  \n> and then he kills others.  \n> He kills himself for good and all,  \n> like a bird catcher with his decoy bird."
+      },
+      {
+        "from": "thag2.10:2.1",
+        "problem": "The first line is Sujato's wording with only a contraction changed, and the last line leaves out ve (\"truly\").",
+        "pali": "Na brāhmaṇo bahivaṇṇo; sa ve kaṇho sujampatī",
+        "before": "> \"A brahmin's color isn't on the outside.  \n> A brahmin's color is within.  \n> Whoever has bad deeds inside him,  \n> he is the dark one, Sujampati.\"\n\n*(Brahmins were the priestly class. Sujampati is another name for Sakka, the king of the gods.)*"
+      }
+    ],
+    "open_questions": [
+      "1.4: \"pakkhimā\" could look like a word for a bird, but it is read here as the bird catcher, with \"vītaṁsa\" as his decoy. This follows the traditional explanation and agrees with Sujato's sense. The Pāli doesn't say whether the decoy is alive or dead. Sujato makes it a dead bird; the draft leaves it open.",
+      "1.3: \"suhataṁ hanti\" is literally \"kills so that it is well killed\". It is taken as emphasis, \"for good and all\". The verse doesn't say that the killing is figurative, meaning ruining oneself through bad conduct, so the draft doesn't either.",
+      "2.1-2.2: \"vaṇṇa\" means both color and social class. The English keeps only \"color\", to match \"dark\" (kaṇha) in the last line, so the play on class is lost.",
+      "The verse has no stated subject. \"He\" is used for the general \"one\". The traditional background story, in which Vasabha speaks to Sakka about a fraudulent monk, is not in the verse and has been left out.",
+      "1.4: pakkhimā looks like \"the winged one\" (a bird), but it is usually taken here as the bird catcher, with vītaṁsa as his decoy bird. The draft and the correction follow that reading. Should it stand?",
+      "1.1-1.3: hanati can mean \"kill\" or \"strike, harm\". \"Kills\" fits suhataṁ and the bird catcher, but is it meant figuratively, as ruining oneself through bad deeds?",
+      "2.1-2.2: vaṇṇa means both \"color\" and \"class\" (caste). Should a short note point out the double meaning, which plain \"color\" hides?"
+    ]
+  }
+}

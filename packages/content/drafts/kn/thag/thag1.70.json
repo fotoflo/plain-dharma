@@ -1,0 +1,90 @@
+{
+  "uid": "thag1.70",
+  "status": "AI draft, not reviewed",
+  "title": "Being Good and Being Wise",
+  "subtitle": "A short poem by the monk Puṇṇa on what wins among humans and gods. Told in plain modern English.",
+  "pali_name": "Puṇṇattheragāthā",
+  "category": "Everyday life",
+  "tags": [
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:11:18.612Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0617,
+    "output_tokens": 1525
+  },
+  "passages": [
+    {
+      "from": "thag1.70:1.1",
+      "to": "thag1.70:1.4",
+      "en": "> Being good is the best thing here,  \n> but a wise person is the highest of all.  \n> Among human beings and among gods,  \n> you win by being good and being wise.",
+      "pali": "“Sīlameva idha aggaṁ, paññavā pana uttamo; Manussesu ca devesu, sīlapaññāṇato jayan”ti.",
+      "sujato": "Ethical conduct is best in this life, but one with wisdom is supreme. Someone with both virtue and wisdom is victorious among men and gods."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.70:1.5",
+      "pali": "… Puṇṇo thero …"
+    },
+    {
+      "id": "thag1.70:1.6",
+      "pali": "vaggo sattamo."
+    },
+    {
+      "id": "thag1.70:2.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "thag1.70:2.1",
+      "pali": "Vappo ca vajjiputto ca,"
+    },
+    {
+      "id": "thag1.70:2.2",
+      "pali": "pakkho vimalakoṇḍañño;"
+    },
+    {
+      "id": "thag1.70:2.3",
+      "pali": "Ukkhepakatavaccho ca,"
+    },
+    {
+      "id": "thag1.70:2.4",
+      "pali": "meghiyo ekadhammiko;"
+    },
+    {
+      "id": "thag1.70:2.5",
+      "pali": "Ekudāniyachannā ca,"
+    },
+    {
+      "id": "thag1.70:2.6",
+      "pali": "puṇṇatthero mahabbaloti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.70:1.1",
+        "problem": "\"Living a good life\" can be read as enjoying a pleasant life, and it hides that the first line and the last line use the same word, sīla (good conduct).",
+        "pali": "Sīlameva idha aggaṁ … sīlapaññāṇato jayan",
+        "before": "> Living a good life is the best thing here,  \n> but a wise person is the highest of all.  \n> Among human beings and among gods,  \n> you win by being good and being wise."
+      }
+    ],
+    "open_questions": [
+      "Line 4: sīlapaññāṇato is an ablative ('from' or 'by means of' goodness and wisdom), and jayan can be read as a noun ('victory') or as a present participle ('winning'). I read the lines as 'victory among humans and gods comes from goodness and wisdom', and put it as 'you win by being good and being wise'. Sujato takes it as a description of the person who has both.",
+      "Line 1: idha ('here') could mean 'in this life', 'in this world' or 'in this teaching'. The Pāli does not say which, so the translation keeps 'here'.",
+      "Line 2: paññavā is a person ('one who is wise'), while line 1 names a quality (sīla). The translation keeps that shift from quality to person.",
+      "idha (1.1) is kept as a plain \"here\". It could mean \"in this life/world\" or \"in this teaching\". Should the English choose one?",
+      "jayaṁ (1.4) can be read as a noun (\"victory comes from good conduct and wisdom\") or as a participle (\"one who wins\"). The draft's \"you win by\" fits either reading closely, but a Pāli reader may want to confirm it."
+    ]
+  }
+}

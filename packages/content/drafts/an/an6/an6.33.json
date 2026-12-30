@@ -1,0 +1,83 @@
+{
+  "uid": "an6.33",
+  "status": "AI draft, not reviewed",
+  "title": "Six Things That Keep a Monk from Slipping Back",
+  "subtitle": "A god visits the Buddha at night and names six things worth respecting. Told in plain modern English.",
+  "pali_name": "Dutiyaaparihānasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "teachers",
+    "gods"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:44:13.060Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0953,
+    "output_tokens": 2395
+  },
+  "passages": [
+    {
+      "from": "an6.33:1.1",
+      "to": "an6.33:1.1",
+      "en": "\"Monks,\" said the Buddha, \"last night, when the night was far along, a god came to see me. The god was dazzlingly beautiful, and lit up the whole of Jeta's Grove. The god bowed, stood to one side, and said to me:",
+      "pali": "“Imaṁ, bhikkhave, rattiṁ aññatarā devatā abhikkantāya rattiyā abhikkantavaṇṇā kevalakappaṁ jetavanaṁ obhāsetvā yenāhaṁ tenupasaṅkami; upasaṅkamitvā maṁ abhivādetvā ekamantaṁ aṭṭhāsi. Ekamantaṁ ṭhitā kho, bhikkhave, sā devatā maṁ etadavoca:",
+      "sujato": "“Tonight, a glorious deity, lighting up the entire Jeta’s Grove, came to me, bowed, stood to one side, and said to me:"
+    },
+    {
+      "from": "an6.33:1.2",
+      "to": "an6.33:1.5",
+      "en": "\"'Sir, there are six things that keep a monk from slipping back. Which six?\n\n1. Respect for the Teacher\n2. Respect for the teaching\n3. Respect for the community of monks\n4. Respect for the training\n5. Respect for the sense of shame that stops you doing wrong\n6. Respect for the fear of what doing wrong would bring\n\n\"'These six things, sir, keep a monk from slipping back.'",
+      "pali": "‘chayime, bhante, dhammā bhikkhuno aparihānāya saṁvattanti. Katame cha? Satthugāravatā, dhammagāravatā, saṅghagāravatā, sikkhāgāravatā, hirigāravatā, ottappagāravatā— ime kho, bhante, cha dhammā bhikkhuno aparihānāya saṁvattantī’ti.",
+      "sujato": "‘Sir, these six things don’t lead to the decline of a mendicant. What six? Respect for the Teacher, for the teaching, for the Saṅgha, for the training, for conscience, and for prudence. These six things don’t lead to the decline of a mendicant.’"
+    },
+    {
+      "from": "an6.33:1.6",
+      "to": "an6.33:1.7",
+      "en": "\"That's what the god said. Then the god bowed to me, walked around me respectfully, keeping me on the right, and vanished on the spot.",
+      "pali": "Idamavoca, bhikkhave, sā devatā. Idaṁ vatvā maṁ abhivādetvā padakkhiṇaṁ katvā tatthevantaradhāyīti.",
+      "sujato": "That is what that deity said. Then he bowed and respectfully circled me, keeping me on his right side, before vanishing right there."
+    },
+    {
+      "from": "an6.33:2.1",
+      "to": "an6.33:2.6",
+      "en": "> \"Someone who respects the Teacher and respects the teaching,  \n> who deeply respects the community,  \n> who has a sense of shame and a fear of doing wrong,  \n> who is humble and full of respect,  \n> can't slip back.  \n> They're close to nirvana.\"",
+      "pali": "Satthugaru dhammagaru, saṅghe ca tibbagāravo; Hiriottappasampanno, sappatisso sagāravo; Abhabbo parihānāya, nibbānasseva santike”ti.",
+      "sujato": "One respectful of the Teacher and the teaching, keenly respecting the Saṅgha; endowed with conscience and prudence, reverential and respectful— it is impossible for them to decline; they have drawn near to extinguishment.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.33:2.7",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an6.33:2.1",
+        "problem": "The verse describes a person who has these qualities and says that person can't slip back, but the draft turns the description into a string of commands and adds \"already\".",
+        "pali": "Satthugaru dhammagaru, saṅghe ca tibbagāravo; Hiriottappasampanno, sappatisso sagāravo; Abhabbo parihānāya, nibbānasseva santike",
+        "before": "> \"Respect the Teacher, respect the teaching,  \n> and deeply respect the community.  \n> Have a sense of shame, and a fear of doing wrong.  \n> Be humble and full of respect.  \n> Someone like this can't slip back.  \n> They're already close to nirvana.\""
+      }
+    ],
+    "open_questions": [
+      "1.1: 'imaṁ rattiṁ ... abhikkantāya rattiyā' is translated 'last night, when the night was far along', taking the Buddha to be speaking to the monks afterwards. Sujato has 'tonight'. 'Abhikkantāya rattiyā' is usually read as 'when the night was well advanced', though some take it as late in the night, near dawn.",
+      "1.1: 'devatā' is grammatically feminine but doesn't settle the god's sex. Sujato uses 'he'. This version avoids a pronoun by repeating 'the god'.",
+      "1.4: 'hiri' and 'ottappa' are translated as the shame that stops you doing wrong and the fear of what doing wrong would bring. This follows the traditional distinction, which the sutta itself doesn't spell out. Sujato has 'conscience' and 'prudence'.",
+      "1.4 and 2.2: 'saṅgha' is translated 'community of monks' in the list, following the house style. It could also mean the community of awakened disciples, or include nuns.",
+      "2.1-2.6: the Pāli verse describes a person ('one who respects the Teacher...'). The first four lines are phrased here as direct instructions, for plainness, and the last two return to 'someone like this'. An editor may prefer the descriptive form throughout.",
+      "\"Imaṁ rattiṁ\" (1.1) can be read as \"tonight\" or \"last night\". The draft's \"last night\" fits the Buddha telling the monks about it afterwards, but Sujato has \"tonight\".",
+      "\"Abhikkantāya rattiyā\" (1.1) is taken as \"when the night was far along\". Some read it as \"when the night was at its most beautiful\". The draft's reading is the usual one."
+    ]
+  }
+}

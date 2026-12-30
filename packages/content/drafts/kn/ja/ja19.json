@@ -1,0 +1,62 @@
+{
+  "uid": "ja19",
+  "status": "AI draft, not reviewed",
+  "title": "The Promised Offering",
+  "subtitle": "A four-line verse on the wrong way to get free, from the stories of the Buddha's past lives. Told in plain modern English.",
+  "pali_name": "9. Āyācitabhattajātaka",
+  "category": "Life and death",
+  "tags": [
+    "freedom",
+    "karma",
+    "death",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:29:25.863Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0752,
+    "output_tokens": 2206
+  },
+  "passages": [
+    {
+      "from": "ja19:1.1",
+      "to": "ja19:1.4",
+      "en": "> \"If you want to get free, get free in a way that lasts after death,  \n> because the way you're getting free ties you up.  \n> That's not how the wise get free.  \n> A fool's way of getting free ties him up.\"",
+      "pali": "“Sace mucce pecca mucce, Muccamāno hi bajjhati; Na hevaṁ dhīrā muccanti, Mutti bālassa bandhanan”ti.",
+      "sujato": "If you would be released, after death might you be released, because releasing binds. That’s not how the attentive are released; such release is the fool’s bondage."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja19:2.1",
+      "pali": "Āyācitabhattajātakaṁ navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja19:1.1",
+        "problem": "\"Get free for the life to come\" can be misread as getting free in order to have a next life, the \"for\" (hi) that links line 2 to line 1 is dropped, and \"trap\" changes the image and loses the echo between bajjhati (\"is tied\") and bandhana (\"a tie, bondage\").",
+        "pali": "pecca mucce; Muccamāno hi bajjhati; Mutti bālassa bandhanaṁ",
+        "before": "> \"If you want to get free, get free for the life to come.  \n> The way you're getting free ties you up.  \n> That's not how the wise get free.  \n> A fool's way of getting free is a trap.\""
+      }
+    ],
+    "open_questions": [
+      "Line 1, \"pecca mucce\": \"pecca\" means \"after death\" or \"in the next world\". I read the line as advice to get free in a way that holds good for the next life, which fits the traditional commentary. Sujato reads it as a wish to be released after death.",
+      "Line 2, \"muccamāno hi bajjhati\": literally \"for, while being freed, one is bound\". The Pāli has no word for \"you\" or \"the way\". I took it as addressed to the listener and about this particular way of getting free, because line 3 says the wise don't get free like this (\"na hevaṁ\").",
+      "The verse doesn't say who is speaking or what the person wants to be free of. In the commentary's story, a tree god speaks it to a man who is killing animals to pay off a vow. That story isn't in the segments supplied, so I left it out. The editor may want to add a short note, since the title and verse are hard to follow without it.",
+      "Title: \"āyācitabhatta\" is literally a meal or food offering promised in a prayer. \"The Promised Offering\" is a plain rendering of that.",
+      "Line 1 (Sace mucce pecca mucce) is very compressed. The correction follows the commentary's reading, \"if you want to be freed, be freed so that you are not bound in the next world.\" Sujato's reading is closer to \"if you would be released, you might be released after death.\" Which should stand?",
+      "The verse alone doesn't say what kind of \"getting free\" is meant. In the commentary's story, a man kills animals to pay off a vow to a god, and a tree spirit speaks the verse. Should an italic note say so, given that the story is not in the Pāli supplied here?"
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "uid": "an7.82",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Things That Make an Expert in the Rules Shine",
+  "subtitle": "The Buddha lists what makes a monk shine as an expert in the monks' rules, from knowing the rules to being free. Told in plain modern English.",
+  "pali_name": "Catutthavinayadharasobhanasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "wisdom",
+    "rebirth",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:57:01.232Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0942,
+    "output_tokens": 2584
+  },
+  "passages": [
+    {
+      "from": "an7.82:1.1",
+      "to": "an7.82:1.2",
+      "en": "The Buddha said to the monks:\n\n\"When an expert in the monks' rules has seven qualities, he shines. Which seven?",
+      "pali": "“Sattahi, bhikkhave, dhammehi samannāgato vinayadharo sobhati. Katamehi sattahi?",
+      "sujato": "“Mendicants, a mendicant with seven qualities shines as an expert in the monastic law. What seven?"
+    },
+    {
+      "from": "an7.82:1.3",
+      "to": "an7.82:1.9",
+      "en": "1. \"He knows what is an offense against the rules.\n2. \"He knows what is not an offense.\n3. \"He knows what is a light offense.\n4. \"He knows what is a serious offense.\n5. \"He remembers his many past lives: one life, two lives, and many more, with all their features and details.\n6. \"With sight like the gods have, pure and beyond human sight, he sees beings die and be reborn, and he understands that where they go depends on what they've done.\n7. \"The deep impurities in his mind have ended. So in this very life, his heart is free, and he is free through wisdom, with no impurities left. He has known this and experienced it for himself, and he lives in that freedom.",
+      "pali": "Āpattiṁ jānāti, anāpattiṁ jānāti, lahukaṁ āpattiṁ jānāti, garukaṁ āpattiṁ jānāti, anekavihitaṁ pubbenivāsaṁ anussarati, seyyathidaṁ—ekampi jātiṁ, dvepi jātiyo …pe… iti sākāraṁ sauddesaṁ anekavihitaṁ pubbenivāsaṁ anussarati, dibbena cakkhunā visuddhena atikkantamānusakena …pe… āsavānaṁ khayā …pe… sacchikatvā upasampajja viharati.",
+      "sujato": "They know what is an offense. They know what is not an offense. They know what is a light offense. They know what is a heavy offense. They recollect their many kinds of past lives, with features and details. With clairvoyance that is purified and superhuman, they understand how sentient beings pass on according to their deeds. They realize the undefiled freedom of heart and freedom by wisdom, and live having realized it with their own insight in this very life due to the ending of defilements."
+    },
+    {
+      "from": "an7.82:1.10",
+      "to": "an7.82:1.10",
+      "en": "\"When an expert in the monks' rules has these seven qualities, he shines.\"",
+      "pali": "Imehi kho, bhikkhave, sattahi dhammehi samannāgato vinayadharo sobhatī”ti.",
+      "sujato": "A mendicant with these seven qualities shines as an expert in the monastic law.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.82:1.11",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an7.82:1.1",
+        "problem": "The sentence is stiff and easy to misread, because \"who has seven qualities shines\" runs two verbs together.",
+        "pali": "Sattahi, bhikkhave, dhammehi samannāgato vinayadharo sobhati",
+        "before": "The Buddha said to the monks:\n\n\"An expert in the monks' rules who has seven qualities shines. Which seven?"
+      },
+      {
+        "from": "an7.82:1.3",
+        "problem": "Item 6 leaves out \"dibbena\" (godlike, divine), which the Pāli states alongside \"pure\" and \"beyond human\", and items 1 to 4 switch wording for the same word, āpatti, which hides that they are one set.",
+        "pali": "āpattiṁ jānāti, anāpattiṁ jānāti, lahukaṁ āpattiṁ jānāti, garukaṁ āpattiṁ jānāti; dibbena cakkhunā visuddhena atikkantamānusakena",
+        "before": "1. \"He knows what breaks the rules.\n2. \"He knows what doesn't break the rules.\n3. \"He knows which offenses are light.\n4. \"He knows which offenses are heavy.\n5. \"He remembers his many past lives: one life, two lives, and many more, with all their features and details.\n6. \"With a power of sight that is pure and beyond what humans have, he sees beings die and be reborn, and he understands how this happens according to what they've done.\n7. \"The deep impurities in his mind have ended. So in this very life, his heart is free, and he is free through wisdom, with no impurities left. He has known this and experienced it for himself, and he lives in that freedom."
+      },
+      {
+        "from": "an7.82:1.10",
+        "problem": "The closing line has the same stiff, easily misread sentence as the opening.",
+        "pali": "Imehi kho, bhikkhave, sattahi dhammehi samannāgato vinayadharo sobhati",
+        "before": "\"An expert in the monks' rules who has these seven qualities shines.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli abbreviates items 5, 6 and 7 (…pe…). They are finished here in short form from the standard passages on past lives, the divine eye, and the ending of the āsavas. Should any of them be given in full?",
+      "Āsava has no house word. It is translated here as \"deep impurities in his mind\". Is there a preferred term?",
+      "The source has no opening narration. \"The Buddha said to the monks\" was added to identify the speaker, as in the published talks from the same collection.",
+      "Items 5 to 7 are abbreviated in the Pāli (…pe…) and are filled in here from the standard passages on the three knowledges. Is this short form full enough, or should more of the stock wording be given?",
+      "\"Impurities\" is used for āsava, which has no house word. Is it plain enough, and should it be the standard choice across the talks?"
+    ]
+  }
+}

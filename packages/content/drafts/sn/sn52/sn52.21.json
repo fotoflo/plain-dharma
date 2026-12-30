@@ -1,0 +1,61 @@
+{
+  "uid": "sn52.21",
+  "status": "AI draft, not reviewed",
+  "title": "Knowing the States of Deep Stillness",
+  "subtitle": "The monk Anuruddha says what he came to understand about deep meditation by practicing the four kinds of mindfulness. Told in plain modern English.",
+  "pali_name": "Jhānādisutta",
+  "category": "Meditation",
+  "tags": [
+    "mindfulness",
+    "meditation",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:15:24.072Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0811,
+    "output_tokens": 2437
+  },
+  "passages": [
+    {
+      "from": "sn52.21:1.1",
+      "to": "sn52.21:1.1",
+      "en": "\"And friends, I've developed these four ways of staying mindful and practiced them again and again. Because of that, when it comes to the states of deep stillness, the kinds of release, the kinds of deep focus, and the stages of meditation, I know, as it really is, what makes them impure, what makes them pure, and how to come out of them.\"\n\n*(The four ways of staying mindful are watching the body, feelings, the mind, and the contents of experience. They're often called the Four Foundations of Mindfulness.)*",
+      "pali": "“Imesañca panāhaṁ, āvuso, catunnaṁ satipaṭṭhānānaṁ bhāvitattā bahulīkatattā jhānavimokkhasamādhisamāpattīnaṁ saṅkilesaṁ vodānaṁ vuṭṭhānaṁ yathābhūtaṁ pajānāmī”ti.",
+      "sujato": "“… And it’s because of developing and cultivating these four kinds of mindfulness meditation that I truly understand corruption, cleansing, and emergence regarding the absorptions, liberations, immersions, and attainments.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn52.21:1.2",
+      "pali": "Ekādasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn52.21:1.1",
+        "problem": "The draft splits one statement into two and adds a separate claim, \"I know the states of deep stillness...\", when the Pāli says only that he knows their impurity, their purity, and the coming out of them; \"a person can reach\" is also added, and \"how one comes out\" is stiff.",
+        "pali": "jhānavimokkhasamādhisamāpattīnaṁ saṅkilesaṁ vodānaṁ vuṭṭhānaṁ yathābhūtaṁ pajānāmi",
+        "before": "\"And friends, there's something else I know because I've developed these four ways of staying mindful and practiced them again and again. I know the states of deep stillness, the kinds of release, the kinds of deep focus, and the stages of meditation a person can reach. I know, as it really is, what makes them impure, what makes them pure, and how one comes out of them.\"\n\n*(The four ways of staying mindful are watching the body, feelings, the mind, and the contents of experience. They're often called the Four Foundations of Mindfulness.)*"
+      }
+    ],
+    "open_questions": [
+      "The segment does not name the speaker. The subtitle names Anuruddha because this whole collection (SN 52, the Anuruddha Saṁyutta) is his, and 'āvuso' ('friends') fits him speaking to fellow monks. Should the page add a line of introduction, given that the Pāli here has none?",
+      "The four terms jhāna, vimokkha, samādhi and samāpatti overlap and can be read as four separate sets or as one loose compound for meditation states. I kept them as four items: 'states of deep stillness', 'kinds of release', 'kinds of deep focus' and 'stages of meditation a person can reach'.",
+      "Vuṭṭhāna is read here as coming out of a meditation state. The Vibhaṅga's explanation of this phrase also counts purity itself as a kind of vuṭṭhāna, since it is the basis for rising to a higher state, so the word may also carry the sense of 'emerging' upward.",
+      "Saṅkilesa and vodāna are nouns ('impurity', 'purification'). I put them as 'what makes them impure' and 'what makes them pure'. The Vibhaṅga explains them as qualities that lead to decline and qualities that lead to progress.",
+      "vuṭṭhāna: the draft takes it as coming out of a meditation state. The Vibhaṅga's explanation of this formula also counts the purifying itself (vodāna) as a kind of vuṭṭhāna, since it leads on to a higher state. Is \"how to come out of them\" enough?",
+      "saṅkilesa and vodāna: these can mean the impurity and purity of the states, or, as the Vibhaṅga explains them, the things that make the states decline or progress. Is \"what makes them impure, what makes them pure\" the best plain wording?"
+    ]
+  }
+}

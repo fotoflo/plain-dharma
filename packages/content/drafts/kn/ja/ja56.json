@@ -1,0 +1,52 @@
+{
+  "uid": "ja56",
+  "status": "AI draft, not reviewed",
+  "title": "The Lump of Gold",
+  "subtitle": "A single verse, from a story of the Buddha's past lives, about a glad heart and the end of every chain. Told in plain modern English.",
+  "pali_name": "6. Kañcanakkhandhajātaka",
+  "category": "Working with your mind",
+  "tags": [
+    "happiness",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:30:59.185Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0631,
+    "output_tokens": 1514
+  },
+  "passages": [
+    {
+      "from": "ja56:1.1",
+      "to": "ja56:1.6",
+      "en": "> Someone whose heart is glad,  \n> whose mind is full of gladness,  \n> and who grows good qualities  \n> to reach safety from all that ties us down,  \n> will come, step by step,  \n> to the end of every chain.",
+      "pali": "“Yo pahaṭṭhena cittena, pahaṭṭhamanaso naro; Bhāveti kusalaṁ dhammaṁ, yogakkhemassa pattiyā; Pāpuṇe anupubbena, sabbasaṁyojanakkhayan”ti.",
+      "sujato": "He whose heart is well-forged, a man of cheerful mind, develops skillful qualities for the sake of sanctuary from the yoke. Gradually he would attain the ending of all fetters."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja56:2.1",
+      "pali": "Kañcanakkhandhajātakaṁ chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Pahaṭṭha (1.1 and 1.2): I read it as 'glad' both times, its usual sense and the natural reading of the repeated word. Sujato has 'well-forged' in the first line and 'cheerful' in the second, apparently taking the first as a play on 'beaten' or 'hammered', which would suit the gold in the title. The plain version loses that possible pun.",
+      "Yogakkhema (1.4): literally safety or rest from the yoke, a common name for nirvana. I wrote 'safety from all that ties us down' to keep the image of the yoke without the technical term. Should it have an italic note?",
+      "Naro (1.2) is literally 'a man'. I used 'someone' because the verse states a general rule.",
+      "The source given here is only the verse. The title's lump of gold belongs to the prose story in the commentary, so nothing in the verse explains it. Do you want a short note on the page saying so?",
+      "ja56:1.1-1.2: The draft takes pahaṭṭha as 'glad' in both lines, the ordinary meaning. Sujato has 'well-forged' in the first line and 'cheerful' in the second, apparently reading a pun on worked or polished gold that fits the story of the lump of gold. Should the first line carry the gold image, or should both stay 'glad'?"
+    ]
+  }
+}

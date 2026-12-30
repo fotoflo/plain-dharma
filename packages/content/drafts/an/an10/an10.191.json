@@ -1,0 +1,69 @@
+{
+  "uid": "an10.191",
+  "status": "AI draft, not reviewed",
+  "title": "The True Teaching",
+  "subtitle": "The Buddha lists ten things that aren't the true teaching, and ten that are. Told in plain modern English.",
+  "pali_name": "Saddhammasutta",
+  "category": "Everyday life",
+  "tags": [
+    "speech",
+    "honesty",
+    "violence",
+    "sex",
+    "greed"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:57:43.429Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0827,
+    "output_tokens": 2160
+  },
+  "passages": [
+    {
+      "from": "an10.191:1.1",
+      "to": "an10.191:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Monks, I'll teach you what the true teaching is, and what it isn't. Listen and pay close attention, and I'll speak.\"\n\n\"Yes, sir,\" they answered.\n\nThe Buddha said:",
+      "pali": "“Saddhammañca vo, bhikkhave, desessāmi asaddhammañca. Taṁ suṇātha …pe…",
+      "sujato": "“I will teach you what is the true teaching and what is not the true teaching. …"
+    },
+    {
+      "from": "an10.191:1.3",
+      "to": "an10.191:1.6",
+      "en": "\"What isn't the true teaching?\n\n1. Killing living beings\n2. Stealing\n3. Sexual misconduct\n4. Lying\n5. Saying things that turn people against each other\n6. Speaking harshly\n7. Talking nonsense\n8. Longing for what belongs to others\n9. Ill will\n10. Seeing things wrongly\n\n\"That's what isn't the true teaching.",
+      "pali": "katamo ca, bhikkhave, asaddhammo? Pāṇātipāto …pe… micchādiṭṭhi— ayaṁ vuccati, bhikkhave, asaddhammo.",
+      "sujato": "And what is not the true teaching? Killing living creatures … wrong view. This is called what is not the true teaching."
+    },
+    {
+      "from": "an10.191:2.1",
+      "to": "an10.191:2.4",
+      "en": "\"And what is the true teaching?\n\n1. Not killing living beings\n2. Not stealing\n3. No sexual misconduct\n4. Not lying\n5. Not saying things that turn people against each other\n6. Not speaking harshly\n7. Not talking nonsense\n8. Not longing for what belongs to others\n9. Having no ill will\n10. Seeing clearly\n\n\"That's what the true teaching is.\"\n\n*(Seeing clearly is often called Right View, the first step of the Noble Eightfold Path.)*",
+      "pali": "Katamo ca, bhikkhave, saddhammo? Pāṇātipātā veramaṇī …pe… sammādiṭṭhi— ayaṁ vuccati, bhikkhave, saddhammo”ti.",
+      "sujato": "And what is the true teaching? Not killing living creatures … right view. This is called the true teaching.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.191:2.5",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli gives only the first and last items of each list (killing … wrong view; not killing … right view) and marks the rest with …pe…. The middle eight are filled in from the standard list of ten ways of acting used throughout this part of AN 10. Should the page tell readers this?",
+      "The opening is also abbreviated (Taṁ suṇātha …pe…). It is filled in with the usual formula: listen, pay close attention, I'll speak, and the monks' reply. The words 'The Buddha said to the monks' are supplied from the setting, since the segments begin directly with his speech.",
+      "Asaddhamma can mean 'what is not the true teaching' or, more strongly, 'a false or bad teaching'. The plain negative was chosen because the talk sets it directly against saddhamma. Dhamma here could also mean 'principle' or 'way of living', since the lists are of conduct and attitudes.",
+      "Saddhamma / asaddhamma: the draft takes these as 'the true teaching' and what isn't the true teaching. Since the items listed are kinds of conduct, they could also be read as 'good way' and 'bad way' (or 'true' and 'false' principles). Should the wording stay as 'teaching'?",
+      "The Pāli abbreviates items 2 to 9 of both lists, and the monks' reply, with …pe…. The draft fills them in from the standard ten courses of action used in the neighbouring suttas. Please confirm that this is the intended expansion."
+    ]
+  }
+}

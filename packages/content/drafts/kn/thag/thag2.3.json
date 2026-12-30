@@ -1,0 +1,66 @@
+{
+  "uid": "thag2.3",
+  "status": "AI draft, not reviewed",
+  "title": "The Monkey in the Hut with Five Doors",
+  "subtitle": "A short poem by a monk named Valliya, who tells a restless monkey to stand still. Told in plain modern English.",
+  "pali_name": "Valliyattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "wisdom",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:13:39.808Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0799,
+    "output_tokens": 2234
+  },
+  "passages": [
+    {
+      "from": "thag2.3:1.1",
+      "to": "thag2.3:1.4",
+      "en": "> A monkey came up to a little hut,  \n> a hut that has five doors.  \n> He goes around from door to door,  \n> banging on them again and again.",
+      "pali": "“Makkaṭo pañcadvārāyaṁ, kuṭikāyaṁ pasakkiya; Dvārena anupariyeti, ghaṭṭayanto muhuṁ muhuṁ.",
+      "sujato": "A monkey went up to the little hut with five doors. He circles around, knocking on each door, again and again."
+    },
+    {
+      "from": "thag2.3:2.1",
+      "to": "thag2.3:2.4",
+      "en": "> Stop, monkey! Don't run!  \n> It's not the way it was for you before.  \n> Wisdom has caught you.  \n> You won't be going far.",
+      "pali": "Tiṭṭha makkaṭa mā dhāvi, na hi te taṁ yathā pure; Niggahītosi paññāya, neva dūraṁ gamissatī”ti.",
+      "sujato": "Stand still monkey, don’t run! Things are different now; you’ve been caught by wisdom— you won’t go far."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.3:2.5",
+      "pali": "… Valliyo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.3:2.1",
+        "problem": "The first line repeats Sujato's wording almost word for word (\"Stand still monkey, don't run!\"), and \"now\" in the third line is not in the Pāli.",
+        "pali": "Tiṭṭha makkaṭa mā dhāvi ... Niggahītosi paññāya",
+        "before": "> Stand still, monkey! Don't run!  \n> It's not the way it was for you before.  \n> Wisdom has caught you now.  \n> You won't be going far."
+      }
+    ],
+    "open_questions": [
+      "The poem never says what the monkey and the hut stand for. The traditional reading is that the monkey is the mind, the hut is the body, and the five doors are the five senses. I left this out of the translation because the Pāli doesn't state it. Would you like it added as an italic note?",
+      "1.1-1.2: pasakkiya can mean 'having gone up to' or 'having gone into', so the monkey may be outside the hut or already inside it. I followed 'came up to', as Sujato does. The title says 'in the hut', which leans toward the traditional picture of the mind inside the body. 'The Monkey and the Hut with Five Doors' would be more neutral.",
+      "2.4: gamissatī is third person ('he/it won't go far'), although the rest of the verse speaks to the monkey as 'you'. I kept 'you' for a smooth reading, as Sujato does.",
+      "In 2.4 the text given reads gamissati (third person, \"he won't go far\"), although the lines before it speak to the monkey as \"you\". The translation keeps \"you\" to fit niggahītosi and te. Should a second-person reading (gamissasi) be assumed here?",
+      "The poem never says what the monkey and the hut stand for. The traditional reading is that the monkey is the mind, the hut is the body, and the five doors are the five senses. Should a short italic note say so, or should the image be left unexplained as in the Pāli?"
+    ]
+  }
+}

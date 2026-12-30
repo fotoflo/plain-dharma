@@ -1,0 +1,91 @@
+{
+  "uid": "an10.64",
+  "status": "AI draft, not reviewed",
+  "title": "Ten People Who Have Entered the Stream",
+  "subtitle": "The Buddha lists ten kinds of people who are sure to reach the goal, and where each one gets there. Told in plain modern English.",
+  "pali_name": "Aveccappasannasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "rebirth",
+    "faith"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:49:43.470Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1242,
+    "output_tokens": 3772
+  },
+  "passages": [
+    {
+      "from": "an10.64:1.1",
+      "to": "an10.64:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Everyone whose trust in me comes from understanding has entered the stream. Of those who have entered the stream, five kinds finish the path here in this world, and five kinds finish it after leaving this world behind.\n\n*(\"Entering the stream\" means reaching the first stage of awakening. From there, a person is certain to wake up fully.)*",
+      "pali": "“Ye keci, bhikkhave, mayi aveccappasannā, sabbe te sotāpannā. Tesaṁ sotāpannānaṁ pañcannaṁ idha niṭṭhā, pañcannaṁ idha vihāya niṭṭhā.",
+      "sujato": "“Mendicants, all those who have experiential confidence in me have entered the stream. Of those who have entered the stream, five conclude their path in this realm, and five conclude their path after leaving this realm behind."
+    },
+    {
+      "from": "an10.64:1.3",
+      "to": "an10.64:1.5",
+      "en": "\"Which five finish here in this world?\n\n1. The one who will be reborn seven times at most\n2. The one who goes from family to family\n3. The one with a single seed left\n4. The one who comes back once\n5. The one who becomes fully awakened in this very life\n\n\"These five finish here in this world.\n\n*(In other talks, the Buddha says that the one who goes \"from family to family\" is reborn in two or three more families, and the one with \"a single seed\" has just one more human life.)*",
+      "pali": "Katamesaṁ pañcannaṁ idha niṭṭhā? Sattakkhattuparamassa, kolaṅkolassa, ekabījissa, sakadāgāmissa, yo ca diṭṭheva dhamme arahā— imesaṁ pañcannaṁ idha niṭṭhā.",
+      "sujato": "Which five conclude their path in this realm? The one who has seven rebirths at most, the one who goes from family to family, the one-seeder, the once returner, and the one who is perfected in this very life. These five conclude their path in this realm."
+    },
+    {
+      "from": "an10.64:1.6",
+      "to": "an10.64:1.8",
+      "en": "\"Which five finish after leaving this world behind?\n\n1. The one who reaches final nirvana in between lives\n2. The one who reaches final nirvana as soon as the next life begins\n3. The one who reaches final nirvana without having to strive for it\n4. The one who reaches final nirvana by striving for it\n5. The one who heads upstream, all the way to the Akaniṭṭha heaven\n\n\"These five finish after leaving this world behind.\n\n*(These five are never born in this world again. Akaniṭṭha is the highest of the heavens called the Pure Abodes.)*",
+      "pali": "Katamesaṁ pañcannaṁ idha vihāya niṭṭhā? Antarāparinibbāyissa, upahaccaparinibbāyissa, asaṅkhāraparinibbāyissa, sasaṅkhāraparinibbāyissa, uddhaṁsotassa akaniṭṭhagāmino— imesaṁ pañcannaṁ idha vihāya niṭṭhā.",
+      "sujato": "Which five conclude their path after leaving this realm behind? The one who is extinguished between one life and the next, the one who is extinguished upon landing, the one who is extinguished without extra effort, the one who is extinguished with extra effort, and the one who heads upstream, going to the Akaniṭṭha realm. These five conclude their path after leaving this realm behind."
+    },
+    {
+      "from": "an10.64:1.9",
+      "to": "an10.64:1.10",
+      "en": "\"Everyone whose trust in me comes from understanding has entered the stream. Of those who have entered the stream, these five finish the path here in this world, and these five finish it after leaving this world behind.\"",
+      "pali": "Ye keci, bhikkhave, mayi aveccappasannā sabbe te sotāpannā. Tesaṁ sotāpannānaṁ imesaṁ pañcannaṁ idha niṭṭhā, imesaṁ pañcannaṁ idha vihāya niṭṭhā”ti.",
+      "sujato": "All those who have experiential confidence in me have entered the stream. Of those who have entered the stream, these five conclude their path in this realm, and these five conclude their path after leaving this realm behind.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.64:1.11",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.64:1.3",
+        "problem": "The note says other talks speak of two or three lives in \"good\" families, but the definition (as in AN 3.87) says only \"two or three families\".",
+        "pali": "kolaṅkolassa (defined elsewhere as: dve vā tīṇi vā kulāni sandhāvitvā saṁsaritvā)",
+        "before": "\"Which five finish here in this world?\n\n1. The one who will be reborn seven times at most\n2. The one who goes from family to family\n3. The one with a single seed left\n4. The one who comes back once\n5. The one who becomes fully awakened in this very life\n\n\"These five finish here in this world.\n\n*(In other talks, the Buddha says that the one who goes \"from family to family\" has two or three more lives in good families, and the one with \"a single seed\" has just one more human life.)*"
+      },
+      {
+        "from": "an10.64:1.6",
+        "problem": "Items 1 to 4 reuse Sujato's wording (\"between one life and the next\", \"on landing\", \"without extra effort\", \"with extra effort\"), and \"on landing in the next life\" is hard for a new reader to follow.",
+        "pali": "Antarāparinibbāyissa, upahaccaparinibbāyissa, asaṅkhāraparinibbāyissa, sasaṅkhāraparinibbāyissa",
+        "before": "\"Which five finish after leaving this world behind?\n\n1. The one who reaches final nirvana between one life and the next\n2. The one who reaches final nirvana on landing in the next life\n3. The one who reaches final nirvana without extra effort\n4. The one who reaches final nirvana with extra effort\n5. The one who heads upstream, all the way to the Akaniṭṭha heaven\n\n\"These five finish after leaving this world behind.\n\n*(These five are never born in this world again. Akaniṭṭha is the highest of the heavens called the Pure Abodes.)*"
+      }
+    ],
+    "open_questions": [
+      "aveccappasanna (1.1, 1.9): rendered as trust that 'comes from understanding', taking avecca as 'having understood'. Some translators prefer 'unwavering confidence', which follows the commentary's gloss of unshakable trust.",
+      "idha (1.2 onward): the Pāli just says 'here'. The commentary takes it as the whole realm of sense desire, which includes the lower heavens as well as human life. 'Here in this world' may sound narrower than that.",
+      "antarāparinibbāyī (1.7): rendered as 'between one life and the next', the plain sense supported by other suttas. The Theravāda commentaries reject an in-between state and explain it as reaching nirvana in the first half of the next life.",
+      "upahaccaparinibbāyī (1.7): rendered as 'on landing', following the simile of the flying spark in AN 7.55. The commentaries explain it as reaching nirvana in the second half of the next life, close to death.",
+      "The opening line 'The Buddha said to the monks' is not in the segments supplied. It was added to identify the speaker, as in the published talks, based on the address 'bhikkhave'.",
+      "The talk needs three italic notes, the most the guide allows, because the ten types are technical names that the Pāli does not explain. The details about 'from family to family' and 'a single seed' come from other suttas, such as AN 3.87.",
+      "antarāparinibbāyī: the translation takes this as reaching nirvana in between lives, which the similes in AN 7.55 seem to support. The Theravāda commentaries take it as reaching nirvana in the first half of the next life, in the Pure Abodes. Which reading should the site follow?",
+      "upahaccaparinibbāyī: the translation takes this as reaching nirvana as soon as the next life begins. The commentaries take it as reaching nirvana after the midpoint of that life, or close to its end. Which reading should the site follow?",
+      "aveccappasannā: \"trust that comes from understanding\" follows the sense of avecca as \"having understood\". The commentary explains it as unshakable trust. Is the present wording enough, or should the unshakable sense be shown?"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "uid": "sn47.28",
+  "status": "AI draft, not reviewed",
+  "title": "Knowing a Thousand Worlds",
+  "subtitle": "Sāriputta asks his fellow monk Anuruddha what he practiced to gain such great knowledge. Told in plain modern English.",
+  "pali_name": "Lokasutta",
+  "category": "Meditation",
+  "tags": [
+    "mindfulness",
+    "meditation",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:48:28.762Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0986,
+    "output_tokens": 2549
+  },
+  "passages": [
+    {
+      "from": "sn47.28:1.1",
+      "to": "sn47.28:1.3",
+      "en": "Sāriputta and Anuruddha, two of the Buddha's monks, were staying at Sāketa, in the Thorn Wood. Sāriputta sat down to one side and asked:\n\n\"Anuruddha, my friend, you've gained great direct knowledge. What did you develop and practice, again and again, to get there?\"",
+      "pali": "Taṁyeva nidānaṁ. Ekamantaṁ nisinno kho āyasmā sāriputto āyasmantaṁ anuruddhaṁ etadavoca: “katamesaṁ, āvuso anuruddha, dhammānaṁ bhāvitattā bahulīkatattā mahābhiññataṁ patto”ti?",
+      "sujato": "The same setting. “Reverend Anuruddha, what things have you developed and cultivated to attain great direct knowledge?”"
+    },
+    {
+      "from": "sn47.28:1.4",
+      "to": "sn47.28:2.1",
+      "en": "\"I got there, my friend, by developing four ways of staying mindful, and practicing them again and again. Which four?",
+      "pali": "“Catunnaṁ, āvuso, satipaṭṭhānānaṁ bhāvitattā bahulīkatattā mahābhiññataṁ patto. Katamesaṁ catunnaṁ?",
+      "sujato": "“Reverend, I attained great direct knowledge by developing and cultivating the four kinds of mindfulness meditation. What four?"
+    },
+    {
+      "from": "sn47.28:2.2",
+      "to": "sn47.28:2.5",
+      "en": "1. \"I watch the **body** as just body. I'm determined, clearly aware, and mindful, and I've put aside wanting and unhappiness about the world.\n2. \"I watch **feelings** as just feelings, in the same way.\n3. \"I watch the **mind** as just mind, in the same way.\n4. \"I watch the **contents of experience** as just what they are. I'm determined, clearly aware, and mindful, and I've put aside wanting and unhappiness about the world.\n\n*(These are often called the Four Foundations of Mindfulness.)*",
+      "pali": "Idhāhaṁ, āvuso, kāye kāyānupassī viharāmi ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṁ; vedanāsu …pe… citte …pe… dhammesu dhammānupassī viharāmi ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṁ.",
+      "sujato": "It’s when I meditate observing an aspect of the body—keen, aware, and mindful, rid of covetousness and displeasure for the world. I meditate observing an aspect of feelings … mind … principles—keen, aware, and mindful, rid of covetousness and displeasure for the world."
+    },
+    {
+      "from": "sn47.28:2.6",
+      "to": "sn47.28:2.7",
+      "en": "\"It was by developing these four ways of staying mindful, and practicing them again and again, that I gained great direct knowledge.\n\n\"And it's by developing these four, and practicing them again and again, that I directly know a thousand worlds.\"",
+      "pali": "Imesaṁ khvāhaṁ, āvuso, catunnaṁ satipaṭṭhānānaṁ bhāvitattā bahulīkatattā mahābhiññataṁ patto. Imesañca panāhaṁ, āvuso, catunnaṁ satipaṭṭhānānaṁ bhāvitattā bahulīkatattā sahassaṁ lokaṁ abhijānāmī”ti.",
+      "sujato": "I attained great direct knowledge by developing and cultivating these four kinds of mindfulness meditation. And it’s because of developing and cultivating these four kinds of mindfulness meditation that I directly know the thousandfold galaxy.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn47.28:2.8",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.1 says only 'the same setting'. I filled in Sāketa and the Thorn Wood (Kaṇḍakīvana) from memory of SN 47.26, which was not in the supplied text. Please check it. That talk also has Mahāmoggallāna present; I left him out because he is not named here.",
+      "2.7 'sahassaṁ lokaṁ' is literally 'the thousandfold world'. Sujato takes it as a thousandfold galaxy, a cosmic system of a thousand worlds. I used 'a thousand worlds' as the plainest wording.",
+      "2.5 'dhammesu dhammānupassī' is debated: 'principles' (Sujato), 'mental objects' or 'phenomena'. I used 'the contents of experience' to match the published mindfulness talk.",
+      "2.2 'kāye kāyānupassī' is literally 'watching body in the body'. Sujato reads it as observing an aspect of the body. I used 'the body as just body' to match the published mindfulness talk.",
+      "\"Taṁyeva nidānaṁ\" (the same setting) points back to SN 47.26, which is not among the segments supplied. As I recall it, that setting is Sāketa, in the Kaṇḍakīvana, with Mahāmoggallāna staying there as well as Sāriputta and Anuruddha. The draft names only the two who speak. Please check the place against SN 47.26 and decide whether Moggallāna should be mentioned.",
+      "\"Sahassaṁ lokaṁ\" is singular, literally \"the thousandfold world\", and can be read as a single system of a thousand worlds (Sujato: \"the thousandfold galaxy\"). The draft's \"a thousand worlds\" is plain and defensible, but a Pāli reader may want to confirm it."
+    ]
+  }
+}

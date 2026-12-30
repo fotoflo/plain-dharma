@@ -1,0 +1,87 @@
+{
+  "uid": "thag6.9",
+  "status": "AI draft, not reviewed",
+  "title": "Drunk on Pride",
+  "subtitle": "A poem by Jenta, a high priest's son who bowed to no one until he saw the Buddha. Told in plain modern English.",
+  "pali_name": "Purohitaputtajentattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "pride",
+    "faith",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:18:33.386Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1011,
+    "output_tokens": 2477
+  },
+  "passages": [
+    {
+      "from": "thag6.9:1.1",
+      "to": "thag6.9:1.4",
+      "en": "> \"I was drunk on my high birth,  \n> my money, and my power.  \n> I was drunk on my looks, my build, and my color,  \n> and that's how I went around.",
+      "pali": "“Jātimadena mattohaṁ, bhogaissariyena ca; Saṇṭhānavaṇṇarūpena, madamatto acārihaṁ.",
+      "sujato": "I was drunk with the pride of birth and wealth and authority. I wandered about intoxicated with my own gorgeous body."
+    },
+    {
+      "from": "thag6.9:2.1",
+      "to": "thag6.9:2.4",
+      "en": "> \"I thought that no one was my equal  \n> and no one was above me.  \n> I was a fool, ruined by arrogance,  \n> stiff and unbending, my flag raised high.",
+      "pali": "Nāttano samakaṁ kañci, atirekaṁ ca maññisaṁ; Atimānahato bālo, patthaddho ussitaddhajo.",
+      "sujato": "No one was my equal or my better— or so I thought. I was such an arrogant fool, stuck up, waving my own flag."
+    },
+    {
+      "from": "thag6.9:3.1",
+      "to": "thag6.9:3.4",
+      "en": "> \"My mother, my father,  \n> and others people look up to:  \n> I didn't bow to any of them.  \n> I was stiff with pride and had no respect.",
+      "pali": "Mātaraṁ pitarañcāpi, aññepi garusammate; Na kañci abhivādesiṁ, mānatthaddho anādaro.",
+      "sujato": "I never paid homage to anyone: not even my mother or father, nor others esteemed as respectable. I was stiff with pride, lacking regard for others."
+    },
+    {
+      "from": "thag6.9:4.1",
+      "to": "thag6.9:5.4",
+      "en": "> \"Then I saw the greatest of guides,  \n> the very best of chariot drivers,  \n> blazing like the sun,  \n> with the community of monks around him.\n\n> \"I threw away my pride and my drunkenness.  \n> With a heart full of clear trust,  \n> I bowed my head down low  \n> to the highest of all beings.\n\n*(This is the Buddha. He's often compared to a chariot driver because he trains people the way a driver trains horses.)*",
+      "pali": "Disvā vināyakaṁ aggaṁ, sārathīnaṁ varuttamaṁ; Tapantamiva ādiccaṁ, bhikkhusaṅghapurakkhataṁ. Mānaṁ madañca chaḍḍetvā, vippasannena cetasā; Sirasā abhivādesiṁ, sabbasattānamuttamaṁ.",
+      "sujato": "When I saw the foremost leader, the most excellent of charioteers, shining like the sun at the fore of the mendicant Saṅgha, I discarded conceit and vanity, and, with a clear and confident heart, I bowed down with my head to the supreme among all beings."
+    },
+    {
+      "from": "thag6.9:6.1",
+      "to": "thag6.9:6.4",
+      "en": "> \"Thinking I'm above others, thinking I'm below them:  \n> I've let go of both and pulled them out by the root.  \n> The pride that says 'I am' is cut off.  \n> Every kind of pride is destroyed.\"",
+      "pali": "Atimāno ca omāno, pahīnā susamūhatā; Asmimāno samucchinno, sabbe mānavidhā hatā”ti.",
+      "sujato": "The conceit of superiority <j>and the conceit of inferiority have been given up and eradicated. The conceit “I am” is cut off, and every kind of conceit is destroyed."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag6.9:6.5",
+      "pali": "… Jento purohitaputto thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag6.9:2.1",
+        "problem": "\"My own flag\" follows Sujato's \"waving my own flag\" though the Pāli has no \"own\", and \"with pride\" is added here, since the Pāli only says \"stiff\" and saves \"stiff with pride\" for the next verse.",
+        "pali": "patthaddho ussitaddhajo (compare mānatthaddho in 3.4)",
+        "before": "> \"I thought that no one was my equal  \n> and no one was above me.  \n> I was a fool, ruined by arrogance,  \n> stiff with pride, flying my own flag high."
+      }
+    ],
+    "open_questions": [
+      "1.3: saṇṭhānavaṇṇarūpena can be read as three things (build, color or complexion, looks) or as one phrase for a beautiful body, as Sujato takes it. I kept the three parts.",
+      "4.4: purakkhata literally means 'put in front', so it can mean 'at the head of' the monks (Sujato) or 'honored and surrounded by' them. I used 'with the community of monks around him'.",
+      "6.1: omāna is taken as thinking oneself lower than others, paired with atimāna, thinking oneself higher. It could also be read as contempt for others, but the contrast with atimāna favors the first reading.",
+      "4.4 bhikkhusaṅghapurakkhataṁ: the draft has the monks around the Buddha, while Sujato has him at their head. The compound can mean attended by, honored by, or placed at the front of the community. The draft's reading is defensible, but a Pāli reader may want to confirm it."
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "uid": "sn2.27",
+  "status": "AI draft, not reviewed",
+  "title": "Time Slips Away",
+  "subtitle": "A young god named Nanda and the Buddha trade verses about what to do when death is coming. Told in plain modern English.",
+  "pali_name": "Nandasutta",
+  "category": "Life and death",
+  "tags": [
+    "death",
+    "aging",
+    "impermanence",
+    "peace"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:55:36.880Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0693,
+    "output_tokens": 1537
+  },
+  "passages": [
+    {
+      "from": "sn2.27:1.1",
+      "to": "sn2.27:1.1",
+      "en": "A young god named Nanda stood to one side and spoke this verse in front of the Buddha:",
+      "pali": "Ekamantaṁ ṭhito kho nando devaputto bhagavato santike imaṁ gāthaṁ abhāsi:",
+      "sujato": "Standing to one side, the godling Nanda spoke this verse in the Buddha’s presence:"
+    },
+    {
+      "from": "sn2.27:2.1",
+      "to": "sn2.27:2.4",
+      "en": "> \"Time slips away, the nights hurry us on,  \n> and the stages of life leave us, one after another.  \n> When you see this danger in death,  \n> do good deeds, which bring happiness.\"",
+      "pali": "“Accenti kālā tarayanti rattiyo, Vayoguṇā anupubbaṁ jahanti; Etaṁ bhayaṁ maraṇe pekkhamāno, Puññāni kayirātha sukhāvahānī”ti.",
+      "sujato": "“Time flies, nights pass by, the stages of life leave us one by one. Seeing this peril in death, do good deeds that bring you joy.”"
+    },
+    {
+      "from": "sn2.27:3.1",
+      "to": "sn2.27:3.4",
+      "en": "The Buddha answered:\n\n> \"Time slips away, the nights hurry us on,  \n> and the stages of life leave us, one after another.  \n> When you see this danger in death,  \n> let go of the world's bait, if peace is what you're looking for.\"",
+      "pali": "“Accenti kālā tarayanti rattiyo, Vayoguṇā anupubbaṁ jahanti; Etaṁ bhayaṁ maraṇe pekkhamāno, Lokāmisaṁ pajahe santipekkho”ti.",
+      "sujato": "“Time flies, nights pass by, the stages of life leave us one by one. Seeing this peril in death, a seeker of peace would drop the world’s bait.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli given here does not name the speaker of the second verse. \"The Buddha answered\" is added for clarity, based on the usual pattern of these exchanges and the parallel at SN 1.4, where the Buddha gives the same reply. Keep or cut?",
+      "tarayanti rattiyo: read as causative, the nights \"carry us across\" or hurry us on toward death. Sujato has simply \"nights pass by\".",
+      "vayoguṇā: taken as the stages of life (youth, middle age, old age), as the commentary on the parallel verse does. It could also be read as the qualities or strengths of each age.",
+      "lokāmisa: literally the world's \"meat\" or \"bait\". It can mean material things or worldly pleasures in general. The image of bait is kept without explanation.",
+      "2.1 and 3.1, \"tarayanti rattiyo\": the draft reads the verb as causative, with the nights hurrying us on (toward death). Sujato takes it as the nights simply passing by. The draft's reading is well supported, but a Pāli reader should confirm it.",
+      "3.1: the Pāli names no speaker for the second verse. The draft adds \"The Buddha answered,\" which follows from the closing \"ti\" of Nanda's verse and the usual pattern of these exchanges. Confirm that the added speaker line is acceptable."
+    ]
+  }
+}

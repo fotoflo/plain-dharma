@@ -1,0 +1,79 @@
+{
+  "uid": "sn1.21",
+  "status": "AI draft, not reviewed",
+  "title": "As If Your Head Were on Fire",
+  "subtitle": "A god tells the Buddha what a monk most urgently needs to give up, and the Buddha gives his own answer. Told in plain modern English.",
+  "pali_name": "Sattisutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "not-self",
+    "desire",
+    "effort",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:41:59.719Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0793,
+    "output_tokens": 2029
+  },
+  "passages": [
+    {
+      "from": "sn1.21:1.1",
+      "to": "sn1.21:1.2",
+      "en": "The Buddha was staying at Sāvatthī. A god stood to one side and spoke this verse in front of him:",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ ṭhitā kho sā devatā bhagavato santike imaṁ gāthaṁ abhāsi:",
+      "sujato": "At Sāvatthī. Standing to one side, that deity spoke this verse in the Buddha’s presence:"
+    },
+    {
+      "from": "sn1.21:2.1",
+      "to": "sn1.21:2.4",
+      "en": "> \"As if struck by a spear,  \n> as if his head were on fire,  \n> a monk should wander, mindful,  \n> to give up desire for pleasure.\"",
+      "pali": "“Sattiyā viya omaṭṭho, ḍayhamānova matthake; Kāmarāgappahānāya, sato bhikkhu paribbaje”ti.",
+      "sujato": "“Like they’re struck by a sword, like their head was on fire, a mendicant, mindful, should go forth, to give up sensual desire.”"
+    },
+    {
+      "from": "sn1.21:3.1",
+      "to": "sn1.21:3.4",
+      "en": "The Buddha answered:\n\n> \"As if struck by a spear,  \n> as if his head were on fire,  \n> a monk should wander, mindful,  \n> to give up the belief in a self.\"\n\n*(The Pāli word for this belief is sakkāyadiṭṭhi: taking the body, feelings, perceptions, impulses, or awareness to be your self.)*",
+      "pali": "“Sattiyā viya omaṭṭho, ḍayhamānova matthake; Sakkāyadiṭṭhippahānāya, sato bhikkhu paribbaje”ti.",
+      "sujato": "“Like they’re struck by a sword, like their head was on fire, a mendicant, mindful, should go forth, to give up substantialist view.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.21:2.1",
+        "problem": "\"Always moving on\" adds an \"always\" that is not in the Pāli and turns the one verb, \"should wander\", into two separate ideas.",
+        "pali": "sato bhikkhu paribbaje",
+        "before": "> \"As if struck by a spear,  \n> as if his head were on fire,  \n> a monk should live mindfully, always moving on,  \n> to give up desire for pleasure.\""
+      },
+      {
+        "from": "sn1.21:3.1",
+        "problem": "The same added \"always moving on\" appears here, and the line must match the first verse because only the thing to be given up changes.",
+        "pali": "sato bhikkhu paribbaje",
+        "before": "The Buddha answered:\n\n> \"As if struck by a spear,  \n> as if his head were on fire,  \n> a monk should live mindfully, always moving on,  \n> to give up the belief in a self.\"\n\n*(The Pāli word for this belief is sakkāyadiṭṭhi: taking the body, feelings, perceptions, impulses, or awareness to be your self.)*"
+      }
+    ],
+    "open_questions": [
+      "Satti (2.1, 3.1) can mean a spear or a sword/knife. I chose 'spear', a well-attested sense; Sujato has 'sword'.",
+      "Paribbaje (2.4, 3.4) literally means 'should wander'. It can mean going forth as a monk (Sujato) or living the wandering life. Since the subject is already a monk, I chose 'live mindfully, always moving on'.",
+      "The Pāli doesn't name the speaker of the second verse. I added 'The Buddha answered' because the verse reads as a reply to the god, and that is the traditional understanding.",
+      "Sakkāyadiṭṭhi (3.3) is rendered 'the belief in a self'. Sujato has 'substantialist view'. The note explains it using the standard definition found elsewhere in the suttas, not in this one.",
+      "Devatā (1.2) is grammatically feminine but doesn't settle the speaker's sex. I used 'a god' and avoided a pronoun. The Pāli says 'that deity', using a stock opening with no earlier mention here, so 'a god' reads more naturally.",
+      "Paribbaje literally means \"should wander\" or \"should live the wandering life\". It can also be read more loosely as \"should live\" or \"should practice\". Is \"wander\" the best choice here?",
+      "The Pāli does not name the speaker of the second verse. \"The Buddha answered\" follows the usual pattern of these exchanges. Is it fine to state it without a note?",
+      "Satti can be a spear, a sword or a dagger. The draft's \"spear\" has been kept. Is that the preferred reading?"
+    ]
+  }
+}

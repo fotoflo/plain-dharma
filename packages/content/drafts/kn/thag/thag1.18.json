@@ -1,0 +1,62 @@
+{
+  "uid": "thag1.18",
+  "status": "AI draft, not reviewed",
+  "title": "Seeing the Whole Earth as Bones",
+  "subtitle": "A short poem, passed down under the name of the monk Sigāla's Father, about a monk meditating on bones in the forest. Told in plain modern English.",
+  "pali_name": "Siṅgālapituttheragāthā",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "desire",
+    "body"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:09:08.403Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0816,
+    "output_tokens": 2413
+  },
+  "passages": [
+    {
+      "from": "thag1.18:1.1",
+      "to": "thag1.18:1.6",
+      "en": "> The Buddha had an heir,  \n> a monk in the Bhesakaḷā forest.  \n> He held bones in his mind  \n> and filled this whole earth with them.  \n> I think he'll let go of  \n> his desire for pleasure very soon.",
+      "pali": "“Ahu buddhassa dāyādo, bhikkhu bhesakaḷāvane; Kevalaṁ aṭṭhisaññāya, apharī pathaviṁ imaṁ; Maññehaṁ kāmarāgaṁ so, khippameva pahissatī”ti.",
+      "sujato": "There was an heir of the Buddha, a monk in Bhesakaḷā forest, who suffused the entire earth with the perception of bones. I think he will quickly get rid of sensual desire."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.18:1.7",
+      "pali": "… Siṅgālapitā thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.18:1.1",
+        "problem": "The opening lines and \"with the perception of bones\" repeat Sujato almost word for word, \"perception of bones\" is stiff for a general reader, and \"Desire for pleasure?\" turns a plain statement into a rhetorical question.",
+        "pali": "Ahu buddhassa dāyādo; Kevalaṁ aṭṭhisaññāya, apharī pathaviṁ imaṁ; Maññehaṁ kāmarāgaṁ so, khippameva pahissati",
+        "before": "> There was an heir of the Buddha,  \n> a monk in the Bhesakaḷā forest.  \n> He filled this whole earth  \n> with the perception of bones.  \n> Desire for pleasure? I think  \n> he'll let go of it very soon."
+      }
+    ],
+    "open_questions": [
+      "Kevalaṁ (1.3) can go with 'this earth' (the whole earth) or with 'perception of bones' (nothing but bones). I took it with the earth, as Sujato does.",
+      "'This earth' (pathaviṁ imaṁ, 1.4) is translated literally. As I recall, the commentary takes it to mean the monk's own body. This should be checked against the commentary.",
+      "The verse speaks about the monk in the third person, though it is listed under Sigāla's Father. As I recall, the commentary says a deity spoke it to encourage him and he later repeated it. The Pāli verse doesn't name a speaker, so the translation doesn't either.",
+      "Kāmarāga (1.5) is rendered 'desire for pleasure'. It can also mean sexual desire more narrowly, which would fit a meditation on bones.",
+      "Who is speaking? The verse talks about the monk in the third person (\"so\", \"he\"). As I recall, the commentary has a god speak it to encourage Sigāla's Father, who then repeated it. Please check this, and decide whether the subtitle should say the poem is about him rather than about an unnamed monk.",
+      "The subtitle's attribution to Sigāla's Father is not in the segments supplied, so it should be checked against the text's title or closing line.",
+      "\"Aṭṭhisaññā\" is the name of a meditation in which everything is perceived as bones. Is \"held bones in his mind\" clear enough, or should an italic note give the traditional name, \"perception of bones\"?"
+    ]
+  }
+}

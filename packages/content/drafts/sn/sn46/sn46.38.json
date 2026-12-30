@@ -1,0 +1,81 @@
+{
+  "uid": "sn46.38",
+  "status": "AI draft, not reviewed",
+  "title": "When You Really Listen",
+  "subtitle": "What drops away and what grows while someone listens to the teaching with their whole mind. Told in plain modern English.",
+  "pali_name": "Anīvaraṇasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "focus",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:36:00.959Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0956,
+    "output_tokens": 2264
+  },
+  "passages": [
+    {
+      "from": "sn46.38:1.1",
+      "to": "sn46.38:1.1",
+      "en": "\"Monks, when a noble disciple listens to the teaching as something that matters, keeps their mind on it, gives it their whole heart, and listens closely, then at that time the five obstacles aren't there in them, and the seven qualities of awakening are developed in full.",
+      "pali": "Yasmiṁ, bhikkhave, samaye ariyasāvako aṭṭhiṁ katvā manasi katvā sabbaṁ cetaso samannāharitvā ohitasoto dhammaṁ suṇāti, imassa pañca nīvaraṇā tasmiṁ samaye na honti. Satta bojjhaṅgā tasmiṁ samaye bhāvanāpāripūriṁ gacchanti.",
+      "sujato": "“Mendicants, sometimes a noble disciple pays attention, applies the mind, concentrates wholeheartedly, and actively listens to the teaching. At such a time the five hindrances are absent, and the seven awakening factors are fully developed."
+    },
+    {
+      "from": "sn46.38:2.1",
+      "to": "sn46.38:2.3",
+      "en": "\"Which five obstacles aren't there at that time?\n\n1. Wanting pleasure\n2. Ill will\n3. Dullness and drowsiness\n4. Restlessness and regret\n5. Doubt\n\n\"Those are the five obstacles that aren't there at that time.",
+      "pali": "Katame pañca nīvaraṇā tasmiṁ samaye na honti? Kāmacchandanīvaraṇaṁ tasmiṁ samaye na hoti, byāpādanīvaraṇaṁ tasmiṁ samaye na hoti, thinamiddhanīvaraṇaṁ tasmiṁ samaye na hoti, uddhaccakukkuccanīvaraṇaṁ tasmiṁ samaye na hoti, vicikicchānīvaraṇaṁ tasmiṁ samaye na hoti. Imassa pañca nīvaraṇā tasmiṁ samaye na honti.",
+      "sujato": "What are the five hindrances that are absent? Sensual desire, ill will, dullness and drowsiness, restlessness and remorse, and doubt. These are the five hindrances that are absent."
+    },
+    {
+      "from": "sn46.38:3.1",
+      "to": "sn46.38:3.3",
+      "en": "\"And which seven qualities of awakening are developed in full at that time?\n\n1. Mindfulness\n2. Looking into the teaching\n3. Energy\n4. Joy\n5. Calm\n6. Deep focus\n7. Balance\n\n\"Those are the seven qualities of awakening that are developed in full at that time.",
+      "pali": "Katame satta bojjhaṅgā tasmiṁ samaye bhāvanāpāripūriṁ gacchanti? Satisambojjhaṅgo tasmiṁ samaye bhāvanāpāripūriṁ gacchati …pe… upekkhāsambojjhaṅgo tasmiṁ samaye bhāvanāpāripūriṁ gacchati. Ime satta bojjhaṅgā tasmiṁ samaye bhāvanāpāripūriṁ gacchanti.",
+      "sujato": "And what are the seven awakening factors that are fully developed? The awakening factors of mindfulness, investigation of principles, energy, rapture, tranquility, immersion, and equanimity. These are the seven awakening factors that are fully developed."
+    },
+    {
+      "from": "sn46.38:3.4",
+      "to": "sn46.38:3.4",
+      "en": "\"So when a noble disciple listens to the teaching as something that matters, keeps their mind on it, gives it their whole heart, and listens closely, these five obstacles aren't there in them, and these seven qualities of awakening are developed in full.\"",
+      "pali": "Yasmiṁ, bhikkhave, samaye ariyasāvako aṭṭhiṁ katvā manasi katvā sabbaṁ cetaso samannāharitvā ohitasoto dhammaṁ suṇāti, imassa pañca nīvaraṇā tasmiṁ samaye na honti. Ime satta bojjhaṅgā tasmiṁ samaye bhāvanāpāripūriṁ gacchantī”ti.",
+      "sujato": "Sometimes a noble disciple pays attention, applies the mind, concentrates wholeheartedly, and actively listens to the teaching. At such a time the five hindrances are absent, and the seven awakening factors are fully developed.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn46.38:3.5",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn46.38:1.1",
+        "problem": "\"Sometimes\" follows Sujato and turns the Pāli's general rule (\"at whatever time... at that time\") into an occasional event, which also breaks the match with the closing passage.",
+        "pali": "Yasmiṁ, bhikkhave, samaye ... tasmiṁ samaye",
+        "before": "\"Monks, sometimes a noble disciple listens to the teaching as something that matters. They keep their mind on it, give it their whole heart, and listen closely. At that time, the five obstacles aren't there in them, and the seven qualities of awakening are developed in full."
+      }
+    ],
+    "open_questions": [
+      "The Pāli abbreviates the seven qualities of awakening (…pe…), naming only the first and last. The middle five are filled in from the standard list.",
+      "The second quality, dhammavicaya, is rendered 'looking into the teaching'. Dhamma here could also mean 'things' or 'principles' more broadly (Sujato: 'investigation of principles'). The setting of listening to the teaching favors the narrower sense, but this is a choice.",
+      "Aṭṭhiṁ katvā is read as 'treating it as something that matters' (from attha, 'value' or 'purpose'). Sujato has the more general 'pays attention'.",
+      "bhāvanāpāripūriṁ gacchanti (1.1, 3.1-3.4): literally \"go to fullness of development\". Does it mean the seven qualities are complete while listening, as the draft has it (\"are developed in full\"), or that they are moving toward completion?",
+      "dhammavicaya, abbreviated in the Pāli at 3.2: the draft has \"Looking into the teaching\". Dhamma here could also mean mental qualities or things in general, so a Pāli reader should confirm the choice and keep it the same across talks.",
+      "ariyasāvako (1.1, 3.4): \"noble disciple\" is the standard rendering but a little churchy for this site. It can also be read as \"a disciple of the noble ones\". A single house wording should be chosen for all talks."
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "uid": "sn27.10",
+  "status": "AI draft, not reviewed",
+  "title": "Five Stains on the Mind",
+  "subtitle": "A very short talk on five kinds of wanting that stain the mind, and what the mind can do without them. Told in plain modern English.",
+  "pali_name": "Khandhasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:34:05.576Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.102,
+    "output_tokens": 2972
+  },
+  "passages": [
+    {
+      "from": "sn27.10:1.1",
+      "to": "sn27.10:1.2",
+      "en": "The Buddha was at Sāvatthī, and he said to the monks:\n\n1. \"Wanting **the body**, and being attached to it, is a stain on the mind.\n2. \"Wanting **feelings**, and being attached to them, is a stain on the mind.\n3. \"Wanting **perceptions**, and being attached to them, is a stain on the mind.\n4. \"Wanting **impulses**, and being attached to them, is a stain on the mind.\n5. \"Wanting **awareness**, and being attached to it, is a stain on the mind.",
+      "pali": "Sāvatthinidānaṁ. “Yo, bhikkhave, rūpasmiṁ chandarāgo, cittasseso upakkileso …pe… yo viññāṇasmiṁ chandarāgo, cittasseso upakkileso.",
+      "sujato": "At Sāvatthī. “Mendicants, desire and greed for form, feeling, perception, choices, or consciousness is a corruption of the mind."
+    },
+    {
+      "from": "sn27.10:1.3",
+      "to": "sn27.10:2.5",
+      "en": "\"When a monk has given up the stain on his mind in all five of these, his mind leans toward letting go. And a mind steeped in letting go turns out to be fit for the work: fit for everything he needs to know directly and experience for himself.\"",
+      "pali": "Yato kho, bhikkhave, bhikkhuno imesu pañcasu ṭhānesu cetaso upakkileso pahīno hoti, nekkhammaninnañcassa cittaṁ hoti. Nekkhammaparibhāvitaṁ cittaṁ kammaniyaṁ khāyati, abhiññā sacchikaraṇīyesu dhammesū”ti. Dasamaṁ. Kilesavaggo paṭhamo. Tassuddānaṁ Cakkhu rūpañca viññāṇaṁ, phasso ca vedanāya ca; Saññā ca cetanā taṇhā, dhātu khandhena te dasāti. Kilesasaṁyuttaṁ samattaṁ.",
+      "sujato": "When a mendicant has given up mental corruption in these five cases, their mind inclines to renunciation. A mind imbued with renunciation is said to be fit for work regarding anything that can be realized by insight.” The Linked Discourses on corruptions are complete."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn27.10:1.1",
+        "problem": "The opening line \"There are five things we want and get attached to\" is an added general claim that the Pāli does not make, and \"wanting and attachment to the body\" is stiff and ungrammatical.",
+        "pali": "Yo, bhikkhave, rūpasmiṁ chandarāgo, cittasseso upakkileso",
+        "before": "The Buddha was at Sāvatthī, and he said to the monks:\n\n\"There are five things we want and get attached to, and each time, that wanting is a stain on the mind:\n\n1. Wanting and attachment to **the body** is a stain on the mind.\n2. Wanting and attachment to **feelings** is a stain on the mind.\n3. Wanting and attachment to **perceptions** is a stain on the mind.\n4. Wanting and attachment to **impulses** is a stain on the mind.\n5. Wanting and attachment to **awareness** is a stain on the mind."
+      },
+      {
+        "from": "sn27.10:1.3",
+        "problem": "The last sentence is stiff and hard to follow on a first reading (\"it shows itself ready for the work: ready for all the things that are to be experienced for yourself, through direct knowledge\").",
+        "pali": "cittaṁ kammaniyaṁ khāyati, abhiññā sacchikaraṇīyesu dhammesu",
+        "before": "\"When a monk has given up the stain on his mind in all five of these, his mind leans toward letting go. And when a mind is steeped in letting go, it shows itself ready for the work: ready for all the things that are to be experienced for yourself, through direct knowledge.\""
+      }
+    ],
+    "open_questions": [
+      "1.4 khāyati: I took it in its usual sense, 'appears' or 'shows itself' (the mind is seen to be fit for work). Sujato has 'is said to be'.",
+      "1.3 nekkhamma: this can mean leaving home life, or giving up pleasures more broadly. I used 'letting go', as in the published 'Two Kinds of Thought'.",
+      "1.2 chandarāga: translated as 'wanting and attachment'. Sujato has 'desire and greed'. The lead-in to the list ('There are five things...') is a small framing sentence based on 'these five cases' in 1.3.",
+      "1.5 to 2.5 are editors' closing lines, not part of the talk: 'The tenth', 'the first chapter, on stains', a verse listing the chapter's ten talks (eye, sights, consciousness, contact, feeling, perception, intention, craving, elements, aggregates), and a note that the collection on stains is complete. They are covered by the last passage's range but left out of the English, as the published talks have no such lines. Should they be shown?",
+      "Nekkhamma is translated \"letting go\", as in our MN 19. It can also mean leaving home life or giving up sense pleasures. Is \"letting go\" specific enough here?",
+      "Khāyati literally means \"appears\" or \"seems\". The corrected version takes it as \"turns out to be\", while Sujato has \"is said to be\". Is that the best reading?",
+      "The closing chapter title and summary verse (1.5 to 2.5) are left out as editors' material. They list the ten talks of the chapter: eye, sights, consciousness, contact, feeling, perception, intention, craving, elements and aggregates. Is leaving them out the policy for the site?"
+    ]
+  }
+}

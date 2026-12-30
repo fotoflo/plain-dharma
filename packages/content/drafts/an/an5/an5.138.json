@@ -1,0 +1,103 @@
+{
+  "uid": "an5.138",
+  "status": "AI draft, not reviewed",
+  "title": "Just Eating the Food",
+  "subtitle": "The Buddha compares a monk who can't handle what he sees, hears, smells, tastes, and touches to a king's elephant with the same problem. Told in plain modern English.",
+  "pali_name": "Bhattādakasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "patience",
+    "desire",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:33:59.710Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1137,
+    "output_tokens": 3201
+  },
+  "passages": [
+    {
+      "from": "an5.138:1.1",
+      "to": "an5.138:1.2",
+      "en": "The Buddha said to the monks:\n\n\"A king's elephant with five traits eats the food, takes up space, drops dung, and takes a ticket when they're counted, and he still gets called a king's elephant. Which five traits?",
+      "pali": "“Pañcahi, bhikkhave, aṅgehi samannāgato rañño nāgo bhattādako ca hoti okāsapharaṇo ca laṇḍasāraṇo ca salākaggāhī ca rañño nāgotveva saṅkhaṁ gacchati. Katamehi pañcahi?",
+      "sujato": "“Mendicants, a royal bull elephant with five factors eats food, takes up space, drops dung, and takes a ticket, yet is still reckoned a royal bull elephant. What five?"
+    },
+    {
+      "from": "an5.138:1.3",
+      "to": "an5.138:1.3",
+      "en": "1. \"He can't handle sights.\n2. \"He can't handle sounds.\n3. \"He can't handle smells.\n4. \"He can't handle tastes.\n5. \"He can't handle touch.",
+      "pali": "Idha, bhikkhave, rañño nāgo akkhamo hoti rūpānaṁ, akkhamo saddānaṁ, akkhamo gandhānaṁ, akkhamo rasānaṁ, akkhamo phoṭṭhabbānaṁ.",
+      "sujato": "It’s when a royal bull elephant can’t endure sights, sounds, smells, tastes, and touches."
+    },
+    {
+      "from": "an5.138:1.4",
+      "to": "an5.138:1.4",
+      "en": "\"A king's elephant with these five things about him eats the food, takes up space, drops dung, and takes a ticket, and he still gets called a king's elephant.",
+      "pali": "Imehi kho, bhikkhave, pañcahi aṅgehi samannāgato rañño nāgo bhattādako ca okāsapharaṇo ca laṇḍasāraṇo ca salākaggāhī ca, rañño nāgotveva saṅkhaṁ gacchati.",
+      "sujato": "A royal bull elephant with these five factors eats food, takes up space, drops dung, and takes a ticket, yet is still reckoned a royal bull elephant."
+    },
+    {
+      "from": "an5.138:2.1",
+      "to": "an5.138:2.2",
+      "en": "\"In the same way, a monk with five traits eats the food, takes up space, wears down the beds and chairs, and takes a ticket when they're counted, and he still gets called a monk. Which five traits?",
+      "pali": "Evamevaṁ kho, bhikkhave, pañcahi dhammehi samannāgato bhikkhu bhattādako ca hoti, okāsapharaṇo ca mañcapīṭhamaddano ca salākaggāhī ca, bhikkhutveva saṅkhaṁ gacchati. Katamehi pañcahi?",
+      "sujato": "In the same way, a mendicant with five qualities eats food, takes up space, tramples beds and chairs, and takes a ticket, yet is still reckoned a mendicant. What five?"
+    },
+    {
+      "from": "an5.138:2.3",
+      "to": "an5.138:2.3",
+      "en": "1. \"He can't handle sights.\n2. \"He can't handle sounds.\n3. \"He can't handle smells.\n4. \"He can't handle tastes.\n5. \"He can't handle touch.",
+      "pali": "Idha, bhikkhave, bhikkhu akkhamo hoti rūpānaṁ, akkhamo saddānaṁ, akkhamo gandhānaṁ, akkhamo rasānaṁ, akkhamo phoṭṭhabbānaṁ.",
+      "sujato": "It’s when a mendicant can’t endure sights, sounds, smells, tastes, and touches."
+    },
+    {
+      "from": "an5.138:2.4",
+      "to": "an5.138:2.4",
+      "en": "\"A monk with these five things about him eats the food, takes up space, wears down the beds and chairs, and takes a ticket, and he still gets called a monk.\"",
+      "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgato bhikkhu bhattādako ca hoti okāsapharaṇo ca mañcapīṭhamaddano ca salākaggāhī ca, bhikkhutveva saṅkhaṁ gacchatī”ti.",
+      "sujato": "A mendicant with these five qualities eats food, takes up space, tramples beds and chairs, and takes a ticket, yet is still reckoned a mendicant.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.138:2.5",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.138:1.1",
+        "problem": "Splitting the sentence makes eating, taking up space, dropping dung, taking a ticket and being called a king's elephant look like the five things, when the five are the ones listed next.",
+        "pali": "Pañcahi, bhikkhave, aṅgehi samannāgato rañño nāgo bhattādako ca hoti ... Katamehi pañcahi?",
+        "before": "The Buddha said to the monks:\n\n\"Say a king's elephant has five things about him. He eats the food, takes up space, drops dung, and takes a ticket when they're counted, and he still gets called a king's elephant. Which five?"
+      },
+      {
+        "from": "an5.138:2.1",
+        "problem": "The same split makes the monk's eating, taking up space, wearing down furniture, taking a ticket and being called a monk look like the five things, when the five are the ones listed next.",
+        "pali": "pañcahi dhammehi samannāgato bhikkhu bhattādako ca hoti ... Katamehi pañcahi?",
+        "before": "\"In the same way, say a monk has five things about him. He eats the food, takes up space, wears down the beds and chairs, and takes a ticket when they're counted, and he still gets called a monk. Which five?"
+      }
+    ],
+    "open_questions": [
+      "salākaggāhī (1.1, 1.4, 2.1, 2.4): literally 'takes a ticket' or 'takes a tally stick'. Tickets were used for counting, for sharing out food, and for voting. I took it as being counted and added 'when they're counted' at first mention so the phrase makes sense. If you prefer to leave the purpose open, cut those words.",
+      "laṇḍasāraṇo (1.1, 1.4): the reading and the exact sense of the second part are uncertain. I followed 'drops dung', as Sujato does; 'scatters dung' is also possible.",
+      "mañcapīṭhamaddano (2.1, 2.4): literally 'crushes' or 'tramples' beds and chairs. I took it as wearing out the furniture by sitting and lying on it.",
+      "akkhamo (1.3, 2.3): 'can't endure'. The text here doesn't say whether this means being overwhelmed by fear, by attraction, or both, so I used 'can't handle', which leaves it open.",
+      "The Pāli has no opening line naming the speaker. I added 'The Buddha said to the monks:' to match the published talks; the address 'bhikkhave' supports it.",
+      "salākaggāhī: the Pāli says only 'takes a ticket'. The draft adds 'when they're counted', which explains the ticket as a head count. For a monk it could also suggest tickets for sharing out food. Should the added words stay?",
+      "akkhamo rūpānaṁ etc.: 'can't handle' keeps the general sense of not being able to endure. The next sutta (AN 5.139) seems to explain it as being drawn to tempting sights, sounds and so on, and so failing to settle the mind. Is 'can't handle' clear enough, or should the wording point toward temptation?"
+    ]
+  }
+}

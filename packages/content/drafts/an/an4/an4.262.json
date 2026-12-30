@@ -1,0 +1,61 @@
+{
+  "uid": "an4.262",
+  "status": "AI draft, not reviewed",
+  "title": "Who Is Ready to Live in the Forest",
+  "subtitle": "Four things that make a monk unfit to live alone in the wild, and four that make him ready. Told in plain modern English.",
+  "pali_name": "Araññasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "solitude",
+    "nature",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:24:19.461Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0731,
+    "output_tokens": 1510
+  },
+  "passages": [
+    {
+      "from": "an4.262:1.1",
+      "to": "an4.262:1.4",
+      "en": "\"Monks, a monk with four things isn't fit to stay in remote places in the wilderness and the forest. Which four?\n\n1. He has thoughts of wanting pleasure.\n2. He has thoughts of ill will.\n3. He has thoughts of cruelty.\n4. He has no wisdom. He's dull and stupid.\n\n\"A monk with these four things isn't fit to stay in remote places in the wilderness and the forest.",
+      "pali": "“Catūhi, bhikkhave, dhammehi samannāgato bhikkhu nālaṁ araññavanapatthāni pantāni senāsanāni paṭisevituṁ. Katamehi catūhi? Kāmavitakkena, byāpādavitakkena, vihiṁsāvitakkena, duppañño hoti jaḷo elamūgo— imehi kho, bhikkhave, catūhi dhammehi samannāgato bhikkhu nālaṁ araññavanapatthāni pantāni senāsanāni paṭisevituṁ.",
+      "sujato": "“Mendicants, when a mendicant has four qualities they’re not ready to frequent remote lodgings in the wilderness and the forest. What four? They have sensual, malicious, and cruel thoughts; or they’re witless, dull, and idiotic. When a mendicant possesses these four qualities they’re not ready to frequent remote lodgings in the wilderness and the forest."
+    },
+    {
+      "from": "an4.262:2.1",
+      "to": "an4.262:2.4",
+      "en": "\"A monk with four things is fit to stay in remote places in the wilderness and the forest. Which four?\n\n1. He has thoughts of letting go.\n2. He has thoughts of goodwill.\n3. He has thoughts of doing no harm.\n4. He's wise. He isn't dull or stupid.\n\n\"A monk with these four things is fit to stay in remote places in the wilderness and the forest.\"",
+      "pali": "Catūhi, bhikkhave, dhammehi samannāgato bhikkhu alaṁ araññavanapatthāni pantāni senāsanāni paṭisevituṁ. Katamehi catūhi? Nekkhammavitakkena, abyāpādavitakkena, avihiṁsāvitakkena, paññavā hoti ajaḷo anelamūgo— imehi kho, bhikkhave, catūhi dhammehi samannāgato bhikkhu alaṁ araññavanapatthāni pantāni senāsanāni paṭisevitun”ti.",
+      "sujato": "When a mendicant has four qualities they’re ready to frequent remote lodgings in the wilderness and the forest. What four? They have thoughts of renunciation, good will, and harmlessness; and they’re wise, bright, and clever. When a mendicant possesses these four qualities they’re ready to frequent remote lodgings in the wilderness and the forest.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.262:2.5",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "elamūgo (1.3) is literally something like 'deaf and dumb' or 'drooling and mute', and is used as an insult for a stupid person. I took it with jaḷo as 'dull and stupid', close to Sujato's 'dull, and idiotic'. Is that strong enough?",
+      "Sujato joins the first list with 'or' ('or they're witless'). The Pāli has no 'or': it just lists four things the monk has. I followed the Pāli.",
+      "abyāpāda and avihiṁsā (2.3) are literally 'non-ill-will' and 'non-cruelty'. I used 'goodwill' and 'doing no harm' to match the published 'Two Kinds of Thought'.",
+      "kāmavitakka (1.3) is 'thoughts of wanting' in 'Two Kinds of Thought'. I wrote 'thoughts of wanting pleasure' so it's clear without context. Should the two talks match exactly?",
+      "The subtitle says \"live alone in the wild\", but the Pāli only speaks of remote lodgings in the wilderness and forest (araññavanapatthāni pantāni senāsanāni) and never says \"alone\". Consider \"unfit to stay deep in the wild\" instead.",
+      "elamūgo (1.3) is an obscure word, explained variously as drooling, deaf and mute, or simply idiotic. The draft takes jaḷo elamūgo together as \"dull and stupid\", which is well supported, but a Pāli reader may want to confirm it."
+    ]
+  }
+}

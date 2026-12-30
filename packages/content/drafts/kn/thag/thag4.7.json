@@ -1,0 +1,86 @@
+{
+  "uid": "thag4.7",
+  "status": "AI draft, not reviewed",
+  "title": "When to Hurry and When to Go Slow",
+  "subtitle": "A short poem by the monk Sambhūta about getting the timing right. Told in plain modern English.",
+  "pali_name": "Sambhūtattheragāthā",
+  "category": "Everyday life",
+  "tags": [
+    "wisdom",
+    "happiness",
+    "friendship"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:16:55.129Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0834,
+    "output_tokens": 2021
+  },
+  "passages": [
+    {
+      "from": "thag4.7:1.1",
+      "to": "thag4.7:1.4",
+      "en": "> \"The fool who rushes when he should go slow,  \n> and goes slow when he should rush,  \n> arranges things unwisely,  \n> and so he comes to suffer.",
+      "pali": "“Yo dandhakāle tarati, taraṇīye ca dandhaye; Ayoni saṁvidhānena, bālo dukkhaṁ nigacchati.",
+      "sujato": "Hurrying when it’s time to dawdle; dawdling when it’s time to hurry; being so disorganized a fool falls into suffering."
+    },
+    {
+      "from": "thag4.7:2.1",
+      "to": "thag4.7:2.4",
+      "en": "> \"All that's good in his life shrinks away,  \n> like the moon in its dark half-month.  \n> He falls into disgrace,  \n> and he falls out with his friends.",
+      "pali": "Tassatthā parihāyanti, kāḷapakkheva candimā; Āyasakyañca pappoti, mittehi ca virujjhati.",
+      "sujato": "Their good fortune wastes away like the moon in the waning fortnight. They become disgraced and alienated from their friends."
+    },
+    {
+      "from": "thag4.7:3.1",
+      "to": "thag4.7:3.4",
+      "en": "> \"The wise person who goes slow when he should go slow,  \n> and rushes when he should rush,  \n> arranges things wisely,  \n> and so he comes to be happy.",
+      "pali": "Yo dandhakāle dandheti, taraṇīye ca tāraye; Yoniso saṁvidhānena, sukhaṁ pappoti paṇḍito.",
+      "sujato": "Dawdling when it’s time to dawdle; hurrying when it’s time to hurry; being so well organized, an astute person comes into happiness."
+    },
+    {
+      "from": "thag4.7:4.1",
+      "to": "thag4.7:4.4",
+      "en": "> \"All that's good in his life grows full,  \n> like the moon in its bright half-month.  \n> He wins fame and a good name,  \n> and he doesn't fall out with his friends.\"",
+      "pali": "Tassatthā paripūrenti, sukkapakkheva candimā; Yaso kittiñca pappoti, mittehi na virujjhatī”ti.",
+      "sujato": "Their good fortune flourishes like the moon in the waxing fortnight. They become famous and respected, not alienated from their friends."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag4.7:4.5",
+      "pali": "… Sambhūto thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag4.7:1.1",
+        "problem": "The Pāli describes a person who rushes at the wrong time, but the draft opens with what reads as a command to do the wrong thing, then switches from \"you\" to \"he\" in the next verse.",
+        "pali": "Yo dandhakāle tarati ... bālo dukkhaṁ nigacchati",
+        "before": "> \"Rush when you should go slow,  \n> go slow when you should rush,  \n> and arrange things unwisely:  \n> that's how a fool comes to suffer."
+      },
+      {
+        "from": "thag4.7:3.1",
+        "problem": "This verse has the same problem: the Pāli describes a wise person in the third person, but the draft gives commands to \"you\" and then switches to \"his\" in the next verse.",
+        "pali": "Yo dandhakāle dandheti ... sukhaṁ pappoti paṇḍito",
+        "before": "> \"Go slow when you should go slow,  \n> rush when you should rush,  \n> and arrange things wisely:  \n> that's how a wise person comes to be happy."
+      }
+    ],
+    "open_questions": [
+      "1.3 and 3.3: 'ayoni/yoniso saṁvidhānena' could mean being badly or well organized (Sujato), or arranging things without or with wise, proper thought. 'Unwisely/wisely' follows the usual sense of yoniso.",
+      "2.1 and 4.1: 'atthā' can mean good fortune, wealth, goals or welfare. 'All that's good in his life' is meant to cover these, but it is broader than any one of them.",
+      "The Pāli uses the masculine singular for a general rule. The draft addresses 'you' in verses 1 and 3 and uses 'he' in verses 2 and 4. An editor may prefer 'they'.",
+      "In 2.1 and 4.1, does atthā mean the good things in a person's life in general (as in the draft, \"all that's good in his life\"), or more narrowly his aims or his wealth? The draft's broad reading seems the safest, so it was left unchanged."
+    ]
+  }
+}

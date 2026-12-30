@@ -1,0 +1,72 @@
+{
+  "uid": "sn50.89-98",
+  "status": "AI draft, not reviewed",
+  "title": "Ten More Talks on Searching, and the Rest",
+  "subtitle": "A short note standing in for ten talks on the five powers, with a verse listing their topics. Told in plain modern English.",
+  "pali_name": "Punaesanādisutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "suffering",
+    "greed"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:06:06.878Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1049,
+    "output_tokens": 3416
+  },
+  "passages": [
+    {
+      "from": "sn50.89-98:1.1",
+      "to": "sn50.89-98:1.2",
+      "en": "(The talks on searching should be told in full here, using the version where the practice ends in the removal of greed, the removal of hatred, and the removal of confusion.)\n\n*(The original gives only this instruction, not the talks themselves. This part of the collection is about five powers: faith, energy, mindfulness, stillness, and wisdom.)*\n\nThat is the ninth chapter, on searching.",
+      "pali": "(Evaṁ esanāpāḷi vitthāretabbā—rāgavinayapariyosānaṁ dosavinayapariyosānaṁ mohavinayapariyosānaṁ.) Esanāvaggo navamo.",
+      "sujato": "(Tell in full as in SN 45.161–170, removal of greed version.)"
+    },
+    {
+      "from": "sn50.89-98:2.0",
+      "to": "sn50.89-98:2.4",
+      "heading": "The Topics in Verse",
+      "en": "Here is the list of topics:\n\n> Searches, ways of ranking yourself, the mind's poisons,  \n> kinds of existence, the three kinds of suffering,  \n> what hardens the mind, what stains it, what troubles it,  \n> feeling, and craving, and thirst.",
+      "pali": "Tassuddānaṁ Esanā vidhā āsavo, Bhavo ca dukkhatā tisso; Khilaṁ malañca nīgho ca, Vedanā taṇhā tasinā cāti.",
+      "sujato": "Searches, discriminations, defilements, states of existence, three kinds of suffering, barrenness, stains, and troubles, feelings, craving, and thirst."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn50.89-98:1.1",
+        "problem": "\"Each ending with the removal of greed\" sounds as if the talks close with these words, but in the full talks it is the practice of each power that ends in the removal of greed, hatred, and confusion; \"in the same way\" is also not in the Pāli.",
+        "pali": "esanāpāḷi vitthāretabbā—rāgavinayapariyosānaṁ dosavinayapariyosānaṁ mohavinayapariyosānaṁ",
+        "before": "(The talks on searching should be told in full here in the same way, each ending with the removal of greed, the removal of hatred, and the removal of confusion.)\n\n*(The original gives only this instruction, not the talks themselves. This part of the collection is about five powers: faith, energy, mindfulness, stillness, and wisdom.)*\n\nThat is the ninth chapter, on searching."
+      },
+      {
+        "from": "sn50.89-98:2.0",
+        "problem": "The last two lines of the verse repeat Sujato's wording exactly, and \"barrenness\" is not plain English for khila, which here means a hardness in the mind.",
+        "pali": "Khilaṁ malañca nīgho ca, Vedanā taṇhā tasinā cāti",
+        "before": "Here is the list of topics:\n\n> Searches, ways of ranking yourself, the mind's poisons,  \n> kinds of existence, the three kinds of suffering,  \n> barrenness, stains, and troubles,  \n> feelings, craving, and thirst."
+      }
+    ],
+    "open_questions": [
+      "The source is only an editorial instruction, so the ten talks have not been written out. Sujato points to SN 45.161-170 for the full pattern. Should Plain Dharma publish this stub, expand it from that pattern applied to the five powers, or fold it into a combined page?",
+      "The title line numbers this chapter 8 (Punaesanāvagga), but the closing line calls it the ninth (Esanāvaggo navamo). The translation follows the closing line as written. Sujato leaves that line out.",
+      "The verse names eleven topics, but the range covers ten talks (89-98). Taṇhā (craving) and tasinā (thirst) are near synonyms, and probably count as one numbered talk with a variant. Both are kept.",
+      "Vidhā is translated as 'ways of ranking yourself', taking it as the three forms of conceit (thinking you are better than, equal to, or worse than others). Sujato has 'discriminations'. The verse gives only the bare word.",
+      "Āsava is translated as 'the mind's poisons' to avoid 'defilements'. The house word list has no entry for it, so please confirm or choose a standard term.",
+      "Rāga in the closing formula is translated as 'greed', following Sujato. Some published talks use 'wanting' for this member of the set of three.",
+      "The verse names eleven topics, counting craving (taṇhā) and thirst (tasinā) separately, but the numbering 89-98 allows for ten talks. Should the title and subtitle say \"ten\", or avoid a number?",
+      "Khila can mean hard, uncultivated ground or a stake or obstruction. Is \"what hardens the mind\" the best plain wording here, and does it match the wording used for the same topic in SN 45.166?"
+    ]
+  }
+}

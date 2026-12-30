@@ -1,0 +1,60 @@
+{
+  "uid": "sn32.57",
+  "status": "AI draft, not reviewed",
+  "title": "Why It Sometimes Rains",
+  "subtitle": "A monk asks the Buddha why it rains, and the Buddha tells him about the gods of the rain clouds. Told in plain modern English.",
+  "pali_name": "Vassavalāhakasutta",
+  "category": "Life and death",
+  "tags": [
+    "gods",
+    "nature"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:40:25.100Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0856,
+    "output_tokens": 2027
+  },
+  "passages": [
+    {
+      "from": "sn32.57:1.1",
+      "to": "sn32.57:1.3",
+      "en": "This took place at Sāvatthī. A monk, sitting to one side, said to the Buddha:\n\n\"Sir, why does it sometimes rain? What's the cause, what's the reason?\"",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho so bhikkhu bhagavantaṁ etadavoca: “ko nu kho, bhante, hetu, ko paccayo, yenekadā devo vassatī”ti?",
+      "sujato": "At Sāvatthī. Seated to one side, that mendicant said to the Buddha: “Sir, what is the cause, what is the reason why sometimes the heavens rain?”"
+    },
+    {
+      "from": "sn32.57:1.4",
+      "to": "sn32.57:2.5",
+      "en": "\"Monk, there are gods called the rain cloud gods. When they think, 'What if we enjoyed ourselves in our own way?' their minds are set on that, and so it rains.\n\n\"That's the cause, monk. That's the reason it sometimes rains.\"",
+      "pali": "“Santi, bhikkhu, vassavalāhakā nāma devā. Tesaṁ yadā evaṁ hoti: ‘yannūna mayaṁ sakāya ratiyā vaseyyāmā’ti, tesaṁ taṁ cetopaṇidhimanvāya devo vassati. Ayaṁ kho, bhikkhu, hetu, ayaṁ paccayo, yenekadā devo vassatī”ti. Sattapaññāsamaṁ. Sattapaññāsasuttantaṁ niṭṭhitaṁ. Valāhakavaggo paṭhamo. Tassuddānaṁ Suddhikaṁ sucaritañca, dānūpakārapaññāsaṁ; Sītaṁ uṇhañca abbhañca, vātavassavalāhakāti. Valāhakasaṁyuttaṁ samattaṁ.",
+      "sujato": "“Mendicant, there are what are called gods of the rainy thunderclouds. Sometimes they think: ‘Why don’t we revel in our own kind of enjoyment?’ Then, in accordance with their wish, the heavens rain down. This is the cause, this is the reason why sometimes the heavens rain.” The Linked Discourses on gods of the clouds are complete."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn32.57:1.4",
+        "problem": "\"Sometimes they think, 'Why don't we...'\" repeats Sujato's wording and loses the Pāli's \"when\", which ties the rain directly to the gods' thought; \"spend some time\" is also not in the Pāli.",
+        "pali": "Tesaṁ yadā evaṁ hoti: 'yannūna mayaṁ sakāya ratiyā vaseyyāmā'ti, tesaṁ taṁ cetopaṇidhimanvāya devo vassati.",
+        "before": "\"Monk, there are gods called the rain cloud gods. Sometimes they think, 'Why don't we spend some time enjoying ourselves in our own way?' And because they've set their minds on that, it rains.\n\n\"That's the cause, monk. That's the reason it sometimes rains.\""
+      }
+    ],
+    "open_questions": [
+      "1.6: \"sakāya ratiyā vaseyyāma\" is literally \"let us live with our own delight.\" The edition's reading is followed here, as \"enjoying ourselves in our own way\". The Pāli doesn't say what the enjoyment is, so the translation leaves it open.",
+      "1.3 and 1.6: \"devo vassati\" is literally \"the god (or sky) rains,\" the ordinary Pāli idiom for \"it rains.\" The plain idiom is used, which loses the echo between \"devo\" and the \"devā\" of the clouds.",
+      "1.8 to 2.5: these are the closing number, the chapter title, the summary verse listing the talks in the chapter, and the line saying the collection on cloud gods is complete. They are editors' notes and not part of the talk, so they are covered by the last passage's range but not translated. Should the site show them?",
+      "In 'sakāya ratiyā vaseyyāma', the verb literally means 'live' or 'stay' in our own delight. Is 'enjoyed ourselves in our own way' close enough, or should the sense of dwelling in it be kept?"
+    ]
+  }
+}

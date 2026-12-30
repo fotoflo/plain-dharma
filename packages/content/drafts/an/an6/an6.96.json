@@ -1,0 +1,75 @@
+{
+  "uid": "an6.96",
+  "status": "AI draft, not reviewed",
+  "title": "Six Rare Things",
+  "subtitle": "The Buddha lists six things that don't often appear in the world. Told in plain modern English.",
+  "pali_name": "Pātubhāvasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "teachers",
+    "rebirth",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:49:32.078Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0795,
+    "output_tokens": 2073
+  },
+  "passages": [
+    {
+      "from": "an6.96:1.1",
+      "to": "an6.96:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are six things that rarely appear in the world. Which six?",
+      "pali": "“Channaṁ, bhikkhave, pātubhāvo dullabho lokasmiṁ. Katamesaṁ channaṁ?",
+      "sujato": "“Mendicants, the appearance of six things is rare in the world. What six?"
+    },
+    {
+      "from": "an6.96:1.3",
+      "to": "an6.96:1.3",
+      "en": "1. \"It's rare in the world for a Buddha to appear, perfected and fully awakened.\n2. \"It's rare to find a person who teaches the teaching and training that a Buddha has made known.\n3. \"It's rare to be reborn in the land of the noble ones.\n4. \"It's rare to have all your senses, with nothing missing.\n5. \"It's rare not to be stupid or slow-witted.\n6. \"It's rare to be eager for good qualities.",
+      "pali": "Tathāgatassa arahato sammāsambuddhassa pātubhāvo dullabho lokasmiṁ, tathāgatappaveditassa dhammavinayassa desetā puggalo dullabho lokasmiṁ, ariyāyatane paccājāti dullabhā lokasmiṁ, indriyānaṁ avekallatā dullabhā lokasmiṁ, ajaḷatā aneḷamūgatā dullabhā lokasmiṁ, kusale dhamme chando dullabho lokasmiṁ.",
+      "sujato": "A Realized One, a perfected one, a fully awakened Buddha. A teacher of the teaching and training proclaimed by a Realized One. Rebirth in a civilized region. Unimpaired sense faculties. Being bright and clever. Enthusiasm for skillful qualities."
+    },
+    {
+      "from": "an6.96:1.4",
+      "to": "an6.96:1.4",
+      "en": "\"Those are the six things that rarely appear in the world.\"\n\n*(In the first two, the original says \"the Tathāgata,\" the Buddha's name for himself and for every Buddha: someone who finds the way when no one else knows it, and teaches it.)*",
+      "pali": "Imesaṁ kho, bhikkhave, channaṁ pātubhāvo dullabho lokasmin”ti.",
+      "sujato": "The appearance of these six things is rare in the world.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.96:1.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an6.96:1.3",
+        "problem": "Item 4 reuses Sujato's stiff word \"unimpaired\", and item 6 narrows the wish for good qualities to wanting to do good deeds.",
+        "pali": "indriyānaṁ avekallatā dullabhā lokasmiṁ ... kusale dhamme chando dullabho lokasmiṁ",
+        "before": "1. \"It's rare in the world for a Buddha to appear, perfected and fully awakened.\n2. \"It's rare to find a person who teaches the teaching and training that a Buddha has made known.\n3. \"It's rare to be reborn in the land of the noble ones.\n4. \"It's rare to have all your senses unimpaired.\n5. \"It's rare not to be stupid or slow-witted.\n6. \"It's rare to want to do what's good."
+      }
+    ],
+    "open_questions": [
+      "ariyāyatane paccājāti (1.3): ariyāyatana can be read as a region (Sujato's 'civilized region', the land of the Ariyans) or as the sphere of the noble ones. I kept the place sense with 'the land of the noble ones'. The commentary, as I recall it, takes it as the Middle Country; this should be checked.",
+      "ajaḷatā aneḷamūgatā (1.3): eḷamūga is sometimes explained as 'deaf and dumb' or 'drooling', and sometimes as 'stupid'. I followed the sense of dullness, as Sujato does, and kept the Pāli's negative form ('not to be stupid or slow-witted').",
+      "kusale dhamme chando (1.3): chanda is wish, desire or enthusiasm, and kusala dhamma means good or skillful qualities. 'To want to do what's good' puts this in terms of action; 'to be eager for good qualities' would be more literal.",
+      "The opening line 'The Buddha said to the monks' is not in the Pāli segments. It was added to match the published talks and identify the speaker, whom the Pāli leaves implied by 'bhikkhave'.",
+      "ariyāyatane paccājāti: is \"the land of the noble ones\" best read as a region where the noble ones and their teaching are found, or as the Ariyan (civilized, central) country, as Sujato's \"civilized region\" takes it? The draft's literal wording leaves this open.",
+      "aneḷamūgatā: eḷamūga may mean slow-witted, or more literally deaf and mute or drooling and unable to speak. Is \"slow-witted\" enough, or should the sense of being unable to speak or understand speech be kept?"
+    ]
+  }
+}

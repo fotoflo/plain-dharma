@@ -1,0 +1,89 @@
+{
+  "uid": "sn12.82",
+  "status": "AI draft, not reviewed",
+  "title": "Find a Teacher",
+  "subtitle": "The Buddha says what to do if you don't yet understand aging and death. Told in plain modern English.",
+  "pali_name": "Satthusutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "teachers",
+    "aging",
+    "death",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:45:18.970Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0878,
+    "output_tokens": 2233
+  },
+  "passages": [
+    {
+      "from": "sn12.82:1.1",
+      "to": "sn12.82:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthiyaṁ viharati.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn12.82:1.2",
+      "to": "sn12.82:1.2",
+      "en": "\"Monks, if you don't know and see aging and death as they really are, look for a teacher, so that you can know them as they really are.",
+      "pali": "“Jarāmaraṇaṁ, bhikkhave, ajānatā apassatā yathābhūtaṁ jarāmaraṇe yathābhūtaṁ ñāṇāya satthā pariyesitabbo;",
+      "sujato": "“Mendicants, one who does not truly know or see old age and death should seek the Teacher so as to truly know old age and death."
+    },
+    {
+      "from": "sn12.82:1.3",
+      "to": "sn12.82:1.3",
+      "en": "\"If you don't know and see the cause of aging and death as it really is, look for a teacher, so that you can know it as it really is.",
+      "pali": "jarāmaraṇasamudayaṁ ajānatā apassatā yathābhūtaṁ jarāmaraṇasamudaye yathābhūtaṁ ñāṇāya satthā pariyesitabbo;",
+      "sujato": "One who does not truly know or see the origin of old age and death should seek the Teacher so as to truly know the origin of old age and death."
+    },
+    {
+      "from": "sn12.82:1.4",
+      "to": "sn12.82:1.4",
+      "en": "\"If you don't know and see the end of aging and death as it really is, look for a teacher, so that you can know it as it really is.",
+      "pali": "jarāmaraṇanirodhaṁ ajānatā apassatā yathābhūtaṁ jarāmaraṇanirodhe yathābhūtaṁ ñāṇāya satthā pariyesitabbo;",
+      "sujato": "One who does not truly know or see the cessation of old age and death should seek the Teacher so as to truly know the cessation of old age and death."
+    },
+    {
+      "from": "sn12.82:1.5",
+      "to": "sn12.82:1.8",
+      "en": "\"And if you don't know and see the way that leads to the end of aging and death, as it really is, look for a teacher, so that you can know it as it really is.\"",
+      "pali": "jarāmaraṇanirodhagāminiṁ paṭipadaṁ ajānatā apassatā yathābhūtaṁ jarāmaraṇanirodhagāminiyā paṭipadāya yathābhūtaṁ ñāṇāya satthā pariyesitabbo”ti. (Suttanto eko.) Paṭhamaṁ. (Sabbesaṁ peyyālo evaṁ vitthāretabbo.)",
+      "sujato": "One who does not truly know or see the practice that leads to the cessation of old age and death should seek the Teacher so as to truly know the practice that leads to the cessation of old age and death.” (One discourse.) (All the abbreviated texts should be told in full.)"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn12.82:1.3",
+        "problem": "The phrase \"where aging and death come from, as it really is\" is ungrammatical and hard to follow on first reading, because \"it\" has no noun to refer to, while the Pāli has a plain noun, the origin or cause.",
+        "pali": "jarāmaraṇasamudayaṁ ajānatā apassatā yathābhūtaṁ",
+        "before": "\"If you don't know and see where aging and death come from, as it really is, look for a teacher, so that you can know it as it really is."
+      },
+      {
+        "from": "sn12.82:1.4",
+        "problem": "The phrase \"how aging and death end, as it really is\" has the same dangling \"it\", and \"how\" blurs the ending itself (nirodha) with the way to it, which is the separate fourth item.",
+        "pali": "jarāmaraṇanirodhaṁ ajānatā apassatā yathābhūtaṁ",
+        "before": "\"If you don't know and see how aging and death end, as it really is, look for a teacher, so that you can know it as it really is."
+      }
+    ],
+    "open_questions": [
+      "satthā (1.2-1.5): this can mean the Buddha as 'the Teacher' (Sujato's reading) or any teacher who can bring you to this knowledge. The Pāli has no article. I recall the commentary taking it broadly, as anyone, Buddha or disciple, through whom you gain the knowledge of the path, but I have not checked that here. I chose 'a teacher', which also affects the title.",
+      "Segments 1.6-1.8 are editors' and reciters' notes, not the Buddha's words: 'one discourse', 'first', and an instruction to expand all the abbreviated texts in the same way. I left them out of the English and included them in the last passage's range. Should the site mention that the series goes on to repeat this pattern for the other links of dependent arising?",
+      "\"Satthā\" can mean any teacher or the Teacher, meaning the Buddha. Sujato has \"the Teacher\"; the draft has \"a teacher\". The Pāli has no article, and \"should be sought\" (pariyesitabbo) fits a general reading, so I kept \"a teacher\". Should this stand?",
+      "Segments 1.6 to 1.8 are editorial notes (\"one sutta\", \"first\", and an instruction to spell out all the abbreviated texts in the same way). The draft leaves them out without saying so. Is that right, or should a short note tell readers that the talks after this one repeat the pattern for the other links in the chain of causes?"
+    ]
+  }
+}

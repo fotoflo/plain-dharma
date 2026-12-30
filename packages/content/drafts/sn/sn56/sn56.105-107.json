@@ -1,0 +1,62 @@
+{
+  "uid": "sn56.105-107",
+  "status": "AI draft, not reviewed",
+  "title": "Few Humans Are Reborn as Gods",
+  "subtitle": "Three very short talks on where people go after they die. Told in plain modern English.",
+  "pali_name": "Manussacutidevanirayādisutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "heaven and hell",
+    "gods",
+    "death"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:48:27.062Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0868,
+    "output_tokens": 2693
+  },
+  "passages": [
+    {
+      "from": "sn56.105-107:1.1",
+      "to": "sn56.105-107:1.1",
+      "en": "*(These talks pick up a comparison from earlier in the same series: a little dust on the Buddha's fingernail, next to the whole earth.)*\n\n\"In the same way, monks, few beings die as humans and are reborn as gods. Far more die as humans and are reborn in hell.\n\n\"Few die as humans and are reborn as gods. Far more die as humans and are reborn as animals.\n\n\"Few die as humans and are reborn as gods. Far more die as humans and are reborn as ghosts.\n\n\"Why? Because they haven't seen the four noble truths: suffering, where it comes from, how it ends, and the way there.\n\n\"So make an effort to understand: 'This is suffering. This is where it comes from. This is how it ends. This is the way there.'\"",
+      "pali": "… “Evameva kho, bhikkhave, appakā te sattā ye manussā cutā devesu paccājāyanti; atha kho eteva bahutarā sattā ye manussā cutā niraye paccājāyanti …pe… tiracchānayoniyā paccājāyanti …pe… pettivisaye paccājāyanti …pe….",
+      "sujato": "“… the sentient beings who die as humans and are reborn as gods are few, while those who die as humans and are reborn in hell, or the animal realm, or the ghost realm are many.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.105-107:1.2",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn56.105-107:1.1",
+        "problem": "\"They haven't seen four noble truths\" is missing \"the\", so it reads as broken English and as if these were just any four truths; the rest of the passage is accurate.",
+        "pali": "…pe… (standing for the series' closing formula: adiṭṭhattā, bhikkhave, catunnaṃ ariyasaccānaṃ)",
+        "before": "*(These talks pick up a comparison from earlier in the same series: a little dust on the Buddha's fingernail, next to the whole earth.)*\n\n\"In the same way, monks, few beings die as humans and are reborn as gods. Far more die as humans and are reborn in hell.\n\n\"Few die as humans and are reborn as gods. Far more die as humans and are reborn as animals.\n\n\"Few die as humans and are reborn as gods. Far more die as humans and are reborn as ghosts.\n\n\"Why? Because they haven't seen four noble truths: suffering, where it comes from, how it ends, and the way there.\n\n\"So make an effort to understand: 'This is suffering. This is where it comes from. This is how it ends. This is the way there.'\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli starts mid-talk with an ellipsis and 'Evameva kho' ('in the same way'). The omitted opening is the comparison of dust on a fingernail with the great earth, supplied from the earlier talks in the series (SN 56.102 is the full model). I put it in an italic note instead of writing out the scene. Should the page include the full scene?",
+      "The last two paragraphs (the reason, and the call to make an effort) expand the final '…pe…' from the series' standard ending. They are not spelled out in this segment, and Sujato's English leaves them out. Cut them if you want only the words printed here.",
+      "The source combines three talks: SN 56.105 (hell), 56.106 (animals) and 56.107 (ghosts). I kept them as three parallel statements, each with its own contrast with rebirth as gods, and gave the shared ending once.",
+      "'Pettivisaya' is the realm of the petas, the departed. I used 'ghosts', which is the usual rendering, though readers may picture a haunting spirit instead of a state of rebirth.",
+      "The last two paragraphs (why this happens, and the call to make an effort) are not written out in the source segment. They fill in the final …pe… from the formula used elsewhere in this series. Please confirm that the full closing formula is meant here.",
+      "The opening note about the dust on the fingernail is also not in this segment. It explains what \"in the same way\" (evameva) refers to, based on the earlier talks in the series. Please confirm that it should stay as an editor's note."
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "uid": "sn19.7",
+  "status": "AI draft, not reviewed",
+  "title": "The Man with Arrows for Hair",
+  "subtitle": "Moggallāna sees a man tormented by his own body hair, and the Buddha says what the man did in a past life. Told in plain modern English.",
+  "pali_name": "Usulomasutta",
+  "category": "Life and death",
+  "tags": [
+    "karma",
+    "rebirth",
+    "heaven and hell",
+    "violence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:48:54.310Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1056,
+    "output_tokens": 3476
+  },
+  "passages": [
+    {
+      "from": "sn19.7:1.1",
+      "to": "sn19.7:1.3",
+      "en": "Moggallāna said to Lakkhaṇa, a fellow monk, in front of the Buddha:\n\n\"Just now, friend, as I was coming down from Vulture's Peak, I saw a man moving through the air. The hairs on his body were arrows. They kept flying up and falling back down on his own body, and he was screaming in pain.\n\n\"I thought, 'It's amazing! It's incredible that there can be a being like that, a spirit like that, a life like that.'\"",
+      "pali": "“Idhāhaṁ, āvuso, gijjhakūṭā pabbatā orohanto addasaṁ usulomaṁ purisaṁ vehāsaṁ gacchantaṁ. Tassa te usū uppatitvā uppatitvā tasseva kāye nipatanti. So sudaṁ aṭṭassaraṁ karoti …pe…",
+      "sujato": "“Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a man whose body hairs were arrows flying through the air. And those arrows kept rising up and falling on his body as he screamed in pain. …” …"
+    },
+    {
+      "from": "sn19.7:1.4",
+      "to": "sn19.7:1.4",
+      "en": "Then the Buddha said to the monks:\n\n\"Some of my students really can see and know things like this. I'd seen that being before too, but I didn't speak of it. If I had, others wouldn't have believed me, and that would have brought them harm and suffering for a long time.\n\n\"Monks, that being used to be a torturer right here in Rājagaha. Because of what he did, he burned in hell for many years, for many hundreds of thousands of years. Now he's living this kind of life because of what's still left of that same deed.\"",
+      "pali": "eso, bhikkhave, satto imasmiṁyeva rājagahe kāraṇiko ahosi …pe….",
+      "sujato": "“That being used to be a punisher right here in Rājagaha. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn19.7:1.5",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The speakers are not named in the segments given. Moggallāna, Lakkhaṇa, and the Buddha are supplied from the first talk in this chapter (SN 19.1), whose frame this one abbreviates.",
+      "The Pāli abbreviates twice (…pe…). Moggallāna's amazement, the Buddha's remark that he had seen the being too, and the account of hell are filled in from SN 19.1, from memory and in condensed form. Please check them against the Pāli there.",
+      "Kāraṇika is uncertain. It can mean someone who carries out punishments or tortures, and some take it as a judge. I chose \"torturer\"; Sujato has \"punisher\".",
+      "kāraṇiko (1.4) is rendered 'torturer'. It can mean an official who carries out punishments (Sujato: 'punisher') or, on some readings, a judge. 'Torturer' fits the arrows and the word kāraṇā (torture, punishment), but a Pāli reader should confirm it, ideally against the commentary.",
+      "The Pāli given here abbreviates with …pe… at 1.3 and 1.4. The draft fills this in from the full pattern in SN 19.1 (Moggallāna's amazement, the Buddha's remark about his students, the years in hell, the remainder of the deed). I checked that wording from memory of SN 19.1, not from a supplied text. Please confirm it, and confirm that the site wants the full pattern repeated in each talk of this series.",
+      "Idha (1.1) literally means 'here'. 'Just now' follows the usual reading, but in the SN 19.1 frame Moggallāna tells the story later, after the alms round, so 'earlier today' may be more exact. Whatever is chosen should be the same across SN 19."
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "uid": "thig2.3",
+  "status": "AI draft, not reviewed",
+  "title": "Free from the Pestle",
+  "subtitle": "A senior nun, known as Sumaṅgala's mother, is glad to be free of kitchen work and her shameless husband. Told in plain modern English.",
+  "pali_name": "Sumaṅgalamātātherīgāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "women",
+    "happiness",
+    "marriage",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:03:56.666Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0908,
+    "output_tokens": 2738
+  },
+  "passages": [
+    {
+      "from": "thig2.3:1.1",
+      "to": "thig2.3:1.4",
+      "en": "> I'm free, I'm really free!  \n> So completely free from the pestle,  \n> from my shameless husband and even his sunshade,  \n> and from my pot that stinks of water snake.",
+      "pali": "“Sumuttikā sumuttikā, Sādhumuttikāmhi musalassa; Ahiriko me chattakaṁ vāpi, Ukkhalikā me deḍḍubhaṁ vāti.",
+      "sujato": "I’m well freed, well freed, so very well freed from the pestle! My shameless husband was most certainly a mushroom, my mortar wafted like an eel."
+    },
+    {
+      "from": "thig2.3:2.1",
+      "to": "thig2.3:2.4",
+      "en": "> Wanting and hatred:  \n> I destroy them with a sizzle and a crackle.  \n> I go to the foot of a tree  \n> and meditate happily, thinking, \"Oh, what happiness!\"",
+      "pali": "Rāgañca ahaṁ dosañca, Cicciṭi cicciṭīti vihanāmi; Sā rukkhamūlamupagamma, Aho sukhanti sukhato jhāyāmī”ti.",
+      "sujato": "Greed and hate sizzle and hiss as I squelch them. Having gone to the root of a tree, I meditate happily, thinking, “Oh, what bliss!”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig2.3:3.1",
+      "pali": "… Sumaṅgalamātā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.3 is obscure and has no verb. I read chattaka as 'sunshade', following the commentary, which says the husband made sunshades for a living. Sujato takes it as 'mushroom', an insult to the husband. The Pāli says only 'my shameless one'; 'husband' also comes from the commentary.",
+      "1.3-1.4: In the Pāli, only the pestle is grammatically what she is freed from. The husband, sunshade and pot follow as loose exclamations. I carried 'free from' through to them so the verse reads clearly. Please confirm this is acceptable.",
+      "1.4: I read ukkhalikā as a cooking pot and vāti as 'gives off a smell', so the pot smells of water snake (deḍḍubha). Sujato has a mortar that 'wafted like an eel'. The text of this line is uncertain.",
+      "2.2: cicciṭi cicciṭi imitates a sound, taken here as sizzling and crackling. Some connect it with the sound of splitting bamboo, recalling the husband's trade. The Pāli doesn't say what makes the sound.",
+      "1.3 \"Ahiriko me chattakaṁ vāpi\" is obscure and has no verb. The draft follows the traditional commentary, which takes \"ahiriko\" as the shameless husband and \"chattakaṁ\" as the sunshade he worked on for a living. Sujato takes \"chattakaṁ\" as a mushroom that the husband is compared to. The word \"husband\" is supplied in both readings. Should the sunshade reading stand?",
+      "1.4 \"Ukkhalikā me deḍḍubhaṁ vāti\": the draft reads \"ukkhalikā\" as a cooking pot that smells of water snake, as the commentary does. Sujato has a mortar that wafted like an eel. The Pāli line is a separate statement (\"my pot gives off a water-snake smell\"), and the draft joins it to the list of things she is free from. Is that joining acceptable?",
+      "2.2 \"Cicciṭi cicciṭīti vihanāmi\": the sound word may describe wanting and hatred being destroyed with a sizzling noise, or it may echo a sound from her old working life, such as splitting bamboo. The draft's \"with a sizzle and a crackle\" leaves this open. Is that the best choice?"
+    ]
+  }
+}

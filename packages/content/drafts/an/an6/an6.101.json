@@ -1,0 +1,75 @@
+{
+  "uid": "an6.101",
+  "status": "AI draft, not reviewed",
+  "title": "Seeing Nirvana as Happiness",
+  "subtitle": "The Buddha explains why it matters whether a monk sees nirvana as suffering or as happiness. Told in plain modern English.",
+  "pali_name": "Nibbānasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "happiness",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:49:46.416Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0824,
+    "output_tokens": 1974
+  },
+  "passages": [
+    {
+      "from": "an6.101:1.1",
+      "to": "an6.101:1.1",
+      "en": "The Buddha said to the monks:\n\n\"Suppose a monk sees nirvana as suffering. It's impossible for him to accept things in a way that fits with the teaching.",
+      "pali": "“‘So vata, bhikkhave, bhikkhu nibbānaṁ dukkhato samanupassanto anulomikāya khantiyā samannāgato bhavissatī’ti netaṁ ṭhānaṁ vijjati.",
+      "sujato": "“Mendicants, it is quite impossible for a mendicant who regards extinguishment as suffering to accept views that conform with the teaching. …"
+    },
+    {
+      "from": "an6.101:1.2",
+      "to": "an6.101:1.3",
+      "en": "\"If he doesn't accept things in that way, it's impossible for him to set out on the sure path, the one that is bound to go right.\n\n\"And if he doesn't set out on the sure path, it's impossible for him to experience any of its four results: entering the stream, returning only once, never returning, or becoming fully awakened.\n\n*(These are the four stages of awakening. Someone who has entered the stream is certain to wake up. Someone who returns once will be reborn in this world one more time, and someone who never returns won't be reborn in this world again.)*",
+      "pali": "‘Anulomikāya khantiyā asamannāgato sammattaniyāmaṁ okkamissatī’ti netaṁ ṭhānaṁ vijjati. ‘Sammattaniyāmaṁ anokkamamāno sotāpattiphalaṁ vā sakadāgāmiphalaṁ vā anāgāmiphalaṁ vā arahattaṁ vā sacchikarissatī’ti netaṁ ṭhānaṁ vijjati.",
+      "sujato": ""
+    },
+    {
+      "from": "an6.101:2.1",
+      "to": "an6.101:2.1",
+      "en": "\"Now suppose a monk sees nirvana as happiness. It's possible for him to accept things in a way that fits with the teaching.",
+      "pali": "‘So vata, bhikkhave, bhikkhu nibbānaṁ sukhato samanupassanto anulomikāya khantiyā samannāgato bhavissatī’ti ṭhānametaṁ vijjati.",
+      "sujato": "It’s quite possible for a mendicant who regards extinguishment as pleasurable to accept views that conform with the teaching. …”"
+    },
+    {
+      "from": "an6.101:2.2",
+      "to": "an6.101:2.3",
+      "en": "\"If he accepts things in that way, it's possible for him to set out on the sure path.\n\n\"And if he sets out on the sure path, it's possible for him to experience its results: entering the stream, returning only once, never returning, or becoming fully awakened.\"",
+      "pali": "‘Anulomikāya khantiyā samannāgato sammattaniyāmaṁ okkamissatī’ti ṭhānametaṁ vijjati. ‘Sammattaniyāmaṁ okkamamāno sotāpattiphalaṁ vā sakadāgāmiphalaṁ vā anāgāmiphalaṁ vā arahattaṁ vā sacchikarissatī’ti ṭhānametaṁ vijjatī”ti.",
+      "sujato": ""
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.101:2.4",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "anulomikāya khantiyā: khanti usually means patience, but here it is taken as accepting or being receptive to things in a way that conforms (anulomika) with the teaching. The Pāli does not state what is conformed to; 'the teaching' is supplied, in agreement with Sujato's 'views that conform with the teaching'. Some translators prefer 'conviction' or 'patience in conformity'.",
+      "sammattaniyāma: translated as 'the sure path, the one that is bound to go right', from sammatta (rightness) and niyāma (fixed course). It is often rendered 'the fixed course of rightness'. Is 'sure path' clear enough?",
+      "sukhato: translated as 'happiness' to stand opposite 'suffering' (dukkhato). Sujato has 'pleasurable', which could suggest ordinary pleasure.",
+      "The opening 'The Buddha said to the monks' is not in the segments supplied. It is added to identify the speaker, based on the address 'bhikkhave' and the style of the published talks.",
+      "anulomikāya khantiyā (1.1, 1.2, 2.1, 2.2): the Pāli says only 'acceptance that conforms' and doesn't say to what. The draft supplies 'the teaching', as Sujato does. Another reading is acceptance in line with the truths or with the path. Is 'accept things in a way that fits with the teaching' the best plain wording?",
+      "sammattaniyāmaṁ (1.2, 1.3, 2.2, 2.3): literally 'the fixed course of rightness'. The draft has 'the sure path, the one that is bound to go right'. Does this carry both the certainty (niyāma) and the rightness (sammatta) well enough?"
+    ]
+  }
+}

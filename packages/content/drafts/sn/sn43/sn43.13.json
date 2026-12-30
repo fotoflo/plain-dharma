@@ -1,0 +1,86 @@
+{
+  "uid": "sn43.13",
+  "status": "AI draft, not reviewed",
+  "title": "What Doesn't Lean",
+  "subtitle": "The Buddha describes a freedom that doesn't lean toward anything, and the path that leads there. Told in plain modern English.",
+  "pali_name": "Anatasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "craving",
+    "eightfold path",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:12:48.165Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1643,
+    "output_tokens": 6397
+  },
+  "passages": [
+    {
+      "from": "sn43.13:1.1",
+      "to": "sn43.13:1.2",
+      "en": "The Buddha said to the monks:\n\n\"I'll teach you what doesn't lean, and the path that leads to it. Listen.\n\n*(This is a name for nirvana. The talk doesn't explain it, but the old commentary says it means there's no craving there to make the mind lean.)*",
+      "pali": "“Anatañca vo, bhikkhave, desessāmi, anatagāmiñca maggaṁ. Taṁ suṇātha.",
+      "sujato": "“Mendicants, I will teach you the uninclined …”"
+    },
+    {
+      "from": "sn43.13:1.3",
+      "to": "sn43.13:1.3",
+      "en": "\"And what is it that doesn't lean? The end of wanting, the end of hatred, and the end of confusion. That's what is called 'what doesn't lean.'",
+      "pali": "Katamañca, bhikkhave, anataṁ …pe…”.",
+      "sujato": ""
+    },
+    {
+      "from": "sn43.13:1.4",
+      "to": "sn43.13:1.4",
+      "en": "\"And what is the path that leads to it? Each of these is called the path:\n\n1. Calm\n2. Insight\n3. Deep focus: with thinking and exploring, with only exploring, and with neither\n4. Deep focus on emptiness, deep focus without signs, and deep focus without wishing\n5. The four ways of staying mindful: watching the body, feelings, the mind, and the contents of experience\n6. The four right efforts: keeping bad qualities from starting, letting go of the ones that have started, bringing up good qualities, and keeping the good ones going and growing\n7. The four bases of psychic power: deep focus that comes from desire, from energy, from the mind, and from investigating\n8. The five faculties: faith, energy, mindfulness, deep focus, and wisdom\n9. The same five as powers\n10. The seven factors of awakening: mindfulness, investigating the teaching, energy, joy, calm, deep focus, and balance\n11. The eightfold path: seeing clearly, living with intention, speaking honestly, acting decently, earning a living that does no harm, making steady effort, staying mindful, and focusing deeply\n\n\"So I have taught you what doesn't lean, and the path that leads to it. What a teacher should do for his students, out of care for them, I have done for you.\n\n\"Here are the roots of trees. Here are empty huts. Meditate. Don't put it off, or you'll regret it later. That's my advice to you.\"\n\n*(The original gives only the opening of this talk and says to fill in the rest from the talk on the unconditioned. That's what we've done here, with the path shortened to a list.)*",
+      "pali": "(Yathā asaṅkhataṁ tathā vitthāretabbaṁ.)",
+      "sujato": "(Tell in full as in the unconditioned in the previous chapter.)"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn43.13:1.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn43.13:1.1",
+        "problem": "The note states as plain fact that the mind leans when craving pulls on it, but the Pāli here only says \"what doesn't lean\"; that explanation comes from the commentary and should be credited to it.",
+        "pali": "Anatañca vo, bhikkhave, desessāmi, anatagāmiñca maggaṁ.",
+        "before": "The Buddha said to the monks:\n\n\"Monks, I'll teach you what doesn't lean, and the path that leads to it. Listen.\n\n*(This is a name for nirvana. The mind leans when craving pulls on it.)*"
+      },
+      {
+        "from": "sn43.13:1.4",
+        "problem": "The Pāli says to tell this in full like the talk on the unconditioned, which spells out every item, but the draft names the parts of some groups and leaves others as bare numbers (four ways, four efforts, four bases, seven factors) that a new reader can't follow.",
+        "pali": "(Yathā asaṅkhataṁ tathā vitthāretabbaṁ.)",
+        "before": "\"And what is the path that leads to it? Each of these is called the path:\n\n1. Calm\n2. Insight\n3. Deep focus: with thinking and exploring, with only exploring, and with neither\n4. Deep focus on emptiness, deep focus without signs, and deep focus without wishing\n5. The four ways of staying mindful\n6. The four right efforts\n7. The four bases of psychic power\n8. The five faculties: faith, energy, mindfulness, deep focus, and wisdom\n9. The same five as powers\n10. The seven factors of awakening\n11. The eightfold path: seeing clearly, living with intention, speaking honestly, acting decently, earning a living that does no harm, making steady effort, staying mindful, and focusing deeply\n\n\"So I have taught you what doesn't lean, and the path that leads to it. What a teacher should do for his students, out of care for them, I have done for you.\n\n\"Here are the roots of trees. Here are empty huts. Meditate. Don't put it off, or you'll regret it later. That's my advice to you.\"\n\n*(The original gives only the opening of this talk and says to fill in the rest from the talk on the unconditioned. That's what we've done here, with the path shortened to a list.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli gives only the opening and an instruction to expand it like the talk on the unconditioned (asaṅkhata). The rest here is supplied from memory of that template, mainly SN 43.12, and should be checked against its Pāli. Should the published version keep this expansion or stay as brief as the source?",
+      "SN 43.12 states each path item separately, including each of the four ways of staying mindful, the four efforts, and so on, with a fuller formula for each. Here they are condensed into a list. Is that enough detail?",
+      "Sujato's note points to the unconditioned 'in the previous chapter' (SN 43.1–11), where the path begins with mindfulness of the body. This draft follows SN 43.12, the unconditioned talk that opens this same chapter and begins with calm and insight. Which should be the model?",
+      "Anata is read as 'not bent, not leaning' (from namati), understood as free of the leaning of craving. Some editions may have a different reading, such as ananta ('endless') or anta ('the end'). The variants should be checked.",
+      "The opening line 'The Buddha said to the monks' is not in the supplied segments. It was added to identify the speaker, following the published talks.",
+      "Which talk on the unconditioned does the instruction in 1.4 mean? The draft follows SN 43.12, which starts with calm and insight. Sujato's note says \"in the previous chapter\", which could point to SN 43.1–11, where the path begins with mindfulness of the body. If that is meant, that item is missing from the list.",
+      "The text of SN 43.12 was not supplied, so the filled-in list was checked from general knowledge of it. Please compare it with the Pāli, including the wording of the four right efforts and the four bases of psychic power.",
+      "In SN 43.12 the faculties, powers, factors of awakening and path factors are each developed \"relying on seclusion, fading away and ending, and ripening in letting go\" (vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ). The list leaves this out. Should it be added, or is the closing note about shortening enough?",
+      "The reading anata (\"not leaning\") follows the supplied text and the commentary's link with craving. Some editions may read anta (\"the end\") here, so the variant is worth checking.",
+      "The subtitle calls this \"a freedom that doesn't lean toward anything\". The Pāli of this talk says only \"what doesn't lean\", so consider dropping \"a freedom\"."
+    ]
+  }
+}

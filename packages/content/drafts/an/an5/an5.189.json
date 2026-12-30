@@ -1,0 +1,63 @@
+{
+  "uid": "an5.189",
+  "status": "AI draft, not reviewed",
+  "title": "Five Kinds of Monks Who Refuse Extra Food",
+  "subtitle": "Five reasons a monk might turn down food that's offered late, and which one is best. Told in plain modern English.",
+  "pali_name": "Khalupacchābhattikasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "food",
+    "simple living",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:37:13.670Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1042,
+    "output_tokens": 3616
+  },
+  "passages": [
+    {
+      "from": "an5.189:1.1",
+      "to": "an5.189:1.1",
+      "en": "The Buddha said to the monks:\n\n\"There are five kinds of monks who won't take any more food once their meal is under way. Which five?\n\n1. \"One does it because he's stupid and confused.\n2. \"One does it because he has bad desires and is ruled by what he wants.\n3. \"One does it because he's mad and his mind is disturbed.\n4. \"One does it because he thinks, 'The Buddhas and their followers praise this.'\n5. \"One does it because he wants little, is content, wears away his faults, lives apart from others, and needs only this much.\n\n\"Those are the five.\n\n\"Of these five, the fifth is the top, the best, the leading, the highest, and the finest: the one who does it because he wants little, is content, wears away his faults, lives apart from others, and needs only this much.\n\n\"From a cow comes milk. From milk come curds, from curds comes butter, from butter comes ghee, and from ghee comes the cream of the ghee. And the cream of the ghee is said to be the best of them all. In the same way, of these five kinds of monks, the fifth is the best.\"\n\n*(Ghee is butter that has been heated and made pure. Refusing any food offered after the meal has begun is one of a set of strict practices that a monk could choose to take on.)*",
+      "pali": "“Pañcime, bhikkhave, khalupacchābhattikā …pe….",
+      "sujato": "“These five refuse to accept food offered after the meal has begun. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.189:1.2",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.189:1.1",
+        "problem": "\"The last one is the first\" trips the reader up, and \"late food\" in the note wrongly suggests food given late in the day, when the practice is about food offered after the monk's meal has begun.",
+        "pali": "khalupacchābhattikā; and, from the full wording in AN 5.181 that …pe… stands for: aggo ca seṭṭho ca mokkho ca uttamo ca pavaro ca",
+        "before": "The Buddha said to the monks:\n\n\"There are five kinds of monks who won't take any more food once their meal is under way. Which five?\n\n1. \"One does it because he's stupid and confused.\n2. \"One does it because he has bad desires and is ruled by what he wants.\n3. \"One does it because he's mad and his mind is disturbed.\n4. \"One does it because he thinks, 'The Buddhas and their followers praise this.'\n5. \"One does it because he wants little, is content, wears away his faults, lives apart from others, and needs only this much.\n\n\"Those are the five.\n\n\"Of these five, the last one is the first, the best, the leading, the highest, and the finest: the one who does it because he wants little, is content, wears away his faults, lives apart from others, and needs only this much.\n\n\"From a cow comes milk. From milk come curds, from curds comes butter, from butter comes ghee, and from ghee comes the cream of the ghee. And the cream of the ghee is said to be the best of them all. In the same way, of these five kinds of monks, the last one is the best.\"\n\n*(Ghee is butter that has been heated and made pure. Refusing late food is one of a set of strict practices that a monk could choose to take on.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is only an opening line followed by …pe…. The five reasons, the ranking and the milk-to-ghee simile are filled in from memory of the full pattern in AN 5.181, the first talk of this chapter. That text was not supplied, so check the wording against it.",
+      "The segment has no opening narration. \"The Buddha said to the monks\" was added to match the published talks, based on the address \"bhikkhave\".",
+      "Khalupacchābhattika is a rare term. It is taken here, in line with Sujato, as refusing food offered after the meal has begun. The commentarial tradition explains it more narrowly, as taking no more food once one has turned down an offer.",
+      "Idamatthita, the last quality in the fifth reason, is uncertain. It is read here as \"needing only this much\". Others take it as simplicity, or as doing the practice for the sake of this very goal.",
+      "The source segment gives only the opening words and …pe…. The rest of the draft is filled in from the pattern of AN 5.181, and I checked it from memory of that sutta, so someone should compare it with the Pāli text of AN 5.181.",
+      "khalupacchābhattika: does the monk refuse any food offered once the meal has begun (as here and in Sujato), or, as the commentarial tradition explains it, any food offered after he has already turned down more?",
+      "idamatthita: \"needs only this much\" is one reading. The term is also taken to mean valuing the practice for its own sake or for the good it serves. The choice should match the other talks in this group (AN 5.181 to 5.190).",
+      "The subtitle says \"food that's offered late\", which could be taken as late in the day. Consider \"food offered after he's started eating\"."
+    ]
+  }
+}

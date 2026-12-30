@@ -1,0 +1,76 @@
+{
+  "uid": "sn27.2",
+  "status": "AI draft, not reviewed",
+  "title": "Wanting What You See",
+  "subtitle": "The Buddha names six kinds of wanting that stain the mind, and what happens when the stain is gone. Told in plain modern English.",
+  "pali_name": "Rūpasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "greed"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:32:57.936Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0785,
+    "output_tokens": 1990
+  },
+  "passages": [
+    {
+      "from": "sn27.2:1.1",
+      "to": "sn27.2:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthinidānaṁ.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn27.2:1.2",
+      "to": "sn27.2:1.7",
+      "en": "\"Monks, desire and greed for any of these is a stain on the mind:\n\n1. Sights\n2. Sounds\n3. Smells\n4. Tastes\n5. Things you touch\n6. Things you think about",
+      "pali": "“Yo, bhikkhave, rūpesu chandarāgo, cittasseso upakkileso. Yo saddesu … yo gandhesu … yo rasesu … yo phoṭṭhabbesu … yo dhammesu chandarāgo, cittasseso upakkileso.",
+      "sujato": "“Mendicants, desire and greed for sights, sounds, smells, tastes, touches, or ideas is a corruption of the mind."
+    },
+    {
+      "from": "sn27.2:1.8",
+      "to": "sn27.2:1.9",
+      "en": "\"When a monk has got rid of the stain on his mind in these six cases, his mind leans toward letting go. And a mind steeped in letting go proves ready for the work, ready for anything that can be known deeply and experienced for himself.\"",
+      "pali": "Yato kho, bhikkhave, bhikkhuno imesu chasu ṭhānesu cetaso upakkileso pahīno hoti, nekkhammaninnañcassa cittaṁ hoti. Nekkhammaparibhāvitaṁ cittaṁ kammaniyaṁ khāyati, abhiññā sacchikaraṇīyesu dhammesū”ti.",
+      "sujato": "When a mendicant has given up mental corruption in these six cases, their mind inclines to renunciation. A mind imbued with renunciation is said to be fit for work regarding anything that can be realized by insight.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn27.2:1.10",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn27.2:1.8",
+        "problem": "\"Worldly pleasures\" is an explanation the Pāli does not give (the published talks just say \"letting go\" for nekkhamma), and the last sentence is too stiff and tangled to follow on a first reading.",
+        "pali": "nekkhammaninnañcassa cittaṁ hoti; kammaniyaṁ khāyati, abhiññā sacchikaraṇīyesu dhammesu",
+        "before": "\"When a monk has let go of the stain on his mind in these six places, his mind leans toward letting go of worldly pleasures. When his mind is steeped in that letting go, it proves fit for the work: for all the things to be experienced for himself through direct knowledge.\""
+      }
+    ],
+    "open_questions": [
+      "1.2 and 1.7 chandarāga: taken as a pair, 'desire and greed', as Sujato does. It could also be read as a single idea, 'greedy desire'.",
+      "1.7 dhammesu: taken as the objects of the mind, the sixth sense ('things you think about'). The word is broader than thoughts and can cover anything the mind knows.",
+      "1.8 and 1.9 nekkhamma: rendered as 'letting go of worldly pleasures'. It can also suggest leaving home for the monk's life, which this wording does not bring out.",
+      "1.9 khāyati: read as 'appears, proves to be' fit for work. Sujato has 'is said to be'.",
+      "1.9 abhiññā sacchikaraṇīyesu dhammesu: abhiññā is read as 'through direct knowledge'. The phrase can cover both the psychic powers and awakening, and the text does not say which, so the translation leaves it open.",
+      "nekkhamma: the correction uses the house wording \"letting go\", as in the MN 19 talk. Should it say more openly that this means renunciation, giving up the pleasures of the senses?",
+      "khāyati (1.9): read here as \"appears\" or \"proves\" fit for work. Sujato has \"is said to be\". Which sense is better supported?",
+      "The title \"Wanting What You See\" names only the first of the six (rūpa). Would a title covering all six, such as \"Six Stains on the Mind\", be more accurate?"
+    ]
+  }
+}

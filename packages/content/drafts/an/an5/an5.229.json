@@ -1,0 +1,61 @@
+{
+  "uid": "an5.229",
+  "status": "AI draft, not reviewed",
+  "title": "Black Snakes (1)",
+  "subtitle": "The Buddha lists five bad things about a black snake, and says the same five of women. Told in plain modern English.",
+  "pali_name": "Paṭhamakaṇhasappasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "women"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:39:30.010Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.068,
+    "output_tokens": 1518
+  },
+  "passages": [
+    {
+      "from": "an5.229:1.1",
+      "to": "an5.229:1.4",
+      "en": "The Buddha said to the monks:\n\n\"There are five bad things about a black snake. Which five?\n\n1. It's dirty.\n2. It stinks.\n3. It's fearful.\n4. It's dangerous.\n5. It betrays its friends.\n\n\"Those are the five bad things about a black snake.",
+      "pali": "“Pañcime, bhikkhave, ādīnavā kaṇhasappe. Katame pañca? Asuci, duggandho, sabhīru, sappaṭibhayo, mittadubbhī. Ime kho, bhikkhave, pañca ādīnavā kaṇhasappe.",
+      "sujato": "“Mendicants, there are these five drawbacks of a black cobra. What five? It’s filthy, stinking, cowardly, frightening, and treacherous. These are the five dangers of a black cobra."
+    },
+    {
+      "from": "an5.229:2.1",
+      "to": "an5.229:2.4",
+      "en": "\"In the same way, monks, there are five bad things about a woman. Which five?\n\n1. She's dirty.\n2. She stinks.\n3. She's fearful.\n4. She's dangerous.\n5. She betrays her friends.\n\n\"Those are the five bad things about a woman.\"",
+      "pali": "Evamevaṁ kho, bhikkhave, pañcime ādīnavā mātugāme. Katame pañca? Asuci, duggandho, sabhīru, sappaṭibhayo, mittadubbhī. Ime kho, bhikkhave, pañca ādīnavā mātugāme”ti.",
+      "sujato": "In the same way there are these five drawbacks of a lady. What five? She’s filthy, stinking, cowardly, frightening, and treacherous. These are the five drawbacks of a lady.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.229:2.5",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "sabhīru: read as 'fearful, timid' (sa + bhīru), in line with Sujato's 'cowardly'. The commentary, as I recall it, instead explains the word as given to deep sleep (from niddā), which would make the third item 'sleeps heavily'. This should be checked against the commentary.",
+      "sappaṭibhayo: literally 'with danger' or 'bringing fear'. Taken as dangerous to others, not as being afraid, which also keeps it distinct from sabhīru.",
+      "kaṇhasappa: literally 'black snake'. Sujato has 'black cobra', which is probably the snake meant. The literal wording is kept here.",
+      "mātugāma: can mean a woman or women as a group. The Pāli makes the statement without any qualification, so none has been added.",
+      "The opening line 'The Buddha said to the monks' is not in the segments given. It is supplied from the address 'bhikkhave' and follows the form of the published talks.",
+      "sabhīru (1.3, 2.3): the draft takes it in its plain sense, 'fearful'. As I recall, the commentary explains it here as sleeping heavily (saniddo, mahāniddaṁ niddāyati). Please check the commentary and decide whether the plain sense should stand.",
+      "sappaṭibhayo (1.3, 2.3): 'dangerous' takes it as causing fear in others, which fits next to sabhīru. 'Frightening' is also possible. Is 'dangerous' the better choice?",
+      "kaṇhasappa (1.1, 1.4): the draft has the literal 'black snake'. It is often taken to mean a black cobra. Should the species be named?"
+    ]
+  }
+}

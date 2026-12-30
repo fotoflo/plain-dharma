@@ -1,0 +1,76 @@
+{
+  "uid": "an10.105",
+  "status": "AI draft, not reviewed",
+  "title": "What Leads to What",
+  "subtitle": "The Buddha traces ten wrong steps back to not understanding, and ten right steps back to understanding. Told in plain modern English.",
+  "pali_name": "Vijjāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "cause and effect",
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:53:31.055Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1006,
+    "output_tokens": 2516
+  },
+  "passages": [
+    {
+      "from": "an10.105:1.1",
+      "to": "an10.105:1.1",
+      "en": "\"Monks, not understanding comes first, and it leads the way into everything harmful. Having no shame about doing wrong, and no fear of it, follow right behind.",
+      "pali": "“Avijjā, bhikkhave, pubbaṅgamā akusalānaṁ dhammānaṁ samāpattiyā, anvadeva ahirikaṁ anottappaṁ.",
+      "sujato": "“Mendicants, ignorance leads the attainment of unskillful qualities, with lack of conscience and prudence following along."
+    },
+    {
+      "from": "an10.105:1.2",
+      "to": "an10.105:1.2",
+      "en": "\"When someone is foolish and lost in not understanding, one thing leads to the next:\n\n1. Not understanding leads to seeing things wrongly.\n2. Seeing wrongly leads to wrong intentions.\n3. Wrong intentions lead to wrong speech.\n4. Wrong speech leads to wrong action.\n5. Wrong action leads to earning a living the wrong way.\n6. Earning a living the wrong way leads to wrong effort.\n7. Wrong effort leads to wrong mindfulness.\n8. Wrong mindfulness leads to the wrong kind of deep focus.\n9. The wrong kind of deep focus leads to wrong knowledge.\n10. Wrong knowledge leads to the wrong kind of freedom.",
+      "pali": "Avijjāgatassa, bhikkhave, aviddasuno micchādiṭṭhi pahoti, micchādiṭṭhikassa micchāsaṅkappo pahoti, micchāsaṅkappassa micchāvācā pahoti, micchāvācassa micchākammanto pahoti, micchākammantassa micchāājīvo pahoti, micchāājīvassa micchāvāyāmo pahoti, micchāvāyāmassa micchāsati pahoti, micchāsatissa micchāsamādhi pahoti, micchāsamādhissa micchāñāṇaṁ pahoti, micchāñāṇissa micchāvimutti pahoti.",
+      "sujato": "An ignoramus, sunk in ignorance, produces wrong view. Wrong view produces wrong purpose. Wrong purpose produces wrong speech. Wrong speech produces wrong action. Wrong action produces wrong livelihood. Wrong livelihood produces wrong effort. Wrong effort produces wrong mindfulness. Wrong mindfulness produces wrong immersion. Wrong immersion produces wrong knowledge. Wrong knowledge produces wrong freedom."
+    },
+    {
+      "from": "an10.105:2.1",
+      "to": "an10.105:2.1",
+      "heading": "When Understanding Comes First",
+      "en": "\"Understanding comes first, monks, and it leads the way into everything good. A sense of shame about doing wrong, and a fear of it, follow right behind.",
+      "pali": "Vijjā, bhikkhave, pubbaṅgamā kusalānaṁ dhammānaṁ samāpattiyā, anvadeva hirottappaṁ.",
+      "sujato": "Knowledge leads the attainment of skillful qualities, with conscience and prudence following along."
+    },
+    {
+      "from": "an10.105:2.2",
+      "to": "an10.105:2.2",
+      "en": "\"When someone is wise and has understanding, one thing leads to the next:\n\n1. Understanding leads to seeing clearly.\n2. Seeing clearly leads to living with intention.\n3. Living with intention leads to speaking honestly.\n4. Speaking honestly leads to acting decently.\n5. Acting decently leads to earning a living that does no harm.\n6. Earning a living that does no harm leads to making steady effort.\n7. Making steady effort leads to staying mindful.\n8. Staying mindful leads to focusing deeply.\n9. Focusing deeply leads to right knowledge.\n10. Right knowledge leads to right freedom.\"\n\n*(Steps 1 to 8 are often called the Noble Eightfold Path, from Right View to Right Concentration.)*",
+      "pali": "Vijjāgatassa, bhikkhave, viddasuno sammādiṭṭhi pahoti, sammādiṭṭhikassa sammāsaṅkappo pahoti, sammāsaṅkappassa sammāvācā pahoti, sammāvācassa sammākammanto pahoti, sammākammantassa sammāājīvo pahoti, sammāājīvassa sammāvāyāmo pahoti, sammāvāyāmassa sammāsati pahoti, sammāsatissa sammāsamādhi pahoti, sammāsamādhissa sammāñāṇaṁ pahoti, sammāñāṇissa sammāvimutti pahotī”ti.",
+      "sujato": "A knowing one, firm in knowledge, produces right view. Right view produces right purpose. Right purpose produces right speech. Right speech produces right action. Right action produces right livelihood. Right livelihood produces right effort. Right effort produces right mindfulness. Right mindfulness produces right immersion. Right immersion produces right knowledge. Right knowledge produces right freedom.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.105:2.3",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Ahirika and anottappa (and their opposites, hiri and ottappa) are given as lacking or having shame about doing wrong and fear of it. This follows the traditional distinction between the two; Sujato has 'conscience and prudence'. The Pāli does not spell out 'about doing wrong', which is added so the terms make sense.",
+      "Anvadeva is read as 'following right behind', as Sujato does. The grammar of the phrase, with ahirikaṁ anottappaṁ after it, is loose, and some translators take it as shamelessness simply accompanying ignorance.",
+      "The Pāli words the chain by person: 'for one of wrong view, wrong intention arises' (pahoti, 'comes about' or 'is able to arise'). The draft says each step 'leads to' the next, which is plainer but slightly more causal.",
+      "The house words for the eightfold path hide the exact wrong/right (micchā/sammā) pairing. The first list uses 'wrong' throughout, the second uses the house words for steps 1 to 8 and 'right' for steps 9 and 10. Should the second list say 'right' throughout to keep the pairs exact?",
+      "anvadeva (1.1, 2.1): the draft says shamelessness and lack of fear (or shame and fear) 'follow right behind'. The word can also be read as 'right along with it', arising together rather than afterwards. Is 'follow right behind' acceptable, or should it suggest that they come at the same time?"
+    ]
+  }
+}

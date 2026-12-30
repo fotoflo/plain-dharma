@@ -1,0 +1,81 @@
+{
+  "uid": "sn13.1",
+  "status": "AI draft, not reviewed",
+  "title": "Dirt on a Fingernail",
+  "subtitle": "The Buddha uses a speck of dirt to show how much suffering is gone for someone who has seen the truth. Told in plain modern English.",
+  "pali_name": "Nakhasikhāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "wisdom",
+    "freedom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:45:52.087Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0979,
+    "output_tokens": 2240
+  },
+  "passages": [
+    {
+      "from": "sn13.1:1.1",
+      "to": "sn13.1:1.5",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery given by Anāthapiṇḍika. He picked up a little dirt on the tip of his fingernail and said to the monks:\n\n\"What do you think, monks? Which is more: this little bit of dirt on my fingernail, or this great earth?\"",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Atha kho bhagavā parittaṁ nakhasikhāyaṁ paṁsuṁ āropetvā bhikkhū āmantesi: “Taṁ kiṁ maññatha, bhikkhave, katamaṁ nu kho bahutaraṁ, yo vāyaṁ mayā paritto nakhasikhāyaṁ paṁsu āropito, ayaṁ vā mahāpathavī”ti?",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Then the Buddha, picking up a little bit of dirt on his fingernail, addressed the mendicants: “What do you think, mendicants? Which is more: the little bit of dirt on my fingernail, or this great earth?”"
+    },
+    {
+      "from": "sn13.1:2.1",
+      "to": "sn13.1:2.3",
+      "en": "\"The great earth is far more, sir. The bit of dirt on your fingernail is tiny. Next to the great earth, it isn't a hundredth part, or a thousandth, or even a hundred-thousandth.\"",
+      "pali": "“Etadeva, bhante, bahutaraṁ, yadidaṁ mahāpathavī. Appamattako bhagavatā paritto nakhasikhāyaṁ paṁsu āropito. Neva satimaṁ kalaṁ upeti na sahassimaṁ kalaṁ upeti na satasahassimaṁ kalaṁ upeti mahāpathaviṁ upanidhāya bhagavatā paritto nakhasikhāyaṁ paṁsu āropito”ti.",
+      "sujato": "“Sir, the great earth is far more. The little bit of dirt on your fingernail is tiny. Compared to the great earth, it’s not nearly a hundredth, a thousandth, or a hundred thousandth part.”"
+    },
+    {
+      "from": "sn13.1:2.4",
+      "to": "sn13.1:2.6",
+      "en": "\"It's the same, monks, for a noble disciple who sees clearly and has understood the truth. The suffering that's finished and used up is far more. What's left is tiny. It's seven more lives at most. Next to all that earlier suffering, now finished and used up, that isn't a hundredth part, or a thousandth, or even a hundred-thousandth.\n\n*(Someone like this is often called a stream-enterer: a person who has reached the first stage of awakening.)*",
+      "pali": "“Evameva kho, bhikkhave, ariyasāvakassa diṭṭhisampannassa puggalassa abhisametāvino etadeva bahutaraṁ dukkhaṁ yadidaṁ parikkhīṇaṁ pariyādiṇṇaṁ; appamattakaṁ avasiṭṭhaṁ. Neva satimaṁ kalaṁ upeti na sahassimaṁ kalaṁ upeti na satasahassimaṁ kalaṁ upeti purimaṁ dukkhakkhandhaṁ parikkhīṇaṁ pariyādiṇṇaṁ upanidhāya yadidaṁ sattakkhattuṁparamatā.",
+      "sujato": "“In the same way, for a noble disciple accomplished in view, an individual with comprehension, the suffering that’s over and done with is more, what’s left is tiny. Compared to the mass of suffering in the past that’s over and done with, it’s not nearly a hundredth, a thousandth, or a hundred thousandth part, since there are at most seven more lives."
+    },
+    {
+      "from": "sn13.1:2.7",
+      "to": "sn13.1:2.8",
+      "en": "\"That's how much good it does, monks, to understand the teaching. That's how much good it does to gain the eye that sees it.\"",
+      "pali": "Evaṁ mahatthiyo kho, bhikkhave, dhammābhisamayo; evaṁ mahatthiyo dhammacakkhupaṭilābho”ti.",
+      "sujato": "That’s how very beneficial it is to comprehend the teaching and gain the vision of the teaching.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn13.1:2.9",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn13.1:2.4",
+        "problem": "The seven lives were cut off into a loose sentence, so the reader isn't told that they are the small remainder being compared with the suffering already ended.",
+        "pali": "purimaṁ dukkhakkhandhaṁ parikkhīṇaṁ pariyādiṇṇaṁ upanidhāya yadidaṁ sattakkhattuṁparamatā",
+        "before": "\"It's the same, monks, for a noble disciple who sees clearly and has understood the truth. The suffering that's finished and used up is far more. What's left is tiny. Next to all that earlier suffering, now finished and used up, it isn't a hundredth part, or a thousandth, or even a hundred-thousandth. There are seven more lives at most.\n\n*(Someone like this is often called a stream-enterer: a person who has reached the first stage of awakening.)*"
+      }
+    ],
+    "open_questions": [
+      "2.6: 'sattakkhattuṁparamatā' literally means 'the state of having seven times at most'. The Pāli doesn't say 'lives' here; I followed the standard reading, seven more rebirths at most, as Sujato does.",
+      "2.7-2.8: 'dhamma' in 'dhammābhisamaya' and 'dhammacakkhu' can mean the teaching or the truth it points to. I used 'the teaching', but 'understand the truth' and 'the eye that sees the truth' are also possible. In 2.4 'abhisametāvino' has no stated object, and I supplied 'the truth'.",
+      "The note after 2.6 uses the term 'stream-enterer', which isn't in this Pāli text. It is the usual identification of a person with at most seven lives left. Drop the note if you want only what the text itself says.",
+      "In 2.6, does \"yadidaṁ sattakkhattuṁparamatā\" name what is left (\"that is, seven more lives at most\"), as the correction takes it, or give the reason it is so small (\"since there are at most seven more lives\"), as Sujato does?"
+    ]
+  }
+}

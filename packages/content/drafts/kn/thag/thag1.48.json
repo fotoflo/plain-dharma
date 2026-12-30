@@ -1,0 +1,58 @@
+{
+  "uid": "thag1.48",
+  "status": "AI draft, not reviewed",
+  "title": "Sañjaya: Not One Hateful Thought",
+  "subtitle": "A short poem by a monk named Sañjaya, looking back on his mind since he left home. Told in plain modern English.",
+  "pali_name": "Sañjayattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "anger"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:10:22.343Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0578,
+    "output_tokens": 1321
+  },
+  "passages": [
+    {
+      "from": "thag1.48:1.1",
+      "to": "thag1.48:1.4",
+      "en": "> Since I became a monk  \n> and left home for a life without one,  \n> I don't know of a single thought in me  \n> that was low and full of hate.",
+      "pali": "“Yato ahaṁ pabbajito, Agārasmānagāriyaṁ; Nābhijānāmi saṅkappaṁ, Anariyaṁ dosasaṁhitan”ti.",
+      "sujato": "Since I went forth from the lay life to homelessness, I’ve not been aware of any thought that is ignoble and hateful."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.48:1.5",
+      "pali": "… Sañjayo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.48:1.1",
+        "problem": "\"Ignoble\" is stiff, scholarly English and is Sujato's own word, and \"the homeless life of a monk\" blurs the two things the Pāli says: that he became a monk, and that he left home for a life without one.",
+        "pali": "Yato ahaṁ pabbajito, agārasmānagāriyaṁ; anariyaṁ dosasaṁhitaṁ",
+        "before": "> Since the day I left home  \n> for the homeless life of a monk,  \n> I don't know of a single thought in me  \n> that was ignoble and full of hate."
+      }
+    ],
+    "open_questions": [
+      "\"Saṅkappa\" can mean a thought or an intention. I used \"thought\", as the wider and plainer word; \"intention\" would link it to the second step of the eightfold path.",
+      "\"Anariyaṁ dosasaṁhitaṁ\" is read as two descriptions of the same thought: ignoble (not worthy of the noble ones) and bound up with hate. \"Dosa\" could also be read as \"fault\" or \"corruption\", but \"hate\" is the usual sense with thoughts.",
+      "\"Nābhijānāmi\" is literally \"I do not know of\" or \"I do not recall\". The translation keeps this as a report of what he knows, not a flat claim that no such thought ever arose.",
+      "The source segments name Sañjaya only in the title, not in the verse. The published title and subtitle carry his name.",
+      "Anariyaṁ (literally \"not noble\") is given as \"low\". Should it stay a plain moral word, or should it hint at the technical sense of ariya, the noble ones?"
+    ]
+  }
+}

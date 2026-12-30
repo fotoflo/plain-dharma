@@ -1,0 +1,71 @@
+{
+  "uid": "thig1.1",
+  "status": "AI draft, not reviewed",
+  "title": "Sleep Well, Little Nun",
+  "subtitle": "A four-line poem about desire gone quiet, from a nun whose name was lost. Told in plain modern English.",
+  "pali_name": "Aññatarātherīgāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "peace",
+    "women",
+    "simple living"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:02:57.201Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0743,
+    "output_tokens": 1958
+  },
+  "passages": [
+    {
+      "from": "thig1.1:1.0",
+      "to": "thig1.1:1.0",
+      "en": "Honor to the Buddha, the worthy one, the fully awakened one.",
+      "pali": "Namo tassa Bhagavato Arahato Sammāsambuddhassa.",
+      "sujato": "Homage to him, the blessed one, the perfected one, the fully awakened Buddha!"
+    },
+    {
+      "from": "thig1.1:1.1",
+      "to": "thig1.1:1.4",
+      "en": "> \"Sleep well, little nun,  \n> wrapped in the cloth you made into a robe,  \n> because your desire has gone quiet,  \n> like greens dried up in a pot.\"",
+      "pali": "“Sukhaṁ supāhi therike, Katvā coḷena pārutā; Upasanto hi te rāgo, Sukkhaḍākaṁ va kumbhiyan”ti.",
+      "sujato": "Sleep softly, little nun, wrapped in the cloth you sewed yourself; for your desire has been quelled, like vegetables boiled dry in a pot."
+    },
+    {
+      "from": "thig1.1:2.1",
+      "to": "thig1.1:2.1",
+      "en": "That is the verse spoken by a certain senior nun, whose name is not known.",
+      "pali": "Itthaṁ sudaṁ aññatarā therī apaññātā bhikkhunī gāthaṁ abhāsitthāti.",
+      "sujato": "That is how this verse was recited by a certain unnamed nun."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig1.1:1.1",
+        "problem": "The draft drops \"hi\" (\"for, because\"), so the calming of desire no longer reads as the reason she can sleep well.",
+        "pali": "Upasanto hi te rāgo",
+        "before": "> \"Sleep well, little nun,  \n> wrapped in the cloth you made into a robe.  \n> Your desire has gone quiet,  \n> like greens dried up in a pot.\""
+      }
+    ],
+    "open_questions": [
+      "therike (1.1): this could be a form of address, \"little senior nun\", or a proper name, Therikā. The closing line calls her unnamed, so I translated it as an address. \"Little\" reflects the diminutive ending, which may be affectionate; \"nun\" leaves out the sense of seniority, which the closing line supplies.",
+      "Who is speaking (1.1-1.4): the verse addresses the nun as \"you\", but the closing line says she spoke it. She may be talking to herself or repeating words spoken to her. The translation leaves this open.",
+      "katvā coḷena pārutā (1.2): literally \"having made, wrapped in cloth\". The object of \"made\" is not stated. I took it to mean that she made her robe from the cloth herself.",
+      "sukkhaḍākaṁ va kumbhiyaṁ (1.4): literally \"like dried greens in a pot\". Sujato has them boiled dry. The Pāli says only that they are dry, so I did not mention boiling.",
+      "\"Therike\" can be read as an affectionate form of \"therī\" (\"little nun\", \"little elder\") or, as the commentary has it, as the nun's own name, Therikā. The draft follows the first reading, which fits the closing line saying she is unknown. Should a human reader confirm this?",
+      "\"Katvā coḷena pārutā\" has no stated object for \"katvā\" (\"having made\"). The draft supplies \"a robe\", as the commentary does. Is that acceptable without a note?"
+    ]
+  }
+}

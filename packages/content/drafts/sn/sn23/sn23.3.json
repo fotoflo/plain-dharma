@@ -1,0 +1,86 @@
+{
+  "uid": "sn23.3",
+  "status": "AI draft, not reviewed",
+  "title": "The Leash That Ties Us to Existence",
+  "subtitle": "A monk named Rādha asks the Buddha what keeps us tied to existence, and how that ends. Told in plain modern English.",
+  "pali_name": "Bhavanettisutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "desire",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:20:16.643Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0944,
+    "output_tokens": 2467
+  },
+  "passages": [
+    {
+      "from": "sn23.3:1.1",
+      "to": "sn23.3:1.4",
+      "en": "The Buddha was staying at Sāvatthī. A monk named Rādha sat down to one side and said to him:\n\n\"Sir, people talk about 'the end of the rope that ties us to existence.' What is the rope that ties us to existence? And what is the end of it?\"",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho āyasmā rādho bhagavantaṁ etadavoca: “‘bhavanettinirodho, bhavanettinirodho’ti, bhante, vuccati. Katamā nu kho, bhante, bhavanetti, katamo bhavanettinirodho”ti?",
+      "sujato": "At Sāvatthī. Seated to one side, Venerable Rādha said to the Buddha: “Sir, they speak of this thing called ‘the cessation of the leash to existence’. What is the leash to existence? And what is the cessation of the leash to existence?”"
+    },
+    {
+      "from": "sn23.3:1.5",
+      "to": "sn23.3:1.7",
+      "en": "\"Rādha, take the **body**. There's the desire for it, the greed for it, the delight in it, and the craving for it. There's getting attached to it and clinging to it. And there are the ways the mind fixes on it, insists on it, and keeps leaning toward it deep down.\n\n\"This is called the rope that ties us to existence. When all of these end, that's the end of the rope.",
+      "pali": "“Rūpe kho, rādha, yo chando yo rāgo yā nandī yā taṇhā ye upayupādānā cetaso adhiṭṭhānābhinivesānusayā— ayaṁ vuccati bhavanetti. Tesaṁ nirodho bhavanettinirodho.",
+      "sujato": "“Rādha, any desire, greed, relishing, and craving for form; and any attraction, grasping, mental fixation, insistence, and underlying tendencies— this is called the leash to existence. Their cessation is the cessation of the leash to existence."
+    },
+    {
+      "from": "sn23.3:1.8",
+      "to": "sn23.3:1.13",
+      "en": "\"It's the same with **feelings**, with **perceptions**, with **impulses**, and with **awareness**. For each one, there's the desire, the greed, the delight, and the craving. There's getting attached and clinging. And there are the ways the mind fixes on it, insists on it, and keeps leaning toward it deep down.\n\n\"This is called the rope that ties us to existence. When all of these end, that's the end of the rope.\"",
+      "pali": "Vedanāya … saññāya … saṅkhāresu … viññāṇe yo chando …pe… adhiṭṭhānābhinivesānusayā— ayaṁ vuccati bhavanetti. Tesaṁ nirodho bhavanettinirodho”ti.",
+      "sujato": "Any desire, greed, relishing, and craving for feeling … perception … choices … consciousness; and any attraction, grasping, mental fixation, insistence, and underlying tendencies— this is called the leash to existence. Their cessation is the cessation of the leash to existence.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn23.3:1.14",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn23.3:1.1",
+        "problem": "\"The leash to existence\" is Sujato's own phrase for bhavanetti, and it is not natural plain English.",
+        "pali": "bhavanettinirodho; bhavanetti",
+        "before": "The Buddha was staying at Sāvatthī. A monk named Rādha sat down to one side and said to him:\n\n\"Sir, people talk about 'the end of the leash to existence.' What is the leash to existence? And what is the end of it?\""
+      },
+      {
+        "from": "sn23.3:1.5",
+        "problem": "It repeats Sujato's phrase \"the leash to existence\" for bhavanetti, so it needs the same new wording as the question.",
+        "pali": "ayaṁ vuccati bhavanetti. Tesaṁ nirodho bhavanettinirodho.",
+        "before": "\"Rādha, take the **body**. There's the desire for it, the greed for it, the delight in it, and the craving for it. There's getting attached to it and clinging to it. And there are the ways the mind fixes on it, insists on it, and keeps leaning toward it deep down.\n\n\"This is called the leash to existence. When all of these end, that's the end of the leash to existence."
+      },
+      {
+        "from": "sn23.3:1.8",
+        "problem": "It repeats Sujato's phrase \"the leash to existence\" for bhavanetti, so it needs the same new wording as the question.",
+        "pali": "ayaṁ vuccati bhavanetti. Tesaṁ nirodho bhavanettinirodho",
+        "before": "\"It's the same with **feelings**, with **perceptions**, with **impulses**, and with **awareness**. For each one, there's the desire, the greed, the delight, and the craving. There's getting attached and clinging. And there are the ways the mind fixes on it, insists on it, and keeps leaning toward it deep down.\n\n\"This is called the leash to existence. When all of these end, that's the end of the leash to existence.\""
+      }
+    ],
+    "open_questions": [
+      "Bhavanetti: netti can mean a leash or cord, or more abstractly 'that which leads on' (to existence). 'Leash' keeps the image and agrees with Sujato, but 'what leads to existence' is also possible.",
+      "Upayupādānā cetaso adhiṭṭhānābhinivesānusayā: cetaso ('of the mind') could go with the whole compound or only with what follows it. This draft attaches it to the fixing, insisting and underlying tendencies.",
+      "Anusaya (underlying tendency) is given as 'keeps leaning toward it deep down'. Check that this is clear enough and matches the wording used in other talks.",
+      "Bhavanetti: netti comes from a verb meaning 'to lead', so the word can mean 'what leads to existence' (or to another life) as well as a cord or rope. The corrections use 'the rope that ties us to existence'. Is the rope image the better choice here?",
+      "The title still says 'The Leash That Ties Us to Existence'. If the corrections are accepted, it should change to match, for example 'The Rope That Ties Us to Existence'."
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "uid": "sn1.11",
+  "status": "AI draft, not reviewed",
+  "title": "The Garden of Delight",
+  "subtitle": "One god praises the pleasures of heaven, and another god answers. Told in plain modern English.",
+  "pali_name": "Nandanasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "happiness",
+    "gods",
+    "peace"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:41:00.127Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.129,
+    "output_tokens": 3878
+  },
+  "passages": [
+    {
+      "from": "sn1.11:1.1",
+      "to": "sn1.11:1.6",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery given by Anāthapiṇḍika. He called to the monks, \"Monks!\"\n\n\"Yes, sir,\" they answered.\n\nThe Buddha said:",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tatra kho bhagavā bhikkhū āmantesi: “bhikkhavo”ti. “Bhadante”ti te bhikkhū bhagavato paccassosuṁ. Bhagavā etadavoca:",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. There the Buddha addressed the mendicants, “Mendicants!” “Venerable sir,” they replied. The Buddha said this:"
+    },
+    {
+      "from": "sn1.11:2.1",
+      "to": "sn1.11:2.1",
+      "en": "\"Once, monks, a god from the heaven of the Thirty-Three was in the Garden of Delight. Heavenly nymphs were all around her, and she was enjoying herself, surrounded by the heavenly pleasures of all five senses. Then she spoke this verse:",
+      "pali": "“Bhūtapubbaṁ, bhikkhave, aññatarā tāvatiṁsakāyikā devatā nandane vane accharāsaṅghaparivutā dibbehi pañcahi kāmaguṇehi samappitā samaṅgībhūtā paricārayamānā tāyaṁ velāyaṁ imaṁ gāthaṁ abhāsi:",
+      "sujato": "“Once upon a time, mendicants, a certain deity of the company of the thirty-three was amusing themselves in the Garden of Delight, escorted by a band of nymphs, and supplied and provided with the five kinds of heavenly sensual stimulation. On that occasion she spoke this verse:"
+    },
+    {
+      "from": "sn1.11:3.1",
+      "to": "sn1.11:3.4",
+      "en": "> 'No one knows what happiness is  \n> if they haven't seen the Garden of Delight,  \n> the home of those heavenly men,  \n> the famous Thirty.'",
+      "pali": "‘Na te sukhaṁ pajānanti, ye na passanti nandanaṁ; Āvāsaṁ naradevānaṁ, tidasānaṁ yasassinan’ti.",
+      "sujato": "‘They don’t know pleasure who don’t see the Garden of Delight! It’s the abode of lordly gods, the glorious host of Thirty!’"
+    },
+    {
+      "from": "sn1.11:4.1",
+      "to": "sn1.11:4.1",
+      "en": "\"When she had said this, monks, another god answered her with a verse:",
+      "pali": "Evaṁ vutte, bhikkhave, aññatarā devatā taṁ devataṁ gāthāya paccabhāsi:",
+      "sujato": "When they had spoken, another deity replied with this verse:"
+    },
+    {
+      "from": "sn1.11:5.1",
+      "to": "sn1.11:5.6",
+      "en": "> 'You fool, you don't know  \n> what the awakened ones say:  \n> Everything that is formed is impermanent.  \n> Its nature is to arise and pass away.  \n> It arises, and then it ends.  \n> When all of it grows still, that is happiness.'\"",
+      "pali": "‘Na tvaṁ bāle pajānāsi, yathā arahataṁ vaco; Aniccā sabbasaṅkhārā, uppādavayadhammino; Uppajjitvā nirujjhanti, tesaṁ vūpasamo sukho’”ti.",
+      "sujato": "‘Fool, don’t you understand the saying of the perfected ones: All conditions are impermanent, their nature is to rise and fall; having arisen, they cease; their settling is such bliss.’”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.11:2.1",
+        "problem": "\"Every pleasure ... that heaven has\" overstates the Pāli, which says only that she was provided with the five kinds of heavenly pleasure, and \"a band of ... nymphs\" and \"supplied with\" repeat Sujato's wording.",
+        "pali": "accharāsaṅghaparivutā dibbehi pañcahi kāmaguṇehi samappitā samaṅgībhūtā paricārayamānā",
+        "before": "\"Once, monks, a god from the heaven of the Thirty-Three was in the Garden of Delight. A band of heavenly nymphs surrounded her, and she was enjoying herself, supplied with every pleasure of the five senses that heaven has. Then she spoke this verse:"
+      },
+      {
+        "from": "sn1.11:3.1",
+        "problem": "\"Lordly gods\" is Sujato's phrase and does not show the word nara (\"man\") in naradevānaṁ.",
+        "pali": "Āvāsaṁ naradevānaṁ, tidasānaṁ yasassinan",
+        "before": "> 'No one knows what happiness is  \n> if they haven't seen the Garden of Delight,  \n> the home of those lordly gods,  \n> the glorious Thirty.'"
+      }
+    ],
+    "open_questions": [
+      "The first god's gender: devatā is a grammatically feminine word used for gods of either sex, and the Pāli doesn't settle it. The draft uses 'she', supported by the feminine vocative 'bāle' ('fool') in the reply, though that may only agree with the word devatā. The nymphs (accharā) around the god could suggest a male god.",
+      "'Tidasa' in the verse literally means 'thirty', a poetic round number for the gods of the Thirty-Three. The draft keeps 'the glorious Thirty' beside 'the Thirty-Three' in the prose. A reader may wonder about the mismatch.",
+      "'Naradevānaṁ' is literally 'man-gods' or 'gods among men'. The draft reads it as 'lordly gods', since it describes the gods of the Thirty-Three.",
+      "'Na tvaṁ bāle pajānāsi' can be read as a statement ('you don't know') or a question ('don't you know?'). The draft takes it as a statement, matching 'na te sukhaṁ pajānanti' in the first verse.",
+      "'Sabbasaṅkhārā' here means all conditioned things, not only the 'impulses' of the five khandhas, so the draft says 'everything that is formed' and not the house word.",
+      "'Sukha' is translated 'happiness' in both verses so that the second god's answer clearly picks up the first god's word. 'Pleasure' would fit the first verse and 'bliss' the last, but would hide the echo.",
+      "'Arahataṁ' (the arahants) is translated 'the awakened ones', following the published talks' 'fully awakened'. This could be confused with Buddhas only.",
+      "Is the first god male or female? The feminine forms (devatā, parivutā, bāle) may only follow the grammatical gender of devatā, which can be used for a god of either sex, and the retinue of nymphs may suggest a male god. The draft's \"she\" and \"her\" in 2.1 and 4.1 follow the grammar.",
+      "How should naradevānaṁ (3.3) be read: \"male gods\" or \"heavenly men\", or more loosely as a title of honour, \"lordly gods\"? The correction uses \"heavenly men\".",
+      "Tidasa (\"Thirty\", 3.4) is a round-number name for the gods of the Thirty-Three named in 2.1. Should a short note tell readers that these are the same gods?"
+    ]
+  }
+}

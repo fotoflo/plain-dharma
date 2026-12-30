@@ -1,0 +1,53 @@
+{
+  "uid": "ja53",
+  "status": "AI draft, not reviewed",
+  "title": "The Full Cups",
+  "subtitle": "A short verse from a story of the Buddha's past lives, about drinks that are praised but left untouched. Told in plain modern English.",
+  "pali_name": "3. Puṇṇapātijātaka",
+  "category": "Everyday life",
+  "tags": [
+    "honesty",
+    "alcohol",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:30:49.959Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.067,
+    "output_tokens": 1806
+  },
+  "passages": [
+    {
+      "from": "ja53:1.1",
+      "to": "ja53:1.4",
+      "en": "> \"The cups are still just as full,  \n> but the talk tells a different story.  \n> That's how I can tell  \n> this isn't good liquor.\"",
+      "pali": "“Tatheva puṇṇā pātiyo, aññāyaṁ vattate kathā; Ākāraṇena jānāmi, na cāyaṁ bhaddikā surā”ti.",
+      "sujato": "The cups stay just as full, while the ignorant talk goes on. For this reason I know this is not an excellent beer."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja53:2.1",
+      "pali": "Puṇṇapātijātakaṁ tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "aññāyaṁ (1.2): I read this as aññā ayaṁ, 'this talk is other', meaning that what is said doesn't match the full cups. Sujato takes it as 'ignorant talk'. The contrast with the untouched cups and the feminine kathā support the first reading.",
+      "surā (1.4): I use 'liquor', a general word for strong drink. Sujato has 'beer', which may be closer to how surā was brewed. Should the site settle on one word?",
+      "The verse doesn't name its speaker or tell the story. In the traditional prose commentary, a wise man sees through crooks who praise drugged liquor but don't drink it. That prose isn't in the segments, so I left it out of the translation. The subtitle's 'praised' and 'left untouched' lean on it. Would you like an italic note giving the background?",
+      "ja53:1.2 aññāyaṁ: the draft takes it as aññā ayaṁ ('this talk is something else', so the praise doesn't match the untouched cups). Sujato takes it as 'ignorant talk'. The draft's reading fits the grammar and the story better, but a Pāli reader should confirm it.",
+      "ja53:1.3 ākāraṇena: the draft takes it as 'by this sign or reason' ('That's how I can tell'). The form could also be read as a-kāraṇena ('without reason'), which doesn't suit the context. Please confirm the reading."
+    ]
+  }
+}

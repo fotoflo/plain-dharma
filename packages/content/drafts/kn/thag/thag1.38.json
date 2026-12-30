@@ -1,0 +1,59 @@
+{
+  "uid": "thag1.38",
+  "status": "AI draft, not reviewed",
+  "title": "Gavampati and the River",
+  "subtitle": "A short verse about a monk who made a river stand still. Told in plain modern English.",
+  "pali_name": "Gavampatittheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "gods"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:09:54.109Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.066,
+    "output_tokens": 1689
+  },
+  "passages": [
+    {
+      "from": "thag1.38:1.1",
+      "to": "thag1.38:1.4",
+      "en": "> With his psychic power he made the Sarabhū River stand still.  \n> He is Gavampati, who holds on to nothing and is not stirred by craving.  \n> He is a great sage who has got past every tie  \n> and crossed to the far shore of existence, and the gods bow to him.",
+      "pali": "“Yo iddhiyā sarabhuṁ aṭṭhapesi, So gavampati asito anejo; Taṁ sabbasaṅgātigataṁ mahāmuniṁ, Devā namassanti bhavassa pāragun”ti.",
+      "sujato": "His psychic power made the Sarabhū River stand still; Gavampati is unbound and unperturbed. The gods bow to that great sage, <j>who has slipped all chains, and gone beyond rebirth."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.38:1.5",
+      "pali": "… Gavampatitthero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.38:1.1",
+        "problem": "\"For he has crossed\" adds a reason the Pāli does not state: crossing to the far shore is one more description of the sage the gods bow to, alongside getting past every tie.",
+        "pali": "Taṁ sabbasaṅgātigataṁ mahāmuniṁ, Devā namassanti bhavassa pāragun",
+        "before": "> With his psychic power he made the Sarabhū River stand still.  \n> He is Gavampati, who holds on to nothing and is not stirred by craving.  \n> He is a great sage who has got past every tie,  \n> and the gods bow to him, for he has crossed to the far shore of existence."
+      }
+    ],
+    "open_questions": [
+      "\"Anejo\" literally means \"unstirred\" or \"without agitation\". The tradition commonly explains ejā as craving, so I wrote \"not stirred by craving\". Sujato has the more general \"unperturbed\". If you want only the bare word, use \"is not shaken\".",
+      "\"Bhavassa pāragu\" is literally \"gone to the far shore of existence (bhava)\". I kept the image. Sujato takes bhava here as rebirth: \"gone beyond rebirth\".",
+      "\"Asito\" is read as \"not attached, not leaning on anything\" (a + sita), which fits the context, and not as the word for \"dark\" that is spelled the same way.",
+      "The verse does not name its speaker. It talks about Gavampati in the third person, and the tradition attributes it to the Buddha praising him. I left the speaker out because the source text given does not say.",
+      "\"Anejo\" literally means unstirred or unshaken. The draft's \"not stirred by craving\" takes ejā in its usual explained sense of craving. Should the verse name craving, or just say that nothing stirs him?"
+    ]
+  }
+}

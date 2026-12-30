@@ -1,0 +1,77 @@
+{
+  "uid": "thag5.7",
+  "status": "AI draft, not reviewed",
+  "title": "Washing Away the Bad",
+  "subtitle": "A monk named Gayākassapa remembers trying to rinse off his past in a river, and says what really washed him clean. Told in plain modern English.",
+  "pali_name": "Gayākassapattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "belief",
+    "eightfold path",
+    "freedom",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:17:42.301Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1013,
+    "output_tokens": 2644
+  },
+  "passages": [
+    {
+      "from": "thag5.7:1.1",
+      "to": "thag5.7:2.4",
+      "en": "> \"At dawn, at noon, and at dusk,  \n> three times a day,  \n> I went down into the water at Gayā,  \n> at the Gayā spring festival.\n\n> \"'Whatever bad things I did  \n> in earlier lives,  \n> I'm washing them away, here and now.'  \n> That's what I used to believe.",
+      "pali": "“Pāto majjhanhikaṁ sāyaṁ, tikkhattuṁ divasassahaṁ; Otariṁ udakaṁ sohaṁ, gayāya gayaphagguyā. ‘Yaṁ mayā pakataṁ pāpaṁ, pubbe aññāsu jātisu; Taṁ dānīdha pavāhemi’, evaṁdiṭṭhi pure ahuṁ.",
+      "sujato": "Three times a day— morning, midday, and evening— I plunged into the water at Gayā for the Gayā spring festival. “Any bad things I’ve done in previous lives, I’ll now rinse away right here”— such was the view I used to hold."
+    },
+    {
+      "from": "thag5.7:3.1",
+      "to": "thag5.7:3.4",
+      "en": "> \"Then I heard words that were spoken well,  \n> lines full of truth and meaning.  \n> What they meant was real, and just as things are,  \n> and I thought it over carefully.",
+      "pali": "Sutvā subhāsitaṁ vācaṁ, dhammatthasahitaṁ padaṁ; Tathaṁ yāthāvakaṁ atthaṁ, yoniso paccavekkhisaṁ.",
+      "sujato": "Having heard the fine words, a passage meaningful and principled, I rationally reflected on the true, essential goal."
+    },
+    {
+      "from": "thag5.7:4.1",
+      "to": "thag5.7:5.4",
+      "en": "> \"Now I've washed off everything bad.  \n> I'm spotless, clean, and pure,  \n> a pure heir of the one who is pure,  \n> the Buddha's own true son.\n\n> \"I went down into the stream with eight parts,  \n> and I washed all the bad away.  \n> I've gained the three knowledges.  \n> I've done what the Buddha taught.\"\n\n*(The stream is the Noble Eightfold Path. The three knowledges are remembering past lives, seeing how beings die and are born again, and knowing that everything that clouds the mind has ended.)*",
+      "pali": "Ninhātasabbapāpomhi, nimmalo payato suci; Suddho suddhassa dāyādo, putto buddhassa oraso. Ogayhaṭṭhaṅgikaṁ sotaṁ, sabbapāpaṁ pavāhayiṁ; Tisso vijjā ajjhagamiṁ, kataṁ buddhassa sāsanan”ti.",
+      "sujato": "I’ve washed away all bad things; I’m stainless, clean, pristine; the pure heir of the pure one, a bosom son of the Buddha. When I plunged into the eightfold stream, all bad things were rinsed away. I’ve attained the three knowledges and fulfilled the Buddha’s instructions."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag5.7:5.5",
+      "pali": "… Gayākassapo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag5.7:1.1",
+        "problem": "The second verse is still Gayākassapa speaking, but it lacks the opening double quote mark that each new paragraph of a running quotation needs, so his remembered words look like someone else's speech.",
+        "pali": "‘Yaṁ mayā pakataṁ pāpaṁ … Taṁ dānīdha pavāhemi’, evaṁdiṭṭhi pure ahuṁ",
+        "before": "> \"At dawn, at noon, and at dusk,  \n> three times a day,  \n> I went down into the water at Gayā,  \n> at the Gayā spring festival.\n\n> 'Whatever bad things I did  \n> in earlier lives,  \n> I'm washing them away, here and now.'  \n> That's what I used to believe."
+      }
+    ],
+    "open_questions": [
+      "1.4 gayaphagguyā: taken as the spring festival held at Gayā in the month of Phagguna, as Sujato does. It could also be read as the name of the bathing place or of the sacred date itself.",
+      "3.2 dhammatthasahitaṁ: read as 'connected with truth (dhamma) and meaning (attha)'. Dhamma here could also be 'the teaching', and attha could be 'the goal' or 'benefit'.",
+      "3.3 atthaṁ: read as the meaning of the words he heard. Sujato takes it as the 'goal'. The verb paccavekkhisaṁ (reflected on) and the preceding line about well-spoken words fit 'meaning' well, but both are possible.",
+      "4.4 putto oraso: literally 'a son born of the breast', an idiom for a true, legitimate son. Rendered as 'own true son', which loses the image of the breast.",
+      "5.1 aṭṭhaṅgikaṁ sotaṁ: the Pāli says only 'the eightfold stream'. The closing note identifies it as the Noble Eightfold Path and lists the three knowledges, neither of which the verse spells out.",
+      "gayaphagguyā (1.4): the draft takes this as the spring festival at Gayā (the Phagguna season), as Sujato does. Could it instead name the bathing place or the Phaggu river at Gayā?",
+      "The subtitle says he bathed \"in a river\", but the Pāli says only udakaṁ, \"water\", at Gayā. Should the subtitle say \"in the water at Gayā\" instead?"
+    ]
+  }
+}

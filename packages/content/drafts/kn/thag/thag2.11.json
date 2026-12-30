@@ -1,0 +1,68 @@
+{
+  "uid": "thag2.11",
+  "status": "AI draft, not reviewed",
+  "title": "Learning Grows from Listening",
+  "subtitle": "A short poem by the senior monk Mahācunda, on how learning leads to happiness and where a monk should live. Told in plain modern English.",
+  "pali_name": "Mahācundattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "wisdom",
+    "solitude",
+    "community",
+    "mindfulness",
+    "happiness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:13:57.597Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0729,
+    "output_tokens": 1831
+  },
+  "passages": [
+    {
+      "from": "thag2.11:1.1",
+      "to": "thag2.11:1.4",
+      "en": "> \"Wanting to listen makes your learning grow,  \n> and learning makes your wisdom grow.  \n> Through wisdom you come to know the goal,  \n> and the goal, once known, brings happiness.",
+      "pali": "“Sussūsā sutavaddhanī, sutaṁ paññāya vaddhanaṁ; Paññāya atthaṁ jānāti, ñāto attho sukhāvaho.",
+      "sujato": "It’s from eagerness to learn that learning grows; when you’re learned, wisdom grows; by wisdom, you know the goal; knowing the goal brings happiness."
+    },
+    {
+      "from": "thag2.11:2.1",
+      "to": "thag2.11:2.4",
+      "en": "> \"Stay in places far from others,  \n> and practice to get free of the chains.  \n> If you don't come to enjoy it there,  \n> live among the community of monks, guarding yourself and staying mindful.\"",
+      "pali": "Sevetha pantāni senāsanāni, Careyya saṁyojanavippamokkhaṁ; Sace ratiṁ nādhigaccheyya tattha, Saṅghe vase rakkhitatto satimā”ti.",
+      "sujato": "You should frequent remote lodgings and practice to be released from fetters. If you don’t find enjoyment there, live in the Saṅgha, self-protected and mindful."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.11:2.5",
+      "pali": "… Mahācundo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.11:1.1",
+        "problem": "\"What the teaching is for\" brings in \"the teaching\", which the Pāli does not mention: it says only that you know the attha (goal, meaning or good), and that this, once known, brings happiness.",
+        "pali": "Paññāya atthaṁ jānāti, ñāto attho sukhāvaho",
+        "before": "> \"Wanting to listen makes your learning grow,  \n> and learning makes your wisdom grow.  \n> Through wisdom you know what the teaching is for,  \n> and knowing that brings happiness."
+      }
+    ],
+    "open_questions": [
+      "1.3-1.4: attha can mean 'meaning', 'benefit' or 'goal'. I used 'what the teaching is for', which leans toward 'goal'. 'The teaching' is supplied to make the line clear; the Pāli has only attha. An alternative is 'Through wisdom you know the meaning, and knowing the meaning brings happiness.'",
+      "1.1: sussūsā is literally the wish to listen, and by extension eagerness to learn or obedience to a teacher. I kept the literal sense.",
+      "2.2: saṁyojana (fetters) is given as 'the chains', matching 'you've broken the chains' in 'How to Stop Bad Thoughts'. The verse doesn't say what the chains are, so no note was added.",
+      "In 1.3 and 1.4, attha can mean the goal, the meaning (of what was learned), or what is good for you. The correction uses \"the goal\"; a Pāli reader should decide whether \"the meaning\" fits better after sutaṁ (what has been heard)."
+    ]
+  }
+}

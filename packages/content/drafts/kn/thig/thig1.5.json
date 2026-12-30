@@ -1,0 +1,53 @@
+{
+  "uid": "thig1.5",
+  "status": "AI draft, not reviewed",
+  "title": "Tissā, Don't Miss Your Chance",
+  "subtitle": "A four-line poem urging a nun named Tissā to practice while she can. Told in plain modern English.",
+  "pali_name": "Aññatarātissātherīgāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "effort",
+    "heaven and hell",
+    "women"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:03:03.559Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.056,
+    "output_tokens": 1245
+  },
+  "passages": [
+    {
+      "from": "thig1.5:1.1",
+      "to": "thig1.5:1.4",
+      "en": "> \"Tissā, put your effort into good qualities.  \n> Don't let this chance go by.  \n> People who miss their chance are full of grief  \n> when they land in hell.\"",
+      "pali": "“Tisse yuñjassu dhammehi, khaṇo taṁ mā upaccagā; Khaṇātītā hi socanti, nirayamhi samappitā”ti.",
+      "sujato": "Tissā, apply yourself to good qualities— don’t let the moment pass you by. For if you miss your moment, you’ll grieve when sent to hell."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig1.5:2.1",
+      "pali": "… Aññatarā tissā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "\"Dhammehi\" (1.1) is plural, so it is read as the good qualities a person develops in practice, not \"the teaching\". The verse does not say which qualities.",
+      "\"Khaṇo\" (1.2) means a moment or opportunity. It is translated as \"chance\"; the tradition often takes it as the rare chance to be born human when a Buddha's teaching is available, but the verse does not say so.",
+      "The verse does not name its speaker. It is addressed to Tissā, and the closing \"ti\" marks it as quoted speech. The tradition often takes such verses as the Buddha's words to the nun, which she then repeated. The speaker is left unnamed here.",
+      "Lines 1.3 and 1.4 are in the third person plural in the Pāli (\"those who have missed the moment grieve\"), so the translation says \"people\", where Sujato has \"you\".",
+      "thig1.5:1.1 `yuñjassu dhammehi`: the Pāli has only 'dhammas', with no word for 'good'. The draft reads it as good qualities to develop, as Sujato does. It could also mean the teachings or practices Tissā should devote herself to. Should 'good qualities' stand, or would 'the teaching' or 'the practice' be better?"
+    ]
+  }
+}

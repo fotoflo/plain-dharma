@@ -1,0 +1,82 @@
+{
+  "uid": "sn12.54",
+  "status": "AI draft, not reviewed",
+  "title": "The Oil Lamp",
+  "subtitle": "The Buddha compares craving to a lamp that burns only as long as someone keeps feeding it. Told in plain modern English.",
+  "pali_name": "Dutiyasaṁyojanasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "suffering",
+    "cause and effect"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:41:45.887Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0978,
+    "output_tokens": 2376
+  },
+  "passages": [
+    {
+      "from": "sn12.54:1.1",
+      "to": "sn12.54:1.4",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Imagine an oil lamp, monks, burning because of its oil and its wick. From time to time, a man pours in more oil and tends the wick. With that to feed on, and that as its fuel, the lamp would burn for a very long time.",
+      "pali": "Sāvatthiyaṁ viharati. “Seyyathāpi, bhikkhave, telañca paṭicca vaṭṭiñca paṭicca telappadīpo jhāyeyya. Tatra puriso kālena kālaṁ telaṁ āsiñceyya vaṭṭiṁ upasaṁhareyya. Evañhi so, bhikkhave, telappadīpo tadāhāro tadupādāno ciraṁ dīghamaddhānaṁ jaleyya.",
+      "sujato": "At Sāvatthī. “Mendicants, suppose an oil lamp depended on oil and a wick to burn. And from time to time someone would pour oil in and adjust the wick. Fed and fuelled by that, the oil lamp would burn for a long time."
+    },
+    {
+      "from": "sn12.54:1.5",
+      "to": "sn12.54:1.7",
+      "en": "\"It's the same with the things that can chain you. When you keep looking at what's enjoyable in them, craving grows.\n\n\"Craving leads to clinging. Clinging builds momentum toward another life. That momentum leads to birth. And birth leads to aging and death, along with grief, pain, and despair. That is how all this suffering comes about.",
+      "pali": "Evameva kho, bhikkhave, saṁyojaniyesu dhammesu assādānupassino viharato taṇhā pavaḍḍhati. Taṇhāpaccayā upādānaṁ …pe… evametassa kevalassa dukkhakkhandhassa samudayo hoti.",
+      "sujato": "In the same way, there are things that tighten the fetters. When you concentrate on the gratification provided by these things, your craving grows. Craving is a requirement for grasping. … That is how this entire mass of suffering originates."
+    },
+    {
+      "from": "sn12.54:2.1",
+      "to": "sn12.54:2.3",
+      "en": "\"Now imagine an oil lamp burning because of its oil and its wick, but no one pours in more oil or tends the wick from time to time. Once the old fuel was used up, with no more brought to it, the lamp would have nothing to feed on, and it would go out.",
+      "pali": "Seyyathāpi, bhikkhave, telañca paṭicca vaṭṭiñca paṭicca telappadīpo jhāyeyya. Tatra puriso na kālena kālaṁ telaṁ āsiñceyya na vaṭṭiṁ upasaṁhareyya. Evañhi so, bhikkhave, telappadīpo purimassa ca upādānassa pariyādānā aññassa ca anupahārā anāhāro nibbāyeyya.",
+      "sujato": "Suppose an oil lamp depended on oil and a wick to burn. And no one would pour oil in and adjust the wick from time to time. As the original fuel is used up and no more is added, the oil lamp would be extinguished due to not being fed."
+    },
+    {
+      "from": "sn12.54:2.4",
+      "to": "sn12.54:2.6",
+      "en": "\"It's the same with the things that can chain you. When you keep looking at what's wrong with them, craving ends.\n\n\"When craving ends, clinging ends. When clinging ends, there's no more momentum toward another life. With no momentum, there is no birth. And with no birth, there is no aging and death, no grief, pain, or despair. That is how all this suffering ends.\"",
+      "pali": "Evameva kho, bhikkhave, saṁyojaniyesu dhammesu ādīnavānupassino viharato taṇhā nirujjhati. Taṇhānirodhā upādānanirodho …pe… evametassa kevalassa dukkhakkhandhassa nirodho hotī”ti.",
+      "sujato": "In the same way, there are things that tighten the fetters. When you concentrate on the drawbacks of these things, your craving ceases. When craving ceases, grasping ceases. … That is how this entire mass of suffering ceases.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn12.54:2.7",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn12.54:1.1",
+        "problem": "\"Fed and fueled like that\" is almost word for word Sujato's \"Fed and fuelled by that\", so it needs its own plain wording.",
+        "pali": "tadāhāro tadupādāno ciraṁ dīghamaddhānaṁ jaleyya",
+        "before": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Imagine an oil lamp, monks, burning because of its oil and its wick. From time to time, a man pours in more oil and tends the wick. Fed and fueled like that, the lamp would burn for a very long time."
+      }
+    ],
+    "open_questions": [
+      "\"Saṁyojaniyesu dhammesu\" (1.5, 2.4) is read as \"things that can chain you\", meaning things that are a basis for the fetters. Sujato has things that \"tighten the fetters\". The Pāli does not say here which things are meant, so the translation leaves it open.",
+      "\"Vaṭṭiṁ upasaṁhareyya\" (1.3, 2.2) could mean adjusting the wick or supplying a new one. \"Tends the wick\" is meant to allow either.",
+      "\"Upādāna\" means both the lamp's fuel (1.4, 2.3) and clinging (1.6, 2.5). The English uses \"fuel\" and \"clinging\", so the wordplay is lost. A short italic note could point it out if wanted.",
+      "The Pāli abbreviates the chain after clinging (…pe…) at 1.6 and 2.5. The missing links are filled in from the standard formula, with the list of sorrows shortened to \"grief, pain, and despair\" as in the published talks.",
+      "In 1.3 and 2.2, does \"vaṭṭiṁ upasaṁhareyya\" mean tending or adjusting the wick (as in the draft and Sujato), or supplying more wick? The verb literally means to bring up or bring to, and \"aññassa ca anupahārā\" (no more being brought) in 2.3 may favour supplying it.",
+      "In 1.4 and 2.3, \"upādāna\" means the lamp's fuel, and it is the same word translated as \"clinging\" in 1.6 and 2.5. The English hides this link. Should a short italic note point it out?"
+    ]
+  }
+}

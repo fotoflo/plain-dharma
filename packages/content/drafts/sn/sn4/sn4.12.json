@@ -1,0 +1,86 @@
+{
+  "uid": "sn4.12",
+  "status": "AI draft, not reviewed",
+  "title": "Why Do You Roar Like a Lion?",
+  "subtitle": "Māra tries to shake the Buddha's confidence in front of a big crowd. Told in plain modern English.",
+  "pali_name": "Kinnusīhasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:05:05.097Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1185,
+    "output_tokens": 3408
+  },
+  "passages": [
+    {
+      "from": "sn4.12:1.1",
+      "to": "sn4.12:1.2",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery given by Anāthapiṇḍika. He was teaching, with a large crowd gathered around him.",
+      "pali": "Ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena bhagavā mahatiyā parisāya parivuto dhammaṁ deseti.",
+      "sujato": "At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Now, at that time the Buddha was teaching Dhamma, surrounded by a large assembly."
+    },
+    {
+      "from": "sn4.12:2.1",
+      "to": "sn4.12:2.4",
+      "en": "Then Māra thought, \"That holy man Gotama is teaching, with a large crowd gathered around him. Why don't I go over there and cloud their sight?\"\n\n*(Māra is the tempter in these talks, the one who tries to keep people from waking up.)*\n\nSo Māra, the Wicked One, went up to the Buddha and spoke to him in verse:",
+      "pali": "Atha kho mārassa pāpimato etadahosi: “ayaṁ kho samaṇo gotamo mahatiyā parisāya parivuto dhammaṁ deseti. Yannūnāhaṁ yena samaṇo gotamo tenupasaṅkameyyaṁ vicakkhukammāyā”ti. Atha kho māro pāpimā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ gāthāya ajjhabhāsi:",
+      "sujato": "Then Māra thought, “The ascetic Gotama is teaching Dhamma, surrounded by a large assembly. Why don’t I go and pull the wool over their eyes?” Then Māra the Wicked went up to the Buddha and addressed him in verse:"
+    },
+    {
+      "from": "sn4.12:3.1",
+      "to": "sn4.12:3.4",
+      "en": "> \"Why do you roar like a lion,  \n> so sure of yourself in front of the crowd?  \n> There's someone here to wrestle you.  \n> Do you think you've already won?\"",
+      "pali": "“Kinnu sīhova nadasi, parisāyaṁ visārado; Paṭimallo hi te atthi, vijitāvī nu maññasī”ti.",
+      "sujato": "“Why now do you roar like a lion? You’re so self-assured in the assembly! For there is someone who’ll wrestle with you, so why do you imagine you’re the victor?”"
+    },
+    {
+      "from": "sn4.12:4.1",
+      "to": "sn4.12:4.4",
+      "en": "The Buddha answered:\n\n> \"Great heroes do roar,  \n> sure of themselves in front of any crowd.  \n> Buddhas, who have come into their power,  \n> have crossed beyond craving in this world.\"\n\n*(The original says \"Tathāgatas.\" \"The Tathāgata\" is the Buddha's name for himself and for every Buddha: someone who finds the way when no one else knows it, and teaches it.)*",
+      "pali": "“Nadanti ve mahāvīrā, parisāsu visāradā; Tathāgatā balappattā, tiṇṇā loke visattikan”ti.",
+      "sujato": "“The great heroes they roar, self-assured in the assemblies. The Realized One, attained to power, has crossed over clinging to the world.”"
+    },
+    {
+      "from": "sn4.12:5.1",
+      "to": "sn4.12:5.1",
+      "en": "Then Māra, the Wicked One, thought, \"The Buddha knows who I am! The Holy One knows who I am!\" Miserable and downhearted, he vanished on the spot.",
+      "pali": "Atha kho māro pāpimā “jānāti maṁ bhagavā, jānāti maṁ sugato”ti dukkhī dummano tatthevantaradhāyīti.",
+      "sujato": "Then Māra the Wicked, thinking, “The Buddha knows me! The Holy One knows me!” miserable and sad, vanished right there."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn4.12:4.1",
+        "problem": "\"Clinging to the world\" follows Sujato's wording and uses the house word for upādāna, but visattikā is a word for craving, and loke is \"in the world\".",
+        "pali": "tiṇṇā loke visattikan",
+        "before": "The Buddha answered:\n\n> \"Great heroes do roar,  \n> sure of themselves in front of any crowd.  \n> Buddhas, who have come into their power,  \n> have crossed beyond clinging to the world.\"\n\n*(The original says \"Tathāgatas.\" \"The Tathāgata\" is the Buddha's name for himself and for every Buddha: someone who finds the way when no one else knows it, and teaches it.)*"
+      }
+    ],
+    "open_questions": [
+      "2.3 vicakkhukammāya: literally 'for making (them) without eyes', so to blind or confuse. The Pāli doesn't say whose sight is meant. I followed the usual reading, that Māra is after the crowd, and wrote 'cloud their sight'.",
+      "3.4 vijitāvī nu maññasi: nu marks a question. I read it as 'Do you think you've already won?', where Sujato has 'why do you imagine you're the victor?'. 'Already' is added to bring out the past sense of vijitāvī.",
+      "4.3-4.4 Tathāgatā ... tiṇṇā: these forms are plural, matching mahāvīrā, so I translated 'Buddhas ... have crossed', where Sujato has the singular 'The Realized One'.",
+      "4.4 visattikā: a word for craving as something that sticks or entangles. I used 'clinging', though the house word 'clinging' normally stands for upādāna. 'Craving for the world' is the alternative.",
+      "4.1: the Pāli doesn't name the speaker of the reply. 'The Buddha answered' was added so readers can follow the change of speaker.",
+      "5.1 sugata: literally 'well-gone', a title of the Buddha. I used 'the Holy One', which is also Sujato's rendering. The house list gives no word for it.",
+      "sn4.12:5.1: \"The Holy One\" for sugato is also Sujato's choice and is not literal (sugata is \"well gone\", one who has gone the right way or to a good place). Should the site settle on its own plain rendering for all the Māra talks?",
+      "sn4.12:2.3: vicakkhukammāya is literally \"for making (them) without sight\". The Pāli does not say whose sight; the draft takes it as the crowd's (\"cloud their sight\"), as Sujato does. Is that reading right, and is \"cloud\" strong enough, or should it be \"blind them\"?",
+      "sn4.12:4.4: loke can go with \"crossed over\" (crossed over craving while in the world) or with visattikā (craving for the world). The correction, \"craving in this world\", stays close to the Pāli. Is that the best reading?"
+    ]
+  }
+}

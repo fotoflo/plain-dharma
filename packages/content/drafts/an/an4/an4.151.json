@@ -1,0 +1,60 @@
+{
+  "uid": "an4.151",
+  "status": "AI draft, not reviewed",
+  "title": "Four Inner Strengths",
+  "subtitle": "A very short talk that names four strengths of the mind. Told in plain modern English.",
+  "pali_name": "Indriyasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "faith",
+    "effort",
+    "mindfulness",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:16:58.510Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0607,
+    "output_tokens": 1434
+  },
+  "passages": [
+    {
+      "from": "an4.151:1.1",
+      "to": "an4.151:1.4",
+      "en": "\"Monks, there are these four inner strengths. Which four?\n\n1. Faith\n2. Energy\n3. Mindfulness\n4. Deep focus\n\n\"These are the four inner strengths.\"\n\n*(These are often called the four faculties, or \"indriya\" in Pāli.)*",
+      "pali": "“Cattārimāni, bhikkhave, indriyāni. Katamāni cattāri? Saddhindriyaṁ, vīriyindriyaṁ, satindriyaṁ, samādhindriyaṁ— Imāni kho, bhikkhave, cattāri indriyānī”ti.",
+      "sujato": "“Mendicants, there are these four faculties. What four? The faculties of faith, energy, mindfulness, and immersion. These are the four faculties.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.151:1.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.151:1.1",
+        "problem": "The closing note adds a definition of the term (\"a power that takes charge of its own kind of work in the mind\") that the Pāli does not give, and its word \"power\" blurs indriya with bala, a separate term.",
+        "pali": "Cattārimāni, bhikkhave, indriyāni ... Imāni kho, bhikkhave, cattāri indriyānī",
+        "before": "\"Monks, there are these four inner strengths. Which four?\n\n1. Faith\n2. Energy\n3. Mindfulness\n4. Deep focus\n\n\"These are the four inner strengths.\"\n\n*(The Pāli word is \"indriya,\" often translated as \"faculty\": a power that takes charge of its own kind of work in the mind.)*"
+      }
+    ],
+    "open_questions": [
+      "\"Indriya\" is usually translated \"faculty\", which is hard for a general reader. \"Inner strengths\" is plain, but it comes close to \"bala\" (power or strength), the word used in the next talks of this chapter, starting with AN 4.152. If those are published too, the two words need to be told apart.",
+      "The Pāli text given here doesn't name the speaker. The translation leaves it that way and doesn't add \"The Buddha said to the monks\". Should that opening be added to match the other short talks?",
+      "The usual list has five of these, with wisdom (paññā) as the fifth. This talk lists only four, and the translation doesn't comment on the difference.",
+      "Is \"inner strengths\" the right plain wording for indriya? The next talk, AN 4.152, covers the four bala (powers or strengths) with the same four items, so the two terms need different English words across the site. If \"strengths\" is kept for bala, the title, subtitle and text here would need another word, such as \"abilities\"."
+    ]
+  }
+}

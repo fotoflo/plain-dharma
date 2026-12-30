@@ -1,0 +1,71 @@
+{
+  "uid": "sn48.65",
+  "status": "AI draft, not reviewed",
+  "title": "Two Results of Five Strengths",
+  "subtitle": "The Buddha names five abilities to build up, and the two results you can expect. Told in plain modern English.",
+  "pali_name": "Paṭhamaphalasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "faith",
+    "effort",
+    "mindfulness",
+    "focus",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:01:17.561Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0759,
+    "output_tokens": 1959
+  },
+  "passages": [
+    {
+      "from": "sn48.65:1.1",
+      "to": "sn48.65:1.4",
+      "en": "The Buddha said to the monks:\n\n\"There are five abilities. Which five?\n\n1. Faith\n2. Energy\n3. Mindfulness\n4. Deep focus\n5. Wisdom\n\n\"Those are the five abilities.\n\n*(These are often called the Five Spiritual Faculties.)*",
+      "pali": "“Pañcimāni, bhikkhave, indriyāni. Katamāni pañca? Saddhindriyaṁ …pe… paññindriyaṁ— imāni kho, bhikkhave, pañcindriyāni.",
+      "sujato": "“Mendicants, there are these five faculties. What five? The faculties of faith, energy, mindfulness, immersion, and wisdom. These are the five faculties."
+    },
+    {
+      "from": "sn48.65:1.5",
+      "to": "sn48.65:1.6",
+      "en": "\"When you've developed these five abilities and practiced them again and again, you can expect one of two results: full awakening in this very life or, if there's still some clinging left, never coming back to this world.\"\n\n*(Someone who reaches the second result is often called a non-returner.)*",
+      "pali": "Imesaṁ kho, bhikkhave, pañcannaṁ indriyānaṁ bhāvitattā bahulīkatattā dvinnaṁ phalānaṁ aññataraṁ phalaṁ pāṭikaṅkhaṁ— diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā”ti.",
+      "sujato": "Because of developing and cultivating these five faculties, one of two results can be expected: enlightenment in this very life, or if there’s residue left behind, non-return.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn48.65:1.7",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn48.65:1.5",
+        "problem": "The closing note adds teaching about rebirth in a high heaven and reaching nirvana there, which this Pāli does not say; the note should only give the familiar term.",
+        "pali": "sati vā upādisese anāgāmitā",
+        "before": "\"When you've developed these five abilities and practiced them again and again, you can expect one of two results: full awakening in this very life or, if there's still some clinging left, never coming back to this world.\"\n\n*(Someone who reaches the second result is often called a non-returner. After death they're reborn in a high heaven, and they reach nirvana there.)*"
+      }
+    ],
+    "open_questions": [
+      "1.6 upādisese: literally 'if there is a remainder'. It can be read as a remainder of clinging (upādi taken as upādāna) or, more loosely, as something left over. I followed the commentarial reading, 'some clinging left'. Sujato has the neutral 'residue'.",
+      "1.1 indriya: the house word list has no term for this. I used 'abilities' in the text and 'strengths' in the title. The word 'strengths' may be better kept for the five powers (bala), in which case the title should change.",
+      "1.6 anāgāmitā: the Pāli says only 'the state of not returning'. 'To this world' is added for clarity, based on the standard description of the non-returner.",
+      "1.1: the Pāli gives no setting or speaker. 'The Buddha said to the monks' is supplied from the address 'bhikkhave', as in the published talks.",
+      "0.3: the Pāli title is Paṭhamaphalasutta, 'First Discourse on Fruits'. Sujato's 'Two Fruits' describes the content instead, and the title here does the same.",
+      "upādisese (1.6): the draft's \"some clinging left\" follows the traditional explanation of upādi as upādāna. Others read it more neutrally as \"something left over\" or \"residue\". Should the text keep \"clinging\" or say \"if there's still something left\"?",
+      "The title says \"Five Strengths\" but the talk says \"abilities\" for indriya. \"Strengths\" could be confused with the five powers (bala), a separate list in the Pāli. Consider \"Two Results of Five Abilities\"."
+    ]
+  }
+}

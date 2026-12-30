@@ -1,0 +1,98 @@
+{
+  "uid": "sn35.82",
+  "status": "AI draft, not reviewed",
+  "title": "Why It's Called the World",
+  "subtitle": "A monk asks the Buddha what \"the world\" means, and the answer turns on a play on words. Told in plain modern English.",
+  "pali_name": "Lokapañhāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:56:26.913Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0971,
+    "output_tokens": 2486
+  },
+  "passages": [
+    {
+      "from": "sn35.82:1.1",
+      "to": "sn35.82:2.2",
+      "en": "A monk went to see the Buddha, bowed, sat down to one side, and said:\n\n\"Sir, people talk about 'the world, the world.' What is it about the world that gets it called that?\"",
+      "pali": "Atha kho aññataro bhikkhu yena bhagavā …pe… ekamantaṁ nisinno kho so bhikkhu bhagavantaṁ etadavoca: “‘Loko, loko’ti, bhante, vuccati. Kittāvatā nu kho, bhante, lokoti vuccatī”ti?",
+      "sujato": "Then a mendicant went up to the Buddha … and said to him: “Sir, they speak of this thing called ‘the world’. How is the world defined?”"
+    },
+    {
+      "from": "sn35.82:2.3",
+      "to": "sn35.82:2.3",
+      "en": "\"It falls apart, monk. That's why it's called the world.\n\n*(This is a play on words. In Pāli, \"world\" is \"loko\" and \"falls apart\" is \"lujjati.\")*",
+      "pali": "“‘Lujjatī’ti kho, bhikkhu, tasmā lokoti vuccati.",
+      "sujato": "“It wears away, mendicant, that’s why it’s called ‘the world’."
+    },
+    {
+      "from": "sn35.82:2.4",
+      "to": "sn35.82:2.6",
+      "en": "\"And what falls apart?\n\n\"The eye falls apart. The things you see fall apart. The awareness that comes with seeing falls apart. The contact between the eye and what it sees falls apart. And whatever you feel because of that contact, pleasant, painful, or neutral, that falls apart too.",
+      "pali": "Kiñca lujjati? Cakkhu kho, bhikkhu, lujjati. Rūpā lujjanti, cakkhuviññāṇaṁ lujjati, cakkhusamphasso lujjati, yampidaṁ cakkhusamphassapaccayā uppajjati vedayitaṁ sukhaṁ vā dukkhaṁ vā adukkhamasukhaṁ vā tampi lujjati …pe…",
+      "sujato": "And what is wearing away? The eye is wearing away. Sights … eye consciousness … eye contact is wearing away. The painful, pleasant, or neutral feeling that arises dependent on eye contact is also wearing away."
+    },
+    {
+      "from": "sn35.82:2.7",
+      "to": "sn35.82:2.7",
+      "en": "\"It's the same with the ear and sounds, the nose and smells, the tongue and tastes, and the body and what it touches. Each of them falls apart, and so do the awareness, the contact, and the feelings that come with it.",
+      "pali": "jivhā lujjati …pe…",
+      "sujato": "The ear … nose … tongue … body …."
+    },
+    {
+      "from": "sn35.82:2.8",
+      "to": "sn35.82:2.8",
+      "en": "\"The mind falls apart. The things you think about fall apart. The awareness that comes with thinking falls apart. The contact between the mind and what it thinks about falls apart. And whatever you feel because of that contact, pleasant, painful, or neutral, that falls apart too.",
+      "pali": "mano lujjati, dhammā lujjanti, manoviññāṇaṁ lujjati, manosamphasso lujjati, yampidaṁ manosamphassapaccayā uppajjati vedayitaṁ sukhaṁ vā dukkhaṁ vā adukkhamasukhaṁ vā tampi lujjati.",
+      "sujato": "The mind … ideas … mind consciousness … mind contact is wearing away. The painful, pleasant, or neutral feeling that arises dependent on mind contact is also wearing away."
+    },
+    {
+      "from": "sn35.82:2.9",
+      "to": "sn35.82:2.9",
+      "en": "\"It falls apart, monk. That's why it's called the world.\"",
+      "pali": "Lujjatīti kho, bhikkhu, tasmā lokoti vuccatī”ti.",
+      "sujato": "It wears away, mendicant, that’s why it’s called ‘the world’.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn35.82:2.10",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn35.82:1.1",
+        "problem": "The monk asks on what grounds something is called 'the world', but the draft asks what makes it the world, which loses 'called' and no longer matches the answer 'that's why it's called the world'; the bow covered by the abbreviated stock opening was also dropped.",
+        "pali": "Kittāvatā nu kho, bhante, lokoti vuccatī; yena bhagavā …pe… ekamantaṁ nisinno",
+        "before": "A monk went to see the Buddha, sat down to one side, and said:\n\n\"Sir, people talk about 'the world, the world.' What makes it the world?\""
+      },
+      {
+        "from": "sn35.82:2.3",
+        "problem": "The italic markers in the note are broken around the last Pāli word, so stray asterisks would show on the page; the wording of the translation itself is fine.",
+        "pali": "Lujjatī’ti kho, bhikkhu, tasmā lokoti vuccati",
+        "before": "\"It falls apart, monk. That's why it's called the world.\n\n*(This is a play on words. In Pāli, \"world\" is* loko *and \"falls apart\" is* lujjati*.)*"
+      }
+    ],
+    "open_questions": [
+      "lujjati (2.3 onward): rendered 'falls apart', from the sense 'breaks up, is destroyed'. Sujato has 'wears away', which suggests a slower process. The link between loko and lujjati is a teaching wordplay, not the word's real origin. The note calls it a play on words without going into this.",
+      "dhammā (2.8): taken as the objects of the mind and rendered 'the things you think about'. Sujato has 'ideas'. The Pāli term may be wider, covering anything the mind is aware of.",
+      "1.1 and 2.7 are abbreviated in the Pāli. In 1.1 only 'sat down to one side' is filled in, since the text gives it; the usual bow is left out. In 2.7 only the tongue is named, and the ear, nose and body, with their objects, are supplied from the standard list of six senses.",
+      "Lujjati can be taken as 'falls apart, breaks up' or, more gradually, as 'wears away'. The draft's 'falls apart' is well supported, but a Pāli reader may want to confirm the choice, since the whole talk rests on this one verb."
+    ]
+  }
+}

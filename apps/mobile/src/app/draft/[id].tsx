@@ -1,12 +1,9 @@
-import { Redirect, useLocalSearchParams } from "expo-router";
+import { useLocalSearchParams } from "expo-router";
 
-import { DraftReader } from "@/ai-preview/DraftReader";
-import { AI_PREVIEW } from "@/ai-preview/flag";
-import { getDraft } from "@/ai-preview/sampleDrafts";
+import { DraftPage } from "@/drafts/DraftPage";
 
-/** Hidden until the drafts are ready for readers: see ai-preview/flag.ts. */
+/** An AI draft, marked "AI draft, not reviewed". The text comes from plaindharma.com. */
 export default function DraftScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
-  const draft = AI_PREVIEW ? getDraft(id) : undefined;
-  return draft ? <DraftReader draft={draft} /> : <Redirect href="/" />;
+  return <DraftPage uid={id} />;
 }

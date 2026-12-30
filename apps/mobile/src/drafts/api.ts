@@ -12,7 +12,11 @@ export type DraftSummary = {
   tags: string[];
 };
 
+/** What has really been done to a draft. Empty until somebody has done it. */
+export type DraftCredits = { readBy: number; editedBy: string[]; approvedBy: string | null };
+
 export type DraftText = DraftSummary & {
+  credits: DraftCredits;
   passages: { heading?: string; en: string }[];
 };
 

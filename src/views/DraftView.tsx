@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { DraftDisclosure } from "@/components/DraftDisclosure";
+import { DraftCredits } from "@/components/DraftCredits";
 import { DraftMark } from "@/components/DraftMark";
 import { StoreBadges } from "@/components/StoreBadges";
 import { DraftText } from "@/components/DraftText";
@@ -23,7 +24,8 @@ export function DraftView({ draft }: { draft: Draft }) {
         </p>
       </header>
 
-      <DraftDisclosure className="mb-12" />
+      <DraftDisclosure />
+      <DraftCredits credits={draft.credits} className="mb-12" />
 
       <article className="prose-dharma">
         {draft.passages.map((p, i) => (

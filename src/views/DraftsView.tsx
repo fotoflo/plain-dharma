@@ -36,7 +36,6 @@ export function DraftsView() {
         <p className="mt-4 font-serif text-lg italic leading-relaxed text-ink/70">
           {total.toLocaleString("en")} more suttas in plain English, drafted by AI from the Pāli.
         </p>
-        <DraftMark className="mt-4" />
         <DraftDisclosure className="mt-6" />
       </header>
 

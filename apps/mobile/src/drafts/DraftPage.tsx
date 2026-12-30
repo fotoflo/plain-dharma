@@ -13,7 +13,7 @@ import { useTheme } from "@/theme/ThemeContext";
 import { CONTRAST_BG } from "@/theme/tokens";
 
 import { draftReference, draftWebUrl, fetchDraft, type DraftText } from "./api";
-import { Disclosure, PressText } from "./Disclosure";
+import { Credits, Disclosure, PressText } from "./Disclosure";
 
 /** One AI draft, with the mark above and below it. Needs a connection the first time. */
 export function DraftPage({ uid }: { uid: string }) {
@@ -77,6 +77,7 @@ export function DraftPage({ uid }: { uid: string }) {
               {draft.subtitle}
             </Txt>
             <Disclosure />
+            <Credits credits={draft.credits} />
             <View style={styles.body}>
               <MarkdownRenderer>{body}</MarkdownRenderer>
             </View>

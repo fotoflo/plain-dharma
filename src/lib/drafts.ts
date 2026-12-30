@@ -3,6 +3,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { topicSlug } from "@plain-dharma/content/topics";
+import creditsFile from "@plain-dharma/content/draft-credits.json";
 
 export const DRAFT_STATUS = "AI draft, not reviewed";
 
@@ -24,7 +25,16 @@ export type DraftSummary = {
   tags: string[];
 };
 
-export type Draft = DraftSummary & { passages: DraftPassage[] };
+export type DraftCredits = {
+  /** How many people read it through. */
+  readBy: number;
+  /** People who changed its wording. */
+  editedBy: string[];
+  /** One person who checked every passage against the Pāli. */
+  approvedBy: string | null;
+};
+
+export type Draft = DraftSummary & { passages: DraftPassage[]; credits: DraftCredits };
 
 let files: Map<string, string> | undefined;
 let summaries: DraftSummary[] | undefined;
@@ -46,6 +56,16 @@ function fileMap() {
   return files;
 }
 
+/** What has really been done to a draft. Empty until somebody has done it. */
+export function getCredits(uid: string): DraftCredits {
+  const c = (creditsFile.credits as Record<string, Partial<DraftCredits>>)[uid] ?? {};
+  return {
+    readBy: Math.max(0, Math.floor(c.readBy ?? 0)),
+    editedBy: (c.editedBy ?? []).filter((n) => n.trim()),
+    approvedBy: c.approvedBy?.trim() || null,
+  };
+}
+
 const read = (file: string): Draft & { status: string } => {
   const raw = JSON.parse(fs.readFileSync(file, "utf8"));
   return {
@@ -57,6 +77,7 @@ const read = (file: string): Draft & { status: string } => {
     category: raw.category,
     tags: raw.tags,
     passages: raw.passages,
+    credits: getCredits(raw.uid),
   };
 };
 

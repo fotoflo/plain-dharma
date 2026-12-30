@@ -18,6 +18,7 @@ export async function GET(_req: Request, { params }: { params: Promise<{ file: s
     paliName: draft.paliName,
     category: draft.category,
     tags: draft.tags,
+    credits: draft.credits,
     passages: draft.passages.map(({ heading, en }) => ({ heading, en })),
   });
 }

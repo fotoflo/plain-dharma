@@ -1,0 +1,73 @@
+{
+  "uid": "sn23.16",
+  "status": "AI draft, not reviewed",
+  "title": "What Has Suffering in Its Nature",
+  "subtitle": "A monk named Rādha asks the Buddha what it means to say that something has suffering in its nature. Told in plain modern English.",
+  "pali_name": "Dukkhadhammasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:21:48.472Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0835,
+    "output_tokens": 2239
+  },
+  "passages": [
+    {
+      "from": "sn23.16:1.1",
+      "to": "sn23.16:1.4",
+      "en": "The Buddha was staying at Sāvatthī. A monk named Rādha sat down respectfully to one side and said to him:\n\n\"Sir, people talk about things that 'have suffering in their nature.' What does have suffering in its nature?\"",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho āyasmā rādho bhagavantaṁ etadavoca: “‘dukkhadhammo, dukkhadhammo’ti, bhante, vuccati. Katamo nu kho, bhante, dukkhadhammo”ti?",
+      "sujato": "At Sāvatthī. Seated to one side, Venerable Rādha said to the Buddha: “Sir, they speak of having ‘suffering nature’. What is of a nature to suffer?”"
+    },
+    {
+      "from": "sn23.16:1.5",
+      "to": "sn23.16:1.5",
+      "en": "\"The body has suffering in its nature, Rādha. Feelings have suffering in their nature. Perceptions have suffering in their nature. Impulses have suffering in their nature. Awareness has suffering in its nature.",
+      "pali": "“Rūpaṁ kho, rādha, dukkhadhammo, vedanā dukkhadhammo, saññā dukkhadhammo, saṅkhārā dukkhadhammo, viññāṇaṁ dukkhadhammo.",
+      "sujato": "“Rādha, form, feeling, perception, choices, and consciousness are of a nature to suffer."
+    },
+    {
+      "from": "sn23.16:1.6",
+      "to": "sn23.16:1.7",
+      "en": "\"When a noble follower who has learned the teaching sees this, they've had enough of the body, of feelings, of perceptions, of impulses, and of awareness. Because they've had enough, their wanting fades. When the wanting fades, they're free. And once they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "Evaṁ passaṁ …pe… nāparaṁ itthattāyāti pajānātī”ti.",
+      "sujato": "Seeing this … They understand: ‘… there is nothing further for this place.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn23.16:1.8",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn23.16:1.6",
+        "problem": "The meaning is right, but \"grow disenchanted with\" and \"Being disenchanted\" are stiff, scholarly English that a first-time reader would stumble on.",
+        "pali": "Evaṁ passaṁ …pe… (the standard passage it abbreviates: sutavā ariyasāvako rūpasmimpi nibbindati … nibbindaṁ virajjati, virāgā vimuccati)",
+        "before": "\"When a noble follower who has learned the teaching sees this, they grow disenchanted with the body, with feelings, with perceptions, with impulses, and with awareness. Being disenchanted, they stop wanting. When the wanting fades, they're free. And once they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\""
+      }
+    ],
+    "open_questions": [
+      "dukkhadhamma (1.3-1.5) can be read as 'having suffering as its nature' or 'liable to suffer' (Sujato: 'of a nature to suffer'). I chose 'has suffering in its nature', which fits all five items, including the body and perceptions, without implying that each one is a being that suffers.",
+      "The Pāli abbreviates at 1.6 (…pe…). I filled it in from the standard passage used elsewhere in the Saṁyutta on the five khandhas: the learned noble follower grows disenchanted with each of the five, desire fades, the mind is freed, and they know it is freed.",
+      "nāparaṁ itthattāya (1.7) is literally close to 'nothing further for this state of being'. I used the wording of the published talks, 'there is no more becoming', for consistency.",
+      "Dukkhadhamma can be read as \"having suffering as its nature\" (as in the draft, and close to Sujato) or as \"a thing that is suffering\". The draft's reading is well supported and fits the neighbouring talks to Rādha, but a Pāli reader should confirm it, and keep it consistent with the matching talks on what is impermanent and what is not-self by nature.",
+      "The Pāli at 1.6 is abbreviated (…pe…). The draft fills it in from the standard passage on seeing, having had enough, fading of desire and freedom. Please confirm that this is the full form used in this chapter."
+    ]
+  }
+}

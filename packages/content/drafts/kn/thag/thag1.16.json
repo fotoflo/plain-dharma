@@ -1,0 +1,60 @@
+{
+  "uid": "thag1.16",
+  "status": "AI draft, not reviewed",
+  "title": "Days and Nights Go By Easily",
+  "subtitle": "A short poem by the monk Belaṭṭhasīsa, about a happiness that makes time pass lightly. Told in plain modern English.",
+  "pali_name": "Belaṭṭhasīsattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "happiness",
+    "peace"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:08:59.437Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0821,
+    "output_tokens": 2449
+  },
+  "passages": [
+    {
+      "from": "thag1.16:1.1",
+      "to": "thag1.16:1.6",
+      "en": "> \"A good, well-bred ox with a crest  \n> turns the plow  \n> and moves along with hardly any effort.  \n> My days and nights are like that:  \n> they move along with hardly any effort,  \n> now that I've found a happiness that doesn't come from worldly things.\"",
+      "pali": "“Yathāpi bhaddo ājañño, naṅgalāvattanī sikhī; Gacchati appakasirena, evaṁ rattindivā mama; Gacchanti appakasirena, sukhe laddhe nirāmise”ti.",
+      "sujato": "Just as a fine thoroughbred proceeds with ease, tail and mane flying in the wind; so my days and nights proceed with ease, full of joy not of the flesh."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.16:1.7",
+      "pali": "… Belaṭṭhasīso thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.16:1.1",
+        "problem": "\"A fine thoroughbred\" repeats Sujato's wording and makes readers picture a racehorse, though the animal is pulling a plow, and \"tall\" is not in the Pāli.",
+        "pali": "bhaddo ājañño, naṅgalāvattanī sikhī",
+        "before": "> \"A fine thoroughbred with a tall crest  \n> turns the plow  \n> and moves along with hardly any effort.  \n> My days and nights are like that:  \n> they move along with hardly any effort,  \n> now that I've found a happiness that doesn't come from worldly things.\""
+      }
+    ],
+    "open_questions": [
+      "naṅgalāvattanī (1.2): I read this literally as 'turning the plow' (naṅgala, plow), which is also how I recall the traditional commentary taking it. Sujato's 'tail and mane flying in the wind' appears to take the word as referring to the tail instead. Please check the commentary and variant readings.",
+      "bhaddo ājañño and sikhī (1.1-1.2): the animal isn't named. With a plow it is probably an ox, and as I recall the commentary takes it as a bull, with the 'crest' meaning its horns. Sujato's mane suggests a horse. I kept 'thoroughbred' and 'crest' so the text doesn't decide.",
+      "nirāmisa (1.6): literally 'without bait' or 'not of the flesh', a happiness that doesn't depend on the pleasures of the senses. I used 'doesn't come from worldly things'. The verse doesn't say whether this means deep meditation or the freedom of awakening.",
+      "The verse says only ājañño (a well-bred animal) and does not name the species. The correction says \"ox\" because of the plow (naṅgalāvattanī), while Sujato's \"tail and mane\" implies a horse. Is \"ox\" the right choice?",
+      "Sikhī means \"crested\". On an ox this could mean the horns, the hump or a tuft on the head. Is the literal \"with a crest\" best, or should the translation name one of these?",
+      "Naṅgalāvattanī is read here as \"turning the plow\". Sujato's version has no plow. Should the plow reading stand?"
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "uid": "iti15",
+  "status": "AI draft, not reviewed",
+  "title": "The Chain of Craving",
+  "subtitle": "The Buddha names the one chain that keeps beings going from life to life. Told in plain modern English.",
+  "pali_name": "Taṇhāsaṁyojanasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "rebirth",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:22:18.514Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0919,
+    "output_tokens": 2292
+  },
+  "passages": [
+    {
+      "from": "iti15:1.1",
+      "to": "iti15:1.1",
+      "en": "This was said by the Buddha, the perfected one. That's what I heard:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti15:2.1",
+      "to": "iti15:2.2",
+      "en": "\"Monks, I don't see even one other chain that binds beings like the chain of craving, and keeps them running on and wandering from life to life for such a long time.\n\n\"Bound by the chain of craving, monks, beings do run on and wander from life to life for a long time.\"",
+      "pali": "“Nāhaṁ, bhikkhave, aññaṁ ekasaṁyojanampi samanupassāmi yena saṁyojanena saṁyuttā sattā dīgharattaṁ sandhāvanti saṁsaranti yathayidaṁ, bhikkhave, taṇhāsaṁyojanaṁ. Taṇhāsaṁyojanena hi, bhikkhave, saṁyuttā sattā dīgharattaṁ sandhāvanti saṁsarantī”ti.",
+      "sujato": "“Mendicants, I do not see a single fetter, fettered by which people wander and transmigrate for a long time like the fetter of craving. Fettered by craving, people wander and transmigrate for a long time.”"
+    },
+    {
+      "from": "iti15:2.3",
+      "to": "iti15:2.4",
+      "en": "That's what the Buddha said. And about this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti15:3.1",
+      "to": "iti15:3.4",
+      "en": "> \"With craving as a companion,  \n> a person wanders on down the long road,  \n> in this life, then in some other,  \n> and never gets past the wandering.",
+      "pali": "“Taṇhādutiyo puriso, dīghamaddhāna saṁsaraṁ; Itthabhāvaññathābhāvaṁ, saṁsāraṁ nātivattati.",
+      "sujato": "“Craving is a person’s partner as they transmigrate on this long journey. They go from this state to another, but don’t escape transmigration."
+    },
+    {
+      "from": "iti15:4.1",
+      "to": "iti15:4.4",
+      "en": "> \"Knowing this danger,  \n> that craving is where suffering comes from,  \n> free of craving, holding on to nothing,  \n> a monk should go on his way, mindful.\"",
+      "pali": "Etamādīnavaṁ ñatvā, Taṇhaṁ dukkhassa sambhavaṁ; Vītataṇho anādāno, Sato bhikkhu paribbaje”ti.",
+      "sujato": "Knowing this danger, that craving is the cause of suffering— rid of craving, free of grasping, a mendicant would wander mindful.”"
+    },
+    {
+      "from": "iti15:5.1",
+      "to": "iti15:5.1",
+      "en": "This too was said by the Buddha. That's what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti15:5.2",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti15:2.1",
+        "problem": "Splitting the first sentence turned a specific claim (no other single chain keeps beings wandering for so long the way craving does) into a general one (no other chain is like craving), and it lost \"not even one\".",
+        "pali": "Nāhaṁ, bhikkhave, aññaṁ ekasaṁyojanampi samanupassāmi yena saṁyojanena saṁyuttā sattā dīgharattaṁ sandhāvanti saṁsaranti yathayidaṁ, bhikkhave, taṇhāsaṁyojanaṁ",
+        "before": "\"Monks, I don't see any other chain like the chain of craving. Bound by it, beings run on and wander from life to life for a very long time.\n\n\"It really is the chain of craving, monks, that binds beings as they run on and wander for so long.\""
+      }
+    ],
+    "open_questions": [
+      "iti15:3.3 Itthabhāvaññathābhāvaṁ: read as 'this state of existence and another', meaning this life and other lives. It could also be taken more broadly as any change from one state to another.",
+      "iti15:2.1 saṁsaranti: the Pāli says only 'wander on'. 'From life to life' spells out what the word means in this context, so that a new reader can follow it.",
+      "iti15:4.2 Some editions read taṇhā (nominative) for taṇhaṁ. The sense is the same: craving is the source of suffering.",
+      "iti15:4.4 paribbaje: an optative, read as 'should go on his way' (the wandering life of a monk). Sujato has 'would wander'.",
+      "iti15:3.3 Itthabhāvaññathābhāvaṁ: the draft reads this as \"this life, then some other\". It could also mean passing from one state of being to another more broadly. Is the narrower reading, life to life, the one we want?"
+    ]
+  }
+}

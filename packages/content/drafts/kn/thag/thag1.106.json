@@ -1,0 +1,51 @@
+{
+  "uid": "thag1.106",
+  "status": "AI draft, not reviewed",
+  "title": "A Hundred Sides",
+  "subtitle": "A short verse by the monk Suhemanta on how much a fool sees, and how much a wise person sees. Told in plain modern English.",
+  "pali_name": "Suhemantattheragāthā",
+  "category": "Questions and debates",
+  "tags": [
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:12:46.390Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0573,
+    "output_tokens": 1297
+  },
+  "passages": [
+    {
+      "from": "thag1.106:1.1",
+      "to": "thag1.106:1.4",
+      "en": "> \"The meaning of a thing has a hundred signs,  \n> and it carries a hundred marks.  \n> A fool sees one part.  \n> A wise person sees a hundred.\"",
+      "pali": "“Sataliṅgassa atthassa, satalakkhaṇadhārino; Ekaṅgadassī dummedho, satadassī ca paṇḍito”ti.",
+      "sujato": "Though the meaning has a hundred facets, and bears a hundred characteristics, the simpleton sees only one factor, while the sage sees a hundred."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.106:1.5",
+      "pali": "… Suhemanto thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "\"Attha\" can mean meaning, matter, goal or benefit. I read it as \"meaning\", as Sujato does, and wrote \"the meaning of a thing\" so the line makes sense on its own. The Pāli has only \"attha\".",
+      "\"Liṅga\" (sign, feature) and \"lakkhaṇa\" (mark, characteristic) are close in sense. I kept them apart as \"signs\" and \"marks\", but the verse does not explain the difference.",
+      "The verse names no speaker. The subtitle credits Suhemanta because the collection's title does.",
+      "`attha` (1.1) can mean 'meaning' or 'matter, thing'. The draft's 'the meaning of a thing' leans on both. Should it be simply 'the meaning' (as Sujato takes it) or 'a matter'?",
+      "`liṅga` and `lakkhaṇa` (1.1-1.2) are near-synonyms, and the draft's 'signs' and 'marks' keep them as a pair. Does `liṅga` here have a more specific sense, such as a word or feature that points to the meaning?"
+    ]
+  }
+}

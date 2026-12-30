@@ -1,0 +1,79 @@
+{
+  "uid": "sn13.7",
+  "status": "AI draft, not reviewed",
+  "title": "Three Drops from the Ocean",
+  "subtitle": "The Buddha compares the suffering left for someone who has seen the truth to a few drops of water from the ocean. Told in plain modern English.",
+  "pali_name": "Samuddasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "freedom",
+    "rebirth",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:46:48.014Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1,
+    "output_tokens": 2877
+  },
+  "passages": [
+    {
+      "from": "sn13.7:1.1",
+      "to": "sn13.7:1.4",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, imagine a man took two or three drops of water out of the ocean. What do you think? Which is more: the two or three drops he took out, or the water in the ocean?\"",
+      "pali": "Sāvatthiyaṁ viharati. “Seyyathāpi, bhikkhave, puriso mahāsamuddato dve vā tīṇi vā udakaphusitāni uddhareyya. Taṁ kiṁ maññatha, bhikkhave, katamaṁ nu kho bahutaraṁ, yāni vā dve vā tīṇi vā udakaphusitāni ubbhatāni yaṁ vā mahāsamudde udakan”ti?",
+      "sujato": "At Sāvatthī. “Mendicants, suppose a man was to draw up two or three drops of water from the ocean. What do you think, mendicants? Which is more: the two or three drops drawn out or the water in the ocean?”"
+    },
+    {
+      "from": "sn13.7:2.1",
+      "to": "sn13.7:2.3",
+      "en": "\"The water in the ocean is much more, sir. The two or three drops he took out are tiny. Next to the water in the ocean, they aren't a hundredth of it, or a thousandth, or even a hundred-thousandth.\"",
+      "pali": "“Etadeva, bhante, bahutaraṁ, yadidaṁ mahāsamudde udakaṁ; appamattakāni dve vā tīṇi vā udakaphusitāni ubbhatāni. Neva satimaṁ kalaṁ upenti na sahassimaṁ kalaṁ upenti na satasahassimaṁ kalaṁ upenti mahāsamudde udakaṁ upanidhāya dve vā tīṇi vā udakaphusitāni ubbhatānī”ti.",
+      "sujato": "“Sir, the water in the ocean is certainly more. The two or three drops drawn out are tiny. Compared to the water in the ocean, it’s not nearly a hundredth, a thousandth, or a hundred thousandth part.”"
+    },
+    {
+      "from": "sn13.7:2.4",
+      "to": "sn13.7:2.4",
+      "en": "\"It's the same, monks, for a noble disciple, a person who sees clearly and has understood the truth. The suffering that's over and done with is much more. What's left is tiny: seven more lives at most. Next to all the suffering that's now ended, it isn't a hundredth, or a thousandth, or even a hundred-thousandth.\n\n\"That's how much good it does to understand the teaching. That's how much good it does to gain the eye that sees it.\"\n\n*(This is often called stream-entry, the first stage of awakening.)*",
+      "pali": "“Evameva kho, bhikkhave …pe…",
+      "sujato": "“In the same way, for a noble disciple, the suffering that’s over and done with is more …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn13.7:2.5",
+      "pali": "dhammacakkhupaṭilābho”ti."
+    },
+    {
+      "id": "sn13.7:2.6",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn13.7:2.4",
+        "problem": "\"Since they'll be reborn seven more times at most\" turns the seven lives into a reason for the comparison, but the full wording that …pe… stands for (SN 13.1) names them as the suffering that is left.",
+        "pali": "Evameva kho, bhikkhave …pe… (in full at SN 13.1: appamattakaṁ avasiṭṭhaṁ … purimaṁ dukkhakkhandhaṁ parikkhīṇaṁ pariyādinnaṁ upanidhāya yadidaṁ sattakkhattuṁparamatā)",
+        "before": "\"It's the same, monks, for a noble disciple, a person who sees clearly and has understood the truth. The suffering that's over and done with is much more. What's left is tiny. Next to all the suffering that's now ended, it isn't a hundredth, or a thousandth, or even a hundred-thousandth, since they'll be reborn seven more times at most.\n\n\"That's how much good it does to understand the teaching. That's how much good it does to gain the eye that sees it.\"\n\n*(This is often called stream-entry, the first stage of awakening.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli of 2.4 breaks off at \"…pe…\". I filled in the ending from memory of the first talk in this chapter (SN 13.1), which was not in the source I was given. Please check it against the Pāli there: the noble disciple who sees clearly, the suffering ended versus what is left, the seven lives at most, and the closing lines on the benefit of understanding the teaching and gaining the eye that sees it.",
+      "Dhammābhisamaya and dhammacakkhu, in the filled-in ending, are taken as understanding \"the teaching\" and gaining the eye that sees it. Dhamma here could also mean \"the truth\" or \"how things are\".",
+      "The closing italic note on stream-entry is an editorial addition. The term is not in the Pāli here, but the limit of seven more lives is the standard mark of a stream-enterer.",
+      "The title says \"Three Drops from the Ocean\", but the Pāli says \"two or three\" drops (dve vā tīṇi vā). Should it be \"Two or Three Drops from the Ocean\" or \"A Few Drops from the Ocean\"?",
+      "The Pāli of 2.4 is only \"Evameva kho, bhikkhave …pe…\". The ending here is filled in from the full wording in SN 13.1, the first talk of this chapter. Please confirm that the whole passage, including the closing lines on dhammābhisamaya and dhammacakkhupaṭilābha, should be restored here."
+    ]
+  }
+}

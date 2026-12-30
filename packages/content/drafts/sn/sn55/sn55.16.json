@@ -1,0 +1,84 @@
+{
+  "uid": "sn55.16",
+  "status": "AI draft, not reviewed",
+  "title": "Helping the People You Care About",
+  "subtitle": "The Buddha names four things to share with friends and family who will listen. Told in plain modern English.",
+  "pali_name": "Paṭhamamittāmaccasutta",
+  "category": "Everyday life",
+  "tags": [
+    "faith",
+    "friendship",
+    "family",
+    "compassion"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:24:49.044Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1304,
+    "output_tokens": 4210
+  },
+  "passages": [
+    {
+      "from": "sn55.16:1.1",
+      "to": "sn55.16:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Think of the people you care about, the ones who would listen to you: friends, colleagues, relatives, and family. Encourage them to take up the four parts of stream-entry, help them settle in them, and get them firmly established. Which four?\n\n*(Stream-entry is the first stage of awakening. Someone who reaches it is sure to wake up fully.)*",
+      "pali": "“Ye te, bhikkhave, anukampeyyātha, ye ca sotabbaṁ maññeyyuṁ—mittā vā amaccā vā ñātī vā sālohitā vā—te, bhikkhave, catūsu sotāpattiyaṅgesu samādapetabbā, nivesetabbā, patiṭṭhāpetabbā. Katamesu catūsu?",
+      "sujato": "“Mendicants, those who you have sympathy for, and those worth listening to—friends and colleagues, relatives and family—should be encouraged, supported, and established by you in the four factors of stream-entry. What four?"
+    },
+    {
+      "from": "sn55.16:1.3",
+      "to": "sn55.16:1.7",
+      "en": "1. \"**Trust in the Buddha**, based on understanding: 'He is perfected and fully awakened. His knowledge and conduct are complete. He has gone the good way, and he knows the world. He is the unsurpassed trainer of people who are ready to be trained, the teacher of gods and humans. He is awakened. He is the Buddha.'\n2. \"**Trust in the teaching**, based on understanding: 'The Buddha has explained the teaching well. You can see it in this very life. It doesn't depend on time. It invites you to come and see. It leads onward, and wise people can know it for themselves.'\n3. \"**Trust in the community**, based on understanding: 'The community of the Buddha's followers practices well, honestly, in the right way, and properly. It is made up of the four pairs, the eight kinds of noble people. They deserve offerings, hospitality, gifts, and respectful greetings with joined palms. They are the world's unsurpassed field for planting good deeds.'\n4. \"**The good conduct that noble people love**: unbroken, without gaps, spots, or stains. It sets you free, wise people praise it, it isn't clung to, and it leads to a deeply focused mind.\n\n*(The \"noble people\" are those who have reached one of the stages of awakening, or are on the way to one. There are four stages, which makes four pairs and eight kinds of people.)*",
+      "pali": "Buddhe aveccappasāde samādapetabbā, nivesetabbā, patiṭṭhāpetabbā— itipi so bhagavā …pe… satthā devamanussānaṁ buddho bhagavāti. Dhamme …pe… saṅghe …pe… ariyakantesu sīlesu samādapetabbā, nivesetabbā, patiṭṭhāpetabbā akhaṇḍesu …pe… samādhisaṁvattanikesu.",
+      "sujato": "Experiential confidence in the Buddha … the teaching … the Saṅgha … And the ethical conduct loved by the noble ones … leading to immersion."
+    },
+    {
+      "from": "sn55.16:1.8",
+      "to": "sn55.16:1.8",
+      "en": "\"So when you care about people, and they would listen to you, whether they're friends, colleagues, relatives, or family, encourage them to take up these four parts of stream-entry, help them settle in them, and get them firmly established.\"",
+      "pali": "Ye te, bhikkhave, anukampeyyātha, ye ca sotabbaṁ maññeyyuṁ—mittā vā amaccā vā ñātī vā sālohitā vā—te, bhikkhave, imesu catūsu sotāpattiyaṅgesu samādapetabbā, nivesetabbā, patiṭṭhāpetabbā”ti.",
+      "sujato": "Those who you have sympathy for, and those worth listening to—friends and colleagues, relatives and family—should be encouraged, supported, and established by you in these four factors of stream-entry.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn55.16:1.9",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn55.16:1.1",
+        "problem": "\"The four factors of stream-entry\" is Sujato's exact phrase and scholarly English, and \"Monks\" is said twice in a row.",
+        "pali": "catūsu sotāpattiyaṅgesu samādapetabbā, nivesetabbā, patiṭṭhāpetabbā",
+        "before": "The Buddha said to the monks:\n\n\"Monks, think of the people you care about, the ones who would listen to you: friends, colleagues, relatives, and family. Encourage them to take up the four factors of stream-entry, help them settle in them, and get them firmly established. Which four?\n\n*(Stream-entry is the first stage of awakening. Someone who reaches it is sure to wake up fully.)*"
+      },
+      {
+        "from": "sn55.16:1.8",
+        "problem": "It repeats Sujato's scholarly phrase \"four factors of stream-entry\", and it should match the plain wording of the opening.",
+        "pali": "imesu catūsu sotāpattiyaṅgesu samādapetabbā, nivesetabbā, patiṭṭhāpetabbā",
+        "before": "\"So when you care about people, and they would listen to you, whether they're friends, colleagues, relatives, or family, encourage them to take up these four factors of stream-entry, help them settle in them, and get them firmly established.\""
+      }
+    ],
+    "open_questions": [
+      "1.1 and 1.8, 'ye ca sotabbaṁ maññeyyuṁ': Sujato takes this as people 'worth listening to'. The verb is third person plural with 'ye' as its subject, so it literally means 'those who would think [you] should be listened to'. I followed that: people who would listen to you.",
+      "1.1 and 1.8: the Pāli has 'those you care about, and those who would listen'. This could mean two groups or one group described two ways. I read it as one group; please check that this is acceptable.",
+      "1.3, 'aveccappasāda': rendered 'trust, based on understanding'. Others have 'experiential confidence' or 'confirmed confidence'.",
+      "1.4 to 1.7: the Pāli abbreviates with …pe…. I filled in the standard formulas for the Buddha, the teaching, the community, and good conduct from their full versions elsewhere in the canon. The wording should match other talks that use them.",
+      "1.1: the source gives no setting or speaker. I added 'The Buddha said to the monks:' as in the published talks.",
+      "1.7, 'aparāmaṭṭha': rendered 'isn't clung to'. It can also be read as 'not misapprehended' or 'untarnished'.",
+      "sotāpattiyaṅga: \"parts of stream-entry\" leaves open whether these four are qualities a stream-enterer already has or qualities that lead to stream-entry. Should the wording choose one?",
+      "ye ca sotabbaṁ maññeyyuṁ: the draft takes this as the same people you care about, who would think you worth listening to. Sujato's English can be read as a second group who are themselves worth listening to. The Pāli verb (\"they would think\") supports the draft, but please confirm that it is one group and not two."
+    ]
+  }
+}

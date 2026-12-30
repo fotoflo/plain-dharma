@@ -1,0 +1,90 @@
+{
+  "uid": "iti16",
+  "status": "AI draft, not reviewed",
+  "title": "The Most Helpful Thing Inside You",
+  "subtitle": "The Buddha names the one inner thing that helps a monk in training the most. Told in plain modern English.",
+  "pali_name": "Paṭhamasekhasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "wisdom",
+    "effort",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:22:23.784Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0873,
+    "output_tokens": 2073
+  },
+  "passages": [
+    {
+      "from": "iti16:1.1",
+      "to": "iti16:1.1",
+      "en": "I heard that the Buddha, the fully awakened one, said this:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti16:2.1",
+      "to": "iti16:2.1",
+      "en": "\"Monks, think of a monk who is still in training. He hasn't reached his goal yet, and he lives longing for the highest safety, free from everything that ties him down. When I look at what's inside a person, I don't see any other single thing that helps him as much as this: paying careful attention, in a way that gets to the root of things.\n\n*(The Pāli is \"yoniso manasikāra,\" often translated as \"wise attention.\")*",
+      "pali": "“Sekhassa, bhikkhave, bhikkhuno appattamānasassa anuttaraṁ yogakkhemaṁ patthayamānassa viharato ajjhattikaṁ aṅganti karitvā nāññaṁ ekaṅgampi samanupassāmi yaṁ evaṁ bahūpakāraṁ yathayidaṁ, bhikkhave, yoniso manasikāro.",
+      "sujato": "“Taking into account interior factors, mendicants, I do not see a single one that is so very helpful as rational application of mind for a trainee mendicant who hasn’t achieved their heart’s desire, but lives aspiring to the supreme sanctuary from the yoke."
+    },
+    {
+      "from": "iti16:2.2",
+      "to": "iti16:2.2",
+      "en": "\"A monk who pays careful attention gives up what's bad and develops what's good.\"",
+      "pali": "Yoniso, bhikkhave, bhikkhu manasi karonto akusalaṁ pajahati, kusalaṁ bhāvetī”ti.",
+      "sujato": "A mendicant rationally applying the mind gives up the unskillful and develops the skillful.”"
+    },
+    {
+      "from": "iti16:2.3",
+      "to": "iti16:2.4",
+      "en": "That's what the Buddha said. And about this, it is said:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti16:3.1",
+      "to": "iti16:3.6",
+      "en": "> \"Careful attention:  \n> for a monk in training,  \n> nothing else helps so much  \n> in reaching the highest goal.  \n> A monk who tries hard, with care,  \n> will reach the end of suffering.\"",
+      "pali": "“Yonisomanasikāro, dhammo sekhassa bhikkhuno; Natthañño evaṁ bahukāro, uttamatthassa pattiyā; Yoniso padahaṁ bhikkhu, khayaṁ dukkhassa pāpuṇe”ti.",
+      "sujato": "“There is nothing so helpful for a trainee mendicant aspiring for the ultimate goal as rational application of mind. Striving rationally, a mendicant attains the end of suffering.”"
+    },
+    {
+      "from": "iti16:4.1",
+      "to": "iti16:4.1",
+      "en": "This too was said by the Buddha. That's what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti16:4.2",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "\"Yoniso manasikāra\" (2.1, 2.2, 3.1): translated as \"paying careful attention, in a way that gets to the root of things,\" then \"careful attention.\" \"Yoniso\" comes from \"yoni\" (womb, origin), so it can mean \"to the root\" or, more loosely, \"properly\" or \"wisely.\" Sujato takes it as \"rational application of mind.\" Should this become a house term?",
+      "\"Yogakkhema\" (2.1): read as safety from the yokes or ties (yoga) that bind a person, which is the traditional explanation. In older usage the compound may simply mean security or well-being.",
+      "\"Appattamānasa\" (2.1): literally \"whose mind's aim is not reached.\" It is translated as \"hasn't reached his goal yet,\" meaning full awakening. Sujato has \"heart's desire.\"",
+      "\"Arahatā\" (1.1): translated as \"the fully awakened one.\" The word is \"arahant,\" literally \"worthy one,\" and the house list has no set wording for it.",
+      "iti16:2.1 yoniso manasikāro: the draft uses \"careful attention\" and explains yoniso as \"in a way that gets to the root of things\" (from yoni, womb or origin). Is that the best plain rendering, and should it be the same across all the talks?",
+      "iti16:1.1 arahatā: \"the fully awakened one\" follows the house use of \"fully awakened\" for an arahant, but it could be mistaken for sammāsambuddha. Should the Itivuttaka opening formula use something else, and be fixed for the whole collection?",
+      "iti16:3.5 yoniso padahaṁ: \"tries hard, with care\" echoes \"careful attention\", but the verse applies yoniso to striving, not to attention. Is the echo clear enough?"
+    ]
+  }
+}

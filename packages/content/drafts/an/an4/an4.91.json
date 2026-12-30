@@ -1,0 +1,81 @@
+{
+  "uid": "an4.91",
+  "status": "AI draft, not reviewed",
+  "title": "Gods and Demons",
+  "subtitle": "Four kinds of people, sorted by how they live and who they have around them. Told in plain modern English.",
+  "pali_name": "Asurasutta",
+  "category": "Everyday life",
+  "tags": [
+    "community",
+    "friendship",
+    "gods"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:08:50.225Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.082,
+    "output_tokens": 1406
+  },
+  "passages": [
+    {
+      "from": "an4.91:1.1",
+      "to": "an4.91:1.6",
+      "en": "The Buddha said to the monks:\n\n\"There are four kinds of people in the world. Which four?\n\n1. A demon surrounded by demons\n2. A demon surrounded by gods\n3. A god surrounded by demons\n4. A god surrounded by gods\n\n*(The word for \"demon\" here is asura. In the old stories, the asuras are powerful beings who fight wars against the gods.)*",
+      "pali": "“Cattārome, bhikkhave, puggalā santo saṁvijjamānā lokasmiṁ. Katame cattāro? Asuro asuraparivāro, asuro devaparivāro, devo asuraparivāro, devo devaparivāro.",
+      "sujato": "“Mendicants, these four individuals are found in the world. What four? A titan surrounded by titans, a titan surrounded by gods, a god surrounded by titans, and a god surrounded by gods."
+    },
+    {
+      "from": "an4.91:2.1",
+      "to": "an4.91:2.3",
+      "en": "\"How is a person a demon surrounded by demons? Say someone behaves badly and has a bad character, and their followers behave badly and have bad characters too. That's a demon surrounded by demons.",
+      "pali": "Kathañca, bhikkhave, puggalo asuro hoti asuraparivāro? Idha, bhikkhave, ekacco puggalo dussīlo hoti pāpadhammo, parisāpissa hoti dussīlā pāpadhammā. Evaṁ kho, bhikkhave, puggalo asuro hoti asuraparivāro.",
+      "sujato": "And how is an individual a titan surrounded by titans? It’s when an individual is unethical, of bad character, and their followers are the same. That’s how an individual is a titan surrounded by titans."
+    },
+    {
+      "from": "an4.91:3.1",
+      "to": "an4.91:3.3",
+      "en": "\"How is a person a demon surrounded by gods? Say someone behaves badly and has a bad character, but their followers behave well and have good characters. That's a demon surrounded by gods.",
+      "pali": "Kathañca, bhikkhave, puggalo asuro hoti devaparivāro? Idha, bhikkhave, ekacco puggalo dussīlo hoti pāpadhammo, parisā ca khvassa hoti sīlavatī kalyāṇadhammā. Evaṁ kho, bhikkhave, puggalo asuro hoti devaparivāro.",
+      "sujato": "And how is an individual a titan surrounded by gods? It’s when an individual is unethical, of bad character, but their followers are ethical, of good character. That’s how an individual is a titan surrounded by gods."
+    },
+    {
+      "from": "an4.91:4.1",
+      "to": "an4.91:4.3",
+      "en": "\"How is a person a god surrounded by demons? Say someone behaves well and has a good character, but their followers behave badly and have bad characters. That's a god surrounded by demons.",
+      "pali": "Kathañca, bhikkhave, puggalo devo hoti asuraparivāro? Idha, bhikkhave, ekacco puggalo sīlavā hoti kalyāṇadhammo, parisā ca khvassa hoti dussīlā pāpadhammā. Evaṁ kho, bhikkhave, puggalo devo hoti asuraparivāro.",
+      "sujato": "And how is an individual a god surrounded by titans? It’s when an individual is ethical, of good character, but their followers are unethical, of bad character. That’s how an individual is a god surrounded by titans."
+    },
+    {
+      "from": "an4.91:5.1",
+      "to": "an4.91:5.4",
+      "en": "\"How is a person a god surrounded by gods? Say someone behaves well and has a good character, and their followers behave well and have good characters too. That's a god surrounded by gods.\n\n\"Those are the four kinds of people in the world.\"",
+      "pali": "Kathañca, bhikkhave, puggalo devo hoti devaparivāro? Idha, bhikkhave, ekacco puggalo sīlavā hoti kalyāṇadhammo, parisāpissa hoti sīlavatī kalyāṇadhammā. Evaṁ kho, bhikkhave, puggalo devo hoti, devaparivāro. Ime kho, bhikkhave, cattāro puggalā santo saṁvijjamānā lokasmin”ti.",
+      "sujato": "And how is an individual a god surrounded by gods? It’s when an individual is ethical, of good character, and their followers are the same. That’s how an individual is a god surrounded by gods. These are the four individuals found in the world.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.91:5.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Asura is translated as \"demon\", with a note, because it is the plainest everyday word. Sujato has \"titan\". Asuras are rivals of the gods rather than devils or hell beings, so \"demon\" may sound darker than the Pāli. Whichever word is chosen should be used the same way across the site.",
+      "Parisā can mean a person's followers or, more broadly, their company or circle. I used \"followers\" for parisā, which agrees with Sujato, and \"surrounded by\" for parivāra.",
+      "The Pāli given here has no opening that names the speaker. I added \"The Buddha said to the monks\" to match the published talks, based on the address \"bhikkhave\".",
+      "Asura is translated as \"demon\", with a note explaining that asuras are powerful beings who fight the gods. Is \"demon\" the word to use for asura across the site, given that it could be confused with Māra or with yakkhas, or should the Pāli word be kept?",
+      "Parisā is translated as \"followers\". It can also mean the company or circle around a person, which would not imply that the person is a leader. Is \"followers\" the better choice here?"
+    ]
+  }
+}

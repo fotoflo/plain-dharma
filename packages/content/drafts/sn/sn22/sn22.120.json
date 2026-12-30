@@ -1,0 +1,74 @@
+{
+  "uid": "sn22.120",
+  "status": "AI draft, not reviewed",
+  "title": "The Chain and What It Holds On To",
+  "subtitle": "The Buddha explains the difference between a chain and the five things it can fasten on to. Told in plain modern English.",
+  "pali_name": "Saṁyojaniyasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "desire",
+    "greed"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:14:26.076Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0921,
+    "output_tokens": 2487
+  },
+  "passages": [
+    {
+      "from": "sn22.120:1.1",
+      "to": "sn22.120:1.4",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, I'll teach you about the things that can chain you, and about the chain itself. Listen.\n\n\"What are the things that can chain you? And what is the chain?",
+      "pali": "Sāvatthinidānaṁ. “Saṁyojaniye ca, bhikkhave, dhamme desessāmi saṁyojanañca. Taṁ suṇātha. Katame ca, bhikkhave, saṁyojaniyā dhammā, katamaṁ saṁyojanaṁ?",
+      "sujato": "At Sāvatthī. “Mendicants, I will teach you the things that tighten the fetters, and the fetter. Listen … What are the things that tighten the fetters? And what is the fetter?"
+    },
+    {
+      "from": "sn22.120:1.5",
+      "to": "sn22.120:1.11",
+      "en": "1. \"**The body** is something that can chain you. The chain is the wanting and greed you have for it.\n2. \"**Feelings** are something that can chain you. The chain is the wanting and greed you have for them.\n3. \"**Perceptions** are something that can chain you. The chain is the wanting and greed you have for them.\n4. \"**Impulses** are something that can chain you. The chain is the wanting and greed you have for them.\n5. \"**Awareness** is something that can chain you. The chain is the wanting and greed you have for it.",
+      "pali": "Rūpaṁ, bhikkhave, saṁyojaniyo dhammo; yo tattha chandarāgo, taṁ tattha saṁyojanaṁ. Vedanā …pe… saññā … saṅkhārā … viññāṇaṁ saṁyojaniyo dhammo; yo tattha chandarāgo, taṁ tattha saṁyojanaṁ.",
+      "sujato": "Form is something that tightens the fetters. The desire and greed for it is the fetter. Feeling … Perception … Choices … Consciousness is something that tightens the fetters. The desire and greed for it is the fetter."
+    },
+    {
+      "from": "sn22.120:1.12",
+      "to": "sn22.120:1.12",
+      "en": "\"These are called the things that can chain you, and this is called the chain.\"\n\n*(The chain is often called a \"fetter\": something that keeps a person tied to being born again and again.)*",
+      "pali": "Ime vuccanti, bhikkhave, saṁyojaniyā dhammā, idaṁ saṁyojanan”ti.",
+      "sujato": "These are called the things that tighten the fetters, and this is the fetter.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn22.120:1.13",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn22.120:1.5",
+        "problem": "\"The desire and greed for it is the chain\" repeats Sujato's sentence with only \"fetter\" changed, and \"Feelings are a thing that can chain you\" is stiff English.",
+        "pali": "Rūpaṁ, bhikkhave, saṁyojaniyo dhammo; yo tattha chandarāgo, taṁ tattha saṁyojanaṁ.",
+        "before": "1. \"**The body** is a thing that can chain you. The desire and greed for it is the chain.\n2. \"**Feelings** are a thing that can chain you. The desire and greed for them is the chain.\n3. \"**Perceptions** are a thing that can chain you. The desire and greed for them is the chain.\n4. \"**Impulses** are a thing that can chain you. The desire and greed for them is the chain.\n5. \"**Awareness** is a thing that can chain you. The desire and greed for it is the chain."
+      }
+    ],
+    "open_questions": [
+      "Saṁyojaniya can mean 'able to fetter', 'liable to be fettered', or 'connected with fetters'. Sujato has 'things that tighten the fetters'. I chose 'things that can chain you', because the text puts the chain itself in the desire and greed, with the five things as its basis. The title's 'What It Holds On To' leans slightly toward the 'liable to be fettered' sense.",
+      "Rūpa is given as 'the body', following the house wording, but it can also cover physical form in general.",
+      "The closing note explaining 'fetter' is an addition for readers and is not in the Pāli of this talk. It can be cut if you prefer none.",
+      "saṁyojaniyā dhammā can be read as things that lead to being chained (close to Sujato's \"things that tighten the fetters\") or as things a chain can fasten on to (\"things that can be fettered\"). The passages use the first reading (\"things that can chain you\"), but the title and subtitle use the second (\"What It Holds On To\", \"the five things it can fasten on to\"). Which reading should be used throughout?",
+      "The closing note's explanation that a fetter keeps a person tied to being born again and again is standard doctrine, but this sutta doesn't say it. Should the note keep it, or only give the term \"fetter\"?"
+    ]
+  }
+}

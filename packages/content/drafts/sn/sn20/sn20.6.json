@@ -1,0 +1,90 @@
+{
+  "uid": "sn20.6",
+  "status": "AI draft, not reviewed",
+  "title": "Faster Than Four Arrows",
+  "subtitle": "The Buddha describes an impossibly fast runner, and something that moves faster still. Told in plain modern English.",
+  "pali_name": "Dhanuggahasutta",
+  "category": "Life and death",
+  "tags": [
+    "death",
+    "impermanence",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:52:13.245Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0997,
+    "output_tokens": 2326
+  },
+  "passages": [
+    {
+      "from": "sn20.6:1.1",
+      "to": "sn20.6:1.4",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Imagine four archers with strong bows. They're well trained, skilled, and practiced, and they're standing facing the four directions. Then a man comes along and says, 'These four archers will each shoot an arrow, in all four directions. I'll catch every arrow before it hits the ground, and bring them all back.'",
+      "pali": "Sāvatthiyaṁ viharati. “Seyyathāpi, bhikkhave, cattāro daḷhadhammā dhanuggahā susikkhitā katahatthā katūpāsanā catuddisā ṭhitā assu. Atha puriso āgaccheyya: ‘ahaṁ imesaṁ catunnaṁ daḷhadhammānaṁ dhanuggahānaṁ susikkhitānaṁ katahatthānaṁ katūpāsanānaṁ catuddisā kaṇḍe khitte appatiṭṭhite pathaviyaṁ gahetvā āharissāmī’ti.",
+      "sujato": "At Sāvatthī. “Mendicants, suppose there were four well-trained expert archers with strong bows standing in the four quarters. And a man came along and thought, ‘When these four well-trained expert archers shoot arrows in four quarters, I’ll catch them before they reach the ground, and then I’ll bring them back.’"
+    },
+    {
+      "from": "sn20.6:1.5",
+      "to": "sn20.6:1.6",
+      "en": "\"What do you think, monks? Would that be enough to call him a fast man, a man with the greatest speed there is?\"",
+      "pali": "Taṁ kiṁ maññatha, bhikkhave, ‘javano puriso paramena javena samannāgato’ti alaṁvacanāyā”ti?",
+      "sujato": "What do you think, mendicants? Are they qualified to be called ‘a speedster endowed with super-speed’?”"
+    },
+    {
+      "from": "sn20.6:2.1",
+      "to": "sn20.6:2.2",
+      "en": "\"Sir, even if he caught an arrow from just one archer like that before it hit the ground, and brought it back, that would be enough to call him a fast man, a man with the greatest speed there is. How much more so with four!\"",
+      "pali": "“Ekassa cepi, bhante, daḷhadhammassa dhanuggahassa susikkhitassa katahatthassa katūpāsanassa kaṇḍaṁ khittaṁ appatiṭṭhitaṁ pathaviyaṁ gahetvā āhareyya: ‘javano puriso paramena javena samannāgato’ti alaṁvacanāya, ko pana vādo catunnaṁ daḷhadhammānaṁ dhanuggahānaṁ susikkhitānaṁ katahatthānaṁ katūpāsanānan”ti?",
+      "sujato": "“If he could catch an arrow shot by just one well-trained expert archer before it reaches the ground and bring it back, he’d be qualified to be called ‘a speedster endowed with super-speed’. How much more so arrows shot by four archers!”"
+    },
+    {
+      "from": "sn20.6:3.1",
+      "to": "sn20.6:3.2",
+      "en": "\"As fast as that man is, monks, the sun and moon are faster. And there are gods who run ahead of the sun and moon. As fast as the man is, as fast as the sun and moon are, and as fast as those gods are, the forces that keep us alive run out faster than that.",
+      "pali": "“Yathā ca, bhikkhave, tassa purisassa javo, yathā ca candimasūriyānaṁ javo, tato sīghataro. Yathā ca, bhikkhave, tassa purisassa javo yathā ca candimasūriyānaṁ javo yathā ca yā devatā candimasūriyānaṁ purato dhāvanti tāsaṁ devatānaṁ javo, (…) tato sīghataraṁ āyusaṅkhārā khīyanti.",
+      "sujato": "“As fast as that man is, the sun and moon are faster. As fast as that man is, as fast as the sun and moon are, and as fast as the deities that run before the sun and moon are, the waning of the life forces is faster."
+    },
+    {
+      "from": "sn20.6:3.3",
+      "to": "sn20.6:3.5",
+      "en": "\"So train yourselves like this, monks: 'We'll live with care.' That's how you should train.\"",
+      "pali": "Tasmātiha, bhikkhave, evaṁ sikkhitabbaṁ: ‘appamattā viharissāmā’ti. Evañhi vo, bhikkhave, sikkhitabban”ti.",
+      "sujato": "So you should train like this: ‘We will stay diligent.’ That’s how you should train.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn20.6:3.6",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn20.6:3.3",
+        "problem": "The resolution is a single word in the Pāli, but the draft says it twice (\"with care, and not be careless\"), which adds a contrast that isn't there.",
+        "pali": "appamattā viharissāmā",
+        "before": "\"So train yourselves like this, monks: 'We'll live with care, and not be careless.' That's how you should train.\""
+      }
+    ],
+    "open_questions": [
+      "3.2: The Pāli has a gap marked (…) after 'tāsaṁ devatānaṁ javo'. By the pattern of 3.1, some versions may state that the gods are faster than the sun and moon. The translation follows the text as given and does not say so outright.",
+      "3.2: 'Āyusaṅkhārā' (life forces, or the conditions that sustain life) is translated as 'the forces that keep us alive'. 'Us' is added for natural English; the Pāli names no owner.",
+      "1.2: 'Catuddisā ṭhitā' could mean the archers stand at four separate points or stand together facing four ways. 'Facing the four directions' was chosen because their arrows fly in the four directions.",
+      "1.3: 'Āgaccheyya' is followed directly by a quotation with no verb of speaking or thinking. Sujato has 'thought'; this version has 'says'. Either is possible.",
+      "3.4: 'Appamattā' (diligent, heedful) is translated with both a positive and a negative phrase, 'with care, and not be careless', to bring out the sense of the Pāli word, which is a negative form.",
+      "catuddisā ṭhitā (1.2) literally says only that the archers are standing in the four directions. The draft has them \"facing\" the four directions, which fits arrows shot outward in all four directions, but could also be read as four archers posted at four separate points. Is \"facing\" the right choice?",
+      "āyusaṅkhārā (3.2) is rendered \"the forces that keep us alive\". It could also mean the conditioned stuff of life itself, as it wears away moment by moment. Is the plain wording close enough?"
+    ]
+  }
+}

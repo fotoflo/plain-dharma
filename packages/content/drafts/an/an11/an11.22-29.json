@@ -1,0 +1,75 @@
+{
+  "uid": "an11.22-29",
+  "status": "AI draft, not reviewed",
+  "title": "The Bad Cowherd and the Eye",
+  "subtitle": "Eight very short talks on what a monk can't see in the eye if he's like a bad cowherd. Told in plain modern English.",
+  "pali_name": "~",
+  "category": "Meditation",
+  "tags": [
+    "impermanence",
+    "meditation",
+    "not-self",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:01:57.378Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1395,
+    "output_tokens": 4437
+  },
+  "passages": [
+    {
+      "from": "an11.22:1.1",
+      "to": "an11.22:1.4",
+      "en": "\"Monks, a cowherd with eleven faults can't look after a herd and make it grow. Which eleven?\n\n1. \"He doesn't know his cattle by their appearance.\n2. \"He isn't good at reading their marks.\n3. \"He doesn't pick out flies' eggs.\n4. \"He doesn't cover their wounds.\n5. \"He doesn't make smoke.\n6. \"He doesn't know the place to cross the river.\n7. \"He doesn't know whether they've had a drink.\n8. \"He doesn't know the road.\n9. \"He isn't good at finding pasture.\n10. \"He milks the cows dry.\n11. \"He doesn't show extra respect to the bulls, the fathers and leaders of the herd.\n\n\"A cowherd with these eleven faults can't look after a herd and make it grow.",
+      "pali": "“Ekādasahi, bhikkhave, aṅgehi samannāgato gopālako abhabbo gogaṇaṁ pariharituṁ phātiṁ kātuṁ. Katamehi ekādasahi? Idha, bhikkhave, gopālako na rūpaññū hoti, na lakkhaṇakusalo hoti, na āsāṭikaṁ hāretā hoti, na vaṇaṁ paṭicchādetā hoti, na dhūmaṁ kattā hoti, na titthaṁ jānāti, na pītaṁ jānāti, na vīthiṁ jānāti, na gocarakusalo hoti, anavasesadohī ca hoti, ye te usabhā gopitaro gopariṇāyakā te na atirekapūjāya pūjetā hoti— imehi kho, bhikkhave, ekādasahi aṅgehi samannāgato gopālako abhabbo gogaṇaṁ pariharituṁ phātiṁ kātuṁ.",
+      "sujato": "“Mendicants, a cowherd with eleven factors can’t maintain and expand a herd of cattle. What eleven? It’s when a cowherd doesn’t know form, is unskilled in characteristics, doesn’t pick out flies’ eggs, doesn’t dress wounds, doesn’t spread smoke, doesn’t know the ford, doesn’t know satisfaction, doesn’t know the trail, is not skilled in pastures, milks dry, and doesn’t show extra respect to the bulls who are fathers and captains of the herd. A cowherd with these eleven factors can’t maintain and expand a herd of cattle."
+    },
+    {
+      "from": "an11.22:2.1",
+      "to": "an11.29:1.1",
+      "en": "\"In the same way, a monk with eleven faults can't watch the eye and keep seeing any of these in it:\n\n1. impermanence\n2. suffering\n3. not-self\n4. wearing away\n5. vanishing\n6. fading away\n7. ending\n8. letting go\"",
+      "pali": "Evamevaṁ kho, bhikkhave, ekādasahi dhammehi samannāgato bhikkhu abhabbo cakkhusmiṁ aniccānupassī viharituṁ… pe… abhabbo cakkhusmiṁ dukkhānupassī viharituṁ… abhabbo cakkhusmiṁ anattānupassī viharituṁ… abhabbo cakkhusmiṁ khayānupassī viharituṁ… abhabbo cakkhusmiṁ vayānupassī viharituṁ… abhabbo cakkhusmiṁ virāgānupassī viharituṁ… abhabbo cakkhusmiṁ nirodhānupassī viharituṁ… abhabbo cakkhusmiṁ paṭinissaggānupassī viharituṁ”.",
+      "sujato": "In the same way, a mendicant with eleven qualities can’t meditate observing impermanence in the eye … … meditate observing suffering … … not-self … … ending … … vanishing … … fading away … … cessation … … letting go …”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "an11.22:1.1",
+        "problem": "Item 7 adds \"enough\", where the Pāli only says he doesn't know what has been drunk (whether they've drunk or not), and item 11 adds \"care\", where the Pāli has only extra honour or respect.",
+        "pali": "na pītaṁ jānāti; te na atirekapūjāya pūjetā hoti",
+        "before": "\"Monks, a cowherd with eleven faults can't look after a herd and make it grow. Which eleven?\n\n1. \"He doesn't know his cattle by their appearance.\n2. \"He isn't good at reading their marks.\n3. \"He doesn't pick out flies' eggs.\n4. \"He doesn't cover their wounds.\n5. \"He doesn't make smoke.\n6. \"He doesn't know the place to cross the river.\n7. \"He doesn't know if they've had enough to drink.\n8. \"He doesn't know the road.\n9. \"He isn't good at finding pasture.\n10. \"He milks the cows dry.\n11. \"He doesn't give extra care and respect to the bulls, the fathers and leaders of the herd.\n\n\"A cowherd with these eleven faults can't look after a herd and make it grow."
+      },
+      {
+        "from": "an11.22:2.1",
+        "problem": "\"Keep his attention on any of these things in the eye\" loses the point that he can't keep seeing these things when he watches the eye, and the last item, \"letting it go\", doesn't fit the sentence and turns something he should see into something he does.",
+        "pali": "abhabbo cakkhusmiṁ aniccānupassī viharituṁ … paṭinissaggānupassī viharituṁ",
+        "before": "\"In the same way, a monk with eleven faults can't keep his attention on any of these things in the eye:\n\n1. \"that it doesn't last\n2. \"that it's suffering\n3. \"that it's not self\n4. \"that it wears away\n5. \"that it vanishes\n6. \"that it fades away\n7. \"that it ceases\n8. \"letting it go.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli says only that the monk has 'eleven qualities' (ekādasahi dhammehi) and then abbreviates. The full list, matching each of the cowherd's faults, is in the earlier cowherd talk (AN 11.17, also MN 33). I left it out because it isn't in this source. Should the page link to that talk or add a note?",
+      "'Faults' translates two neutral words, aṅga (factor) and dhamma (quality). All eleven items here are failings, so it reads naturally, but it is slightly more pointed than the Pāli.",
+      "'Na rūpaññū' is literally 'doesn't know form'. For the cowherd I took it as knowing cattle by how they look, which is how the commentary is usually understood (their number and colour).",
+      "'Na pītaṁ jānāti' is literally 'doesn't know what has been drunk'. I read it as knowing whether the cattle have drunk enough. Sujato has 'satisfaction'.",
+      "AN 11.22 to 11.29 are eight separate talks that differ only in what is observed in the eye. I combined them into one numbered list. The numbers 1 to 8 correspond to 11.22 to 11.29.",
+      "Khaya, vaya, virāga and nirodha are near-synonyms. I used 'wears away', 'vanishes', 'fades away' and 'ceases' to keep them distinct. Virāga can also mean losing desire for something, so 'fades away' is a choice.",
+      "The source has no opening scene and doesn't name the speaker, so I started directly with the speech, as the Pāli does.",
+      "The Pāli here never names the monk's eleven faults. They are spelled out in the fuller cowherd talks (AN 11.17 and MN 33). Should a short italic note point the reader there?",
+      "What does the bare \"pe…\" at an11.22:3.1 stand for: the monk's eleven qualities, or only the repeated frame of the talks that follow? The draft passes over it silently.",
+      "\"Pītaṁ\" (item 7) is read here as whether the cattle have drunk. Sujato takes it as \"satisfaction\". Is the literal reading the right one for this list?",
+      "\"Virāga\" can mean fading away or losing desire, and \"paṭinissagga\" can mean letting go or giving up. Are \"fading away\" and \"letting go\" the best choices when the thing being watched is the eye?"
+    ]
+  }
+}

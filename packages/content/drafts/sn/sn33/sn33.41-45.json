@@ -1,0 +1,69 @@
+{
+  "uid": "sn33.41-45",
+  "status": "AI draft, not reviewed",
+  "title": "Not Looking Closely",
+  "subtitle": "Five short talks in which the Buddha tells a wanderer named Vacchagotta why people hold so many views about the world. Told in plain modern English.",
+  "pali_name": "Rūpaasamapekkhaṇādisuttapañcaka",
+  "category": "Questions and debates",
+  "tags": [
+    "belief",
+    "wisdom",
+    "cause and effect"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:42:32.784Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1069,
+    "output_tokens": 3603
+  },
+  "passages": [
+    {
+      "from": "sn33.41-45:1.1",
+      "to": "sn33.41-45:1.1",
+      "en": "The Buddha was staying at Sāvatthī. A wanderer named Vacchagotta asked him:\n\n\"Master Gotama, why do all these different views come up in the world? People say:\n\n1. 'The world lasts forever.'\n2. 'The world doesn't last forever.'\n3. 'The world has a limit.'\n4. 'The world has no limit.'\n5. 'The soul and the body are the same thing.'\n6. 'The soul is one thing and the body is another.'\n7. 'A Buddha exists after death.'\n8. 'A Buddha doesn't exist after death.'\n9. 'A Buddha both exists and doesn't exist after death.'\n10. 'A Buddha neither exists nor doesn't exist after death.'\"",
+      "pali": "Sāvatthinidānaṁ.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn33.41-45:1.2",
+      "to": "sn33.41-45:1.2",
+      "en": "\"Vaccha, it's because people don't look closely at the body. They don't look closely at where it comes from, how it ends, or the way that leads to its ending. That's why all these different views come up in the world.\"\n\nIn four more talks, the Buddha gave him the same answer about the rest:\n\n1. \"It's because they don't look closely at **feelings**, where they come from, how they end, or the way that leads to their ending.\"\n2. \"It's because they don't look closely at **perceptions**, where they come from, how they end, or the way that leads to their ending.\"\n3. \"It's because they don't look closely at **impulses**, where they come from, how they end, or the way that leads to their ending.\"\n4. \"It's because they don't look closely at **awareness**, where it comes from, how it ends, or the way that leads to its ending.\n\n\"That's why all these different views come up in the world.\"",
+      "pali": "“Rūpe kho, vaccha, asamapekkhaṇā …pe… viññāṇe kho, vaccha, asamapekkhaṇā …pe….",
+      "sujato": "“Vaccha, it is because of not examining form …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn33.41-45:1.3",
+      "pali": "Pañcacattālīsamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn33.41-45:1.1",
+        "problem": "Views 3 and 4 are about whether the world has a limit in extent, but 'has an end / has no end' right after 'lasts forever / doesn't last forever' reads as the same point about time said twice.",
+        "pali": "antavā lokoti vā, anantavā lokoti vā (the full question from SN 33.1, abbreviated away here)",
+        "before": "The Buddha was staying at Sāvatthī. A wanderer named Vacchagotta asked him:\n\n\"Master Gotama, why do all these different views come up in the world? People say:\n\n1. 'The world lasts forever.'\n2. 'The world doesn't last forever.'\n3. 'The world has an end.'\n4. 'The world has no end.'\n5. 'The soul and the body are the same thing.'\n6. 'The soul is one thing and the body is another.'\n7. 'A Buddha exists after death.'\n8. 'A Buddha doesn't exist after death.'\n9. 'A Buddha both exists and doesn't exist after death.'\n10. 'A Buddha neither exists nor doesn't exist after death.'\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is only a stub: the setting, then \"because of not examining form …pe… because of not examining consciousness …pe…\". Vacchagotta's question, the ten views, and the origin, ending and way for each item are filled in from the full pattern at SN 33.1-5, recalled rather than supplied, so please check them against that text. If you want only what these two segments say, cut the question and the list of views.",
+      "The Pāli puts all five items under one abbreviated line. The words \"In four more talks\" are an editorial link, based on the title, which says this is a set of five suttas.",
+      "Asamapekkhaṇā is translated \"don't look closely\". It is one of a run of near-synonyms in this chapter (not knowing, not seeing, not examining and so on), so the wording should be kept distinct from the neighbouring talks.",
+      "\"The world has an end / has no end\" translates antavā / anantavā, usually taken as finite or infinite in extent. \"A Buddha\" stands for tathāgata, following the published talks.",
+      "The Pāli here gives only the place and the key phrase. Vacchagotta's question, the ten views, and the origin, ending and path for each item are filled in from the full pattern in SN 33.1. Is that much expansion wanted here?",
+      "Is 'has a limit / has no limit' the best plain wording for antavā / anantavā? Whatever is chosen should match the other talks in SN 33 and elsewhere that list these ten views.",
+      "Asamapekkhaṇā ('not looking closely') is a near-synonym of the terms in the neighbouring sets, especially appaccupekkhaṇā in SN 33.46-50. Does the wording stay distinct from the wording chosen for those?"
+    ]
+  }
+}

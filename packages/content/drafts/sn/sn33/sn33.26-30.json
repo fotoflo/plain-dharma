@@ -1,0 +1,67 @@
+{
+  "uid": "sn33.26-30",
+  "status": "AI draft, not reviewed",
+  "title": "Why People Argue About the World: Not Telling Things Apart",
+  "subtitle": "Five very short talks in which the Buddha tells a wanderer named Vacchagotta where opinions about the world come from. Told in plain modern English.",
+  "pali_name": "Rūpaasallakkhaṇādisuttapañcaka",
+  "category": "Questions and debates",
+  "tags": [
+    "belief",
+    "wisdom",
+    "cause and effect"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:41:55.782Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1062,
+    "output_tokens": 3574
+  },
+  "passages": [
+    {
+      "from": "sn33.26-30:1.1",
+      "to": "sn33.26-30:1.1",
+      "en": "The Buddha was staying at Sāvatthī.",
+      "pali": "Sāvatthinidānaṁ.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn33.26-30:1.2",
+      "to": "sn33.26-30:1.2",
+      "en": "*(The original shortens these five talks to a few words. The question and the full answers come from the first talk in this set.)*\n\nVacchagotta, a wanderer from another tradition, asked the Buddha, \"Master Gotama, why do people come to hold all these different views? They say the world is eternal, or that it's not eternal. They say the world is finite, or that it's infinite. They say the soul and the body are the same thing, or that they're two different things. They say that after death a Buddha exists, or doesn't exist, or both exists and doesn't exist, or neither exists nor doesn't exist.\"\n\nThe Buddha gave the same kind of answer five times, once in each talk:\n\n1. \"Vaccha, it's because they don't clearly make out **the body**, how it arises, how it ends, and the way that leads to its ending. That's why they come to hold all these different views.\"\n2. \"Vaccha, it's because they don't clearly make out **feelings**, how they arise, how they end, and the way that leads to their ending.\"\n3. \"Vaccha, it's because they don't clearly make out **perceptions**, how they arise, how they end, and the way that leads to their ending.\"\n4. \"Vaccha, it's because they don't clearly make out **impulses**, how they arise, how they end, and the way that leads to their ending.\"\n5. \"Vaccha, it's because they don't clearly make out **awareness**, how it arises, how it ends, and the way that leads to its ending. That's why they come to hold all these different views.\"",
+      "pali": "“Rūpe kho, vaccha, asallakkhaṇā …pe… viññāṇe kho, vaccha, asallakkhaṇā …pe….",
+      "sujato": "“Vaccha, it is because of not distinguishing form …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn33.26-30:1.3",
+      "pali": "Tiṁsatimaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn33.26-30:1.2",
+        "problem": "\"They don't distinguish the body\" reuses Sujato's word and is stiff and unclear in plain English (distinguish it from what?), while asallakkhaṇā means failing to observe something and mark what it is.",
+        "pali": "Rūpe kho, vaccha, asallakkhaṇā …pe… viññāṇe kho, vaccha, asallakkhaṇā",
+        "before": "*(The original shortens these five talks to a few words. The question and the full answers come from the first talk in this set.)*\n\nVacchagotta, a wanderer from another tradition, asked the Buddha, \"Master Gotama, why do people come to hold all these different views? They say the world is eternal, or that it's not eternal. They say the world is finite, or that it's infinite. They say the soul and the body are the same thing, or that they're two different things. They say that after death a Buddha exists, or doesn't exist, or both exists and doesn't exist, or neither exists nor doesn't exist.\"\n\nThe Buddha gave the same kind of answer five times, once in each talk:\n\n1. \"Vaccha, it's because they don't distinguish **the body**, how it arises, how it ends, and the way that leads to its ending. That's why they come to hold all these different views.\"\n2. \"Vaccha, it's because they don't distinguish **feelings**, how they arise, how they end, and the way that leads to their ending.\"\n3. \"Vaccha, it's because they don't distinguish **perceptions**, how they arise, how they end, and the way that leads to their ending.\"\n4. \"Vaccha, it's because they don't distinguish **impulses**, how they arise, how they end, and the way that leads to their ending.\"\n5. \"Vaccha, it's because they don't distinguish **awareness**, how it arises, how it ends, and the way that leads to its ending. That's why they come to hold all these different views.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is almost entirely abbreviated (…pe…). Vacchagotta's question, the list of ten views, and the four points about each item (the thing itself, its arising, its ending, the way to its ending) are filled in from memory of the pattern in SN 33.1, which was not supplied. Please check them against that text.",
+      "Asallakkhaṇā is one of a run of near-synonyms for not knowing used across SN 33. It is translated here as 'don't distinguish', in the sense of not clearly making out what something is. The wording should be kept distinct from the neighbouring talks (for example asamapekkhaṇā and appaccupekkhaṇā).",
+      "Only the first and last of the five items (body and awareness) are named in the Pāli given. Feelings, perceptions and impulses are supplied from the standard list and from the title, which says there are five talks.",
+      "Asallakkhaṇā is one of a run of near-synonyms in this set (aññāṇā, adassanā, anabhisamayā, ananubodhā, appaṭivedhā, asallakkhaṇā, anupalakkhaṇā and so on). Is \"don't clearly make out\" the best plain wording, and does it stay different enough from the wording chosen for the neighbouring talks?",
+      "The title should match the corrected passage. \"Not Telling Things Apart\" suggests confusing one thing with another, and \"Argue\" is not in the Pāli, which only asks why these views arise. Would \"Why People Hold Views About the World: Not Making Things Out Clearly\" be better?"
+    ]
+  }
+}

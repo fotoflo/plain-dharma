@@ -1,0 +1,78 @@
+{
+  "uid": "sn55.45",
+  "status": "AI draft, not reviewed",
+  "title": "Four Things That Make You Rich",
+  "subtitle": "The Buddha names four things that make a person truly wealthy, and none of them is money. Told in plain modern English.",
+  "pali_name": "Dutiyamahaddhanasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "faith",
+    "money"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:31:19.161Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1021,
+    "output_tokens": 2997
+  },
+  "passages": [
+    {
+      "from": "sn55.45:1.1",
+      "to": "sn55.45:1.1",
+      "en": "The Buddha said to the monks:\n\n\"A noble disciple who has four things is called rich, with great wealth, great property, and great fame.",
+      "pali": "“Catūhi, bhikkhave, dhammehi samannāgato ariyasāvako ‘aḍḍho mahaddhano mahābhogo mahāyaso’ti vuccati.",
+      "sujato": "“Mendicants, a noble disciple who has four things is said to be rich, affluent, wealthy, and famous."
+    },
+    {
+      "from": "sn55.45:2.1",
+      "to": "sn55.45:2.6",
+      "en": "\"Which four?\n\n1. \"They have unshakable confidence in **the Buddha**: 'He is perfected and fully awakened. His knowledge and his conduct are complete. He has gone to a good place, and he knows the world. No one is better at training people who are ready to be trained. He is the teacher of gods and humans, awakened and blessed.'\n2. \"They have unshakable confidence in **the teaching**: 'The Buddha has explained it well. You can see it for yourself, here and now. It doesn't take time to work. It invites you to come and look. It leads you onward, and wise people can know it for themselves.'\n3. \"They have unshakable confidence in **the community** of the Buddha's noble disciples: 'They practice well, honestly, in the right way, and properly. They are the four pairs, the eight kinds of people. They deserve gifts, hospitality, offerings, and respect. There is no better field in the world for planting good deeds.'\n4. \"They have **the good conduct** that the noble ones love: unbroken, without holes, stains, or blotches. It sets you free, wise people praise it, it isn't clung to, and it leads to deep focus.",
+      "pali": "Katamehi catūhi? Idha, bhikkhave, ariyasāvako buddhe aveccappasādena samannāgato hoti— itipi so bhagavā …pe… satthā devamanussānaṁ buddho bhagavāti. Dhamme …pe… saṅghe …pe… ariyakantehi sīlehi samannāgato hoti akhaṇḍehi …pe… samādhisaṁvattanikehi.",
+      "sujato": "What four? It’s when a noble disciple has experiential confidence in the Buddha … the teaching … the Saṅgha … And they have the ethical conduct loved by the noble ones … leading to immersion."
+    },
+    {
+      "from": "sn55.45:2.7",
+      "to": "sn55.45:2.7",
+      "en": "\"A noble disciple who has these four things is called rich, with great wealth, great property, and great fame.\"",
+      "pali": "Imehi kho, bhikkhave, catūhi dhammehi samannāgato ariyasāvako ‘aḍḍho mahaddhano mahābhogo mahāyaso’ti vuccatī”ti.",
+      "sujato": "A noble disciple who has these four things is said to be rich, affluent, wealthy, and famous.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn55.45:2.8",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn55.45:1.1",
+        "problem": "The italic note adds a claim this talk never makes (\"is sure to wake up\") and defines a noble disciple as someone who already has the four things, which makes the sentence it explains circular.",
+        "pali": "Catūhi, bhikkhave, dhammehi samannāgato ariyasāvako ‘aḍḍho mahaddhano mahābhogo mahāyaso’ti vuccati.",
+        "before": "The Buddha said to the monks:\n\n\"A noble disciple who has four things is called rich, with great wealth, great property, and great fame.\"\n\n*(A \"noble disciple\" here is a follower of the Buddha who has these four things and is sure to wake up.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli abbreviates the descriptions of the Buddha, the teaching, the community, and good conduct (…pe…). They are filled in here from the standard full wording found elsewhere in this collection. Should they stay in full, or be shortened?",
+      "\"Aveccappasāda\" is translated as \"unshakable confidence\". Sujato has \"experiential confidence\". The word suggests confidence that comes from having understood, and \"unshakable\" follows the traditional explanation.",
+      "\"Sugata\" is translated literally as \"gone to a good place\". It can also be read as \"well gone\" or \"well spoken\".",
+      "\"Aparāmaṭṭha\", said of good conduct, is translated as \"isn't clung to\". It can also be read as \"not tarnished\" or \"beyond reproach\".",
+      "The note on \"noble disciple\" is an addition. It relies on nearby talks that say a person with these four things has entered the stream and is sure to wake up. This talk does not say so itself.",
+      "The opening line \"The Buddha said to the monks\" is not in the Pāli segments given. It is supplied from the address \"bhikkhave\", as in the published talks.",
+      "sn55.45:2.2: aveccappasāda is given as \"unshakable confidence\", which follows the traditional explanation. The word avecca more literally suggests confidence that comes from having understood or experienced something. Should the wording show that?",
+      "sn55.45:2.3: sugato (in the abbreviated formula) is given as \"He has gone to a good place\". This has support in the commentary, but a new reader may take it to mean heaven. Would \"He has travelled the path well\" be better?",
+      "Subtitle: \"truly wealthy, and none of them is money\" is an editorial contrast. The Pāli only says that such a person \"is called\" rich. Is that acceptable in a subtitle?",
+      "sn55.45:1.1: these four things are elsewhere the marks of a stream-enterer, who is sure to wake up, but this talk does not say so. Should the site explain \"noble disciple\" or stream-entry somewhere outside the translation?"
+    ]
+  }
+}

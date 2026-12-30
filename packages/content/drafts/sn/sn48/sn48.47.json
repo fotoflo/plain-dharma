@@ -1,0 +1,85 @@
+{
+  "uid": "sn48.47",
+  "status": "AI draft, not reviewed",
+  "title": "Four Strengths That Free the Mind",
+  "subtitle": "The Buddha names the four strengths a monk has built up when he can say he's fully awakened. Told in plain modern English.",
+  "pali_name": "Tatiyapubbārāmasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "effort",
+    "mindfulness",
+    "focus",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:58:45.555Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1,
+    "output_tokens": 2605
+  },
+  "passages": [
+    {
+      "from": "sn48.47:1.1",
+      "to": "sn48.47:1.3",
+      "en": "The Buddha was staying in the same place, the Eastern Monastery at Sāvatthī, and he asked the monks:\n\n\"When a monk has ended everything that clouds the mind, he can declare that he's fully awakened: 'I know: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*' How many strengths has he developed and practiced again and again to be able to say that?\"",
+      "pali": "Taṁyeva nidānaṁ. “Katinaṁ nu kho, bhikkhave, indriyānaṁ bhāvitattā bahulīkatattā khīṇāsavo bhikkhu aññaṁ byākaroti: ‘khīṇā jāti, vusitaṁ brahmacariyaṁ, kataṁ karaṇīyaṁ, nāparaṁ itthattāyā’ti pajānāmī”ti?",
+      "sujato": "The same setting. “Mendicants, how many faculties must a mendicant develop and cultivate so that they can declare enlightenment: ‘I understand: “Rebirth is ended, the spiritual journey has been completed, what had to be done has been done, there is nothing further for this place”’?”"
+    },
+    {
+      "from": "sn48.47:2.1",
+      "to": "sn48.47:2.1",
+      "en": "\"Sir, everything we're taught has its root in you,\" said the monks. \"You guide us, and we depend on you. Please tell us what this means. We'll listen and remember it.\"",
+      "pali": "“Bhagavaṁmūlakā no, bhante, dhammā …pe…",
+      "sujato": "“Our teachings are rooted in the Buddha. …”"
+    },
+    {
+      "from": "sn48.47:2.2",
+      "to": "sn48.47:2.5",
+      "en": "\"It's by developing four strengths, monks, and practicing them again and again, that he can say that. Which four?\n\n1. Energy\n2. Mindfulness\n3. Deep focus\n4. Wisdom",
+      "pali": "“catunnaṁ kho, bhikkhave, indriyānaṁ bhāvitattā bahulīkatattā khīṇāsavo bhikkhu aññaṁ byākaroti: ‘khīṇā jāti, vusitaṁ brahmacariyaṁ, kataṁ karaṇīyaṁ, nāparaṁ itthattāyā’ti pajānāmīti. Katamesaṁ catunnaṁ? Vīriyindriyassa, satindriyassa, samādhindriyassa, paññindriyassa—",
+      "sujato": "“A mendicant must develop and cultivate four faculties so that they can declare enlightenment. What four? The faculties of energy, mindfulness, immersion, and wisdom."
+    },
+    {
+      "from": "sn48.47:2.6",
+      "to": "sn48.47:2.7",
+      "en": "\"It's by developing these four strengths, monks, and practicing them again and again, that a monk who has ended everything that clouds the mind can declare that he's fully awakened: 'I know: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*'\"\n\n*(These four are usually called faculties, or indriya. They belong to a well-known set of five. The one not named here is faith.)*",
+      "pali": "Imesaṁ kho, bhikkhave, catunnaṁ indriyānaṁ bhāvitattā bahulīkatattā khīṇāsavo bhikkhu aññaṁ byākaroti: ‘khīṇā jāti, vusitaṁ brahmacariyaṁ, kataṁ karaṇīyaṁ, nāparaṁ itthattāyā’ti pajānāmī”ti.",
+      "sujato": "These are the four faculties that a mendicant must develop and cultivate so that they can declare enlightenment: ‘I understand: “Rebirth is ended, the spiritual journey has been completed, what had to be done has been done, there is nothing further for this place.”’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn48.47:2.8",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn48.47:2.6",
+        "problem": "The draft makes ending the āsavas a second result of the four faculties, but in the Pāli \"khīṇāsavo\" describes the monk who makes the declaration, and what the faculties are said to explain is the declaration itself.",
+        "pali": "Imesaṁ kho, bhikkhave, catunnaṁ indriyānaṁ bhāvitattā bahulīkatattā khīṇāsavo bhikkhu aññaṁ byākaroti",
+        "before": "\"When a monk has developed these four strengths and practiced them again and again, he has ended everything that clouds the mind, and he can declare that he's fully awakened: 'I know: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*'\"\n\n*(These four are usually called faculties, or indriya. They belong to a well-known set of five. The one not named here is faith.)*"
+      }
+    ],
+    "open_questions": [
+      "1.1 says only 'the same setting'. I filled in the Eastern Monastery at Sāvatthī from the sutta's title (Tatiyapubbārāma) and the preceding talks in the series. Please check against SN 48.45.",
+      "2.1 is abbreviated (…pe…) in the Pāli. I finished it from the stock passage: the Buddha is the monks' root, guide and refuge, and they ask him to explain so they can remember it.",
+      "'Strengths' is used for indriya (faculties). The Pāli has a separate term, bala, usually translated 'powers' or 'strengths', so the site may want a different house word if it publishes talks on both.",
+      "'Ended everything that clouds the mind' is a plain rendering of khīṇāsavo (one whose āsavas are ended). Sujato leaves this word out here. The site has no house word for āsava.",
+      "The closing note, that these four belong to a set of five and that faith is the one not named, is not in the Pāli of this talk. It can be cut if you want no added explanation.",
+      "\"Strengths\" is used here for indriya (faculties), but the texts also have a separate set called bala (powers or strengths) with the same five members. Should the site keep a different plain word for each?",
+      "The title says the four strengths \"free the mind\", but the Pāli only says that through them a monk whose āsavas are ended declares final knowledge. Is the title close enough, or should it be something like \"Four Strengths of an Awakened Monk\"?"
+    ]
+  }
+}

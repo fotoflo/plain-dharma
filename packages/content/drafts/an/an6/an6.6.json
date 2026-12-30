@@ -1,0 +1,89 @@
+{
+  "uid": "an6.6",
+  "status": "AI draft, not reviewed",
+  "title": "The King's Horse: Strength",
+  "subtitle": "What a monk has in common with a strong horse fit for a king. Told in plain modern English.",
+  "pali_name": "Dutiyaājānīyasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "patience"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:42:00.579Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.092,
+    "output_tokens": 2167
+  },
+  "passages": [
+    {
+      "from": "an6.6:1.1",
+      "to": "an6.6:1.2",
+      "en": "The Buddha said to the monks:\n\n\"When a king's fine thoroughbred horse has six qualities, it's worthy of a king and fit to serve him, and it counts as part of what makes him a king. Which six?",
+      "pali": "“Chahi, bhikkhave, aṅgehi samannāgato rañño bhadro assājānīyo rājāraho hoti rājabhoggo, rañño aṅgantveva saṅkhaṁ gacchati. Katamehi chahi?",
+      "sujato": "“Mendicants, a fine royal thoroughbred with six factors is worthy of a king, fit to serve a king, and is reckoned a factor of kingship. What six?"
+    },
+    {
+      "from": "an6.6:1.3",
+      "to": "an6.6:1.3",
+      "en": "1. \"It can bear sights.\n2. \"It can bear sounds.\n3. \"It can bear smells.\n4. \"It can bear tastes.\n5. \"It can bear touches.\n6. \"And it's strong.",
+      "pali": "Idha, bhikkhave, rañño bhadro assājānīyo khamo hoti rūpānaṁ, khamo saddānaṁ, khamo gandhānaṁ, khamo rasānaṁ, khamo phoṭṭhabbānaṁ, balasampanno ca hoti.",
+      "sujato": "It’s when a fine royal thoroughbred can endure sights, sounds, smells, tastes, and touches. And it’s strong."
+    },
+    {
+      "from": "an6.6:1.4",
+      "to": "an6.6:1.4",
+      "en": "\"With these six qualities, a king's fine thoroughbred is worthy of a king and fit to serve him, and it counts as part of what makes him a king.",
+      "pali": "Imehi kho, bhikkhave, chahi aṅgehi samannāgato rañño bhadro assājānīyo rājāraho hoti rājabhoggo, rañño aṅgantveva saṅkhaṁ gacchati.",
+      "sujato": "A fine royal thoroughbred with these six factors is worthy of a king, fit to serve a king, and is reckoned a factor of kingship."
+    },
+    {
+      "from": "an6.6:2.1",
+      "to": "an6.6:2.2",
+      "en": "\"In the same way, when a monk has six qualities, he's worthy of offerings, worthy of hospitality, worthy of gifts, and worthy of being greeted with joined palms. He's the best field in the world for planting good deeds. Which six?\n\n*(The original says \"field of merit.\" A gift to someone like this is like a seed in good soil: it brings good results to the giver.)*",
+      "pali": "Evamevaṁ kho, bhikkhave, chahi dhammehi samannāgato bhikkhu āhuneyyo …pe… anuttaraṁ puññakkhettaṁ lokassa. Katamehi chahi?",
+      "sujato": "In the same way, a mendicant with six qualities is worthy of offerings dedicated to the gods, worthy of hospitality, worthy of a religious donation, worthy of veneration with cupped palms, and is the supreme field of merit for the world. What six?"
+    },
+    {
+      "from": "an6.6:2.3",
+      "to": "an6.6:2.3",
+      "en": "1. \"He can bear sights.\n2. \"He can bear sounds.\n3. \"He can bear smells.\n4. \"He can bear tastes.\n5. \"He can bear touches.\n6. \"And he can bear thoughts.",
+      "pali": "Idha, bhikkhave, bhikkhu khamo hoti rūpānaṁ …pe… khamo dhammānaṁ.",
+      "sujato": "It’s when a mendicant can endure sights, sounds, smells, tastes, touches, and ideas."
+    },
+    {
+      "from": "an6.6:2.4",
+      "to": "an6.6:2.4",
+      "en": "\"With these six qualities, a monk is worthy of offerings, worthy of hospitality, worthy of gifts, and worthy of being greeted with joined palms. He's the best field in the world for planting good deeds.\"",
+      "pali": "Imehi kho, bhikkhave, chahi dhammehi samannāgato bhikkhu āhuneyyo hoti …pe… anuttaraṁ puññakkhettaṁ lokassā”ti.",
+      "sujato": "A mendicant with these six qualities is worthy of offerings dedicated to the gods, worthy of hospitality, worthy of a religious donation, worthy of veneration with cupped palms, and is the supreme field of merit for the world.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.6:2.5",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "rañño aṅga (1.1, 1.4): literally 'a limb or factor of the king'. I took it as one of the things that make up a king's power, and wrote 'part of what makes him a king'. It could also mean something as close to him as a limb of his own body.",
+      "khamo (1.3, 2.3): 'can bear' or 'endures'. The Pāli doesn't say whether the sights, sounds and so on are pleasant or unpleasant, so I left it open.",
+      "dhammānaṁ (2.3): the objects of the mind, the sixth sense. I used 'thoughts', to match the house style for the six senses; 'ideas' or 'mental objects' is a little wider.",
+      "āhuneyyo (2.1, 2.4): Sujato has 'offerings dedicated to the gods', from the word's background in Vedic sacrifice. The Pāli here doesn't mention gods, so I wrote only 'offerings'.",
+      "The opening line 'The Buddha said to the monks' is not in the supplied segments. I added it from the address 'bhikkhave', following the published talks.",
+      "The title adds 'Strength' to tell this talk apart from its neighbours, since the Pāli title is only 'The Thoroughbred (2nd)'. Strength is the horse's sixth quality here; the monk's sixth is bearing thoughts.",
+      "an6.6:2.3: \"khamo dhammānaṁ\" is rendered \"he can bear thoughts\". Here dhammā are the objects of the mind, the sixth in the set of sense objects, which is wider than thoughts alone. Is \"thoughts\" close enough, or would \"whatever comes to mind\" be better? The choice should match the other talks in this series.",
+      "an6.6:1.1 and 1.4: \"rañño aṅgantveva saṅkhaṁ gacchati\" is rendered \"counts as part of what makes him a king\". Aṅga could also mean a limb of the king, or a part of his forces or equipment. Is the kingship reading the one to keep?"
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "uid": "an3.7",
+  "status": "AI draft, not reviewed",
+  "title": "Fools, Wise People, and Blame",
+  "subtitle": "Three things that show who is a fool, and three that show who is wise. Told in plain modern English.",
+  "pali_name": "Sāvajjasutta",
+  "category": "Everyday life",
+  "tags": [
+    "wisdom",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T21:02:55.509Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0702,
+    "output_tokens": 1830
+  },
+  "passages": [
+    {
+      "from": "an3.7:1.1",
+      "to": "an3.7:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are three things that tell you someone is a fool. Which three?",
+      "pali": "“Tīhi, bhikkhave, dhammehi samannāgato bālo veditabbo. Katamehi tīhi?",
+      "sujato": "“A fool is known by three things. What three?"
+    },
+    {
+      "from": "an3.7:1.3",
+      "to": "an3.7:1.3",
+      "en": "1. They do things that deserve blame.\n2. They say things that deserve blame.\n3. They think things that deserve blame.\n\n\"Those are the three things that tell you someone is a fool.\n\n\"And there are three things that tell you someone is wise. Which three?\n\n1. They do things that don't deserve blame.\n2. They say things that don't deserve blame.\n3. They think things that don't deserve blame.\n\n\"Those are the three things that tell you someone is wise.\n\n\"So train yourselves like this: 'We'll stay away from the three things that mark a fool, and we'll take up the three things that mark a wise person, and live by them.'\"",
+      "pali": "Sāvajjena kāyakammena, sāvajjena vacīkammena, sāvajjena manokammena …pe… anavajjena kāyakammena, anavajjena vacīkammena, anavajjena manokammena …pe….",
+      "sujato": "Blameworthy deeds by way of body, speech, and mind. … An astute person is known by blameless deeds by way of body, speech, and mind. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.7:1.4",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli of 1.3 is abbreviated twice (…pe…). The first gap is filled with the standard closing line on the fool and the opening question on the wise person (paṇḍito). The second is filled with the standard closing line on the wise person and the training instruction, following the pattern of the neighbouring talks in this chapter. That wording was supplied from memory of the pattern, not from the segments given, so please check it against the full text of the neighbouring talks.",
+      "The opening 'The Buddha said to the monks' is not in the segments. It is added to match the published talks and rests on the address 'bhikkhave' (monks) in 1.1.",
+      "The closing lines ('So train yourselves like this...') are not in the Pāli given here. They fill in the final …pe… from the matching ending in neighbouring talks (Tasmātiha, bhikkhave, evaṁ sikkhitabbaṁ...). Please confirm that the last …pe… is meant to include that ending, and not only the summary line about the wise person."
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "uid": "an2.230-279",
+  "status": "AI draft, not reviewed",
+  "title": "Two Things That Hurt, Two Things That Don't",
+  "subtitle": "Fifty very short talks in one, each naming a pair of qualities that are bad or good for you. Told in plain modern English.",
+  "pali_name": "17. Akusalapeyyāla",
+  "category": "Working with your mind",
+  "tags": [
+    "anger",
+    "envy",
+    "honesty"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T21:01:43.142Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1193,
+    "output_tokens": 3941
+  },
+  "passages": [
+    {
+      "from": "an2.230-279:1.1",
+      "to": "an2.230-279:1.1",
+      "en": "The Buddha said to the monks:\n\n\"There are two things that are bad, and two things that are good.\n\n\"There are two things that are blameworthy, and two things that are blameless.\n\n\"There are two things that lead to suffering, and two things that lead to happiness.\n\n\"There are two things that have painful results, and two things that have happy results.\n\n\"There are two things that are hurtful, and two things that aren't hurtful.",
+      "pali": "“Dveme, bhikkhave, dhammā akusalā … dveme, bhikkhave, dhammā kusalā … dveme, bhikkhave, dhammā sāvajjā … dveme, bhikkhave, dhammā anavajjā … dveme, bhikkhave, dhammā dukkhudrayā … dveme, bhikkhave, dhammā sukhudrayā … dveme, bhikkhave, dhammā dukkhavipākā … dveme, bhikkhave, dhammā sukhavipākā … dveme, bhikkhave, dhammā sabyābajjhā … dveme, bhikkhave, dhammā abyābajjhā.",
+      "sujato": "“These two things are unskillful … are skillful … are blameworthy … are blameless … have suffering as outcome … have happiness as outcome … result in suffering … result in happiness … are hurtful … are not hurtful."
+    },
+    {
+      "from": "an2.230-279:1.2",
+      "to": "an2.230-279:1.3",
+      "en": "\"Which two? For the bad, the blameworthy, the hurtful, and those that bring suffering, it's any of these pairs:\n\n1. Being angry and holding grudges\n2. Belittling people and trying to outdo them\n3. Being jealous and being stingy\n4. Deceiving people and being devious\n5. Having no shame about doing wrong and no fear of doing it\n\n\"For the good, the blameless, those that aren't hurtful, and those that bring happiness, it's any of these pairs:\n\n1. Not being angry and not holding grudges\n2. Not belittling people and not trying to outdo them\n3. Not being jealous and not being stingy\n4. Not deceiving people and not being devious\n5. Being ashamed to do wrong and afraid to do it",
+      "pali": "Katame dve? Akkodho ca anupanāho ca … amakkho ca apaḷāso ca … anissā ca amacchariyañca … amāyā ca asāṭheyyañca … hirī ca ottappañca.",
+      "sujato": "What two? Freedom from anger and acrimony … freedom from disdain and contempt … freedom from jealousy and stinginess … freedom from deceit and deviousness … conscience and prudence."
+    },
+    {
+      "from": "an2.230-279:1.4",
+      "to": "an2.230-279:1.4",
+      "en": "\"These are the two things that aren't hurtful.\"",
+      "pali": "Ime kho, bhikkhave, dve dhammā abyābajjhā”ti.",
+      "sujato": "These are the two things that are not hurtful.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an2.230-279:1.5",
+      "pali": "Akusalapeyyālaṁ niṭṭhitaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an2.230-279:1.1",
+        "problem": "The single list under \"there are two things that are:\" reads as if the same two things were both bad and good, when the Pāli makes ten separate statements; \"sure to\" is also added, and \"Monks\" repeats the opening line.",
+        "pali": "Dveme, bhikkhave, dhammā akusalā … dveme, bhikkhave, dhammā kusalā … dveme, bhikkhave, dhammā dukkhudrayā … dveme, bhikkhave, dhammā sukhudrayā",
+        "before": "The Buddha said to the monks:\n\n\"Monks, there are two things that are:\n\n1. bad\n2. good\n3. blameworthy\n4. blameless\n5. sure to lead to suffering\n6. sure to lead to happiness\n7. painful in their results\n8. happy in their results\n9. hurtful\n10. not hurtful"
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is heavily abbreviated: ten descriptions combined with five pairs, making fifty short talks. It spells out only the good pairs. I supplied the five bad pairs as their direct opposites, following the pattern of the nearby talks in the same collection. Please confirm you want them spelled out.",
+      "The source never names the speaker. I added \"The Buddha said to the monks\" because the text addresses monks (bhikkhave) and the published talks open this way.",
+      "Makkha and paḷāsa (here in the negative, amakkho and apaḷāso) are hard to pin down. Makkha is running down someone's worth, and paḷāsa is a spiteful rivalry that sets oneself up against others. I used \"belittling people\" and \"trying to outdo them\"; Sujato has \"disdain\" and \"contempt\".",
+      "Dukkhudraya and dukkhavipāka (and the matching sukha terms) are near synonyms. I kept them apart as \"lead to suffering\" and \"painful in their results\".",
+      "Hirī and ottappa are translated as being ashamed to do wrong and being afraid to do it. Sujato has \"conscience and prudence\".",
+      "The Pāli here spells out only the five good pairs, under \"not hurtful\". The draft also supplies the five bad pairs, which the abbreviated text implies (ten descriptions times five pairs makes the fifty talks). Is it right to write them out in full, or should a note say they are filled in?",
+      "Paḷāsa is taken as rivalry, \"trying to outdo\" people, where Sujato has \"contempt\". Makkha is taken as \"belittling people\", though it can also mean running down or hiding the good in others, including ingratitude. Are these the best-supported readings?",
+      "The subtitle says the qualities are \"bad or good for you\". The Pāli calls them bad or good (akusala, kusala) without \"for you\". Should those two words be dropped?"
+    ]
+  }
+}

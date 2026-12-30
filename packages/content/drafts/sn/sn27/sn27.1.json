@@ -1,0 +1,75 @@
+{
+  "uid": "sn27.1",
+  "status": "AI draft, not reviewed",
+  "title": "Wanting Stains the Mind",
+  "subtitle": "A very short talk on wanting, the six senses, and a mind that's ready for work. Told in plain modern English.",
+  "pali_name": "Cakkhusutta",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "greed",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:32:47.434Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0747,
+    "output_tokens": 1735
+  },
+  "passages": [
+    {
+      "from": "sn27.1:1.1",
+      "to": "sn27.1:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthinidānaṁ.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn27.1:1.2",
+      "to": "sn27.1:1.7",
+      "en": "\"Wanting and greed for the eye is a stain on the mind.\n\n\"Wanting and greed for the ear is a stain on the mind. It's the same with wanting and greed for the nose, the tongue, the body, and the mind. Each one is a stain on the mind.",
+      "pali": "“Yo, bhikkhave, cakkhusmiṁ chandarāgo, cittasseso upakkileso. Yo sotasmiṁ chandarāgo, cittasseso upakkileso. Yo ghānasmiṁ chandarāgo, cittasseso upakkileso. Yo jivhāya chandarāgo, cittasseso upakkileso. Yo kāyasmiṁ chandarāgo, cittasseso upakkileso. Yo manasmiṁ chandarāgo, cittasseso upakkileso.",
+      "sujato": "“Mendicants, desire and greed for the eye, ear, nose, tongue, body, or mind is a corruption of the mind."
+    },
+    {
+      "from": "sn27.1:1.8",
+      "to": "sn27.1:1.9",
+      "en": "\"When a monk has given up the stain on the mind in these six places, his mind leans toward letting go. And a mind steeped in letting go shows itself ready to work, ready for the things you can know directly and experience for yourself.\"",
+      "pali": "Yato kho, bhikkhave, bhikkhuno imesu chasu ṭhānesu cetaso upakkileso pahīno hoti, nekkhammaninnañcassa cittaṁ hoti. Nekkhammaparibhāvitaṁ cittaṁ kammaniyaṁ khāyati, abhiññā sacchikaraṇīyesu dhammesū”ti.",
+      "sujato": "When a mendicant has given up mental corruption in these six cases, their mind inclines to renunciation. A mind imbued with renunciation is said to be fit for work regarding anything that can be realized by insight.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn27.1:1.10",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn27.1:1.8",
+        "problem": "The last sentence is stiff and scholarly (\"proves fit for work on whatever can be realized through direct knowledge\") and stays close to Sujato's \"fit for work regarding anything that can be realized\".",
+        "pali": "Nekkhammaparibhāvitaṁ cittaṁ kammaniyaṁ khāyati, abhiññā sacchikaraṇīyesu dhammesu",
+        "before": "\"When a monk has given up the stain on the mind in these six places, his mind leans toward letting go. A mind steeped in letting go proves fit for work on whatever can be realized through direct knowledge.\""
+      }
+    ],
+    "open_questions": [
+      "1.8 nekkhamma: translated as 'letting go', matching the published talk 'Two Kinds of Thought'. It can also mean renunciation, including leaving home life, which 'letting go' does not show.",
+      "1.9 khāyati: read as 'appears, proves to be' (so 'proves fit for work'). Sujato takes it as 'is said to be'.",
+      "1.9 abhiññā sacchikaraṇīyesu dhammesu: read as 'things to be realized through direct knowledge'. Sujato has 'insight' for abhiññā. The phrase often covers psychic powers as well as awakening, and the text here does not say which are meant.",
+      "1.2 upakkilesa: 'stain' is a plain-word choice for something that spoils or dirties the mind. Sujato has 'corruption'.",
+      "khāyati (1.9) means \"appears\" or \"seems\"; Sujato has \"is said to be\". The correction reads it as the mind showing itself to be workable. Is that the best reading?",
+      "nekkhamma (1.8–1.9) is given as \"letting go\", matching the published \"Two Kinds of Thought\". It can also mean renunciation in the sense of leaving pleasures or home life behind. Is \"letting go\" specific enough here?"
+    ]
+  }
+}

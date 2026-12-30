@@ -1,0 +1,92 @@
+{
+  "uid": "an5.203",
+  "status": "AI draft, not reviewed",
+  "title": "A Horse Fit for a King",
+  "subtitle": "Five qualities that a king's best horse and a good monk have in common. Told in plain modern English.",
+  "pali_name": "Assājānīyasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "patience",
+    "honesty",
+    "kindness",
+    "generosity"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:38:13.083Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1041,
+    "output_tokens": 2893
+  },
+  "passages": [
+    {
+      "from": "an5.203:1.1",
+      "to": "an5.203:1.1",
+      "en": "The Buddha said to the monks:\n\n\"When a king's fine thoroughbred horse has five qualities, it's worthy of a king and fit to serve him, and it counts as part of what makes him a king.",
+      "pali": "“Pañcahi, bhikkhave, aṅgehi samannāgato rañño bhadro assājānīyo rājāraho hoti rājabhoggo, rañño aṅgantveva saṅkhaṁ gacchati.",
+      "sujato": "“Mendicants, a fine royal thoroughbred with five factors is worthy of a king, fit to serve a king, and is reckoned a factor of kingship."
+    },
+    {
+      "from": "an5.203:2.1",
+      "to": "an5.203:2.3",
+      "en": "\"Which five?\n\n1. It's straightforward.\n2. It's fast.\n3. It's mild.\n4. It's patient.\n5. It's gentle.\n\n\"A king's fine thoroughbred with these five qualities is worthy of a king and fit to serve him, and it counts as part of what makes him a king.",
+      "pali": "Katamehi pañcahi? Ajjavena, javena, maddavena, khantiyā, soraccena— imehi kho, bhikkhave, pañcahi aṅgehi samannāgato rañño bhadro assājānīyo rājāraho hoti rājabhoggo, rañño aṅgantveva saṅkhaṁ gacchati.",
+      "sujato": "What five? Integrity, speed, tenderness, patience, and gentleness. A fine royal thoroughbred with these five factors is worthy of a king. …"
+    },
+    {
+      "from": "an5.203:2.4",
+      "to": "an5.203:2.4",
+      "en": "\"In the same way, when a monk has five qualities, he's worthy of offerings, worthy of being welcomed as a guest, worthy of gifts, and worthy of being greeted with joined palms. He's the best field in the world for planting good deeds.",
+      "pali": "Evamevaṁ kho, bhikkhave, pañcahi dhammehi samannāgato bhikkhu āhuneyyo hoti pāhuneyyo dakkhiṇeyyo añjalikaraṇīyo anuttaraṁ puññakkhettaṁ lokassa.",
+      "sujato": "In the same way, a mendicant with five qualities is worthy of offerings dedicated to the gods, worthy of hospitality, worthy of a religious donation, worthy of veneration with cupped palms, and is the supreme field of merit for the world."
+    },
+    {
+      "from": "an5.203:3.1",
+      "to": "an5.203:3.3",
+      "en": "\"Which five?\n\n1. He's straightforward.\n2. He's fast.\n3. He's mild.\n4. He's patient.\n5. He's gentle.\n\n\"A monk with these five qualities is worthy of offerings, worthy of being welcomed as a guest, worthy of gifts, and worthy of being greeted with joined palms. He's the best field in the world for planting good deeds.\"\n\n*(The \"field\" is a picture of merit, the good that comes back to people from what they give. A gift to a monk like this is like a seed planted in the best soil.)*",
+      "pali": "Katamehi pañcahi? Ajjavena, javena, maddavena, khantiyā, soraccena— imehi kho, bhikkhave, pañcahi dhammehi samannāgato bhikkhu āhuneyyo hoti pāhuneyyo dakkhiṇeyyo añjalikaraṇīyo anuttaraṁ puññakkhettaṁ lokassā”ti.",
+      "sujato": "What five? Integrity, speed, tenderness, patience, and gentleness. A mendicant with these five qualities is worthy of offerings dedicated to the gods, worthy of hospitality, worthy of a religious donation, worthy of veneration with cupped palms, and is the supreme field of merit for the world.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.203:3.4",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.203:2.1",
+        "problem": "\"Straight\" and \"soft\" are over-literal: for a character trait, \"soft\" suggests weakness and \"straight\" reads as posture or sexuality, while the Pāli words mean being straightforward and being mild.",
+        "pali": "Ajjavena, javena, maddavena, khantiyā, soraccena",
+        "before": "\"Which five?\n\n1. It's straight.\n2. It's fast.\n3. It's soft.\n4. It's patient.\n5. It's gentle.\n\n\"A king's fine thoroughbred with these five qualities is worthy of a king and fit to serve him, and it counts as part of what makes him a king."
+      },
+      {
+        "from": "an5.203:3.1",
+        "problem": "\"He's straight\" and \"He's soft\" mislead a modern reader about a monk (sexuality, weakness), and the list must use the same words as the horse's list.",
+        "pali": "Ajjavena, javena, maddavena, khantiyā, soraccena",
+        "before": "\"Which five?\n\n1. He's straight.\n2. He's fast.\n3. He's soft.\n4. He's patient.\n5. He's gentle.\n\n\"A monk with these five qualities is worthy of offerings, worthy of being welcomed as a guest, worthy of gifts, and worthy of being greeted with joined palms. He's the best field in the world for planting good deeds.\"\n\n*(The \"field\" is a picture of merit, the good that comes back to people from what they give. A gift to a monk like this is like a seed planted in the best soil.)*"
+      }
+    ],
+    "open_questions": [
+      "ajjava (2.2, 3.2): literally 'straightness'. For a monk it means honesty or integrity (Sujato: 'Integrity'). I kept 'straight' because the Pāli uses the same five words for horse and monk. Is it clear enough that it means honest in the monk's case?",
+      "java (3.2): literally 'speed'. For a monk it is usually understood as quickness of understanding, but this text doesn't say so. I kept 'fast' and did not add an explanation.",
+      "maddava and soracca (2.2, 3.2): close in meaning. I used 'soft' for maddava (literally softness, mildness) and 'gentle' for soracca (gentleness, good temper). Sujato has 'tenderness' and 'gentleness'.",
+      "rañño aṅga (1.1, 2.3): literally 'a factor (or limb) of the king'. I took it as one of the things that make up kingship, as Sujato does.",
+      "āhuneyya (2.4, 3.3): Sujato has 'offerings dedicated to the gods', drawing on the word's background in Vedic sacrifice. The Pāli here doesn't mention gods, so I used 'offerings'.",
+      "The opening line 'The Buddha said to the monks' is not in the segments. It is supplied from the address 'bhikkhave' and follows the published talks.",
+      "This talk doesn't say what \"fast\" (java) means for a monk. Other talks that compare monks to thoroughbreds explain it as quick understanding of the four truths. Should a short note say so, or should it stay unexplained as in the Pāli?",
+      "Maddava and soracca are close in meaning. Are \"mild\" and \"gentle\" the best pair, given that the same words must fit both a horse and a monk?",
+      "Rañño aṅga is translated as \"part of what makes him a king\". Could it instead mean an asset of the king, or a part of his forces?"
+    ]
+  }
+}

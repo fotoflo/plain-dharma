@@ -1,0 +1,82 @@
+{
+  "uid": "an7.80",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Qualities of an Expert in the Monks' Rules",
+  "subtitle": "The Buddha lists seven things that make an expert in the monks' rules shine. Told in plain modern English.",
+  "pali_name": "Dutiyavinayadharasobhanasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "wisdom",
+    "meditation",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:56:54.886Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0906,
+    "output_tokens": 2397
+  },
+  "passages": [
+    {
+      "from": "an7.80:1.1",
+      "to": "an7.80:1.2",
+      "en": "The Buddha said to the monks:\n\n\"With seven qualities, an expert in the monks' rules shines. Which seven?",
+      "pali": "“Sattahi, bhikkhave, dhammehi samannāgato vinayadharo sobhati. Katamehi sattahi?",
+      "sujato": "“Mendicants, a mendicant with seven qualities shines as an expert in the monastic law. What seven?"
+    },
+    {
+      "from": "an7.80:1.3",
+      "to": "an7.80:1.9",
+      "en": "1. \"He knows what breaks the rules.\n2. \"He knows what doesn't break the rules.\n3. \"He knows what is a light offense.\n4. \"He knows what is a serious offense.\n5. \"He has learned both sets of rules well and in full detail, the one for monks and the one for nuns. He has them clearly sorted, recites them smoothly, and has worked out exactly what they mean, rule by rule and phrase by phrase.\n6. \"He can enter the four stages of deep stillness whenever he wants, with no trouble or difficulty. They belong to the higher mind, and they are a pleasant way to live in this very life.\n7. \"The deep flaws of his mind have ended, so his mind is free, and he is free through wisdom, with no flaws left. He has known this freedom for himself, in this very life, and he lives in it.",
+      "pali": "Āpattiṁ jānāti, anāpattiṁ jānāti, lahukaṁ āpattiṁ jānāti, garukaṁ āpattiṁ jānāti, ubhayāni kho panassa pātimokkhāni vitthārena svāgatāni honti suvibhattāni suppavattīni suvinicchitāni suttaso anubyañjanaso, catunnaṁ jhānānaṁ …pe… akasiralābhī, āsavānaṁ khayā …pe… sacchikatvā upasampajja viharati.",
+      "sujato": "They know what is an offense. They know what is not an offense. They know what is a light offense. They know what is a heavy offense. Both monastic codes have been passed down to them in detail, well analyzed, well mastered, well evaluated in both the rules and accompanying material. They get the four absorptions—blissful meditations in the present life that belong to the higher mind—when they want, without trouble or difficulty. They realize the undefiled freedom of heart and freedom by wisdom, and live having realized it with their own insight in this very life due to the ending of defilements."
+    },
+    {
+      "from": "an7.80:1.10",
+      "to": "an7.80:1.10",
+      "en": "\"With these seven qualities, monks, an expert in the monks' rules shines.\"",
+      "pali": "Imehi kho, bhikkhave, sattahi dhammehi samannāgato vinayadharo sobhatī”ti.",
+      "sujato": "A mendicant with these seven qualities shines as an expert in the monastic law.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.80:1.11",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an7.80:1.1",
+        "problem": "The talk opens with a quotation and never says who is speaking, unlike our other talks of this kind, and \"an expert in the monks' rules who has seven qualities shines\" is stiff and easy to misread.",
+        "pali": "Sattahi, bhikkhave, dhammehi samannāgato vinayadharo sobhati. Katamehi sattahi?",
+        "before": "\"Monks, an expert in the monks' rules who has seven qualities shines. Which seven?"
+      },
+      {
+        "from": "an7.80:1.10",
+        "problem": "The closing line has the same stiff word order as the opening and should match its corrected wording, since the Pāli repeats the sentence.",
+        "pali": "Imehi kho, bhikkhave, sattahi dhammehi samannāgato vinayadharo sobhatī",
+        "before": "\"An expert in the monks' rules who has these seven qualities shines.\""
+      }
+    ],
+    "open_questions": [
+      "1.7: 'suttaso anubyañjanaso' is read here as 'rule by rule and phrase by phrase'. Sujato takes it as the rules and their accompanying material. The exact sense of 'anubyañjana' is debated.",
+      "1.7: The Pāli says only 'both pātimokkhas'. 'The one for monks and the one for nuns' spells out the standard understanding of 'both'.",
+      "1.8 and 1.9: The Pāli abbreviates both items (…pe…). They are filled in from the standard full formulas found elsewhere in the collection.",
+      "1.9: 'Āsava' has no settled house word. 'Deep flaws of his mind' is used here; it should be checked for consistency with other talks.",
+      "In 1.7, \"suttaso anubyañjanaso\" is given as \"rule by rule and phrase by phrase\". Sujato takes \"anubyañjana\" as the material that accompanies the rules, not their wording. Which reading should we use?",
+      "In 1.7, the Pāli says only \"both\" codes (ubhayāni pātimokkhāni). The draft spells this out as the one for monks and the one for nuns, which is the usual understanding. Is it fine to state this in the text?"
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "uid": "iti105",
+  "status": "AI draft, not reviewed",
+  "title": "Four Things Monks Crave",
+  "subtitle": "Four things that stir up craving in a monk, and a short poem about where craving leads. Told in plain modern English.",
+  "pali_name": "Taṇhuppādasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "rebirth",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:37:35.120Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1097,
+    "output_tokens": 2969
+  },
+  "passages": [
+    {
+      "from": "iti105:1.1",
+      "to": "iti105:1.1",
+      "en": "This was said by the Buddha, the awakened one. That's what I heard.",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti105:2.1",
+      "to": "iti105:2.7",
+      "en": "\"Monks, there are four things that stir up craving in a monk. Which four?\n\n1. Craving comes up for the sake of robes.\n2. Craving comes up for the sake of the food people give him.\n3. Craving comes up for the sake of a place to stay.\n4. Craving comes up for the sake of being reborn as one thing or another.\n\n\"Those are the four things that stir up craving in a monk.\"",
+      "pali": "“Cattārome, bhikkhave, taṇhuppādā, yattha bhikkhuno taṇhā uppajjamānā uppajjati. Katame cattāro? Cīvarahetu vā, bhikkhave, bhikkhuno taṇhā uppajjamānā uppajjati; piṇḍapātahetu vā, bhikkhave, bhikkhuno taṇhā uppajjamānā uppajjati; senāsanahetu vā, bhikkhave, bhikkhuno taṇhā uppajjamānā uppajjati; itibhavābhavahetu vā, bhikkhave, bhikkhuno taṇhā uppajjamānā uppajjati. Ime kho, bhikkhave, cattāro taṇhuppādā yattha bhikkhuno taṇhā uppajjamānā uppajjatī”ti.",
+      "sujato": "“Mendicants, there are four things that give rise to craving in a mendicant. What four? For the sake of robes, almsfood, lodgings, or rebirth in this or that state. These are the four things that give rise to craving in a mendicant.”"
+    },
+    {
+      "from": "iti105:2.8",
+      "to": "iti105:2.9",
+      "en": "That's what the Buddha said. And about this, there is a poem:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti105:3.1",
+      "to": "iti105:3.4",
+      "en": "> \"With craving as his companion,  \n> a person goes from life to life for ages.  \n> Now in this kind of life, now in another,  \n> he never gets past the round of rebirth.",
+      "pali": "“Taṇhādutiyo puriso, dīghamaddhāna saṁsaraṁ; Itthabhāvaññathābhāvaṁ, saṁsaraṁ nātivattati.",
+      "sujato": "“Craving is a person’s partner as they transmigrate on this long journey. They go from this state to another, but don’t escape transmigration."
+    },
+    {
+      "from": "iti105:4.1",
+      "to": "iti105:4.4",
+      "en": "> \"Knowing this danger,  \n> that craving is where suffering comes from,  \n> free of craving, holding on to nothing,  \n> a monk should wander, always mindful.\"",
+      "pali": "Etamādīnavaṁ ñatvā, taṇhaṁ dukkhassa sambhavaṁ; Vītataṇho anādāno, sato bhikkhu paribbaje”ti.",
+      "sujato": "Knowing this danger, that craving is the cause of suffering— rid of craving, free of grasping, a mendicant would wander mindful.”"
+    },
+    {
+      "from": "iti105:5.1",
+      "to": "iti105:5.1",
+      "en": "This too was said by the Buddha. That's what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti105:5.2",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti105:2.1",
+        "problem": "\"Because of being reborn\" makes rebirth sound like an event that sets off craving, but hetu here means \"for the sake of\": the monk craves these things, including a future life of one kind or another.",
+        "pali": "Cīvarahetu vā ... itibhavābhavahetu vā, bhikkhave, bhikkhuno taṇhā uppajjamānā uppajjati",
+        "before": "\"Monks, there are four ways craving comes up in a monk. Which four?\n\n1. It comes up because of robes.\n2. It comes up because of the food people give him.\n3. It comes up because of a place to stay.\n4. It comes up because of being reborn as one thing or another.\n\n\"Those are the four ways craving comes up in a monk.\""
+      },
+      {
+        "from": "iti105:3.1",
+        "problem": "\"Wanders\" and \"the wandering\" hide that saṁsāra is the round of rebirth, and they clash with the last verse, where a monk is told to wander (paribbaje, a different word).",
+        "pali": "dīghamaddhāna saṁsaraṁ; Itthabhāvaññathābhāvaṁ, saṁsaraṁ nātivattati",
+        "before": "> \"With craving as his companion,  \n> a person wanders on and on for ages.  \n> He goes from this life to some other kind of life,  \n> and never gets past the wandering."
+      }
+    ],
+    "open_questions": [
+      "2.6 itibhavābhavahetu: read here as craving for rebirth in one state or another, as Sujato does. The commentary on this phrase also allows a different reading, in which it refers to finer and finer things such as choice foods and medicines, which would continue the list of a monk's requisites.",
+      "3.3 itthabhāvaññathābhāvaṁ: taken as 'this state of existence and other states', meaning this life and other kinds of life. It could also be read more loosely as any change from one condition to another.",
+      "4.2 The line can be read as 'knowing this danger, that craving is the source of suffering' (followed here) or as 'knowing this danger, and knowing craving as the source of suffering'. Some editions of the parallel verses read taṇhā instead of taṇhaṁ.",
+      "iti105:2.6: does itibhavābhava mean rebirth in one state or another, as translated here, or better and better things such as fine foods and medicines, a reading associated with the commentaries? The second would fit the list of a monk's requisites. Please check the commentary.",
+      "iti105:1.1: arahatā is translated \"the awakened one\", which reads much like \"the Buddha\". Should the formula mark arahant more distinctly, for example \"the fully awakened one\"?"
+    ]
+  }
+}

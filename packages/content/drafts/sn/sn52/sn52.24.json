@@ -1,0 +1,58 @@
+{
+  "uid": "sn52.24",
+  "status": "AI draft, not reviewed",
+  "title": "Free of the Mind's Poisons",
+  "subtitle": "The monk Anuruddha says what set him free: practicing the four kinds of mindfulness. Told in plain modern English.",
+  "pali_name": "Āsavakkhayasutta",
+  "category": "Meditation",
+  "tags": [
+    "mindfulness",
+    "freedom",
+    "meditation",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:15:50.607Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.093,
+    "output_tokens": 2677
+  },
+  "passages": [
+    {
+      "from": "sn52.24:1.1",
+      "to": "sn52.24:1.1",
+      "en": "Anuruddha said to the monks:\n\n\"And friends, it's because I've developed the four kinds of mindfulness, and practiced them again and again, that the poisons in my mind have ended. My heart is free, and I'm free through wisdom, with none of those poisons left. I came to know this directly for myself, in this very life, and I live in that freedom.\"\n\n*(The four are staying mindful of the body, of feelings, of the mind, and of the contents of experience. They're often called the Four Foundations of Mindfulness.)*",
+      "pali": "“Imesañca panāhaṁ, āvuso, catunnaṁ satipaṭṭhānānaṁ bhāvitattā bahulīkatattā āsavānaṁ khayā anāsavaṁ cetovimuttiṁ paññāvimuttiṁ diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharāmī”ti.",
+      "sujato": "“… And it’s because of developing and cultivating these four kinds of mindfulness meditation that I realized the undefiled freedom of heart and freedom by wisdom. And I live having realized it with my own insight in this very life due to the ending of defilements.”"
+    },
+    {
+      "from": "sn52.24:1.2",
+      "to": "sn52.24:2.5",
+      "en": "*(This is the last of the collected talks with Anuruddha.)*",
+      "pali": "Cuddasamaṁ. Dutiyo vaggo. Tassuddānaṁ Mahābhiññaṁ iddhi dibbaṁ, Cetopariyaṁ ṭhānaṁ kammaṁ; Sabbatthadhātudhimutti, Indriyaṁ jhānaṁ tisso vijjāti. Anuruddhasaṁyuttaṁ aṭṭhamaṁ.",
+      "sujato": "The Linked Discourses with Anuruddha, the eighth section."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli here has no opening scene and names no speaker. I supplied \"Anuruddha said to the monks\" from the collection's title and the setting of the earlier talks in this chapter, where he answers visiting monks. Please check it against how the neighboring talks are introduced.",
+      "Segments 1.2 to 2.5 are editors' end matter: the talk's number (fourteenth), the end of the second chapter, a memory verse listing the chapter's talk titles, and the closing line of the collection, the eighth in its book. I didn't translate the number, chapter line, or verse, and reduced the closing line to a short note. Sujato also leaves out all but the closing line. If you don't want end matter on the page, that note can be cut.",
+      "\"Poisons in my mind\" translates āsava, which literally suggests something that flows in or oozes out. It's usually explained as the desire for pleasure, the desire to keep existing, and ignorance. The house list has no word for it, so it needs one choice used across all the talks.",
+      "\"My heart is free, and I'm free through wisdom\" translates cetovimutti and paññāvimutti. Ceto can mean heart or mind, and readers differ on whether the pair names two sides of one freedom or two distinct kinds. I kept both terms and took them as describing one attainment.",
+      "The Pāli here gives only the spoken words, addressed to \"āvuso\" (friends). \"Anuruddha said to the monks\" is carried over from the opening of this series of talks, so please confirm that the setting should be supplied here.",
+      "\"Āsavā\" is translated as \"the poisons in my mind\". It is plain and defensible, but the word can also mean outflows or influxes, so please check that the same wording is used across the site.",
+      "The closing segments (talk number, chapter number, the verse listing the talks, and \"the Anuruddha collection, the eighth\") are replaced by one editorial note saying this is the last talk in the collection. That is true, but it is not what the Pāli says, so please decide whether to keep the note or drop it."
+    ]
+  }
+}

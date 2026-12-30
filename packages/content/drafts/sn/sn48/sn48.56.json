@@ -1,0 +1,85 @@
+{
+  "uid": "sn48.56",
+  "status": "AI draft, not reviewed",
+  "title": "The One Thing to Stand On",
+  "subtitle": "The Buddha names one quality that makes five others grow strong. Told in plain modern English.",
+  "pali_name": "Patiṭṭhitasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "effort",
+    "mindfulness",
+    "faith",
+    "focus",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:00:06.487Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0845,
+    "output_tokens": 2060
+  },
+  "passages": [
+    {
+      "from": "sn48.56:1.1",
+      "to": "sn48.56:1.3",
+      "en": "\"Monks, when a monk stands firmly on one thing, five strengths grow in him, and grow well. What one thing? Being careful.",
+      "pali": "“Ekadhamme patiṭṭhitassa, bhikkhave, bhikkhuno pañcindriyāni bhāvitāni honti subhāvitāni. Katamasmiṁ ekadhamme? Appamāde.",
+      "sujato": "“Mendicants, when a mendicant is grounded in one thing the five faculties become developed, well developed. What one thing? Diligence."
+    },
+    {
+      "from": "sn48.56:1.4",
+      "to": "sn48.56:1.5",
+      "en": "\"And what is being careful? A monk guards his mind around the impurities, and around anything that comes with them.\n\n*(The Pāli word for these impurities is āsava. They are usually listed as wanting pleasure, wanting to go on existing, and not understanding.)*",
+      "pali": "Katamo ca bhikkhave, appamādo? Idha, bhikkhave, bhikkhu cittaṁ rakkhati āsavesu ca sāsavesu ca dhammesu.",
+      "sujato": "And what is diligence? It’s when a mendicant looks after their mind when it comes to defilements and things accompanied by defilements."
+    },
+    {
+      "from": "sn48.56:1.6",
+      "to": "sn48.56:1.10",
+      "en": "\"When he guards his mind like this, each of the five grows until it's complete:\n\n1. **Faith**\n2. **Energy**\n3. **Mindfulness**\n4. **Deep focus**\n5. **Wisdom**\n\n*(These are often called the Five Faculties.)*",
+      "pali": "Tassa cittaṁ rakkhato āsavesu ca sāsavesu ca dhammesu saddhindriyampi bhāvanāpāripūriṁ gacchati. Vīriyindriyampi bhāvanāpāripūriṁ gacchati. Satindriyampi bhāvanāpāripūriṁ gacchati. Samādhindriyampi bhāvanāpāripūriṁ gacchati. Paññindriyampi bhāvanāpāripūriṁ gacchati.",
+      "sujato": "As they do so the faculties of faith, energy, mindfulness, immersion, and wisdom are fully developed."
+    },
+    {
+      "from": "sn48.56:1.11",
+      "to": "sn48.56:1.11",
+      "en": "\"That's how, when a monk stands firmly on one thing, five strengths grow in him, and grow well.\"",
+      "pali": "Evampi kho, bhikkhave, ekadhamme patiṭṭhitassa bhikkhuno pañcindriyāni bhāvitāni honti subhāvitānī”ti.",
+      "sujato": "That’s how when a mendicant is grounded in one thing the five faculties become developed, well developed.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn48.56:1.12",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn48.56:1.4",
+        "problem": "\"Deep\" and \"that trouble it\" are not in the Pāli, and \"against ... and around\" splits one construction in two, since the monk guards his mind in the same way with regard to both the impurities and the things that come with them.",
+        "pali": "cittaṁ rakkhati āsavesu ca sāsavesu ca dhammesu",
+        "before": "\"And what is being careful? A monk guards his mind against the deep impurities that trouble it, and around anything that comes with them.\n\n*(The Pāli word for these impurities is āsava. They are usually listed as wanting pleasure, wanting to go on existing, and not understanding.)*"
+      }
+    ],
+    "open_questions": [
+      "'Āsavesu ca sāsavesu ca dhammesu' is a locative with 'cittaṁ rakkhati'. It could mean guarding the mind against these things, or guarding it with regard to them. The draft uses 'against' for the āsavas and 'around' for the things that come with them. Is that split acceptable?",
+      "There is no house word for āsava. The draft uses 'deep impurities' with a note giving the usual list of three, which comes from other suttas and not from this one. Should a standard rendering be set?",
+      "'Indriya' is rendered 'strengths' for plainness, with 'Five Faculties' in a note. The related set of five powers (bala) may need a different word if it appears in another talk.",
+      "'Appamāda' is rendered 'being careful'. It also carries the sense of diligence or not being negligent. Is 'careful' strong enough?",
+      "\"Strengths\" for indriya could be confused with the five bala (powers), a separate list with the same five members. Should the site keep \"strengths\" for indriya and use another word, such as \"powers\", for bala?",
+      "The locative in \"āsavesu ca sāsavesu ca dhammesu\" can be read as guarding the mind against these things or as guarding it with regard to them. The correction uses \"around\" for both. Is that the best reading?",
+      "\"Impurities\" is a loose rendering of āsava (literally an outflow or influx). Should the site settle on one house word for it?"
+    ]
+  }
+}

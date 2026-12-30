@@ -1,0 +1,94 @@
+{
+  "uid": "an9.62",
+  "status": "AI draft, not reviewed",
+  "title": "Nine Things to Give Up",
+  "subtitle": "The Buddha lists nine things that make it impossible to become fully awakened until you give them up. Told in plain modern English.",
+  "pali_name": "Abhabbasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "anger",
+    "envy",
+    "greed",
+    "desire",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:43:18.558Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0767,
+    "output_tokens": 1790
+  },
+  "passages": [
+    {
+      "from": "an9.62:1.1",
+      "to": "an9.62:1.4",
+      "en": "The Buddha said to the monks:\n\n\"There are nine things you have to give up. If you don't, you can't become fully awakened. Which nine?\n\n1. Wanting\n2. Hatred\n3. Confusion\n4. Anger\n5. Holding grudges\n6. Belittling the good in others\n7. Setting yourself up as a rival to others\n8. Envy\n9. Stinginess\n\n\"If you don't give up these nine things, you can't become fully awakened.\n\n*(The original says \"arahantship.\" An arahant is someone who is fully awakened and won't be born again.)*",
+      "pali": "“Nava, bhikkhave, dhamme appahāya abhabbo arahattaṁ sacchikātuṁ. Katame nava? Rāgaṁ, dosaṁ, mohaṁ, kodhaṁ, upanāhaṁ, makkhaṁ, paḷāsaṁ, issaṁ, macchariyaṁ— ime kho, bhikkhave, nava dhamme appahāya abhabbo arahattaṁ sacchikātuṁ.",
+      "sujato": "“Mendicants, without giving up nine things you can’t realize perfection. What nine? Greed, hate, delusion, anger, acrimony, disdain, contempt, jealousy, and stinginess. Without giving up these nine things you can’t realize perfection."
+    },
+    {
+      "from": "an9.62:2.1",
+      "to": "an9.62:2.4",
+      "en": "\"If you give up nine things, you can become fully awakened. Which nine? The same nine: wanting, hatred, confusion, anger, holding grudges, belittling the good in others, setting yourself up as a rival to others, envy, and stinginess.\n\n\"Once you've given up these nine things, you can become fully awakened.\"",
+      "pali": "Nava, bhikkhave, dhamme pahāya bhabbo arahattaṁ sacchikātuṁ. Katame nava? Rāgaṁ, dosaṁ, mohaṁ, kodhaṁ, upanāhaṁ, makkhaṁ, paḷāsaṁ, issaṁ, macchariyaṁ— ime kho, bhikkhave, nava dhamme pahāya bhabbo arahattaṁ sacchikātun”ti.",
+      "sujato": "After giving up nine things you can realize perfection. What nine? Greed, hate, delusion, anger, acrimony, disdain, contempt, jealousy, and stinginess. After giving up these nine things you can realize the fruit of perfection.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an9.62:2.5",
+      "pali": "Ekādasamaṁ."
+    },
+    {
+      "id": "an9.62:2.6",
+      "pali": "Khemavaggo paṭhamo."
+    },
+    {
+      "id": "an9.62:3.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "an9.62:3.1",
+      "pali": "Khemo ca amatañceva,"
+    },
+    {
+      "id": "an9.62:3.2",
+      "pali": "Abhayaṁ passaddhiyena ca;"
+    },
+    {
+      "id": "an9.62:3.3",
+      "pali": "Nirodho anupubbo ca,"
+    },
+    {
+      "id": "an9.62:3.4",
+      "pali": "Dhammaṁ pahāya bhabbena cāti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an9.62:2.1",
+        "problem": "The opening sentence is ungrammatical (\"nine things that, once you've given them up, you can become fully awakened\") and hard to follow on a first reading.",
+        "pali": "Nava, bhikkhave, dhamme pahāya bhabbo arahattaṁ sacchikātuṁ.",
+        "before": "\"There are nine things that, once you've given them up, you can become fully awakened. Which nine? The same nine: wanting, hatred, confusion, anger, holding grudges, belittling the good in others, setting yourself up as a rival to others, envy, and stinginess.\n\n\"Once you've given up these nine things, you can become fully awakened.\""
+      }
+    ],
+    "open_questions": [
+      "Makkha (1.3, 2.3): Sujato has 'disdain'. The word literally suggests smearing over, and is explained as wiping out or belittling another person's good qualities, so I used 'belittling the good in others'. Some translators take it as hypocrisy or hiding one's own faults.",
+      "Paḷāsa (1.3, 2.3): Sujato has 'contempt'. It is traditionally explained as putting yourself on a level with someone better, in a spirit of rivalry, so I used 'setting yourself up as a rival to others'. 'Spite' or 'insolence' are other possibilities.",
+      "Arahattaṁ sacchikātuṁ is literally 'to realize arahantship'. I used 'become fully awakened', as in the published Kassapa talk, with a note giving the original term. Please confirm this as the house wording.",
+      "The Pāli given has no narrative opening. 'The Buddha said to the monks' is supplied from the address 'bhikkhave', as in the published talks 'Trades' and 'Eight Excuses to Lie Down'.",
+      "Makkha (1.3, 2.3) is rendered \"belittling the good in others\". It can also mean ingratitude, or smearing over the good someone has done for you. Is the broader sense right here?",
+      "Paḷāsa (1.3, 2.3) is rendered \"setting yourself up as a rival to others\", following the commentarial sense of claiming to be equal to one's betters. Others take it as spite or contempt. Is the rivalry sense preferred?"
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "uid": "an4.42",
+  "status": "AI draft, not reviewed",
+  "title": "Four Ways to Answer a Question",
+  "subtitle": "The Buddha sorts questions into four kinds, by how each should be answered. Told in plain modern English.",
+  "pali_name": "Pañhabyākaraṇasutta",
+  "category": "Questions and debates",
+  "tags": [
+    "speech",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:01:23.732Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1056,
+    "output_tokens": 2722
+  },
+  "passages": [
+    {
+      "from": "an4.42:1.1",
+      "to": "an4.42:1.7",
+      "en": "The Buddha said to the monks:\n\n\"There are four ways of answering questions. Which four?\n\n1. Some questions should be answered **straight out**.\n2. Some questions should be answered by **going through the different cases**.\n3. Some questions should be answered by **asking a question back**.\n4. Some questions should be **set aside**.\n\n\"Those are the four ways of answering questions.",
+      "pali": "“Cattārimāni, bhikkhave, pañhabyākaraṇāni. Katamāni cattāri? Atthi, bhikkhave, pañho ekaṁsabyākaraṇīyo; atthi, bhikkhave, pañho vibhajjabyākaraṇīyo; atthi, bhikkhave, pañho paṭipucchābyākaraṇīyo; atthi, bhikkhave, pañho ṭhapanīyo. Imāni kho, bhikkhave, cattāri pañhabyākaraṇānīti.",
+      "sujato": "“Mendicants, there are these four ways of answering questions. What four? There is a question that should be answered categorically. There is a question that should be answered analytically. There is a question that should be answered with a counter-question. There is a question that should be set aside. These are the four ways of answering questions."
+    },
+    {
+      "from": "an4.42:2.1",
+      "to": "an4.42:2.4",
+      "en": "> \"One is answered straight out,  \n> the next, case by case.  \n> For the third, ask a question back,  \n> and set the fourth aside.",
+      "pali": "Ekaṁsavacanaṁ ekaṁ, vibhajjavacanāparaṁ; Tatiyaṁ paṭipuccheyya, catutthaṁ pana ṭhāpaye.",
+      "sujato": "One is stated categorically, another analytically, a third with a counter-question, while a fourth is set aside."
+    },
+    {
+      "from": "an4.42:3.1",
+      "to": "an4.42:3.4",
+      "en": "> \"When a monk knows the right way  \n> to answer each one as it comes,  \n> they say that a monk like that  \n> is skilled in the four kinds of questions.",
+      "pali": "Yo ca tesaṁ tattha tattha, jānāti anudhammataṁ; Catupañhassa kusalo, āhu bhikkhuṁ tathāvidhaṁ.",
+      "sujato": "That sort of mendicant, <j>who knows each of these, in line with good principles, is said to be skilled in the four kinds of questions."
+    },
+    {
+      "from": "an4.42:4.1",
+      "to": "an4.42:4.4",
+      "en": "> \"He's hard to take on and hard to beat,  \n> he's deep, and hard to bring down.  \n> He's an expert in both of these:  \n> what does good and what does harm.",
+      "pali": "Durāsado duppasaho, gambhīro duppadhaṁsiyo; Atho atthe anatthe ca, ubhayassa hoti kovido.",
+      "sujato": "They’re intimidating, hard to defeat, deep, and hard to crush. They’re expert in both what the meaning is and what it isn’t."
+    },
+    {
+      "from": "an4.42:5.1",
+      "to": "an4.42:5.4",
+      "en": "> \"A wise person stays away from what does harm  \n> and takes hold of what does good.  \n> Steady, they understand what does good,  \n> and that's why they're called wise.\"",
+      "pali": "Anatthaṁ parivajjeti, atthaṁ gaṇhāti paṇḍito; Atthābhisamayā dhīro, paṇḍitoti pavuccatī”ti.",
+      "sujato": "Shunning what is not the meaning, an astute person grasps the meaning. An attentive one, comprehending the meaning, is said to be astute.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.42:5.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.42:5.1",
+        "problem": "The last two lines don't hold together as a sentence, and they lose the Pāli's point that the person is called wise because of understanding what does good (ablative).",
+        "pali": "Atthābhisamayā dhīro, paṇḍitoti pavuccatī",
+        "before": "> \"A wise person stays away from what does harm  \n> and takes hold of what does good.  \n> Steady, and understanding what does good,  \n> that's who is called wise.\""
+      }
+    ],
+    "open_questions": [
+      "Attha and anattha (4.3 to 5.3) can mean 'benefit' and 'harm', or 'meaning' and 'what is not the meaning'. Sujato takes them as meaning. I chose good and harm because the verbs 'avoids' and 'takes hold of' fit that well, and because the same closing lines (atthābhisamayā dhīro, paṇḍitoti pavuccati) appear in SN 3.17, where attha is benefit in this life and the next. In a talk about answering questions, 'meaning' is also possible.",
+      "Vibhajja (1.4, 2.2) is literally 'having divided up' or 'analysing'. I rendered it as going through the different cases, meaning the answer draws distinctions instead of giving one flat reply. Please check that this is clear enough without an example, since the Pāli gives none.",
+      "Anudhammataṁ (3.2) is a rare word, roughly 'in line with the teaching' or 'in keeping with what is proper'. I took it with tattha tattha as knowing the right way to answer each kind of question. Sujato has 'in line with good principles'.",
+      "Dhīro (5.3) can mean 'steady' or 'wise'. I used 'steady' to keep it distinct from paṇḍito, 'wise', in the same verse.",
+      "The source has no opening scene. I added 'The Buddha said to the monks:' to show who is speaking, as in the published talks 'Trades' and 'Eight Excuses to Lie Down'.",
+      "In 4.3–5.3, attha and anattha can mean 'what does good / what does harm' (as in the draft) or 'the meaning / what is not the meaning' (as Sujato takes it). The same closing lines in SN 3.17 are about benefit in this life and the next, which supports the draft, but the setting here, answering questions, could support 'meaning'. Which should stand?",
+      "In 5.3, atthābhisamayā could mean understanding what is good or actually reaching it. The correction keeps 'understand'. Should it be 'reach'?"
+    ]
+  }
+}

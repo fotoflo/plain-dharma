@@ -1,0 +1,82 @@
+{
+  "uid": "snp5.16",
+  "status": "AI draft, not reviewed",
+  "title": "Mogharāja Asks How to Escape Death",
+  "subtitle": "Mogharāja has asked twice and had no answer, so he asks the Buddha a third time how to look at the world so that death can't see you. Told in plain modern English.",
+  "pali_name": "Mogharājamāṇavapucchā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "not-self",
+    "death",
+    "mindfulness",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T01:36:55.978Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1042,
+    "output_tokens": 2879
+  },
+  "passages": [
+    {
+      "from": "snp5.16:1.1",
+      "to": "snp5.16:1.5",
+      "en": "Mogharāja said:\n\n> \"Twice I've asked the Sakyan,  \n> and the one who sees hasn't answered me.  \n> But I've heard that the divine sage  \n> will answer by the third time.\n\n*(\"The Sakyan\" is the Buddha, who came from the Sakya people. Gotama is his family name.)*",
+      "pali": "“Dvāhaṁ sakkaṁ apucchissaṁ, (iccāyasmā mogharājā) Na me byākāsi cakkhumā; Yāvatatiyañca devīsi, Byākarotīti me sutaṁ.",
+      "sujato": "“Twice I have asked the Sakyan,” said Venerable Mogharāja, “but you haven’t answered me, O Clear-eyed One. I have heard that the divine seer answers when questioned a third time."
+    },
+    {
+      "from": "snp5.16:2.1",
+      "to": "snp5.16:2.4",
+      "en": "> \"This world, the other world,  \n> the world of Brahmā with its gods:  \n> none of them knows your view,  \n> famous Gotama.",
+      "pali": "Ayaṁ loko paro loko, brahmaloko sadevako; Diṭṭhiṁ te nābhijānāti, gotamassa yasassino.",
+      "sujato": "Regarding this world, the other world, and the realm of divinity with its gods, I’m not familiar with the view of the renowned Gotama."
+    },
+    {
+      "from": "snp5.16:3.1",
+      "to": "snp5.16:3.4",
+      "en": "> \"Your sight is so excellent,  \n> and I've come to you with a question.  \n> How should you look at the world  \n> so the King of Death doesn't see you?\"",
+      "pali": "Evaṁ abhikkantadassāviṁ, atthi pañhena āgamaṁ; Kathaṁ lokaṁ avekkhantaṁ, maccurājā na passati”.",
+      "sujato": "So I have come seeking with a question for the one of excellent vision. How to look upon the world so the King of Death won’t see you?”"
+    },
+    {
+      "from": "snp5.16:4.1",
+      "to": "snp5.16:4.6",
+      "en": "The Buddha answered:\n\n> \"Look at the world as empty,  \n> Mogharāja, and always be mindful.  \n> Pull out the view of a self by the root,  \n> and that way you can cross beyond death.  \n> When you look at the world like this,  \n> the King of Death doesn't see you.\"",
+      "pali": "“Suññato lokaṁ avekkhassu, Mogharāja sadā sato; Attānudiṭṭhiṁ ūhacca, Evaṁ maccutaro siyā; Evaṁ lokaṁ avekkhantaṁ, Maccurājā na passatī”ti.",
+      "sujato": "“Look upon the world as empty, Mogharāja, ever mindful. Having uprooted the theory of self, you may thus cross over death. That’s how to look upon the world so the King of Death won’t see you.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "snp5.16:4.7",
+      "pali": "Mogharājamāṇavapucchā pannarasamā."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "snp5.16:3.1",
+        "problem": "\"You see so very far\" turns excellent, surpassing vision into seeing a long distance, which the Pāli does not say.",
+        "pali": "Evaṁ abhikkantadassāviṁ",
+        "before": "> \"You see so very far,  \n> and I've come to you with a question.  \n> How should you look at the world  \n> so the King of Death doesn't see you?\""
+      }
+    ],
+    "open_questions": [
+      "2.1-2.4: The verb nābhijānāti is third person, so I take the worlds as its subject: none of them knows Gotama's view. Sujato has \"I'm not familiar with the view\", which fits a first-person reading (nābhijānāmi). Please check the variant readings.",
+      "3.1: abhikkantadassāviṁ means someone of excellent or surpassing vision. I used \"You see so very far\", which turns the description into direct address. \"You see so superbly\" would be closer to \"excellent\".",
+      "4.1: The Pāli doesn't name the speaker of the reply here. I added \"The Buddha answered:\" so the change of speaker is clear.",
+      "1.2: The Pāli gives Mogharāja the respectful title āyasmā. I left it out because the house style avoids \"venerable\".",
+      "2.3: The text reads nābhijānāti (third person), so the draft makes the worlds the subject: none of them knows the Buddha's view. Sujato has \"I'm not familiar with the view\", which fits a first-person reading (nābhijānāmi). The draft follows the Pāli as printed and I have left it, but a Pāli reader should confirm the choice."
+    ]
+  }
+}

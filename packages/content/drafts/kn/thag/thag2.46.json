@@ -1,0 +1,72 @@
+{
+  "uid": "thag2.46",
+  "status": "AI draft, not reviewed",
+  "title": "Peacocks Calling Under the Clouds",
+  "subtitle": "A short poem by a senior monk named Cūḷaka, about peacocks, green earth, and meditation. Told in plain modern English.",
+  "pali_name": "Cūḷakattheragāthā",
+  "category": "Meditation",
+  "tags": [
+    "nature",
+    "meditation",
+    "happiness",
+    "effort",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:15:42.975Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1002,
+    "output_tokens": 3110
+  },
+  "passages": [
+    {
+      "from": "thag2.46:1.1",
+      "to": "thag2.46:1.4",
+      "en": "> The peacocks are calling, with their fine crests and fine tails,  \n> their beautiful blue necks, their lovely faces, their sweet cries.  \n> This great earth is thick with green grass.  \n> Water is spread all over, and the sky is full of fine clouds.",
+      "pali": "“Nadanti morā susikhā supekhuṇā, Sunīlagīvā sumukhā sugajjino; Susaddalā cāpi mahāmahī ayaṁ, Subyāpitambu suvalāhakaṁ nabhaṁ.",
+      "sujato": "The peacocks cry out with their fair crests and tails, their lovely blue necks and fair faces, <j>their beautiful song and their call. This broad earth is lush with grass and dew, and the firmament is full of beautiful clouds."
+    },
+    {
+      "from": "thag2.46:2.1",
+      "to": "thag2.46:2.4",
+      "en": "> You're fit and well, so meditate with a glad mind.  \n> It's good to set out well in the teaching of the one who fully woke up.  \n> Reach the highest state, the one that never passes away:  \n> the purest of the pure, subtle, and very hard to see.",
+      "pali": "Sukallarūpo sumanassa jhāyataṁ, Sunikkamo sādhu subuddhasāsane; Susukkasukkaṁ nipuṇaṁ sududdasaṁ, Phusāhi taṁ uttamamaccutaṁ padan”ti.",
+      "sujato": "One practicing absorption is happy in mind, <j>and their appearance is uplifting; going forth in the teaching of the Buddha <j>is easy for a good person. Realize that supreme state that does not pass, so very pure, subtle, and hard to see."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.46:2.5",
+      "pali": "… Cūḷako thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.46:2.1",
+        "problem": "\"The good Buddha's teaching\" misreads subuddha, which means well or fully awakened, not that the Buddha is good or kind.",
+        "pali": "Sunikkamo sādhu subuddhasāsane",
+        "before": "> You're fit and well, so meditate with a glad mind.  \n> It's good to set out well in the good Buddha's teaching.  \n> Reach the highest state, the one that never passes away:  \n> the purest of the pure, subtle, and very hard to see."
+      }
+    ],
+    "open_questions": [
+      "2.1 (sukallarūpo sumanassa jhāyataṁ): the grammar is difficult. 'Jhāyataṁ' can be read as a command ('meditate') or as 'of those who meditate'. I took it as a command, to fit 'phusāhi' ('reach') in 2.4. Sujato instead describes a meditator who is happy in mind and uplifting in appearance.",
+      "2.1: 'sukallarūpo' is taken as 'fit and well', in good condition for practice. Sujato takes it as an uplifting appearance.",
+      "2.2 (sunikkamo sādhu): 'nikkama' can mean setting out (leaving home) or making an effort. 'Set out well' leaves room for both. Sujato reads the line as saying that going forth is easy for a good person; I took 'sādhu' as 'it is good'.",
+      "1.4 (subyāpitambu): literally 'with water well spread'. It could describe the earth or the sky, so the translation leaves the place open. Sujato has dew on the earth.",
+      "The Pāli doesn't say who is addressed in the second verse. Cūḷaka may be urging himself on. The translation keeps a plain 'you'.",
+      "2.1: The grammar of \"sukallarūpo sumanassa jhāyataṁ\" is difficult and the text may be uncertain. The draft takes it as an address (\"you're fit, so meditate\"), which fits the command \"phusāhi\" in 2.4. Sujato takes it as a general statement about someone who meditates with a happy mind. Which should stand?",
+      "2.2: \"Sunikkamo\" can mean a good going forth (leaving home to become a monk) or good effort. \"Set out well\" leaves both open. Should one be chosen?",
+      "1.4: \"Subyāpitambu\" (with water well spread) could describe the earth or the sky. The draft makes it a separate statement about water, which avoids choosing. Is that acceptable?"
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "uid": "sn22.144",
+  "status": "AI draft, not reviewed",
+  "title": "Give Up Wanting What Isn't You",
+  "subtitle": "The Buddha tells his monks, in one line, what to do about anything that isn't self. Told in plain modern English.",
+  "pali_name": "Dutiyaanattasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "not-self",
+    "desire",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:17:25.796Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.074,
+    "output_tokens": 2187
+  },
+  "passages": [
+    {
+      "from": "sn22.144:1.1",
+      "to": "sn22.144:1.2",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, whatever isn't self, give up your wanting for it.\"\n\n*(The original is cut short here. Fuller talks in the same set go on to name five things: body, feelings, perceptions, impulses, and awareness.)*",
+      "pali": "Sāvatthinidānaṁ. “Yo, bhikkhave, anattā; tatra vo rāgo pahātabbo.",
+      "sujato": "At Sāvatthī. “Mendicants, you should give up greed for what is not-self. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn22.144:1.3",
+      "pali": "Ko ca, bhikkhave, anattā?"
+    },
+    {
+      "id": "sn22.144:1.4",
+      "pali": "Rūpaṁ, bhikkhave, anattā; tatra vo rāgo pahātabbo."
+    },
+    {
+      "id": "sn22.144:1.5",
+      "pali": "Vedanā anattā …"
+    },
+    {
+      "id": "sn22.144:1.6",
+      "pali": "saññā …"
+    },
+    {
+      "id": "sn22.144:1.7",
+      "pali": "saṅkhārā …"
+    },
+    {
+      "id": "sn22.144:1.8",
+      "pali": "viññāṇaṁ anattā; tatra vo rāgo pahātabbo."
+    },
+    {
+      "id": "sn22.144:1.9",
+      "pali": "Yo, bhikkhave, anattā; tatra vo rāgo pahātabbo”ti."
+    },
+    {
+      "id": "sn22.144:1.10",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli given here is only the opening line, and Sujato marks the rest with an ellipsis. The missing part presumably follows the pattern of the fuller talks in this chapter: 'And what isn't self? The body isn't self; give up your wanting for it,' and so on through feelings, perceptions, impulses, and awareness. I put the five in an italic note and did not add them to the Buddha's words. Would you rather have the talk written out in full? I named the five from memory of the neighboring talks, so please check them against that text.",
+      "This talk has rāga, which I translate as 'wanting.' As I recall, the talks on either side differ mainly in this word: chanda (desire) in SN 22.143 and chandarāga (desire and greed) in SN 22.145. If you publish all three, their wording should be kept distinct.",
+      "The title is descriptive. The Pāli title is just 'Not-Self (2nd),' which would not tell a reader what the talk says.",
+      "The neighbouring talks (SN 22.143 to 22.145) differ only in the word for what to give up: chanda, rāga, then chandarāga. 'Wanting' works for rāga here, but if the neighbours are published too, should each word get its own English so the three talks stay distinct?",
+      "The Pāli supplied stops after the opening line, though the talk appears to be an abbreviation of a pattern that goes on to name the five khandhas (body, feelings, perceptions, impulses, awareness). The draft puts this in an italic note. Should it stay a note, or be written out as part of the Buddha's words?"
+    ]
+  }
+}

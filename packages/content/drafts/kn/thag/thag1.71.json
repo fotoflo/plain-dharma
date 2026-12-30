@@ -1,0 +1,60 @@
+{
+  "uid": "thag1.71",
+  "status": "AI draft, not reviewed",
+  "title": "Nirvana Isn't Hard to Find",
+  "subtitle": "A short verse by the monk Vacchapāla on the kind of person who reaches nirvana. Told in plain modern English.",
+  "pali_name": "Vacchapālattheragāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:11:25.154Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0758,
+    "output_tokens": 2188
+  },
+  "passages": [
+    {
+      "from": "thag1.71:1.1",
+      "to": "thag1.71:1.4",
+      "en": "> If you see meanings that are delicate and very hard to make out,  \n> if you're skilled in thinking and humble in how you act,  \n> if you've practiced the good conduct of your elders,  \n> then nirvana isn't hard to find.",
+      "pali": "“Susukhumanipuṇatthadassinā, Matikusalena nivātavuttinā; Saṁsevitavuddhasīlinā, Nibbānaṁ na hi tena dullabhan”ti.",
+      "sujato": "For one who sees the meaning <j>so very subtle and fine; who is skilled in thought and placid in manner; who has cultivated mature ethics, it’s not hard to gain extinguishment."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.71:1.5",
+      "pali": "… Vacchapālo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.71:1.1",
+        "problem": "\"Mature conduct of the wise\" translates vuddha twice and adds \"the wise\", \"though\" adds a contrast the Pāli doesn't have, attha is loosened to \"what is true\", and \"very subtle and fine\" repeats Sujato's wording.",
+        "pali": "Susukhumanipuṇatthadassinā; Saṁsevitavuddhasīlinā",
+        "before": "> If you see what is true, though it's very subtle and fine,  \n> if you're skilled in thinking and humble in how you act,  \n> if you've lived by the mature conduct of the wise,  \n> then nirvana isn't hard to find."
+      }
+    ],
+    "open_questions": [
+      "1.3 saṁsevitavuddhasīlinā: the compound can mean someone who has cultivated mature or fully developed conduct (as Sujato takes it), or someone who has practiced the conduct of the elders or the wise. The draft's 'the mature conduct of the wise' draws on both senses; 'of the wise' could be cut if you prefer the first reading alone.",
+      "1.3 vuddha: some editions may read buddha here, which would give 'the conduct of the Buddhas'. I followed the text supplied and have not checked the variants.",
+      "1.1 attha can mean 'meaning', 'matter' or 'goal'. The draft says 'what is true', taking it as the subtle truth that is seen; 'the meaning' would be more literal.",
+      "1.2 nivātavuttinā: translated as 'humble in how you act', the usual sense of nivātavutti. Sujato has 'placid in manner'.",
+      "In saṁsevitavuddhasīlinā, vuddha can mean 'elders' (the conduct of senior, experienced people) or 'mature, fully grown' (as Sujato takes it), and a reading with buddha ('the conduct of the Buddhas') is also possible. The correction uses 'elders'. Should that stand?",
+      "In susukhumanipuṇattha, attha can mean 'meaning' or 'matter, goal', so the line could refer to subtle points of the teaching or to a subtle truth or goal. The correction uses 'meanings'. Is that the best choice?"
+    ]
+  }
+}

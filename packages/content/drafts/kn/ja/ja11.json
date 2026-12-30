@@ -1,0 +1,52 @@
+{
+  "uid": "ja11",
+  "status": "AI draft, not reviewed",
+  "title": "Two Deer Come Home",
+  "subtitle": "A short poem about two deer, one with his family around him and one who has lost them all. Told in plain modern English.",
+  "pali_name": "1. Lakkhaṇamigajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "kindness",
+    "family"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:29:04.820Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0727,
+    "output_tokens": 1969
+  },
+  "passages": [
+    {
+      "from": "ja11:1.1",
+      "to": "ja11:1.6",
+      "en": "> \"Things go well for those who are good,  \n> who are kind and welcoming to others.  \n> Look at Lakkhaṇa coming,  \n> with all his family around him.  \n> Then look at Kāḷa here,  \n> with none of his family left.\"\n\n*(Lakkhaṇa and Kāḷa are deer. In the old commentary they are brothers who each led a herd, and their father says this poem when they come home.)*",
+      "pali": "“Hoti sīlavataṁ attho, paṭisanthāravuttinaṁ; Lakkhaṇaṁ passa āyantaṁ, ñātisaṅghapurakkhataṁ; Atha passasimaṁ kāḷaṁ, suvihīnaṁva ñātibhī”ti.",
+      "sujato": "The virtuous ones prosper, who live extending protection. See Lucky Spot coming, surrounded by their family circle; then see this Black Mark, bereft of family."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja11:2.1",
+      "pali": "Lakkhaṇamigajātakaṁ paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "paṭisanthāravuttinaṁ (1.2): paṭisanthāra usually means friendly welcome or kindness, so I wrote \"kind and welcoming to others\". Sujato has \"extending protection\", which fits the story of a leader keeping his herd safe.",
+      "purakkhataṁ (1.4): literally \"put in front\", so it can mean at the head of his family, honored by them, or surrounded by them. I chose \"with all his family around him\".",
+      "suvihīnaṁva (1.6): I read va as eva, for emphasis (\"completely without\"), not as iva (\"as if without\").",
+      "The verse doesn't say who is speaking or that the two are brothers. That comes from the commentary, so it is only in the note. Please check that you want the note, and the \"come home\" in the title, which also relies on the commentary's story.",
+      "ja11:1.5: \"passasimaṁ\" can be divided as \"passasi imaṁ\" (\"you see this Kāḷa\"), a statement, while \"passa\" in 1.3 is a command. The draft uses \"look at\" for both, as Sujato does with \"see\". Is the command acceptable here, or should it be \"Then you see Kāḷa here\"?"
+    ]
+  }
+}

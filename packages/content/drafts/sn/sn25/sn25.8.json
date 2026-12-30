@@ -1,0 +1,74 @@
+{
+  "uid": "sn25.8",
+  "status": "AI draft, not reviewed",
+  "title": "Craving Doesn't Last",
+  "subtitle": "The Buddha names six kinds of craving that always change, and three kinds of people who come to know it. Told in plain modern English.",
+  "pali_name": "Rūpataṇhāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "impermanence",
+    "faith",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:31:16.037Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1076,
+    "output_tokens": 3446
+  },
+  "passages": [
+    {
+      "from": "sn25.8:1.1",
+      "to": "sn25.8:1.7",
+      "en": "The Buddha was at Sāvatthī, and he said to the monks:\n\n\"Monks, craving for sights doesn't last. It changes. It turns into something else.\n\n\"The same is true of craving for sounds, craving for smells, craving for tastes, craving for things we touch, and craving for things we think of. None of them last. They change. They turn into something else.",
+      "pali": "Sāvatthinidānaṁ. “Rūpataṇhā, bhikkhave, aniccā vipariṇāmī aññathābhāvī; saddataṇhā … gandhataṇhā … rasataṇhā … phoṭṭhabbataṇhā … dhammataṇhā aniccā vipariṇāmī aññathābhāvī.",
+      "sujato": "At Sāvatthī. “Mendicants, craving for sights is impermanent, decaying, and perishing. Craving for sounds, craving for smells, craving for tastes, craving for touches, and craving for ideas are impermanent, decaying, and perishing."
+    },
+    {
+      "from": "sn25.8:1.8",
+      "to": "sn25.8:1.8",
+      "en": "\"Someone who has faith in these teachings, and is sure of them, is called a **follower by faith**. They've entered the right path, the one that is certain to reach its goal. They've reached the level of good people and left the level of ordinary people behind. They can't do anything that would get them reborn in hell, as an animal, or as a ghost. And they can't die without first experiencing the result of entering the stream.\n\n*(\"Entering the stream\" is the first stage of awakening. From there, a person is sure to wake up fully.)*\n\n\"Someone who accepts these teachings after thinking them over with some wisdom is called a **follower of the teaching**. Everything I said about the follower by faith is true of them too.\n\n\"Someone who knows and sees these teachings this way is called a **stream-enterer**. They can't be reborn in the lower worlds. Their future is certain, and they're headed for awakening.\"",
+      "pali": "Yo, bhikkhave, ime dhamme evaṁ saddahati adhimuccati, ayaṁ vuccati ‘saddhānusārī …pe…",
+      "sujato": "Someone who has faith and confidence in these teachings is called a follower by faith. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn25.8:1.9",
+      "pali": "sambodhiparāyano’”ti."
+    },
+    {
+      "id": "sn25.8:1.10",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn25.8:1.8",
+        "problem": "\"They're certain of their future\" makes niyato sound like a feeling of confidence, when it means that the stream-enterer's course is itself fixed.",
+        "pali": "sotāpanno avinipātadhammo niyato sambodhiparāyano (abbreviated here by …pe…; full text in SN 25.1)",
+        "before": "\"Someone who has faith in these teachings, and is sure of them, is called a **follower by faith**. They've entered the right path, the one that is certain to reach its goal. They've reached the level of good people and left the level of ordinary people behind. They can't do anything that would get them reborn in hell, as an animal, or as a ghost. And they can't die without first experiencing the result of entering the stream.\n\n*(\"Entering the stream\" is the first stage of awakening. From there, a person is sure to wake up fully.)*\n\n\"Someone who accepts these teachings after thinking them over with some wisdom is called a **follower of the teaching**. Everything I said about the follower by faith is true of them too.\n\n\"Someone who knows and sees these teachings this way is called a **stream-enterer**. They can't be reborn in the lower worlds. They're certain of their future, and they're headed for awakening.\""
+      }
+    ],
+    "open_questions": [
+      "Segment 1.8 breaks off at \"…pe…\" after \"saddhānusārī\". The rest (certainty of the path, the follower of the teaching, the stream-enterer) is filled in from memory of the full wording in SN 25.1, the first sutta of this set, which was not among the supplied segments. Please check it against that text.",
+      "\"Vipariṇāmī aññathābhāvī\" is translated literally as \"it changes, it turns into something else\". Sujato has \"decaying, and perishing\", which is stronger than the Pāli words, whose basic sense is changing and becoming otherwise.",
+      "\"Dhammataṇhā\" is taken as craving for objects of the mind (\"things we think of\"), since it is sixth in the list of sense objects. It does not mean craving for the Buddha's teaching here.",
+      "\"Mattaso\", in the filled-in passage on the follower of the teaching, is read as \"to some degree\" (\"with some wisdom\"). It could also be taken as \"in due measure\" or \"sufficiently\".",
+      "The subtitle says \"three kinds of people who come to know it\", but only the third, the stream-enterer, is said to know and see (pajānāti, passati); the first has faith and the second accepts after reflection. Suggested subtitle: \"The Buddha names six kinds of craving that always change, and three kinds of people who take this teaching to heart. Told in plain modern English.\"",
+      "The source given here breaks off at …pe… after saddhānusārī. The rest of the last passage was checked against the full wording of SN 25.1 from memory, so a reader of Pāli should confirm it against the text.",
+      "In paññāya mattaso nijjhānaṁ khamanti (SN 25.1), mattaso can mean \"to a moderate degree\" or \"to a sufficient degree\". The draft's \"with some wisdom\" follows the first reading. Is that the one to keep?"
+    ]
+  }
+}

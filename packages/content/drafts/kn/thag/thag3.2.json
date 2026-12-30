@@ -1,0 +1,67 @@
+{
+  "uid": "thag3.2",
+  "status": "AI draft, not reviewed",
+  "title": "Paccaya's Vow",
+  "subtitle": "A monk of five days shuts himself in his hut and vows not to eat, drink, or lie down until craving is gone. Told in plain modern English.",
+  "pali_name": "Paccayattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "effort",
+    "craving",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:15:47.525Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0734,
+    "output_tokens": 1673
+  },
+  "passages": [
+    {
+      "from": "thag3.2:1.1",
+      "to": "thag3.2:1.4",
+      "en": "> \"I'd been a monk for five days,  \n> still in training, my goal not reached.  \n> I went into my hut,  \n> and my mind made this vow:",
+      "pali": "“Pañcāhāhaṁ pabbajito, sekho appattamānaso; Vihāraṁ me paviṭṭhassa, cetaso paṇidhī ahu.",
+      "sujato": "I went forth five days ago, a trainee, my heart’s desire unfulfilled. I entered my dwelling and resolved in my heart:"
+    },
+    {
+      "from": "thag3.2:2.1",
+      "to": "thag3.2:2.4",
+      "en": "> \"'I won't eat, and I won't drink.  \n> I won't step outside this hut.  \n> I won't even lie down on my side  \n> while the arrow of craving is still in me.'",
+      "pali": "Nāsissaṁ na pivissāmi, vihārato na nikkhame; Napi passaṁ nipātessaṁ, taṇhāsalle anūhate.",
+      "sujato": "I won’t eat; I won’t drink; I won’t leave my dwelling; nor will I lie down on my side— not until the dart of craving is plucked."
+    },
+    {
+      "from": "thag3.2:3.1",
+      "to": "thag3.2:3.4",
+      "en": "> \"That's how I lived.  \n> See my energy, how hard I pushed!  \n> I've gained the three knowledges.  \n> I've done what the Buddha taught.\"\n\n*(The three knowledges are remembering your past lives, seeing how beings die and are reborn according to what they've done, and knowing that everything that clouds the mind has ended.)*",
+      "pali": "Tassa mevaṁ viharato, passa vīriyaparakkamaṁ; Tisso vijjā anuppattā, kataṁ buddhassa sāsanan”ti.",
+      "sujato": "See my energy and vigor as I meditate like this! I’ve attained the three knowledges and fulfilled the Buddha’s instructions."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag3.2:3.5",
+      "pali": "… Paccayo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.1: \"Pañcāhāhaṁ pabbajito\" can mean he became a monk five days ago (as Sujato has it) or that he had been a monk for five days when he made the vow. Since the verse goes on to report the vow and its result, I set the five days at the time of the vow.",
+      "1.2: \"appattamānaso\" is literally \"with mind's aim unattained\". I took mānasa as the goal of the training, full awakening, and wrote \"my goal not reached\". Sujato has \"my heart's desire unfulfilled\".",
+      "1.3: \"vihāra\" could be a hut, a room, or a monastery building. I chose \"hut\" as the plain word for a single monk's dwelling.",
+      "3.3: The verse names the three knowledges without listing them. The italic note gives the standard list from elsewhere in the canon. Please confirm you want it here.",
+      "1.2 `sekho`: the draft reads it as \"still in training\". The word can also be a technical term for someone who has reached a stage of awakening but not the last one. Should a note say so, or is the plain sense enough here?"
+    ]
+  }
+}

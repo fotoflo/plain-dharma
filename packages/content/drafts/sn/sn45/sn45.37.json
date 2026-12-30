@@ -1,0 +1,73 @@
+{
+  "uid": "sn45.37",
+  "status": "AI draft, not reviewed",
+  "title": "The Life of a True Brahmin",
+  "subtitle": "The Buddha says what it means to live as a brahmin, and the four results that come from it. Told in plain modern English.",
+  "pali_name": "Paṭhamabrahmaññasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:19:47.824Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.087,
+    "output_tokens": 2215
+  },
+  "passages": [
+    {
+      "from": "sn45.37:1.1",
+      "to": "sn45.37:1.3",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, I'll teach you what it is to live as a brahmin, and the results of living that way. Listen.\"\n\n*(Brahmins were the hereditary priests of the Buddha's time. He often used their name for someone who lives a truly holy life.)*",
+      "pali": "Sāvatthinidānaṁ. “Brahmaññañca vo, bhikkhave, desessāmi, brahmaññaphalāni ca. Taṁ suṇātha.",
+      "sujato": "At Sāvatthī. “Mendicants, I will teach you life as a brahmin and the fruits of life as a brahmin. Listen …"
+    },
+    {
+      "from": "sn45.37:1.4",
+      "to": "sn45.37:1.7",
+      "en": "\"What is it to live as a brahmin? It's simply this noble eightfold path:\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n\n\"That's what is called living as a brahmin.",
+      "pali": "Katamañca kho, bhikkhave, brahmaññaṁ? Ayameva ariyo aṭṭhaṅgiko maggo, seyyathidaṁ— sammādiṭṭhi …pe… sammāsamādhi. Idaṁ vuccati, bhikkhave, brahmaññaṁ.",
+      "sujato": "And what is life as a brahmin? It is simply this noble eightfold path, that is: right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion. This is called life as a brahmin."
+    },
+    {
+      "from": "sn45.37:1.8",
+      "to": "sn45.37:1.10",
+      "en": "\"And what are the results of living as a brahmin?\n\n1. The result of entering the stream\n2. The result of returning once\n3. The result of not returning\n4. The result of being fully awakened\n\n\"Those are what are called the results of living as a brahmin.\"\n\n*(These are the four stages of awakening. Someone who has entered the stream is sure to wake up. Someone who returns once will be reborn in this world one more time at most. Someone who doesn't return is never reborn in this world again. Someone fully awakened is never reborn at all.)*",
+      "pali": "Katamāni ca, bhikkhave, brahmaññaphalāni? Sotāpattiphalaṁ, sakadāgāmiphalaṁ, anāgāmiphalaṁ, arahattaphalaṁ— imāni vuccanti, bhikkhave, brahmaññaphalānī”ti.",
+      "sujato": "And what are the fruits of life as a brahmin? The fruits of stream-entry, once-return, non-return, and perfection. These are called the fruits of life as a brahmin.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn45.37:1.11",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn45.37:1.4",
+        "problem": "The draft drops the emphatic \"eva\", which says that living as a brahmin is just this path and nothing else.",
+        "pali": "Ayameva ariyo aṭṭhaṅgiko maggo",
+        "before": "\"What is it to live as a brahmin? It's this noble eightfold path:\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n\n\"That's what is called living as a brahmin."
+      }
+    ],
+    "open_questions": [
+      "Brahmañña can mean the state or life of a brahmin, or more loosely the holy life. I kept \"brahmin\" because the word is built on it, and because the neighbouring talks (SN 45.35-36) use the parallel word sāmañña, the life of an ascetic. Is the note enough for a new reader?",
+      "The title adds \"True\", which is not in the Pāli title (Paṭhamabrahmaññasutta, the first talk on life as a brahmin). It signals that the Buddha is giving the word his own meaning. \"Living as a Brahmin\" would be the more literal choice.",
+      "The Pāli names the four results without explaining them. The closing note gives the standard explanation from elsewhere in the canon. Should it stay, or be shortened?",
+      "Arahattaphala is given as \"the result of being fully awakened\", following the house use of \"fully awakened\" for an arahant. Should the word arahant appear in the note?",
+      "The title says \"True Brahmin\", but the Pāli has only brahmañña (being a brahmin, or life as a brahmin), with no word for \"true\". Should the title be \"Living as a Brahmin\", or is \"True\" acceptable as a signal that the Buddha is redefining the word?"
+    ]
+  }
+}

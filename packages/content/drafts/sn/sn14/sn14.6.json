@@ -1,0 +1,71 @@
+{
+  "uid": "sn14.6",
+  "status": "AI draft, not reviewed",
+  "title": "Six Different Things We Sense",
+  "subtitle": "A very short talk listing the six kinds of things we can be aware of. Told in plain modern English.",
+  "pali_name": "Bāhiradhātunānattasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:48:10.032Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0762,
+    "output_tokens": 2054
+  },
+  "passages": [
+    {
+      "from": "sn14.6:1.1",
+      "to": "sn14.6:1.3",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, I'll teach you about the variety of elements. Listen closely, and I'll speak.",
+      "pali": "Sāvatthiyaṁ viharati. “Dhātunānattaṁ vo, bhikkhave, desessāmi. Taṁ suṇātha …pe…",
+      "sujato": "At Sāvatthī. “Mendicants, I will teach you the diversity of elements."
+    },
+    {
+      "from": "sn14.6:1.4",
+      "to": "sn14.6:1.6",
+      "en": "\"And what is the variety of elements, monks?\n\n1. The element of sights\n2. The element of sounds\n3. The element of smells\n4. The element of tastes\n5. The element of touches\n6. The element of thoughts\n\n\"This, monks, is called the variety of elements.\"",
+      "pali": "katamañca, bhikkhave, dhātunānattaṁ? Rūpadhātu saddadhātu gandhadhātu rasadhātu phoṭṭhabbadhātu dhammadhātu— idaṁ vuccati, bhikkhave, dhātunānattan”ti.",
+      "sujato": "And what is the diversity of elements? The sight element, the sound element, the smell element, the taste element, the touch element, and the idea element. This is called the diversity of elements.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn14.6:1.7",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn14.6:1.1",
+        "problem": "The closing quote mark ends the Buddha's speech although he keeps talking in the next passage, and \"how the elements differ\" promises an explanation of differences when the Pāli only names the variety of elements.",
+        "pali": "Dhātunānattaṁ vo, bhikkhave, desessāmi. Taṁ suṇātha …pe…",
+        "before": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, I'll teach you how the elements differ. Listen closely, and I'll speak.\""
+      },
+      {
+        "from": "sn14.6:1.4",
+        "problem": "The question \"How do the elements differ?\" is not what the Pāli asks or what the list answers, and the closing line changes the wording to the stiff \"difference in elements\" where the Pāli repeats the same term.",
+        "pali": "katamañca, bhikkhave, dhātunānattaṁ? … idaṁ vuccati, bhikkhave, dhātunānattan",
+        "before": "\"How do the elements differ, monks? There are these:\n\n1. The element of sights\n2. The element of sounds\n3. The element of smells\n4. The element of tastes\n5. The element of touches\n6. The element of thoughts\n\n\"That, monks, is what's called the difference in elements.\""
+      }
+    ],
+    "open_questions": [
+      "dhammadhātu (1.5): here it is the object of the mind, alongside sights, sounds and so on. I used \"thoughts\", matching the Fire Sermon's \"mind, thoughts\"; Sujato has \"idea\". The Pāli term is broader and can cover anything the mind is aware of.",
+      "dhātu: \"element\" is kept as the literal term. It means a basic kind or property here, not a chemical element or only earth, water, fire and air. A reader may need this explained on the site.",
+      "Taṁ suṇātha …pe… (1.3): the Pāli abbreviates the stock opening. I finished it briefly as \"Listen closely, and I'll speak\", and left out the monks' stock reply (\"Yes, sir\"), which is not spelled out here.",
+      "The title follows the Pāli title's \"external\" (bāhira), meaning the six things sensed as opposed to the senses themselves. The word does not appear in the body of the talk, so I did not add it there.",
+      "Dhammadhātu (1.5) is given as \"the element of thoughts\", matching the site's usual wording for the mind's objects. The Pāli term can cover anything the mind is aware of, which is wider than thoughts. Should it stay \"thoughts\" or become something like \"things known by the mind\"?"
+    ]
+  }
+}

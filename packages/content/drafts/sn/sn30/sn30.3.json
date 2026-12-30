@@ -1,0 +1,83 @@
+{
+  "uid": "sn30.3",
+  "status": "AI draft, not reviewed",
+  "title": "Reborn as a Supaṇṇa",
+  "subtitle": "A monk asks the Buddha why some people are reborn among the great birds that hatch from eggs. Told in plain modern English.",
+  "pali_name": "Dvayakārīsutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:37:46.659Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0897,
+    "output_tokens": 2084
+  },
+  "passages": [
+    {
+      "from": "sn30.3:1.1",
+      "to": "sn30.3:1.3",
+      "en": "The Buddha was staying at Sāvatthī when a monk came to see him. The monk bowed, sat down respectfully to one side, and asked:\n\n\"Sir, why are some people, when their body breaks down and they die, reborn among the supaṇṇas that hatch from eggs?\"\n\n*(Supaṇṇas are giant, powerful birds, also called garuḍas.)*",
+      "pali": "Sāvatthinidānaṁ. Aññataro bhikkhu yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho so bhikkhu bhagavantaṁ etadavoca: “ko nu kho, bhante, hetu, ko paccayo, yena midhekacco kāyassa bhedā paraṁ maraṇā aṇḍajānaṁ supaṇṇānaṁ sahabyataṁ upapajjatī”ti?",
+      "sujato": "At Sāvatthī. Then a mendicant went up to the Buddha, bowed, sat down to one side, and said to him: “Sir, what is the cause, what is the reason why someone, when their body breaks up, after death, is reborn in the company of the egg-born phoenixes?”"
+    },
+    {
+      "from": "sn30.3:1.4",
+      "to": "sn30.3:1.9",
+      "en": "\"Take someone who does both kinds of things, good and bad, in how they act, what they say, and what they think. They've heard, 'The supaṇṇas that hatch from eggs live a long time. They're beautiful, and they're very happy.'\n\n\"They think, 'Oh, when my body breaks down and I die, I wish I could be reborn among the supaṇṇas that hatch from eggs!' And when their body breaks down and they die, that's where they're reborn.",
+      "pali": "“Idha, bhikkhu, ekacco kāyena dvayakārī hoti, vācāya dvayakārī, manasā dvayakārī. Tassa sutaṁ hoti: ‘aṇḍajā supaṇṇā dīghāyukā vaṇṇavanto sukhabahulā’ti. Tassa evaṁ hoti: ‘aho vatāhaṁ kāyassa bhedā paraṁ maraṇā aṇḍajānaṁ supaṇṇānaṁ sahabyataṁ upapajjeyyan’ti. So kāyassa bhedā paraṁ maraṇā aṇḍajānaṁ supaṇṇānaṁ sahabyataṁ upapajjati.",
+      "sujato": "“Mendicant, it’s when someone does both kinds of deeds by body, speech, and mind. And they’ve heard: ‘The egg-born phoenixes are long-lived, beautiful, and very happy.’ They think: ‘If only, when my body breaks up, after death, I would be reborn in the company of the egg-born phoenixes!’ When their body breaks up, after death, they’re reborn in the company of the egg-born phoenixes."
+    },
+    {
+      "from": "sn30.3:1.10",
+      "to": "sn30.3:1.10",
+      "en": "\"That's the reason, monk, why some people, when their body breaks down and they die, are reborn among the supaṇṇas that hatch from eggs.\"",
+      "pali": "Ayaṁ kho, bhikkhu, hetu, ayaṁ paccayo, yena midhekacco kāyassa bhedā paraṁ maraṇā aṇḍajānaṁ supaṇṇānaṁ sahabyataṁ upapajjatī”ti.",
+      "sujato": "This is the cause, this is the reason why someone, when their body breaks up, after death, is reborn in the company of the egg-born phoenixes.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn30.3:1.11",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn30.3:1.1",
+        "problem": "\"When their body breaks up after death\" sounds as if the body decays some time after dying, but the Pāli means the body's breakup at death, with rebirth following it.",
+        "pali": "kāyassa bhedā paraṁ maraṇā",
+        "before": "The Buddha was staying at Sāvatthī when a monk came to see him. The monk bowed, sat down respectfully to one side, and asked:\n\n\"Sir, why are some people, when their body breaks up after death, reborn among the supaṇṇas that hatch from eggs?\"\n\n*(Supaṇṇas are giant, powerful birds, also called garuḍas.)*"
+      },
+      {
+        "from": "sn30.3:1.4",
+        "problem": "The same misleading phrase, \"breaks up after death\", appears twice here and suggests decay after dying instead of death itself.",
+        "pali": "kāyassa bhedā paraṁ maraṇā",
+        "before": "\"Take someone who does both kinds of things, good and bad, in how they act, what they say, and what they think. They've heard, 'The supaṇṇas that hatch from eggs live a long time. They're beautiful, and they're very happy.'\n\n\"They think, 'Oh, when my body breaks up after death, I wish I could be reborn among the supaṇṇas that hatch from eggs!' And when their body breaks up after death, that's where they're reborn."
+      },
+      {
+        "from": "sn30.3:1.10",
+        "problem": "The same misleading phrase, \"breaks up after death\", is repeated in the closing line.",
+        "pali": "kāyassa bhedā paraṁ maraṇā",
+        "before": "\"That's the reason, monk, why some people, when their body breaks up after death, are reborn among the supaṇṇas that hatch from eggs.\""
+      }
+    ],
+    "open_questions": [
+      "Supaṇṇa: Sujato has \"phoenix\". The draft keeps the Pāli word and explains it once in a note, because these are the garuḍas of Indian myth, and a phoenix suggests a bird reborn from fire. Is the Pāli word acceptable in the title, or would \"giant birds\" be better?",
+      "Dvayakārī literally means \"doing both\" or \"doing twofold\". The Pāli here doesn't name the two. The draft spells them out as \"good and bad\", the usual reading, so that the sentence makes sense to a new reader.",
+      "dvayakārī literally means only \"doing both\" or \"acting in two ways\". The draft spells this out as \"good and bad\", which is the usual understanding. Should those words stay in the text or move to an italic note?"
+    ]
+  }
+}

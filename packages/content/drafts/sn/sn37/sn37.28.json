@@ -1,0 +1,67 @@
+{
+  "uid": "sn37.28",
+  "status": "AI draft, not reviewed",
+  "title": "The One Power a Man Has Over a Woman",
+  "subtitle": "A very short talk on the power of authority, and five powers that can't protect a woman from it. Told in plain modern English.",
+  "pali_name": "Ekasutta",
+  "category": "Everyday life",
+  "tags": [
+    "women",
+    "marriage"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:57:42.060Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0678,
+    "output_tokens": 1695
+  },
+  "passages": [
+    {
+      "from": "sn37.28:1.1",
+      "to": "sn37.28:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There is one power by which a man keeps a woman under his control. Which one?",
+      "pali": "“Ekena ca kho, bhikkhave, balena samannāgato puriso mātugāmaṁ abhibhuyya vattati. Katamena ekena balena?",
+      "sujato": "“Mendicants, by means of one power a man lives having mastered a lady. By means of what one power?"
+    },
+    {
+      "from": "sn37.28:1.3",
+      "to": "sn37.28:1.3",
+      "en": "\"The power of authority. Once a woman has been overpowered by the power of authority:\n\n1. The power of her beauty doesn't protect her.\n2. The power of her wealth doesn't protect her.\n3. The power of her relatives doesn't protect her.\n4. The power of her children doesn't protect her.\n5. The power of her good conduct doesn't protect her.\"",
+      "pali": "Issariyabalena abhibhūtaṁ mātugāmaṁ neva rūpabalaṁ tāyati, na bhogabalaṁ tāyati, na ñātibalaṁ tāyati, na puttabalaṁ tāyati, na sīlabalaṁ tāyatī”ti.",
+      "sujato": "When a lady has been mastered by the power of authority, her powers of attractiveness, wealth, relatives, children, and ethical behavior do not avail her.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn37.28:1.4",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn37.28:1.3",
+        "problem": "\"Nothing else protects her\" is a sweeping claim the Pāli does not make; it only says that each of five named powers does not protect her.",
+        "pali": "Issariyabalena abhibhūtaṁ mātugāmaṁ neva rūpabalaṁ tāyati, na bhogabalaṁ tāyati, na ñātibalaṁ tāyati, na puttabalaṁ tāyati, na sīlabalaṁ tāyati",
+        "before": "\"The power of authority. Once a woman has been overpowered by it, nothing else protects her:\n\n1. The power of her beauty doesn't protect her.\n2. The power of her wealth doesn't protect her.\n3. The power of her relatives doesn't protect her.\n4. The power of her children doesn't protect her.\n5. The power of her good conduct doesn't protect her.\""
+      }
+    ],
+    "open_questions": [
+      "issariyabala: translated as 'the power of authority'. It could also be read as 'lordship', 'control' or 'sovereignty'. The Pāli doesn't say whether this means a husband's authority in particular or a man's authority in general, so the English leaves it open.",
+      "puttabala: putta can mean 'sons' specifically or 'children' generally. 'Children' is used here, but 'sons' is possible, since sons were a particular source of security for a woman in that society.",
+      "mātugāma: translated as 'a woman'. The neighbouring talks in this chapter are about a wife living at home with her husband, so 'wife' may be the practical sense, but the Pāli word itself is general.",
+      "The opening line 'The Buddha said to the monks' is not in the segments given. It is supplied from the address 'bhikkhave' and follows the form of the published short talks.",
+      "puttabala: putta can mean \"sons\" or \"children\". The draft has \"children\", which is defensible, but in this setting a woman's power may have rested on her sons in particular. Whichever is chosen should match the neighbouring talks in SN 37 that list the same five powers.",
+      "issariyabala: \"authority\" is kept here, but the word can also suggest lordship, rule or being the master. Is \"authority\" strong enough for a man's mastery over a woman?"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "uid": "sn47.48",
+  "status": "AI draft, not reviewed",
+  "title": "Teach Your Friends and Family to Be Mindful",
+  "subtitle": "The Buddha tells his monks what to teach the people they care about. Told in plain modern English.",
+  "pali_name": "Mittasutta",
+  "category": "Meditation",
+  "tags": [
+    "mindfulness",
+    "meditation",
+    "friendship",
+    "family"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:50:47.973Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0867,
+    "output_tokens": 2127
+  },
+  "passages": [
+    {
+      "from": "sn47.48:1.1",
+      "to": "sn47.48:1.1",
+      "en": "The Buddha said to the monks:\n\n\"Monks, think of the people you care about, the ones who would listen to you: friends, companions, relatives, and family. Encourage them to develop the four ways of staying mindful. Get them started, and help them become steady in it.\n\n*(These are often called the Four Foundations of Mindfulness.)*",
+      "pali": "“Ye, bhikkhave, anukampeyyātha, ye ca kho sotabbaṁ maññeyyuṁ mittā vā amaccā vā ñātī vā sālohitā vā, te vo, bhikkhave, catunnaṁ satipaṭṭhānānaṁ bhāvanāya samādapetabbā nivesetabbā patiṭṭhāpetabbā.",
+      "sujato": "“Mendicants, those for whom you have sympathy, and those worth listening to—friends and colleagues, relatives and family—should be encouraged, supported, and established by you in the development of the four kinds of mindfulness meditation."
+    },
+    {
+      "from": "sn47.48:2.1",
+      "to": "sn47.48:2.5",
+      "en": "\"Which four?\n\n1. \"A monk keeps watching the **body** as just body. He makes a real effort, he's clearly aware, and he's mindful, having put aside longing and distress about the world.\n2. \"He keeps watching **feelings** as just feelings, in the same way.\n3. \"He keeps watching the **mind** as just mind, in the same way.\n4. \"He keeps watching the **contents of experience** as just what they are. He makes a real effort, he's clearly aware, and he's mindful, having put aside longing and distress about the world.",
+      "pali": "Katamesaṁ, catunnaṁ? Idha, bhikkhave, bhikkhu kāye kāyānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṁ; vedanāsu …pe… citte …pe… dhammesu dhammānupassī viharati ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṁ.",
+      "sujato": "What four? It’s when a mendicant meditates by observing an aspect of the body—keen, aware, and mindful, rid of covetousness and displeasure for the world. They meditate observing an aspect of feelings … mind … principles—keen, aware, and mindful, rid of covetousness and displeasure for the world."
+    },
+    {
+      "from": "sn47.48:2.6",
+      "to": "sn47.48:2.6",
+      "en": "\"So think of the people you care about, the ones who would listen to you: friends, companions, relatives, and family. Encourage them to develop these four ways of staying mindful. Get them started, and help them become steady in it.\"",
+      "pali": "Ye, bhikkhave, anukampeyyātha, ye ca sotabbaṁ maññeyyuṁ mittā vā amaccā vā ñātī vā sālohitā vā, te vo, bhikkhave, imesaṁ catunnaṁ satipaṭṭhānānaṁ bhāvanāya samādapetabbā nivesetabbā patiṭṭhāpetabbā”ti.",
+      "sujato": "Those for whom you have sympathy, and those worth listening to—friends and colleagues, relatives and family—should be encouraged, supported, and established by you in the development of the four kinds of mindfulness meditation.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn47.48:2.7",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.1 and 2.6, 'ye ca (kho) sotabbaṁ maññeyyuṁ': Sujato has 'those worth listening to'. The verb is third person plural, with the friends and family as its subject, so I read it as 'those who would think you should be listened to', meaning people who would listen to the monks.",
+      "1.1 and 2.6: the Pāli has two 'ye' clauses, which could mean two groups (those you care about, and those who would listen) or one group described twice. I took it as one group, since a single 'te' picks them up.",
+      "2.5, 'dhammesu dhammānupassī': the meaning of 'dhammā' here is debated (principles, mental objects, phenomena, teachings). I used 'contents of experience' to match the published mindfulness talk.",
+      "1.1: the source segments don't name the speaker or setting. I added 'The Buddha said to the monks:' as in the other published talks.",
+      "In 1.1 and 2.6, \"ye ca (kho) sotabbaṁ maññeyyuṁ\" is read in the draft as people who would think you worth listening to, so one group: people you care about who would listen. Sujato reads it as a second group, \"those worth listening to\". The active plural verb maññeyyuṁ, with the friends and relatives as its subject, supports the draft, but a Pāli reader should confirm it."
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "uid": "an7.90",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Things a Master of Knowledge Knows",
+  "subtitle": "The Buddha names the seven things you have to know to be called a master of knowledge. Told in plain modern English.",
+  "pali_name": "Vedagūsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "not-self",
+    "doubt",
+    "desire",
+    "pride"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:57:36.164Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0751,
+    "output_tokens": 2246
+  },
+  "passages": [
+    {
+      "from": "an7.90:1.1",
+      "to": "an7.90:1.1",
+      "en": "The Buddha said to the monks:\n\n\"When you've known seven things, you're a master of knowledge. Which seven?\n\n1. The belief that there's a self in body or mind\n2. Doubt\n3. Clinging to rules and rituals\n4. Wanting\n5. Hatred\n6. Confusion\n7. Pride\n\n\"When you've known these seven things, you're a master of knowledge.\"\n\n*(\"Master of knowledge\" is* vedagū *in Pāli. It was a title for a brahmin who had mastered the Vedas, their sacred texts. It sounds like the Pāli word for \"known.\")*",
+      "pali": "“… Viditattā vedagū hoti …pe….",
+      "sujato": "“Mendicants, it’s because of knowing seven things that you become a knowledge master …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.90:1.2",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli here is only a fragment: \"… Viditattā vedagū hoti …pe….\" The opening, the list of seven and the closing line are filled in from the pattern of the first talk in this series, AN 7.85 (sakkāyadiṭṭhi, vicikicchā, sīlabbataparāmāsa, rāga, dosa, moha, māna). That list was supplied from memory, not from the segments given, so please check it against AN 7.85.",
+      "The closing line repeats the opening statement to round off the abbreviated text. Check whether AN 7.85 has it, and cut it if not.",
+      "Viditattā means \"because of having been known.\" The parallel talks use verbs of breaking, calming or washing away, so the sense may be that these seven are fully understood and so left behind. The translation keeps only \"known,\" as the Pāli does.",
+      "The note on vedagū explains the wordplay with vidita (\"known\") and the brahmin title. It is background, not part of the Pāli.",
+      "The Pāli here is only \"Viditattā vedagū hoti …pe…\". The seven items and the closing line are filled in from the pattern of AN 7.85 (sakkāyadiṭṭhi, vicikicchā, sīlabbataparāmāsa, rāga, dosa, moha, māna). Please confirm that this expansion is the one intended.",
+      "\"Viditattā\" is causal: \"because they have been known\". The draft says \"When you've known seven things\", which reads naturally but makes the cause less explicit. Is \"when\" close enough, or should it be \"because\"?",
+      "Sakkāyadiṭṭhi is given as \"the belief that there's a self in body or mind\". Is this the best plain wording, given that the term covers several ways of relating a self to the five khandhas?"
+    ]
+  }
+}

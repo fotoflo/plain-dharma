@@ -1,0 +1,97 @@
+{
+  "uid": "cp25",
+  "status": "AI draft, not reviewed",
+  "title": "Soṇa Leaves Home",
+  "subtitle": "The Buddha remembers a past life when he, his brother, and their parents gave up their wealth and went into the forest. Told in plain modern English.",
+  "pali_name": "Soṇapaṇḍitacariya",
+  "category": "The Buddha and his students",
+  "tags": [
+    "simple living",
+    "family",
+    "desire",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:27:34.995Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1088,
+    "output_tokens": 2875
+  },
+  "passages": [
+    {
+      "from": "cp25:1.1",
+      "to": "cp25:1.4",
+      "en": "> \"Another time, in a past life,  \n> I was in the city of Brahmavaḍḍhana.  \n> I was born there into a good family,  \n> one of the best, and very rich.",
+      "pali": "“Punāparaṁ yadā homi, nagare brahmavaḍḍhane; Tattha kulavare seṭṭhe, mahāsāle ajāyahaṁ.",
+      "sujato": "“Then again when I was in the city of Brahmavaḍḍhana, I was reborn there in a fine, wealthy, and eminent family."
+    },
+    {
+      "from": "cp25:2.1",
+      "to": "cp25:2.4",
+      "en": "> \"In that life too, I looked at the world  \n> and saw it had gone blind, covered in darkness.  \n> My mind shrank back from being born again and again,  \n> as if a sharp cattle prod had struck it hard.",
+      "pali": "Tadāpi lokaṁ disvāna, Andhībhūtaṁ tamotthaṭaṁ; Cittaṁ bhavato patikuṭati, Tuttavegahataṁ viya.",
+      "sujato": "Even so, I saw that the world had become blind, smothered in darkness. My mind recoiled from rebirth, as if harshly pricked by a goad."
+    },
+    {
+      "from": "cp25:3.1",
+      "to": "cp25:3.4",
+      "en": "> \"I saw evil of many kinds,  \n> and then I thought:  \n> 'When will I leave home  \n> and go into the forest?'",
+      "pali": "Disvāna vividhaṁ pāpaṁ, evaṁ cintesahaṁ tadā; ‘Kadāhaṁ gehā nikkhamma, pavisissāmi kānanaṁ’.",
+      "sujato": "Seeing the many forms of wickedness, I thought to myself: ‘When shall I leave the house and enter the forest?’"
+    },
+    {
+      "from": "cp25:4.1",
+      "to": "cp25:4.4",
+      "en": "> \"In that life too, my relatives  \n> offered me pleasures to enjoy.  \n> I told them what I wanted:  \n> 'Don't offer me those things.'",
+      "pali": "Tadāpi maṁ nimantesuṁ, kāmabhogehi ñātayo; Tesampi chandamācikkhiṁ, ‘mā nimantetha tehi maṁ’.",
+      "sujato": "Then too my relatives invited me to enjoy the pleasures of the senses. I told them of my desire, saying, ‘Do not invite me to such things!’"
+    },
+    {
+      "from": "cp25:5.1",
+      "to": "cp25:5.4",
+      "en": "> \"I had a younger brother,  \n> a wise man named Nanda.  \n> He followed my example,  \n> and he too chose to give up life at home.",
+      "pali": "Yo me kaniṭṭhako bhātā, nando nāmāsi paṇḍito; Sopi maṁ anusikkhanto, pabbajjaṁ samarocayi.",
+      "sujato": "My younger brother, who was named Nanda the astute, followed my ethical practices, and chose to go forth."
+    },
+    {
+      "from": "cp25:6.1",
+      "to": "cp25:6.4",
+      "en": "> \"I, who was called Soṇa, and Nanda,  \n> and both my mother and my father,  \n> threw away our riches then  \n> and went into the great forest.\"",
+      "pali": "Ahaṁ soṇo ca nando ca, ubho mātāpitā mama; Tadāpi bhoge chaḍḍetvā, pāvisimhā mahāvanan”ti.",
+      "sujato": "I, Soṇa, and Nanda, and both my mother and father, then discarded our riches and entered the great forest.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "cp25:7.1",
+      "pali": "Soṇapaṇḍitacariyaṁ pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "cp25:6.1",
+        "problem": "\"I, Soṇa, and Nanda\" reads as three people, though Soṇa is the speaker's own name in that life, and \"So\" adds a link the Pāli does not have.",
+        "pali": "Ahaṁ soṇo ca nando ca",
+        "before": "> \"So I, Soṇa, and Nanda,  \n> and both my mother and my father,  \n> threw away our riches then  \n> and went into the great forest.\""
+      }
+    ],
+    "open_questions": [
+      "1.1: The Pāli only says \"again, when I was\". \"In a past life\" is added to make the setting clear, since the whole Cariyāpiṭaka is the Buddha recalling his past lives. Is that acceptable in the verse itself, or should it sit only in the subtitle?",
+      "2.3: \"Bhavato\" literally means \"from existence\" or \"from becoming\". It is rendered as \"being born again and again\", in line with Sujato's \"rebirth\". A broader reading, \"from existence\", is also possible.",
+      "3.1: \"Pāpaṁ\" is read as the evil or wrongdoing he saw in the world. It could also be taken more widely as bad things of many kinds.",
+      "5.3: \"Maṁ anusikkhanto\" literally means \"training after me\". It is rendered as \"followed my example\", where Sujato has him following Soṇa's ethical practices.",
+      "cp25:2.3: bhavato is literally 'from existence' or 'from becoming'. The draft's 'being born again and again' follows the rebirth sense. Is that preferred, or should it be the broader 'from existence'?",
+      "cp25:2.4: tutta is a goad, a pointed stick for driving animals such as elephants or cattle. Does 'cattle prod' suggest a modern electric tool too strongly, and would 'spiked stick' be better?"
+    ]
+  }
+}

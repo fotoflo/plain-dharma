@@ -1,0 +1,73 @@
+{
+  "uid": "ud6.3",
+  "status": "AI draft, not reviewed",
+  "title": "The Buddha Looks Back",
+  "subtitle": "The Buddha sits and looks over the bad qualities he has given up and the good ones he has developed, and says a short verse. Told in plain modern English.",
+  "pali_name": "Paccavekkhaṇasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "impermanence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:15:30.078Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0815,
+    "output_tokens": 2057
+  },
+  "passages": [
+    {
+      "from": "ud6.3:1.1",
+      "to": "ud6.3:1.3",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery given by Anāthapiṇḍika. He was sitting and looking back over the many bad, harmful qualities he had given up, and the many good qualities he had developed completely.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena bhagavā attano aneke pāpake akusale dhamme pahīne paccavekkhamāno nisinno hoti, aneke ca kusale dhamme bhāvanāpāripūriṁ gate.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Now at that time the Buddha was sitting reviewing his own giving up of many bad, unskillful qualities, and the many skillful qualities he had fully developed."
+    },
+    {
+      "from": "ud6.3:2.1",
+      "to": "ud6.3:2.1",
+      "en": "Knowing that he had given up those many bad, harmful qualities, and had developed those many good qualities completely, he was moved to say this verse:",
+      "pali": "Atha kho bhagavā attano aneke pāpake akusale dhamme pahīne viditvā aneke ca kusale dhamme bhāvanāpāripūriṁ gate tāyaṁ velāyaṁ imaṁ udānaṁ udānesi:",
+      "sujato": "Then, knowing the many bad, unskillful qualities that he had given up and the many skillful qualities he had fully developed, on that occasion the Buddha expressed this heartfelt sentiment:"
+    },
+    {
+      "from": "ud6.3:3.1",
+      "to": "ud6.3:3.4",
+      "en": "> \"Before, it was there. Then it was not.  \n> Before, it was not there. Then it was.  \n> It was not, and it will not be,  \n> and it is not there now.\"",
+      "pali": "“Ahu pubbe tadā nāhu, nāhu pubbe tadā ahu; Na cāhu na ca bhavissati, na cetarahi vijjatī”ti.",
+      "sujato": "“What was before then was not; what before was not then was. It never was, nor will it be, nor is it found today.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud6.3:3.5",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ud6.3:3.1",
+        "problem": "The verse follows Sujato's wording closely ('What was... before, then was not', 'It never was', 'found'), its first two lines are hard to follow on first reading, and 'never' is stronger than the plain negatives in the Pāli.",
+        "pali": "Ahu pubbe tadā nāhu, nāhu pubbe tadā ahu; Na cāhu na ca bhavissati, na cetarahi vijjatī",
+        "before": "> \"What was there before, then was not.  \n> What was not there before, then was.  \n> It never was, and it never will be,  \n> and it isn't found now.\""
+      }
+    ],
+    "open_questions": [
+      "Verse, lines 1-2 (ud6.3:3.1-3.2): the Pāli gives no subject. The prose suggests that the bad qualities were there before and then were not, and that the good qualities were not there before and then were. The translation leaves this unstated, as the Pāli does.",
+      "Verse, lines 3-4 (ud6.3:3.3-3.4): it is unclear what 'never was, never will be, and isn't found now'. It could refer to the bad qualities, to a self behind the changing qualities, or to something else. I used a bare 'it' and added no explanation. Should the published talk carry a short note on this?",
+      "Verse, lines 1-2: 'tadā' ('then') most likely points to the time of the Buddha's awakening, but the text doesn't say so. I kept the plain 'then'.",
+      "The verse names no subject. The prose suggests that line 1 is about the bad qualities (there before, then gone) and line 2 about the good ones (not there before, then present). Should an italic note say so, or should the verse stay as open as the Pāli?",
+      "Lines 3 and 4 (na cāhu na ca bhavissati, na cetarahi vijjati) seem to conflict with lines 1 and 2 if 'it' is the same thing throughout. A Pāli reader should check the commentary on what these lines refer to, and whether 'it' is the best rendering."
+    ]
+  }
+}

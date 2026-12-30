@@ -1,0 +1,54 @@
+{
+  "uid": "thag1.96",
+  "status": "AI draft, not reviewed",
+  "title": "A Single Flower",
+  "subtitle": "A senior monk named Khaṇḍasumana tells what came of giving one flower. Told in plain modern English.",
+  "pali_name": "Khaṇḍasumanattheragāthā",
+  "category": "Life and death",
+  "tags": [
+    "karma",
+    "generosity",
+    "heaven and hell",
+    "rebirth",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:12:17.205Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0523,
+    "output_tokens": 1054
+  },
+  "passages": [
+    {
+      "from": "thag1.96:1.1",
+      "to": "thag1.96:1.4",
+      "en": "> \"I gave a single flower,  \n> and for eight hundred million years  \n> I enjoyed myself in the heavens.  \n> With what was left over, I've reached nirvana.\"",
+      "pali": "“Ekapupphaṁ cajitvāna, asīti vassakoṭiyo; Saggesu paricāretvā, sesakenamhi nibbuto”ti.",
+      "sujato": "I offered a single flower and then amused myself in heavens for 800 million years; with what’s left over I’ve become quenched."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.96:1.5",
+      "pali": "… Khaṇḍasumano thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "sesakena (1.4) only says 'with what was left over'. It most likely means the remaining good result of giving the flower, but the verse doesn't say so, so the translation leaves it open too.",
+      "nibbuto (1.4) literally means 'quenched' or 'cooled', like a fire that has gone out. It is given here as 'reached nirvana', following the house word, which loses the image of the fire.",
+      "cajitvāna (1.1) literally means 'having given up' or 'having given away'. The verse doesn't say who or what the flower was offered to, so no recipient is named.",
+      "sesakena (1.4) means only \"with what remained\". It is usually taken as the remaining result of the good deed of giving the flower. The draft leaves this as open as the Pāli does; should a short italic note explain it?"
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "uid": "an10.13",
+  "status": "AI draft, not reviewed",
+  "title": "Ten Chains",
+  "subtitle": "A short list of the ten things that keep us tied down, five lower and five higher. Told in plain modern English.",
+  "pali_name": "Saṁyojanasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "not-self",
+    "doubt",
+    "pride",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:45:22.007Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0927,
+    "output_tokens": 2537
+  },
+  "passages": [
+    {
+      "from": "an10.13:1.1",
+      "to": "an10.13:1.3",
+      "en": "\"Monks, there are ten chains. Which ten? The five lower chains and the five higher chains.\n\n*(These are often called the Ten Fetters.)*",
+      "pali": "“Dasayimāni, bhikkhave, saṁyojanāni. Katamāni dasa? Pañcorambhāgiyāni saṁyojanāni, pañcuddhambhāgiyāni saṁyojanāni.",
+      "sujato": "“Mendicants, there are ten fetters. What ten? The five lower fetters and the five higher fetters."
+    },
+    {
+      "from": "an10.13:1.4",
+      "to": "an10.13:1.6",
+      "en": "\"What are the five lower chains?\n\n1. Believing that there's a self in body or mind\n2. Doubt\n3. Clinging to rules and rituals\n4. Wanting the pleasures of the senses\n5. Ill will\n\n\"Those are the five lower chains.",
+      "pali": "Katamāni pañcorambhāgiyāni saṁyojanāni? Sakkāyadiṭṭhi, vicikicchā, sīlabbataparāmāso, kāmacchando, byāpādo— imāni pañcorambhāgiyāni saṁyojanāni.",
+      "sujato": "What are the five lower fetters? Substantialist view, doubt, misapprehension of precepts and observances, sensual desire, and ill will. These are the five lower fetters."
+    },
+    {
+      "from": "an10.13:2.1",
+      "to": "an10.13:2.3",
+      "en": "\"And what are the five higher chains?\n\n1. Desire for the realm of form\n2. Desire for the formless realm\n3. Pride\n4. Restlessness\n5. Not understanding how things really are\n\n\"Those are the five higher chains.\n\n*(The realm of form and the formless realm are heavens where people can be reborn through deep meditation. In the formless realm, there are no bodies at all.)*",
+      "pali": "Katamāni pañcuddhambhāgiyāni saṁyojanāni? Rūparāgo, arūparāgo, māno, uddhaccaṁ, avijjā— imāni pañcuddhambhāgiyāni saṁyojanāni.",
+      "sujato": "What are the five higher fetters? Desire for rebirth in the realm of luminous form, desire for rebirth in the formless realm, conceit, restlessness, and ignorance. These are the five higher fetters."
+    },
+    {
+      "from": "an10.13:2.4",
+      "to": "an10.13:2.4",
+      "en": "\"Those, monks, are the ten chains.\"",
+      "pali": "Imāni kho, bhikkhave, dasa saṁyojanānī”ti.",
+      "sujato": "These are the ten fetters.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.13:2.5",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.13:1.1",
+        "problem": "The note adds an explanation of rebirth that is not in this talk, and it misleads: the lower five tie beings to the whole world of the senses, which includes several heavens, not just \"lower realms\" and the human world.",
+        "pali": "Pañcorambhāgiyāni saṁyojanāni, pañcuddhambhāgiyāni saṁyojanāni.",
+        "before": "\"Monks, there are ten chains. Which ten? The five lower chains and the five higher chains.\n\n*(These are often called the Ten Fetters. They tie us to being born again and again: the lower five to the lower realms, including the human world, and the higher five to the higher realms.)*"
+      }
+    ],
+    "open_questions": [
+      "Sakkāyadiṭṭhi (1.5) is literally 'view of the existing body or collection'. I followed the standard explanation in the suttas (e.g. MN 44), taking any of the five khandhas as self, and worded it 'believing that there's a self in body or mind'. Sujato has 'substantialist view'.",
+      "Sīlabbataparāmāsa (1.5): parāmāsa can mean 'grasping' or 'misapprehending'. I chose 'clinging to rules and rituals'; Sujato prefers 'misapprehension'. 'Rituals' for vata (vows, religious observances) matches the wording in the published talks.",
+      "Rūparāga and arūparāga (2.2) literally mean 'desire for form' and 'desire for the formless'. I took them as desire for those realms, as Sujato does. They may also cover attachment to the matching meditation states in this life.",
+      "The Pāli gives only the bare list. The two italic notes, on what the chains tie us to and on the two realms, are added explanation based on the traditional account. Please check that you want both.",
+      "rūparāgo and arūparāgo literally mean desire for form and desire for the formless. The draft follows the usual reading, desire for those realms of existence; they can also be taken as attachment to the meditation states that lead there. Is the draft's wording and note enough?",
+      "sakkāyadiṭṭhi is given as \"Believing that there's a self in body or mind\". The suttas explain it more widely: taking any of the five khandhas as self, self as having them, them as in self, or self as in them. Is the short wording acceptable?"
+    ]
+  }
+}

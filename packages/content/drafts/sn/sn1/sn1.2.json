@@ -1,0 +1,78 @@
+{
+  "uid": "sn1.2",
+  "status": "AI draft, not reviewed",
+  "title": "How Living Beings Get Free",
+  "subtitle": "Late one night, a god asks the Buddha if he knows how living beings are set free. Told in plain modern English.",
+  "pali_name": "Nimokkhasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "craving",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:39:23.775Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0866,
+    "output_tokens": 2063
+  },
+  "passages": [
+    {
+      "from": "sn1.2:1.1",
+      "to": "sn1.2:1.2",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove. Late at night, a god of dazzling beauty came to see him, lighting up the whole grove. The god bowed, stood to one side, and said:",
+      "pali": "Sāvatthinidānaṁ. Atha kho aññatarā devatā abhikkantāya rattiyā abhikkantavaṇṇā kevalakappaṁ jetavanaṁ obhāsetvā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ aṭṭhāsi. Ekamantaṁ ṭhitā kho sā devatā bhagavantaṁ etadavoca:",
+      "sujato": "At Sāvatthī. Then, late at night, a glorious deity, lighting up the entire Jeta’s Grove, went up to the Buddha, bowed, stood to one side, and said to him,"
+    },
+    {
+      "from": "sn1.2:2.1",
+      "to": "sn1.2:2.1",
+      "en": "\"Dear sir, do you know how living beings get free, how they're released, and how they come to be apart from it all?\"",
+      "pali": "“Jānāsi no tvaṁ, mārisa, sattānaṁ nimokkhaṁ pamokkhaṁ vivekan”ti?",
+      "sujato": "“Good fellow, do you know the liberation, emancipation, and seclusion of sentient beings?”"
+    },
+    {
+      "from": "sn1.2:3.1",
+      "to": "sn1.2:3.1",
+      "en": "\"I do, friend. I know how living beings get free, how they're released, and how they come to be apart from it all.\"",
+      "pali": "“Jānāmi khvāhaṁ, āvuso, sattānaṁ nimokkhaṁ pamokkhaṁ vivekan”ti.",
+      "sujato": "“I do, good sir.”"
+    },
+    {
+      "from": "sn1.2:4.1",
+      "to": "sn1.2:4.1",
+      "en": "\"And how is it that you know this, dear sir?\"",
+      "pali": "“Yathākathaṁ pana tvaṁ, mārisa, jānāsi sattānaṁ nimokkhaṁ pamokkhaṁ vivekan”ti?",
+      "sujato": "“But how is it that you know the liberation, emancipation, and seclusion of sentient beings?”"
+    },
+    {
+      "from": "sn1.2:5.1",
+      "to": "sn1.2:5.5",
+      "en": "> \"Delight in being reborn is used up.  \n> Perception and awareness have come to an end.  \n> Feelings stop and grow still.  \n> That, friend, is how I know  \n> how living beings get free,  \n> how they're released,  \n> and how they come to be apart from it all.\"",
+      "pali": "“Nandībhavaparikkhayā, Saññāviññāṇasaṅkhayā; Vedanānaṁ nirodhā upasamā, Evaṁ khvāhaṁ āvuso jānāmi; Sattānaṁ nimokkhaṁ pamokkhaṁ vivekan”ti.",
+      "sujato": "“Due to the ending of relish for rebirth; due to the finishing of perception and consciousness; due to the cessation and stilling of feelings— that, respectable sir, is how I know the liberation, emancipation, and seclusion of sentient beings.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "nandībhavaparikkhayā (5.1): the compound can be read as 'the ending of delight in existence' or 'the ending of delight and existence', and the commentary discusses more than one analysis. I followed the first, as Sujato does, and rendered bhava as 'being reborn'.",
+      "nimokkha, pamokkha, viveka (2.1): three near-synonyms. The commentary links them to the path, its fruit, and nirvana, though it also allows all three to be names for nirvana. I kept three separate phrases without adding that explanation. 'Apart from it all' for viveka (seclusion, separation) supplies 'it all', since the Pāli does not say what one is apart from.",
+      "The three endings in 5.1-5.3 are causal ablatives ('through the ending of...'). The Pāli does not say whose delight, perception, awareness and feelings are meant, so I left it unstated. I used plain statements followed by 'That is how I know'.",
+      "devatā (1.2) is grammatically feminine but does not settle the god's sex. I used 'a god' and avoided a pronoun.",
+      "5.1 Nandībhavaparikkhayā: the compound can mean 'the ending of delight in existence' (the draft's reading, with bhava put as 'being reborn'), 'the ending of delight and existence', or, as the commentary takes it, the ending of the existence-making kamma that is rooted in delight. Is 'Delight in being reborn is used up' the best choice?",
+      "2.1, 3.1 and 5.5 vivekaṁ: this is literally 'separation' or 'seclusion', with no object stated. The commentary takes it as nirvana. The draft's 'apart from it all' supplies a vague object to make the English work. Is that acceptable, or would something like 'how they come to stand apart' be better?",
+      "5.1-5.3: the Pāli has ablatives ('through the ending of...'), which the draft turns into plain statements picked up by 'That, friend, is how I know'. The link is kept, but should the causal sense be more explicit?"
+    ]
+  }
+}

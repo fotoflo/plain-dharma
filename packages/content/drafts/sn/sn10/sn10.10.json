@@ -1,0 +1,67 @@
+{
+  "uid": "sn10.10",
+  "status": "AI draft, not reviewed",
+  "title": "A Meal for Sukkā",
+  "subtitle": "A spirit goes through the streets praising a man who gave a nun some food. Told in plain modern English.",
+  "pali_name": "Dutiyasukkāsutta",
+  "category": "Everyday life",
+  "tags": [
+    "generosity",
+    "karma",
+    "food"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:24:47.555Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0708,
+    "output_tokens": 1583
+  },
+  "passages": [
+    {
+      "from": "sn10.10:1.1",
+      "to": "sn10.10:1.2",
+      "en": "The Buddha was staying near Rājagaha, in the Bamboo Grove, at a place where people fed the squirrels. At that time, one of his lay followers gave a meal to the nun Sukkā.",
+      "pali": "Ekaṁ samayaṁ bhagavā rājagahe viharati veḷuvane kalandakanivāpe. Tena kho pana samayena aññataro upāsako sukkāya bhikkhuniyā bhojanaṁ adāsi.",
+      "sujato": "At one time the Buddha was staying near Rājagaha in the Bamboo Grove, the squirrels’ feeding ground. Now at that time a certain lay follower gave food to the nun Sukkā."
+    },
+    {
+      "from": "sn10.10:1.3",
+      "to": "sn10.10:1.3",
+      "en": "A spirit who had deep faith in Sukkā went through Rājagaha, from street to street and from square to square, and spoke this verse:",
+      "pali": "Atha kho sukkāya bhikkhuniyā abhippasanno yakkho rājagahe rathikāya rathikaṁ siṅghāṭakena siṅghāṭakaṁ upasaṅkamitvā tāyaṁ velāyaṁ imaṁ gāthaṁ abhāsi:",
+      "sujato": "Then a native spirit was so devoted to Sukkā that he went from street to street and from square to square, and on that occasion recited these verses:"
+    },
+    {
+      "from": "sn10.10:2.1",
+      "to": "sn10.10:2.4",
+      "en": "> \"What a lot of merit he's made!  \n> How wise this follower is!  \n> He gave a meal to Sukkā,  \n> who is free from every tie.\"\n\n*(Merit is the good you build up by doing good things. It brings happiness, in this life or a later one.)*",
+      "pali": "“Puññaṁ vata pasavi bahuṁ, Sappañño vatāyaṁ upāsako; Yo sukkāya adāsi bhojanaṁ, Sabbaganthehi vippamuttiyā”ti.",
+      "sujato": "“O! He has made so much merit! That lay follower is so very wise. He just gave food to Sukkā, who is released from all ties.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn10.10:2.1",
+        "problem": "The first line of the verse repeats Sujato's wording exactly (\"He has made so much merit!\"), and the note defines merit as the result that comes back rather than the good a person builds up by acting well.",
+        "pali": "Puññaṁ vata pasavi bahuṁ",
+        "before": "> \"He has made so much merit!  \n> How wise this follower is!  \n> He gave a meal to Sukkā,  \n> who is free from every tie.\"\n\n*(Merit is the good that comes back to you, in this life or a later one, from doing good.)*"
+      }
+    ],
+    "open_questions": [
+      "2.4: The form vippamuttiyā is read as describing Sukkā (dative, agreeing with sukkāya): she is the one freed from all ties. It could also be read as a noun, 'for the sake of release from all ties', giving the purpose or result of the gift. The first reading fits the grammar and context better and agrees with Sujato.",
+      "1.3: 'Yakkha' is translated as 'spirit'. The Pāli doesn't say more about what kind of being this is.",
+      "2.1: 'Merit' (puñña) is kept because no everyday word covers it, and it is explained in a short note. Please check whether the site has a preferred house word."
+    ]
+  }
+}

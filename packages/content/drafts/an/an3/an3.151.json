@@ -1,0 +1,73 @@
+{
+  "uid": "an3.151",
+  "status": "AI draft, not reviewed",
+  "title": "Three Ways to Damage Yourself",
+  "subtitle": "A short talk on how a fool does himself harm, and how a wise person stays whole. Told in plain modern English.",
+  "pali_name": "Dutiyakhatasutta",
+  "category": "Everyday life",
+  "tags": [
+    "karma",
+    "speech",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:50:12.250Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0951,
+    "output_tokens": 3011
+  },
+  "passages": [
+    {
+      "from": "an3.151:1.1",
+      "to": "an3.151:1.2",
+      "en": "The Buddha said to the monks:\n\n\"When a foolish, incapable, bad person has three things, they keep themselves wounded and hurt. They deserve blame, wise people find fault with them, and they make a lot of bad karma. Which three?\n\n1. Doing things that deserve blame\n2. Saying things that deserve blame\n3. Thinking things that deserve blame\n\n\"A foolish person with these three things keeps themselves wounded and hurt.",
+      "pali": "“Tīhi, bhikkhave …pe… sāvajjena kāyakammena, sāvajjena vacīkammena, sāvajjena manokammena …pe….",
+      "sujato": "“When a foolish, incompetent untrue person has three qualities they keep themselves broken and damaged. … Blameworthy deeds by way of body, speech, and mind. …"
+    },
+    {
+      "from": "an3.151:2.1",
+      "to": "an3.151:2.2",
+      "en": "\"And when a wise, capable, good person has three things, they keep themselves whole and unharmed. They don't deserve blame, wise people find no fault with them, and they make a lot of good karma. Which three?\n\n1. Doing things that don't deserve blame\n2. Saying things that don't deserve blame\n3. Thinking things that don't deserve blame\n\n\"A wise person with these three things keeps themselves whole and unharmed.\"",
+      "pali": "Tīhi, bhikkhave …pe… anavajjena kāyakammena, anavajjena vacīkammena, anavajjena manokammena …pe….",
+      "sujato": "When an astute, competent true person has three qualities they keep themselves intact and unscathed. … Blameless deeds by way of body, speech, and mind. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.151:2.3",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an3.151:1.1",
+        "problem": "\"They've done wrong\" loses the word for deserving blame that the list then repeats, \"make someone a foolish person\" turns qualities a fool has into the cause of being a fool, \"clumsy\" is wrong for abyatta (incapable), and \"keeps themselves broken and damaged\" copies Sujato.",
+        "pali": "Tīhi, bhikkhave …pe… sāvajjena kāyakammena (the abbreviated formula in full: tīhi dhammehi samannāgato bālo abyatto asappuriso khataṁ upahataṁ attānaṁ pariharati, sāvajjo ca hoti sānuvajjo ca viññūnaṁ, bahuñca apuññaṁ pasavati)",
+        "before": "The Buddha said to the monks:\n\n\"There are three things that make someone a foolish, clumsy, bad person who goes around broken and damaged. They've done wrong, wise people find fault with them, and they make a lot of bad karma. Which three?\n\n1. Doing things that deserve blame\n2. Saying things that deserve blame\n3. Thinking things that deserve blame\n\n\"Someone with these three things keeps themselves broken and damaged."
+      },
+      {
+        "from": "an3.151:2.1",
+        "problem": "\"They've done no wrong\" loses the word for not deserving blame that the list then repeats, and \"make someone a wise person\" turns qualities a wise person has into the cause of being wise.",
+        "pali": "Tīhi, bhikkhave …pe… anavajjena kāyakammena (the abbreviated formula in full: tīhi dhammehi samannāgato paṇḍito byatto sappuriso akkhataṁ anupahataṁ attānaṁ pariharati, anavajjo ca hoti ananuvajjo ca viññūnaṁ, bahuñca puññaṁ pasavati)",
+        "before": "\"And there are three things that make someone a wise, capable, good person who goes around whole and unharmed. They've done no wrong, wise people find no fault with them, and they make a lot of good karma. Which three?\n\n1. Doing things that don't deserve blame\n2. Saying things that don't deserve blame\n3. Thinking things that don't deserve blame\n\n\"Someone with these three things keeps themselves whole and unharmed.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is heavily abbreviated (…pe…). The missing wording was filled in from memory of the standard formula in the talk just before it (AN 3.150, the first Khata Sutta), including the lines about wise people finding fault and making bad or good karma. Please check it against that text.",
+      "The opening line naming the Buddha as speaker is not in the segments. It is supplied from the address \"bhikkhave\" (monks), as in the other published talks.",
+      "\"Bad karma\" and \"good karma\" stand for apuñña and puñña in the filled-in formula, often translated \"demerit\" and \"merit\". The house list gives no word for these, so an editor may want to settle one.",
+      "The Pāli here is abbreviated (…pe…). The opening and closing lines are filled in from the standard formula used elsewhere in the Book of the Threes (khataṁ upahataṁ attānaṁ pariharati, and so on). Please confirm that this is the formula meant here, including the lines about blame, the wise and karma.",
+      "Apuñña and puñña are given as \"bad karma\" and \"good karma\". Is that the preferred house wording, or should it be closer to \"demerit\" and \"merit\" in plain words?"
+    ]
+  }
+}

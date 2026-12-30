@@ -1,0 +1,95 @@
+{
+  "uid": "ud8.1",
+  "status": "AI draft, not reviewed",
+  "title": "There Is a Place with No Coming or Going",
+  "subtitle": "The Buddha describes nirvana, almost entirely by what isn't there. Told in plain modern English.",
+  "pali_name": "Paṭhamanibbānapaṭisaṁyuttasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T01:38:53.963Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1154,
+    "output_tokens": 3373
+  },
+  "passages": [
+    {
+      "from": "ud8.1:1.1",
+      "to": "ud8.1:1.4",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery Anāthapiṇḍika had given. He was giving the monks a talk about nirvana: teaching them, urging them on, stirring up their energy, and filling them with joy. The monks took it to heart. They gave it their whole mind and listened closely.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena bhagavā bhikkhū nibbānapaṭisaṁyuttāya dhammiyā kathāya sandasseti samādapeti samuttejeti sampahaṁseti. Tedha bhikkhū aṭṭhiṁ katvā manasi katvā sabbaṁ cetaso samannāharitvā ohitasotā dhammaṁ suṇanti.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Now at that time the Buddha was educating, encouraging, firing up, and inspiring the mendicants with a Dhamma talk about extinguishment. And those mendicants were paying attention, applying the mind, concentrating wholeheartedly, and actively listening."
+    },
+    {
+      "from": "ud8.1:2.1",
+      "to": "ud8.1:2.1",
+      "en": "The Buddha saw what this meant, and he was moved to say:",
+      "pali": "Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi:",
+      "sujato": "Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment:"
+    },
+    {
+      "from": "ud8.1:3.1",
+      "to": "ud8.1:3.1",
+      "en": "\"Monks, there is a place where there is no earth, no water, no fire, and no air. The realm of endless space isn't there, or the realm of endless awareness, or the realm of nothingness, or the realm of neither perceiving nor not perceiving. This world isn't there, and neither is any other world. The sun and the moon aren't there.\n\n*(The four realms are very deep states of meditation, and also places where beings can be reborn.)*",
+      "pali": "“Atthi, bhikkhave, tadāyatanaṁ, yattha neva pathavī, na āpo, na tejo, na vāyo, na ākāsānañcāyatanaṁ, na viññāṇañcāyatanaṁ, na ākiñcaññāyatanaṁ, na nevasaññānāsaññāyatanaṁ, nāyaṁ loko, na paraloko, na ubho candimasūriyā.",
+      "sujato": "“There is, mendicants, that dimension where there is no earth, no water, no fire, no wind; no dimension of infinite space, no dimension of infinite consciousness, no dimension of nothingness, no dimension of neither perception nor non-perception; no this world, no other world, no moon or sun."
+    },
+    {
+      "from": "ud8.1:3.2",
+      "to": "ud8.1:3.4",
+      "en": "\"There, monks, I say there is no coming, no going, no staying, no dying, and no being reborn. It doesn't rest on anything, it doesn't move along, and it has nothing it depends on.\n\n\"This itself is the end of suffering.\"",
+      "pali": "Tatrāpāhaṁ, bhikkhave, neva āgatiṁ vadāmi, na gatiṁ, na ṭhitiṁ, na cutiṁ, na upapattiṁ; appatiṭṭhaṁ, appavattaṁ, anārammaṇamevetaṁ. Esevanto dukkhassā”ti.",
+      "sujato": "There, mendicants, I say there is no coming or going or remaining or passing away or reappearing. It is not established, does not proceed, and has no support. Just this is the end of suffering.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud8.1:3.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ud8.1:1.1",
+        "problem": "\"Firing them up\" repeats Sujato's own wording for samuttejeti.",
+        "pali": "sandasseti samādapeti samuttejeti sampahaṁseti",
+        "before": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery Anāthapiṇḍika had given. He was giving the monks a talk about nirvana: teaching them, urging them on, firing them up, and filling them with joy. The monks took it to heart. They gave it their whole mind and listened closely."
+      },
+      {
+        "from": "ud8.1:3.1",
+        "problem": "The Pāli is one sentence governed by \"where\" (yattha), but the draft's new sentences \"There is no realm...\" and \"There is no this world, no other world\" read as flat denials that these exist at all; \"no this world\" is also stiff and Sujato's phrase, and the note wrongly calls the four realms the deepest states, though the ending of perception and feeling goes beyond them.",
+        "pali": "Atthi, bhikkhave, tadāyatanaṁ, yattha neva pathavī ... na ākāsānañcāyatanaṁ ... nāyaṁ loko, na paraloko, na ubho candimasūriyā",
+        "before": "\"Monks, there is a place where there is no earth, no water, no fire, and no air. There is no realm of endless space, no realm of endless awareness, no realm of nothingness, and no realm of neither perceiving nor not perceiving. There is no this world, no other world, and no sun or moon.\n\n*(The four realms are the deepest states of meditation, and also places where beings can be reborn.)*"
+      },
+      {
+        "from": "ud8.1:3.2",
+        "problem": "The last line is word for word Sujato's, and the list of five in the first sentence is awkwardly joined and hard to follow.",
+        "pali": "neva āgatiṁ vadāmi, na gatiṁ, na ṭhitiṁ, na cutiṁ, na upapattiṁ; ... Esevanto dukkhassa",
+        "before": "\"There, monks, I say there is no coming, no going, and no staying, no passing away and no being reborn. It doesn't rest on anything, it doesn't move along, and it has nothing it depends on.\n\n\"Just this is the end of suffering.\""
+      }
+    ],
+    "open_questions": [
+      "3.1 āyatana: rendered 'place' when it refers to nirvana and 'realm' for the four formless states, though the Pāli uses the same word for both. 'Place' is plain but could sound like a physical location; 'dimension' or 'sphere' are alternatives.",
+      "3.1 The Pāli doesn't name what is being described. The setting (1.3) shows it is nirvana, but some readers take it as a state of meditation known by an awakened person, and others as nirvana itself. The translation leaves this open, but the subtitle says nirvana.",
+      "3.3 appavattaṁ: read as 'not proceeding' or 'not continuing' and rendered 'doesn't move along'. It could also mean that the process of rebirth no longer rolls on.",
+      "3.3 anārammaṇaṁ: could mean 'without a support' or, in the later technical sense, 'without an object of mind'. The translation follows 'support', which fits with appatiṭṭhaṁ, 'not resting on anything'.",
+      "1.2 'had given' is added to explain Anāthapiṇḍika's link to the monastery. The Pāli only says it was his; the gift is common knowledge from other texts.",
+      "Tadāyatanaṁ: is \"place\" (also used in the title) the best plain word, or does it make nirvana sound like a location? The Pāli uses the same word, āyatana, for the four \"realms\" that aren't found there, and the draft's switch from \"place\" to \"realm\" hides that link.",
+      "Anārammaṇaṁ: it can mean \"without support\" (as here, \"nothing it depends on\") or \"without an object\" for the mind to take hold of. Which should the plain wording favour?",
+      "Appavattaṁ: \"doesn't move along\" is literal, but the sense may be that it doesn't carry on as the round of rebirth does. Is the literal wording clear enough?"
+    ]
+  }
+}

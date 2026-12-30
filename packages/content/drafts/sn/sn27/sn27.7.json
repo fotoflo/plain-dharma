@@ -1,0 +1,69 @@
+{
+  "uid": "sn27.7",
+  "status": "AI draft, not reviewed",
+  "title": "Six Stains on the Mind: Intentions",
+  "subtitle": "A very short talk on wanting and greed for our own intentions. Told in plain modern English.",
+  "pali_name": "Sañcetanāsutta",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "greed",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:33:31.712Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0708,
+    "output_tokens": 1795
+  },
+  "passages": [
+    {
+      "from": "sn27.7:1.1",
+      "to": "sn27.7:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthinidānaṁ.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn27.7:1.2",
+      "to": "sn27.7:1.7",
+      "en": "\"Wanting and greed for any of these is a stain on the mind:\n\n1. Intentions about sights\n2. Intentions about sounds\n3. Intentions about smells\n4. Intentions about tastes\n5. Intentions about things you touch\n6. Intentions about things you think of\"",
+      "pali": "“Yo, bhikkhave, rūpasañcetanāya chandarāgo, cittasseso upakkileso. Yo saddasañcetanāya … yo gandhasañcetanāya … yo rasasañcetanāya … yo phoṭṭhabbasañcetanāya … yo dhammasañcetanāya chandarāgo, cittasseso upakkileso.",
+      "sujato": "“Mendicants, desire and greed for intention regarding sights, intention regarding sounds, intention regarding smells, intention regarding tastes, intention regarding touches, or intention regarding ideas is a corruption of the mind. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn27.7:1.8",
+      "pali": "Yato kho, bhikkhave, bhikkhuno …pe…"
+    },
+    {
+      "id": "sn27.7:1.9",
+      "pali": "abhiññā sacchikaraṇīyesu dhammesū”ti."
+    },
+    {
+      "id": "sn27.7:1.10",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli supplied stops after the sixth item, but Sujato's English ends with an ellipsis. The first talk in this chapter (SN 27.1) goes on to say that when a monk has given up the stain in these six cases, his mind leans toward letting go and becomes fit for realizing things by direct knowledge. That conclusion is probably meant to be repeated here. I left it out because it isn't in the supplied text. Should it be added, or mentioned in a note?",
+      "Upakkilesa is translated as 'stain.' It can also mean 'corruption' or 'impurity.' The same word should be used across all the talks in this chapter.",
+      "Chandarāga is translated as 'wanting and greed,' taking the compound as a pair. It could also be read as a single idea, 'greedy desire.'",
+      "Dhammā, as the objects of the mind, is translated as 'things you think of.' It covers anything the mind can be aware of, not only ideas.",
+      "Sujato's English ends with an ellipsis, which suggests the closing passage found in the other talks of this chapter (when a monk has given up the stain in these six cases, his mind leans toward letting go, and so on) is meant to be repeated here. The Pāli supplied stops at \"cittasseso upakkileso\" with no …pe…, so the draft rightly leaves it out. Should the closing passage be supplied from SN 27.1?",
+      "\"Sañcetanā\" is translated as \"intentions\". In the talks on the five khandhas, the six kinds of sañcetanā define saṅkhārā, which the house style calls \"impulses\". Should the wording here be matched to that, or does \"intentions\" stay?"
+    ]
+  }
+}

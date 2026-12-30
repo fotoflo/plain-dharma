@@ -1,0 +1,61 @@
+{
+  "uid": "thag1.32",
+  "status": "AI draft, not reviewed",
+  "title": "Trading Old Age for What Never Ages",
+  "subtitle": "A short verse by Suppiya, one of the early monks, about the trade he means to make. Told in plain modern English.",
+  "pali_name": "Suppiyattheragāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "peace",
+    "aging"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:09:46.284Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0773,
+    "output_tokens": 2293
+  },
+  "passages": [
+    {
+      "from": "thag1.32:1.1",
+      "to": "thag1.32:1.4",
+      "en": "> \"I'll trade what's growing old for what never ages,  \n> and what's on fire for the fire gone out:  \n> the highest peace,  \n> the unsurpassed safety from what ties us down.\"",
+      "pali": "“Ajaraṁ jīramānena, tappamānena nibbutiṁ; Nimiyaṁ paramaṁ santiṁ, yogakkhemaṁ anuttaran”ti.",
+      "sujato": "I’ll swap old age for the unaging, burning for quenching— the ultimate peace, the supreme sanctuary from the yoke."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.32:1.5",
+      "pali": "… Suppiyo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.32:1.1",
+        "problem": "\"What has cooled\" turns the noun nibbuti (the going out of the fire, quenching) into a thing that has cooled down, and \"what burns for\" can be misread as \"what longs for\".",
+        "pali": "tappamānena nibbutiṁ",
+        "before": "> \"I'll trade what grows old for what never ages,  \n> what burns for what has cooled:  \n> the highest peace,  \n> the unsurpassed safety from what ties us down.\""
+      }
+    ],
+    "open_questions": [
+      "Nimiyaṁ (1.3) is read as a first-person verb, 'I would exchange' or 'I will exchange', with the instrumentals jīramānena and tappamānena as what is given up. This matches Sujato. The form could be optative ('may I trade') rather than a firm 'I'll trade'.",
+      "Jīramānena and tappamānena are present participles: 'what is aging' and 'what is burning'. They are taken here as things given in exchange, most likely the body or this life, but the Pāli does not name them. They could also describe the speaker: 'by one who is aging, by one who is burning'.",
+      "Nibbuti (1.2) is translated 'what has cooled' to keep the contrast with burning. It is closely related to nirvana, and the plain wording does not show that link. An italic note could be added if wanted.",
+      "Yogakkhema (1.4) is literally safety or rest from the yoke. 'What ties us down' gives the sense but drops the image of the yoke.",
+      "nimiyaṁ is an unusual verb form: should it be read as a firm intention (\"I'll trade\") or as an optative wish (\"I would trade, let me trade\")? The draft's \"I'll trade\" is kept here.",
+      "Should nibbuti be rendered with the fire image (\"the fire gone out\"), which answers tappamāna (\"burning\"), or named outright as nirvana?"
+    ]
+  }
+}

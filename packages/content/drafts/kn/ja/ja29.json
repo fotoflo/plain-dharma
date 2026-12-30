@@ -1,0 +1,60 @@
+{
+  "uid": "ja29",
+  "status": "AI draft, not reviewed",
+  "title": "The Ox Named Black",
+  "subtitle": "A four-line verse about an ox who pulls the heavy loads, from the stories of the Buddha's past lives. Told in plain modern English.",
+  "pali_name": "9. Kaṇhajātaka",
+  "category": "The Buddha and his students",
+  "tags": [
+    "effort",
+    "work"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:29:52.482Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0629,
+    "output_tokens": 1596
+  },
+  "passages": [
+    {
+      "from": "ja29:1.1",
+      "to": "ja29:1.4",
+      "en": "> \"Wherever the load is heavy,  \n> wherever the track runs deep,  \n> that's when they harness Black,  \n> and he's the one who pulls the load.\"",
+      "pali": "“Yato yato garu dhuraṁ, yato gambhīravattanī; Tadāssu kaṇhaṁ yuñjanti, svāssu taṁ vahate dhuran”ti.",
+      "sujato": "No matter how heavy the load, or how deep the passage, when they harness Black, he pulls that load."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja29:2.1",
+      "pali": "Kaṇhajātakaṁ navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja29:1.1",
+        "problem": "The last line repeats Sujato's \"he pulls that load\" word for word, and it loses the light stress the Pāli puts on \"he\".",
+        "pali": "svāssu taṁ vahate dhuraṁ",
+        "before": "> \"Wherever the load is heavy,  \n> wherever the track runs deep,  \n> that's when they harness Black,  \n> and he pulls that load.\""
+      }
+    ],
+    "open_questions": [
+      "Gambhīravattanī: vattanī is a track or road, so the phrase means a place where the track is deep. The Pāli doesn't say whether that means deep water, mud or ruts. The commentary's story, as I recall it, has carts stuck at a rough river ford. I kept \"the track runs deep\" and left the cause open.",
+      "Yato yato can mean \"wherever\" or \"whenever\". I used \"wherever\", followed by \"that's when\" for tadā. Sujato has \"no matter how heavy\", which turns it into a concession; the Pāli says more simply that these are the times Black is harnessed.",
+      "Kaṇha means \"black\" or \"dark\" and is the ox's name here. I translated it as Black, since the name's meaning is plain in Pāli. The verse itself never says he is an ox: that comes from the traditional story, and appears only in the title and subtitle.",
+      "The source given is only the verse. The prose story that explains it belongs to the commentary and wasn't supplied, so I added none of it. Readers may need a short introduction on the page.",
+      "The verse only gives the name Kaṇha (\"Black\"). That he is an ox comes from the prose story in the commentary, not from the Pāli given here. Is it fine for the title and subtitle to say so?",
+      "Gambhīravattanī is literally \"with a deep track\". Does \"the track runs deep\" make it clear enough that the going is hard, as through deep mud, sand or water, or should the wording be more concrete?"
+    ]
+  }
+}

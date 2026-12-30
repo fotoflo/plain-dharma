@@ -1,0 +1,59 @@
+{
+  "uid": "thag1.105",
+  "status": "AI draft, not reviewed",
+  "title": "When to Leave a Place",
+  "subtitle": "A short poem by the monk Malitavambha about where to live and when to go. Told in plain modern English.",
+  "pali_name": "Malitavambhattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "wisdom",
+    "simple living"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:12:54.668Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0834,
+    "output_tokens": 2592
+  },
+  "passages": [
+    {
+      "from": "thag1.105:1.1",
+      "to": "thag1.105:1.4",
+      "en": "> \"If you're unhappy there, don't stay.  \n> Even if you enjoy it, leave.  \n> But a wise person would never live  \n> in a place that does them no good.\"",
+      "pali": "“Ukkaṇṭhitopi na vase, ramamānopi pakkame; Na tvevānatthasaṁhitaṁ, vase vāsaṁ vicakkhaṇo”ti.",
+      "sujato": "Dissatisfied, one should not stay; and even if happy, one should leave. One who sees clearly wouldn’t stay in a place that was not conducive to the goal."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.105:1.5",
+      "pali": "… Malitavambho thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.105:1.1",
+        "problem": "\"Someone who sees clearly\" follows Sujato's \"One who sees clearly\" almost word for word, and it also borrows the house phrase for right view, while the Pāli word just means a wise or discerning person.",
+        "pali": "Na tvevānatthasaṁhitaṁ, vase vāsaṁ vicakkhaṇo",
+        "before": "> \"If you're unhappy there, don't stay.  \n> Even if you enjoy it, leave.  \n> But someone who sees clearly would never live  \n> in a place that does them no good.\""
+      }
+    ],
+    "open_questions": [
+      "Lines 1-2 (ukkaṇṭhitopi na vase, ramamānopi pakkame): taken alone, they seem to say you should leave whether you are unhappy or happy. They can be read as general advice not to settle anywhere, or as limited by lines 3-4, so that what counts is whether the place does you good and not whether you like it. The translation keeps the lines as bare as the Pāli and does not settle this.",
+      "Line 3 (anatthasaṁhitaṁ): attha can mean 'good, benefit' or 'the goal' of the practice. Sujato takes it as 'the goal'. I chose the broader 'does them no good', which leaves room for both, but the spiritual goal is probably what is mainly meant.",
+      "Line 3 (tveva): I read this as tu eva, 'but certainly', giving 'But ... would never'. Sujato's English leaves the contrast out.",
+      "Lines 1 and 2 taken literally say to leave whether you're unhappy or happy. Should they be read that way, or does the \"na\" in \"na vase\" also affect \"pakkame\", or does \"pi\" (\"even\") mean that neither liking nor disliking a place should decide the matter? Please check the commentary, since this changes how the last two lines connect to the first two.",
+      "Does \"anatthasaṁhitaṁ\" here mean a place that is simply of no benefit, or one that doesn't support the goal of the monk's life, as Sujato takes it? The draft's \"does them no good\" covers the first and leaves the second unstated."
+    ]
+  }
+}

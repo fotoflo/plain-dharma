@@ -1,0 +1,80 @@
+{
+  "uid": "an6.80",
+  "status": "AI draft, not reviewed",
+  "title": "Six Ways to Grow Great in Goodness",
+  "subtitle": "The Buddha lists six qualities that help a monk grow quickly in what's good. Told in plain modern English.",
+  "pali_name": "Mahantattasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "effort",
+    "happiness",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:48:41.657Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0878,
+    "output_tokens": 2558
+  },
+  "passages": [
+    {
+      "from": "an6.80:1.1",
+      "to": "an6.80:1.2",
+      "en": "The Buddha said to the monks:\n\n\"A monk who has six qualities will soon grow great in goodness, and have it in abundance. Which six?",
+      "pali": "“Chahi, bhikkhave, dhammehi samannāgato bhikkhu nacirasseva mahantattaṁ vepullattaṁ pāpuṇāti dhammesu. Katamehi chahi?",
+      "sujato": "“Mendicants, a mendicant with six qualities soon acquires great and abundant good qualities. What six?"
+    },
+    {
+      "from": "an6.80:1.3",
+      "to": "an6.80:1.3",
+      "en": "1. \"He's full of light.\n2. \"He's full of effort.\n3. \"He's full of joy.\n4. \"He's full of discontent: he's never satisfied with the good qualities he has.\n5. \"He never puts down the task of growing good qualities.\n6. \"He keeps going further.",
+      "pali": "Idha, bhikkhave, bhikkhu ālokabahulo ca hoti yogabahulo ca vedabahulo ca asantuṭṭhibahulo ca anikkhittadhuro ca kusalesu dhammesu uttari ca patāreti.",
+      "sujato": "It’s when a mendicant is full of light, full of practice, full of inspiration, and full of eagerness. They don’t slack off when it comes to developing skillful qualities. They reach further."
+    },
+    {
+      "from": "an6.80:1.4",
+      "to": "an6.80:1.4",
+      "en": "\"A monk who has these six qualities will soon grow great in goodness, and have it in abundance.\"",
+      "pali": "Imehi kho, bhikkhave, chahi dhammehi samannāgato bhikkhu nacirasseva mahantattaṁ vepullattaṁ pāpuṇāti dhammesū”ti.",
+      "sujato": "A mendicant who possesses these six qualities soon acquires great and abundant good qualities.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.80:1.5",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an6.80:1.3",
+        "problem": "Item 4 explained the discontent as being about \"the good he's already done\", but the Pāli says nothing about past deeds; the only object in the sentence is good qualities (kusalesu dhammesu).",
+        "pali": "asantuṭṭhibahulo ca anikkhittadhuro ca kusalesu dhammesu",
+        "before": "1. \"He's full of light.\n2. \"He's full of effort.\n3. \"He's full of joy.\n4. \"He's full of discontent: he's never satisfied with the good he's already done.\n5. \"He never puts down the task of growing good qualities.\n6. \"He keeps going further."
+      }
+    ],
+    "open_questions": [
+      "ālokabahulo: 'full of light' is kept literal. The commentary, as I recall it, takes this as the light of knowledge. Should a note say so?",
+      "yogabahulo: rendered 'full of effort', on the reading of yoga as exertion. Sujato has 'full of practice', which is also possible.",
+      "vedabahulo: veda can mean joy or inspiration, or knowledge. 'Joy' follows the sense of inspired gladness, close to Sujato's 'inspiration'.",
+      "asantuṭṭhibahulo: literally 'full of discontent'. The words 'he's never satisfied with the good he's already done' are a clarification not spelled out in the Pāli of this item. They rest on the phrase asantuṭṭhitā kusalesu dhammesu found elsewhere (AN 2.5), and guard against reading it as discontent with food, robes or lodging. Sujato has 'eagerness'.",
+      "kusalesu dhammesu: taken with anikkhittadhuro ('doesn't put down the task'), as Sujato does. It could also be heard with the neighbouring items.",
+      "dhammesu in 1.1 and 1.4: taken as good qualities, with Sujato. It could also mean greatness 'in the teachings'.",
+      "The opening line 'The Buddha said to the monks' is not in the supplied segments. It follows the published talks and is implied by the address 'bhikkhave'.",
+      "Does kusalesu dhammesu go only with anikkhittadhuro (the usual formula), or also with asantuṭṭhibahulo? The commentary takes the discontent to be about good qualities, and the English follows that so readers don't take it as ordinary discontent. The strictly literal wording would be just \"He's full of discontent.\"",
+      "ālokabahulo is left as the literal \"full of light\". The commentary explains it as the light of knowledge. Should a short note say so?",
+      "vedabahulo is translated \"full of joy\", following the commentary (pītipāmojja). Veda can also mean knowledge or inspiration. Is \"joy\" the best choice?",
+      "yogabahulo is translated \"full of effort\". It could also be \"full of practice\". Which is better here?"
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "uid": "an3.108",
+  "status": "AI draft, not reviewed",
+  "title": "Three Things You Can Never Get Enough Of",
+  "subtitle": "A very short talk on three things that never leave you satisfied, however much you have. Told in plain modern English.",
+  "pali_name": "Atittisutta",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "sex",
+    "alcohol",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:43:54.675Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.069,
+    "output_tokens": 1708
+  },
+  "passages": [
+    {
+      "from": "an3.108:1.1",
+      "to": "an3.108:1.2",
+      "en": "\"Monks, there are three things you can do again and again and never feel you've had enough. Which three?",
+      "pali": "“Tiṇṇaṁ, bhikkhave, paṭisevanāya natthi titti. Katamesaṁ tiṇṇaṁ?",
+      "sujato": "“Mendicants, there are three indulgences that never satisfy. What three?"
+    },
+    {
+      "from": "an3.108:1.3",
+      "to": "an3.108:1.5",
+      "en": "1. Sleeping\n2. Drinking alcohol\n3. Having sex",
+      "pali": "Soppassa, bhikkhave, paṭisevanāya natthi titti. Surāmerayapānassa, bhikkhave, paṭisevanāya natthi titti. Methunadhammasamāpattiyā, bhikkhave, paṭisevanāya natthi titti.",
+      "sujato": "Sleep, drinking beer and wine, and sexual intercourse."
+    },
+    {
+      "from": "an3.108:1.6",
+      "to": "an3.108:1.6",
+      "en": "\"Those are the three things, monks, that you can do again and again and never feel you've had enough.\"",
+      "pali": "Imesaṁ, bhikkhave, tiṇṇaṁ paṭisevanāya natthi tittī”ti.",
+      "sujato": "These are the three indulgences that never satisfy.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.108:1.7",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an3.108:1.1",
+        "problem": "\"Three things that never satisfy you ... indulge in them\" closely echoes Sujato's \"three indulgences that never satisfy\", and \"indulge\" is stiffer than the plain sense of doing something repeatedly without ever having had enough.",
+        "pali": "Tiṇṇaṁ, bhikkhave, paṭisevanāya natthi titti.",
+        "before": "\"Monks, there are three things that never satisfy you, however much you indulge in them. Which three?"
+      },
+      {
+        "from": "an3.108:1.6",
+        "problem": "The closing line repeats the same echo of Sujato's \"three indulgences that never satisfy\" and should match the reworded opening.",
+        "pali": "Imesaṁ, bhikkhave, tiṇṇaṁ paṭisevanāya natthi tittī",
+        "before": "\"These are the three things that never satisfy you, however much you indulge in them.\""
+      }
+    ],
+    "open_questions": [
+      "Surāmeraya names two kinds of alcoholic drink, surā and meraya, which Sujato gives as 'beer and wine'. The exact drinks are uncertain, and the pair commonly stands for alcohol in general, so this draft says 'drinking alcohol'. Should the two drinks be named separately?",
+      "The Pāli says only that there is no satisfaction (titti) in indulging in these things. 'However much you indulge' brings out the sense of paṭisevana as repeated indulgence. Is that acceptable, or would the barer 'three things that never satisfy you when you indulge in them' be better?",
+      "The source text doesn't name the speaker or give a setting. The draft leaves it that way and doesn't add 'The Buddha said to the monks'. Should that line be added to match the other short talks?"
+    ]
+  }
+}

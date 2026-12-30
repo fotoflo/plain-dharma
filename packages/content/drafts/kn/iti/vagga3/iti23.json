@@ -1,0 +1,104 @@
+{
+  "uid": "iti23",
+  "status": "AI draft, not reviewed",
+  "title": "One Thing That Helps Now and Later",
+  "subtitle": "The Buddha names one quality that does you good in this life and in lives to come. Told in plain modern English.",
+  "pali_name": "Ubhayatthasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "effort",
+    "karma",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:23:24.666Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.104,
+    "output_tokens": 2782
+  },
+  "passages": [
+    {
+      "from": "iti23:1.1",
+      "to": "iti23:1.1",
+      "en": "The Buddha, the Perfected One, said this. This is what I heard:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti23:2.1",
+      "to": "iti23:2.2",
+      "en": "\"Monks, there's one thing that, when you develop it and practice it often, wins you two kinds of good: good in this life, and good in lives to come.",
+      "pali": "“Ekadhammo, bhikkhave, bhāvito bahulīkato ubho atthe samadhigayha tiṭṭhati— diṭṭhadhammikañceva atthaṁ samparāyikañca.",
+      "sujato": "“This one thing, mendicants, when developed and cultivated, secures equal benefits for both this life and lives to come."
+    },
+    {
+      "from": "iti23:2.3",
+      "to": "iti23:2.4",
+      "en": "\"What one thing? Taking care, and never getting careless, about good qualities.",
+      "pali": "Katamo ekadhammo? Appamādo kusalesu dhammesu.",
+      "sujato": "What one thing? Diligence in skillful qualities."
+    },
+    {
+      "from": "iti23:2.5",
+      "to": "iti23:2.6",
+      "en": "\"That's the one thing that, when you develop it and practice it often, wins you both kinds of good: good in this life, and good in lives to come.\"",
+      "pali": "Ayaṁ kho, bhikkhave, ekadhammo bhāvito bahulīkato ubho atthe samadhigayha tiṭṭhati— diṭṭhadhammikañceva atthaṁ samparāyikañcā”ti.",
+      "sujato": "This is the one thing that, when developed and cultivated, secures equal benefits for both this life and lives to come.”"
+    },
+    {
+      "from": "iti23:2.7",
+      "to": "iti23:2.8",
+      "en": "That's what the Buddha said. And about this, there's a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti23:3.1",
+      "to": "iti23:4.4",
+      "en": "> \"Wise people praise taking care  \n> in doing deeds that make merit.  \n> A wise person who takes care  \n> wins both kinds of good:\n>\n> the good in this life,  \n> and the good in lives to come.  \n> A steady person who reaches that good  \n> is called wise.\"\n\n*(Merit is the good that comes back to you, in this life or a later one, from good things you do.)*",
+      "pali": "“Appamādaṁ pasaṁsanti, puññakiriyāsu paṇḍitā; Appamatto ubho atthe, adhigaṇhāti paṇḍito. Diṭṭhe dhamme ca yo attho, yo cattho samparāyiko; Atthābhisamayā dhīro, paṇḍitoti pavuccatī”ti.",
+      "sujato": "“The astute praise diligence in making merit. Being diligent, an astute person secures both benefits: the benefit in this life, and in lives to come. Attentive, comprehending the meaning, they are said to be astute.”"
+    },
+    {
+      "from": "iti23:5.1",
+      "to": "iti23:5.1",
+      "en": "This too was said by the Buddha. That's what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti23:5.2",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti23:3.1",
+        "problem": "\"Knowing what is truly good\" adds \"truly\" and turns the line into a general remark, when the Pāli says the person is called wise because of reaching the good (attha) just named, in this life and in lives to come.",
+        "pali": "Atthābhisamayā dhīro, paṇḍitoti pavuccatī",
+        "before": "> \"Wise people praise taking care  \n> in doing deeds that make merit.  \n> A wise person who takes care  \n> wins both kinds of good:\n>\n> the good in this life,  \n> and the good in lives to come.  \n> Steady, and knowing what is truly good,  \n> that person is called wise.\"\n\n*(Merit is the good that comes back to you, in this life or a later one, from good things you do.)*"
+      }
+    ],
+    "open_questions": [
+      "4.3 atthābhisamayā: attha can mean 'good/benefit' or 'meaning'. Sujato has 'comprehending the meaning'. I read it as the good, because attha means that throughout the talk and in the lines just before. The compound could also mean 'by attaining the good' instead of 'by understanding' it.",
+      "4.3 dhīro: it can mean 'steady' or 'wise'. I chose 'steady' to keep it distinct from paṇḍito, 'wise', in the next line. Sujato has 'attentive'.",
+      "2.4 appamāda: rendered as 'taking care, and never getting careless', since no single everyday word covers both care and diligence. Should this become a house phrase?",
+      "3.2 puñña: kept as 'merit' with a short italic note, since 'good deeds' alone would hide the idea of results in later lives. The note is an editorial addition, not in the Pāli.",
+      "iti23:4.3 atthābhisamayā: does it mean reaching or gaining the good (attha as the two benefits just named, which fits the context), or understanding the good or the meaning, as Sujato takes it? The corrected verse follows the first reading.",
+      "iti23:4.3 dhīro can mean steady or wise. The draft's \"steady\" is kept, partly to avoid repeating \"wise\" for paṇḍito. Is that the better choice here?",
+      "iti23:2.4 appamādo kusalesu dhammesu: the draft spells out appamāda twice (\"taking care, and never getting careless\"). Is that acceptable for clarity, or should it be a single phrase?"
+    ]
+  }
+}

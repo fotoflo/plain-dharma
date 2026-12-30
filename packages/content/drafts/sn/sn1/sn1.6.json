@@ -1,0 +1,62 @@
+{
+  "uid": "sn1.6",
+  "status": "AI draft, not reviewed",
+  "title": "Asleep and Awake",
+  "subtitle": "A god asks the Buddha a riddle in verse, and he answers it. Told in plain modern English.",
+  "pali_name": "Jāgarasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "mindfulness",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:40:11.232Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0891,
+    "output_tokens": 2511
+  },
+  "passages": [
+    {
+      "from": "sn1.6:1.1",
+      "to": "sn1.6:1.2",
+      "en": "This happened at Sāvatthī. Standing to one side, a god spoke this verse in front of the Buddha:",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ ṭhitā kho sā devatā bhagavato santike imaṁ gāthaṁ abhāsi:",
+      "sujato": "At Sāvatthī. Standing to one side, that deity spoke this verse in the Buddha’s presence:"
+    },
+    {
+      "from": "sn1.6:2.1",
+      "to": "sn1.6:2.4",
+      "en": "> \"When others are awake, how many are asleep?  \n> When others are asleep, how many are awake?  \n> How many make you gather dust?  \n> How many make you clean?\"",
+      "pali": "“Kati jāgarataṁ suttā, kati suttesu jāgarā; Katibhi rajamādeti, katibhi parisujjhatī”ti.",
+      "sujato": "“How many sleep among the waking? How many wake among the sleeping? By how many do you gather dust? By how many are you cleansed?”"
+    },
+    {
+      "from": "sn1.6:3.1",
+      "to": "sn1.6:3.4",
+      "en": "The Buddha answered:\n\n> \"When others are awake, five are asleep.  \n> When others are asleep, five are awake.  \n> Five make you gather dust.  \n> Five make you clean.\"\n\n*(The Buddha doesn't say here what the fives are. The traditional commentary says that the five that sleep, and that make you gather dust, are the five hindrances: desire, ill will, dullness and drowsiness, restlessness and worry, and doubt. The five that stay awake, and that make you clean, are five strengths: faith, energy, mindfulness, stillness, and wisdom.)*",
+      "pali": "“Pañca jāgarataṁ suttā, pañca suttesu jāgarā; Pañcabhi rajamādeti, pañcabhi parisujjhatī”ti.",
+      "sujato": "“Five sleep among the waking. Five wake among the sleeping. By five you gather dust. By five you’re cleansed.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The verse never names the fives. The note follows the traditional commentary as I recall it (five hindrances and five spiritual faculties); please check it against the commentary's text, and decide whether to keep the note, since it goes beyond the sutta itself.",
+      "The grammar of 'jāgarataṁ suttā' and 'suttesu jāgarā' is compressed. It can mean 'asleep among those who are awake' or 'asleep while [the others] are awake'. I used 'when others are awake / asleep', which supplies the word 'others'. On the commentary's reading, the lines may instead mean that when the five faculties are awake the five hindrances are asleep, and the reverse.",
+      "'Devatā' is grammatically feminine but does not fix the deity's sex. I used 'a god', with no pronoun. The Pāli says 'that deity' (sā devatā), a stock phrase carried over from the fuller openings of earlier suttas, so 'a god' is used here for a talk that stands alone.",
+      "The Pāli does not mark the change of speaker before the second verse. 'The Buddha answered' was added for clarity, based on the question-and-answer form.",
+      "\"Jāgarataṁ\" (2.1, 3.1) can be read as \"among those who are awake\" (Sujato) or \"while [others] are awake\" (the draft). The draft's reading fits the traditional explanation, in which the five hindrances sleep while the five good qualities are awake. Should it stand? The Pāli has no separate word for \"others\".",
+      "The verse never says what the fives are. The closing note credits the identification to the commentary, not the Buddha, and I checked it only from memory. Someone should confirm it against the commentary, and decide whether \"five strengths\" is the best plain wording if the commentary says \"indriya\" (faculties)."
+    ]
+  }
+}

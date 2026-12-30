@@ -1,0 +1,63 @@
+{
+  "uid": "an3.114",
+  "status": "AI draft, not reviewed",
+  "title": "Three Rare People",
+  "subtitle": "The Buddha names three kinds of people who don't appear in the world very often. Told in plain modern English.",
+  "pali_name": "Dullabhasutta",
+  "category": "Everyday life",
+  "tags": [
+    "gratitude",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:44:39.761Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0601,
+    "output_tokens": 1196
+  },
+  "passages": [
+    {
+      "from": "an3.114:1.1",
+      "to": "an3.114:1.2",
+      "en": "\"Monks, there are three kinds of people who rarely appear in the world. Which three?",
+      "pali": "“Tiṇṇaṁ, bhikkhave, pātubhāvo dullabho lokasmiṁ. Katamesaṁ tiṇṇaṁ?",
+      "sujato": "“Mendicants, the appearance of three individuals is rare in the world. What three?"
+    },
+    {
+      "from": "an3.114:1.3",
+      "to": "an3.114:1.3",
+      "en": "1. \"A Buddha, perfected and fully awakened, rarely appears in the world.\n2. \"Someone who teaches the teaching and the training that a Buddha has made known is rare in the world.\n3. \"Someone who is grateful, and who shows it, is rare in the world.\n\n*(For \"a Buddha,\" the original says \"the Tathāgata,\" the Buddha's name for himself and for every Buddha: someone who finds the way when no one else knows it, and teaches it.)*",
+      "pali": "Tathāgatassa, bhikkhave, arahato sammāsambuddhassa pātubhāvo dullabho lokasmiṁ, tathāgatappaveditassa dhammavinayassa desetā puggalo dullabho lokasmiṁ, kataññū katavedī puggalo dullabho lokasmiṁ.",
+      "sujato": "A Realized One, a perfected one, a fully awakened Buddha. A teacher of the teaching and training proclaimed by a Realized One. An individual who is grateful and thankful."
+    },
+    {
+      "from": "an3.114:1.4",
+      "to": "an3.114:1.4",
+      "en": "\"These are the three kinds of people who rarely appear in the world.\"",
+      "pali": "Imesaṁ kho, bhikkhave, tiṇṇaṁ pātubhāvo dullabho lokasmin”ti.",
+      "sujato": "The appearance of these three individuals is rare in the world.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.114:1.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "kataññū katavedī (1.3): the two words are close in meaning. Kataññū is literally 'knowing what was done' for you, and katavedī is 'acknowledging' or 'making known what was done'. I followed the traditional distinction and wrote 'grateful, and who shows it'. Sujato has 'grateful and thankful'.",
+      "dhammavinaya (1.3): rendered 'the teaching and the training'. Vinaya can also mean the monastic discipline in particular."
+    ]
+  }
+}

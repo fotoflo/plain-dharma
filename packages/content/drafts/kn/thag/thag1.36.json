@@ -1,0 +1,62 @@
+{
+  "uid": "thag1.36",
+  "status": "AI draft, not reviewed",
+  "title": "What a Monk's Life Is",
+  "subtitle": "A short poem by the monk Kumāputta about living with nothing. Told in plain modern English.",
+  "pali_name": "Kumāputtattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "simple living",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:09:54.940Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0746,
+    "output_tokens": 2135
+  },
+  "passages": [
+    {
+      "from": "thag1.36:1.1",
+      "to": "thag1.36:1.4",
+      "en": "> \"It's good to learn. It's good to live well.  \n> It's always good to live without a home.  \n> Asking what things mean, and doing things the right way:  \n> that's a monk's life, for someone who owns nothing.\"",
+      "pali": "“Sādhu sutaṁ sādhu caritakaṁ, Sādhu sadā aniketavihāro; Atthapucchanaṁ padakkhiṇakammaṁ, Etaṁ sāmaññamakiñcanassā”ti.",
+      "sujato": "Learning is good, living well is good, the life without abode is always good. Questions on the meaning, actions that are skillful: this is the ascetic life for one who has nothing."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.36:1.5",
+      "pali": "… Kumāputto thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.36:1.1",
+        "problem": "\"Acting with skill and respect\" gives two alternative readings of a single word as if the Pāli listed two separate qualities.",
+        "pali": "padakkhiṇakammaṁ",
+        "before": "> \"It's good to learn. It's good to live well.  \n> It's always good to live without a home.  \n> Asking what things mean, and acting with skill and respect:  \n> that's a monk's life, for someone who owns nothing.\""
+      }
+    ],
+    "open_questions": [
+      "1.3 padakkhiṇakammaṁ: literally 'right-handed' or 'keeping-to-the-right' action. It can mean skillful action, respectful action, or following a teacher's advice properly. Sujato has 'actions that are skillful'. The draft says 'acting with skill and respect' to hold both main senses; should it choose one?",
+      "1.3 atthapucchanaṁ: attha can mean 'meaning' or 'benefit, goal'. The draft follows 'meaning', as Sujato does, but 'asking about what is truly useful' is also possible.",
+      "1.2 aniketavihāro: literally 'living without an abode'. It can also be read inwardly, as not settling on or being attached to anything. The draft keeps the literal sense.",
+      "1.4 sāmaññaṁ: the life of a samaṇa, a holy person who has left home. 'A monk's life' is a plain choice that is slightly narrower than the Pāli. Akiñcana, 'having nothing', can also mean having no attachments; the draft uses 'owns nothing'.",
+      "The verse itself doesn't name its speaker. Kumāputta comes from the Pāli title, so he is named only in the subtitle.",
+      "padakkhiṇakammaṁ (1.3) literally means \"rightward action\". It can be read as acting in the right or skillful way, as showing respect (keeping someone on your right), or as taking advice well after asking for it. The correction uses the first reading. Should it be one of the others?",
+      "caritakaṁ (1.1) is just \"conduct\" or \"practice\". Is \"live well\" right, or does it mean putting into practice what has been learned (sutaṁ)?",
+      "attha in atthapucchanaṁ (1.3) can mean \"meaning\", \"benefit\" or \"goal\". The draft's \"what things mean\" has been kept. Is that the best choice here?"
+    ]
+  }
+}

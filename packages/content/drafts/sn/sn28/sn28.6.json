@@ -1,0 +1,66 @@
+{
+  "uid": "sn28.6",
+  "status": "AI draft, not reviewed",
+  "title": "Sāriputta and Infinite Awareness",
+  "subtitle": "Ānanda asks Sāriputta how he spent his day, and hears about a deep meditation with no thought of \"I\" in it. Told in plain modern English.",
+  "pali_name": "Viññāṇañcāyatanasutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "not-self",
+    "focus",
+    "pride"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:35:07.792Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0919,
+    "output_tokens": 2877
+  },
+  "passages": [
+    {
+      "from": "sn28.6:1.1",
+      "to": "sn28.6:1.2",
+      "en": "This happened at Sāvatthī.\n\nĀnanda saw Sāriputta coming in the distance, and said to him:\n\n\"Sāriputta, my friend, you look so clear and calm, and your face is pure and bright. What meditation were you in today?\"",
+      "pali": "Sāvatthinidānaṁ. Addasā kho āyasmā ānando …pe…",
+      "sujato": "At Sāvatthī. Venerable Ānanda saw Venerable Sāriputta …"
+    },
+    {
+      "from": "sn28.6:1.3",
+      "to": "sn28.6:1.3",
+      "en": "\"Today, my friend, I went completely beyond the state of infinite space. Aware that 'awareness is infinite,' I entered the state of infinite awareness and stayed there. But I never thought, 'I'm entering this state,' or 'I've entered it,' or 'I've come out of it.'\"\n\n\"That must be because you rooted out all sense of 'I' and 'mine,' and the deep habit of conceit, a long time ago. That's why those thoughts didn't come to you.\"",
+      "pali": "“idhāhaṁ, āvuso, sabbaso ākāsānañcāyatanaṁ samatikkamma anantaṁ viññāṇanti viññāṇañcāyatanaṁ upasampajja viharāmi …pe…",
+      "sujato": "“Reverend, going totally beyond the dimension of infinite space, aware that ‘consciousness is infinite’, I entered and remained in the dimension of infinite consciousness. …” …"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn28.6:1.4",
+      "pali": "vuṭṭhitoti vā”ti."
+    },
+    {
+      "id": "sn28.6:1.5",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli here is heavily abbreviated (…pe…). Ānanda's opening question, Sāriputta's line about having no thought of 'I', and Ānanda's closing reply are filled in from the pattern of the first talk in this series, SN 28.1, from memory. Please check them against that text.",
+      "SN 28.1 also opens with Sāriputta collecting food in Sāvatthī and spending the day meditating in the Dark Forest. The Pāli given here starts at 'Ānanda saw', so that opening is left out. Should it be restored?",
+      "Viññāṇa is translated 'awareness', following the house word for the khandha. Some published talks use 'consciousness' in the chain of causes, and this state is widely known as 'the dimension of infinite consciousness'. Which should be standard for this meditation state?",
+      "The verb viharāmi is in the present tense ('I enter and stay'). It is translated in the past because Sāriputta is answering a question about how he spent that day.",
+      "The source abbreviates here (…pe…), and the draft fills in Ānanda's question and closing reply from the full pattern in SN 28.1. That text was not among the segments supplied, so the filled-in lines should be checked against SN 28.1 and kept consistent with the other talks in this series.",
+      "In the SN 28.1 pattern, dīgharattaṁ … susamūhato can be read as 'rooted out long ago' (as in the draft) or 'has been rooted out for a long time'. The difference is small, but the same choice should be used throughout SN 28.1-9."
+    ]
+  }
+}

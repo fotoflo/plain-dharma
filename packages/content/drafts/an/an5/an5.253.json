@@ -1,0 +1,83 @@
+{
+  "uid": "an5.253",
+  "status": "AI draft, not reviewed",
+  "title": "Who Should Have a Novice",
+  "subtitle": "Five things a monk needs before a novice looks after him. Told in plain modern English.",
+  "pali_name": "Sāmaṇerasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "teachers",
+    "community",
+    "freedom",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:40:47.701Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0827,
+    "output_tokens": 2299
+  },
+  "passages": [
+    {
+      "from": "an5.253:1.1",
+      "to": "an5.253:1.2",
+      "en": "The Buddha said to the monks:\n\n\"A monk should have five things before he has a novice to look after him. Which five?",
+      "pali": "“Pañcahi, bhikkhave, dhammehi samannāgatena bhikkhunā sāmaṇero upaṭṭhāpetabbo. Katamehi pañcahi?",
+      "sujato": "“Mendicants, a novice should attend on a mendicant with five qualities. What five?"
+    },
+    {
+      "from": "an5.253:1.3",
+      "to": "an5.253:1.3",
+      "en": "1. \"He has all the good conduct of someone who has finished the training.\n2. \"He has the deep focus of someone who has finished the training.\n3. \"He has the wisdom of someone who has finished the training.\n4. \"He has the freedom of someone who has finished the training.\n5. \"He knows and sees that he is free, as someone who has finished the training does.",
+      "pali": "Idha, bhikkhave, bhikkhu asekhena sīlakkhandhena samannāgato hoti; asekhena samādhikkhandhena … asekhena paññākkhandhena … asekhena vimuttikkhandhena … asekhena vimuttiñāṇadassanakkhandhena samannāgato hoti.",
+      "sujato": "It’s a mendicant who has the entire spectrum of an adept’s ethics, immersion, wisdom, freedom, and the knowledge and vision of freedom."
+    },
+    {
+      "from": "an5.253:1.4",
+      "to": "an5.253:1.4",
+      "en": "\"A monk who has these five things may have a novice to look after him.\"\n\n*(A novice is someone who has left home but isn't fully ordained yet. \"Someone who has finished the training\" means a person who is fully awakened.)*",
+      "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgatena bhikkhunā sāmaṇero upaṭṭhāpetabbo”ti.",
+      "sujato": "A novice should attend on a mendicant with these five qualities.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.253:1.5",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.253:1.3",
+        "problem": "Item 1 says he 'acts and speaks as well as' someone, which can sound like skill at speaking and hides that this is the whole body of ethical conduct, something he has just as he has the other four.",
+        "pali": "asekhena sīlakkhandhena samannāgato hoti",
+        "before": "1. \"He acts and speaks as well as someone who has finished the training.\n2. \"He has the deep focus of someone who has finished the training.\n3. \"He has the wisdom of someone who has finished the training.\n4. \"He has the freedom of someone who has finished the training.\n5. \"He knows and sees that he is free, as someone who has finished the training does."
+      },
+      {
+        "from": "an5.253:1.4",
+        "problem": "'Should have a novice' sounds like a duty to get one, while the rule, as the draft's own opening says, is about which monk is fit to have one.",
+        "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgatena bhikkhunā sāmaṇero upaṭṭhāpetabbo",
+        "before": "\"A monk who has these five things should have a novice to look after him.\"\n\n*(A novice is someone who has left home but isn't fully ordained yet. \"Someone who has finished the training\" means a person who is fully awakened.)*"
+      }
+    ],
+    "open_questions": [
+      "upaṭṭhāpetabbo is a causative gerundive: the monk 'should have a novice attend on him' (or 'should take on a novice'). Sujato makes the novice the subject. I kept the monk as the one who has the novice, and read the line as setting a qualification, not as a duty for every such monk to take one.",
+      "asekha is literally 'one not in training', meaning an arahant who has nothing left to train in. I used 'someone who has finished the training' and explained it in the closing note.",
+      "khandha here means a whole body or mass of qualities (ethics, immersion and so on), not the five khandhas of body, feelings, perceptions, impulses and awareness. I left the word itself unexpressed. Should 'the full range of' be added to each item?",
+      "sīla is given as 'acts and speaks as well as'. Is a single noun such as 'good conduct' preferable for matching the other items?",
+      "The Pāli has no opening narration. 'The Buddha said to the monks' is supplied from the address 'bhikkhave', as in the published talks.",
+      "upaṭṭhāpetabbo is literally 'should be made to attend'. It is read here as stating who is fit to have a novice, not as a duty to have one. Is 'may' the right strength?",
+      "Does sāmaṇero upaṭṭhāpetabbo mean only having a novice as an attendant, or more broadly taking on a novice as a student? The draft's 'look after him' gives only the first sense."
+    ]
+  }
+}

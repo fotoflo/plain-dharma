@@ -1,0 +1,54 @@
+{
+  "uid": "sn56.64",
+  "status": "AI draft, not reviewed",
+  "title": "Few People Give Up Drinking",
+  "subtitle": "The Buddha uses a bit of dirt on his fingernail to show how few beings stay away from alcohol. Told in plain modern English.",
+  "pali_name": "Surāmerayasutta",
+  "category": "Everyday life",
+  "tags": [
+    "alcohol",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:43:31.720Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0875,
+    "output_tokens": 2753
+  },
+  "passages": [
+    {
+      "from": "sn56.64:1.1",
+      "to": "sn56.64:1.1",
+      "en": "The Buddha picked up a little dirt on his fingernail and said to the monks:\n\n\"What do you think, monks? Which is more: this little bit of dirt on my fingernail, or the whole earth?\"\n\n\"The whole earth is far more, sir. The dirt on your fingernail is tiny. Next to the earth, it doesn't even count.\"\n\n\"In the same way, monks, few beings stay away from beer, wine, and liquor, which make people careless. Far more don't stay away from them.\n\n\"Why is that? Because they haven't seen the four noble truths: suffering, where it comes from, how it ends, and the way there.\n\n\"So make an effort to understand: 'This is suffering.' 'This is where it comes from.' 'This is how it ends.' 'This is the way there.'\"",
+      "pali": "… “Evameva kho, bhikkhave, appakā te sattā ye surāmerayamajjappamādaṭṭhānā paṭiviratā; atha kho eteva bahutarā sattā ye surāmerayamajjappamādaṭṭhānā apaṭiviratā …pe….",
+      "sujato": "“… the sentient beings who refrain from intoxicants of beer, wine, and liquor, are few, while those who don’t refrain are many. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.64:1.2",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli here is only one abbreviated sentence, opening with '…' and closing with '…pe…'. The fingernail scene and the ending on the four noble truths are filled in from memory of the full pattern in the same series (SN 56.61), which was not in the supplied source. Please check them against that text, and decide whether to keep them or print only the one sentence.",
+      "'Surāmerayamajjappamādaṭṭhānā' can be read as 'beer, wine, and liquor, which are a basis for carelessness' or as 'the carelessness that comes from beer, wine, and liquor'. I followed the first, common reading. Sujato has 'intoxicants' and leaves out the word for carelessness (pamāda).",
+      "The exact drinks are uncertain. Surā is usually taken as a brewed drink and meraya as a fermented one, while majja is a general word for intoxicating drink. 'Beer, wine, and liquor' is an approximation.",
+      "'Sattā' means living beings in general, not only humans, so the talk says 'beings'. The title says 'people' for plainness; 'Few Give Up Drinking' would avoid the difference.",
+      "The source segment gives only the middle sentence, with an ellipsis before it and …pe… after it. The draft fills in the fingernail simile, the reason (not having seen the four noble truths) and the closing advice from the pattern of SN 56.61. That matches the pattern as I remember it, but the text of SN 56.61 was not supplied here, so someone should check the restored parts against it.",
+      "The title says \"Few People\", but the Pāli has sattā, \"beings\", which is wider than people. \"Give Up\" also suggests quitting, while paṭiviratā means abstaining, whether or not one ever drank. Would \"Few Stay Away from Alcohol\" be a safer title?",
+      "surāmerayamajjappamādaṭṭhānā can be read as three kinds of drink (surā, meraya, majja) or as surā and meraya that are intoxicating (majja), and pamādaṭṭhāna as \"a basis for carelessness\". The draft takes the three-drink reading, as Sujato does. Is that the house choice for this formula?"
+    ]
+  }
+}

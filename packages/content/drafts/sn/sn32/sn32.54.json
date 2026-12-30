@@ -1,0 +1,65 @@
+{
+  "uid": "sn32.54",
+  "status": "AI draft, not reviewed",
+  "title": "Why It Sometimes Gets Warm",
+  "subtitle": "A monk asks the Buddha why the weather turns warm, and hears about the gods of the warm clouds. Told in plain modern English.",
+  "pali_name": "Uṇhavalāhakasutta",
+  "category": "Life and death",
+  "tags": [
+    "gods",
+    "nature"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:40:04.983Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0713,
+    "output_tokens": 1638
+  },
+  "passages": [
+    {
+      "from": "sn32.54:1.1",
+      "to": "sn32.54:1.3",
+      "en": "This happened at Sāvatthī. A monk sat down to one side and asked the Buddha:\n\n\"Sir, why does it sometimes get warm? What's the cause?\"",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho so bhikkhu bhagavantaṁ etadavoca: “ko nu kho, bhante, hetu, ko paccayo, yenekadā uṇhaṁ hotī”ti?",
+      "sujato": "At Sāvatthī. Seated to one side, that mendicant said to the Buddha: “Sir, what is the cause, what is the reason why sometimes it becomes warm?”"
+    },
+    {
+      "from": "sn32.54:1.4",
+      "to": "sn32.54:1.7",
+      "en": "\"There are gods called the warm-cloud gods, monk. Sometimes they think, 'Let's enjoy ourselves in our own way.' And because they've set their minds on it, it gets warm.\n\n\"That's the cause, monk. That's why it sometimes gets warm.\"",
+      "pali": "“Santi, bhikkhu, uṇhavalāhakā nāma devā. Tesaṁ yadā evaṁ hoti: ‘yannūna mayaṁ sakāya ratiyā vaseyyāmā’ti, tesaṁ taṁ cetopaṇidhimanvāya uṇhaṁ hoti. Ayaṁ kho, bhikkhu, hetu, ayaṁ paccayo, yenekadā uṇhaṁ hotī”ti.",
+      "sujato": "“Mendicant, there are what are called gods of the warm thunderclouds. Sometimes they think: ‘Why don’t we revel in our own kind of enjoyment?’ Then, in accordance with their wish, it becomes warm. This is the cause, this is the reason why sometimes it becomes warm.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn32.54:1.8",
+      "pali": "Catupaññāsamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn32.54:1.4",
+        "problem": "\"Special\" is added: the Pāli only says the gods' \"own\" delight, and \"Why don't we\" repeats Sujato's opening for the gods' thought.",
+        "pali": "yannūna mayaṁ sakāya ratiyā vaseyyāma",
+        "before": "\"There are gods called the warm-cloud gods, monk. Sometimes they think, 'Why don't we enjoy ourselves in our own special way?' And because they've set their minds on it, it gets warm.\n\n\"That's the cause, monk. That's why it sometimes gets warm.\""
+      }
+    ],
+    "open_questions": [
+      "1.6: \"sakāya ratiyā vaseyyāma\" is literally \"let us live with our own delight.\" I read it as the gods enjoying themselves in the way that is particular to them, which fits the parallel talks on cool, storm, wind and rain clouds. The Pāli does not say what the enjoyment consists of.",
+      "1.4: \"uṇhavalāhakā devā\" could be \"warm-cloud gods\" or \"gods of the warm thunderclouds.\" \"Valāhaka\" is simply a cloud, often a rain cloud or thundercloud, so I used the plainer word.",
+      "1.6: \"uṇha\" can mean \"warm\" or \"hot.\" I chose \"warm,\" and the same choice should be kept across the related talks in this chapter.",
+      "In 1.6, \"sakāya ratiyā vaseyyāma\" is literally \"let us live (or dwell) in our own delight\". Is \"enjoy ourselves in our own way\" close enough, or should the sense of dwelling in it be kept? It may be worth checking whether other editions read a verb meaning \"delight\" here instead of \"vaseyyāma\"."
+    ]
+  }
+}

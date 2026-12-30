@@ -1,0 +1,67 @@
+{
+  "uid": "sn34.15",
+  "status": "AI draft, not reviewed",
+  "title": "Getting into Deep Focus and Knowing Its Territory",
+  "subtitle": "Four kinds of meditators, sorted by two different skills. Told in plain modern English.",
+  "pali_name": "Samāpattimūlakagocarasutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:44:29.842Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.072,
+    "output_tokens": 1733
+  },
+  "passages": [
+    {
+      "from": "sn34.15:1.1",
+      "to": "sn34.15:1.3",
+      "en": "The Buddha was at Sāvatthī, and he said to the monks:\n\n\"Monks, there are four kinds of meditators. Which four?",
+      "pali": "Sāvatthinidānaṁ. “Cattārome, bhikkhave, jhāyī. Katame cattāro?",
+      "sujato": "At Sāvatthī. “Mendicants, there are these four meditators. What four?"
+    },
+    {
+      "from": "sn34.15:1.4",
+      "to": "sn34.15:1.7",
+      "en": "1. \"One meditator is good at getting into deep focus, but doesn't know its territory well.\n2. \"Another knows the territory of deep focus well, but isn't good at getting into it.\n3. \"Another isn't good at getting into deep focus, and doesn't know its territory well either.\n4. \"And another is good at getting into deep focus, and knows its territory well too.\"",
+      "pali": "Idha, bhikkhave, ekacco jhāyī samādhismiṁ samāpattikusalo hoti, na samādhismiṁ gocarakusalo. Idha pana, bhikkhave, ekacco jhāyī samādhismiṁ gocarakusalo hoti, na samādhismiṁ samāpattikusalo. Idha pana, bhikkhave, ekacco jhāyī neva samādhismiṁ samāpattikusalo hoti, na ca samādhismiṁ gocarakusalo. Idha pana, bhikkhave, ekacco jhāyī samādhismiṁ samāpattikusalo ca hoti, samādhismiṁ gocarakusalo ca.",
+      "sujato": "One meditator is skilled in entering immersion but not in the territory of immersion. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn34.15:1.8",
+      "pali": "Tatra …pe…"
+    },
+    {
+      "id": "sn34.15:1.9",
+      "pali": "pavaro cā”ti."
+    },
+    {
+      "id": "sn34.15:1.10",
+      "pali": "Pannarasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Gocara (1.4-1.7) literally means a pasture or range. Here it could mean the object the mind rests on in meditation, or the wider area where deep focus operates. I kept the image with 'territory' and did not explain it. The Pāli says 'skilled in the territory' (gocarakusalo), which I give as 'knows its territory well'.",
+      "The supplied text stops after listing the four meditators. Other talks in this collection go on to say which of the four is best and add a simile. That ending may be abbreviated here, but since it isn't in the segments, I did not add it. An editor may want to check the full source.",
+      "Samādhi is given as 'deep focus', to match the house wording 'focusing deeply'. Some published talks use 'stillness' for related states.",
+      "gocara (\"territory\") in samādhismiṁ gocarakusalo: the draft keeps the literal image, \"knows its territory well\". The word can also mean the object or range the mind attends to in deep focus. Should the image stay as it is, or should the wording point to what the mind rests on?",
+      "The Pāli supplied stops after the fourth meditator, with no closing quote mark. Other talks in this collection go on to say that the one skilled in both is the best of the four, with a simile about milk and ghee. Does the full text of sn34.15 include or abbreviate that ending, and if so, should it be added? The draft rightly leaves it out, since it is not in the segments given."
+    ]
+  }
+}

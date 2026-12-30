@@ -1,0 +1,93 @@
+{
+  "uid": "thig6.8",
+  "status": "AI draft, not reviewed",
+  "title": "Vijayā's Poem",
+  "subtitle": "A nun who couldn't settle her mind tells how she got free. Told in plain modern English.",
+  "pali_name": "Vijayātherīgāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "women",
+    "peace",
+    "freedom",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:05:57.907Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1075,
+    "output_tokens": 2836
+  },
+  "passages": [
+    {
+      "from": "thig6.8:1.1",
+      "to": "thig6.8:1.4",
+      "en": "> Four times, five times,  \n> I walked out of the place where I lived.  \n> I'd found no peace of mind.  \n> I couldn't control my mind.",
+      "pali": "“Catukkhattuṁ pañcakkhattuṁ, vihārā upanikkhamiṁ; Aladdhā cetaso santiṁ, citte avasavattinī.",
+      "sujato": "Four or five times I left my dwelling; I had failed to find peace of heart, or any control over my mind."
+    },
+    {
+      "from": "thig6.8:2.1",
+      "to": "thig6.8:3.4",
+      "en": "> I went to a nun  \n> and questioned her with respect.  \n> She taught me the teaching:  \n> the elements, the senses and what they sense,\n\n> the four noble truths,  \n> the abilities and the powers,  \n> the qualities that lead to awakening,  \n> and the eightfold path,  \n> for reaching the highest goal.\n\n*(The abilities and the powers are two lists of the same five things: faith, energy, mindfulness, stillness, and wisdom.)*",
+      "pali": "Bhikkhuniṁ upasaṅkamma, sakkaccaṁ paripucchahaṁ; Sā me dhammamadesesi, dhātuāyatanāni ca. Cattāri ariyasaccāni, indriyāni balāni ca; Bojjhaṅgaṭṭhaṅgikaṁ maggaṁ, uttamatthassa pattiyā.",
+      "sujato": "I approached a nun and politely questioned her. She taught me the Dhamma: the elements and sense fields, the four noble truths, the faculties and the powers, the awakening factors, and the eightfold path for the attainment of the highest goal."
+    },
+    {
+      "from": "thig6.8:4.1",
+      "to": "thig6.8:5.4",
+      "en": "> I listened to what she said  \n> and did as she taught me.  \n> In the first part of the night,  \n> I remembered my past lives.\n\n> In the middle of the night,  \n> I made my divine eye clear.  \n> In the last part of the night,  \n> I broke apart the mass of darkness.\n\n*(The divine eye is the power to see beings die and be born again, according to what they've done.)*",
+      "pali": "Tassāhaṁ vacanaṁ sutvā, karontī anusāsaniṁ; Rattiyā purime yāme, pubbajātimanussariṁ. Rattiyā majjhime yāme, dibbacakkhuṁ visodhayiṁ; Rattiyā pacchime yāme, tamokhandhaṁ padālayiṁ.",
+      "sujato": "After hearing her words, I did her bidding. In the first watch of the night, I recollected my past lives. In the middle watch of the night, I purified my clairvoyance. In the last watch of the night, I shattered the mass of darkness."
+    },
+    {
+      "from": "thig6.8:6.1",
+      "to": "thig6.8:6.4",
+      "en": "> I spent the time after that  \n> with joy and ease filling my body.  \n> On the seventh day I stretched out my legs.  \n> I had broken apart the mass of darkness.",
+      "pali": "Pītisukhena ca kāyaṁ, Pharitvā vihariṁ tadā; Sattamiyā pāde pasāresiṁ, Tamokhandhaṁ padāliyā”ti.",
+      "sujato": "I then meditated pervading my body with rapture and bliss. On the seventh day I stretched out my feet, having shattered the mass of darkness."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig6.8:7.1",
+      "pali": "… Vijayā therī …."
+    },
+    {
+      "id": "thig6.8:8.1",
+      "pali": "Chakkanipāto niṭṭhito."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig6.8:1.1",
+        "problem": "The last line narrows \"mind\" to \"thoughts\", but the Pāli says she had no control over her mind (citta).",
+        "pali": "citte avasavattinī",
+        "before": "> Four times, five times,  \n> I walked out of the place where I lived.  \n> I'd found no peace of mind.  \n> I couldn't control my thoughts."
+      },
+      {
+        "from": "thig6.8:6.1",
+        "problem": "\"I stayed there\" adds a place the Pāli doesn't mention; it says only that she spent that time with joy and ease filling her body.",
+        "pali": "Pītisukhena ca kāyaṁ, Pharitvā vihariṁ tadā",
+        "before": "> Then I stayed there,  \n> my body filled with joy and ease.  \n> On the seventh day I stretched out my legs.  \n> I had broken apart the mass of darkness."
+      }
+    ],
+    "open_questions": [
+      "1.4 \"citte avasavattinī\" literally means having no mastery over the mind. I wrote \"I couldn't control my thoughts\" for plainness; \"I couldn't control my mind\" is more literal but repeats \"mind\" from the line before.",
+      "2.4 \"dhātuāyatanāni\": taken as two lists, the elements (dhātu) and the sense fields (āyatana). The poem doesn't say which set of elements is meant (the four physical elements or the eighteen elements of sense experience), so the translation leaves it open.",
+      "6.3 \"pāde pasāresiṁ\" is literally \"I stretched out my feet\". I wrote \"legs\" as the natural English for ending a long cross-legged sitting. The poem implies, but does not say, that she sat for the whole seven days.",
+      "5.4 and 6.3-6.4: the darkness is broken in the last part of the night, then mentioned again on the seventh day. I read \"padāliyā\" as an absolutive (\"having broken apart\"), looking back to that night, rather than as a second event.",
+      "6.3 \"pāde pasāresiṁ\" is literally \"I stretched out my feet\". The draft's \"legs\" is kept as the natural English for ending a long sitting; should it be the literal \"feet\"?",
+      "6.1-6.4: the poem doesn't say outright that she sat in meditation for the seven days. Should a short note explain this, or should the line stay unexplained as it is in the Pāli?"
+    ]
+  }
+}

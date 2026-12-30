@@ -1,0 +1,67 @@
+{
+  "uid": "sn37.27",
+  "status": "AI draft, not reviewed",
+  "title": "Five Powers That Put a Wife in Charge",
+  "subtitle": "The Buddha lists five powers that give a woman the upper hand over her husband. Told in plain modern English.",
+  "pali_name": "Abhibhuyyasutta",
+  "category": "Everyday life",
+  "tags": [
+    "marriage",
+    "women",
+    "family"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:57:39.699Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0608,
+    "output_tokens": 1327
+  },
+  "passages": [
+    {
+      "from": "sn37.27:1.1",
+      "to": "sn37.27:1.3",
+      "en": "\"Monks, a woman has five powers. Which five?\n\n1. The power of beauty\n2. The power of wealth\n3. The power of relatives\n4. The power of children\n5. The power of good conduct",
+      "pali": "“Pañcimāni, bhikkhave, mātugāmassa balāni. Katamāni pañca? Rūpabalaṁ, bhogabalaṁ, ñātibalaṁ, puttabalaṁ, sīlabalaṁ—",
+      "sujato": "“Mendicants, there are these five powers of a lady. What five? Attractiveness, wealth, relatives, children, and ethical behavior."
+    },
+    {
+      "from": "sn37.27:1.4",
+      "to": "sn37.27:1.5",
+      "en": "\"Those are a woman's five powers. A woman who has all five lives with the upper hand over her husband.\"",
+      "pali": "imāni kho, bhikkhave, pañca mātugāmassa balāni. Imehi kho, bhikkhave, pañcahi balehi samannāgato mātugāmo sāmikaṁ abhibhuyya vattatī”ti.",
+      "sujato": "These are the five powers of a lady. A lady with these five powers lives having mastered her husband.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn37.27:1.6",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn37.27:1.1",
+        "problem": "\"Family\" blurs the third power into the fourth, since children are family too; ñāti means her relatives, listed separately from her children.",
+        "pali": "ñātibalaṁ, puttabalaṁ",
+        "before": "\"Monks, a woman has five powers. Which five?\n\n1. The power of beauty\n2. The power of wealth\n3. The power of family\n4. The power of children\n5. The power of good conduct"
+      }
+    ],
+    "open_questions": [
+      "abhibhuyya vattati (1.5): literally \"lives having overcome\" her husband. Sujato has \"mastered\". \"Lives with the upper hand over\" keeps the sense of dominance; a stronger choice would be \"lives as her husband's master\".",
+      "puttabala (1.3): putta can mean sons in particular or children in general. \"Children\" is used here, as in Sujato, but in the social setting of the time sons may be what is mainly meant.",
+      "ñātibala (1.3): ñāti means relatives, most likely the woman's own kin who back her up. \"Family\" is used here, which could be misread as including her husband and children.",
+      "puttabalaṁ: putta can mean sons in particular or children in general. The draft follows the general sense, but in this setting a wife's power may have come from having sons. Should it be \"sons\"?",
+      "abhibhuyya vattati literally means she lives having overcome or mastered her husband. Is \"with the upper hand over\" strong enough, or should it be something like \"lives as her husband's master\"?"
+    ]
+  }
+}

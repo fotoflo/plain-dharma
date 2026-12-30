@@ -1,0 +1,77 @@
+{
+  "uid": "an5.22",
+  "status": "AI draft, not reviewed",
+  "title": "Respect Comes First",
+  "subtitle": "The Buddha lists five steps in a monk's training, from good manners to wisdom, and says none can be skipped. Told in plain modern English.",
+  "pali_name": "Dutiyaagāravasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "wisdom",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:26:20.442Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1175,
+    "output_tokens": 3206
+  },
+  "passages": [
+    {
+      "from": "an5.22:1.1",
+      "to": "an5.22:1.5",
+      "en": "The Buddha said to the monks:\n\n\"Take a monk who has no respect, who won't listen to others, and who doesn't live in harmony with them. All of this is impossible for him:\n\n1. \"He can't perfect **good manners** toward the monks he lives with.\n2. \"Without perfecting good manners, he can't perfect **the training of a learner**.\n3. \"Without perfecting the training of a learner, he can't perfect **ethics**, in all its parts.\n4. \"Without perfecting ethics, he can't perfect **deep focus**, in all its parts.\n5. \"Without perfecting deep focus, he can't perfect **wisdom**, in all its parts.",
+      "pali": "“So vata, bhikkhave, bhikkhu agāravo appatisso asabhāgavuttiko ‘sabrahmacārīsu ābhisamācārikaṁ dhammaṁ paripūressatī’ti netaṁ ṭhānaṁ vijjati. ‘Ābhisamācārikaṁ dhammaṁ aparipūretvā sekhaṁ dhammaṁ paripūressatī’ti netaṁ ṭhānaṁ vijjati. ‘Sekhaṁ dhammaṁ aparipūretvā sīlakkhandhaṁ paripūressatī’ti netaṁ ṭhānaṁ vijjati. ‘Sīlakkhandhaṁ aparipūretvā samādhikkhandhaṁ paripūressatī’ti netaṁ ṭhānaṁ vijjati. ‘Samādhikkhandhaṁ aparipūretvā paññākkhandhaṁ paripūressatī’ti netaṁ ṭhānaṁ vijjati.",
+      "sujato": "“Mendicants, it is quite impossible for a disrespectful and irreverent mendicant with incompatible lifestyle to fulfill the practice dealing with supplementary regulations regarding their spiritual companions. Without fulfilling the practice dealing with supplementary regulations, it’s impossible to fulfill the practice of a trainee. Without fulfilling the practice of a trainee, it’s impossible to fulfill the entire spectrum of ethics. Without fulfilling the entire spectrum of ethics, it’s impossible to fulfill the entire spectrum of immersion. Without fulfilling the entire spectrum of immersion, it’s impossible to fulfill the entire spectrum of wisdom."
+    },
+    {
+      "from": "an5.22:2.1",
+      "to": "an5.22:2.5",
+      "en": "\"Now take a monk who is respectful, who listens to others, and who lives in harmony with them. All of this is possible for him:\n\n1. \"He can perfect **good manners** toward the monks he lives with.\n2. \"Once he has perfected good manners, he can perfect **the training of a learner**.\n3. \"Once he has perfected the training of a learner, he can perfect **ethics**, in all its parts.\n4. \"Once he has perfected ethics, he can perfect **deep focus**, in all its parts.\n5. \"Once he has perfected deep focus, he can perfect **wisdom**, in all its parts.\"",
+      "pali": "So vata, bhikkhave, bhikkhu sagāravo sappatisso sabhāgavuttiko ‘sabrahmacārīsu ābhisamācārikaṁ dhammaṁ paripūressatī’ti ṭhānametaṁ vijjati. ‘Ābhisamācārikaṁ dhammaṁ paripūretvā sekhaṁ dhammaṁ paripūressatī’ti ṭhānametaṁ vijjati. ‘Sekhaṁ dhammaṁ paripūretvā sīlakkhandhaṁ paripūressatī’ti ṭhānametaṁ vijjati. ‘Sīlakkhandhaṁ paripūretvā samādhikkhandhaṁ paripūressatī’ti ṭhānametaṁ vijjati. ‘Samādhikkhandhaṁ paripūretvā paññākkhandhaṁ paripūressatī’ti ṭhānametaṁ vijjatī”ti.",
+      "sujato": "But it is quite possible for a respectful and reverent mendicant with compatible lifestyle to fulfill the practice dealing with supplementary regulations regarding their spiritual companions. Having fulfilled the practice dealing with supplementary regulations, it’s possible to fulfill the practice of a trainee. Having fulfilled the practice of a trainee, it’s possible to fulfill the entire spectrum of ethics. Having fulfilled the entire spectrum of ethics, it’s possible to fulfill the entire spectrum of immersion. Having fulfilled the entire spectrum of immersion, it’s possible to fulfill the entire spectrum of wisdom.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.22:2.6",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.22:1.1",
+        "problem": "\"Good conduct\" and \"ethics\" mean nearly the same thing to a plain reader, so the Pāli's distinction between everyday manners toward fellow monks and ethics proper is lost; the draft also adds a count (\"five things\") that the Pāli does not give.",
+        "pali": "sabrahmacārīsu ābhisamācārikaṁ dhammaṁ paripūressatī’ti netaṁ ṭhānaṁ vijjati … sīlakkhandhaṁ paripūressatī’ti netaṁ ṭhānaṁ vijjati",
+        "before": "The Buddha said to the monks:\n\n\"Take a monk who has no respect, who won't listen to others, and who doesn't live in harmony with them. There are five things he can't do:\n\n1. \"He can't perfect **good conduct** toward the monks he lives with.\n2. \"Without perfecting good conduct, he can't perfect **the training of a learner**.\n3. \"Without perfecting the training of a learner, he can't perfect **ethics**, in all its parts.\n4. \"Without perfecting ethics, he can't perfect **deep focus**, in all its parts.\n5. \"Without perfecting deep focus, he can't perfect **wisdom**, in all its parts."
+      },
+      {
+        "from": "an5.22:2.1",
+        "problem": "The same blurring of everyday manners with ethics proper, and the same added count, appear in the positive half.",
+        "pali": "sabrahmacārīsu ābhisamācārikaṁ dhammaṁ paripūressatī’ti ṭhānametaṁ vijjati … sīlakkhandhaṁ paripūressatī’ti ṭhānametaṁ vijjati",
+        "before": "\"Now take a monk who is respectful, who listens to others, and who lives in harmony with them. There are five things he can do:\n\n1. \"He can perfect **good conduct** toward the monks he lives with.\n2. \"Once he has perfected good conduct, he can perfect **the training of a learner**.\n3. \"Once he has perfected the training of a learner, he can perfect **ethics**, in all its parts.\n4. \"Once he has perfected ethics, he can perfect **deep focus**, in all its parts.\n5. \"Once he has perfected deep focus, he can perfect **wisdom**, in all its parts.\""
+      }
+    ],
+    "open_questions": [
+      "ābhisamācārika dhamma (1.1, 2.1): this can mean good conduct and manners in general, or specifically the lesser monastic rules of etiquette (Sujato: 'supplementary regulations'). I used 'good conduct', which covers both but does not show the link to monastic rules.",
+      "sekha dhamma (1.2, 2.2): 'the training of a learner' is literal. Sekha usually means someone on the path who is not yet fully awakened, but here it comes before ethics, so it may mean the basic training rules. I left it open.",
+      "sīlakkhandha, samādhikkhandha, paññākkhandha: khandha here means the whole body or mass of each quality, not the five khandhas. I used 'in all its parts'.",
+      "appatissa / sappatissa: literally 'without deference' and 'with deference'. I used 'won't listen to others' and 'listens to others', in the sense of heeding them. 'Irreverent' and 'reverent' are the more usual translations.",
+      "sabrahmacārī: literally 'companions in the holy life'. I used 'the monks he lives with', which is a little narrower than the Pāli.",
+      "The Pāli given here has no opening frame. I added 'The Buddha said to the monks' to show the speaker, as in the published talks. The lead-ins 'There are five things he can't do' and 'There are five things he can do' are also mine, to set up the numbered lists; the Pāli has the five statements but does not count them.",
+      "ābhisamācārika dhamma: is \"good manners\" the best plain wording, or should it point more clearly to the monks' minor rules and duties toward one another?",
+      "sekha dhamma: does this mean the practice of a \"learner\" (sekha) in general, or the training rules laid down for monks in training? \"The training of a learner\" leaves it open.",
+      "sabrahmacārīsu: the quotation marks in this edition join it to the practice of good manners, but it could also be read with \"no respect\" and the words that follow. The draft follows the edition while also implying others in the opening description."
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "uid": "thag1.97",
+  "status": "AI draft, not reviewed",
+  "title": "A Bowl Made of Clay",
+  "subtitle": "A short poem by a monk named Tissa, who gave up a golden dish for a clay bowl. Told in plain modern English.",
+  "pali_name": "Tissattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "simple living",
+    "kings"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:12:30.761Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0837,
+    "output_tokens": 2584
+  },
+  "passages": [
+    {
+      "from": "thag1.97:1.1",
+      "to": "thag1.97:1.4",
+      "en": "> I gave up a dish that weighed a hundred measures,  \n> made of gold, with a hundred lines worked into it.  \n> I took a bowl made of clay.  \n> This is my second coronation.\n\n*(The word for \"coronation\" means the ceremony where a new king has water poured over him.)*",
+      "pali": "“Hitvā satapalaṁ kaṁsaṁ, Sovaṇṇaṁ satarājikaṁ; Aggahiṁ mattikāpattaṁ, Idaṁ dutiyābhisecanan”ti.",
+      "sujato": "Giving up a hundred ounces of bronze, and a hundred grains of gold, I took a bowl made of clay: this is my second initiation."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.97:1.5",
+      "pali": "… Tisso thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.97:1.1",
+        "problem": "The first line translates kaṁsa twice, as both \"dish\" and \"metal\", adds \"heavy\", and is hard to follow, since \"a hundred weights of metal, made of gold\" sounds like two materials; hitvā is also closer to \"gave up\" than \"left behind\".",
+        "pali": "Hitvā satapalaṁ kaṁsaṁ, Sovaṇṇaṁ satarājikaṁ",
+        "before": "> I left behind a heavy dish, a hundred weights of metal,  \n> made of gold, with a hundred lines worked into it.  \n> I picked up a bowl made of clay.  \n> This is my second coronation.\n\n*(The word for \"coronation\" means the ceremony where a new king has water poured over him.)*"
+      }
+    ],
+    "open_questions": [
+      "Lines 1.1 and 1.2: is this one dish or two things? Kaṁsa can mean bronze or a metal dish. I followed the reading, supported by the commentary, of a single golden dish. Sujato has two things, a hundred ounces of bronze and a hundred grains of gold. Others translate two bowls, one bronze and one gold.",
+      "Satapalaṁ: a pala is a unit of weight with no exact everyday equivalent, so I used 'a hundred weights'. Some take the phrase as a sign of the dish's value.",
+      "Satarājikaṁ: I took rāji as 'line' or 'streak', meaning decoration on the dish. Sujato takes it as a small unit of weight ('grains').",
+      "Dutiyābhisecanaṁ: abhisecana is a ceremonial anointing, especially of a king. I chose 'coronation' because the commentary says Tissa had been a king before he became a monk. The verse itself doesn't say so, so that story is left out of the translation. Sujato has 'initiation'.",
+      "Is this one dish or two things? The draft takes sovaṇṇaṁ and satarājikaṁ as describing kaṁsaṁ: one golden dish weighing a hundred palas. Others read a bronze vessel and a separate golden one, and Sujato reads amounts of bronze and gold.",
+      "Does satarājikaṁ mean \"with a hundred lines\" (decoration on the dish), as the draft has it, or a weight of gold, as in Sujato's \"a hundred grains\"?",
+      "The verse doesn't say that Tissa had been a king. That comes from the traditional commentary, and \"second coronation\" depends on it. Should a short note say so, marked as tradition, or should it stay unsaid?"
+    ]
+  }
+}

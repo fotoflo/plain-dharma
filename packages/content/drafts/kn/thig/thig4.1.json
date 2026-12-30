@@ -1,0 +1,82 @@
+{
+  "uid": "thig4.1",
+  "status": "AI draft, not reviewed",
+  "title": "Bhaddā and Kassapa",
+  "subtitle": "A nun's poem about Kassapa, herself, and the freedom they both found. Told in plain modern English.",
+  "pali_name": "Bhaddākāpilānītherīgāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "women",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:04:48.336Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0937,
+    "output_tokens": 2454
+  },
+  "passages": [
+    {
+      "from": "thig4.1:1.1",
+      "to": "thig4.1:2.4",
+      "en": "> Kassapa is the Buddha's son and heir,  \n> his mind steady and still.  \n> He knows his past lives.  \n> He sees heaven and the worlds of misery.\n\n> He has reached the end of birth.  \n> He is a sage whose deep knowledge is complete.  \n> Because he knows these three things,  \n> he is a brahmin with the three knowledges.\n\n*(\"Son\" here means a son in the teaching. Brahmins were the priests of the time, and \"three knowledges\" was their name for knowing their three sacred texts. Here it means the three things Kassapa knows.)*",
+      "pali": "“Putto buddhassa dāyādo, kassapo susamāhito; Pubbenivāsaṁ yovedi, saggāpāyañca passati. Atho jātikkhayaṁ patto, abhiññāvosito muni; Etāhi tīhi vijjāhi, tevijjo hoti brāhmaṇo.",
+      "sujato": "Kassapa is the son and heir of the Buddha, whose mind is immersed in samādhi. He who knows his past lives, sees heaven and places of loss, and has attained the end of rebirth: is a sage of perfect insight. It’s because of these three knowledges that the brahmin is a master of the three knowledges."
+    },
+    {
+      "from": "thig4.1:3.1",
+      "to": "thig4.1:3.4",
+      "en": "> Bhaddā Kāpilānī is just the same.  \n> She has the three knowledges. She has left death behind.  \n> She has beaten Māra and his army,  \n> and this body she carries is her last.\n\n*(Māra is the tempter in these poems and talks, the one who tries to keep people from waking up.)*",
+      "pali": "Tatheva bhaddā kāpilānī, tevijjā maccuhāyinī; Dhāreti antimaṁ dehaṁ, jetvā māraṁ savāhiniṁ.",
+      "sujato": "In exactly the same way, Bhaddā daughter of Kapila is master of the three knowledges, <j>conqueror of death. She bears her final body, having vanquished Māra with his legions."
+    },
+    {
+      "from": "thig4.1:4.1",
+      "to": "thig4.1:4.4",
+      "en": "> We saw the danger in the world,  \n> and we both left home, to be a monk and a nun.  \n> Now we are tamed, and the poisons in our minds are gone.  \n> We have grown cool. The fires are out.",
+      "pali": "Disvā ādīnavaṁ loke, ubho pabbajitā mayaṁ; Tyamha khīṇāsavā dantā, sītibhūtamha nibbutā”ti.",
+      "sujato": "Seeing the danger of the world, both of us went forth. Now we are tamed, our defilements have ended; we’ve become cooled and quenched."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig4.1:5.1",
+      "pali": "… Bhaddā kāpilānī therī …."
+    },
+    {
+      "id": "thig4.1:6.1",
+      "pali": "Catukkanipāto niṭṭhito."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig4.1:4.1",
+        "problem": "\"Left home for this life\" can be misread as \"for this lifetime\" and hides that they became monk and nun, and \"nothing in us still pollutes the mind\" is a stiff way to say that the āsavas have ended.",
+        "pali": "ubho pabbajitā mayaṁ; Tyamha khīṇāsavā dantā",
+        "before": "> We saw the danger in the world,  \n> and we both left home for this life.  \n> Now we are tamed, and nothing in us still pollutes the mind.  \n> We have grown cool. The fires are out."
+      }
+    ],
+    "open_questions": [
+      "1.1: 'Putto buddhassa dāyādo' is read as 'the Buddha's son and heir', meaning a spiritual son. The note says so because a new reader could take it literally.",
+      "1.4: 'apāya' covers all the bad places of rebirth, not only hell, so it is given as 'the worlds of misery'.",
+      "2.2: 'abhiññāvosito' could mean perfected in deep knowledge or perfected through it. 'Whose deep knowledge is complete' follows the first reading.",
+      "3.2: 'maccuhāyinī' is literally 'one who leaves death behind'. Sujato has 'conqueror of death'; the more literal sense is used here.",
+      "4.2: The verse does not say how Bhaddā and Kassapa knew each other. Tradition says they were husband and wife before they left home together. This is left out of the text; should a note mention it?",
+      "4.3: 'khīṇāsavā' (the āsavas are ended) has no house word. It is given as 'nothing in us still pollutes the mind'; please check this against how other talks handle it.",
+      "4.4: 'nibbutā' is given as 'the fires are out', to keep the image of cooling and going out. It is related to the word nirvana, which the plain wording does not show.",
+      "khīṇāsavā (4.3): the house list has no fixed wording for āsava. \"The poisons in our minds are gone\" is used here; a human should confirm it or choose a standard phrase for all the talks.",
+      "The poem never says how Bhaddā and Kassapa knew each other. Tradition says they were husband and wife before they left home together. Should a short italic note say so, marked as coming from the tradition and not from the poem?"
+    ]
+  }
+}

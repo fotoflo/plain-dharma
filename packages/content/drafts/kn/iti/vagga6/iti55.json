@@ -1,0 +1,111 @@
+{
+  "uid": "iti55",
+  "status": "AI draft, not reviewed",
+  "title": "Three Kinds of Searching",
+  "subtitle": "The Buddha names three things people search for, and describes someone whose searching is over. Told in plain modern English.",
+  "pali_name": "Dutiyaesanāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "freedom",
+    "desire",
+    "belief"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:27:49.516Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.11,
+    "output_tokens": 3161
+  },
+  "passages": [
+    {
+      "from": "iti55:1.1",
+      "to": "iti55:1.1",
+      "en": "This was said by the Buddha, the perfected one. This is how I heard it:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti55:2.1",
+      "to": "iti55:2.4",
+      "en": "\"Monks, there are these three kinds of searching. Which three?\n\n1. The search for pleasure\n2. The search to keep existing\n3. The search for a holy life\n\n\"These are the three kinds of searching.\"",
+      "pali": "“Tisso imā, bhikkhave, esanā. Katamā tisso? Kāmesanā, bhavesanā, brahmacariyesanā— imā kho, bhikkhave, tisso esanā”ti.",
+      "sujato": "“Mendicants, there are these three searches. What three? The search for sensual pleasures, the search for continued existence, and the search for a spiritual path. These are the three searches.”"
+    },
+    {
+      "from": "iti55:2.5",
+      "to": "iti55:2.6",
+      "en": "That's what the Buddha said. And about this, it is said:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti55:3.1",
+      "to": "iti55:3.4",
+      "en": "> \"The search for pleasure, the search to keep existing,  \n> and with them the search for a holy life;  \n> the grip on 'This is the truth,'  \n> and the piled-up ground that views stand on:",
+      "pali": "“Kāmesanā bhavesanā, brahmacariyesanā saha; Iti saccaparāmāso, diṭṭhiṭṭhānā samussayā.",
+      "sujato": "“The search for sensual pleasures, <j>for continued existence, and the search for a spiritual path; the holding tight to the thought, ‘this is the truth’, and the mass of grounds for views—"
+    },
+    {
+      "from": "iti55:4.1",
+      "to": "iti55:4.6",
+      "en": "> for someone free of all passion,  \n> set free because craving has ended,  \n> the searches have been given up,  \n> and the ground that views stand on has been rooted out.  \n> When the searches have ended, a monk  \n> has no more longing and no more doubt.\"",
+      "pali": "Sabbarāgavirattassa, taṇhakkhayavimuttino; Esanā paṭinissaṭṭhā, diṭṭhiṭṭhānā samūhatā; Esanānaṁ khayā bhikkhu, nirāso akathaṅkathī”ti.",
+      "sujato": "for one detached from all lusts, freed by the ending of craving, that searching has been relinquished, and those grounds for views eradicated. With the ending of searches, a mendicant is free of hope and indecision.”"
+    },
+    {
+      "from": "iti55:5.1",
+      "to": "iti55:5.1",
+      "en": "This too was said by the Buddha. That is how I heard it.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti55:5.2",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti55:2.1",
+        "problem": "\"The search for continued existence\" is Sujato's exact phrase and is stiff for a general reader.",
+        "pali": "bhavesanā",
+        "before": "\"Monks, there are these three kinds of searching. Which three?\n\n1. The search for pleasure\n2. The search for continued existence\n3. The search for a holy life\n\n\"These are the three kinds of searching.\""
+      },
+      {
+        "from": "iti55:3.1",
+        "problem": "\"Fixed\" is added, since the Pāli has only \"views\", and \"holding tight to 'This is the truth'\" and \"grounds for views\" follow Sujato's wording; the second item also needs to match the wording of the list above.",
+        "pali": "Iti saccaparāmāso, diṭṭhiṭṭhānā samussayā",
+        "before": "> \"The search for pleasure, the search for existence,  \n> and the search for a holy life;  \n> holding tight to 'This is the truth,'  \n> and the piled-up grounds for fixed views:"
+      },
+      {
+        "from": "iti55:4.1",
+        "problem": "\"All searches\" adds a word the Pāli does not have (it says \"all\" only of passion), and several lines closely follow Sujato (\"freed by the ending of craving\", \"those grounds for views\", \"With the ending of\").",
+        "pali": "Sabbarāgavirattassa, taṇhakkhayavimuttino; Esanā paṭinissaṭṭhā, diṭṭhiṭṭhānā samūhatā; Esanānaṁ khayā bhikkhu",
+        "before": "> when someone is free of all passion,  \n> freed by the ending of craving,  \n> they have given up that searching  \n> and rooted out those grounds for views.  \n> With the ending of all searches, a monk  \n> has no more longing and no more doubt.\""
+      }
+    ],
+    "open_questions": [
+      "3.4 diṭṭhiṭṭhānā samussayā: samussaya means a heap or accumulation. I read it with diṭṭhiṭṭhānā, as 'the piled-up grounds for fixed views'. It could also be a separate or predicate noun ('the grounds for views are accumulations').",
+      "2.3 brahmacariyesanā: rendered literally as 'the search for a holy life'. The commentarial tradition explains it as the search for a holy life bound up with wrong views, which would explain why it is given up along with the others. The text itself does not say this, so the translation doesn't either.",
+      "4.6 nirāso: 'without hope' in the sense of no longer wanting or expecting anything. Rendered 'no more longing', because 'hopeless' would suggest despair in English.",
+      "3.1-4.4: the syntax linking the two verses is loose. I took the first verse as a list of what is given up and rooted out in the second.",
+      "bhavesanā (2.3, 3.1): is \"the search to keep existing\" best, or should it point more directly to seeking another life or a particular state of rebirth?",
+      "saccaparāmāso and diṭṭhiṭṭhānā samussayā (3.3-3.4): are these further items alongside the three searches, as translated here, or do they describe the third search, the search for a holy life?",
+      "diṭṭhiṭṭhānā (3.4, 4.4): does this mean the grounds that views rest on, as translated here, or the views themselves as standpoints?",
+      "nirāso (4.6): is \"no more longing\" right, or should it be the more literal and more startling \"without hope\"?"
+    ]
+  }
+}

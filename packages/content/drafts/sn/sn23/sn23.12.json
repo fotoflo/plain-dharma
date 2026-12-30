@@ -1,0 +1,74 @@
+{
+  "uid": "sn23.12",
+  "status": "AI draft, not reviewed",
+  "title": "What Belongs to Māra",
+  "subtitle": "A monk named Rādha asks the Buddha what it means to say that something has Māra's nature. Told in plain modern English.",
+  "pali_name": "Māradhammasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "not-self",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:21:20.511Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0884,
+    "output_tokens": 2494
+  },
+  "passages": [
+    {
+      "from": "sn23.12:1.1",
+      "to": "sn23.12:1.4",
+      "en": "The Buddha was staying at Sāvatthī. A monk named Rādha sat down to one side and said to him:\n\n\"Sir, people talk about 'Māra's nature.' What is it that has Māra's nature?\"\n\n*(Māra is the tempter in these talks, the one who tries to keep people from waking up. His name is tied to death.)*",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho āyasmā rādho bhagavantaṁ etadavoca: “‘māradhammo, māradhammo’ti, bhante, vuccati. Katamo nu kho, bhante, māradhammo”ti?",
+      "sujato": "At Sāvatthī. Seated to one side, Venerable Rādha said to the Buddha: “Sir, they speak of ‘Māra nature’. What is of Māra nature?”"
+    },
+    {
+      "from": "sn23.12:1.5",
+      "to": "sn23.12:1.5",
+      "en": "\"The body has Māra's nature, Rādha. Feelings have Māra's nature. Perceptions have Māra's nature. Impulses have Māra's nature. Awareness has Māra's nature.",
+      "pali": "“Rūpaṁ kho, rādha, māradhammo, vedanā māradhammo, saññā māradhammo, saṅkhārā māradhammo, viññāṇaṁ māradhammo.",
+      "sujato": "“Rādha, form is of Māra nature. Feeling, perception, choices, and consciousness are of Māra nature."
+    },
+    {
+      "from": "sn23.12:1.6",
+      "to": "sn23.12:1.7",
+      "en": "\"When a student who has learned the teaching well sees this, they get tired of the body, feelings, perceptions, impulses, and awareness. Because they're tired of them, they stop wanting them. When the wanting fades, they're free. And once they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "Evaṁ passaṁ …pe… nāparaṁ itthattāyāti pajānātī”ti.",
+      "sujato": "Seeing this … They understand: ‘… there is nothing further for this place.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn23.12:1.8",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn23.12:1.6",
+        "problem": "\"Student of the noble ones\", \"grow disenchanted with\" and \"being disenchanted\" are stiff, scholarly English that follows the standard translations, where the house voice needs everyday words.",
+        "pali": "Evaṁ passaṁ …pe… (in full: sutavā ariyasāvako rūpasmimpi nibbindati … nibbindaṁ virajjati; virāgā vimuccati)",
+        "before": "\"When a well-taught student of the noble ones sees this, they grow disenchanted with the body, feelings, perceptions, impulses, and awareness. Being disenchanted, they stop wanting them. When the wanting fades, they're free. And once they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\""
+      }
+    ],
+    "open_questions": [
+      "māradhammo (1.3-1.5) can be read as 'having Māra's nature', 'subject to Māra', or 'something belonging to Māra'. Sujato himself uses 'Subject to Māra' in the title and 'of Māra nature' in the text. I used 'has Māra's nature' in the talk and the looser 'What Belongs to Māra' for the title.",
+      "The Pāli abbreviates 1.6 with …pe…. I filled it in from the standard passage used elsewhere in the Rādha collection (nibbindati, virajjati, vimuccati, then the knowledge of being free). Please check that this is the intended expansion.",
+      "nāparaṁ itthattāya (1.7) is literally 'nothing further for this state of being'. I kept the site's set wording, 'there is no more becoming'.",
+      "māradhammo can mean 'having Māra's nature' or 'subject to Māra' (in his power, liable to death). The draft's text takes the first, while its title, 'What Belongs to Māra', leans toward the second. Should the title be changed to match, for example 'What Has Māra's Nature'?",
+      "The note says Māra's name is tied to death. That is sound as word history and fits the first talk to Rādha (SN 23.1), but this sutta does not say it. Should it stay in the note?"
+    ]
+  }
+}

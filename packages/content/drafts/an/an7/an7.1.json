@@ -1,0 +1,83 @@
+{
+  "uid": "an7.1",
+  "status": "AI draft, not reviewed",
+  "title": "Why Other Monks Like You, or Don't",
+  "subtitle": "Seven things that make a monk disliked by the monks he lives with, and seven that make him liked. Told in plain modern English.",
+  "pali_name": "Paṭhamapiyasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "desire",
+    "greed",
+    "pride"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:50:57.544Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1141,
+    "output_tokens": 3022
+  },
+  "passages": [
+    {
+      "from": "an7.1:1.1",
+      "to": "an7.1:1.6",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery Anāthapiṇḍika had given. He called out to the monks there, \"Monks!\"\n\n\"Yes, sir,\" they answered.\n\nThe Buddha said:",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tatra kho bhagavā bhikkhū āmantesi: “bhikkhavo”ti. “Bhadante”ti te bhikkhū bhagavato paccassosuṁ. Bhagavā etadavoca:",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. There the Buddha addressed the mendicants, “Mendicants!” “Venerable sir,” they replied. The Buddha said this:"
+    },
+    {
+      "from": "an7.1:2.1",
+      "to": "an7.1:2.4",
+      "en": "\"When a monk has seven qualities, the others who share his spiritual life don't like him, and they find him unpleasant. They don't respect him or look up to him. Which seven?\n\n1. He wants to be given things.\n2. He wants to be honored.\n3. He wants people to think highly of him.\n4. He has no sense of shame about doing wrong.\n5. He isn't afraid of doing wrong.\n6. He has bad desires.\n7. He sees things wrongly.\n\n\"When a monk has these seven qualities, the others don't like him, and they find him unpleasant. They don't respect him or look up to him.",
+      "pali": "“Sattahi, bhikkhave, dhammehi samannāgato bhikkhu sabrahmacārīnaṁ appiyo ca hoti amanāpo ca agaru ca abhāvanīyo ca. Katamehi sattahi? Idha, bhikkhave, bhikkhu lābhakāmo ca hoti, sakkārakāmo ca hoti, anavaññattikāmo ca hoti, ahiriko ca hoti, anottappī ca, pāpiccho ca, micchādiṭṭhi ca. Imehi kho, bhikkhave, sattahi dhammehi samannāgato bhikkhu sabrahmacārīnaṁ appiyo ca hoti amanāpo ca agaru ca abhāvanīyo ca.",
+      "sujato": "“Mendicants, a mendicant with seven qualities is disliked and disapproved by their spiritual companions, not respected or admired. What seven? It’s when a mendicant desires material things, honor, and status. They lack conscience and prudence. They have corrupt wishes and wrong view. A mendicant with these seven qualities is disliked and disapproved by their spiritual companions, not respected or admired."
+    },
+    {
+      "from": "an7.1:3.1",
+      "to": "an7.1:3.4",
+      "heading": "The Monk Others Like",
+      "en": "\"When a monk has seven qualities, the others who share his spiritual life like him, and they find him pleasant. They respect him and look up to him. Which seven?\n\n1. He doesn't want to be given things.\n2. He doesn't want to be honored.\n3. He doesn't want people to think highly of him.\n4. He has a sense of shame about doing wrong.\n5. He's afraid of doing wrong.\n6. He has few desires.\n7. He sees clearly.\n\n\"When a monk has these seven qualities, the others like him, and they find him pleasant. They respect him and look up to him.\"\n\n*(\"Sees clearly\" is often called Right View, the first step of the Noble Eightfold Path.)*",
+      "pali": "Sattahi, bhikkhave, dhammehi samannāgato bhikkhu sabrahmacārīnaṁ piyo ca hoti, manāpo ca garu ca bhāvanīyo ca. Katamehi sattahi? Idha, bhikkhave, bhikkhu na lābhakāmo ca hoti, na sakkārakāmo ca hoti, na anavaññattikāmo ca hoti, hirīmā ca hoti, ottappī ca, appiccho ca, sammādiṭṭhi ca. Imehi kho, bhikkhave, sattahi dhammehi samannāgato bhikkhu sabrahmacārīnaṁ piyo ca hoti manāpo ca garu ca bhāvanīyo cā”ti.",
+      "sujato": "A mendicant with seven qualities is liked and approved by their spiritual companions, respected and admired. What seven? It’s when a mendicant doesn’t desire material things, honor, and status. They have conscience and prudence. They have few desires and right view. A mendicant with these seven qualities is liked and approved by their spiritual companions, respected and admired.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.1:3.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an7.1:2.1",
+        "problem": "Item 3 used \"looked up to\", the same words the draft uses for how the others regard him (bhāvanīyo), which creates a link the Pāli doesn't make and misses the sense of not wanting to be thought little of; \"enjoy having him around\" also adds to amanāpo, which only means they find him unpleasant.",
+        "pali": "anavaññattikāmo ca hoti; appiyo ca hoti amanāpo ca agaru ca abhāvanīyo ca",
+        "before": "\"When a monk has seven qualities, the others who share his spiritual life don't like him or enjoy having him around. They don't respect him or look up to him. Which seven?\n\n1. He wants to be given things.\n2. He wants to be honored.\n3. He wants to be looked up to.\n4. He has no sense of shame about doing wrong.\n5. He isn't afraid of doing wrong.\n6. He has bad desires.\n7. He sees things wrongly.\n\n\"When a monk has these seven qualities, the others don't like him or enjoy having him around, and they don't respect him or look up to him."
+      },
+      {
+        "from": "an7.1:3.1",
+        "problem": "Item 3 again used \"looked up to\" for a different Pāli term from bhāvanīyo, \"enjoy having him around\" overstates manāpo, and \"other\" in \"seven other qualities\" is not in the Pāli.",
+        "pali": "Sattahi, bhikkhave, dhammehi samannāgato; piyo ca hoti, manāpo ca garu ca bhāvanīyo ca; na anavaññattikāmo ca hoti",
+        "before": "\"When a monk has seven other qualities, the others who share his spiritual life like him and enjoy having him around. They respect him and look up to him. Which seven?\n\n1. He doesn't want to be given things.\n2. He doesn't want to be honored.\n3. He doesn't want to be looked up to.\n4. He has a sense of shame about doing wrong.\n5. He's afraid of doing wrong.\n6. He has few desires.\n7. He sees clearly.\n\n\"When a monk has these seven qualities, the others like him and enjoy having him around, and they respect him and look up to him.\"\n\n*(\"Sees clearly\" is often called Right View, the first step of the Noble Eightfold Path.)*"
+      }
+    ],
+    "open_questions": [
+      "anavaññattikāmo (2.3, 3.3) literally means wanting not to be looked down on. I followed the usual reading, a wish for status or esteem, as Sujato does, and wrote 'wants to be looked up to'. A more literal choice would be 'wants never to be looked down on'.",
+      "hiri and ottappa (2.3, 3.3) are close in meaning and their exact difference is debated. I used shame about doing wrong for hiri and fear of doing wrong for ottappa, which follows the traditional distinction. 'About doing wrong' is implied by the terms, not stated in the Pāli.",
+      "pāpiccho (2.3) is literally 'having bad desires'. Elsewhere it is often explained as wanting to be credited with good qualities one doesn't have. I kept the literal sense because this talk doesn't explain it.",
+      "The Pāli in 3.1 says only 'seven qualities'. I wrote 'seven other qualities' to make the turn to the second list clear.",
+      "anavaññattikāmo is literally \"wanting not to be looked down on\", but it is often taken as wanting status or recognition. Is \"wants people to think highly of him\" the best plain wording, or should the literal negative be kept?",
+      "pāpiccho is broad (\"having bad desires\"), but elsewhere it can mean wanting to be credited with good qualities one doesn't have. Is the general wording right here?"
+    ]
+  }
+}

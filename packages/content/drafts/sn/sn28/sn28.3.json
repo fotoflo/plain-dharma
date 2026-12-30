@@ -1,0 +1,83 @@
+{
+  "uid": "sn28.3",
+  "status": "AI draft, not reviewed",
+  "title": "Sāriputta and the Third Stage of Stillness",
+  "subtitle": "Ānanda asks Sāriputta why he looks so clear and bright, and hears about a deep stillness with no thought of \"I.\" Told in plain modern English.",
+  "pali_name": "Pītisutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "not-self",
+    "focus",
+    "pride"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:34:35.919Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1162,
+    "output_tokens": 3317
+  },
+  "passages": [
+    {
+      "from": "sn28.3:1.1",
+      "to": "sn28.3:1.4",
+      "en": "This happened at Sāvatthī. Ānanda saw Sāriputta coming in the distance and said to him:\n\n\"Sāriputta, my friend, your senses are so clear, and your face is pure and bright. What state of mind did you spend today in?\"",
+      "pali": "Sāvatthinidānaṁ. Addasā kho āyasmā ānando …pe… “vippasannāni kho te, āvuso sāriputta, indriyāni; parisuddho mukhavaṇṇo pariyodāto. Katamenāyasmā sāriputto ajja vihārena vihāsī”ti?",
+      "sujato": "At Sāvatthī. Venerable Ānanda saw Venerable Sāriputta and said to him: “Reverend Sāriputta, your faculties are so very clear, and your complexion is pure and bright. What meditation were you practicing today?”"
+    },
+    {
+      "from": "sn28.3:2.1",
+      "to": "sn28.3:2.1",
+      "en": "\"Today, my friend, joy faded away, and I stayed balanced, mindful, and clearly aware, feeling ease in my body. I entered the third stage of deep stillness and stayed there. It's the one the noble ones describe by saying, 'Balanced and mindful, he lives at ease.'\n\n*(These stages of deep stillness are called jhānas. There are four of them.)*",
+      "pali": "“Idhāhaṁ, āvuso, pītiyā ca virāgā upekkhako ca vihāsiṁ sato ca sampajāno sukhañca kāyena paṭisaṁvedemi; yaṁ taṁ ariyā ācikkhanti ‘upekkhako satimā sukhavihārī’ti tatiyaṁ jhānaṁ upasampajja viharāmi.",
+      "sujato": "“Reverend, with the fading away of rapture, I entered and remained in the third absorption, where I meditated with equanimity, mindful and aware, experiencing for themselves the bliss of which the noble ones declare, ‘Equanimous and mindful, one meditates in bliss.’"
+    },
+    {
+      "from": "sn28.3:2.2",
+      "to": "sn28.3:2.3",
+      "en": "\"But it never occurred to me, 'I'm entering the third stage,' or 'I've entered the third stage,' or 'I've come out of the third stage.'\"",
+      "pali": "Tassa mayhaṁ, āvuso, na evaṁ hoti: ‘ahaṁ tatiyaṁ jhānaṁ samāpajjāmī’ti vā ‘ahaṁ tatiyaṁ jhānaṁ samāpanno’ti vā ‘ahaṁ tatiyā jhānā vuṭṭhito’ti vā”ti.",
+      "sujato": "But it didn’t occur to me: ‘I am entering the third absorption’ or ‘I have entered the third absorption’ or ‘I am emerging from the third absorption’.”"
+    },
+    {
+      "from": "sn28.3:2.4",
+      "to": "sn28.3:2.6",
+      "en": "\"That must be because you completely rooted out all sense of 'I' and 'mine' long ago, and the deep-seated habit of pride too,\" said Ānanda. \"That's why it never occurred to you, 'I'm entering the third stage,' or 'I've entered the third stage,' or 'I've come out of the third stage.'\"",
+      "pali": "Tathā hi panāyasmato sāriputtassa dīgharattaṁ ahaṅkāramamaṅkāramānānusayā susamūhatā. Tasmā āyasmato sāriputtassa na evaṁ hoti: “‘ahaṁ tatiyaṁ jhānaṁ samāpajjāmī’ti vā ‘ahaṁ tatiyaṁ jhānaṁ samāpanno’ti vā ‘ahaṁ tatiyā jhānā vuṭṭhito’ti vā”ti.",
+      "sujato": "“That must be because Venerable Sāriputta has long ago totally eradicated I-making, mine-making, and the underlying tendency to conceit. That’s why it didn’t occur to you: ‘I am entering the third absorption’ or ‘I have entered the third absorption’ or ‘I am emerging from the third absorption’.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn28.3:2.7",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn28.3:2.4",
+        "problem": "\"The underlying tendency to conceit\" is Sujato's exact wording and too scholarly for a plain reader, and the force of \"susamūhatā\" (thoroughly rooted out) should cover all three items.",
+        "pali": "ahaṅkāramamaṅkāramānānusayā susamūhatā",
+        "before": "\"That must be because you rooted out all sense of 'I' and 'mine' long ago, along with the underlying tendency to conceit,\" said Ānanda. \"That's why it never occurred to you, 'I'm entering the third stage,' or 'I've entered the third stage,' or 'I've come out of the third stage.'\""
+      }
+    ],
+    "open_questions": [
+      "2.4-2.6: The Pāli doesn't name the speaker, and its punctuation could make these lines the narrator's comment. I gave them to Ānanda, as Sujato's quotation marks appear to do, because Ānanda says nearly the same words to Sāriputta in SN 21.2. That parallel is from memory and should be checked.",
+      "1.2: The Pāli abbreviates here (…pe…). I filled in only that Ānanda saw Sāriputta coming in the distance and spoke to him, following the fuller opening of SN 28.1 from memory. That opening also tells how Sāriputta collected food and meditated in the forest that day. Should that be added so this talk stands alone?",
+      "1.3: \"Indriyāni\" is translated as \"senses.\" It can also mean the faculties more broadly, or Sāriputta's whole look and bearing.",
+      "2.3 and 2.6: \"Vuṭṭhito\" is a past participle, so I wrote \"I've come out of,\" where Sujato has \"I am emerging from.\"",
+      "In 2.4–2.6 the Pāli names no speaker and refers to Sāriputta in the third person (\"āyasmato sāriputtassa\"). The draft, like Sujato, gives these lines to Ānanda, but they could also be read as the narrator's comment. Should \"said Ānanda\" stay?",
+      "\"Dīgharattaṁ\" with \"susamūhatā\" can mean the rooting out happened long ago or that it has been so for a long time. The draft says \"long ago\". Is that the better reading?"
+    ]
+  }
+}

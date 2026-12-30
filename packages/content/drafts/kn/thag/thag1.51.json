@@ -1,0 +1,57 @@
+{
+  "uid": "thag1.51",
+  "status": "AI draft, not reviewed",
+  "title": "Godhika's Poem: Rain If You Want To",
+  "subtitle": "A monk named Godhika sits in his hut and speaks to the rain. Told in plain modern English.",
+  "pali_name": "Godhikattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "peace",
+    "solitude",
+    "nature",
+    "simple living",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:10:41.096Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0594,
+    "output_tokens": 1375
+  },
+  "passages": [
+    {
+      "from": "thag1.51:1.1",
+      "to": "thag1.51:1.4",
+      "en": "> \"The sky god pours down rain, like a song sung well.  \n> My little hut has a good roof. It's pleasant, and out of the wind.  \n> My mind is steady and perfectly still.  \n> So rain, god, if you want to.\"",
+      "pali": "“Vassati devo yathā sugītaṁ, Channā me kuṭikā sukhā nivātā; Cittaṁ susamāhitañca mayhaṁ, Atha ce patthayasi pavassa devā”ti.",
+      "sujato": "The heavens rain like a sweet song; my hut is roofed and pleasant, sheltered from the wind. My mind is serene: so rain forth, heavens, if you wish."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.51:1.5",
+      "pali": "… Godhiko thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "\"Deva\" can mean the rain god, the sky, or the rain itself. Because the last line speaks to deva directly (\"pavassa devā\"), I chose \"sky god\" in the first line and \"god\" in the last. Sujato has \"the heavens\".",
+      "\"Susamāhita\" is literally \"well concentrated\" or \"well collected\". I used \"steady and perfectly still\". Sujato has \"serene\".",
+      "The verse itself does not name its speaker. Godhika's name comes from the Pāli title (Godhikattheragāthā), so it appears only in the title and subtitle.",
+      "1.1 'devo' / 1.4 'devā': the word means both the rain or sky and the god who sends it. The draft says 'sky god' and then 'god', which keeps the direct address. Should this be kept, or should it be 'sky' in both lines?",
+      "1.1 'yathā sugītaṁ' is literally 'as if well sung'. The draft takes it as describing the sound of the rain, which is the natural reading. Please confirm.",
+      "1.2 'channā' only says the hut is roofed or thatched. 'Has a good roof' is a slight stretch, though it fits the sense of being sheltered. Is it acceptable, or should it be 'My little hut is roofed'?",
+      "The subtitle says Godhika 'sits in his hut'. The verse mentions his hut and speaks to the rain, but does not say he is sitting. Consider 'A monk named Godhika, snug in his hut, speaks to the rain' or simply 'A monk named Godhika speaks to the rain from his hut.'"
+    ]
+  }
+}

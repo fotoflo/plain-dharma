@@ -1,0 +1,74 @@
+{
+  "uid": "an10.140",
+  "status": "AI draft, not reviewed",
+  "title": "What Deserves Blame and What Doesn't",
+  "subtitle": "The Buddha lists ten things that deserve blame, and the ten that don't. Told in plain modern English.",
+  "pali_name": "Sāvajjasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:55:21.047Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0761,
+    "output_tokens": 1787
+  },
+  "passages": [
+    {
+      "from": "an10.140:1.1",
+      "to": "an10.140:1.2",
+      "en": "\"Monks, I'll teach you what deserves blame and what doesn't. Listen and pay close attention, and I'll tell you.",
+      "pali": "“Sāvajjañca vo, bhikkhave, dhammaṁ desessāmi anavajjañca. Taṁ suṇātha …pe…",
+      "sujato": "“I will teach you the blameworthy principle and the blameless principle. …"
+    },
+    {
+      "from": "an10.140:1.3",
+      "to": "an10.140:1.5",
+      "en": "\"What deserves blame?\n\n1. Seeing things wrongly\n2. Living with the wrong intention\n3. Speaking wrongly\n4. Acting wrongly\n5. Earning a living the wrong way\n6. Making the wrong kind of effort\n7. Being mindful in the wrong way\n8. Focusing in the wrong way\n9. The wrong kind of knowledge\n10. The wrong kind of freedom\n\n\"This is what deserves blame.",
+      "pali": "katamo ca, bhikkhave, sāvajjo dhammo? Micchādiṭṭhi …pe… micchāvimutti— ayaṁ vuccati, bhikkhave, sāvajjo dhammo.",
+      "sujato": "And what is the blameworthy principle? Wrong view, wrong purpose, wrong speech, wrong action, wrong livelihood, wrong effort, wrong mindfulness, wrong immersion, wrong knowledge, and wrong freedom. This is called the blameworthy principle."
+    },
+    {
+      "from": "an10.140:1.6",
+      "to": "an10.140:1.8",
+      "en": "\"And what doesn't deserve blame?\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n9. The right kind of knowledge\n10. The right kind of freedom\n\n\"This is what doesn't deserve blame.\"\n\n*(The first eight are often called the Noble Eightfold Path. Here the list goes on to ten, with Right Knowledge and Right Freedom.)*",
+      "pali": "Katamo ca, bhikkhave, anavajjo dhammo? Sammādiṭṭhi …pe… sammāvimutti— ayaṁ vuccati, bhikkhave, anavajjo dhammo”ti.",
+      "sujato": "And what is the blameless principle? Right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, right immersion, right knowledge, and right freedom. This is called the blameless principle.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.140:1.9",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.140:1.1",
+        "problem": "The closing quote mark ends the speech although the Buddha keeps talking in the next passage, and the bare \"Listen\" drops the rest of the stock phrase that the Pāli abbreviates (pay close attention, I will speak).",
+        "pali": "Taṁ suṇātha …pe…",
+        "before": "\"Monks, I'll teach you what deserves blame and what doesn't. Listen.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli gives only the first and last items of each list (micchādiṭṭhi …pe… micchāvimutti, and sammādiṭṭhi …pe… sammāvimutti). The eight in between are filled in from the standard list of ten.",
+      "Segment 1.2 is abbreviated (Taṁ suṇātha …pe…). The usual full opening also has the monks being told to pay close attention and answering 'Yes, sir.' Only 'Listen' is translated, since that is all the text gives here.",
+      "Sāvajja can mean 'blameworthy' or 'faulty'. 'Deserves blame' follows the more literal sense. The singular dhamma ('principle' or 'thing') is rendered as 'what'.",
+      "The house words for the eightfold path do not all say 'right' (sammā), so the exact wrong/right pairing with the first list is less visible in English than in the Pāli.",
+      "Sāvajja can mean 'deserving blame' or more broadly 'faulty'. The draft takes the first sense, which is well supported, but a Pāli reader may want to confirm it."
+    ]
+  }
+}

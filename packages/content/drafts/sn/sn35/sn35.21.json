@@ -1,0 +1,88 @@
+{
+  "uid": "sn35.21",
+  "status": "AI draft, not reviewed",
+  "title": "When the Senses Arise, Suffering Arises",
+  "subtitle": "A very short talk on the eye, ear, nose, tongue, body, and mind, and how suffering comes and goes with them. Told in plain modern English.",
+  "pali_name": "Paṭhamadukkhuppādasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "cause and effect",
+    "sickness",
+    "aging",
+    "death"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:49:28.063Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0833,
+    "output_tokens": 1915
+  },
+  "passages": [
+    {
+      "from": "sn35.21:1.1",
+      "to": "sn35.21:1.1",
+      "en": "The Buddha said to the monks:\n\n\"When the eye arises, continues, is born, and appears, that is suffering arising, sickness continuing, and old age and death appearing.",
+      "pali": "“Yo, bhikkhave, cakkhussa uppādo ṭhiti abhinibbatti pātubhāvo, dukkhasseso uppādo, rogānaṁ ṭhiti, jarāmaraṇassa pātubhāvo.",
+      "sujato": "“Mendicants, the arising, continuation, and manifestation and regeneration of the eye is the arising of suffering, the continuation of diseases, and the manifestation of old age and death."
+    },
+    {
+      "from": "sn35.21:1.2",
+      "to": "sn35.21:1.6",
+      "en": "\"It's the same with the ear, the nose, the tongue, and the body. And when the mind arises, continues, is born, and appears, that is suffering arising, sickness continuing, and old age and death appearing.",
+      "pali": "Yo sotassa …pe… yo ghānassa … yo jivhāya … yo kāyassa … yo manassa uppādo ṭhiti abhinibbatti pātubhāvo, dukkhasseso uppādo, rogānaṁ ṭhiti, jarāmaraṇassa pātubhāvo.",
+      "sujato": "The arising, continuation, and manifestation and regeneration of the ear … nose … tongue … body … and mind is the arising of suffering, the continuation of diseases, and the manifestation of old age and death."
+    },
+    {
+      "from": "sn35.21:2.1",
+      "to": "sn35.21:2.1",
+      "en": "\"But when the eye comes to an end, settles down, and disappears, that is suffering coming to an end, sickness settling down, and old age and death disappearing.",
+      "pali": "Yo ca kho, bhikkhave, cakkhussa nirodho vūpasamo atthaṅgamo, dukkhasseso nirodho, rogānaṁ vūpasamo, jarāmaraṇassa atthaṅgamo.",
+      "sujato": "The cessation, settling, and disappearance of the eye is the cessation of suffering, the settling of diseases, and the disappearance of old age and death."
+    },
+    {
+      "from": "sn35.21:2.2",
+      "to": "sn35.21:2.6",
+      "en": "\"It's the same with the ear, the nose, the tongue, and the body. And when the mind comes to an end, settles down, and disappears, that is suffering coming to an end, sickness settling down, and old age and death disappearing.\"",
+      "pali": "Yo sotassa … yo ghānassa … yo jivhāya … yo kāyassa … yo manassa nirodho vūpasamo atthaṅgamo, dukkhasseso nirodho, rogānaṁ vūpasamo, jarāmaraṇassa atthaṅgamo”ti.",
+      "sujato": "The cessation, settling, and disappearance of the ear, nose, tongue, body, and mind is the cessation of suffering, the settling of diseases, and the disappearance of old age and death.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn35.21:2.7",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn35.21:2.1",
+        "problem": "\"Ceases\" and \"ceasing\" are stiff, echo Sujato's \"cessation\", and differ from the published talks, which say suffering \"ends\".",
+        "pali": "cakkhussa nirodho vūpasamo atthaṅgamo, dukkhasseso nirodho",
+        "before": "\"But when the eye ceases, settles down, and disappears, that is suffering ceasing, sickness settling down, and old age and death disappearing."
+      },
+      {
+        "from": "sn35.21:2.2",
+        "problem": "\"Ceases\" and \"ceasing\" are stiff, echo Sujato's \"cessation\", and need to match the wording used for the eye in the passage before.",
+        "pali": "manassa nirodho vūpasamo atthaṅgamo, dukkhasseso nirodho",
+        "before": "\"It's the same with the ear, the nose, the tongue, and the body. And when the mind ceases, settles down, and disappears, that is suffering ceasing, sickness settling down, and old age and death disappearing.\""
+      }
+    ],
+    "open_questions": [
+      "The opening line 'The Buddha said to the monks' is not in the segments. It is supplied from the address 'bhikkhave' to show who is speaking, as in the published short talks. Please confirm you want it here.",
+      "'Abhinibbatti' is translated 'is born'. It means production or coming into being, often in the sense of rebirth; Sujato has 'regeneration'. The Pāli lists four terms for the arising side but gives only three results (arising, continuing, appearing), so 'is born' has no matching result. The translation keeps that mismatch.",
+      "'Rogānaṁ' is plural, 'diseases'. It is translated 'sickness' for natural English.",
+      "abhinibbatti (1.1, 1.6) is translated \"is born\". It can mean being produced or coming into being, and often refers to rebirth (Sujato: \"regeneration\"). Is \"is born\" the best plain wording when the subject is the eye or the mind?"
+    ]
+  }
+}

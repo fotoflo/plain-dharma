@@ -1,0 +1,75 @@
+{
+  "uid": "an7.41",
+  "status": "AI draft, not reviewed",
+  "title": "Sāriputta, Master of His Mind",
+  "subtitle": "Seven skills that let the monk Sāriputta control his mind, so that it doesn't control him. Told in plain modern English.",
+  "pali_name": "Dutiyavasasutta",
+  "category": "Meditation",
+  "tags": [
+    "focus",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:53:17.186Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0816,
+    "output_tokens": 2160
+  },
+  "passages": [
+    {
+      "from": "an7.41:1.1",
+      "to": "an7.41:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Sāriputta has seven qualities that make him the master of his mind. His mind isn't the master of him. Which seven?",
+      "pali": "“Sattahi, bhikkhave, dhammehi samannāgato sāriputto cittaṁ vase vatteti, no ca sāriputto cittassa vasena vattati. Katamehi sattahi?",
+      "sujato": "“Mendicants, having seven qualities Sāriputta has mastered his mind and is not mastered by it. What seven?"
+    },
+    {
+      "from": "an7.41:1.3",
+      "to": "an7.41:1.3",
+      "en": "1. \"He's skilled in deep focus.\n2. \"He's skilled in going into it.\n3. \"He's skilled in staying in it.\n4. \"He's skilled in coming out of it.\n5. \"He's skilled in what makes it go well.\n6. \"He's skilled in the ground it covers.\n7. \"He's skilled in directing it.\n\n*(Deep focus is samādhi, often called Right Concentration when it's part of the Noble Eightfold Path.)*",
+      "pali": "Idha, bhikkhave, sāriputto samādhikusalo hoti, samādhissa samāpattikusalo, samādhissa ṭhitikusalo, samādhissa vuṭṭhānakusalo, samādhissa kalyāṇakusalo, samādhissa gocarakusalo, samādhissa abhinīhārakusalo hoti.",
+      "sujato": "Sāriputta is skilled at immersion, skilled in entering immersion, skilled in remaining in immersion, skilled in emerging from immersion, skilled in positivity for immersion, skilled in the territory of immersion, and skilled in projecting the mind purified by immersion."
+    },
+    {
+      "from": "an7.41:1.4",
+      "to": "an7.41:1.4",
+      "en": "\"With these seven qualities, Sāriputta is the master of his mind, and his mind isn't the master of him.\"",
+      "pali": "Imehi kho, bhikkhave, sattahi dhammehi samannāgato sāriputto cittaṁ vase vatteti, no ca sāriputto cittassa vasena vattatī”ti.",
+      "sujato": "Having these seven qualities Sāriputta has mastered his mind and is not mastered by it.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.41:1.5",
+      "pali": "Dasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an7.41:1.3",
+        "problem": "Item 7 says he directs \"the mind\" with deep focus, but the Pāli says he directs the focus itself (\"the mind\" comes from Sujato's gloss), and item 6 adds \"knowing\" and turns the range or field of focus into the vague \"where it belongs\".",
+        "pali": "samādhissa gocarakusalo, samādhissa abhinīhārakusalo hoti",
+        "before": "1. \"He's skilled in deep focus.\n2. \"He's skilled in going into it.\n3. \"He's skilled in staying in it.\n4. \"He's skilled in coming out of it.\n5. \"He's skilled in what makes it go well.\n6. \"He's skilled in knowing where it belongs.\n7. \"He's skilled in directing the mind with it.\n\n*(Deep focus is samādhi, often called Right Concentration when it's part of the Noble Eightfold Path.)*"
+      }
+    ],
+    "open_questions": [
+      "samādhissa kalyāṇakusalo (1.3): kalyāṇa means 'good' or 'fine', and the text doesn't explain it here. It could mean skill in what is good about deep focus, or in making it good. I chose 'what makes it go well'. Sujato has 'positivity for immersion'.",
+      "samādhissa gocarakusalo (1.3): gocara is literally a pasture or range, and can mean the objects the mind focuses on or the proper territory of the practice. 'Where it belongs' keeps the sense of territory without settling which is meant.",
+      "samādhissa abhinīhārakusalo (1.3): abhinīhāra is 'directing' or 'projecting'. The Pāli doesn't say what is directed, or toward what. I supplied 'the mind', as in the common phrase cittaṁ abhinīharati. Another reading is directing the focus itself toward higher states.",
+      "The Pāli has no opening line naming the speaker. 'The Buddha said to the monks' is supplied from the address 'bhikkhave', as in the published talks.",
+      "Item 5: the text here reads kalyāṇakusalo (skilled in the good of focus), while similar lists elsewhere read kallita- (fitness or readiness). \"What makes it go well\" sits between the two. Which reading should the translation follow?",
+      "Item 6: gocara (literally pasture or range) can mean the objects focus rests on or the field it moves in. Is \"the ground it covers\" the best plain wording?",
+      "Item 7: abhinīhāra may mean directing focus toward higher states or toward a further purpose such as insight or psychic powers. The Pāli doesn't say which, so \"directing it\" leaves it open."
+    ]
+  }
+}

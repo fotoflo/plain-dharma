@@ -1,0 +1,86 @@
+{
+  "uid": "sn1.76",
+  "status": "AI draft, not reviewed",
+  "title": "What Gets Old and What Doesn't",
+  "subtitle": "A god asks the Buddha a string of riddles, and he answers them one by one. Told in plain modern English.",
+  "pali_name": "Najīratisutta",
+  "category": "Working with your mind",
+  "tags": [
+    "laziness",
+    "desire",
+    "greed",
+    "aging",
+    "money"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:50:50.068Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1256,
+    "output_tokens": 3655
+  },
+  "passages": [
+    {
+      "from": "sn1.76:1.1",
+      "to": "sn1.76:1.6",
+      "heading": "The God's Questions",
+      "en": "> \"What gets old, and what doesn't?  \n> What is called the wrong road?  \n> What blocks the way to good qualities?  \n> What is used up, day and night?  \n> What is the stain on a celibate life?  \n> What is the bath without water?",
+      "pali": "“Kiṁ jīrati kiṁ na jīrati, kiṁsu uppathoti vuccati; Kiṁsu dhammānaṁ paripantho, kiṁsu rattindivakkhayo; Kiṁ malaṁ brahmacariyassa, kiṁ sinānamanodakaṁ.",
+      "sujato": "“What ages, what does not age? What’s called a deviation? What’s a roadblock for skillful qualities? What is ending day and night? What’s the stain of celibacy? What’s the waterless bath?"
+    },
+    {
+      "from": "sn1.76:2.1",
+      "to": "sn1.76:2.4",
+      "en": "> \"How many holes are there in the world  \n> where wealth drains away?  \n> We've come to ask you, sir.  \n> How can we know this?\"",
+      "pali": "Kati lokasmiṁ chiddāni, yattha vittaṁ na tiṭṭhati; Bhagavantaṁ puṭṭhumāgamma, kathaṁ jānemu taṁ mayan”ti.",
+      "sujato": "How many holes are there in the world, where one’s wealth leaks out? We’ve come to ask the worthy sir: how are we to understand this?”"
+    },
+    {
+      "from": "sn1.76:3.1",
+      "to": "sn1.76:4.6",
+      "heading": "The Buddha's Answers",
+      "en": "> \"People's bodies get old.  \n> Their names and family names don't.  \n> Lust is called the wrong road.\n>\n> \"Greed blocks the way to good qualities.  \n> Youth is used up, day and night.  \n> Women are the stain on a celibate life.  \n> This is where people get stuck.  \n> Hard spiritual practice and celibacy:  \n> that is the bath without water.",
+      "pali": "“Rūpaṁ jīrati maccānaṁ, nāmagottaṁ na jīrati; Rāgo uppathoti vuccati. Lobho dhammānaṁ paripantho, Vayo rattindivakkhayo; Itthī malaṁ brahmacariyassa, Etthāyaṁ sajjate pajā; Tapo ca brahmacariyañca, Taṁ sinānamanodakaṁ.",
+      "sujato": "“The physical form of mortals gets old, but their name and clan don’t. Lust is called a deviation, and greed is a roadblock for skillful qualities. Youth is ending day and night. Women are the stain of chastity, to which this generation clings. Fervor and chastity are the waterless bath."
+    },
+    {
+      "from": "sn1.76:5.1",
+      "to": "sn1.76:5.6",
+      "en": "> \"There are six holes in the world  \n> where wealth drains away:  \n> laziness and carelessness,  \n> lack of effort and lack of self-control,  \n> sleepiness and sluggishness.  \n> Those are the holes.  \n> Stay away from them completely.\"",
+      "pali": "Cha lokasmiṁ chiddāni, yattha vittaṁ na tiṭṭhati; Ālasyañca pamādo ca, anuṭṭhānaṁ asaṁyamo; Niddā tandī ca te chidde, sabbaso taṁ vivajjaye”ti.",
+      "sujato": "There are six holes in the world, where one’s wealth leaks out: laziness and negligence, lack of initiative and lack of restraint, sleepiness and sloth. You should completely get rid of these holes!”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.76:2.1",
+        "problem": "The last line repeats Sujato's \"how are we to understand this?\" word for word and is stiff, while the Pāli simply asks how they can know it.",
+        "pali": "kathaṁ jānemu taṁ mayan",
+        "before": "> \"How many holes are there in the world  \n> where wealth drains away?  \n> We've come to ask you, sir.  \n> How are we to understand this?\""
+      }
+    ],
+    "open_questions": [
+      "Speakers (1.1, 3.1): the verses don't name who is speaking. The headings and subtitle identify a god and the Buddha because this talk belongs to the collection of conversations with gods (Devatāsaṁyutta), and the questioner addresses 'Bhagavantaṁ'.",
+      "vittaṁ (2.2, 5.2): the text given reads 'wealth', which I followed. Some editions and translators read cittaṁ, 'mind', which would make these holes where the mind doesn't stay steady.",
+      "rattindivakkhayo (1.4, 4.2): the compound is terse. I took it as what is used up by the passing days and nights, where Sujato has 'ending day and night'.",
+      "vayo (4.2): it can mean youth or the span of life in general. I chose 'youth'; 'life' is also possible.",
+      "dhammānaṁ (1.3, 4.1): the Pāli says only 'dhammas'. I took it as good qualities, as Sujato does.",
+      "tapo (4.5): rendered 'hard spiritual practice'. It could mean austerity in particular, or keen effort in general.",
+      "etthāyaṁ sajjate pajā (4.4): 'pajā' could be 'this generation' or people in general. I chose 'people', and took 'ettha' (here) as pointing back to the line about women.",
+      "2.2 and 5.2: this text reads vittaṁ (wealth), but some editions read cittaṁ (mind), which would give holes \"where the mind doesn't stay steady\". The draft rightly follows the text given; should the variant be noted?",
+      "4.2: vayo can mean youth or a person's span of life. The draft has \"Youth is used up, day and night\"; would \"Life is used up\" be better?",
+      "1.5, 4.3 and 4.5: brahmacariya is taken as celibacy, which suits the line about women, but it can also mean the holy life as a whole. Is celibacy right in all three places?",
+      "1.3 and 4.1: dhammānaṁ is taken as good qualities. The Pāli has no word for \"good\", so a reader of Pāli should confirm this sense."
+    ]
+  }
+}

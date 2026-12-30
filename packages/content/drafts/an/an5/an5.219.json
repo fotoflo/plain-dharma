@@ -1,0 +1,73 @@
+{
+  "uid": "an5.219",
+  "status": "AI draft, not reviewed",
+  "title": "Five Problems with a Fire",
+  "subtitle": "The Buddha lists five things that are bad about a fire. Told in plain modern English.",
+  "pali_name": "Aggisutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "body",
+    "speech"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:38:58.858Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0607,
+    "output_tokens": 1357
+  },
+  "passages": [
+    {
+      "from": "an5.219:1.1",
+      "to": "an5.219:1.2",
+      "en": "\"Monks, there are five problems with a fire. Which five?",
+      "pali": "“Pañcime, bhikkhave, ādīnavā aggismiṁ. Katame pañca?",
+      "sujato": "“Mendicants, there are these five drawbacks of a fire. What five?"
+    },
+    {
+      "from": "an5.219:1.3",
+      "to": "an5.219:1.3",
+      "en": "1. It hurts your eyes.\n2. It spoils your looks.\n3. It makes you weak.\n4. It gets people crowding together more and more.\n5. It starts pointless talk.",
+      "pali": "Acakkhusso, dubbaṇṇakaraṇo, dubbalakaraṇo, saṅgaṇikāpavaḍḍhano, tiracchānakathāpavattaniko hoti.",
+      "sujato": "It’s bad for your eyes. It’s bad for your complexion. It makes you weak. It draws in groups. And it encourages low talk."
+    },
+    {
+      "from": "an5.219:1.4",
+      "to": "an5.219:1.4",
+      "en": "\"Those are the five problems with a fire.\"",
+      "pali": "Ime kho, bhikkhave, pañca ādīnavā aggismin”ti.",
+      "sujato": "These are the five drawbacks of a fire.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.219:1.5",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.219:1.3",
+        "problem": "\"Bad for your skin\" turns a point about looks into one about skin health, and \"It's bad for your eyes\" is Sujato's wording exactly.",
+        "pali": "Acakkhusso, dubbaṇṇakaraṇo",
+        "before": "1. It's bad for your eyes.\n2. It's bad for your skin.\n3. It makes you weak.\n4. It gets people crowding together more and more.\n5. It starts pointless talk."
+      }
+    ],
+    "open_questions": [
+      "dubbaṇṇakaraṇo: literally 'makes one's colour or looks bad'. Vaṇṇa can mean complexion or beauty in general. I used 'bad for your skin', taking it as complexion; 'bad for your looks' is also possible.",
+      "tiracchānakathā: literally 'animal talk', the stock term for idle talk about kings, robbers, food, gossip and so on. I used 'pointless talk', which loses the literal image.",
+      "The Pāli does not say what kind of fire is meant. The crowding and the talk suggest a fire people sit around to keep warm, but I left this unstated in the translation.",
+      "dubbaṇṇakaraṇo: vaṇṇa can mean complexion or looks in general. \"Spoils your looks\" covers both, but a Pāli reader may prefer to name the complexion."
+    ]
+  }
+}

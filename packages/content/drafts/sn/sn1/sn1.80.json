@@ -1,0 +1,71 @@
+{
+  "uid": "sn1.80",
+  "status": "AI draft, not reviewed",
+  "title": "What Lights Up the World?",
+  "subtitle": "Six riddles in verse, about wisdom, cattle, and rain, and their answers. Told in plain modern English.",
+  "pali_name": "Pajjotasutta",
+  "category": "Everyday life",
+  "tags": [
+    "wisdom",
+    "mindfulness",
+    "work",
+    "nature"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:51:13.282Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0892,
+    "output_tokens": 2273
+  },
+  "passages": [
+    {
+      "from": "sn1.80:1.1",
+      "to": "sn1.80:1.4",
+      "en": "> \"What is the lamp in the world?  \n> What in the world stays awake?  \n> Who works alongside those who live by their work?  \n> And what is the path they walk?",
+      "pali": "“Kiṁsu lokasmi pajjoto, kiṁsu lokasmi jāgaro; Kiṁsu kamme sajīvānaṁ, kimassa iriyāpatho.",
+      "sujato": "“What’s the lamp for the world? What in the world is wakeful? Who are one’s work colleagues? What is one’s walk of life?"
+    },
+    {
+      "from": "sn1.80:2.1",
+      "to": "sn1.80:2.4",
+      "en": "> \"What feeds the lazy and the hardworking alike,  \n> the way a mother feeds her child?  \n> What keeps them alive,  \n> all the creatures that live on the earth?\"",
+      "pali": "Kiṁsu alasaṁ analasañca, Mātā puttaṁva posati; Kiṁ bhūtā upajīvanti, Ye pāṇā pathavissitā”ti.",
+      "sujato": "What nurtures the idle and the tireless, like a mother her child? By what do the creatures who live off the earth sustain their life?”"
+    },
+    {
+      "from": "sn1.80:3.1",
+      "to": "sn1.80:3.4",
+      "en": "> \"Wisdom is the lamp in the world.  \n> Mindfulness is what stays awake.  \n> Cattle work alongside those who live by their work,  \n> and the furrow is the path they walk.",
+      "pali": "“Paññā lokasmi pajjoto, sati lokasmi jāgaro; Gāvo kamme sajīvānaṁ, sītassa iriyāpatho.",
+      "sujato": "“Wisdom is the lamp for the world. Mindfulness in the world is wakeful. Cattle are one’s work colleagues, and the furrow is one’s walk of life."
+    },
+    {
+      "from": "sn1.80:4.1",
+      "to": "sn1.80:4.4",
+      "en": "> \"Rain feeds the lazy and the hardworking alike,  \n> the way a mother feeds her child.  \n> Rain keeps them alive,  \n> all the creatures that live on the earth.\"",
+      "pali": "Vuṭṭhi alasaṁ analasañca, Mātā puttaṁva posati; Vuṭṭhiṁ bhūtā upajīvanti, Ye pāṇā pathavissitā”ti.",
+      "sujato": "Rain nurtures the idle and the tireless, like a mother her child. The creatures who live off the earth sustain their life by rain.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.3 and 3.3, \"kamme sajīvānaṁ\": this can mean companions in work (Sujato's \"work colleagues\") or those who live together by their work. The draft keeps both ideas: cattle work alongside people who live by their work.",
+      "1.4 and 3.4, \"assa iriyāpatho\": \"iriyāpatha\" is literally a way of moving or posture, and here probably also means a way of making a living. \"Assa\" (\"his\") is singular and could refer to the farmer or to the ox. The draft uses \"the path they walk\", which leaves this open. \"Sītassa\" is read as the furrow (sītā) plus \"assa\", not as \"sīta\", cold.",
+      "The Pāli given here doesn't name the speakers. In this part of the collection the questions are usually taken to come from a god and the answers from the Buddha. The draft leaves them unnamed. Should a short note say who is speaking?",
+      "sn1.80:1.3 and 3.3, \"kamme sajīvānaṁ\": the draft takes this as people who live by their work, with cattle as their companions in it, which is how the commentary is usually understood. It could also be read as \"those who share one's life at work\". Is the draft's reading the one to keep?",
+      "sn1.80:1.4 and 3.4, \"iriyāpatho\": the word means a way of moving or carrying oneself, and here probably also a way of making a living. \"The path they walk\" keeps the image of the furrow, but a reader may miss the livelihood sense, or take \"they\" in the answer to mean the cattle rather than the people (Pāli \"assa\", singular). Is that acceptable?",
+      "The segments do not name the speakers. In this part of the Saṁyutta the questions are normally put by a deity and answered by the Buddha. Should the page say so, given that the text here does not?"
+    ]
+  }
+}

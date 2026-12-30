@@ -1,0 +1,63 @@
+{
+  "uid": "sn2.13",
+  "status": "AI draft, not reviewed",
+  "title": "Reaching the Heart's Goal",
+  "subtitle": "A young god visits the Buddha late at night and speaks a verse about what a monk should be. Told in plain modern English.",
+  "pali_name": "Dīghalaṭṭhisutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "freedom",
+    "impermanence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:53:18.532Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0801,
+    "output_tokens": 1943
+  },
+  "passages": [
+    {
+      "from": "sn2.13:1.1",
+      "to": "sn2.13:1.2",
+      "en": "The Buddha was staying near Rājagaha, in the Bamboo Grove, at a place where people fed the squirrels.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā rājagahe viharati veḷuvane kalandakanivāpe.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Rājagaha in the Bamboo Grove, the squirrels’ feeding ground."
+    },
+    {
+      "from": "sn2.13:1.3",
+      "to": "sn2.13:1.4",
+      "en": "Late one night, a young god named Dīghalaṭṭhi came to see him. He was dazzlingly beautiful, and his light filled the whole Bamboo Grove. He bowed to the Buddha, stood to one side, and spoke this verse in front of him:",
+      "pali": "Atha kho dīghalaṭṭhi devaputto abhikkantāya rattiyā abhikkantavaṇṇo kevalakappaṁ veḷuvanaṁ obhāsetvā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ aṭṭhāsi. Ekamantaṁ ṭhito kho dīghalaṭṭhi devaputto bhagavato santike imaṁ gāthaṁ abhāsi:",
+      "sujato": "Then, late at night, the glorious godling Dīghalaṭṭhi, lighting up the entire Bamboo Grove, went up to the Buddha, bowed, stood to one side, and spoke this verse in the Buddha’s presence:"
+    },
+    {
+      "from": "sn2.13:2.1",
+      "to": "sn2.13:2.4",
+      "en": "> \"A monk should meditate, his mind set free,  \n> if he wants to reach his heart's goal.  \n> Knowing how the world arises and passes away,  \n> good-hearted, not leaning on anything, he has that as his reward.\"",
+      "pali": "“Bhikkhu siyā jhāyī vimuttacitto, Ākaṅkhe ce hadayassānupattiṁ; Lokassa ñatvā udayabbayañca, Sucetaso anissito tadānisaṁso”ti.",
+      "sujato": "“If a mendicant is a meditator, freed in mind, and if they desire the heart’s fulfillment— having known the arising and passing of the world, good-hearted, independent, that is their reward.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "2.1: \"siyā\" can mean \"should be\" or \"might be / if he is\". I read it as \"should be\", with the \"if\" (ce) belonging only to the second line. Sujato extends the \"if\" over both lines.",
+      "2.4: \"tadānisaṁso\" can mean that the heart's goal is the monk's reward, or that he is intent on it as the benefit he seeks. I chose \"has that as his reward\", taking \"that\" to be the heart's goal in line 2.",
+      "2.2: \"hadayassānupatti\" is literally \"the heart's attainment\". It is commonly understood to mean full awakening (arahantship), but the verse doesn't say so, so I left it as \"his heart's goal\".",
+      "2.1: `siyā` can be read as \"should be\" (the draft's reading: a monk should meditate, his mind set free) or as \"if a monk were\" (Sujato's reading). The draft's reading suits the single `ce` in 2.2, but a Pāli reader should confirm it.",
+      "2.4: `tadānisaṁso` can mean that he has that as his reward (the draft) or that he is intent on that as the benefit he seeks. It is also open whether `tad` points back to the heart's goal (`hadayassānupatti`) or to the state described in the last two lines. The draft leaves this open.",
+      "2.1: `vimuttacitto` may mean a mind already fully freed, or a mind freed through meditation while the final goal, `hadayassānupatti`, is still ahead. The draft's \"his mind set free\" allows both."
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "uid": "sn23.19",
+  "status": "AI draft, not reviewed",
+  "title": "Things That Run Out",
+  "subtitle": "A monk named Rādha asks the Buddha which things are sure to come to an end. Told in plain modern English.",
+  "pali_name": "Khayadhammasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:22:11.121Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.073,
+    "output_tokens": 1752
+  },
+  "passages": [
+    {
+      "from": "sn23.19:1.1",
+      "to": "sn23.19:1.4",
+      "en": "The Buddha was staying at Sāvatthī. A monk named Rādha sat down to one side and asked him:\n\n\"Sir, people talk about things that are 'bound to end.' What is it that's bound to end?\"",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho āyasmā rādho bhagavantaṁ etadavoca: “‘khayadhammo, khayadhammo’ti, bhante, vuccati. Katamo nu kho, bhante, khayadhammo”ti?",
+      "sujato": "At Sāvatthī. Seated to one side, Venerable Rādha said to the Buddha: “Sir, they speak of a ‘liability to end’. What has a liability to end?”"
+    },
+    {
+      "from": "sn23.19:1.5",
+      "to": "sn23.19:1.5",
+      "en": "\"The body is bound to end, Rādha. Feelings are bound to end. Perceptions are bound to end. Impulses are bound to end. Awareness is bound to end.",
+      "pali": "“Rūpaṁ kho, rādha, khayadhammo, vedanā khayadhammo, saññā khayadhammo, saṅkhārā khayadhammo, viññāṇaṁ khayadhammo.",
+      "sujato": "“Rādha, form, feeling, perception, choices, and consciousness have a liability to end."
+    },
+    {
+      "from": "sn23.19:1.6",
+      "to": "sn23.19:1.7",
+      "en": "\"When a well-taught student of the noble ones sees this, they lose their fascination with the body, feelings, perceptions, impulses, and awareness. When the fascination goes, wanting fades away. When wanting fades away, they're free. And when they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "Evaṁ passaṁ …pe… nāparaṁ itthattāyāti pajānātī”ti.",
+      "sujato": "Seeing this … They understand: ‘… there is nothing further for this place.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn23.19:1.8",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Khayadhamma: 'dhamma' at the end of the compound is read as 'having the nature of, subject to', so 'bound to end'. It could also be read as 'a thing that ends'. The meaning here is much the same.",
+      "The Pāli abbreviates 1.6 with …pe…. The missing steps are filled in from the standard passage used across the Saṁyutta (sutavā ariyasāvako … nibbindati, virajjati, vimuccati, vimuttamiti ñāṇaṁ hoti). Please check this against the full wording earlier in SN 23.",
+      "Nibbindati is given as 'lose their fascination'. Other translators use 'grow disillusioned' or 'feel revulsion', which are stronger.",
+      "Nāparaṁ itthattāya literally means something like 'nothing further for this state of existence'. The house wording 'there is no more becoming' from the published talks is used for consistency.",
+      "Khayadhamma is rendered 'bound to end'. The neighbouring talks to Rādha use vayadhamma (SN 23.20) and nirodhadhamma (SN 23.22), so an editor may want to keep 'end' for nirodha and use 'run out' or 'wear away' for khaya, as the title already does.",
+      "The Pāli abbreviates with …pe… at 1.6. The draft fills it with the standard formula (nibbindati, virajjati, vimuccati, vimuttamiti ñāṇaṁ). 'Lose their fascination with' for nibbindati is on the mild side, since the word can also mean being fed up or disenchanted. Is it strong enough?"
+    ]
+  }
+}

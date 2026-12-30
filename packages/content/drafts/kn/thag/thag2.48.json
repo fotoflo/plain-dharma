@@ -1,0 +1,59 @@
+{
+  "uid": "thag2.48",
+  "status": "AI draft, not reviewed",
+  "title": "Vajjita: No More Lives to Come",
+  "subtitle": "A monk named Vajjita looks back on many lives of wandering, and how they ended. Told in plain modern English.",
+  "pali_name": "Vajjitattheragāthā",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:15:44.574Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0642,
+    "output_tokens": 1424
+  },
+  "passages": [
+    {
+      "from": "thag2.48:1.1",
+      "to": "thag2.48:1.4",
+      "en": "> \"I wandered on for a long, long time,  \n> going round from one kind of rebirth to another.  \n> I didn't see the noble truths.  \n> I was an ordinary person, and blind.\n\n*(The noble truths are four: suffering, where it comes from, how it ends, and the way there.)*",
+      "pali": "“Saṁsaraṁ dīghamaddhānaṁ, gatīsu parivattisaṁ; Apassaṁ ariyasaccāni, andhabhūto puthujjano.",
+      "sujato": "Transmigrating for such a long time, I’ve cycled through various states of rebirth, not seeing the noble truths, a blind, unenlightened person."
+    },
+    {
+      "from": "thag2.48:2.1",
+      "to": "thag2.48:2.4",
+      "en": "> \"Then I took care in my practice,  \n> and all that wandering was torn down.  \n> Every kind of rebirth is cut off.  \n> Now there is no more life to come.\"",
+      "pali": "Tassa me appamattassa, saṁsārā vinaḷīkatā; Sabbā gatī samucchinnā, natthi dāni punabbhavo”ti.",
+      "sujato": "But when I became heedful, transmigrations were mown down. All states of rebirth are cut off; now there’ll be no more future lives."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.48:2.5",
+      "pali": "… Vajjito thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "2.2 vinaḷīkatā: the word is rare. It is usually explained as 'made reedless', like a reed bed that has been cut down or uprooted, and so 'destroyed'. Sujato has 'mown down'. I used 'torn down', which keeps the sense of destruction but not the reed image.",
+      "2.2 saṁsārā is plural ('wanderings' or 'transmigrations'). I used 'all that wandering' to keep the sense of many rounds in natural English.",
+      "1.2 and 2.3 gati means a destination or realm that one is reborn into. I used 'kind of rebirth' in both places so the link between the two verses stays visible.",
+      "The note naming the four noble truths is not in the Pāli. It is there for readers new to the term and can be cut.",
+      "2.2 vinaḷīkatā: the word seems to contain naḷa (reed), so literally something like 'made reedless', and is used to mean 'destroyed'. The draft's 'torn down' gives the sense but may suggest a building. Should the reed image be kept, or a neutral word such as 'destroyed' be used?"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "uid": "sn1.66",
+  "status": "AI draft, not reviewed",
+  "title": "What Strikes the World Down",
+  "subtitle": "Four short questions about the state of the world, and four short answers. Told in plain modern English.",
+  "pali_name": "Attahatasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "death",
+    "aging",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:49:26.575Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0687,
+    "output_tokens": 1702
+  },
+  "passages": [
+    {
+      "from": "sn1.66:1.1",
+      "to": "sn1.66:1.4",
+      "en": "> \"What strikes the world down?  \n> What surrounds it?  \n> What arrow has pierced it?  \n> What keeps it always smoking?\"",
+      "pali": "“Kenassubbhāhato loko, kenassu parivārito; Kena sallena otiṇṇo, kissa dhūpāyito sadā”ti.",
+      "sujato": "“By what is the world beaten down? By what is it surrounded? What dart has laid it low? With what is it always fuming?”"
+    },
+    {
+      "from": "sn1.66:2.1",
+      "to": "sn1.66:2.4",
+      "en": "> \"Death strikes the world down.  \n> Old age surrounds it.  \n> The arrow of craving has pierced it.  \n> Wanting keeps it always smoking.\"",
+      "pali": "“Maccunābbhāhato loko, jarāya parivārito; Taṇhāsallena otiṇṇo, icchādhūpāyito sadā”ti.",
+      "sujato": "“The world is beaten down by death. It’s surrounded by old age. The dart of craving has laid it low. It’s always fuming with desire.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.66:1.1",
+        "problem": "\"What has it surrounded?\" reads most naturally as asking what the world has surrounded, which reverses the meaning: the world is the thing being surrounded.",
+        "pali": "kenassu parivārito",
+        "before": "> \"What strikes the world down?  \n> What has it surrounded?  \n> What arrow has pierced it?  \n> What keeps it always smoking?\""
+      },
+      {
+        "from": "sn1.66:2.1",
+        "problem": "The second line needs to match the corrected question, since the Pāli answer repeats the question's wording exactly.",
+        "pali": "jarāya parivārito",
+        "before": "> \"Death strikes the world down.  \n> Old age has it surrounded.  \n> The arrow of craving has pierced it.  \n> Wanting keeps it always smoking.\""
+      }
+    ],
+    "open_questions": [
+      "Speakers: the segments given do not name who asks or who answers. In this part of the collection it is normally a god asking and the Buddha answering, but the text here does not say so, so the translation leaves the speakers unnamed. An editor may want to add a note.",
+      "1.1 and 2.1, abbhāhato: literally 'struck' or 'assailed'. I chose 'strikes down', which is close to Sujato's 'beaten down'. A milder reading is 'attacked' or 'afflicted'.",
+      "1.3 and 2.3, sallena otiṇṇo: otiṇṇo literally means 'entered' or 'beset', so the arrow has gone into the world. I used 'pierced'. Sujato has 'laid it low'.",
+      "1.4 and 2.4, dhūpāyito: from the word for smoke. It can be read as 'made to smoke' or 'smoking, smouldering', or as 'clouded with smoke'. I chose 'keeps it always smoking' to keep the image literal.",
+      "dhūpāyito: is the image of the world giving off smoke, as the draft has it, or of it being smoked or fumigated by something else, or burning? \"Always smoking\" keeps the image, but a Pāli reader should confirm it."
+    ]
+  }
+}

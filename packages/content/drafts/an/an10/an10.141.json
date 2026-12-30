@@ -1,0 +1,86 @@
+{
+  "uid": "an10.141",
+  "status": "AI draft, not reviewed",
+  "title": "What Leads to Regret",
+  "subtitle": "Ten things that will torment you when they're wrong, and won't when they're right. Told in plain modern English.",
+  "pali_name": "Tapanīyasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:55:26.361Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0913,
+    "output_tokens": 2553
+  },
+  "passages": [
+    {
+      "from": "an10.141:1.1",
+      "to": "an10.141:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Monks, I'll teach you what leads to burning regret, and what doesn't. Listen and pay close attention, and I'll speak.",
+      "pali": "“Tapanīyañca vo, bhikkhave, dhammaṁ desessāmi atapanīyañca. Taṁ suṇātha …pe…",
+      "sujato": "“I will teach you the mortifying principle and the unmortifying. …"
+    },
+    {
+      "from": "an10.141:1.3",
+      "to": "an10.141:1.5",
+      "en": "\"What leads to burning regret?\n\n1. Seeing things wrongly\n2. Living with the wrong intention\n3. Speaking wrongly\n4. Acting wrongly\n5. Earning a living the wrong way\n6. Making the wrong kind of effort\n7. Being mindful in the wrong way\n8. Focusing in the wrong way\n9. Wrong knowledge\n10. Wrong freedom\n\n\"That, monks, is what's called leading to burning regret.",
+      "pali": "katamo ca, bhikkhave, tapanīyo dhammo? Micchādiṭṭhi …pe… micchāvimutti— ayaṁ vuccati, bhikkhave, tapanīyo dhammo.",
+      "sujato": "And what is the mortifying principle? Wrong view, wrong purpose, wrong speech, wrong action, wrong livelihood, wrong effort, wrong mindfulness, wrong immersion, wrong knowledge, and wrong freedom. This is called the mortifying principle."
+    },
+    {
+      "from": "an10.141:1.6",
+      "to": "an10.141:1.8",
+      "en": "\"And what doesn't lead to burning regret?\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n9. Right knowledge\n10. Right freedom\n\n\"That, monks, is what's called not leading to burning regret.\"\n\n*(The first eight are often called the Noble Eightfold Path.)*",
+      "pali": "Katamo ca, bhikkhave, atapanīyo dhammo? Sammādiṭṭhi …pe… sammāvimutti— ayaṁ vuccati, bhikkhave, atapanīyo dhammo”ti.",
+      "sujato": "And what is the unmortifying principle? Right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, right immersion, right knowledge, and right freedom. This is called the unmortifying principle.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.141:1.9",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.141:1.1",
+        "problem": "The closing quote mark ends the Buddha's speech here, but he goes on speaking in the next passage, so it wrongly suggests a break or a change of speaker.",
+        "pali": "Taṁ suṇātha …pe… katamo ca, bhikkhave, tapanīyo dhammo?",
+        "before": "The Buddha said to the monks:\n\n\"Monks, I'll teach you what leads to burning regret, and what doesn't. Listen and pay close attention, and I'll speak.\""
+      },
+      {
+        "from": "an10.141:1.3",
+        "problem": "\"This is called what leads to burning regret\" is stiff and hard to follow on first reading, and the list switches between plain phrases and bare \"Wrong speech\" labels, which hides how each item pairs with its opposite in the second list.",
+        "pali": "Micchādiṭṭhi …pe… micchāvimutti— ayaṁ vuccati, bhikkhave, tapanīyo dhammo.",
+        "before": "\"What leads to burning regret?\n\n1. Seeing things wrongly\n2. Living with the wrong intention\n3. Wrong speech\n4. Wrong action\n5. Earning a living the wrong way\n6. Wrong effort\n7. Wrong mindfulness\n8. Focusing in the wrong way\n9. Wrong knowledge\n10. Wrong freedom\n\n\"This is called what leads to burning regret."
+      },
+      {
+        "from": "an10.141:1.6",
+        "problem": "\"This is called what doesn't lead to burning regret\" is stiff and hard to follow on first reading.",
+        "pali": "ayaṁ vuccati, bhikkhave, atapanīyo dhammo",
+        "before": "\"And what doesn't lead to burning regret?\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n9. Right knowledge\n10. Right freedom\n\n\"This is called what doesn't lead to burning regret.\"\n\n*(The first eight are often called the Noble Eightfold Path.)*"
+      }
+    ],
+    "open_questions": [
+      "Tapanīya literally means 'burning' or 'tormenting'. It is taken here as the burning of remorse, in line with Sujato's 'mortifying' and the use of the word elsewhere for what a person later regrets. A broader sense, 'what causes torment', is also possible.",
+      "The Pāli abbreviates the opening (…pe…). It has been filled in with the standard formula, 'Listen and pay close attention, and I'll speak.' The speaker line, 'The Buddha said to the monks', is also supplied, since the text starts directly with his words to the monks.",
+      "The Pāli abbreviates both lists, giving only the first and last items. The eight items between them are filled in from the standard tenfold list, as Sujato does.",
+      "Micchāvimutti, 'wrong freedom', is kept literal. It is usually understood as believing you are free when you are not, but the text does not explain it.",
+      "Tapanīya literally means something that burns or torments. \"Burning regret\" follows the sense of remorse over what one has done, as in AN 2.3. Should it stay that specific, or be the broader \"torment\"?"
+    ]
+  }
+}

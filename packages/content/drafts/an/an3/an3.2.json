@@ -1,0 +1,72 @@
+{
+  "uid": "an3.2",
+  "status": "AI draft, not reviewed",
+  "title": "How to Tell a Fool from a Wise Person",
+  "subtitle": "The Buddha names the three things that show who is a fool and who is wise. Told in plain modern English.",
+  "pali_name": "Lakkhaṇasutta",
+  "category": "Everyday life",
+  "tags": [
+    "wisdom",
+    "karma",
+    "speech"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T21:02:16.273Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0701,
+    "output_tokens": 1278
+  },
+  "passages": [
+    {
+      "from": "an3.2:1.1",
+      "to": "an3.2:1.1",
+      "en": "The Buddha said to the monks:\n\n\"What marks a fool is what they do. What marks a wise person is what they do. Wisdom shows in how someone acts.",
+      "pali": "“Kammalakkhaṇo, bhikkhave, bālo, kammalakkhaṇo paṇḍito, apadānasobhanī paññāti.",
+      "sujato": "“A fool is characterized by their deeds, and an astute person is characterized by their deeds, for wisdom shines in its traces."
+    },
+    {
+      "from": "an3.2:1.2",
+      "to": "an3.2:1.5",
+      "en": "\"You can know a fool by three things. Which three?\n\n1. They do bad things with their body.\n2. They say bad things.\n3. They think bad things.\n\n\"Those are the three things by which you can know a fool.",
+      "pali": "Tīhi, bhikkhave, dhammehi samannāgato bālo veditabbo. Katamehi tīhi? Kāyaduccaritena, vacīduccaritena, manoduccaritena. Imehi kho, bhikkhave, tīhi dhammehi samannāgato bālo veditabbo.",
+      "sujato": "A fool is known by three things. What three? Bad conduct by way of body, speech, and mind. These are the three things by which a fool is known."
+    },
+    {
+      "from": "an3.2:2.1",
+      "to": "an3.2:2.4",
+      "en": "\"You can know a wise person by three things. Which three?\n\n1. They do good things with their body.\n2. They say good things.\n3. They think good things.\n\n\"Those are the three things by which you can know a wise person.",
+      "pali": "Tīhi, bhikkhave, dhammehi samannāgato paṇḍito veditabbo. Katamehi tīhi? Kāyasucaritena, vacīsucaritena, manosucaritena. Imehi kho, bhikkhave, tīhi dhammehi samannāgato paṇḍito veditabbo.",
+      "sujato": "An astute person is known by three things. What three? Good conduct by way of body, speech, and mind. These are the three things by which an astute person is known."
+    },
+    {
+      "from": "an3.2:3.1",
+      "to": "an3.2:3.3",
+      "en": "\"So train yourselves like this, monks: 'We'll stay away from the three things that mark a fool. We'll take up the three things that mark a wise person, and live by them.'\n\n\"That's how you should train.\"",
+      "pali": "Tasmātiha, bhikkhave, evaṁ sikkhitabbaṁ: ‘yehi tīhi dhammehi samannāgato bālo veditabbo te tayo dhamme abhinivajjetvā, yehi tīhi dhammehi samannāgato paṇḍito veditabbo te tayo dhamme samādāya vattissāmā’ti. Evañhi vo, bhikkhave, sikkhitabban”ti.",
+      "sujato": "So you should train like this: ‘We will shun the three things by which a fool is known, and we will proceed having undertaken the three things by which an astute person is known.’ That’s how you should train.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.2:3.4",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.1 apadānasobhanī paññāti: the reading and meaning are uncertain. Apadāna can mean conduct or the traces that deeds leave behind, and editions may differ on the wording. I took it as 'wisdom shines in conduct', which fits the kammalakkhaṇo statements before it. Sujato has 'wisdom shines in its traces'.",
+      "1.1 The opening 'The Buddha said to the monks' is not in the segments supplied. It is added to identify the speaker, following the published talks, and is supported by the address 'bhikkhave'.",
+      "an3.2:1.1 'apadānasobhanī paññā': the compound is rare and its reading is uncertain. The draft takes apadāna as a person's conduct ('Wisdom shows in how someone acts'), which fits the context. Sujato takes it as 'traces'. Should the image in sobhanī ('shines', 'is beautiful') be kept, for example 'Wisdom shines in how someone acts'?"
+    ]
+  }
+}

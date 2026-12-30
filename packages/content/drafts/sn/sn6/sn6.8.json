@@ -1,0 +1,64 @@
+{
+  "uid": "sn6.8",
+  "status": "AI draft, not reviewed",
+  "title": "About Katamodakatissaka",
+  "subtitle": "Two gods stand at the Buddha's door, and one speaks a verse about a monk who judges what can't be measured. Told in plain modern English.",
+  "pali_name": "Katamodakatissasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "gods",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:12:08.485Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0916,
+    "output_tokens": 2585
+  },
+  "passages": [
+    {
+      "from": "sn6.8:1.1",
+      "to": "sn6.8:1.3",
+      "en": "The Buddha was at Sāvatthī. He had gone off by himself to meditate for the day.\n\nTwo gods, Subrahmā and Suddhāvāsa, came to see him. Each was a brahmā, a high god, who lived on his own. They went up to where the Buddha was and stood at the door, one by each doorpost.",
+      "pali": "Sāvatthinidānaṁ. Tena kho pana samayena bhagavā divāvihāragato hoti paṭisallīno. Atha kho subrahmā ca paccekabrahmā suddhāvāso ca paccekabrahmā yena bhagavā tenupasaṅkamiṁsu; upasaṅkamitvā paccekaṁ dvārabāhaṁ nissāya aṭṭhaṁsu.",
+      "sujato": "At Sāvatthī. Now at that time the Buddha had gone into retreat for the day’s meditation. Then the independent divinities Subrahmā and Suddhāvāsa went to the Buddha and stationed themselves one by each door-post."
+    },
+    {
+      "from": "sn6.8:1.4",
+      "to": "sn6.8:2.4",
+      "en": "Then, in front of the Buddha, Suddhāvāsa spoke this verse about a monk named Katamodakatissaka:\n\n> \"Who here, if they were wise, would pass judgment,  \n> measuring someone who can't be measured?  \n> Whoever measures someone who can't be measured  \n> is in the dark, I think, and has no wisdom.\"",
+      "pali": "Atha kho suddhāvāso paccekabrahmā katamodakatissakaṁ bhikkhuṁ ārabbha bhagavato santike imaṁ gāthaṁ abhāsi: “Appameyyaṁ paminanto, Kodha vidvā vikappaye; Appameyyaṁ pamāyinaṁ, Nivutaṁ taṁ maññe akissavan”ti.",
+      "sujato": "Then Suddhāvāsa spoke this verse about the mendicant Katamorakatissaka in the Buddha’s presence: “What wise person here would judge the immeasurable by measuring them? I think anyone who’d do such a thing is an ignoramus, shrouded.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn6.8:1.4",
+        "problem": "The verse dropped 'here' and merged measuring with passing judgment, varied a phrase the Pāli repeats exactly, and used stiff or unclear wording ('Who that is wise', 'the measureless', 'closed in').",
+        "pali": "Appameyyaṁ paminanto, kodha vidvā vikappaye; appameyyaṁ pamāyinaṁ, nivutaṁ taṁ maññe akissavaṁ",
+        "before": "Then, in front of the Buddha, Suddhāvāsa spoke this verse about a monk named Katamodakatissaka:\n\n> \"Who that is wise would try to size up  \n> someone who can't be measured?  \n> Whoever measures the measureless  \n> is closed in, I think, and a fool.\""
+      }
+    ],
+    "open_questions": [
+      "Appameyyaṁ ('the immeasurable') could be a person or a thing. I took it as a person, an awakened one who can't be measured, as the commentary on the neighbouring verse about Kokālika does. The Pāli does not say so outright.",
+      "The monk's name varies between editions: Katamodakatissaka in the Pāli given here, Katamorakatissaka in Sujato's English. I followed the Pāli given.",
+      "Paccekabrahmā is rendered as a brahmā 'who lived on his own'. The exact sense is uncertain: it may mean independent, solitary, or without a retinue.",
+      "Akissavaṁ is a rare word. I followed the usual explanation, 'without wisdom', and rendered it 'a fool'. Nivutaṁ ('closed in') means hindered or shrouded; the verse does not say by what.",
+      "paccekabrahmā (1.3): the draft takes pacceka as a brahmā who 'lived on his own'. It could instead mean independent, with no retinue or not under another brahmā. Is 'lived on his own' the best plain wording?",
+      "appameyyaṁ (2.1, 2.3): this is read as a person who can't be measured, meaning an awakened one, as the commentary is understood to take it. The grammar would also allow 'what can't be measured'. Should the verse stay with the person?",
+      "nivutaṁ (2.4) literally means covered, shrouded or obstructed, and the verse doesn't say by what. Is 'in the dark' acceptable, or should it be closer to 'covered over'?",
+      "akissavaṁ (2.4) is a rare word, taken here in the traditional sense of 'without wisdom'. Please confirm the reading."
+    ]
+  }
+}

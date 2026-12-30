@@ -1,0 +1,69 @@
+{
+  "uid": "sn48.33",
+  "status": "AI draft, not reviewed",
+  "title": "Fully Awakened, Through Five Kinds of Feeling",
+  "subtitle": "A short talk on understanding five kinds of feeling completely, and being free. Told in plain modern English.",
+  "pali_name": "Arahantasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "happiness",
+    "pain",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:56:08.680Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0866,
+    "output_tokens": 2336
+  },
+  "passages": [
+    {
+      "from": "sn48.33:1.1",
+      "to": "sn48.33:1.3",
+      "en": "\"Monks, there are these five faculties. Which five?\n\n1. Pleasure\n2. Pain\n3. Happiness\n4. Sadness\n5. Equanimity\n\n*(A faculty is a power at work in us. Here, pleasure and pain are felt in the body, and happiness and sadness in the mind. Equanimity is feeling neither one way nor the other, in body or mind.)*",
+      "pali": "“Pañcimāni, bhikkhave, indriyāni. Katamāni pañca? Sukhindriyaṁ, dukkhindriyaṁ, somanassindriyaṁ, domanassindriyaṁ, upekkhindriyaṁ.",
+      "sujato": "“Mendicants, there are these five faculties. What five? The faculties of pleasure, pain, happiness, sadness, and equanimity."
+    },
+    {
+      "from": "sn48.33:1.4",
+      "to": "sn48.33:1.5",
+      "en": "\"Take a monk who has truly understood five things about these faculties: how they arise, how they pass away, what's enjoyable about them, what's wrong with them, and how to escape them. Because he understands this, he's free, holding on to nothing.\n\n\"That monk is called fully awakened. The deep flaws that stained his mind are gone. He has lived the holy life and done what had to be done. He has put down the burden and reached his own true goal. He has completely ended the chains that tie him to being born again. He is free, because he has understood rightly.\"\n\n*(The Pāli word for someone like this is \"arahant.\")*",
+      "pali": "Yato kho, bhikkhave, bhikkhu imesaṁ pañcannaṁ indriyānaṁ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṁ viditvā anupādāvimutto hoti— ayaṁ vuccati, bhikkhave, bhikkhu arahaṁ khīṇāsavo vusitavā katakaraṇīyo ohitabhāro anuppattasadattho parikkhīṇabhavasaṁyojano sammadaññāvimutto”ti.",
+      "sujato": "A mendicant comes to be freed by not grasping after truly understanding these five faculties’ origin, disappearance, gratification, drawback, and escape. Such a mendicant is called a perfected one, with defilements ended, who has completed the spiritual journey, done what had to be done, laid down the burden, achieved their heart’s goal, utterly ended the fetter of continued existence, and is rightly freed through enlightenment.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn48.33:1.6",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn48.33:1.4",
+        "problem": "The last phrase says he is freed through right understanding, but the draft split it into two separate facts (\"He understands rightly, and he is free\") and lost the link between them.",
+        "pali": "sammadaññāvimutto",
+        "before": "\"Take a monk who has truly understood five things about these faculties: how they arise, how they pass away, what's enjoyable about them, what's wrong with them, and how to escape them. Because he understands this, he's free, holding on to nothing.\n\n\"That monk is called fully awakened. The deep flaws that stained his mind are gone. He has lived the holy life and done what had to be done. He has put down the burden and reached his own true goal. He has completely ended the chains that tie him to being born again. He understands rightly, and he is free.\"\n\n*(The Pāli word for someone like this is \"arahant.\")*"
+      }
+    ],
+    "open_questions": [
+      "Indriya is kept as \"faculties\", explained in a note as powers at work in us. The body/mind explanation of the five comes from the analysis in nearby suttas (SN 48.36-38), not from this one. Is the note acceptable, or is a plainer house word preferred?",
+      "Āsava (in khīṇāsavo) is given as \"the deep flaws that stained his mind\". The Pāli word literally suggests an inflow or outflow, and there is no house word for it yet.",
+      "Sadattha (in anuppattasadattho) can be read as \"one's own goal\" (sa + attha) or \"the true goal\" (sad + attha). \"His own true goal\" covers both; Sujato has \"heart's goal\".",
+      "Anupādāvimutto is read as \"freed by not clinging\", and given as \"free, holding on to nothing\".",
+      "In sammadaññāvimutto, does sammā (\"rightly\") go with the understanding (\"freed through right understanding\") or with the freedom (\"rightly freed through understanding\")? The correction follows the first reading; Sujato follows the second.",
+      "Upekkhā here is the neutral kind of feeling, as the note explains (compare SN 48.36). Should the list item say \"Equanimity\" or something plainer, such as \"Neutral feeling\"?"
+    ]
+  }
+}

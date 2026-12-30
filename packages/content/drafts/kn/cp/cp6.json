@@ -1,0 +1,89 @@
+{
+  "uid": "cp6",
+  "status": "AI draft, not reviewed",
+  "title": "King Nimi's Gifts",
+  "subtitle": "The Buddha remembers a past life as a king who gave to people, animals, and birds without stopping. Told in plain modern English.",
+  "pali_name": "Nimirājacariya",
+  "category": "The Buddha and his students",
+  "tags": [
+    "generosity",
+    "kings",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:25:42.543Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.093,
+    "output_tokens": 2350
+  },
+  "passages": [
+    {
+      "from": "cp6:1.1",
+      "to": "cp6:1.4",
+      "en": "> \"In another life, I was a great king named Nimi,  \n> in the splendid city of Mithilā.  \n> I was wise, and I wanted what was good.",
+      "pali": "“Punāparaṁ yadā homi, mithilāyaṁ puruttame; Nimi nāma mahārājā, paṇḍito kusalatthiko.",
+      "sujato": "“Then again when I was in the capital city of Mithilā I was the great king named Nimi, astute and seeking the good."
+    },
+    {
+      "from": "cp6:2.1",
+      "to": "cp6:2.4",
+      "en": "> \"I had a building made with four halls  \n> and doors on all four sides.  \n> There I gave gifts  \n> to animals, birds, people, and others.",
+      "pali": "Tadāhaṁ māpayitvāna, catussālaṁ catummukhaṁ; Tattha dānaṁ pavattesiṁ, migapakkhinarādinaṁ.",
+      "sujato": "Then having had constructed four halls with four openings, I provided gifts there for beasts, birds, men, and so forth."
+    },
+    {
+      "from": "cp6:3.1",
+      "to": "cp6:3.4",
+      "en": "> \"Clothes and beds,  \n> food and drink and meals:  \n> I gave them without a break.  \n> It was a great giving.",
+      "pali": "Acchādanañca sayanaṁ, annaṁ pānañca bhojanaṁ; Abbocchinnaṁ karitvāna, mahādānaṁ pavattayiṁ.",
+      "sujato": "Clothing and beds, food and drink to enjoy: I provided them without let, performing a great offering."
+    },
+    {
+      "from": "cp6:4.1",
+      "to": "cp6:4.4",
+      "en": "> \"Think of a servant who comes to a master  \n> to earn money.  \n> In what he does, says, and thinks,  \n> he looks for ways to please him.",
+      "pali": "Yathāpi sevako sāmiṁ, dhanahetumupāgato; Kāyena vācā manasā, ārādhanīyamesati.",
+      "sujato": "Suppose a servant is looking to get a raise from their boss, they’d seek to fulfill their needs by body, speech, and mind."
+    },
+    {
+      "from": "cp6:5.1",
+      "to": "cp6:5.4",
+      "en": "> \"In the same way, in every life,  \n> I will search for what is born from awakening.  \n> Having satisfied living beings with gifts,  \n> I want the highest awakening.\"",
+      "pali": "Tathevāhaṁ sabbabhave, pariyesissāmi bodhijaṁ; Dānena satte tappetvā, icchāmi bodhimuttaman”ti.",
+      "sujato": "In that way in every life I shall seek the wisdom born of awakening. Having pleased beings with gifts, I wish for the supreme awakening.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "cp6:6.1",
+      "pali": "Nimirājacariyaṁ chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "cp6:5.1",
+        "problem": "\"What gives rise to awakening\" turns the compound around: bodhija means what is born from awakening, not what causes it.",
+        "pali": "pariyesissāmi bodhijaṁ",
+        "before": "> \"In the same way, in every life,  \n> I will search for what gives rise to awakening.  \n> Having satisfied living beings with gifts,  \n> I want the highest awakening.\""
+      }
+    ],
+    "open_questions": [
+      "2.2 catussālaṁ catummukhaṁ: read as one building with four halls and an entrance on each side (both words are singular). Sujato has \"four halls with four openings\".",
+      "4.4 ārādhanīyam esati: read as the servant looking for what will please the master. Sujato takes it as the servant seeking to fulfill their own needs.",
+      "5.2 bodhijaṁ: literally \"born of awakening\", which Sujato follows with \"the wisdom born of awakening\". I read it as what gives rise to awakening, because the speaker is still seeking awakening in the next lines. This reading is less literal and should be checked against the commentary.",
+      "5.1-5.4: the Pāli moves from the past tense to the future (\"I will search\") and present (\"I want\"). I kept this, as the king's own resolve voiced within the Buddha's memory.",
+      "The speaker is not named in these segments. The subtitle identifies him as the Buddha because the Cariyāpiṭaka as a whole presents his past lives.",
+      "cp6:5.2 bodhijaṁ (\"born of awakening\") has no noun with it. Sujato supplies \"wisdom\". The correction leaves it open as \"what is born from awakening\". Should the noun be supplied, for example \"the wisdom born from awakening\"?"
+    ]
+  }
+}

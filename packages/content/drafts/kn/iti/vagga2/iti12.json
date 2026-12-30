@@ -1,0 +1,110 @@
+{
+  "uid": "iti12",
+  "status": "AI draft, not reviewed",
+  "title": "Understanding Anger",
+  "subtitle": "A short talk on why you have to understand anger and give it up to end suffering. Told in plain modern English.",
+  "pali_name": "Kodhapariññāsutta",
+  "category": "Working with your mind",
+  "tags": [
+    "anger",
+    "suffering",
+    "rebirth",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:21:55.902Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0981,
+    "output_tokens": 2719
+  },
+  "passages": [
+    {
+      "from": "iti12:1.1",
+      "to": "iti12:1.1",
+      "en": "The Buddha, the fully awakened one, said this. This is what I heard:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti12:2.1",
+      "to": "iti12:2.1",
+      "en": "\"Monks, if you don't know anger directly and understand it completely, and if you don't free your mind of attachment to it and give it up, you can't end suffering.",
+      "pali": "“Kodhaṁ, bhikkhave, anabhijānaṁ aparijānaṁ tattha cittaṁ avirājayaṁ appajahaṁ abhabbo dukkhakkhayāya.",
+      "sujato": "“Mendicants, without directly knowing and completely understanding anger, without dispassion for it and giving it up, you can’t end suffering."
+    },
+    {
+      "from": "iti12:2.2",
+      "to": "iti12:2.2",
+      "en": "\"But if you do know anger directly and understand it completely, and if you free your mind of attachment to it and give it up, you can end suffering.\"",
+      "pali": "Kodhañca kho, bhikkhave, abhijānaṁ parijānaṁ tattha cittaṁ virājayaṁ pajahaṁ bhabbo dukkhakkhayāyā”ti.",
+      "sujato": "By directly knowing and completely understanding anger, having dispassion for it and giving it up, you can end suffering.”"
+    },
+    {
+      "from": "iti12:2.3",
+      "to": "iti12:2.4",
+      "en": "That's what the Buddha said. And about this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti12:3.1",
+      "to": "iti12:3.6",
+      "en": "> \"There is an anger that enrages beings,  \n> and because of it they go to a bad rebirth.  \n> Rightly understanding that anger,  \n> those who see clearly give it up.  \n> And when they have let it go,  \n> they never come back to this world.\"",
+      "pali": "“Yena kodhena kuddhāse, sattā gacchanti duggatiṁ; Taṁ kodhaṁ sammadaññāya, pajahanti vipassino; Pahāya na punāyanti, imaṁ lokaṁ kudācanan”ti.",
+      "sujato": "“When overcome by anger beings go to a bad place. Having rightly understood that anger, the discerning give it up. Once they’ve given it up, they never return to this world.”"
+    },
+    {
+      "from": "iti12:4.1",
+      "to": "iti12:4.1",
+      "en": "This too was said by the Buddha. That is what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti12:4.2",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti12:2.1",
+        "problem": "The draft makes the mind the one that gives anger up, when the Pāli has the person doing it, and \"lose its passion for it\" is stiff and confusing when said of anger.",
+        "pali": "tattha cittaṁ avirājayaṁ appajahaṁ",
+        "before": "\"Monks, if you don't know anger directly and understand it completely, and if your mind doesn't lose its passion for it and give it up, you can't end suffering."
+      },
+      {
+        "from": "iti12:2.2",
+        "problem": "Same as in the passage before: the person, not the mind, gives anger up, and \"loses its passion for it\" is stiff and confusing.",
+        "pali": "tattha cittaṁ virājayaṁ pajahaṁ",
+        "before": "\"But if you do know anger directly and understand it completely, and if your mind loses its passion for it and gives it up, you can end suffering.\""
+      },
+      {
+        "from": "iti12:3.1",
+        "problem": "\"Once they've given it up\" is Sujato's line word for word, and the opening loses the link between \"the anger by which\" beings go to a bad place and \"that anger\" which is understood.",
+        "pali": "Yena kodhena kuddhāse, sattā gacchanti duggatiṁ; Taṁ kodhaṁ sammadaññāya ... Pahāya na punāyanti",
+        "before": "> \"Gripped by anger,  \n> beings are reborn in a bad place.  \n> Rightly understanding that anger,  \n> those who see clearly give it up.  \n> Once they've given it up,  \n> they never come back to this world.\""
+      }
+    ],
+    "open_questions": [
+      "2.1-2.2: 'tattha cittaṁ virājayaṁ' is literally 'making the mind dispassionate toward it'. I used 'your mind loses its passion for it'. A plainer option is 'your mind doesn't let go of its hold on it', but that blurs the separate step of giving it up (pajahaṁ).",
+      "3.2: 'duggatiṁ' is literally 'a bad destination'. I wrote 'reborn in a bad place' because the word refers to a bad rebirth, though the verse itself only says beings 'go' there.",
+      "3.4: 'vipassino' means people with insight (vipassanā). I used 'those who see clearly', which overlaps with the house wording for Right View (sammādiṭṭhi), a different term.",
+      "3.5-3.6: 'never come back to this world' may point to the non-returner, who is not reborn in this world, or to full freedom from rebirth. The Pāli doesn't say which, so I left it open.",
+      "1.1: 'arahatā' is given as 'the fully awakened one', following the published talks' use of 'fully awakened' for an arahant. 'The perfected one' is the usual alternative.",
+      "In 2.1 and 2.2, \"cittaṁ virājayaṁ\" is rendered as freeing the mind of attachment to anger. Is \"attachment\" the best plain word for virāga here, or would something like \"letting the mind's interest in it fade\" be closer?",
+      "In 3.5 and 3.6, \"na punāyanti imaṁ lokaṁ\" (never come back to this world) may point to the stage of the non-returner, who is not reborn in this world, or more loosely to the end of rebirth. The translation leaves it open. Should an italic note explain it?"
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "uid": "sn48.8",
+  "status": "AI draft, not reviewed",
+  "title": "Where to See the Five Abilities",
+  "subtitle": "The Buddha names five abilities and says where each one can be seen. Told in plain modern English.",
+  "pali_name": "Daṭṭhabbasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "faith",
+    "effort",
+    "mindfulness",
+    "focus",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:52:58.446Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1003,
+    "output_tokens": 2520
+  },
+  "passages": [
+    {
+      "from": "sn48.8:1.1",
+      "to": "sn48.8:1.3",
+      "en": "The Buddha said to the monks:\n\n\"There are five abilities. Which five? Faith, energy, mindfulness, deep focus, and wisdom.\n\n*(These are often called the Five Faculties.)*",
+      "pali": "“Pañcimāni, bhikkhave, indriyāni. Katamāni pañca? Saddhindriyaṁ …pe… paññindriyaṁ.",
+      "sujato": "“Mendicants, there are these five faculties. What five? The faculties of faith, energy, mindfulness, immersion, and wisdom."
+    },
+    {
+      "from": "sn48.8:1.4",
+      "to": "sn48.8:1.6",
+      "en": "\"Where should you look to see the ability of **faith**? In the four parts of entering the stream. That's where to see it.\n\n*(Entering the stream is the first stage of awakening.)*",
+      "pali": "Kattha ca, bhikkhave, saddhindriyaṁ daṭṭhabbaṁ? Catūsu sotāpattiyaṅgesu— ettha saddhindriyaṁ daṭṭhabbaṁ.",
+      "sujato": "And where should the faculty of faith be seen? In the four factors of stream-entry."
+    },
+    {
+      "from": "sn48.8:1.7",
+      "to": "sn48.8:1.9",
+      "en": "\"Where should you look to see the ability of **energy**? In the four right efforts. That's where to see it.",
+      "pali": "Kattha ca, bhikkhave, vīriyindriyaṁ daṭṭhabbaṁ? Catūsu sammappadhānesu— ettha vīriyindriyaṁ daṭṭhabbaṁ.",
+      "sujato": "And where should the faculty of energy be seen? In the four right efforts."
+    },
+    {
+      "from": "sn48.8:1.10",
+      "to": "sn48.8:1.12",
+      "en": "\"Where should you look to see the ability of **mindfulness**? In the four foundations of mindfulness. That's where to see it.",
+      "pali": "Kattha ca, bhikkhave, satindriyaṁ daṭṭhabbaṁ? Catūsu satipaṭṭhānesu— ettha satindriyaṁ daṭṭhabbaṁ.",
+      "sujato": "And where should the faculty of mindfulness be seen? In the four kinds of mindfulness meditation."
+    },
+    {
+      "from": "sn48.8:1.13",
+      "to": "sn48.8:1.15",
+      "en": "\"Where should you look to see the ability of **deep focus**? In the four stages of deep stillness. That's where to see it.\n\n*(These stages are often called the four jhānas.)*",
+      "pali": "Kattha ca, bhikkhave, samādhindriyaṁ daṭṭhabbaṁ? Catūsu jhānesu— ettha samādhindriyaṁ daṭṭhabbaṁ.",
+      "sujato": "And where should the faculty of immersion be seen? In the four absorptions."
+    },
+    {
+      "from": "sn48.8:1.16",
+      "to": "sn48.8:1.18",
+      "en": "\"Where should you look to see the ability of **wisdom**? In the four noble truths. That's where to see it.",
+      "pali": "Kattha ca, bhikkhave, paññindriyaṁ daṭṭhabbaṁ? Catūsu ariyasaccesu— ettha paññindriyaṁ daṭṭhabbaṁ.",
+      "sujato": "And where should the faculty of wisdom be seen? In the four noble truths."
+    },
+    {
+      "from": "sn48.8:1.19",
+      "to": "sn48.8:1.19",
+      "en": "\"Those are the five abilities.\"",
+      "pali": "Imāni kho, bhikkhave, pañcindriyānī”ti.",
+      "sujato": "These are the five faculties.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn48.8:1.20",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn48.8:1.4",
+        "problem": "\"The four factors of entering the stream\" is stiff and stays very close to Sujato's \"four factors of stream-entry\"; \"aṅga\" can simply be \"part\".",
+        "pali": "Catūsu sotāpattiyaṅgesu",
+        "before": "\"Where should you look to see the ability of **faith**? In the four factors of entering the stream. That's where to see it.\n\n*(Entering the stream is the first stage of awakening.)*"
+      }
+    ],
+    "open_questions": [
+      "sotāpattiyaṅga (1.5): the Pāli doesn't list the four factors. The term is used for two different sets: the four qualities of someone who has entered the stream (confidence in the Buddha, the teaching, and the community, plus good conduct), and the four things that lead to entering it (good company, hearing the teaching, careful attention, and practice). The first set fits faith better, but the translation leaves it open, as the Pāli does.",
+      "indriya (1.1): rendered 'abilities' because 'faculties' is hard for a general reader. 'Powers' or 'strengths' would blur it with the five bala. If other talks use a different word, this should be made to match.",
+      "The Pāli has no opening line naming the speaker. 'The Buddha said to the monks' is supplied from the address 'bhikkhave', as in the published talks.",
+      "The four efforts, four foundations of mindfulness, four stages of stillness, and four truths are named but not explained in the Pāli, so they are not spelled out here. The site may want to link to talks that explain them.",
+      "sotāpattiyaṅga (1.5) can mean either the four things that lead to stream-entry (good company, hearing the teaching, careful attention, practice) or the four qualities of someone who has entered the stream (confidence in the Buddha, the teaching and the community, plus good conduct). The link with faith favours the second, but this talk does not say. The wording is left neutral; should a note name the four?",
+      "indriya is translated as \"abilities\". Should the site use this for the five indriyas everywhere, or a word closer to the sense of a governing power, such as \"strengths\" (which may clash with bala, the five powers)?"
+    ]
+  }
+}

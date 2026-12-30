@@ -1,0 +1,97 @@
+{
+  "uid": "cp17",
+  "status": "AI draft, not reviewed",
+  "title": "The Curse That Came Back",
+  "subtitle": "The Buddha remembers a past life as Mātaṅga, a holy man who was cursed by a neighbor and didn't get angry. Told in plain modern English.",
+  "pali_name": "Mātaṅgacariya",
+  "category": "The Buddha and his students",
+  "tags": [
+    "anger",
+    "patience",
+    "conflict",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:27:02.452Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1107,
+    "output_tokens": 2990
+  },
+  "passages": [
+    {
+      "from": "cp17:1.1",
+      "to": "cp17:1.4",
+      "en": "> \"Another time, I was a holy man with matted hair,  \n> and I put my body through fierce hardship.  \n> Mātaṅga was my name.  \n> I lived a good life, and my mind was steady and still.\n\n*(The Buddha is talking about one of his own past lives, long before he woke up.)*",
+      "pali": "“Punāparaṁ yadā homi, jaṭilo uggatāpano; Mātaṅgo nāma nāmena, sīlavā susamāhito.",
+      "sujato": "“Then again when I was a matted-hair ascetic of severe penance, Mātaṅga was my name, I was virtuous and serene."
+    },
+    {
+      "from": "cp17:2.1",
+      "to": "cp17:2.4",
+      "en": "> \"A brahmin and I both lived  \n> on the bank of the Ganges.  \n> I lived upstream,  \n> and the brahmin lived downstream.",
+      "pali": "Ahañca brāhmaṇo eko, gaṅgākūle vasāmubho; Ahaṁ vasāmi upari, heṭṭhā vasati brāhmaṇo.",
+      "sujato": "A brahmin and I both lived on a bank of the Ganges. I stayed upstream, the brahmin downstream."
+    },
+    {
+      "from": "cp17:3.1",
+      "to": "cp17:3.4",
+      "en": "> \"Walking along the riverbank,  \n> he saw my hut upstream.  \n> There he insulted me,  \n> and he cursed me, so that my head would split open.",
+      "pali": "Vicaranto anukūlamhi, uddhaṁ me assamaddasa; Tattha maṁ paribhāsetvā, abhisapi muddhaphālanaṁ.",
+      "sujato": "Wandering along the riverbank, he saw my hermitage upstream. Then he abused and cursed me, that my head would split in seven."
+    },
+    {
+      "from": "cp17:4.1",
+      "to": "cp17:4.4",
+      "en": "> \"If I had got angry with him,  \n> if I hadn't guarded my good conduct,  \n> I could have just looked at him  \n> and turned him to something like ash.",
+      "pali": "Yadihaṁ tassa pakuppeyyaṁ, yadi sīlaṁ na gopaye; Oloketvānahaṁ tassa, kareyyaṁ chārikaṁ viya.",
+      "sujato": "If I were upset with him and if I were not taking care of my ethics, then just with a glance I could have reduced him to ashes."
+    },
+    {
+      "from": "cp17:5.1",
+      "to": "cp17:5.4",
+      "en": "> \"The curse he put on me then,  \n> angry and full of hate,  \n> came down on his own head.  \n> I found a way to set him free from it.",
+      "pali": "Yaṁ so tadā maṁ abhisapi, kupito duṭṭhamānaso; Tasseva matthake nipati, yogena taṁ pamocayiṁ.",
+      "sujato": "But when he cursed me then, so angry and bitter-hearted, it fell right back on his own head: I freed him from that yoke."
+    },
+    {
+      "from": "cp17:6.1",
+      "to": "cp17:6.4",
+      "en": "> \"I guarded my good conduct.  \n> I didn't guard my life.  \n> Because back then, I lived a good life  \n> for one reason only: to wake up.\"",
+      "pali": "Anurakkhiṁ mama sīlaṁ, nārakkhiṁ mama jīvitaṁ; Sīlavā hi tadā āsiṁ, bodhiyāyeva kāraṇā”ti.",
+      "sujato": "I guarded my ethics, not my life. For then I was ethical, because it was solely for awakening.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "cp17:7.1",
+      "pali": "Mātaṅgacariyaṁ sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "cp17:6.1",
+        "problem": "\"I lived by what was right back then\" can be read as \"what counted as right in those days\", which the Pāli does not say; it also drops the linking \"for\" (hi) that gives the reason he guarded his conduct and not his life.",
+        "pali": "Sīlavā hi tadā āsiṁ, bodhiyāyeva kāraṇā",
+        "before": "> \"I guarded my good conduct.  \n> I didn't guard my life.  \n> I lived by what was right back then  \n> for one reason only: to wake up.\""
+      }
+    ],
+    "open_questions": [
+      "5.4 yogena: I read this as 'by a means' or 'by a method', which fits the instrumental case and the traditional story in which Mātaṅga finds a way to save the brahmin. Sujato reads it as 'from that yoke'. The verse doesn't say what the method was, so the translation leaves it open.",
+      "3.4 muddhaphālanaṁ: the Pāli says only that the head would split. Sujato adds 'in seven', the usual form of this curse, but the number isn't in this verse, so I left it out.",
+      "1.2 uggatāpano: literally someone of fierce austerity or 'burning'. I used 'put my body through fierce hardship' to avoid 'ascetic practices'. The Pāli doesn't mention the body explicitly.",
+      "1.4, 4.2, 6.1 and 6.3 sīla / sīlavā: translated as 'good conduct', 'lived a good life' and 'lived by what was right'. An editor may prefer one fixed wording across the Cariyāpiṭaka poems on this quality.",
+      "cp17:5.4 yogena: the draft takes it as \"by a means, by a method\" (I found a way to set him free), which fits the instrumental case and the traditional explanation. Sujato takes it as the \"yoke\" he was freed from. A Pāli reader should confirm the draft's reading.",
+      "cp17:4.4 chārikaṁ viya: the draft keeps viya literally (\"something like ash\"), which is accurate but slightly awkward. Would plain \"turned him to ash\" be close enough?"
+    ]
+  }
+}

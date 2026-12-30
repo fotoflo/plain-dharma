@@ -1,0 +1,53 @@
+{
+  "uid": "ja23",
+  "status": "AI draft, not reviewed",
+  "title": "The Wounded Thoroughbred",
+  "subtitle": "A short verse from a story of the Buddha's past lives, in which a wounded horse speaks to his charioteer. Told in plain modern English.",
+  "pali_name": "3. Bhojājānīyajātaka",
+  "category": "Working with your mind",
+  "tags": [
+    "effort",
+    "pain"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:29:37.906Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0668,
+    "output_tokens": 1787
+  },
+  "passages": [
+    {
+      "from": "ja23:1.1",
+      "to": "ja23:1.4",
+      "en": "> \"Even lying on my side,  \n> shot through with arrows,  \n> a thoroughbred is still better than a common horse.  \n> So harness me, charioteer, and no other.\"",
+      "pali": "“Api passena semāno, sallebhi sallalīkato; Seyyova vaḷavā bhojjo, yuñja maññeva sārathī”ti.",
+      "sujato": "Though lying on my side pierced by many arrows, the king’s stallion beats a gelding— harness me now, charioteer."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja23:2.1",
+      "pali": "Bhojājānīyajātakaṁ tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "vaḷavā (1.3) usually means a mare, but the commentary, as I recall it, explains it here as an ordinary horse not of thoroughbred stock. I followed that with \"a common horse\". Sujato has \"gelding\".",
+      "maññeva (1.4) is read as maṁ yeva, \"me and only me\", so the line says \"me, and no other\". Sujato has \"harness me now\".",
+      "sallalīkato (1.2) is a rare word. It may compare the horse, stuck with arrows, to a porcupine with its quills. I kept the plain sense, \"shot through with arrows\", and did not add the image.",
+      "The source given is only the verse. The prose story that explains who is speaking and why belongs to the commentary, so it is not retold. A short italic note could be added if readers need the background.",
+      "ja23:1.3 vaḷavā: the word usually means a mare, but the commentary takes it here as an ordinary, poorly bred horse, in contrast to bhojjo, the thoroughbred. The draft's \"common horse\" follows the commentary, while Sujato has \"gelding\". Is \"common horse\" the best choice, or should the literal \"mare\" be kept?",
+      "ja23:1.4 maññeva: read as maṃ yeva, \"me and only me\". The draft spells out the emphatic eva as \"and no other\", which fits the story (another horse is about to be harnessed in his place). Is that acceptable, or would \"harness me, just me\" be closer?"
+    ]
+  }
+}

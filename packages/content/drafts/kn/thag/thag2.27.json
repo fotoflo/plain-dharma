@@ -1,0 +1,74 @@
+{
+  "uid": "thag2.27",
+  "status": "AI draft, not reviewed",
+  "title": "Like a Thoroughbred That Stumbles",
+  "subtitle": "A short poem by the monk Nandaka about stumbling and standing firm again. Told in plain modern English.",
+  "pali_name": "Nandakattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "effort",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:14:43.548Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0826,
+    "output_tokens": 2342
+  },
+  "passages": [
+    {
+      "from": "thag2.27:1.1",
+      "to": "thag2.27:1.4",
+      "en": "> \"When a good thoroughbred stumbles,  \n> it finds its feet again.  \n> It feels the urgency even more,  \n> and pulls its load without losing heart.",
+      "pali": "“Yathāpi bhaddo ājañño, khalitvā patitiṭṭhati; Bhiyyo laddhāna saṁvegaṁ, adīno vahate dhuraṁ.",
+      "sujato": "Though a fine thoroughbred may stumble, it soon stands firm again. It gains even more urgency, and draws its load undeterred."
+    },
+    {
+      "from": "thag2.27:2.1",
+      "to": "thag2.27:2.4",
+      "en": "> \"It's the same with a student of the fully awakened Buddha  \n> who has come to see clearly.  \n> Think of me as a thoroughbred,  \n> the Buddha's own son, born from his heart.\"",
+      "pali": "Evaṁ dassanasampannaṁ, sammāsambuddhasāvakaṁ; Ājānīyaṁ maṁ dhāretha, puttaṁ buddhassa orasan”ti.",
+      "sujato": "Even so is one accomplished in vision, a disciple of the Buddha. Remember me as a thoroughbred, the Buddha’s bosom son."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.27:2.5",
+      "pali": "… Nandako thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.27:1.1",
+        "problem": "The first line nearly repeats Sujato's \"a fine thoroughbred may stumble\", \"to try\" is added where the Pāli says the horse gains more urgency, and \"with spirit\" loses the sense of not being disheartened.",
+        "pali": "khalitvā patitiṭṭhati; bhiyyo laddhāna saṁvegaṁ, adīno vahate dhuraṁ",
+        "before": "> \"A fine thoroughbred may stumble,  \n> but it finds its feet again.  \n> Stirred to try even harder,  \n> it pulls its load with spirit."
+      },
+      {
+        "from": "thag2.27:2.1",
+        "problem": "\"Remember me as a thoroughbred\" is Sujato's line word for word, and dhāretha here means to regard or think of someone as something; the comparison also reads more clearly when it comes first, as evaṁ does.",
+        "pali": "Evaṁ dassanasampannaṁ ... Ājānīyaṁ maṁ dhāretha",
+        "before": "> \"A student of the fully awakened Buddha  \n> who has come to see clearly is the same.  \n> Remember me as a thoroughbred,  \n> the Buddha's own son, born from his heart.\""
+      }
+    ],
+    "open_questions": [
+      "saṁvega (1.3) is a shock or sense of urgency that spurs someone to act. \"Stirred to try even harder\" conveys both the jolt and the effort, but the Pāli names only the feeling.",
+      "The accusatives in 2.1-2.2 (dassanasampannaṁ, sammāsambuddhasāvakaṁ) can be read with maṁ in 2.3: \"In the same way, remember me, a student who sees clearly, as a thoroughbred.\" This draft follows Sujato in taking them as a general statement, though the grammar arguably favors the single sentence.",
+      "orasa (2.4) literally means \"of the breast\", an idiom for one's own true-born son. Here it is meant spiritually. \"Born from his heart\" keeps the image, but readers may need to know that Nandaka was not the Buddha's biological son.",
+      "The Pāli title is just \"Nandaka's verses\", and Sujato marks this as the first of two Nandakas in the collection. The descriptive title is ours.",
+      "saṁvega (1.3) is a shock or stirring that brings urgency. Is \"feels the urgency even more\" the best plain wording, or should the sense of being shaken by the stumble be clearer?",
+      "dassanasampanna (2.1) is often a technical term for someone who has reached at least stream-entry. Is \"has come to see clearly\" enough, or does it need a short italic note?",
+      "orasa (2.4) literally means born from the breast or chest, an idiom for a true-born son. Is \"born from his heart\" acceptable, or is it too figurative?"
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "uid": "thig2.10",
+  "status": "AI draft, not reviewed",
+  "title": "Sāmā's Eighth Night",
+  "subtitle": "A short poem by Sāmā, one of the first Buddhist nuns, on the end of her craving. Told in plain modern English.",
+  "pali_name": "Sāmātherīgāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "craving",
+    "freedom",
+    "peace",
+    "effort",
+    "women"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:04:13.293Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0756,
+    "output_tokens": 1950
+  },
+  "passages": [
+    {
+      "from": "thig2.10:1.1",
+      "to": "thig2.10:1.6",
+      "en": "> Four times, five times,  \n> I walked out of the place where I lived.  \n> I'd found no peace of heart.  \n> I couldn't control my mind.  \n> Tonight is the eighth night  \n> since my craving was rooted out.",
+      "pali": "“Catukkhattuṁ pañcakkhattuṁ, vihārā upanikkhamiṁ; Aladdhā cetaso santiṁ, citte avasavattinī; Tassā me aṭṭhamī ratti, yato taṇhā samūhatā.",
+      "sujato": "Four or five times I left my dwelling. I had failed to find peace of heart, or any control over my mind. Now it is the eighth night since craving was eradicated."
+    },
+    {
+      "from": "thig2.10:2.1",
+      "to": "thig2.10:2.4",
+      "en": "> I was hit by so many painful things,  \n> but I loved to practice with care.  \n> I've reached the end of craving.  \n> I've done what the Buddha taught.",
+      "pali": "Bahūhi dukkhadhammehi, appamādaratāya me; Taṇhakkhayo anuppatto, kataṁ buddhassa sāsanan”ti.",
+      "sujato": "Though subject to so many painful things, I have, through my love of diligence, reached the ending of craving, and fulfilled the Buddha’s instructions."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig2.10:3.1",
+      "pali": "… Sāmā therī …."
+    },
+    {
+      "id": "thig2.10:4.1",
+      "pali": "Dukanipāto niṭṭhito."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig2.10:2.1",
+        "problem": "\"Came with this life\" is added: the Pāli only says \"by/with many painful things\" and makes no general statement about life.",
+        "pali": "Bahūhi dukkhadhammehi, appamādaratāya me",
+        "before": "> So many painful things came with this life,  \n> but I loved to practice with care.  \n> I've reached the end of craving.  \n> I've done what the Buddha taught."
+      }
+    ],
+    "open_questions": [
+      "1.5-1.6: \"Tassā me aṭṭhamī ratti, yato taṇhā samūhatā\" is read as 'it is now the eighth night since craving was rooted out', in agreement with Sujato. It could also be read as saying that craving was rooted out on the eighth night (of her practice).",
+      "2.1: \"Bahūhi dukkhadhammehi\" has no verb and its link to the rest of the verse is loose. It is read as the many painful things she was subject to. 'Came with this life' supplies the missing link; it could also be read as 'because of' many painful things, meaning that they spurred her on.",
+      "1.2: \"vihārā\" could be her own dwelling or a monastery. 'The place where I lived' follows the first reading.",
+      "In 2.1, \"Bahūhi dukkhadhammehi\" is an instrumental with no verb. The correction takes it as \"affected by many painful things\", which needs a verb supplied. It could also be read as \"because of many painful things\", giving the reason she practiced with care. If so, \"but\" in the next line should become \"so\".",
+      "The subtitle calls Sāmā \"one of the first Buddhist nuns\". The verses given here do not say this. Should it be just \"a Buddhist nun\"?"
+    ]
+  }
+}

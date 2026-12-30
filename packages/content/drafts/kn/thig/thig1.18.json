@@ -1,0 +1,67 @@
+{
+  "uid": "thig1.18",
+  "status": "AI draft, not reviewed",
+  "title": "Saṅghā: What I Left Behind",
+  "subtitle": "A short poem by Saṅghā, one of the first Buddhist nuns, about everything she gave up. Told in plain modern English.",
+  "pali_name": "Saṅghātherīgāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "women",
+    "freedom",
+    "craving",
+    "peace",
+    "family"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:03:46.903Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0777,
+    "output_tokens": 2222
+  },
+  "passages": [
+    {
+      "from": "thig1.18:1.1",
+      "to": "thig1.18:1.6",
+      "en": "> \"I left my home and became a nun.  \n> I left the child and the cattle I loved.  \n> I left wanting and hatred behind,  \n> and made my ignorance fade away.  \n> I pulled up craving by the root.  \n> I'm at peace. The fire has gone out.\"",
+      "pali": "“Hitvā ghare pabbajitvā, hitvā puttaṁ pasuṁ piyaṁ; Hitvā rāgañca dosañca, avijjañca virājiya; Samūlaṁ taṇhamabbuyha, upasantāmhi nibbutā”ti.",
+      "sujato": "I gave up my home, my child, my cattle, and all that I love, and went forth. And now that I’ve given up desire and hate, dispelled ignorance, and plucked out craving, root and all, I’m at peace, I’m quenched."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig1.18:2.1",
+      "pali": "… Saṅghā therī …."
+    },
+    {
+      "id": "thig1.18:3.1",
+      "pali": "Ekakanipāto niṭṭhito."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig1.18:1.1",
+        "problem": "\"My child and the cattle I loved\" gives the love only to the cattle, \"let go of not understanding\" is clumsy and misses the sense of fading away, \"root and all\" is Sujato's phrase, and \"Now\" and the plural \"fires\" are not in the Pāli.",
+        "pali": "hitvā puttaṁ pasuṁ piyaṁ; avijjañca virājiya; Samūlaṁ taṇhamabbuyha; upasantāmhi nibbutā",
+        "before": "> \"I left my home and became a nun.  \n> I left my child and the cattle I loved.  \n> I left wanting and hatred behind,  \n> and let go of not understanding.  \n> I pulled out craving, root and all.  \n> Now I'm at peace. The fires are out.\""
+      }
+    ],
+    "open_questions": [
+      "1.2 puttaṁ pasuṁ piyaṁ: piyaṁ (\"dear\") can describe both the child and the cattle, or stand alone as \"what is dear\" (Sujato: \"and all that I love\"). I took it as an adjective. In the English, \"I loved\" sits closest to the cattle, though the Pāli may well mean the child too.",
+      "1.6 nibbutā: literally \"quenched\" or \"gone out\", from the same family of words as nirvana. I wrote \"The fires are out\" to keep the image of a fire going out. The Pāli has no separate word for \"fires\". \"I'm quenched\" is more literal but could sound like thirst.",
+      "1.4 avijjañca virājiya: virājiya is literally \"having made fade away\" or \"having become dispassionate toward\". I used \"let go of\"; \"dispelled\" is also possible.",
+      "The subtitle's \"one of the first Buddhist nuns\" rests on the Therīgāthā's traditional attribution to the early senior nuns, not on anything in the verse itself.",
+      "In 1.2, piyaṁ can describe the child and the cattle (\"dear child and cattle\") or stand alone as a third item (\"and all that is dear\"), which is how Sujato takes it. The correction uses the first reading. Which should stand?",
+      "In 1.6, nibbutā literally describes the speaker (\"I am quenched, cooled\") and is related to the word nirvana. Is \"The fire has gone out\" acceptable, given that the Pāli does not name a fire, or would a first-person wording be better?"
+    ]
+  }
+}

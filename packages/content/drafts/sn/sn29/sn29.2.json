@@ -1,0 +1,72 @@
+{
+  "uid": "sn29.2",
+  "status": "AI draft, not reviewed",
+  "title": "Which Nāgas Are Higher",
+  "subtitle": "The Buddha ranks four kinds of nāgas by how they are born. Told in plain modern English.",
+  "pali_name": "Paṇītatarasutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:36:01.356Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0772,
+    "output_tokens": 1822
+  },
+  "passages": [
+    {
+      "from": "sn29.2:1.1",
+      "to": "sn29.2:1.4",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"There are four ways that nāgas are born. Which four?\n\n1. Some nāgas are born from eggs.\n2. Some are born from a womb.\n3. Some are born from moisture.\n4. Some are born by just appearing.\n\n*(Nāgas are powerful snake beings, something like dragons.)*",
+      "pali": "Sāvatthinidānaṁ. “Catasso imā, bhikkhave, nāgayoniyo. Katamā catasso? Aṇḍajā nāgā, jalābujā nāgā, saṁsedajā nāgā, opapātikā nāgā.",
+      "sujato": "At Sāvatthī. “Mendicants, dragons reproduce in these four ways. What four? Dragons are born from an egg, from a womb, from moisture, or spontaneously."
+    },
+    {
+      "from": "sn29.2:1.5",
+      "to": "sn29.2:1.7",
+      "en": "\"Nāgas born from a womb, born from moisture, or that just appear are higher than those born from eggs.\n\n\"Nāgas born from moisture or that just appear are higher than those born from eggs or from a womb.\n\n\"And nāgas that just appear are higher than those born from eggs, from a womb, or from moisture.",
+      "pali": "Tatra, bhikkhave, aṇḍajehi nāgehi jalābujā ca saṁsedajā ca opapātikā ca nāgā paṇītatarā. Tatra, bhikkhave, aṇḍajehi ca jalābujehi ca nāgehi saṁsedajā ca opapātikā ca nāgā paṇītatarā. Tatra, bhikkhave, aṇḍajehi ca jalābujehi ca saṁsedajehi ca nāgehi opapātikā nāgā paṇītatarā.",
+      "sujato": "Of these, dragons born from a womb, from moisture, or spontaneously are better than those born from an egg. Dragons born from moisture or spontaneously are better than those born from an egg or from a womb. Dragons born spontaneously are better than those born from an egg, from a womb, or from moisture."
+    },
+    {
+      "from": "sn29.2:1.8",
+      "to": "sn29.2:1.8",
+      "en": "\"Those are the four ways that nāgas are born.\"",
+      "pali": "Imā kho, bhikkhave, catasso nāgayoniyo”ti.",
+      "sujato": "These are the four ways that dragons reproduce.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn29.2:1.9",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn29.2:1.1",
+        "problem": "\"Without being born from anything\" is an explanation the Pāli does not give, and it clashes with the talk's own statement that this is one of four ways of being born.",
+        "pali": "catasso imā, bhikkhave, nāgayoniyo ... opapātikā nāgā",
+        "before": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"There are four ways that nāgas are born. Which four?\n\n1. Some nāgas are born from eggs.\n2. Some are born from a womb.\n3. Some are born from moisture.\n4. Some just appear, without being born from anything.\n\n*(Nāgas are powerful snake beings, something like dragons.)*"
+      }
+    ],
+    "open_questions": [
+      "Nāga is kept in Pāli with a short note, where Sujato has 'dragon'. Should the site use 'nāga' or 'dragon' throughout this group of talks (SN 29)?",
+      "Paṇītatara means finer, superior, or more excellent. 'Higher' is used here for rank; the Pāli does not say in what way they are superior.",
+      "Opapātika is given as 'just appear, without being born from anything', meaning they arise without egg, womb, or moisture. It does not mean without a cause, since past actions still lead to such a birth. Check that the wording doesn't mislead.",
+      "Yoni can mean womb, origin, or way of being born. It is taken here as the way nāgas themselves are born, not how they reproduce (Sujato), since the list describes how each kind comes into being.",
+      "paṇītatarā (1.5 to 1.7) is a comparative of paṇīta, 'fine, superior, sublime'. The draft's 'higher' is sound, but 'finer' is also possible. Which should be the house word, especially if the parallel talk on supaṇṇas (SN 30.2) is translated too?"
+    ]
+  }
+}

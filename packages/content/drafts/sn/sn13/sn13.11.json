@@ -1,0 +1,90 @@
+{
+  "uid": "sn13.11",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Pebbles and a Mountain",
+  "subtitle": "The Buddha uses seven tiny pebbles and the king of mountains to show how much someone who sees clearly has achieved. Told in plain modern English.",
+  "pali_name": "Tatiyapabbatasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:47:26.978Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0911,
+    "output_tokens": 2081
+  },
+  "passages": [
+    {
+      "from": "sn13.11:1.1",
+      "to": "sn13.11:1.4",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, imagine a man put seven pebbles, each the size of a mung bean, down next to Sineru, the king of mountains. What do you think? Which is more: the seven little pebbles he put there, or Sineru, the king of mountains?\"\n\n*(Sineru, also called Meru, is the huge mountain said to stand at the center of the world.)*",
+      "pali": "Sāvatthiyaṁ viharati. “Seyyathāpi, bhikkhave, puriso sinerussa pabbatarājassa satta muggamattiyo pāsāṇasakkharā upanikkhipeyya. Taṁ kiṁ maññatha, bhikkhave, katamaṁ nu kho bahutaraṁ, yā vā satta muggamattiyo pāsāṇasakkharā upanikkhittā yo vā sineru pabbatarājā”ti?",
+      "sujato": "At Sāvatthī. “Mendicants, suppose a person was to place on Sineru, the king of mountains, seven pebbles the size of mung beans. What do you think, mendicants? Which is more: the seven pebbles the size of mung beans, or Sineru, the king of mountains?”"
+    },
+    {
+      "from": "sn13.11:2.1",
+      "to": "sn13.11:2.3",
+      "en": "\"Sineru, the king of mountains, is far more, sir. The seven pebbles are tiny. Next to Sineru, they don't come to a hundredth of it, or a thousandth, or even a hundred-thousandth.\"",
+      "pali": "“Etadeva, bhante, bahutaraṁ yadidaṁ sineru pabbatarājā; appamattikā satta muggamattiyo pāsāṇasakkharā upanikkhittā. Neva satimaṁ kalaṁ upenti na sahassimaṁ kalaṁ upenti na satasahassimaṁ kalaṁ upenti sineruṁ pabbatarājānaṁ upanidhāya satta muggamattiyo pāsāṇasakkharā upanikkhittā”ti.",
+      "sujato": "“Sir, Sineru, the king of mountains, is certainly more. The seven pebbles the size of mung beans are tiny. Compared to Sineru, it’s not nearly a hundredth, a thousandth, or a hundred thousandth part.”"
+    },
+    {
+      "from": "sn13.11:3.1",
+      "to": "sn13.11:3.4",
+      "en": "\"It's the same, monks, with a noble disciple, a person who has come to see clearly. Next to what that person has achieved, what the holy men, brahmins, and wanderers of other religions have achieved doesn't come to a hundredth, or a thousandth, or even a hundred-thousandth.\n\n\"That's how much a person who sees clearly has achieved, monks. That's how much they know for themselves.\"",
+      "pali": "“Evameva kho, bhikkhave, ariyasāvakassa diṭṭhisampannassa puggalassa adhigamaṁ upanidhāya aññatitthiyasamaṇabrāhmaṇaparibbājakānaṁ adhigamo neva satimaṁ kalaṁ upeti na sahassimaṁ kalaṁ upeti na satasahassimaṁ kalaṁ upeti. Evaṁ mahādhigamo, bhikkhave, diṭṭhisampanno puggalo, evaṁ mahābhiñño”ti. Ekādasamaṁ. Abhisamayasaṁyuttaṁ samattaṁ.",
+      "sujato": "“In the same way, compared with the achievements of a noble disciple accomplished in view, the achievements of the ascetics, brahmins, and wanderers of other religions is not nearly a hundredth, a thousandth, or a hundred thousandth part. So great is the achievement of the individual accomplished in view, so great is their direct knowledge.” The Linked Discourses on comprehension are complete."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn13.11:4.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "sn13.11:4.1",
+      "pali": "Nakhasikhā pokkharaṇī,"
+    },
+    {
+      "id": "sn13.11:4.2",
+      "pali": "sambhejjaudake ca dve;"
+    },
+    {
+      "id": "sn13.11:4.3",
+      "pali": "Dve pathavī dve samuddā,"
+    },
+    {
+      "id": "sn13.11:4.4",
+      "pali": "tayo ca pabbatūpamāti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn13.11:3.1",
+        "problem": "\"Direct knowledge\" is scholarly wording that matches Sujato's, and \"how great the achievement is of a person\" is stiff to read aloud.",
+        "pali": "Evaṁ mahādhigamo, bhikkhave, diṭṭhisampanno puggalo, evaṁ mahābhiñño",
+        "before": "\"It's the same, monks, with a noble disciple, a person who has come to see clearly. Next to what that person has achieved, what the holy men, brahmins, and wanderers of other religions have achieved doesn't come to a hundredth, or a thousandth, or even a hundred-thousandth.\n\n\"That's how great the achievement is of a person who sees clearly, monks. That's how great their direct knowledge is.\""
+      }
+    ],
+    "open_questions": [
+      "1.2 upanikkhipeyya: the verb can mean 'put down near' or 'place on'. Sujato has the pebbles placed on Sineru. I chose 'next to', since the prefix upa- suggests nearness and the point is a side-by-side comparison.",
+      "3.1 diṭṭhisampanna: literally 'accomplished in view', usually understood as someone who has reached at least stream-entry. I used 'has come to see clearly' to match the house wording for right view, which doesn't show the technical sense.",
+      "3.2 mahābhiñño: abhiññā here could mean direct knowledge in general or the special higher knowledges. I took it as direct knowledge, as Sujato does.",
+      "3.3 and 3.4 are closing lines that number this as the eleventh talk and mark the end of the collection on comprehension (Abhisamayasaṁyutta). They are not part of the talk, so they are covered by the last passage's range but not translated.",
+      "diṭṭhisampanna (3.1, 3.2) is usually taken to mean someone who has reached at least stream-entry, the first stage of awakening. Is \"a person who has come to see clearly\" enough, or should a short italic note say so?",
+      "mahābhiñño (3.2): abhiññā is taken here as what the person has understood for themselves, not as psychic powers. Is \"how much they know for themselves\" the right plain wording?"
+    ]
+  }
+}

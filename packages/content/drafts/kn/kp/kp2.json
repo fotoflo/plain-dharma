@@ -1,0 +1,121 @@
+{
+  "uid": "kp2",
+  "status": "AI draft, not reviewed",
+  "title": "The Ten Training Rules",
+  "subtitle": "Ten promises about how to live, from not killing to not accepting money. Told in plain modern English.",
+  "pali_name": "Dasasikkhāpada",
+  "category": "Monks and nuns",
+  "tags": [
+    "simple living",
+    "honesty",
+    "sex",
+    "alcohol",
+    "food"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:24:06.063Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0897,
+    "output_tokens": 2237
+  },
+  "passages": [
+    {
+      "from": "kp2:1.1",
+      "to": "kp2:1.1",
+      "en": "1. I take on the training rule not to kill any living being.",
+      "pali": "Pāṇātipātā veramaṇisikkhāpadaṁ samādiyāmi.",
+      "sujato": "I undertake the precept to refrain from killing living creatures."
+    },
+    {
+      "from": "kp2:2.1",
+      "to": "kp2:2.1",
+      "en": "2. I take on the training rule not to take what hasn't been given to me.",
+      "pali": "Adinnādānā veramaṇisikkhāpadaṁ samādiyāmi.",
+      "sujato": "I undertake the precept to refrain from stealing."
+    },
+    {
+      "from": "kp2:3.1",
+      "to": "kp2:3.1",
+      "en": "3. I take on the training rule not to have sex.",
+      "pali": "Abrahmacariyā veramaṇisikkhāpadaṁ samādiyāmi.",
+      "sujato": "I undertake the precept to refrain from sexual activity."
+    },
+    {
+      "from": "kp2:4.1",
+      "to": "kp2:4.1",
+      "en": "4. I take on the training rule not to lie.",
+      "pali": "Musāvādā veramaṇisikkhāpadaṁ samādiyāmi.",
+      "sujato": "I undertake the precept to refrain from lying."
+    },
+    {
+      "from": "kp2:5.1",
+      "to": "kp2:5.1",
+      "en": "5. I take on the training rule not to drink beer, wine, or liquor, which lead to carelessness.",
+      "pali": "Surāmerayamajjapamādaṭṭhānā veramaṇisikkhāpadaṁ samādiyāmi.",
+      "sujato": "I undertake the precept to refrain from intoxicants of beer, wine, and liquor."
+    },
+    {
+      "from": "kp2:6.1",
+      "to": "kp2:6.1",
+      "en": "6. I take on the training rule not to eat at the wrong time.\n\n*(For monks and nuns, the wrong time is from noon until dawn the next day.)*",
+      "pali": "Vikālabhojanā veramaṇisikkhāpadaṁ samādiyāmi.",
+      "sujato": "I undertake the precept to refrain from food at the wrong time."
+    },
+    {
+      "from": "kp2:7.1",
+      "to": "kp2:7.1",
+      "en": "7. I take on the training rule not to watch dancing, singing, music, or shows.",
+      "pali": "Naccagītavāditavisūkadassanā veramaṇisikkhāpadaṁ samādiyāmi.",
+      "sujato": "I undertake the precept to refrain from seeing shows of dancing, singing, and music."
+    },
+    {
+      "from": "kp2:8.1",
+      "to": "kp2:8.1",
+      "en": "8. I take on the training rule not to wear garlands, perfume, or makeup, or dress myself up with them.",
+      "pali": "Mālāgandhavilepanadhāraṇamaṇḍanavibhūsanaṭṭhānā veramaṇisikkhāpadaṁ samādiyāmi.",
+      "sujato": "I undertake the precept to refrain from attiring and adorning myself with garlands, fragrance, and makeup."
+    },
+    {
+      "from": "kp2:9.1",
+      "to": "kp2:9.1",
+      "en": "9. I take on the training rule not to use high or luxurious beds.",
+      "pali": "Uccāsayanamahāsayanā veramaṇisikkhāpadaṁ samādiyāmi.",
+      "sujato": "I undertake the precept to refrain from high and luxurious beds."
+    },
+    {
+      "from": "kp2:10.1",
+      "to": "kp2:10.1",
+      "en": "10. I take on the training rule not to accept gold or silver.",
+      "pali": "Jātarūparajatapaṭiggahaṇā veramaṇisikkhāpadaṁ samādiyāmi.",
+      "sujato": "I undertake the precept to refrain from receiving gold and currency."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "kp2:11.1",
+      "pali": "Dasasikkhāpadaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "kp2:5.1: surāmerayamajjapamādaṭṭhānā can be read as 'beer, wine, and liquor, which are a basis for carelessness' or as 'the carelessness that comes from drinking them'. I followed the first, which is the common reading. Sujato leaves pamāda out of his English. The exact drinks meant by surā, meraya, and majja are also uncertain, and majja may mean intoxicants in general.",
+      "kp2:7.1: visūkadassana may be a separate item, 'watching shows', or may cover the whole compound, 'seeing shows of dancing, singing, and music', as Sujato takes it. I listed shows as a separate item. The rule may also cover performing, but the Pāli here only mentions seeing.",
+      "kp2:10.1: rajata literally means silver, but the monastic rules explain it as covering any kind of money in use. Sujato has 'currency'. I kept 'silver' in the text and used 'money' in the subtitle.",
+      "kp2:6.1: the note on the wrong time (noon until dawn) comes from the monastic rules, not from this text. Drop it if you want no outside explanation.",
+      "The text names no speaker or setting, so none was added. These ten rules are traditionally taken by novice monks and nuns, which the text itself does not say.",
+      "kp2:5.1: In 'surāmerayamajjapamādaṭṭhānā', 'majja' can be a third kind of drink ('liquor') or a general word for anything intoxicating that sums up 'surā' and 'meraya'. The draft takes it as a third drink. 'Pamādaṭṭhāna' is read as 'a basis for carelessness', which is well supported.",
+      "kp2:7.1: In 'naccagītavāditavisūkadassanā', 'dassana' (seeing) may cover the whole compound, as in the draft, or only 'visūka' (shows). On the second reading the rule is against dancing, singing and music themselves, as well as against watching shows.",
+      "kp2:10.1: 'Rajata' literally means silver, but the monastic rules explain it as covering coins of any material used as money. The draft keeps 'gold or silver' in the rule and says 'money' in the subtitle. Should the rule itself say 'gold or money'?"
+    ]
+  }
+}

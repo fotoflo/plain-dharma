@@ -1,0 +1,72 @@
+{
+  "uid": "sn17.31",
+  "status": "AI draft, not reviewed",
+  "title": "Why Devadatta Split the Community",
+  "subtitle": "A short warning about gifts, honor, and fame, and the monk who was overcome by them. Told in plain modern English.",
+  "pali_name": "Bhindisutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "greed",
+    "pride",
+    "community",
+    "conflict"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:44:16.387Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0775,
+    "output_tokens": 2133
+  },
+  "passages": [
+    {
+      "from": "sn17.31:1.1",
+      "to": "sn17.31:1.2",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Gifts, honor, and fame are brutal things, monks.",
+      "pali": "Sāvatthiyaṁ viharati. “Dāruṇo, bhikkhave, lābhasakkārasiloko.",
+      "sujato": "At Sāvatthī. “Possessions, honor, and popularity are grim …"
+    },
+    {
+      "from": "sn17.31:1.3",
+      "to": "sn17.31:1.3",
+      "en": "\"They overcame Devadatta and took over his mind, and he split the community of monks.\n\n*(Devadatta was the Buddha's cousin, a monk who turned against him.)*",
+      "pali": "Lābhasakkārasilokena abhibhūto pariyādiṇṇacitto, bhikkhave, devadatto saṅghaṁ bhindi.",
+      "sujato": "Devadatta split the Saṅgha because his mind was overcome and overwhelmed by possessions, honor, and popularity."
+    },
+    {
+      "from": "sn17.31:1.4",
+      "to": "sn17.31:1.4",
+      "en": "\"That's how brutal gifts, honor, and fame are. They're bitter and harsh, and they get in the way of reaching the highest safety, freedom from everything that ties us down.\n\n\"So train yourselves like this: 'When gifts, honor, and fame come to us, we'll let them go. We won't let them take over our minds.' That's how you should train.\"",
+      "pali": "Evaṁ dāruṇo kho, bhikkhave, lābhasakkārasiloko …pe…",
+      "sujato": "So grim are possessions, honor, and popularity. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn17.31:1.5",
+      "pali": "sikkhitabban”ti."
+    },
+    {
+      "id": "sn17.31:1.6",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli abbreviates the ending (…pe…). I filled it in from the standard refrain in the first talks of this chapter collection (SN 17.1), recalled from memory because it was not in the supplied segments. Please check it against the full text.",
+      "In 1.2 the Pāli gives only the opening words of the same refrain, with no …pe… mark, while Sujato adds an ellipsis. I kept the opening short and gave the full refrain once, at the end.",
+      "'Lābha' means gain, or what one receives. I used 'gifts' because for monks this means donated food, robes, and so on. Sujato has 'possessions'.",
+      "'Yogakkhema' in the filled-in refrain is literally safety or rest from the yoke. I rendered it as 'the highest safety, freedom from everything that ties us down'.",
+      "The Pāli of 1.4 breaks off with …pe…. The draft fills it in with the stock ending known from the opening talk of this collection (SN 17.1: kaṭuko pharuso antarāyiko anuttarassa yogakkhemassa adhigamāya, then the training resolve). Please confirm that this is the ending meant here."
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "uid": "sn51.16",
+  "status": "AI draft, not reviewed",
+  "title": "Where Psychic Power Comes From",
+  "subtitle": "The Buddha names the four things behind the power of every mighty holy man, past, future, and present. Told in plain modern English.",
+  "pali_name": "Paṭhamasamaṇabrāhmaṇasutta",
+  "category": "Meditation",
+  "tags": [
+    "focus",
+    "effort",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:08:50.057Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0972,
+    "output_tokens": 2342
+  },
+  "passages": [
+    {
+      "from": "sn51.16:1.1",
+      "to": "sn51.16:1.3",
+      "en": "\"Monks, there were holy men and brahmins in the past who had great power and might. All of them had it because they had developed four bases of psychic power and practiced them again and again.\n\n\"There will be holy men and brahmins in the future who have great power and might. All of them will have it because they have developed these four and practiced them again and again.\n\n\"And there are holy men and brahmins right now who have great power and might. All of them have it because they have developed these four and practiced them again and again.",
+      "pali": "“Ye hi keci, bhikkhave, atītamaddhānaṁ samaṇā vā brāhmaṇā vā mahiddhikā ahesuṁ mahānubhāvā, sabbe te catunnaṁ iddhipādānaṁ bhāvitattā bahulīkatattā. Ye hi keci, bhikkhave, anāgatamaddhānaṁ samaṇā vā brāhmaṇā vā mahiddhikā bhavissanti mahānubhāvā, sabbe te catunnaṁ iddhipādānaṁ bhāvitattā bahulīkatattā. Ye hi keci, bhikkhave, etarahi samaṇā vā brāhmaṇā vā mahiddhikā mahānubhāvā, sabbe te catunnaṁ iddhipādānaṁ bhāvitattā bahulīkatattā.",
+      "sujato": "“Mendicants, all the ascetics and brahmins in the past, future, or present who are mighty and powerful have become so by developing and cultivating the four bases of psychic power."
+    },
+    {
+      "from": "sn51.16:2.1",
+      "to": "sn51.16:2.5",
+      "en": "\"Which four?\n\n1. \"A monk develops the basis of psychic power that joins determined effort with deep focus that comes from **eagerness**.\n2. \"He develops the basis of psychic power that joins determined effort with deep focus that comes from **energy**.\n3. \"He develops the basis of psychic power that joins determined effort with deep focus that comes from **mind**.\n4. \"He develops the basis of psychic power that joins determined effort with deep focus that comes from **investigation**.",
+      "pali": "Katamesaṁ catunnaṁ? Idha, bhikkhave, bhikkhu chandasamādhippadhānasaṅkhārasamannāgataṁ iddhipādaṁ bhāveti, vīriyasamādhi …pe… cittasamādhi … vīmaṁsāsamādhippadhānasaṅkhārasamannāgataṁ iddhipādaṁ bhāveti.",
+      "sujato": "What four? It’s when a mendicant develops the basis of psychic power that has immersion due to enthusiasm … energy … mental development … inquiry, and active effort."
+    },
+    {
+      "from": "sn51.16:2.6",
+      "to": "sn51.16:2.8",
+      "en": "\"All the holy men and brahmins who had great power and might in the past had it because they had developed these very four and practiced them again and again. All those who will have it in the future will have it for the same reason. And all those who have it right now have it for the same reason.\"",
+      "pali": "Ye hi keci, bhikkhave, atītamaddhānaṁ samaṇā vā brāhmaṇā vā mahiddhikā ahesuṁ mahānubhāvā, sabbe te imesaṁyeva catunnaṁ iddhipādānaṁ bhāvitattā bahulīkatattā. Ye hi keci, bhikkhave, anāgatamaddhānaṁ samaṇā vā brāhmaṇā vā mahiddhikā bhavissanti mahānubhāvā, sabbe te imesaṁyeva catunnaṁ iddhipādānaṁ bhāvitattā bahulīkatattā. Ye hi keci, bhikkhave, etarahi samaṇā vā brāhmaṇā vā mahiddhikā mahānubhāvā, sabbe te imesaṁyeva catunnaṁ iddhipādānaṁ bhāvitattā bahulīkatattā”ti.",
+      "sujato": "All the ascetics and brahmins in the past, future, or present who are mighty and powerful have become so by developing and cultivating the four bases of psychic power.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn51.16:2.9",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn51.16:2.1",
+        "problem": "The list items are stiff and hard to follow (\"that has deep focus that comes from\"), \"to practice\" is added to chanda, and \"active effort\" is Sujato's own phrase.",
+        "pali": "chandasamādhippadhānasaṅkhārasamannāgataṁ iddhipādaṁ bhāveti",
+        "before": "\"Which four? A monk develops:\n\n1. \"The basis of psychic power that has deep focus that comes from **desire** to practice, together with active effort.\n2. \"The basis of psychic power that has deep focus that comes from **energy**, together with active effort.\n3. \"The basis of psychic power that has deep focus that comes from **mind**, together with active effort.\n4. \"The basis of psychic power that has deep focus that comes from **investigation**, together with active effort."
+      }
+    ],
+    "open_questions": [
+      "chanda (2.2): translated as \"desire to practice\". The Pāli has only chanda (desire, enthusiasm, will); \"to practice\" is added so it isn't mistaken for craving. Sujato has \"enthusiasm\".",
+      "citta (2.4): kept as the literal \"mind\". Sujato reads it as \"mental development\"; others take it as intent or dedication of mind. The text itself does not explain it.",
+      "padhānasaṅkhāra (2.2-2.5): read as \"active effort\", the effort that goes with the focus. It is sometimes translated \"volitional formations of striving\".",
+      "samaṇa (throughout): translated as \"holy men\", following the published talks. The Pāli masculine plural may be meant generally, so \"holy people\" is possible.",
+      "The Pāli gives no setting or speaker. The translation starts directly with the talk, and only the subtitle names the Buddha as speaker.",
+      "Chanda (2.2) can be read as desire, eagerness or enthusiasm. \"Eagerness\" is used here so it isn't confused with craving; is that the best plain word for the site?",
+      "Citta in cittasamādhi (2.4) is given literally as \"mind\". Sujato reads it as mental development, and others take it as intentness or strength of mind. Should the plain version stay literal?",
+      "Padhānasaṅkhāra (2.2, 2.5) is a debated compound: \"determined effort\", \"forces of striving\" or \"deliberate acts of striving\". Is \"determined effort\" enough, or should saṅkhāra be brought out?"
+    ]
+  }
+}

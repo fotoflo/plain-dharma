@@ -1,0 +1,90 @@
+{
+  "uid": "sn4.14",
+  "status": "AI draft, not reviewed",
+  "title": "Māra Tells the Buddha Not to Teach",
+  "subtitle": "Māra interrupts a talk to tell the Buddha he shouldn't be teaching other people. Told in plain modern English.",
+  "pali_name": "Patirūpasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "teachers",
+    "compassion",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:05:01.588Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0967,
+    "output_tokens": 2355
+  },
+  "passages": [
+    {
+      "from": "sn4.14:1.1",
+      "to": "sn4.14:1.2",
+      "en": "The Buddha was staying in the land of Kosala, at a brahmin village called Ekasālā. He was teaching, with a big crowd of householders all around him.",
+      "pali": "Ekaṁ samayaṁ bhagavā kosalesu viharati ekasālāyaṁ brāhmaṇagāme. Tena kho pana samayena bhagavā mahatiyā gihiparisāya parivuto dhammaṁ deseti.",
+      "sujato": "At one time the Buddha was staying in the land of the Kosalans near the brahmin village of Ekasālā. Now, at that time the Buddha was teaching Dhamma, surrounded by a large assembly of laypeople."
+    },
+    {
+      "from": "sn4.14:2.1",
+      "to": "sn4.14:2.4",
+      "en": "Then Māra, the Evil One, had a thought: \"That holy man Gotama is teaching, with a big crowd of householders all around him. Why don't I go over there and cloud their sight?\"\n\n*(Māra is the tempter in these talks, the one who tries to keep people from waking up.)*\n\nSo Māra went up to the Buddha and spoke to him in verse:",
+      "pali": "Atha kho mārassa pāpimato etadahosi: “ayaṁ kho samaṇo gotamo mahatiyā gihiparisāya parivuto dhammaṁ deseti. Yannūnāhaṁ yena samaṇo gotamo tenupasaṅkameyyaṁ vicakkhukammāyā”ti. Atha kho māro pāpimā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ gāthāya ajjhabhāsi:",
+      "sujato": "Then Māra thought, “The ascetic Gotama is teaching Dhamma, surrounded by a large assembly of laypeople. Why don’t I go and pull the wool over their eyes?” Then Māra the Wicked went up to the Buddha and addressed him in verse:"
+    },
+    {
+      "from": "sn4.14:3.1",
+      "to": "sn4.14:3.4",
+      "en": "> \"It isn't right for you  \n> to be teaching other people.  \n> Don't get stuck in liking and disliking  \n> while you're doing that.\"",
+      "pali": "“Netaṁ tava patirūpaṁ, yadaññamanusāsasi; Anurodhavirodhesu, mā sajjittho tadācaran”ti.",
+      "sujato": "“It’s not appropriate for you to instruct others. As you engage in this, don’t get caught up in favoring and opposing.”"
+    },
+    {
+      "from": "sn4.14:4.1",
+      "to": "sn4.14:4.4",
+      "en": "The Buddha answered:\n\n> \"When the Buddha teaches other people,  \n> he does it for their good, because he cares.  \n> From liking and disliking  \n> the Tathāgata is completely free.\"\n\n*(\"The Tathāgata\" is the Buddha's name for himself and for every Buddha: someone who finds the way when no one else knows it, and teaches it.)*",
+      "pali": "“Hitānukampī sambuddho, yadaññamanusāsati; Anurodhavirodhehi, vippamutto tathāgato”ti.",
+      "sujato": "“The Buddha instructs others out of compassion for their welfare. The Realized One is liberated from favoring and opposing.”"
+    },
+    {
+      "from": "sn4.14:5.1",
+      "to": "sn4.14:5.1",
+      "en": "Then Māra, the Evil One, thought, \"The Buddha knows who I am! The Fortunate One knows who I am!\" Miserable and downhearted, he vanished on the spot.",
+      "pali": "Atha kho māro pāpimā “jānāti maṁ bhagavā, jānāti maṁ sugato”ti dukkhī dummano tatthevantaradhāyīti.",
+      "sujato": "Then Māra the Wicked, thinking, “The Buddha knows me! The Holy One knows me!” miserable and sad, vanished right there."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn4.14:1.1",
+        "problem": "\"Sitting\" is added scenery: the Pāli only says he was surrounded by a large gathering of householders.",
+        "pali": "mahatiyā gihiparisāya parivuto dhammaṁ deseti",
+        "before": "The Buddha was staying in the land of Kosala, at a brahmin village called Ekasālā. He was teaching, with a big crowd of ordinary householders sitting all around him."
+      },
+      {
+        "from": "sn4.14:5.1",
+        "problem": "Māra's words repeat Sujato's English exactly, and \"the Holy One\" is both churchy and not what sugato (\"well-gone\", \"fortunate\") means.",
+        "pali": "jānāti maṁ bhagavā, jānāti maṁ sugato",
+        "before": "Then Māra, the Evil One, thought, \"The Buddha knows me! The Holy One knows me!\" Miserable and downhearted, he vanished on the spot."
+      }
+    ],
+    "open_questions": [
+      "2.3 vicakkhukammāya: literally 'for making (them) without sight'. The Pāli doesn't say whose sight. I took it as the crowd's, as Sujato does, and kept the image of sight ('cloud their sight') instead of an idiom for deceiving.",
+      "3.3-3.4 anurodhavirodhesu mā sajjittho tadācaran: anurodha and virodha could mean Māra is warning about the Buddha's own favoring and opposing, or about being caught up in other people's approval and hostility. I used 'liking and disliking' for the Buddha's own reactions, which fits his reply that he is free from them.",
+      "4.1 The Pāli has no line saying who speaks the second verse. I added 'The Buddha answered' so the change of speaker is clear.",
+      "5.1 sugata (literally 'well-gone') is given as 'the Holy One', which matches Sujato's term. The house list has no plain wording for it, so an editor may want to choose one.",
+      "Sugato (5.1) has no house rendering. \"The Fortunate One\" is used here, but \"the one who has gone well\" is closer to the literal sense. Which should be used across the talks?",
+      "In 3.3-3.4, anurodhavirodhesu could mean the Buddha's own liking and disliking, or the approval and opposition that teaching stirs up in listeners. The draft's \"liking and disliking\" follows the first reading, which fits the reply in 4.3-4.4. Is that the best choice?"
+    ]
+  }
+}

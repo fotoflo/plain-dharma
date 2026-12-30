@@ -1,0 +1,75 @@
+{
+  "uid": "an10.78",
+  "status": "AI draft, not reviewed",
+  "title": "Ten Bad Qualities of the Jain Monks",
+  "subtitle": "The Buddha lists ten faults he sees in the monks of a rival religion. Told in plain modern English.",
+  "pali_name": "Nigaṇṭhasutta",
+  "category": "Questions and debates",
+  "tags": [
+    "belief",
+    "pride",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:50:48.363Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0875,
+    "output_tokens": 2224
+  },
+  "passages": [
+    {
+      "from": "an10.78:1.1",
+      "to": "an10.78:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Monks, the Jain monks have ten bad qualities. Which ten?\n\n*(The Jains were another religion of the time, and still exist today. The original calls their monks \"Nigaṇṭhas,\" which means \"free of ties.\")*",
+      "pali": "“Dasahi, bhikkhave, asaddhammehi samannāgatā nigaṇṭhā. Katamehi dasahi?",
+      "sujato": "“Mendicants, Jain ascetics possess ten bad qualities. What ten?"
+    },
+    {
+      "from": "an10.78:1.3",
+      "to": "an10.78:1.12",
+      "en": "1. \"They have no faith.\n2. \"They behave badly.\n3. \"They have no sense of shame.\n4. \"They aren't afraid of doing wrong.\n5. \"They're devoted to bad people.\n6. \"They praise themselves and run other people down.\n7. \"They grab onto their own opinions, grip them hard, and have trouble giving them up.\n8. \"They're fakes.\n9. \"They have bad desires.\n10. \"They have bad friends.",
+      "pali": "Assaddhā, bhikkhave, nigaṇṭhā; dussīlā, bhikkhave, nigaṇṭhā; ahirikā, bhikkhave, nigaṇṭhā; anottappino, bhikkhave, nigaṇṭhā; asappurisasambhattino, bhikkhave, nigaṇṭhā; attukkaṁsakaparavambhakā, bhikkhave, nigaṇṭhā; sandiṭṭhiparāmāsā ādhānaggāhī duppaṭinissaggino, bhikkhave, nigaṇṭhā; kuhakā, bhikkhave, nigaṇṭhā; pāpicchā, bhikkhave, nigaṇṭhā; pāpamittā, bhikkhave, nigaṇṭhā—",
+      "sujato": "They’re faithless and unethical, without conscience or prudence, and devoted to untrue persons. They glorify themselves and put others down. They’re attached to their own views, holding them tight, and refusing to let go. They’re deceptive, with corrupt wishes and bad friends."
+    },
+    {
+      "from": "an10.78:1.13",
+      "to": "an10.78:1.13",
+      "en": "\"Those are the ten bad qualities that the Jain monks have.\"",
+      "pali": "imehi kho, bhikkhave, dasahi asaddhammehi samannāgatā nigaṇṭhā”ti.",
+      "sujato": "Jain ascetics possess these ten bad qualities.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.78:1.14",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.78:1.3",
+        "problem": "Item 7 follows Sujato's wording almost word for word (\"attached to their own views, holding them tight... let go\"), and item 6 reuses his \"put others down\", so both need fresh phrasing from the Pāli.",
+        "pali": "attukkaṁsakaparavambhakā; sandiṭṭhiparāmāsā ādhānaggāhī duppaṭinissaggino",
+        "before": "1. \"They have no faith.\n2. \"They behave badly.\n3. \"They have no sense of shame.\n4. \"They aren't afraid of doing wrong.\n5. \"They're devoted to bad people.\n6. \"They praise themselves and put others down.\n7. \"They're attached to their own views, hold them tight, and find it hard to let go.\n8. \"They're fakes.\n9. \"They have bad desires.\n10. \"They have bad friends."
+      }
+    ],
+    "open_questions": [
+      "The Pāli gives no setting or speaker. \"The Buddha said to the monks\" is supplied from the convention of the collection and the address \"bhikkhave\", as in the published talk on AN 8.80.",
+      "\"Nigaṇṭhā\" is translated as \"Jain monks\", because the word normally means the ascetics rather than their lay followers. The Pāli itself says only \"Nigaṇṭhas\".",
+      "\"Asappurisasambhattino\" (item 5) is taken as \"devoted to bad people\". It could also be read more loosely as keeping company with them, which would bring it close to item 10, \"pāpamittā\".",
+      "\"Duppaṭinissaggino\" (item 7) literally means letting go with difficulty, so this says \"find it hard to let go\". Sujato has \"refusing to let go\".",
+      "\"Kuhakā\" (item 8) is translated as \"fakes\". It covers deceit and hypocrisy, especially putting on a show of holiness to impress people.",
+      "asappurisasambhattino (1.7): the draft reads sambhatti as \"devoted to\" bad people. It could also mean keeping company with them, which would bring it closer to item 10, pāpamittā. Is \"devoted to\" the better choice?"
+    ]
+  }
+}

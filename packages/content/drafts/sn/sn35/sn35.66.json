@@ -1,0 +1,66 @@
+{
+  "uid": "sn35.66",
+  "status": "AI draft, not reviewed",
+  "title": "What Is a Living Being?",
+  "subtitle": "A monk named Samiddhi asks the Buddha what people mean by \"a living being.\" Told in plain modern English.",
+  "pali_name": "Samiddhisattapañhāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "not-self"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:53:59.453Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0797,
+    "output_tokens": 2333
+  },
+  "passages": [
+    {
+      "from": "sn35.66:1.1",
+      "to": "sn35.66:1.1",
+      "en": "Samiddhi asked the Buddha:\n\n\"Sir, people talk about 'a living being.'",
+      "pali": "“‘Satto, satto’ti, bhante, vuccati.",
+      "sujato": "“Sir, they speak of this thing called a ‘sentient being’."
+    },
+    {
+      "from": "sn35.66:1.2",
+      "to": "sn35.66:1.2",
+      "en": "\"What does there have to be, sir, for there to be a living being, or something we call a living being?\"\n\n\"Samiddhi, where there is the eye, where there are sights, where there is the awareness that comes with seeing, and where there are things to be known by that awareness, there is a living being, or something we call a living being.\n\n\"It's the same where there is the ear, with sounds, the awareness that comes with hearing, and the things known by it. It's the same with the nose and smells, the tongue and tastes, the body and touches, and the mind and thoughts, each with its own awareness and the things known by it.\n\n\"But where there is no eye, no sights, no awareness that comes with seeing, and nothing to be known by that awareness, there is no living being, and nothing we call a living being.\n\n\"And it's the same where there is no ear, no nose, no tongue, no body, and no mind, with nothing for them to sense, no awareness that comes with them, and nothing to be known by that awareness.\"",
+      "pali": "Kittāvatā nu kho, bhante, satto vā assa sattapaññatti vā”ti …pe….",
+      "sujato": "How do we define a sentient being or what is known as a sentient being?” …"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn35.66:1.3",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn35.66:1.1",
+        "problem": "The closing quote mark ends Samiddhi's speech here, so the next paragraph, which is still Samiddhi, reads as if someone else is answering him.",
+        "pali": "“‘Satto, satto’ti, bhante, vuccati. Kittāvatā nu kho, bhante … (one unbroken speech, closed only at sattapaññatti vā”ti)",
+        "before": "Samiddhi asked the Buddha:\n\n\"Sir, people talk about 'a living being.'"
+      }
+    ],
+    "open_questions": [
+      "The Pāli here gives only the question and then abbreviates (…pe…). The answer is filled in from the talk just before it, SN 35.65, where Samiddhi asks the same question about Māra. I supplied that answer from memory of the parallel, so please check it against the Pāli of SN 35.65.",
+      "The segments don't name the speakers. Samiddhi comes from the title, and the Buddha as the one answering comes from SN 35.65. The setting given in SN 35.65 (Rājagaha, the Bamboo Grove) is left out because it isn't in these segments.",
+      "'Satta' is translated as 'living being'. 'Sattapaññatti' could mean the concept, the label, or the description of a being. I chose 'something we call a living being'.",
+      "'Dhammā' as the object of the mind is translated as 'thoughts', though it covers anything the mind can know.",
+      "The Pāli given here is only the question, followed by …pe…. Samiddhi's name and the Buddha's whole answer are filled in from the talk just before it (SN 35.65, the same question about Māra). Please confirm that the expansion matches that talk's wording.",
+      "Sattapaññatti is rendered 'something we call a living being.' Paññatti can also mean the label or concept itself ('the idea of a living being'). Which should the reader see?"
+    ]
+  }
+}

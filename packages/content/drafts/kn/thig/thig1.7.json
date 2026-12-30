@@ -1,0 +1,61 @@
+{
+  "uid": "thig1.7",
+  "status": "AI draft, not reviewed",
+  "title": "Vīrā, the Hero",
+  "subtitle": "A four-line poem about a nun who lives up to her name. Told in plain modern English.",
+  "pali_name": "Vīrātherīgāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "women",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:03:20.270Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0739,
+    "output_tokens": 2113
+  },
+  "passages": [
+    {
+      "from": "thig1.7:1.1",
+      "to": "thig1.7:1.4",
+      "en": "> Vīrā the hero, with all that makes a hero,  \n> is a nun whose inner strengths are fully grown.  \n> The body she carries is her last,  \n> now that she has beaten Māra and his army.\n\n*(Vīrā means \"hero.\" Māra is the tempter in these talks, the one who tries to keep people from waking up.)*",
+      "pali": "“Vīrā vīrehi dhammehi, bhikkhunī bhāvitindriyā; Dhāreti antimaṁ dehaṁ, jetvā māraṁ savāhinin”ti.",
+      "sujato": "She’s known as Vīrā because of her heroic qualities, a nun with faculties developed. She bears her final body, having vanquished Māra with his legions."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig1.7:2.1",
+      "pali": "… Vīrā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig1.7:1.1",
+        "problem": "\"By her heroic qualities\" repeats Sujato's wording and reads stiffly, \"spiritual strengths\" sounds churchy, and the last two lines were swapped, so the poem no longer moves from her last body to the victory over Māra as the Pāli does.",
+        "pali": "Vīrā vīrehi dhammehi, bhikkhunī bhāvitindriyā; Dhāreti antimaṁ dehaṁ, jetvā māraṁ savāhiniṁ",
+        "before": "> Vīrā, a hero by her heroic qualities,  \n> a nun whose spiritual strengths are fully grown,  \n> has beaten Māra and his army.  \n> The body she carries is her last.\n\n*(Vīrā means \"hero.\" Māra is the tempter in these talks, the one who tries to keep people from waking up.)*"
+      }
+    ],
+    "open_questions": [
+      "Line 1 has no verb: \"Vīrā vīrehi dhammehi\" is literally \"Vīrā, by heroic qualities\". I took it as a play on her name, as Sujato does. \"Dhammehi\" could also mean \"teachings\", but \"qualities\" fits better.",
+      "\"Indriyā\" (bhāvitindriyā) could mean the five spiritual faculties (faith, energy, mindfulness, stillness, wisdom) or the senses. I chose the spiritual faculties and wrote \"spiritual strengths\".",
+      "\"Savāhinin\" is read as \"with his army\". It can also be taken as \"with his mount\", since some explain vāhana as Māra's elephant. The army is the better-supported reading and matches Sujato.",
+      "The speaker isn't named. The verse talks about Vīrā in the third person, and the tradition often treats verses like this as spoken to the nun by the Buddha or repeated by her. I left the speaker unstated.",
+      "The last two lines are swapped in English so that the victory comes before its result, as the Pāli grammar (jetvā, \"having beaten\") implies.",
+      "Some editions may read this verse differently: the name as Dhīrā (\"steadfast\" or \"wise\") rather than Vīrā, and the imperative dhārehi (\"carry your last body\") rather than dhāreti (\"she carries\"). The translation follows the text supplied here; please check the variants.",
+      "Indriya is rendered \"inner strengths\", taking it as the five faculties (faith, energy, mindfulness, deep focus, wisdom) and not the senses. Is that plain wording clear enough, or does it need a note?"
+    ]
+  }
+}

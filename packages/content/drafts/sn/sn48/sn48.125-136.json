@@ -1,0 +1,93 @@
+{
+  "uid": "sn48.125-136",
+  "status": "AI draft, not reviewed",
+  "title": "Leaning Toward Nirvana Like the Ganges",
+  "subtitle": "The Buddha compares a monk who builds up five abilities to a river that slopes east. Told in plain modern English.",
+  "pali_name": "Punapācīnādisutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "faith",
+    "effort",
+    "mindfulness",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:02:58.930Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1211,
+    "output_tokens": 3603
+  },
+  "passages": [
+    {
+      "from": "sn48.125-136:1.1",
+      "to": "sn48.125-136:1.2",
+      "en": "The Buddha said to the monks:\n\n\"The Ganges leans toward the east, slopes toward the east, and tilts toward the east. In the same way, a monk who develops five abilities, and keeps practicing them, leans toward nirvana, slopes toward nirvana, and tilts toward nirvana.",
+      "pali": "“Seyyathāpi, bhikkhave, gaṅgā nadī pācīnaninnā pācīnapoṇā pācīnapabbhārā; evameva kho, bhikkhave, bhikkhu pañcindriyāni bhāvento pañcindriyāni bahulīkaronto nibbānaninno hoti nibbānapoṇo nibbānapabbhāro.",
+      "sujato": "“Mendicants, the Ganges River slants, slopes, and inclines to the east. In the same way, a mendicant developing and cultivating the five faculties slants, slopes, and inclines to extinguishment."
+    },
+    {
+      "from": "sn48.125-136:1.3",
+      "to": "sn48.125-136:1.4",
+      "en": "\"How does he do that? He develops these five:\n\n1. **Faith**\n2. **Energy**\n3. **Mindfulness**\n4. **Deep focus**\n5. **Wisdom**\n\n\"He develops each one so that it ends with wanting removed, hatred removed, and confusion removed.\n\n*(These are often called the Five Faculties.)*",
+      "pali": "Kathañca, bhikkhave, bhikkhu pañcindriyāni bhāvento pañcindriyāni bahulīkaronto nibbānaninno hoti nibbānapoṇo nibbānapabbhāro? Idha, bhikkhave, bhikkhu saddhindriyaṁ bhāveti rāgavinayapariyosānaṁ dosavinayapariyosānaṁ mohavinayapariyosānaṁ …pe… paññindriyaṁ bhāveti rāgavinayapariyosānaṁ dosavinayapariyosānaṁ mohavinayapariyosānaṁ.",
+      "sujato": "How so? It’s when a mendicant develops the faculties of faith, energy, mindfulness, immersion, and wisdom, which culminate in the removal of greed, hate, and delusion."
+    },
+    {
+      "from": "sn48.125-136:1.5",
+      "to": "sn48.125-136:1.5",
+      "en": "\"That's how a monk who develops the five abilities, and keeps practicing them, leans, slopes, and tilts toward nirvana.\"",
+      "pali": "Evaṁ kho, bhikkhave, bhikkhu pañcindriyāni bhāvento pañcindriyāni bahulīkaronto nibbānaninno hoti nibbānapoṇo nibbānapabbhāro”ti.",
+      "sujato": "That’s how a mendicant developing and cultivating the five faculties slants, slopes, and inclines to extinguishment.”"
+    },
+    {
+      "from": "sn48.125-136:1.6",
+      "to": "sn48.125-136:2.4",
+      "heading": "The Chapter in Verse",
+      "en": "That's the twelfth talk, and the end of the thirteenth chapter, the shortened talks on the Ganges. This verse sums it up:\n\n> Six talks lean toward the east,  \n> and six lean toward the ocean.  \n> These two sixes make twelve,  \n> and that's why it's called a chapter.",
+      "pali": "Dvādasamaṁ. Gaṅgāpeyyālavaggo terasamo. Tassuddānaṁ Cha pācīnato ninnā, cha ninnā ca samuddato; Dvete cha dvādasa honti, vaggo tena pavuccatīti.",
+      "sujato": "Six on slanting to the east, and six on slanting to the ocean; these two sixes make twelve, and that’s how this chapter is recited."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn48.125-136:1.1",
+        "problem": "\"Slants, slopes, and leans\" keeps two of Sujato's three verbs in his order, and \"slants to nirvana\" is stiff English.",
+        "pali": "pācīnaninnā pācīnapoṇā pācīnapabbhārā; nibbānaninno hoti nibbānapoṇo nibbānapabbhāro",
+        "before": "The Buddha said to the monks:\n\n\"The Ganges slants to the east, slopes to the east, and leans to the east. In the same way, a monk who develops five abilities, and keeps practicing them, slants to nirvana, slopes to nirvana, and leans to nirvana."
+      },
+      {
+        "from": "sn48.125-136:1.5",
+        "problem": "The closing line repeats the wording taken from Sujato and must match the corrected opening.",
+        "pali": "nibbānaninno hoti nibbānapoṇo nibbānapabbhāro",
+        "before": "\"That's how a monk who develops the five abilities, and keeps practicing them, slants, slopes, and leans to nirvana.\""
+      },
+      {
+        "from": "sn48.125-136:1.6",
+        "problem": "The first two lines of the verse are Sujato's word for word, and \"these\" (ete) was dropped from the third line.",
+        "pali": "Cha pācīnato ninnā, cha ninnā ca samuddato; Dvete cha dvādasa honti",
+        "before": "That's the twelfth talk, and the end of the thirteenth chapter, the shortened talks on the Ganges. This verse sums it up:\n\n> Six on slanting to the east,  \n> and six on slanting to the ocean.  \n> Two sixes make twelve,  \n> and that's why it's called a chapter."
+      }
+    ],
+    "open_questions": [
+      "The source covers twelve talks (SN 48.125–136) but gives the wording of only one, the Ganges sloping east. The closing verse says there are six on the east and six on the ocean. I translated only what is given and did not rebuild the other eleven. An editor may want a note explaining this.",
+      "\"Five abilities\" is used for pañcindriyāni (usually \"five faculties\"), since the house list has no term for it. It should match the other talks in SN 48, and stay distinct from the five powers (bala).",
+      "The Pāli in 1.4 spells out only faith and wisdom, with …pe… between them. Energy, mindfulness, and deep focus are filled in from the standard list, as Sujato also does.",
+      "Rāgavinayapariyosānaṁ is read as \"ending with the removal of wanting\", so removal is where each ability ends up. Rāga is given as \"wanting\", following the published talks, though \"greed\" or \"lust\" is also possible.",
+      "In 2.4, vaggo tena pavuccati is read as \"that's why it's called a chapter\". Sujato takes it as how the chapter is recited. The verse is an editors' summary, not the Buddha's words, so it could be left off the published page.",
+      "The reference covers twelve talks (six on leaning east, six on leaning toward the ocean), but the source given here spells out only the Ganges leaning east. Should a short note tell the reader that the other talks are not written out?",
+      "\"Gaṅgāpeyyālavaggo\" is rendered as \"the shortened talks on the Ganges\". Peyyāla can mean the abbreviation or the repeated series itself, so \"the repeated talks on the Ganges\" is also possible. Which is better?"
+    ]
+  }
+}

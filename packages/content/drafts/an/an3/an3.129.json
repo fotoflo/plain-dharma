@@ -1,0 +1,69 @@
+{
+  "uid": "an3.129",
+  "status": "AI draft, not reviewed",
+  "title": "Anuruddha Asks Why Women Go to Hell",
+  "subtitle": "A monk who can see where people are reborn asks the Buddha about what he has seen. Told in plain modern English.",
+  "pali_name": "Paṭhamaanuruddhasutta",
+  "category": "Life and death",
+  "tags": [
+    "women",
+    "heaven and hell",
+    "rebirth",
+    "envy",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:47:09.088Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0938,
+    "output_tokens": 2270
+  },
+  "passages": [
+    {
+      "from": "an3.129:1.1",
+      "to": "an3.129:1.3",
+      "en": "A monk named Anuruddha went to see the Buddha. He bowed, sat down respectfully to one side, and said:\n\n\"Sir, I have the divine eye, which is pure and sees more than human eyes can. With it I see women after death, when the body breaks up. Mostly, I see them being reborn in a place of loss, a bad place, a lower world, in hell.\n\n\"How many qualities does a woman have, sir, that lead her to be reborn in hell like that?\"",
+      "pali": "Atha kho āyasmā anuruddho yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho āyasmā anuruddho bhagavantaṁ etadavoca: “idhāhaṁ, bhante, dibbena cakkhunā visuddhena atikkantamānusakena yebhuyyena passāmi mātugāmaṁ kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjamānaṁ. Katihi nu kho, bhante, dhammehi samannāgato mātugāmo kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjatī”ti?",
+      "sujato": "Then Venerable Anuruddha went up to the Buddha, bowed, sat down to one side, and said to him: “Sometimes, sir, with my clairvoyance that is purified and superhuman, I see that females—when their body breaks up, after death—are mostly reborn in a place of loss, a bad place, the underworld, hell. How many qualities do ladies have so that they’re reborn in a place of loss, a bad place, the underworld, hell?”"
+    },
+    {
+      "from": "an3.129:2.1",
+      "to": "an3.129:2.4",
+      "en": "\"There are three, Anuruddha. A woman who has these three qualities is reborn after death, when the body breaks up, in a place of loss, a bad place, a lower world, in hell. Which three?\n\n1. \"In the morning, she lives at home with her mind overcome by the stain of **stinginess**.\n2. \"In the middle of the day, she lives at home with her mind overcome by **jealousy**.\n3. \"In the evening, she lives at home with her mind overcome by **sexual desire**.\n\n\"A woman who has these three qualities, Anuruddha, is reborn after death in hell.\"",
+      "pali": "“Tīhi kho, anuruddha, dhammehi samannāgato mātugāmo kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjati. Katamehi tīhi? Idha, anuruddha, mātugāmo pubbaṇhasamayaṁ maccheramalapariyuṭṭhitena cetasā agāraṁ ajjhāvasati, majjhanhikasamayaṁ issāpariyuṭṭhitena cetasā agāraṁ ajjhāvasati, sāyanhasamayaṁ kāmarāgapariyuṭṭhitena cetasā agāraṁ ajjhāvasati. Imehi kho, anuruddha, tīhi dhammehi samannāgato mātugāmo kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjatī”ti.",
+      "sujato": "“When ladies have three qualities, when their body breaks up, after death, they are reborn in a place of loss, a bad place, the underworld, hell. What three? A lady lives at home with a heart full of the stain of stinginess in the morning, jealousy at midday, and sexual desire in the evening. When ladies possess these three qualities, when their body breaks up, after death, they are reborn in a place of loss, a bad place, the underworld, hell.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.129:2.5",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an3.129:1.1",
+        "problem": "Anuruddha asks only one question, how many qualities lead a woman to hell, but the draft adds a second question, \"What qualities does a woman have\", which is not in the Pāli and gets ahead of the Buddha's own \"Which three?\"",
+        "pali": "Katihi nu kho, bhante, dhammehi samannāgato mātugāmo … nirayaṁ upapajjatī",
+        "before": "A monk named Anuruddha went to see the Buddha. He bowed, sat down respectfully to one side, and said:\n\n\"Sir, I have the divine eye, which is pure and sees more than human eyes can. With it I see women after death, when the body breaks up. Mostly, I see them being reborn in a place of loss, a bad place, a lower world, in hell.\n\n\"What qualities does a woman have, sir, that lead her to be reborn in hell like that? How many are there?\""
+      }
+    ],
+    "open_questions": [
+      "1.2: \"yebhuyyena\" (mostly) could go with what Anuruddha sees (\"I mostly see women being reborn in hell\") or with the women (\"women are mostly reborn in hell\", as Sujato takes it). The draft keeps it with the seeing, where the Pāli places it, next to \"passāmi\". Please check that this is the reading you want.",
+      "2.3: \"kāmarāga\" can mean desire for sense pleasures in general or sexual desire in particular. The draft follows the narrower sense, as Sujato does, because of the evening household setting.",
+      "1.2: \"dibba cakkhu\" is given literally as \"the divine eye\". The Pāli here does not explain it beyond \"pure\" and \"beyond human\", so no note was added.",
+      "2.3 issā: the draft has \"jealousy\", which a modern reader may take as romantic jealousy. The word usually means resenting what others have or the respect they get, so \"envy\" may be clearer. Which should be used?",
+      "2.3 kāmarāga: the draft has \"sexual desire\", which suits the evening setting, but the term can also cover desire for sense pleasures in general. Is the narrower reading right here?"
+    ]
+  }
+}

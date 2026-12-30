@@ -1,0 +1,92 @@
+{
+  "uid": "sn4.9",
+  "status": "AI draft, not reviewed",
+  "title": "Life Is Short",
+  "subtitle": "The Buddha says life is short, and Māra turns up to say it's long. Told in plain modern English.",
+  "pali_name": "Paṭhamaāyusutta",
+  "category": "Life and death",
+  "tags": [
+    "death",
+    "impermanence",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:04:33.701Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1142,
+    "output_tokens": 3110
+  },
+  "passages": [
+    {
+      "from": "sn4.9:1.1",
+      "to": "sn4.9:1.6",
+      "en": "The Buddha was staying near Rājagaha, in the Bamboo Grove, at a place where people fed the squirrels. He called out to the monks there, \"Monks!\"\n\n\"Sir,\" they answered.\n\nThe Buddha said:",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā rājagahe viharati veḷuvane kalandakanivāpe. Tatra kho bhagavā bhikkhū āmantesi: “bhikkhavo”ti. “Bhadante”ti te bhikkhū bhagavato paccassosuṁ. Bhagavā etadavoca:",
+      "sujato": "So I have heard. At one time the Buddha was staying near Rājagaha in the Bamboo Grove, the squirrels’ feeding ground. There the Buddha addressed the mendicants, “Mendicants!” “Venerable sir,” they replied. The Buddha said this:"
+    },
+    {
+      "from": "sn4.9:2.1",
+      "to": "sn4.9:2.4",
+      "en": "\"Monks, human life is short. We have to go on to the next life. So do what's good, and live the holy life. No one who is born escapes death. Someone who lives a long time lives a hundred years, or a little more.\"",
+      "pali": "“Appamidaṁ, bhikkhave, manussānaṁ āyu. Gamanīyo samparāyo, kattabbaṁ kusalaṁ, caritabbaṁ brahmacariyaṁ. Natthi jātassa amaraṇaṁ. Yo, bhikkhave, ciraṁ jīvati, so vassasataṁ appaṁ vā bhiyyo”ti.",
+      "sujato": "“Mendicants, the lifespan of humans is short. We are headed for lives to come. So we must do what is skillful, we must practice the spiritual life. No one born is immortal. A long life is a hundred years or a little more.”"
+    },
+    {
+      "from": "sn4.9:3.1",
+      "to": "sn4.9:3.1",
+      "en": "Then Māra, the Evil One, went up to the Buddha and spoke to him in verse:\n\n*(Māra is the tempter in these talks, the one who tries to keep people from waking up.)*",
+      "pali": "Atha kho māro pāpimā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ gāthāya ajjhabhāsi:",
+      "sujato": "Then Māra the Wicked went up to the Buddha and addressed him in verse:"
+    },
+    {
+      "from": "sn4.9:4.1",
+      "to": "sn4.9:4.4",
+      "en": "> \"Human life is long.  \n> A good person wouldn't look down on it.  \n> Live like a baby full of milk:  \n> Death isn't coming.\"",
+      "pali": "“Dīghamāyu manussānaṁ, na naṁ hīḷe suporiso; Careyya khīramattova, natthi maccussa āgamo”ti.",
+      "sujato": "“The life of humans is long! A true person wouldn’t scorn it. Live like a suckling babe, for Death has not come for you.”"
+    },
+    {
+      "from": "sn4.9:5.1",
+      "to": "sn4.9:5.4",
+      "en": "The Buddha answered:\n\n> \"Human life is short.  \n> A good person should look down on it.  \n> Live as if your head were on fire:  \n> there's no way Death isn't coming.\"",
+      "pali": "“Appamāyu manussānaṁ, hīḷeyya naṁ suporiso; Careyyādittasīsova, natthi maccussa nāgamo”ti.",
+      "sujato": "“The life of humans is short, and a true person scorns it. They should live as though their head was on fire, for Death comes for everyone.”"
+    },
+    {
+      "from": "sn4.9:6.1",
+      "to": "sn4.9:6.1",
+      "en": "Then Māra thought, \"The Buddha knows who I am! He knows it's me!\" Unhappy and disappointed, he disappeared on the spot.",
+      "pali": "Atha kho māro …pe… tatthevantaradhāyīti.",
+      "sujato": "Then Māra … vanished right there."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn4.9:6.1",
+        "problem": "The filled-in formula repeats Sujato's stock wording from the other Māra talks (\"The Buddha knows me! The Holy One knows me!\" and \"vanished right there\"), and \"Holy One\" is churchy and is not what sugato means (\"well-gone\").",
+        "pali": "Atha kho māro …pe… tatthevantaradhāyīti (in full elsewhere in this collection: \"jānāti maṁ bhagavā, jānāti maṁ sugato\"ti dukkhī dummano tatthevantaradhāyi)",
+        "before": "Then Māra realized, \"The Buddha knows me! The Holy One knows me!\" Sad and disappointed, he vanished right there."
+      }
+    ],
+    "open_questions": [
+      "6.1: The Pāli abbreviates the ending (…pe…). I filled it in from the stock ending used elsewhere in the Māra talks, where Māra realizes the Buddha knows him and vanishes, sad and disappointed. Sujato leaves the gap.",
+      "4.3: khīramatta is literally 'milk-drunk'. I took it as a baby full of milk, contented and without a care. Sujato has 'suckling babe'.",
+      "4.2 and 5.2: hīḷeyya means to scorn or despise. I used 'look down on' and kept it strong, since the verse says a good person should scorn human life because it is short.",
+      "5.1: The Pāli doesn't name the speaker of the second verse. 'The Buddha answered' is added so the reader can follow the exchange.",
+      "2.2: gamanīyo samparāyo is literally 'the next life is to be gone to'. The Pāli has no stated subject; 'we' is supplied.",
+      "6.1: The Pāli abbreviates here (…pe…). The ending is filled in from the stock formula in the other Māra talks. The correction covers both bhagavā and sugato with \"the Buddha\" and \"he\". Should sugato have its own house wording across the Māra talks?",
+      "4.3: khīramatto can be taken as \"drunk on milk\" (matta, intoxicated), which suggests a baby in a careless, milk-drunk sleep. The draft's \"full of milk\" is acceptable but milder. Would \"drunk on milk\" be better?"
+    ]
+  }
+}

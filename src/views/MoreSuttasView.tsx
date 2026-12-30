@@ -69,6 +69,11 @@ export function MoreSuttasView() {
           Read the six core teachings →
         </Link>
       </p>
+      <p className="mt-4 text-center font-sans text-sm">
+        <Link href="/drafts" className="text-link hover:text-accent">
+          Thousands more, drafted by AI and not yet reviewed →
+        </Link>
+      </p>
     </div>
   );
 }

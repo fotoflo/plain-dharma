@@ -1,0 +1,75 @@
+{
+  "uid": "sn27.5",
+  "status": "AI draft, not reviewed",
+  "title": "Wanting What You Feel",
+  "subtitle": "The Buddha names six kinds of wanting that stain the mind, one for each of the senses. Told in plain modern English.",
+  "pali_name": "Samphassajasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "greed",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:33:18.615Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0797,
+    "output_tokens": 2177
+  },
+  "passages": [
+    {
+      "from": "sn27.5:1.1",
+      "to": "sn27.5:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthinidānaṁ.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn27.5:1.2",
+      "to": "sn27.5:1.7",
+      "en": "\"Desire and greed for any of these feelings is a stain on the mind:\n\n1. The feeling that comes from contact through the **eyes**\n2. The feeling that comes from contact through the **ears**\n3. The feeling that comes from contact through the **nose**\n4. The feeling that comes from contact through the **tongue**\n5. The feeling that comes from contact through the **body**\n6. The feeling that comes from contact through the **mind**\"",
+      "pali": "“Yo, bhikkhave, cakkhusamphassajāya vedanāya chandarāgo, cittasseso upakkileso. Yo sotasamphassajāya vedanāya … yo ghānasamphassajāya vedanāya … yo jivhāsamphassajāya vedanāya … yo kāyasamphassajāya vedanāya … yo manosamphassajāya vedanāya chandarāgo, cittasseso upakkileso.",
+      "sujato": "“Mendicants, desire and greed for feeling born of eye contact, feeling born of ear contact, feeling born of nose contact, feeling born of tongue contact, feeling born of body contact, or feeling born of mind contact is a defilement of the mind. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn27.5:1.8",
+      "pali": "Yato kho, bhikkhave, bhikkhuno …pe…"
+    },
+    {
+      "id": "sn27.5:1.9",
+      "pali": "abhiññā sacchikaraṇīyesu dhammesū”ti."
+    },
+    {
+      "id": "sn27.5:1.10",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn27.5:1.2",
+        "problem": "The Pāli gives six parallel items, but the draft pulls the eye out of the list and numbers only the other five, in stiff phrasing (\"when they are: for the feeling...\"), so the count of six is lost.",
+        "pali": "cakkhusamphassajāya vedanāya chandarāgo, cittasseso upakkileso … sotasamphassajāya … ghānasamphassajāya … jivhāsamphassajāya … kāyasamphassajāya … manosamphassajāya vedanāya chandarāgo, cittasseso upakkileso",
+        "before": "\"When your eyes make contact with what they see, a feeling comes from it. Desire and greed for that feeling are a stain on the mind.\n\n\"It's the same with the other senses. Desire and greed are a stain on the mind when they are:\n\n1. for the feeling that comes from contact through the **ears**\n2. for the feeling that comes from contact through the **nose**\n3. for the feeling that comes from contact through the **tongue**\n4. for the feeling that comes from contact through the **body**\n5. for the feeling that comes from contact through the **mind**.\""
+      }
+    ],
+    "open_questions": [
+      "Sujato's English ends with an ellipsis, which suggests that the closing passage of SN 27.1 (on what happens when a monk gives up these stains of the mind) is meant to be repeated here. The Pāli supplied has no such passage and no abbreviation mark at the end, so it has been left out. Should it be restored from SN 27.1?",
+      "Upakkilesa is translated as \"a stain on the mind\". \"Something that clouds the mind\" is also possible. The choice should match the other talks in SN 27.",
+      "Chandarāga can be read as a pair (\"desire and greed\") or as a single idea (\"greedy desire\"). The pair is used here.",
+      "Sujato's English ends with an ellipsis, which suggests this talk shares the closing passage of the first talk in this chapter (SN 27.1), about what happens when a monk gives up the stain in these six cases. The Pāli supplied here has no such passage and no abbreviation mark at the end. Should the closing be supplied from SN 27.1, or should the talk end where this text ends?",
+      "Chandarāga can be read as a pair (\"desire and greed\") or as one thing (\"desirous passion\"). The draft follows the pair. Is that the preferred house reading?"
+    ]
+  }
+}

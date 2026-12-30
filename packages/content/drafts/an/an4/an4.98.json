@@ -1,0 +1,66 @@
+{
+  "uid": "an4.98",
+  "status": "AI draft, not reviewed",
+  "title": "Who Do You Practice For?",
+  "subtitle": "Four kinds of people, sorted by who their practice is meant to help. Told in plain modern English.",
+  "pali_name": "Attahitasutta",
+  "category": "Everyday life",
+  "tags": [
+    "compassion",
+    "kindness",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:09:49.426Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0617,
+    "output_tokens": 1298
+  },
+  "passages": [
+    {
+      "from": "an4.98:1.1",
+      "to": "an4.98:1.2",
+      "en": "\"Monks, there are four kinds of people in the world. Which four?",
+      "pali": "“Cattārome, bhikkhave, puggalā santo saṁvijjamānā lokasmiṁ. Katame cattāro?",
+      "sujato": "“Mendicants, these four individuals are found in the world. What four?"
+    },
+    {
+      "from": "an4.98:1.3",
+      "to": "an4.98:1.6",
+      "en": "1. \"Someone who practices for their own good, but not for the good of others.\n2. \"Someone who practices for the good of others, but not for their own.\n3. \"Someone who practices neither for their own good nor for the good of others.\n4. \"Someone who practices both for their own good and for the good of others.",
+      "pali": "Attahitāya paṭipanno no parahitāya, parahitāya paṭipanno no attahitāya, nevattahitāya paṭipanno no parahitāya, attahitāya ceva paṭipanno parahitāya ca.",
+      "sujato": "One who practices to benefit themselves, but not others; one who practices to benefit others, but not themselves; one who practices to benefit neither themselves nor others; and one who practices to benefit both themselves and others."
+    },
+    {
+      "from": "an4.98:1.7",
+      "to": "an4.98:1.7",
+      "en": "\"Those are the four kinds of people in the world.\"",
+      "pali": "Ime kho, bhikkhave, cattāro puggalā santo saṁvijjamānā lokasmin”ti.",
+      "sujato": "These are the four individuals found in the world.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.98:1.8",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The segments don't name the speaker. The translation leaves this as it is, with no 'The Buddha said to the monks' line. You may want to add one to match the other published talks.",
+      "'Puggalā' means 'individuals' or 'persons'. It is translated as 'kinds of people' because the list describes types, not four particular people.",
+      "'Attahitāya paṭipanno' can be read as practicing with the aim of one's own good, or practicing in a way that results in it. 'For their own good' is meant to allow both, though the title and subtitle lean toward the aim.",
+      "The datives attahitāya and parahitāya (1.3-1.6) can mean the aim of the practice or what it actually leads to. The passages (\"for their own good\") allow both, but the title \"Who Do You Practice For?\" and the subtitle's \"meant to help\" commit to intention. Neighbouring talks (AN 4.96, 4.99) explain the four people by what they do: whether they work on themselves and whether they encourage others. Should the subtitle be more neutral, such as \"sorted by who their practice helps\"?"
+    ]
+  }
+}

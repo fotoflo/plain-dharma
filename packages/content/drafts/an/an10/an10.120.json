@@ -1,0 +1,84 @@
+{
+  "uid": "an10.120",
+  "status": "AI draft, not reviewed",
+  "title": "Climbing Down from Ten Wrong Things",
+  "subtitle": "The Buddha gives his own meaning to \"climbing down,\" the name of a brahmin ceremony. Told in plain modern English.",
+  "pali_name": "Dutiyapaccorohaṇīsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "karma",
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:54:17.684Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1024,
+    "output_tokens": 2505
+  },
+  "passages": [
+    {
+      "from": "an10.120:1.1",
+      "to": "an10.120:1.3",
+      "en": "The Buddha said to the monks:\n\n\"I'll teach you the noble way of climbing down. Listen carefully, and I'll tell you.\n\n*(\"Climbing down\" was the name of a ceremony held by brahmins, the priests of the time.)*\n\n\"What is the noble way of climbing down?",
+      "pali": "“Ariyaṁ vo, bhikkhave, paccorohaṇiṁ desessāmi. Taṁ suṇātha … katamā ca, bhikkhave, ariyā paccorohaṇī?",
+      "sujato": "“Mendicants, I will teach you the noble descent. Listen and apply your mind well, I will speak. … And what is the noble descent?"
+    },
+    {
+      "from": "an10.120:1.4",
+      "to": "an10.120:1.8",
+      "en": "\"A noble disciple thinks it over like this:\n\n1. \"'Seeing things wrongly brings bad results, both in this life and in the next.' Having thought it over, they give up seeing things wrongly. They climb down from it.",
+      "pali": "Idha, bhikkhave, ariyasāvako iti paṭisañcikkhati: ‘micchādiṭṭhiyā kho pāpako vipāko— diṭṭhe ceva dhamme abhisamparāyañcā’ti. So iti paṭisaṅkhāya micchādiṭṭhiṁ pajahati; micchādiṭṭhiyā paccorohati.",
+      "sujato": "It’s when a noble disciple reflects: ‘Wrong view has a bad result in both this life and the next.’ Reflecting like this, they give up wrong view, they descend from wrong view."
+    },
+    {
+      "from": "an10.120:1.9",
+      "to": "an10.120:1.16",
+      "en": "2. \"'Living with wrong intentions brings bad results, both in this life and in the next.' Having thought it over, they give it up. They climb down from it.\n3. \"They think the same about wrong speech, give it up, and climb down from it.\n4. \"They think the same about acting wrongly, give it up, and climb down from it.\n5. \"They think the same about earning a living the wrong way, give it up, and climb down from it.\n6. \"They think the same about the wrong kind of effort, give it up, and climb down from it.\n7. \"They think the same about the wrong kind of mindfulness, give it up, and climb down from it.\n8. \"They think the same about the wrong kind of deep focus, give it up, and climb down from it.\n9. \"They think the same about wrong knowledge, give it up, and climb down from it.",
+      "pali": "Micchāsaṅkappassa kho pāpako vipāko … micchāvācāya kho … micchākammantassa kho … micchāājīvassa kho … micchāvāyāmassa kho … micchāsatiyā kho … micchāsamādhissa kho … micchāñāṇassa kho …",
+      "sujato": "‘Wrong purpose has a bad result …’ … ‘Wrong speech …’ … ‘Wrong action …’ … ‘Wrong livelihood …’ … ‘Wrong effort …’ … ‘Wrong mindfulness …’ … ‘Wrong immersion …’ … ‘Wrong knowledge …’ …"
+    },
+    {
+      "from": "an10.120:1.17",
+      "to": "an10.120:1.21",
+      "en": "10. \"'The wrong kind of freedom brings bad results, both in this life and in the next.' Having thought it over, they give up the wrong kind of freedom. They climb down from it.\n\n\"This is called the noble way of climbing down.\"\n\n*(The first eight are the opposites of the Noble Eightfold Path.)*",
+      "pali": "micchāvimuttiyā kho pāpako vipāko— diṭṭhe ceva dhamme abhisamparāyañcāti. So iti paṭisaṅkhāya micchāvimuttiṁ pajahati; micchāvimuttiyā paccorohati. Ayaṁ vuccati, bhikkhave, ariyā paccorohaṇī”ti.",
+      "sujato": "‘Wrong freedom has a bad result in both this life and the next.’ Reflecting like this, they give up wrong freedom, they descend from wrong freedom. This is called the noble descent.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.120:1.22",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.120:1.1",
+        "problem": "The Pāli cuts short the stock line \"listen, pay close attention, I will speak\", and the draft leaves it as a bare \"Listen.\" instead of finishing the thought.",
+        "pali": "Taṁ suṇātha …",
+        "before": "The Buddha said to the monks:\n\n\"I'll teach you the noble way of climbing down. Listen.\n\n*(\"Climbing down\" was the name of a ceremony held by brahmins, the priests of the time.)*\n\n\"What is the noble way of climbing down?"
+      }
+    ],
+    "open_questions": [
+      "Paccorohaṇī is the name of a brahmin ceremony, described in the previous talk (AN 10.119), and literally means 'coming back down' or 'descent'. This talk doesn't explain the ceremony, so a short italic note was added. Is 'climbing down' the best plain wording, and should it match the version used for AN 10.119?",
+      "Micchāñāṇa (wrong knowledge) and micchāvimutti (wrong freedom) are not explained in the Pāli here. They are translated literally, with no guess at what they cover.",
+      "The Pāli names no speaker or place in the segments given. 'The Buddha said to the monks' was added from the address 'bhikkhave' and the usual setting of these talks.",
+      "The Pāli abbreviates 'Taṁ suṇātha …'. It is translated simply as 'Listen', without filling in the longer stock phrase ('pay close attention, I will speak').",
+      "This talk never mentions the brahmin ceremony. The subtitle and the note rely on the neighbouring talk, AN 10.119, where a brahmin describes his own paccorohaṇī. Is it right to bring that in here?",
+      "Is \"climbing down\" the best plain wording for paccorohaṇī and paccorohati, or would \"coming down\" or \"stepping down\" fit both the ceremony and the giving up of wrong things better?",
+      "Micchāñāṇa and micchāvimutti are not explained here. Are \"wrong knowledge\" and \"the wrong kind of freedom\" clear enough, given that the second is often taken to mean believing you are free when you are not?"
+    ]
+  }
+}

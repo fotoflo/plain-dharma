@@ -1,0 +1,77 @@
+{
+  "uid": "sn4.3",
+  "status": "AI draft, not reviewed",
+  "title": "Māra's Beautiful and Ugly Shapes",
+  "subtitle": "Māra tries to scare the Buddha on a dark, rainy night, soon after he woke up. Told in plain modern English.",
+  "pali_name": "Subhasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "fear",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:03:19.829Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1026,
+    "output_tokens": 2632
+  },
+  "passages": [
+    {
+      "from": "sn4.3:1.1",
+      "to": "sn4.3:1.3",
+      "en": "The Buddha had only just woken up. He was staying at Uruvelā, on the bank of the Nerañjarā River, at the foot of a tree called the Goatherd's Banyan.\n\nOne night, in the pitch dark, he was sitting out in the open while a light rain fell, drop by drop.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā uruvelāyaṁ viharati najjā nerañjarāya tīre ajapālanigrodhamūle paṭhamābhisambuddho. Tena kho pana samayena bhagavā rattandhakāratimisāyaṁ abbhokāse nisinno hoti, devo ca ekamekaṁ phusāyati.",
+      "sujato": "So I have heard. At one time, when he was first awakened, the Buddha was staying in Uruvelā at the root of the goatherd’s banyan tree on the bank of the Nerañjarā River. Now at that time the Buddha was meditating in the open during the dark of night, while a gentle rain drizzled down."
+    },
+    {
+      "from": "sn4.3:1.4",
+      "to": "sn4.3:1.5",
+      "en": "Māra, the Evil One, wanted to fill him with fear and dread and make his hair stand on end. So he came up close to the Buddha and showed him shapes and colors of every kind, some beautiful and some ugly.\n\n*(Māra is the tempter in these talks, the one who tries to keep people from waking up.)*\n\nThe Buddha knew, \"This is Māra, the Evil One.\" He spoke to him in verse:",
+      "pali": "Atha kho māro pāpimā, bhagavato bhayaṁ chambhitattaṁ lomahaṁsaṁ uppādetukāmo, yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavato avidūre uccāvacā vaṇṇanibhā upadaṁseti, subhā ceva asubhā ca. Atha kho bhagavā “māro ayaṁ pāpimā” iti viditvā māraṁ pāpimantaṁ gāthāhi ajjhabhāsi:",
+      "sujato": "Then Māra the Wicked, wanting to make the Buddha feel fear, terror, and goosebumps, approached him, and while not far away, displayed a rainbow of bright colors, both beautiful and ugly. Then the Buddha, knowing that this was Māra the Wicked, replied to him in verse:"
+    },
+    {
+      "from": "sn4.3:2.1",
+      "to": "sn4.3:2.4",
+      "en": "> \"You've wandered on from life to life for so long,  \n> taking on shapes both beautiful and ugly.  \n> Enough of that, Evil One!  \n> You're beaten, Ender of Life.",
+      "pali": "“Saṁsaraṁ dīghamaddhānaṁ, vaṇṇaṁ katvā subhāsubhaṁ; Alaṁ te tena pāpima, nihato tvamasi antaka.",
+      "sujato": "“Transmigrating for such a long time, you’ve made forms beautiful and ugly. Enough of this, Wicked One! You’re beaten, terminator."
+    },
+    {
+      "from": "sn4.3:3.1",
+      "to": "sn4.3:3.4",
+      "en": "> \"People who keep good control  \n> of what they do, say, and think  \n> don't come under Māra's power.  \n> They are not Māra's servants.\"",
+      "pali": "Ye ca kāyena vācāya, manasā ca susaṁvutā; Na te māravasānugā, na te mārassa baddhagū”ti.",
+      "sujato": "Those who are well restrained in body, speech, and mind don’t fall under Māra’s sway, nor are they your footmen.”"
+    },
+    {
+      "from": "sn4.3:4.1",
+      "to": "sn4.3:4.1",
+      "en": "Then Māra thought, \"The Buddha knows who I am!\" Sad and disappointed, he vanished right there.",
+      "pali": "Atha kho māro …pe… tatthevantaradhāyīti.",
+      "sujato": "Then Māra … vanished right there."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "2.2 vaṇṇaṁ katvā: this could mean that Māra took on these shapes himself or that he conjured them up. I chose 'taking on shapes', since the line goes with his wandering from life to life. Sujato has 'made forms'.",
+      "3.4 baddhagū: the spelling varies between editions (for example paddhagū), and the meaning is debated: 'servant', 'follower', or someone bound to Māra. I chose 'servants'. The Pāli says 'Māra's' (mārassa), where Sujato has 'your'.",
+      "4.1: the Pāli abbreviates here (…pe…). I filled it in from the standard ending in SN 4.1, where Māra realizes that the Buddha knows him and vanishes, sad and unhappy. The full formula says it twice ('the Blessed One knows me, the Holy One knows me'); I gave it once.",
+      "2.4 antaka: literally 'end-maker', a name for Māra as Death. I used 'Ender of Life' to make that sense clear.",
+      "3.4: \"baddhagū\" has a variant reading, \"paddhagū\" (servant, attendant). The draft's \"servants\" follows that sense, as Sujato's \"footmen\" does; a reading based on \"baddha\" (bound) would be closer to \"in Māra's bonds\". A Pāli reader should confirm the choice.",
+      "4.1: the Pāli is abbreviated (…pe…). The draft fills it from the stock ending of the neighbouring Māra talks (\"jānāti maṁ bhagavā, jānāti maṁ sugato\"ti dukkhī dummano) and gives the doubled exclamation once. Confirm that this is the passage meant.",
+      "2.4: \"antaka\" literally means \"end-maker\", a name for Death. The draft has \"Ender of Life\"; check that this matches how the name is translated in the other Māra talks."
+    ]
+  }
+}

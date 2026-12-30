@@ -1,0 +1,63 @@
+{
+  "uid": "thag2.18",
+  "status": "AI draft, not reviewed",
+  "title": "Happy with Scraps",
+  "subtitle": "A short poem by the monk Kimila about friends who gave up great wealth and found a better kind of joy. Told in plain modern English.",
+  "pali_name": "Kimilattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "simple living",
+    "happiness",
+    "effort",
+    "friendship"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:14:13.474Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.071,
+    "output_tokens": 1768
+  },
+  "passages": [
+    {
+      "from": "thag2.18:1.1",
+      "to": "thag2.18:1.4",
+      "en": "> In the Eastern Bamboo Park,  \n> the friends, sons of the Sakyans,  \n> have given up no small wealth.  \n> They're happy with whatever scraps land in their bowls.\n\n*(The Sakyans were the Buddha's own people.)*",
+      "pali": "“Pācīnavaṁsadāyamhi, sakyaputtā sahāyakā; Pahāyānappake bhoge, uñchāpattāgate ratā.",
+      "sujato": "In the Park of the East-Raftered Hall the Sakyan friends, having given up great wealth, are happy with the scraps in their bowls."
+    },
+    {
+      "from": "thag2.18:2.1",
+      "to": "thag2.18:2.4",
+      "en": "> Full of energy, determined,  \n> always strong in their effort,  \n> they delight in the joy of the teaching,  \n> now that they've left the world's joys behind.",
+      "pali": "Āraddhavīriyā pahitattā, Niccaṁ daḷhaparakkamā; Ramanti dhammaratiyā, Hitvāna lokiyaṁ ratin”ti.",
+      "sujato": "Energetic, resolute, always staunchly vigorous; having given up mundane delights, they enjoy the delights of the Dhamma."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.18:2.5",
+      "pali": "… Kimilo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Pācīnavaṁsadāya: vaṁsa can mean 'bamboo' or a roof beam. I chose 'Eastern Bamboo Park', a common rendering; Sujato takes it as 'the Park of the East-Raftered Hall'. The house style could also keep the Pāli name.",
+      "Sakyaputtā is read here as men of the Sakyan clan, since Kimila and his companions were Sakyans. The same word can also mean monks as followers of the Buddha, the 'Sakyan'.",
+      "The poem doesn't name the friends. Other texts place Kimila in this park with Anuruddha and Nandiya, but I left that out because it isn't in the verses.",
+      "The title lines spell the name Kimilatthera, while Sujato has Kimbila. The subtitle follows the Pāli given here.",
+      "The subtitle says the friends found \"a better kind of joy\". The Pāli contrasts dhammarati with lokiyaṁ ratiṁ but never calls one better. Consider \"who gave up great wealth and delight in the teaching\" instead.",
+      "Pācīnavaṁsadāya: the draft takes vaṁsa as bamboo (\"Eastern Bamboo Park\"), while Sujato takes it as a roof beam or hall (\"East-Raftered Hall\"). Both are possible for this place name. Should the site use one form everywhere, or keep the Pāli name?",
+      "Dhammaratiyā: \"the joy of the teaching\" follows the house word for dhamma, but dhamma here could also cover the practice and the truth it leads to. Is \"the teaching\" wide enough?"
+    ]
+  }
+}

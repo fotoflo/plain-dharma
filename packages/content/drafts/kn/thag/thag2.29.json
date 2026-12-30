@@ -1,0 +1,60 @@
+{
+  "uid": "thag2.29",
+  "status": "AI draft, not reviewed",
+  "title": "Bhāradvāja's Joy in His Son",
+  "subtitle": "Two short verses by the monk Bhāradvāja, who has seen his son become free. Told in plain modern English.",
+  "pali_name": "Bhāradvājattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "family",
+    "happiness",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:14:43.530Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0632,
+    "output_tokens": 1360
+  },
+  "passages": [
+    {
+      "from": "thag2.29:1.1",
+      "to": "thag2.29:1.4",
+      "en": "> \"The wise roar like this,  \n> like lions in a mountain cave:  \n> heroes who have won the battle,  \n> who have beaten Māra and his army.\n\n*(Māra is the tempter in these talks, the one who tries to keep people from waking up.)*",
+      "pali": "“Nadanti evaṁ sappaññā, sīhāva girigabbhare; Vīrā vijitasaṅgāmā, jetvā māraṁ savāhiniṁ.",
+      "sujato": "This is how the wise roar: like lions in mountain caves, heroes, triumphant in battle, having vanquished Māra with his legions."
+    },
+    {
+      "from": "thag2.29:2.1",
+      "to": "thag2.29:2.4",
+      "en": "> \"I have served the Teacher.  \n> I have honored the teaching and the community of monks.  \n> And I am happy, my heart is glad,  \n> for I have seen my son free of all that stains the mind.\"",
+      "pali": "Satthā ca pariciṇṇo me, dhammo saṅgho ca pūjito; Ahañca vitto sumano, puttaṁ disvā anāsavan”ti.",
+      "sujato": "I’ve served the Teacher; I’ve honored the Dhamma and the Saṅgha; I’m happy and joyful, because I’ve seen my son free of defilements."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.29:2.5",
+      "pali": "… Bhāradvājo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "anāsavan (2.4): literally 'without āsavas' (the 'outflows' or 'taints'), a standard term for someone fully awakened. It is rendered here as 'free of all that stains the mind'; the house list has no set wording for āsava, so an editor may want to choose one.",
+      "saṅgho (2.2): rendered 'the community of monks', following the published talks. The word could also mean the community of awakened disciples; the verse does not specify.",
+      "girigabbhare (1.2): singular in form, so 'in a mountain cave'; Sujato has the plural 'caves'. It could also mean a mountain hollow or gorge.",
+      "The verse does not name the son. The traditional commentary identifies him as the monk Kaṇhadinna; this was recalled from memory, not checked, and is left out of the translation.",
+      "\"Anāsavaṁ\" (2.4) is given as \"free of all that stains the mind\". The meaning is sound, but āsava literally suggests an inflow or discharge, and the word marks full awakening. Should the house wording be this phrase or something like \"fully awakened\", used the same way across the verses?"
+    ]
+  }
+}

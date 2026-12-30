@@ -1,0 +1,62 @@
+{
+  "uid": "thag1.92",
+  "status": "AI draft, not reviewed",
+  "title": "Like Birds in the Sky",
+  "subtitle": "A short poem by the monk Vijaya about someone who is free and leaves no trail. Told in plain modern English.",
+  "pali_name": "Vijayattheragāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:12:15.539Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.074,
+    "output_tokens": 2049
+  },
+  "passages": [
+    {
+      "from": "thag1.92:1.1",
+      "to": "thag1.92:1.6",
+      "en": "> When everything that poisons someone's mind has run dry,  \n> and they don't cling to food,  \n> when the place they roam is freedom,  \n> empty and without signs,  \n> their trail is as hard to follow  \n> as the trail of birds in the sky.\n\n*(\"Without signs\" means the mind doesn't fix on the marks we use to pick things out and label them.)*",
+      "pali": "“Yassāsavā parikkhīṇā, āhāre ca anissito; Suññato animitto ca, vimokkho yassa gocaro; Ākāseva sakuntānaṁ, padaṁ tassa durannayan”ti.",
+      "sujato": "One whose defilements have ended; who’s not attached to food; whose range is the liberation of the signless and the empty: their track is hard to trace, like birds in the sky."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.92:1.7",
+      "pali": "… Vijayo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.92:1.1",
+        "problem": "\"You don't depend on food\" sounds like not needing to eat, when the Pāli means not leaning on food with attachment; and \"you\" turns a portrait of a freed person (\"one whose... his track\") into a statement about the reader.",
+        "pali": "āhāre ca anissito; yassa ... padaṁ tassa durannayaṁ",
+        "before": "> When everything that poisons the mind has run dry,  \n> and you don't depend on food,  \n> when the place you roam is freedom,  \n> empty and without signs,  \n> your trail is as hard to follow  \n> as the trail of birds in the sky.\n\n*(\"Without signs\" means the mind doesn't fix on the marks by which we pick things out and label them.)*"
+      }
+    ],
+    "open_questions": [
+      "Āsavā (1.1) has no agreed plain English equivalent. 'Everything that poisons the mind' follows the common rendering 'taints'; the word literally suggests something that flows in or oozes out, which is why 'run dry' is used for parikkhīṇā.",
+      "Āhāre anissito (1.2) is rendered 'don't depend on food'. Anissito is literally 'not leaning on', so the sense is not relying on or being attached to food, not going without eating. Āhāra can also mean 'nutriment' in a wider sense; the plain sense of food was chosen. Should a note guard against the misreading?",
+      "Suññato animitto ca vimokkho (1.3-1.4) can be read as one freedom described as empty and signless, or as two named kinds of liberation. The translation keeps the singular of the Pāli.",
+      "The Pāli is in the third person ('one whose... his track'). It is given here as a general 'you'. Change to 'they' if the verse should stay a description of someone else.",
+      "The note on 'without signs' is an explanation added for readers and is not in the Pāli. It can be dropped.",
+      "The verse itself does not name its speaker. Vijaya comes from the title line, Vijayattheragāthā.",
+      "āhāre (1.2): this is taken as ordinary food, but it could also cover the four \"nutriments\" that sustain existence (food, contact, intention, consciousness). Should the wider sense be mentioned?",
+      "suññato animitto ca vimokkho (1.3-1.4): this is taken as one freedom described as both empty and signless. It can also be read as naming two of the three \"gateways\" to freedom, or as describing nirvana itself. Is the single reading the best one for this verse?"
+    ]
+  }
+}

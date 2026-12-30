@@ -1,0 +1,93 @@
+{
+  "uid": "an10.63",
+  "status": "AI draft, not reviewed",
+  "title": "Ten Kinds of People Who Are Sure About the Buddha",
+  "subtitle": "Five reach the end of the path in this world, and five reach it after leaving this world behind. Told in plain modern English.",
+  "pali_name": "Niṭṭhaṅgatasutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "freedom",
+    "faith",
+    "heaven and hell"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:49:47.012Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1434,
+    "output_tokens": 4739
+  },
+  "passages": [
+    {
+      "from": "an10.63:1.1",
+      "to": "an10.63:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Everyone who has become sure about me sees clearly. Of those who see clearly, five kinds of people reach the end of the path in this world, and five reach it after leaving this world behind.",
+      "pali": "“Ye keci, bhikkhave, mayi niṭṭhaṁ gatā sabbe te diṭṭhisampannā. Tesaṁ diṭṭhisampannānaṁ pañcannaṁ idha niṭṭhā, pañcannaṁ idha vihāya niṭṭhā.",
+      "sujato": "“Mendicants, all those who have come to a conclusion about me are accomplished in view. Of those who are accomplished in view, five conclude their path in this realm, and five conclude their path after leaving this realm behind."
+    },
+    {
+      "from": "an10.63:1.3",
+      "to": "an10.63:1.5",
+      "en": "\"Which five reach the end in this world?\n\n1. The one who will be reborn seven times at most\n2. The one who goes from family to family\n3. The one with a single seed left\n4. The one who will come back to this world only once\n5. The one who becomes fully awakened in this very life\n\n*(In another talk, the Buddha explains that the second is reborn into two or three more families, and the third is born as a human just once more.)*\n\n\"These five reach the end in this world.",
+      "pali": "Katamesaṁ pañcannaṁ idha niṭṭhā? Sattakkhattuparamassa, kolaṅkolassa, ekabījissa, sakadāgāmissa, yo ca diṭṭheva dhamme arahā— imesaṁ pañcannaṁ idha niṭṭhā.",
+      "sujato": "Which five conclude their path in this realm? The one who has seven rebirths at most, the one who goes from family to family, the one-seeder, the once returner, and the one who is perfected in this very life. These five conclude their path in this realm."
+    },
+    {
+      "from": "an10.63:1.6",
+      "to": "an10.63:1.8",
+      "en": "\"Which five reach the end after leaving this world behind?\n\n1. The one who reaches final nirvana in between two lives\n2. The one who reaches final nirvana as soon as the next life begins\n3. The one who reaches final nirvana without having to work hard for it\n4. The one who reaches final nirvana by working hard for it\n5. The one who goes on upstream, all the way to the Akaniṭṭha heaven\n\n*(Akaniṭṭha is the highest of the heavens where people are reborn when they will never come back to this world. They reach final nirvana there.)*\n\n\"These five reach the end after leaving this world behind.",
+      "pali": "Katamesaṁ pañcannaṁ idha vihāya niṭṭhā? Antarāparinibbāyissa, upahaccaparinibbāyissa, asaṅkhāraparinibbāyissa, sasaṅkhāraparinibbāyissa, uddhaṁsotassa akaniṭṭhagāmino— imesaṁ pañcannaṁ idha vihāya niṭṭhā.",
+      "sujato": "Which five conclude their path after leaving this realm behind? The one who is extinguished between one life and the next, the one who is extinguished upon landing, the one who is extinguished without extra effort, the one who is extinguished with extra effort, and the one who heads upstream, going to the Akaniṭṭha realm. These five conclude their path after leaving this realm behind."
+    },
+    {
+      "from": "an10.63:1.9",
+      "to": "an10.63:1.10",
+      "en": "\"Everyone who has become sure about me sees clearly. Of those who see clearly, these five reach the end of the path in this world, and these five reach it after leaving this world behind.\"",
+      "pali": "Ye keci, bhikkhave, mayi niṭṭhaṁ gatā, sabbe te diṭṭhisampannā. Tesaṁ diṭṭhisampannānaṁ imesaṁ pañcannaṁ idha niṭṭhā, imesaṁ pañcannaṁ idha vihāya niṭṭhā”ti.",
+      "sujato": "All those who have come to a conclusion about me are accomplished in view. Of those who are accomplished in view, these five conclude their path in this realm, and these five conclude their path after leaving this realm behind.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.63:1.11",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.63:1.3",
+        "problem": "\"From one good birth to another\" and \"who will be born just once more\" are explanations added inside the list as if the Pāli said them, and the first is too vague to help; the explanation belongs in a note.",
+        "pali": "kolaṅkolassa, ekabījissa",
+        "before": "\"Which five reach the end in this world?\n\n1. The one who will be reborn seven times at most\n2. The one who goes from family to family, from one good birth to another\n3. The one with a single seed left, who will be born just once more\n4. The one who will come back to this world only once\n5. The one who becomes fully awakened in this very life\n\n\"These five reach the end in this world."
+      },
+      {
+        "from": "an10.63:1.6",
+        "problem": "Several list items reuse Sujato's phrasing (\"between one life and the next\", \"on landing\", \"without extra effort\", \"with extra effort\", \"heads upstream\"), and \"on landing\" is unclear to a new reader.",
+        "pali": "Antarāparinibbāyissa, upahaccaparinibbāyissa, asaṅkhāraparinibbāyissa, sasaṅkhāraparinibbāyissa, uddhaṁsotassa akaniṭṭhagāmino",
+        "before": "\"Which five reach the end after leaving this world behind?\n\n1. The one who reaches final nirvana between one life and the next\n2. The one who reaches final nirvana on landing in the next life\n3. The one who reaches final nirvana without extra effort\n4. The one who reaches final nirvana with extra effort\n5. The one who heads upstream, all the way to the Akaniṭṭha heaven\n\n*(Akaniṭṭha is the highest of the heavens where people are reborn when they will never come back to this world. They reach final nirvana there.)*\n\n\"These five reach the end after leaving this world behind."
+      }
+    ],
+    "open_questions": [
+      "\"Mayi niṭṭhaṁ gatā\" (1.1) is literally \"come to a conclusion about me.\" I read it as settled confidence in the Buddha, so \"become sure about me.\" The same word, niṭṭhā, then means the end of the path, a wordplay the English loses.",
+      "\"Upahaccaparinibbāyī\" (1.7) is disputed. I followed the reading \"on landing,\" meaning soon after rebirth, as Sujato does. The commentarial tradition takes it as someone who reaches nirvana after passing the midpoint of that next life.",
+      "\"Antarāparinibbāyī\" (1.7) is also disputed. I followed \"between one life and the next.\" The Theravāda commentaries reject an in-between state and take it as the first half of the next life.",
+      "\"Diṭṭhisampannā\" (1.1) means \"accomplished in view\" and refers to people who have at least entered the stream. The house wording \"sees clearly\" is plainer but does not show that it marks a definite stage.",
+      "The words \"from one good birth to another\" and \"who will be born just once more\" (1.4) briefly unpack the terms kolaṅkola and ekabījī, using their standard explanations elsewhere in the canon (such as AN 3.88). This sutta gives only the bare terms. Please check whether you want these glosses in the text.",
+      "The opening line \"The Buddha said to the monks\" is not in the Pāli segments. It is supplied from the address \"bhikkhave,\" as in the published talks.",
+      "antarāparinibbāyī: the wording follows the reading \"between two lives\". The Theravāda commentaries instead take it as reaching nirvana in the first half of the lifespan in the next world. Which should the text follow?",
+      "upahaccaparinibbāyī: the wording follows the reading \"on arrival\" in the next life. The commentaries take it as reaching nirvana after the midpoint of that lifespan, or close to death. Which should the text follow?",
+      "mayi niṭṭhaṁ gatā: \"become sure about me\" takes niṭṭhā here as certainty or settled confidence, while the same word means \"the end\" of the path in the next lines. Is it acceptable to lose this wordplay?",
+      "diṭṭhisampannā: \"sees clearly\" follows the house wording, but the term refers to people who have at least entered the stream. Should a short note say so?"
+    ]
+  }
+}

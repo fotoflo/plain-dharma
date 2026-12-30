@@ -1,0 +1,65 @@
+{
+  "uid": "an11.118-165",
+  "status": "AI draft, not reviewed",
+  "title": "Watching the Six Kinds of Awareness",
+  "subtitle": "A set of 48 very short talks on what a monk with eleven faults can't see in his own awareness. Told in plain modern English.",
+  "pali_name": "~",
+  "category": "Meditation",
+  "tags": [
+    "mindfulness",
+    "impermanence",
+    "not-self",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:02:06.799Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.095,
+    "output_tokens": 3001
+  },
+  "passages": [
+    {
+      "from": "an11.118-165:1.1",
+      "to": "an11.118-165:1.1",
+      "en": "*(The original gives only a list here, because the rest repeats from earlier talks. Those talks describe eleven faults that make a cowherd unfit to look after a herd, and eleven matching faults in a monk.)*\n\n\"A monk with these eleven faults can't keep watching how things are impermanent. He can't keep watching how they are suffering, how they are not self, how they wear out, how they vanish, how they fade away, how they end, or how they are let go.\n\n\"He can't do any of this with:",
+      "pali": "…",
+      "sujato": "…"
+    },
+    {
+      "from": "an11.118-165:1.2",
+      "to": "an11.118-165:1.7",
+      "en": "1. \"The awareness that comes with **seeing**\n2. \"The awareness that comes with **hearing**\n3. \"The awareness that comes with **smelling**\n4. \"The awareness that comes with **tasting**\n5. \"The awareness that comes with **touch**\n6. \"The awareness that comes with **the mind**\"",
+      "pali": "Cakkhuviññāṇe… sotaviññāṇe… ghānaviññāṇe… jivhāviññāṇe… kāyaviññāṇe… manoviññāṇe…",
+      "sujato": "“… eye consciousness … ear consciousness … nose consciousness … tongue consciousness … body consciousness … mind consciousness. …”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "an11.118-165:1.1",
+        "problem": "\"How to let them go\" turns the eighth contemplation into a method for letting go, but the monk is said to be unable to keep watching letting go itself, parallel to the other seven.",
+        "pali": "… (abbreviated here; the full wording in AN 11.22-29 is \"abhabbo … paṭinissaggānupassī viharituṃ\")",
+        "before": "*(The original gives only a list here, because the rest repeats from earlier talks. Those talks describe eleven faults that make a cowherd unfit to look after a herd, and eleven matching faults in a monk.)*\n\n\"A monk with these eleven faults can't keep watching how things are impermanent. He can't keep watching how they are suffering, how they are not self, how they wear out, how they vanish, how they fade away, how they end, or how to let them go.\n\n\"He can't do any of this with:"
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is only six abbreviated phrases ('in eye consciousness…' and so on). The sentence around them is filled in from the pattern that starts at AN 11.22–29, which was not among the segments supplied and was restored from memory. Please check it against that text.",
+      "The number 48 fits six kinds of awareness times eight ways of watching: impermanence, suffering, not-self, wearing out, vanishing, fading away, ending, and letting go. The segments themselves don't state the eight.",
+      "I read this set as part of the negative series (a monk who can't do this), with the positive series coming later in the collection. The supplied segments don't show which it is, so please confirm.",
+      "The eleven faults are mentioned but not listed, because they aren't in these segments. Should the published page link to the talk that lists them?",
+      "Viññāṇa is translated as 'awareness', the house word for the fifth khandha. The published talks on Kaccāna and Kassapa use 'consciousness' for the same word.",
+      "The Pāli for this range is only an ellipsis and six locatives. The opening sentence is rebuilt from AN 11.22-29 (the monk with eleven faults is unable to contemplate in eight ways), which fits the count of 48 talks (6 kinds of awareness x 8 contemplations). Please confirm that this reconstruction, and supplying it in the text and not only in a note, is acceptable.",
+      "Khaya and vaya are close in meaning. The draft has \"wear out\" and \"vanish\"; please confirm these match the wording used for the same pair in the neighbouring talks."
+    ]
+  }
+}

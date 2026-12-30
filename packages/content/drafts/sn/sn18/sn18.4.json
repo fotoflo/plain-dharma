@@ -1,0 +1,86 @@
+{
+  "uid": "sn18.4",
+  "status": "AI draft, not reviewed",
+  "title": "Does Contact Last?",
+  "subtitle": "The Buddha asks Rāhula whether the contact behind seeing, hearing, and the other senses lasts. Told in plain modern English.",
+  "pali_name": "Samphassasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "not-self",
+    "suffering",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:45:57.828Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1185,
+    "output_tokens": 3692
+  },
+  "passages": [
+    {
+      "from": "sn18.4:1.1",
+      "to": "sn18.4:1.1",
+      "en": "The Buddha was staying at Sāvatthī. He said to Rāhula:",
+      "pali": "Sāvatthiyaṁ viharati.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn18.4:1.2",
+      "to": "sn18.4:1.4",
+      "en": "\"What do you think, Rāhula? Does eye contact last, or does it change?\"\n\n\"It changes, sir.\"\n\n*(\"Eye contact\" here doesn't mean looking into someone's eyes. It's the coming together of the eye, what it sees, and the awareness of seeing. The other senses work the same way.)*\n\n\"And if something changes, is it suffering or happiness?\"\n\n\"Suffering, sir.\"\n\n\"If something changes, and is suffering, and can't stay as it is, does it make sense to look at it and think, 'This is mine, this is what I am, this is my self'?\"\n\n\"No, sir.\"",
+      "pali": "“Taṁ kiṁ maññasi, rāhula, cakkhusamphasso nicco vā anicco vā”ti? “Anicco, bhante” …",
+      "sujato": "“What do you think, Rāhula? Is eye contact permanent or impermanent?” “Impermanent, sir.” …"
+    },
+    {
+      "from": "sn18.4:1.5",
+      "to": "sn18.4:1.10",
+      "en": "\"What about ear contact? Nose contact? Tongue contact? Body contact? Mind contact? Does each of these last, or does it change?\"\n\n\"It changes, sir.\"\n\nThe Buddha asked the same questions about each one, and Rāhula gave the same answers: it changes, it's suffering, and it makes no sense to think of it as 'mine,' 'what I am,' or 'my self.'",
+      "pali": "“sotasamphasso …pe… ghānasamphasso … jivhāsamphasso … kāyasamphasso … manosamphasso nicco vā anicco vā”ti? “Anicco, bhante” …",
+      "sujato": "“… ear contact … nose contact … tongue contact … body contact … Is mind contact permanent or impermanent?” “Impermanent, sir.” …"
+    },
+    {
+      "from": "sn18.4:1.11",
+      "to": "sn18.4:1.12",
+      "en": "\"When a well-taught student of the noble ones sees this, Rāhula, they lose their taste for eye contact, ear contact, nose contact, tongue contact, body contact, and mind contact.\n\n\"When they lose their taste for it, their wanting fades away. When wanting fades away, they're free. And when they're free, they know they're free. They know: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "“evaṁ passaṁ, rāhula, sutavā ariyasāvako cakkhusamphassasmimpi nibbindati …pe… sotasamphassasmimpi nibbindati … ghānasamphassasmimpi nibbindati … jivhāsamphassasmimpi nibbindati … kāyasamphassasmimpi nibbindati … manosamphassasmimpi nibbindati; nibbindaṁ virajjati …pe…",
+      "sujato": "“Seeing this, a learned noble disciple grows disillusioned with eye contact, ear contact, nose contact, tongue contact, body contact, and mind contact. Being disillusioned, desire fades away. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn18.4:1.13",
+      "pali": "pajānātī”ti."
+    },
+    {
+      "id": "sn18.4:1.14",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn18.4:1.2",
+        "problem": "In the repeated questions that the Pāli abbreviates here, \"bound to fall apart\" says more than the stock phrase, which means liable to change; the explanatory note also cut in between the Buddha's question and Rāhula's answer.",
+        "pali": "“Anicco, bhante” … (abbreviating the stock passage: yaṁ panāniccaṁ dukkhaṁ vipariṇāmadhammaṁ, kallaṁ nu taṁ samanupassituṁ)",
+        "before": "\"What do you think, Rāhula? Does eye contact last, or does it change?\"\n\n*(\"Eye contact\" here doesn't mean looking into someone's eyes. It's the coming together of the eye, what it sees, and the awareness of seeing. The other senses work the same way.)*\n\n\"It changes, sir.\"\n\n\"And if something changes, is it suffering or happiness?\"\n\n\"Suffering, sir.\"\n\n\"If something changes, and is suffering, and is bound to fall apart, does it make sense to look at it and think, 'This is mine, this is what I am, this is my self'?\"\n\n\"No, sir.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is heavily abbreviated. The follow-up questions (suffering or happiness, mine or not mine) and the full ending are filled in from the standard pattern set out in SN 18.1, the first talk of this chapter. Please check that this is how you want the abbreviations handled.",
+      "\"Nibbindati\" is translated as \"lose their taste for.\" Sujato has \"grows disillusioned with\"; others use \"is disenchanted with\" or \"is repelled by.\"",
+      "\"Samphassa\" is kept as \"contact\" to match the published talks. Because \"eye contact\" has an everyday meaning in English, an italic note was added. The note's explanation comes from other talks (such as MN 18), not from this one.",
+      "The Pāli here only has \"…\" after \"Anicco, bhante\" and \"…pe…\" after \"nibbindaṁ virajjati\". The draft fills these in from the full wording in the first talk of this chapter (SN 18.1). Is that the right source, and should it be spelled out in full here?",
+      "The stock phrase vipariṇāmadhamma (\"liable to change\") comes close to anicca, which is already translated as \"changes\". Is \"can't stay as it is\" the best way to keep the two apart, and should it be used across all the Rāhula talks in this chapter?"
+    ]
+  }
+}

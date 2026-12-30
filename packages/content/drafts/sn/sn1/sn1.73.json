@@ -1,0 +1,71 @@
+{
+  "uid": "sn1.73",
+  "status": "AI draft, not reviewed",
+  "title": "The Best Wealth",
+  "subtitle": "Four short questions about wealth, happiness, taste, and how to live, and the four answers. Told in plain modern English.",
+  "pali_name": "Vittasutta",
+  "category": "Everyday life",
+  "tags": [
+    "wisdom",
+    "faith",
+    "happiness",
+    "honesty"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:50:16.286Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0809,
+    "output_tokens": 2193
+  },
+  "passages": [
+    {
+      "from": "sn1.73:1.1",
+      "to": "sn1.73:1.4",
+      "en": "> \"What's the best wealth a person can have here?  \n> What brings happiness when you practice it well?  \n> Of all tastes, which is really the sweetest?  \n> What way of living do they call the best?\"",
+      "pali": "“Kiṁsūdha vittaṁ purisassa seṭṭhaṁ, Kiṁsu suciṇṇo sukhamāvahati; Kiṁsu have sādutaraṁ rasānaṁ, Kathaṁjīviṁ jīvitamāhu seṭṭhan”ti.",
+      "sujato": "“What’s a person’s best wealth? What brings happiness when practiced well? What’s the sweetest taste of all? The one they say has the best life: how do they live?”"
+    },
+    {
+      "from": "sn1.73:2.1",
+      "to": "sn1.73:2.4",
+      "en": "> \"Faith is the best wealth a person can have here.  \n> The teaching brings happiness when you practice it well.  \n> Of all tastes, truth is really the sweetest.  \n> Living by wisdom is what they call the best.\"",
+      "pali": "“Saddhīdha vittaṁ purisassa seṭṭhaṁ, Dhammo suciṇṇo sukhamāvahati; Saccaṁ have sādutaraṁ rasānaṁ, Paññājīviṁ jīvitamāhu seṭṭhan”ti.",
+      "sujato": "“Faith here is a person’s best wealth. The teaching brings happiness when practiced well. Truth is the sweetest taste of all. The one they say has the best life lives by wisdom.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.73:1.1",
+        "problem": "The last line is stiff and makes the question about earning people's praise, when the Pāli asks which way of living is called the best life; the third line also sits close to Sujato's wording.",
+        "pali": "Kathaṁjīviṁ jīvitamāhu seṭṭhaṁ; Kiṁsu have sādutaraṁ rasānaṁ",
+        "before": "> \"What's the best wealth a person can have here?  \n> What brings happiness when you practice it well?  \n> What really has the sweetest taste of all?  \n> How do you live, for people to say your life is best?\""
+      },
+      {
+        "from": "sn1.73:2.1",
+        "problem": "The last line turns a statement into a command with a promise of praise, when the Pāli says that a life lived by wisdom is what they call the best; the third line also sits close to Sujato's wording and should match the reworded question.",
+        "pali": "Paññājīviṁ jīvitamāhu seṭṭhaṁ; Saccaṁ have sādutaraṁ rasānaṁ",
+        "before": "> \"Faith is the best wealth a person can have here.  \n> The teaching brings happiness when you practice it well.  \n> Truth really has the sweetest taste of all.  \n> Live by wisdom, and people say your life is best.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli given here doesn't name the speakers. In this part of the Saṁyutta Nikāya the questions are normally asked by a god and answered by the Buddha, but I left both unnamed because the text doesn't say so. You may want a short note.",
+      "\"Dhammo\" (2.2) could mean the Buddha's teaching or, more broadly, good conduct, since \"suciṇṇo\" means well practiced or well lived. I used \"the teaching\", which agrees with Sujato.",
+      "\"Saddhā\" (2.1) is translated as \"faith\". \"Trust\" or \"confidence\" would also be possible, and the house word list doesn't cover it.",
+      "\"Idha\" (1.1, 2.1) is translated as \"here\", meaning in this world. Sujato has \"here\" only in the answer, but the Pāli has it in both the question (kiṁsūdha) and the answer (saddhīdha).",
+      "Dhammo in 2.2 is translated as \"the teaching\", but it can also mean good conduct or doing what is right. Which sense should the plain version use?",
+      "Saccaṁ in 2.3 is translated as \"truth\", but it can also mean truthfulness in speech. Should the line stay broad, or point to speaking honestly?",
+      "The segments given name no speakers. In this part of the collection a god usually asks and the Buddha answers. Should the page say so in a note or the subtitle?"
+    ]
+  }
+}

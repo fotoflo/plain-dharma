@@ -1,0 +1,89 @@
+{
+  "uid": "iti66",
+  "status": "AI draft, not reviewed",
+  "title": "Three Ways to Be Pure",
+  "subtitle": "A very short talk on being pure in body, speech, and mind. Told in plain modern English.",
+  "pali_name": "Soceyyasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "speech",
+    "body",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:29:20.056Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0787,
+    "output_tokens": 1880
+  },
+  "passages": [
+    {
+      "from": "iti66:1.1",
+      "to": "iti66:1.1",
+      "en": "This was said by the Buddha, who was fully awakened. That's what I heard:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti66:2.1",
+      "to": "iti66:2.4",
+      "en": "\"Monks, there are three ways to be pure. Which three?\n\n1. Pure in body\n2. Pure in speech\n3. Pure in mind\n\n\"Those are the three ways to be pure.\"",
+      "pali": "“Tīṇimāni, bhikkhave, soceyyāni. Katamāni tīṇi? Kāyasoceyyaṁ, vacīsoceyyaṁ, manosoceyyaṁ— imāni kho, bhikkhave, tīṇi soceyyānī”ti.",
+      "sujato": "“Mendicants, there are these three kinds of purity. What three? Purity of body, speech, and mind. These are the three kinds of purity.”"
+    },
+    {
+      "from": "iti66:2.5",
+      "to": "iti66:2.6",
+      "en": "That's what the Buddha said. And about this, there's a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti66:3.1",
+      "to": "iti66:3.4",
+      "en": "> \"Pure in body, pure in speech,  \n> pure in heart, with nothing left to stain it:  \n> someone this clean, so full of purity,  \n> has let go of everything, they say.\"",
+      "pali": "“Kāyasuciṁ vacīsuciṁ, cetosucimanāsavaṁ; Suciṁ soceyyasampannaṁ, āhu sabbappahāyinan”ti.",
+      "sujato": "“Purity of body, purity of speech, and undefiled purity of heart. A pure one, blessed with purity, has given up everything, they say.”"
+    },
+    {
+      "from": "iti66:4.1",
+      "to": "iti66:4.1",
+      "en": "This too was said by the Buddha. That's what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti66:4.2",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti66:1.1",
+        "problem": "\"I heard it myself\" adds a stress the Pāli doesn't have (me sutaṁ is just \"I heard\"), and \"the awakened one\" only repeats what \"Buddha\" means instead of giving arahatā, someone fully awakened.",
+        "pali": "vuttamarahatāti me sutaṁ",
+        "before": "This was said by the Buddha, the awakened one. I heard it myself:"
+      }
+    ],
+    "open_questions": [
+      "3.2 anāsavaṁ: literally 'without āsavas', the deep-rooted tendencies that are gone in a fully awakened person. The draft says 'with nothing left to stain it'. This is plain, but it loses the technical link to full awakening.",
+      "3.4 sabbappahāyinaṁ: literally 'one who has given up all'. The Pāli does not say all of what. It may mean everything harmful, or every kind of clinging. The draft keeps it open as 'everything'.",
+      "1.1 arahatā: rendered 'the awakened one', since the house words give no plain term for arahant. 'The Perfected One' is the more usual rendering.",
+      "1.1 me sutaṁ: 'I heard it myself' may claim more than the Pāli, which says only 'I heard'. Consider 'That's what I heard', to match the closing line at 4.1.",
+      "In iti66:3.2, anāsavaṁ is a technical word for being free of the āsavas, the deep-rooted tendencies that end only with full awakening. The draft's \"with nothing left to stain it\" is a plain paraphrase. Is it strong enough, and should it match the wording used for āsava in other talks?",
+      "In iti66:3.4, sabbappahāyinaṁ literally means \"one who has given up everything\". Should \"everything\" stay open, as in the draft, or be read as everything bad or impure?"
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "uid": "thag1.35",
+  "status": "AI draft, not reviewed",
+  "title": "Sāmaññakāni: The Straight Path",
+  "subtitle": "A senior monk's four-line poem about what comes to someone who follows the eightfold path. Told in plain modern English.",
+  "pali_name": "Sāmaññakānittheragāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "happiness",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:09:46.731Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0634,
+    "output_tokens": 1519
+  },
+  "passages": [
+    {
+      "from": "thag1.35:1.1",
+      "to": "thag1.35:1.4",
+      "en": "> If you want happiness, you find it by living this way.  \n> You earn a good name, and your fame grows,  \n> when you practice the noble eightfold path, direct and straight,  \n> to reach the deathless.\n\n*(The eight parts of the path are seeing clearly, living with intention, speaking honestly, acting decently, earning a living that does no harm, making steady effort, staying mindful, and focusing deeply. \"The deathless\" is a name for nirvana.)*",
+      "pali": "“Sukhaṁ sukhattho labhate tadācaraṁ, Kittiñca pappoti yasassa vaḍḍhati; Yo ariyamaṭṭhaṅgikamañjasaṁ ujuṁ, Bhāveti maggaṁ amatassa pattiyā”ti.",
+      "sujato": "Seeking happiness, they find it through this practice. They get a good reputation and grow in fame, those who develop the direct route: the noble eightfold path to realize freedom from death."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.35:1.5",
+      "pali": "… Sāmaññakānitthero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.35:1.1",
+        "problem": "\"Look for happiness\" turns a description of someone who wants happiness into a command to go looking for it.",
+        "pali": "sukhattho labhate tadācaraṁ (\"one who wants happiness gets it, practicing that\")",
+        "before": "> Look for happiness, and by living this way you find it.  \n> You earn a good name, and your fame grows,  \n> when you practice the noble eightfold path, direct and straight,  \n> to reach the deathless.\n\n*(The eight parts of the path are seeing clearly, living with intention, speaking honestly, acting decently, earning a living that does no harm, making steady effort, staying mindful, and focusing deeply. \"The deathless\" is a name for nirvana.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli is in the third person (\"yo ... bhāveti\", whoever develops). I used \"you\" because the verse states a general rule. \"Whoever\" would be closer to the grammar.",
+      "\"Tadācaraṁ\" could be read as \"practicing that\", with \"that\" pointing ahead to the eightfold path, or as practicing for that happiness. I took it as pointing to the path.",
+      "\"Amata\" is given as \"the deathless\", with a note. \"Freedom from death\" would also work if you want it plainer in the verse itself.",
+      "The subtitle credits the verse to a senior monk on the strength of the collection's title (Theragāthā) and the verse heading. The verse itself doesn't name its speaker."
+    ]
+  }
+}

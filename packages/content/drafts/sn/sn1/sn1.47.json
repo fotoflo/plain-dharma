@@ -1,0 +1,79 @@
+{
+  "uid": "sn1.47",
+  "status": "AI draft, not reviewed",
+  "title": "People Who Plant Trees",
+  "subtitle": "A short poem about whose good deeds keep growing, day and night. Told in plain modern English.",
+  "pali_name": "Vanaropasutta",
+  "category": "Everyday life",
+  "tags": [
+    "generosity",
+    "karma",
+    "heaven and hell"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:47:13.899Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0903,
+    "output_tokens": 2550
+  },
+  "passages": [
+    {
+      "from": "sn1.47:1.1",
+      "to": "sn1.47:1.4",
+      "en": "> \"Who are the people whose merit is always growing,  \n> all day and all night?  \n> Standing firm in the teaching, living by good conduct,  \n> which people are going to heaven?\"\n\n*(Merit is the good that builds up from good deeds, and brings good results in this life and in lives to come.)*",
+      "pali": "“Kesaṁ divā ca ratto ca, sadā puññaṁ pavaḍḍhati; Dhammaṭṭhā sīlasampannā, ke janā saggagāmino”ti.",
+      "sujato": "“Whose merit always grows by day and by night? What people—firm in principle, <j>accomplished in conduct— are going to heaven?”"
+    },
+    {
+      "from": "sn1.47:2.1",
+      "to": "sn1.47:2.4",
+      "en": "> \"People who plant parks, people who plant groves,  \n> people who build bridges,  \n> people who give a place to drink, or a well,  \n> and people who give a place to stay:",
+      "pali": "“Ārāmaropā vanaropā, ye janā setukārakā; Papañca udapānañca, ye dadanti upassayaṁ.",
+      "sujato": "“Planters of parks or groves, those who build a bridge, a drinking place and well, and those who give monastic quarters."
+    },
+    {
+      "from": "sn1.47:3.1",
+      "to": "sn1.47:3.4",
+      "en": "> \"their merit is always growing,  \n> all day and all night.  \n> They stand firm in the teaching and live by good conduct.  \n> Those are the people going to heaven.\"",
+      "pali": "Tesaṁ divā ca ratto ca, sadā puññaṁ pavaḍḍhati; Dhammaṭṭhā sīlasampannā, te janā saggagāmino”ti.",
+      "sujato": "Their merit always grows by day and by night. Those people—firm in principle, <j>accomplished in conduct— are going to heaven.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.47:1.1",
+        "problem": "The draft turns 'firm in the teaching, living by good conduct' into a separate question, but in the Pāli these words describe the people asked about in the single question of who is going to heaven.",
+        "pali": "Dhammaṭṭhā sīlasampannā, ke janā saggagāmino",
+        "before": "> \"Who are the people whose merit is always growing,  \n> all day and all night?  \n> Who stands firm in the teaching and lives by good conduct?  \n> Which people are going to heaven?\"\n\n*(Merit is the good that builds up from good deeds, and brings good results in this life and in lives to come.)*"
+      },
+      {
+        "from": "sn1.47:3.1",
+        "problem": "The wording is accurate, but this verse continues the quotation from the verse before and is missing the opening quote mark that house style puts on each new paragraph of a long quotation.",
+        "pali": "Tesaṁ divā ca ratto ca",
+        "before": "> their merit is always growing,  \n> all day and all night.  \n> They stand firm in the teaching and live by good conduct.  \n> Those are the people going to heaven.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli of this text does not name the speakers. By the setting of this collection (Devatāsaṁyutta), a god asks in the first verse and the Buddha answers in the other two. I left them unnamed because the source given does not say. Should a short note identify them?",
+      "upassaya (2.4): literally a dwelling or place to stay. Sujato takes it as monastic quarters. The verse does not say who it is for, so I kept the general sense, 'a place to stay'.",
+      "dhammaṭṭhā (1.3, 3.3): 'standing in dhamma'. This could mean firm in the Buddha's teaching, or firm in what is right (Sujato: 'firm in principle'). I chose 'the teaching', the house word, but 'what's right' is also possible.",
+      "papā (2.3): a place where drinking water is offered, often a roadside water stall for travelers. I translated it as 'a place to drink' and did not add the travelers.",
+      "Verse 3 can be read two ways: the givers are themselves firm in dhamma and good in conduct, or only those givers who also have these qualities go to heaven. I followed the plain reading, that it describes the same people.",
+      "The note explaining merit (puñña) is mine and not in the Pāli. It can be cut if the word is explained elsewhere on the site.",
+      "dhammaṭṭhā (1.3, 3.3): 'firm in the teaching' takes dhamma as the Buddha's teaching. It could also mean 'firm in what is right', which may suit a verse about people in general. Which should the published version use?",
+      "upassayaṁ (2.4): the draft has the general 'a place to stay', while Sujato takes it as housing for monks and nuns. The word can mean any lodging. Should the narrower sense be mentioned?",
+      "The segments do not name the speakers. In this part of the Saṁyutta a god normally asks and the Buddha answers. Should a short note say so, so that readers know who is talking?"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "uid": "thag2.31",
+  "status": "AI draft, not reviewed",
+  "title": "Migasira: My Mind Was Set Free",
+  "subtitle": "A monk named Migasira tells, in two short verses, how he became free. Told in plain modern English.",
+  "pali_name": "Migasirattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:14:50.366Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0754,
+    "output_tokens": 1972
+  },
+  "passages": [
+    {
+      "from": "thag2.31:1.1",
+      "to": "thag2.31:1.4",
+      "en": "> \"After I left home to become a monk  \n> in the teaching of the fully awakened Buddha,  \n> I was breaking free, and I rose up.  \n> I went beyond the world of desire.\n\n*(The \"world of desire\" is the lowest of three levels of existence. It includes the hells, the human world, and the lower heavens.)*",
+      "pali": "“Yato ahaṁ pabbajito, sammāsambuddhasāsane; Vimuccamāno uggacchiṁ, kāmadhātuṁ upaccagaṁ.",
+      "sujato": "When I had gone forth in the teaching of the Buddha, while letting go, I rose up; escaping the sensual realm."
+    },
+    {
+      "from": "thag2.31:2.1",
+      "to": "thag2.31:2.4",
+      "en": "> \"Then, with Brahmā watching,  \n> my mind was set free.  \n> I knew: 'My freedom can't be shaken,  \n> because every chain has ended.'\"\n\n*(Brahmā is the name of a high god. Here it most likely means the Buddha.)*",
+      "pali": "Brahmuno pekkhamānassa, tato cittaṁ vimucci me; Akuppā me vimuttīti, sabbasaṁyojanakkhayā”ti.",
+      "sujato": "Then, as the supreme one looked on, my mind was freed. My freedom is unshakable with the ending of all fetters."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.31:2.5",
+      "pali": "… Migasiro thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.31:2.1",
+        "problem": "\"While the Supreme One looked on\" reuses Sujato's phrasing and hides the name Brahmā that the Pāli gives, and the \"ti\" that marks the third and fourth lines as what the monk knew at that moment was lost.",
+        "pali": "Brahmuno pekkhamānassa ... Akuppā me vimuttīti, sabbasaṁyojanakkhayā",
+        "before": "> \"Then, while the Supreme One looked on,  \n> my mind was set free.  \n> My freedom can't be shaken,  \n> because every chain has ended.\"\n\n*(\"The Supreme One\" is Brahmā in the original, the name of a high god. Here it most likely means the Buddha.)*"
+      }
+    ],
+    "open_questions": [
+      "2.1 brahmuno: literally 'of Brahmā'. It could mean the god Brahmā, but it is read here as an epithet of the Buddha, in line with Sujato's 'the supreme one'. A note tells the reader about the literal name.",
+      "1.3 vimuccamāno: a present participle, 'being freed'. It is taken as freedom still under way, completed by 'vimucci' in 2.2. Sujato has 'while letting go'.",
+      "1.4 kāmadhātu: translated as 'the world of desire', the lowest of the three realms, with a short note. It could also be taken more psychologically, as the sphere of sense desire.",
+      "2.4 sabbasaṁyojanakkhayā: read as an ablative of cause, 'because every chain has ended'. Sujato has 'with the ending of all fetters'.",
+      "2.1 \"Brahmuno\": the traditional commentary takes this as the Buddha, called Brahmā in the sense of \"the highest\". It could also be read as the god Brahmā. The corrected version keeps the name in the verse and gives the Buddha reading in the note. Should the verse itself say \"the Buddha\"?",
+      "2.3 \"vimuttīti\": the \"ti\" is read here as marking what the monk knew when he was freed, with \"I knew\" supplied in English. Does the quoted thought cover the last line too, or does \"because every chain has ended\" belong to the narration?"
+    ]
+  }
+}

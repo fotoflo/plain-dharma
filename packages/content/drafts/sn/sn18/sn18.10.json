@@ -1,0 +1,99 @@
+{
+  "uid": "sn18.10",
+  "status": "AI draft, not reviewed",
+  "title": "Rāhula and the Five Parts of a Person",
+  "subtitle": "The Buddha asks his son Rāhula whether body, feelings, perceptions, impulses, and awareness ever last. Told in plain modern English.",
+  "pali_name": "Khandhasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "not-self",
+    "impermanence",
+    "suffering",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:46:45.778Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0941,
+    "output_tokens": 2400
+  },
+  "passages": [
+    {
+      "from": "sn18.10:1.1",
+      "to": "sn18.10:1.1",
+      "en": "The Buddha was staying at Sāvatthī.",
+      "pali": "Sāvatthiyaṁ viharati.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn18.10:1.2",
+      "to": "sn18.10:1.4",
+      "en": "\"What do you think, Rāhula?\" he asked. \"Does the body last, or does it change?\"\n\n\"It changes, sir.\"\n\n\"And if something changes, is it suffering or happiness?\"\n\n\"Suffering, sir.\"\n\n\"If something changes, and is suffering, and is bound to fall apart, does it make sense to look at it and say, 'This is mine, this is what I am, this is my self'?\"\n\n\"No, sir.\"",
+      "pali": "“Taṁ kiṁ maññasi, rāhula, rūpaṁ niccaṁ vā aniccaṁ vā”ti? “Aniccaṁ, bhante” …",
+      "sujato": "“What do you think, Rāhula? Is form permanent or impermanent?” “Impermanent, sir.” …"
+    },
+    {
+      "from": "sn18.10:1.5",
+      "to": "sn18.10:1.9",
+      "en": "The Buddha asked the same questions about feelings, perceptions, and impulses, and Rāhula gave the same answers.\n\n\"And awareness? Does it last, or does it change?\"\n\n\"It changes, sir.\"\n\nThe other questions and answers were the same for awareness too.\n\n*(These five, from the body to awareness, are often called the Five Aggregates.)*",
+      "pali": "“vedanā …pe… saññā … saṅkhārā … viññāṇaṁ niccaṁ vā aniccaṁ vā”ti? “Aniccaṁ, bhante” …",
+      "sujato": "“… feeling … perception … choices … Is consciousness permanent or impermanent?” “Impermanent, sir.” …"
+    },
+    {
+      "from": "sn18.10:1.10",
+      "to": "sn18.10:1.12",
+      "en": "\"When a noble disciple who has learned the teaching sees this, Rāhula, they lose their taste for the body. They lose their taste for feelings, for perceptions, for impulses, and for awareness.\n\n\"When they lose their taste for these things, wanting fades away. When wanting fades away, they're free. And when they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "“evaṁ passaṁ, rāhula, sutavā ariyasāvako rūpasmimpi nibbindati …pe… vedanāyapi nibbindati … saññāyapi nibbindati … saṅkhāresupi nibbindati … viññāṇasmimpi nibbindati; nibbindaṁ virajjati; virāgā vimuccati; vimuttasmiṁ vimuttamiti ñāṇaṁ hoti. ‘Khīṇā jāti, vusitaṁ brahmacariyaṁ, kataṁ karaṇīyaṁ, nāparaṁ itthattāyā’ti pajānātī”ti.",
+      "sujato": "“Seeing this, a learned noble disciple grows disillusioned with form, feeling, perception, choices, and consciousness. Being disillusioned, desire fades away. When desire fades away they’re freed. When they’re freed, they know they’re freed. They understand: ‘Rebirth is ended, the spiritual journey has been completed, what had to be done has been done, there is nothing further for this place.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn18.10:1.13",
+      "pali": "Dasamaṁ."
+    },
+    {
+      "id": "sn18.10:1.14",
+      "pali": "Paṭhamo vaggo."
+    },
+    {
+      "id": "sn18.10:2.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "sn18.10:2.1",
+      "pali": "Cakkhu rūpañca viññāṇaṁ,"
+    },
+    {
+      "id": "sn18.10:2.2",
+      "pali": "samphasso vedanāya ca;"
+    },
+    {
+      "id": "sn18.10:2.3",
+      "pali": "Saññā sañcetanā taṇhā,"
+    },
+    {
+      "id": "sn18.10:2.4",
+      "pali": "dhātu khandhena te dasāti."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli breaks off after \"It changes, sir\" (1.4 and 1.9). I filled in the standard follow-up questions (is it suffering or happiness, and is it right to call it mine, what I am, my self) from the full pattern used in the first talk of this chapter, SN 18.1. Please check that you want them written out here.",
+      "Nibbindati (1.10) is translated as \"lose their taste for\". Other readings range from \"grow disillusioned with\" to the stronger \"be repelled by\".",
+      "Nāparaṁ itthattāya (1.12) is debated: it can mean \"nothing further for this place\" or \"no more of this state of being\". I used the wording already in the published talks, \"there is no more becoming\".",
+      "The Pāli here abbreviates after \"Aniccaṁ, bhante\" …. The draft fills in the usual follow-up questions (yaṁ panāniccaṁ dukkhaṁ vā taṁ sukhaṁ vā; yaṁ panāniccaṁ dukkhaṁ vipariṇāmadhammaṁ, kallaṁ nu taṁ samanupassituṁ …), as spelled out in the first talk of this collection, SN 18.1. Please confirm that this is the expansion intended.",
+      "In that filled-in passage, vipariṇāmadhamma is given as \"bound to fall apart\". Literally it is \"of a nature to change\". The draft's wording keeps it distinct from anicca (\"changes\"), but a Pāli reader may prefer something closer to \"bound to change\"."
+    ]
+  }
+}

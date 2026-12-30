@@ -1,0 +1,81 @@
+{
+  "uid": "an5.101",
+  "status": "AI draft, not reviewed",
+  "title": "Five Things That Give You Confidence",
+  "subtitle": "Five qualities that take away the self-doubt of a monk still in training. Told in plain modern English.",
+  "pali_name": "Sārajjasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "faith",
+    "effort",
+    "wisdom",
+    "fear"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:31:48.897Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1067,
+    "output_tokens": 2874
+  },
+  "passages": [
+    {
+      "from": "an5.101:1.1",
+      "to": "an5.101:1.3",
+      "en": "\"Monks, there are five qualities that give confidence to someone still in training. Which five?\n\n\"A monk has faith, he acts decently, he has learned a lot, he makes a steady effort, and he's wise.",
+      "pali": "“Pañcime, bhikkhave, sekhavesārajjakaraṇā dhammā. Katame pañca? Idha, bhikkhave, bhikkhu saddho hoti, sīlavā hoti, bahussuto hoti, āraddhavīriyo hoti, paññavā hoti.",
+      "sujato": "“Mendicants, these five qualities make a trainee self-assured. What five? It’s when a mendicant is faithful, ethical, learned, energetic, and wise."
+    },
+    {
+      "from": "an5.101:2.1",
+      "to": "an5.101:6.2",
+      "en": "1. \"Someone without faith feels unsure of himself. Someone who **has faith** doesn't have that self-doubt. So this quality gives confidence to someone still in training.\n2. \"Someone who behaves badly feels unsure of himself. Someone who **acts decently** doesn't have that self-doubt. So this quality gives confidence too.\n3. \"Someone who has learned little feels unsure of himself. Someone who **has learned a lot** doesn't have that self-doubt. So this quality gives confidence too.\n4. \"Someone lazy feels unsure of himself. Someone who **makes a steady effort** doesn't have that self-doubt. So this quality gives confidence too.\n5. \"Someone without wisdom feels unsure of himself. Someone who **is wise** doesn't have that self-doubt. So this quality gives confidence too.",
+      "pali": "Yaṁ, bhikkhave, assaddhassa sārajjaṁ hoti, saddhassa taṁ sārajjaṁ na hoti. Tasmāyaṁ dhammo sekhavesārajjakaraṇo. Yaṁ, bhikkhave, dussīlassa sārajjaṁ hoti, sīlavato taṁ sārajjaṁ na hoti. Tasmāyaṁ dhammo sekhavesārajjakaraṇo. Yaṁ, bhikkhave, appassutassa sārajjaṁ hoti, bahussutassa taṁ sārajjaṁ na hoti. Tasmāyaṁ dhammo sekhavesārajjakaraṇo. Yaṁ, bhikkhave, kusītassa sārajjaṁ hoti, āraddhavīriyassa taṁ sārajjaṁ na hoti. Tasmāyaṁ dhammo sekhavesārajjakaraṇo. Yaṁ, bhikkhave, duppaññassa sārajjaṁ hoti, paññavato taṁ sārajjaṁ na hoti. Tasmāyaṁ dhammo sekhavesārajjakaraṇo.",
+      "sujato": "A person of faith doesn’t have the insecurities of someone who lacks faith. So this quality makes a trainee self-assured. An ethical person doesn’t have the insecurities of someone who is unethical. So this quality makes a trainee self-assured. A learned person doesn’t have the insecurities of a person of little learning. So this quality makes a trainee self-assured. An energetic person doesn’t have the insecurities of a lazy person. So this quality makes a trainee self-assured. A wise person doesn’t have the insecurities of someone who is witless. So this quality makes a trainee self-assured."
+    },
+    {
+      "from": "an5.101:6.3",
+      "to": "an5.101:6.3",
+      "en": "\"Those are the five qualities that give confidence to someone still in training.\"",
+      "pali": "Ime kho, bhikkhave, pañca sekhavesārajjakaraṇā dhammā”ti.",
+      "sujato": "These are the five qualities that make a trainee self-assured.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.101:6.4",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.101:1.1",
+        "problem": "\"Lives ethically\" and \"energetic\" are stiff and follow Sujato's \"ethical\" and \"energetic\"; āraddhavīriya means someone who has roused their effort, not someone with a lively temperament.",
+        "pali": "sīlavā hoti, bahussuto hoti, āraddhavīriyo hoti",
+        "before": "\"Monks, there are five qualities that give confidence to someone still in training. Which five?\n\n\"A monk has faith, he lives ethically, he has learned a lot, he's energetic, and he's wise."
+      },
+      {
+        "from": "an5.101:2.1",
+        "problem": "The bold type marks the failings (\"lives unethically\", \"learned little\", \"lazy\") instead of the five qualities, so \"this quality gives confidence\" seems to point at the wrong thing, and \"unethically\" and \"energetic\" are stiff and close to Sujato.",
+        "pali": "Yaṁ, bhikkhave, kusītassa sārajjaṁ hoti, āraddhavīriyassa taṁ sārajjaṁ na hoti. Tasmāyaṁ dhammo sekhavesārajjakaraṇo.",
+        "before": "1. \"Someone without **faith** feels unsure of himself. Someone with faith doesn't have that self-doubt. So this quality gives confidence to someone still in training.\n2. \"Someone who **lives unethically** feels unsure of himself. Someone who lives ethically doesn't have that self-doubt. So this quality gives confidence too.\n3. \"Someone who has **learned little** feels unsure of himself. Someone who has learned a lot doesn't have that self-doubt. So this quality gives confidence too.\n4. \"Someone **lazy** feels unsure of himself. Someone energetic doesn't have that self-doubt. So this quality gives confidence too.\n5. \"Someone **without wisdom** feels unsure of himself. Someone wise doesn't have that self-doubt. So this quality gives confidence too."
+      }
+    ],
+    "open_questions": [
+      "Sekha is translated 'someone still in training'. In the technical sense it means a person who has reached at least the first stage of awakening but is not yet fully awakened. It can also be read more loosely as any monk in training. The talk doesn't say which, so the plain wording leaves it open.",
+      "Sārajja covers timidity, nervousness (especially in front of others) and lack of confidence. It is translated here as feeling unsure of oneself, or self-doubt, as the opposite of vesārajja, 'confidence'. 'Timidity' or 'fear' would also be possible.",
+      "The Pāli has no opening line naming the speaker or place, so none was added. The published talks sometimes open with 'The Buddha said to the monks:', and an editor may want to add that for consistency.",
+      "Sārajja can mean timidity or nervousness, especially in front of others, as well as inner insecurity. Is \"unsure of himself\" / \"self-doubt\" the best choice, or would \"timid\" / \"nervousness\" be closer?",
+      "Sekha is often a technical term for someone on the path who is not yet fully awakened, but it can also mean a monk in training more generally. Is \"someone still in training\" enough here, or does it need a short note?"
+    ]
+  }
+}

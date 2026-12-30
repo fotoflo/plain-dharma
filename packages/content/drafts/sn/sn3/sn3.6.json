@@ -1,0 +1,75 @@
+{
+  "uid": "sn3.6",
+  "status": "AI draft, not reviewed",
+  "title": "Few People Stay Careful When They Get Rich",
+  "subtitle": "King Pasenadi tells the Buddha what he has noticed about people and wealth. Told in plain modern English.",
+  "pali_name": "Appakasutta",
+  "category": "Everyday life",
+  "tags": [
+    "money",
+    "greed",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:57:52.928Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1019,
+    "output_tokens": 2461
+  },
+  "passages": [
+    {
+      "from": "sn3.6:1.1",
+      "to": "sn3.6:1.3",
+      "en": "The Buddha was staying at Sāvatthī. King Pasenadi of Kosala sat down to one side and said to him:\n\n\"Sir, I was alone just now, away from everyone, and this thought came to me:",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho rājā pasenadi kosalo bhagavantaṁ etadavoca: “idha mayhaṁ, bhante, rahogatassa paṭisallīnassa evaṁ cetaso parivitakko udapādi:",
+      "sujato": "At Sāvatthī. Seated to one side, King Pasenadi said to the Buddha, “Just now, sir, as I was in private retreat this thought came to mind:"
+    },
+    {
+      "from": "sn3.6:1.4",
+      "to": "sn3.6:1.5",
+      "en": "\"'Few beings in the world can get great wealth without letting it go to their heads, growing careless, becoming greedy for pleasure, and treating other beings badly. Far more get great wealth and do let it go to their heads. They grow careless, become greedy for pleasure, and treat other beings badly.'\"",
+      "pali": "‘appakā te sattā lokasmiṁ ye uḷāre uḷāre bhoge labhitvā na ceva majjanti, na ca pamajjanti, na ca kāmesu gedhaṁ āpajjanti, na ca sattesu vippaṭipajjanti. Atha kho eteva bahutarā sattā lokasmiṁ ye uḷāre uḷāre bhoge labhitvā majjanti ceva pamajjanti ca kāmesu ca gedhaṁ āpajjanti, sattesu ca vippaṭipajjantī’”ti.",
+      "sujato": "‘Few are the sentient beings in the world who, when they obtain luxury possessions, don’t grow indulgent and negligent, giving in to greed for sensual pleasures, and doing the wrong thing by others. There are many more who, when they obtain luxury possessions, do grow indulgent and negligent, giving in to greed for sensual pleasures, and doing the wrong thing by others.’”"
+    },
+    {
+      "from": "sn3.6:2.1",
+      "to": "sn3.6:2.3",
+      "en": "\"That's true, great king. That's true,\" said the Buddha. \"Few beings in the world can get great wealth without letting it go to their heads, growing careless, becoming greedy for pleasure, and treating other beings badly. Far more get great wealth and do all of those things.\"",
+      "pali": "“Evametaṁ, mahārāja, evametaṁ, mahārāja. Appakā te, mahārāja, sattā lokasmiṁ, ye uḷāre uḷāre bhoge labhitvā na ceva majjanti, na ca pamajjanti, na ca kāmesu gedhaṁ āpajjanti, na ca sattesu vippaṭipajjanti. Atha kho eteva bahutarā sattā lokasmiṁ, ye uḷāre uḷāre bhoge labhitvā majjanti ceva pamajjanti ca kāmesu ca gedhaṁ āpajjanti, sattesu ca vippaṭipajjantī”ti.",
+      "sujato": "“That’s so true, Great King! That’s so true!” said the Buddha. And he repeated the king’s statement, adding:"
+    },
+    {
+      "from": "sn3.6:2.4",
+      "to": "sn3.6:3.6",
+      "en": "That's what the Buddha said. Then he added:\n\n> \"Hooked on pleasure and wealth,  \n> greedy for pleasures, dazed by them,  \n> they don't notice they've gone too far,  \n> as deer don't notice the trap set for them.  \n> Afterward it turns bitter for them,  \n> for the result is bad.\"",
+      "pali": "Idamavoca …pe… “Sārattā kāmabhogesu, giddhā kāmesu mucchitā; Atisāraṁ na bujjhanti, migā kūṭaṁva oḍḍitaṁ; Pacchāsaṁ kaṭukaṁ hoti, vipāko hissa pāpako”ti.",
+      "sujato": "“Full of desire for possessions and pleasures, greedy, infatuated by sensual pleasures; they don’t notice that they’ve gone too far, like deer ensnared in a trap set out. It’ll be bitter later on; for the result will be bad for them.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn3.6:2.4",
+        "problem": "The deer simile lost its point, since the Pāli compares people not noticing they have gone too far with deer not noticing the trap, and \"for them\" was dropped from the line about bitterness.",
+        "pali": "Atisāraṁ na bujjhanti, migā kūṭaṁva oḍḍitaṁ; Pacchāsaṁ kaṭukaṁ hoti",
+        "before": "That's what the Buddha said. Then he added:\n\n> \"Hooked on pleasure and wealth,  \n> greedy for pleasures, dazed by them,  \n> they don't notice they've gone too far,  \n> like deer with a trap set for them.  \n> Afterward it turns bitter,  \n> for the result is bad.\""
+      }
+    ],
+    "open_questions": [
+      "3.1 kāmabhogesu can mean 'pleasures and possessions' or 'the enjoyment of pleasures'. I took it as a pair, 'pleasure and wealth', because the king's words are about wealth (bhoge).",
+      "3.3-3.4 atisāraṁ means going too far or overstepping. The Pāli says the deer do not notice the trap that has been set (kūṭaṁ oḍḍitaṁ), and does not say they are already caught, as Sujato's 'ensnared' suggests. I kept to the trap being set.",
+      "2.4 'Idamavoca …pe…' is abbreviated in the Pāli. I filled it out with the usual short lead-in to a closing verse, 'That's what the Buddha said. Then he added'.",
+      "In sn3.6:3.5, is pacchāsaṁ best taken as pacchā + esaṁ (\"afterward, for them\")? The correction reads it that way, though the next line has the singular assa."
+    ]
+  }
+}

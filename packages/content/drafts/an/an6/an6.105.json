@@ -1,0 +1,85 @@
+{
+  "uid": "an6.105",
+  "status": "AI draft, not reviewed",
+  "title": "Three Kinds of Existence to Give Up",
+  "subtitle": "Three kinds of existence to give up, and three trainings to take on. Told in plain modern English.",
+  "pali_name": "Bhavasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "rebirth",
+    "suffering",
+    "pride",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:49:58.537Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0851,
+    "output_tokens": 2114
+  },
+  "passages": [
+    {
+      "from": "an6.105:1.1",
+      "to": "an6.105:1.1",
+      "en": "The Buddha said to the monks:\n\n\"There are three kinds of existence to give up, and three trainings to train in.",
+      "pali": "“Tayome, bhikkhave, bhavā pahātabbā, tīsu sikkhāsu sikkhitabbaṁ.",
+      "sujato": "“Mendicants, you should give up these three states of existence. And you should train in three trainings."
+    },
+    {
+      "from": "an6.105:1.2",
+      "to": "an6.105:1.4",
+      "en": "\"Which three kinds of existence should you give up?\n\n1. Existence in the world of the senses\n2. Existence in the world of form\n3. Existence in the formless world\n\n\"These are the three kinds of existence to give up.\n\n*(These are all the places a being can be reborn. The first includes the hells, the human world, and the lower heavens. The other two are higher heavens, reached through deep meditation.)*",
+      "pali": "Katame tayo bhavā pahātabbā? Kāmabhavo, rūpabhavo, arūpabhavo— ime tayo bhavā pahātabbā.",
+      "sujato": "What are the three states of existence you should give up? Existence in the sensual realm, the realm of luminous form, and the formless realm. These are the three states of existence you should give up."
+    },
+    {
+      "from": "an6.105:1.5",
+      "to": "an6.105:1.7",
+      "en": "\"Which three trainings should you train in?\n\n1. The training in higher conduct\n2. The training in the higher mind\n3. The training in higher wisdom\n\n\"These are the three trainings to train in.",
+      "pali": "Katamāsu tīsu sikkhāsu sikkhitabbaṁ? Adhisīlasikkhāya, adhicittasikkhāya, adhipaññāsikkhāya— imāsu tīsu sikkhāsu sikkhitabbaṁ.",
+      "sujato": "What are the three trainings you should train in? The training in the higher ethics, the higher mind, and the higher wisdom. These are the three trainings you should train in."
+    },
+    {
+      "from": "an6.105:1.8",
+      "to": "an6.105:1.9",
+      "en": "\"When a monk has given up these three kinds of existence, and has completed these three trainings, he's called a monk who has cut off craving and thrown off the chains. By rightly seeing through pride, he has put an end to suffering.\"",
+      "pali": "Yato kho, bhikkhave, bhikkhuno ime tayo bhavā pahīnā honti, imāsu ca tīsu sikkhāsu sikkhitasikkho hoti— ayaṁ vuccati, bhikkhave, bhikkhu acchecchi taṇhaṁ, vivattayi saṁyojanaṁ, sammā mānābhisamayā antamakāsi dukkhassā”ti.",
+      "sujato": "When a mendicant has given up these three states of existence and has trained in these three trainings they’re called a mendicant who has cut off craving, cast off the fetters, and by rightly comprehending conceit has made an end of suffering.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.105:1.10",
+      "pali": "Dasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an6.105:1.8",
+        "problem": "The draft makes seeing through pride just another item in a list and renders sammā as \"completely\", but the Pāli says it is by rightly seeing through pride that the monk has put an end to suffering.",
+        "pali": "sammā mānābhisamayā antamakāsi dukkhassa",
+        "before": "\"When a monk has given up these three kinds of existence, and has completed these three trainings, he's called a monk who has cut off craving, thrown off the chains, completely seen through pride, and put an end to suffering.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli has no opening line naming the speaker. \"The Buddha said to the monks\" was added to match the published talks; the address to the monks (bhikkhave) is in the text.",
+      "rūpabhava is given literally as existence in the world of \"form\". Sujato reads it as \"luminous form\". The note on the three worlds is an explanation from the wider tradition, not from this sutta; please check that you want to keep it.",
+      "adhicitta is kept literal as \"the higher mind\". It is usually explained as training in deep meditation, but the sutta doesn't say so.",
+      "vivattayi saṁyojanaṁ: editions and translators vary on the verb (turned back, rolled away, cast off). \"Thrown off the chains\" follows the sense of casting off. The published \"How to Stop Bad Thoughts\" has \"broken the chains\" for the same stock phrase, so you may want to make the two match.",
+      "sammā mānābhisamayā: sammā (\"rightly\") is given as \"completely\" seen through pride, and abhisamaya is taken as understanding. The Pāli makes this the means by which suffering is ended, while the draft lists it as one of four achievements, as the published MN 20 does.",
+      "The italic note after the three kinds of existence is background that is not in this sutta. It matches the standard account of the three realms, but it treats bhava as places of rebirth, while bhava can also mean the existence or becoming itself. Should the note stay as it is, be reworded, or be cut?",
+      "Is mānābhisamayā best read as the means (\"by rightly seeing through pride\"), as in the correction, or more loosely as one more thing the monk has done, as the published version of MN 20 has it (\"you've seen through pride, and you've put an end to suffering\")?"
+    ]
+  }
+}

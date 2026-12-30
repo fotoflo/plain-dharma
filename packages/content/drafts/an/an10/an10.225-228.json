@@ -1,0 +1,117 @@
+{
+  "uid": "an10.225-228",
+  "status": "AI draft, not reviewed",
+  "title": "Ten to Forty Ways to Damage Yourself",
+  "subtitle": "A very short talk on the qualities that keep a person broken, and the ones that keep a person whole. Told in plain modern English.",
+  "pali_name": "~",
+  "category": "Everyday life",
+  "tags": [
+    "karma",
+    "speech",
+    "honesty",
+    "violence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:59:48.368Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1443,
+    "output_tokens": 5310
+  },
+  "passages": [
+    {
+      "from": "an10.225-228:1.1",
+      "to": "an10.225-228:1.1",
+      "en": "The Buddha said to the monks:\n\n\"If you have ten qualities, you keep yourself wounded and hurt. Which ten?\n\n1. You kill living beings.\n2. You steal.\n3. You have sex with people you shouldn't.\n4. You lie.\n5. You say things that divide people.\n6. You speak harshly.\n7. You talk nonsense.\n8. You want what belongs to others.\n9. You have ill will.\n10. You see things wrongly.",
+      "pali": "“Dasahi, bhikkhave, dhammehi samannāgato khataṁ upahataṁ attānaṁ pariharati …pe…",
+      "sujato": "“Someone with ten qualities keeps themselves broken and damaged …"
+    },
+    {
+      "from": "an10.225-228:1.2",
+      "to": "an10.225-228:1.2",
+      "en": "\"If you have the ten opposite qualities, you keep yourself unwounded and unhurt. You don't kill, steal, or have sex with people you shouldn't. You don't lie, say things that divide people, speak harshly, or talk nonsense. You don't want what belongs to others, you have no ill will, and you see things rightly.",
+      "pali": "akkhataṁ anupahataṁ attānaṁ pariharati …pe…",
+      "sujato": "keeps themselves intact and unscathed …"
+    },
+    {
+      "from": "an10.225-228:1.3",
+      "to": "an10.225-228:1.3",
+      "en": "\"If you have twenty qualities, you keep yourself wounded and hurt. You have those ten yourself, and you encourage others in each of them too.\n\n\"If you have the twenty opposite qualities, you keep yourself unwounded and unhurt. You stay away from those ten yourself, and you encourage others to stay away from each of them too.",
+      "pali": "vīsatiyā, bhikkhave …pe…",
+      "sujato": "twenty …"
+    },
+    {
+      "from": "an10.225-228:1.4",
+      "to": "an10.225-228:1.4",
+      "en": "\"If you have thirty qualities, you keep yourself wounded and hurt. You have those ten yourself, you encourage others in each of them, and you approve of each of them.\n\n\"If you have the thirty opposite qualities, you keep yourself unwounded and unhurt. You stay away from those ten yourself, you encourage others to stay away from each of them, and you approve of staying away from each of them.",
+      "pali": "tiṁsāya, bhikkhave …pe…",
+      "sujato": "thirty …"
+    },
+    {
+      "from": "an10.225-228:1.5",
+      "to": "an10.225-228:1.5",
+      "en": "\"If you have forty qualities, you keep yourself wounded and hurt. You have those ten yourself, you encourage others in each of them, you approve of each of them, and you praise each of them.\n\n\"If you have the forty opposite qualities, you keep yourself unwounded and unhurt. You stay away from those ten yourself, you encourage others to stay away from each of them, you approve of staying away from each of them, and you praise staying away from each of them.\"",
+      "pali": "cattārīsāya, bhikkhave, dhammehi samannāgato khataṁ upahataṁ attānaṁ pariharati …pe….",
+      "sujato": "forty …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.225-228:1.6",
+      "pali": "(…)"
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.225-228:1.1",
+        "problem": "The opening sentence copies Sujato's wording exactly (\"Someone with ten qualities keeps themselves broken and damaged\").",
+        "pali": "khataṁ upahataṁ attānaṁ pariharati",
+        "before": "The Buddha said to the monks:\n\n\"Someone with ten qualities keeps themselves broken and damaged. Which ten?\n\n1. They kill living beings.\n2. They steal.\n3. They have sex with people they shouldn't.\n4. They lie.\n5. They say things that divide people.\n6. They speak harshly.\n7. They talk nonsense.\n8. They want what belongs to others.\n9. They have ill will.\n10. They see things wrongly."
+      },
+      {
+        "from": "an10.225-228:1.2",
+        "problem": "The key phrase has to match the reworded opening as its exact opposite, and \"any of those things\" blurred together the seven acts and the three states of mind that follow.",
+        "pali": "akkhataṁ anupahataṁ attānaṁ pariharati",
+        "before": "\"Someone with the ten opposite qualities keeps themselves unbroken and undamaged. They don't do any of those things, they don't want what belongs to others, they have no ill will, and they see clearly."
+      },
+      {
+        "from": "an10.225-228:1.3",
+        "problem": "\"The twenty opposite qualities\" hides a real difference: the good side is actively encouraging others to stay away from these things, which is more than not encouraging the bad; the key phrase also copied Sujato.",
+        "pali": "vīsatiyā, bhikkhave …pe… (the pattern is spelled out in AN 10.222: parañca pāṇātipātā veramaṇiyā samādapeti)",
+        "before": "\"Someone with twenty qualities keeps themselves broken and damaged. They have those ten, and they encourage others in each of them too. Someone with the twenty opposite qualities keeps themselves unbroken and undamaged."
+      },
+      {
+        "from": "an10.225-228:1.4",
+        "problem": "\"The thirty opposite qualities\" hides that the good side means encouraging others to stay away from these things and approving of staying away; the key phrase also copied Sujato.",
+        "pali": "tiṁsāya, bhikkhave …pe… (the pattern is spelled out in AN 10.223: pāṇātipātā veramaṇiyā ca samanuñño hoti)",
+        "before": "\"Someone with thirty qualities keeps themselves broken and damaged. They have those ten, they encourage others in each of them, and they approve of each of them. Someone with the thirty opposite qualities keeps themselves unbroken and undamaged."
+      },
+      {
+        "from": "an10.225-228:1.5",
+        "problem": "\"The forty opposite qualities\" hides that the good side includes encouraging, approving of, and praising staying away from these things; the key phrase also copied Sujato.",
+        "pali": "cattārīsāya, bhikkhave, dhammehi samannāgato khataṁ upahataṁ attānaṁ pariharati …pe…. (the pattern is spelled out in AN 10.224: pāṇātipātā veramaṇiyā ca vaṇṇaṁ bhāsati)",
+        "before": "\"Someone with forty qualities keeps themselves broken and damaged. They have those ten, they encourage others in each of them, they approve of each of them, and they praise each of them. Someone with the forty opposite qualities keeps themselves unbroken and undamaged.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here gives only the numbers and the opening phrase, with the rest abbreviated (…pe…). I filled in the qualities from memory of the talks just before this one (AN 10.221-224): the ten ways of acting, then encouraging, approving of and praising them. That text was not supplied, so please check the lists against it. If you want only what is printed here, cut the lists.",
+      "The Pāli states the 'unbroken and undamaged' side only once, after the ten. I took the abbreviations to mean that it is repeated for twenty, thirty and forty.",
+      "Elsewhere the phrase 'keeps themselves broken and damaged' is often followed by words about being blamed by wise people and making much bad karma. The abbreviation after 'pariharati' may stand for that too. I left it out because it isn't printed here.",
+      "The opening line 'The Buddha said to the monks' is not in the segments. It follows the published talks and rests on the address 'bhikkhave' (monks).",
+      "The source has no title of its own for these talks, so the title is mine.",
+      "The Pāli here is almost entirely abbreviated (…pe…). The ten qualities, and the steps of encouraging, approving and praising, are filled in from the neighbouring suttas AN 10.221-224. The wording quoted from those suttas was recalled from memory, not supplied with this text, so please check it against the edition.",
+      "Khataṁ upahataṁ attānaṁ pariharati is literally something like 'carries oneself about injured and harmed'. Is 'keep yourself wounded and hurt' the best plain wording, or would 'go through life wounded and hurt' be closer?",
+      "The subtitle still says 'keep a person broken' and 'keep a person whole', which echoes Sujato's 'broken'. If the corrections are accepted, consider changing it to match: 'the qualities that keep you wounded, and the ones that keep you unhurt'.",
+      "Some of the ten are given at greater length elsewhere, such as wrong view as the belief that giving and actions have no results. Should this short talk spell that out, or is 'You see things wrongly' enough?"
+    ]
+  }
+}

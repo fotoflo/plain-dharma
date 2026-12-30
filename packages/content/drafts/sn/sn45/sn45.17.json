@@ -1,0 +1,84 @@
+{
+  "uid": "sn45.17",
+  "status": "AI draft, not reviewed",
+  "title": "Eight Things Made Pure (Second Talk)",
+  "subtitle": "The Buddha names eight pure things that appear only where a Buddha's training is found. Told in plain modern English.",
+  "pali_name": "Dutiyaparisuddhasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:17:43.092Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0818,
+    "output_tokens": 2180
+  },
+  "passages": [
+    {
+      "from": "sn45.17:1.1",
+      "to": "sn45.17:1.1",
+      "en": "The Buddha was staying at Sāvatthī.",
+      "pali": "Sāvatthinidānaṁ.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn45.17:1.2",
+      "to": "sn45.17:1.3",
+      "en": "\"Monks,\" he said, \"there are eight things that are pure, bright, spotless, and free of anything that spoils them. If they haven't appeared yet, they don't appear anywhere except in a Buddha's training. Which eight?",
+      "pali": "“Aṭṭhime, bhikkhave, dhammā parisuddhā pariyodātā anaṅgaṇā vigatūpakkilesā anuppannā uppajjanti, nāññatra sugatavinayā. Katame aṭṭha?",
+      "sujato": "“Mendicants, these eight things don’t arise to be purified, bright, flawless, and rid of corruptions apart from the Holy One’s training. What eight?"
+    },
+    {
+      "from": "sn45.17:1.4",
+      "to": "sn45.17:1.4",
+      "en": "1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n\n*(These are often called the Noble Eightfold Path.)*",
+      "pali": "Seyyathidaṁ—sammādiṭṭhi …pe… sammāsamādhi.",
+      "sujato": "They are: right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion."
+    },
+    {
+      "from": "sn45.17:1.5",
+      "to": "sn45.17:1.5",
+      "en": "\"These are the eight things that are pure, bright, spotless, and free of anything that spoils them. If they haven't appeared yet, they don't appear anywhere except in a Buddha's training.\"",
+      "pali": "Ime kho, bhikkhave, aṭṭha dhammā parisuddhā pariyodātā anaṅgaṇā vigatūpakkilesā anuppannā uppajjanti, nāññatra sugatavinayā”ti.",
+      "sujato": "These eight things don’t arise to be purified, bright, flawless, and rid of corruptions apart from the Holy One’s training.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn45.17:1.6",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn45.17:1.2",
+        "problem": "\"Free of anything that stains the mind\" adds \"the mind\": the Pāli says the eight things themselves are free of stains and does not mention the mind.",
+        "pali": "dhammā parisuddhā pariyodātā anaṅgaṇā vigatūpakkilesā",
+        "before": "\"Monks,\" he said, \"there are eight things that are pure, bright, spotless, and free of anything that stains the mind. If they haven't appeared yet, they don't appear anywhere except in a Buddha's training. Which eight?"
+      },
+      {
+        "from": "sn45.17:1.5",
+        "problem": "The closing repetition has the same addition, \"the mind\", which is not in the Pāli.",
+        "pali": "aṭṭha dhammā parisuddhā pariyodātā anaṅgaṇā vigatūpakkilesā",
+        "before": "\"These are the eight things that are pure, bright, spotless, and free of anything that stains the mind. If they haven't appeared yet, they don't appear anywhere except in a Buddha's training.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli says \"sugatavinaya\", the training of the Sugata (\"the one who has gone well\", a title of the Buddha). It is given here as \"a Buddha's training\". \"The Buddha's training\" is also possible.",
+      "\"Parisuddhā pariyodātā\" can be read as describing the eight things (\"eight pure, bright things don't arise...\") or as part of what arises (\"these eight don't arise as pure and bright...\", as Sujato has it). The first reading is used here, taking \"anuppannā uppajjanti\" as the main statement.",
+      "\"Vigatūpakkilesā\" means free of upakkilesa, stains or corruptions. The Pāli does not mention the mind; \"stains the mind\" spells out the usual sense of the word.",
+      "\"Sugatavinayā\" is literally the training of the Sugata (\"the one who has gone well\", a title of the Buddha). The draft says \"a Buddha's training\", meaning any Buddha's. Should it be \"the Buddha's training\", meaning this Buddha's?"
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "uid": "sn37.5",
+  "status": "AI draft, not reviewed",
+  "title": "Five Things That Lead a Woman to Hell",
+  "subtitle": "Anuruddha sees women reborn in hell, and asks the Buddha what leads them there. Told in plain modern English.",
+  "pali_name": "Kodhanasutta",
+  "category": "Life and death",
+  "tags": [
+    "heaven and hell",
+    "women",
+    "rebirth",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:55:31.102Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0856,
+    "output_tokens": 1997
+  },
+  "passages": [
+    {
+      "from": "sn37.5:1.1",
+      "to": "sn37.5:1.3",
+      "en": "A monk named Anuruddha went to see the Buddha, sat down to one side, and said:\n\n\"Sir, with the divine eye, which is pure and sees more than human eyes can, I see women who, when their body breaks up, after death, are reborn in a place of misery, a bad place, a lower world, in hell. How many qualities does a woman have that lead her to be reborn there?\"",
+      "pali": "Atha kho āyasmā anuruddho yena bhagavā tenupasaṅkami; upasaṅkamitvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho āyasmā anuruddho bhagavantaṁ etadavoca: “idhāhaṁ, bhante, mātugāmaṁ passāmi dibbena cakkhunā visuddhena atikkantamānusakena kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjantaṁ. Katīhi nu kho, bhante, dhammehi samannāgato mātugāmo kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjatī”ti?",
+      "sujato": "Then Venerable Anuruddha went up to the Buddha, sat down to one side, and said to him: “Sometimes, sir, with my clairvoyance that is purified and superhuman, I see that a female—when her body breaks up, after death—is reborn in a place of loss, a bad place, the underworld, hell. How many qualities do ladies have so that they’re reborn in a place of loss, a bad place, the underworld, hell?”"
+    },
+    {
+      "from": "sn37.5:2.1",
+      "to": "sn37.5:2.4",
+      "en": "\"Anuruddha, a woman with five qualities is reborn after death in a place of misery, a bad place, a lower world, in hell. Which five?\n\n1. She has no faith.\n2. She has no shame about doing wrong.\n3. She has no fear of doing wrong.\n4. She gets angry easily.\n5. She has no wisdom.\n\n\"A woman with these five qualities, when her body breaks up, after death, is reborn in a place of misery, a bad place, a lower world, in hell.\"",
+      "pali": "“Pañcahi kho, anuruddha, dhammehi samannāgato mātugāmo kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjati. Katamehi pañcahi? Assaddho ca hoti, ahiriko ca hoti, anottappī ca hoti, kodhano ca hoti, duppañño ca hoti— imehi kho, anuruddha, pañcahi dhammehi samannāgato mātugāmo kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjatī”ti.",
+      "sujato": "“Anuruddha, when ladies have five qualities, when their body breaks up, after death, they are reborn in a place of loss, a bad place, the underworld, hell. What five? They’re faithless, shameless, imprudent, irritable, and witless. When ladies possess these five qualities, when their body breaks up, after death, they are reborn in a place of loss, a bad place, the underworld, hell.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn37.5:2.5",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn37.5:1.1",
+        "problem": "Anuruddha asks one question, how many qualities, but the draft adds a separate question about what they are; and \"breaks up after death\" without a pause sounds like a corpse decaying, when the Pāli means the breakup of the body at death.",
+        "pali": "Katīhi nu kho, bhante, dhammehi samannāgato mātugāmo; kāyassa bhedā paraṁ maraṇā",
+        "before": "A monk named Anuruddha went to see the Buddha, sat down to one side, and said:\n\n\"Sir, with the divine eye, which is pure and sees more than human eyes can, I see women who, when the body breaks up after death, are reborn in a place of misery, a bad place, a lower world, in hell. What qualities does a woman have that lead her to be reborn there? How many are there?\""
+      },
+      {
+        "from": "sn37.5:2.1",
+        "problem": "\"When the body breaks up after death\" reads as a corpse decaying after death, when the Pāli sets the breakup of the body and \"after death\" side by side as the moment of dying.",
+        "pali": "kāyassa bhedā paraṁ maraṇā",
+        "before": "\"Anuruddha, a woman with five qualities is reborn after death in a place of misery, a bad place, a lower world, in hell. Which five?\n\n1. She has no faith.\n2. She has no shame about doing wrong.\n3. She has no fear of doing wrong.\n4. She gets angry easily.\n5. She has no wisdom.\n\n\"A woman with these five qualities, when the body breaks up after death, is reborn in a place of misery, a bad place, a lower world, in hell.\""
+      }
+    ],
+    "open_questions": [
+      "Ahirika and anottappī are a close pair. I followed the traditional distinction: no inner shame about doing wrong, and no fear of doing wrong or its consequences. Sujato has 'shameless' and 'imprudent'. The Pāli has only the bare adjectives, so 'about doing wrong' and 'of doing wrong' are supplied from their standard meaning.",
+      "Mātugāma is grammatically singular but can mean a woman or women as a group. I used the plural for what Anuruddha sees and the singular for the general rule.",
+      "Dibba cakkhu is translated literally as 'the divine eye'. Sujato has 'clairvoyance'. A reader may need a short note saying that this is the power to see beings die and be reborn."
+    ]
+  }
+}

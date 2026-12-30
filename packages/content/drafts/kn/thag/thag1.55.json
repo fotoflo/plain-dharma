@@ -1,0 +1,53 @@
+{
+  "uid": "thag1.55",
+  "status": "AI draft, not reviewed",
+  "title": "A Hut Made from a Chair",
+  "subtitle": "A short poem by Añjanavaniya, a monk who lived in the Añjana wood. Told in plain modern English.",
+  "pali_name": "Añjanavaniyattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "solitude",
+    "simple living",
+    "freedom",
+    "nature"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:10:42.638Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0625,
+    "output_tokens": 1518
+  },
+  "passages": [
+    {
+      "from": "thag1.55:1.1",
+      "to": "thag1.55:1.4",
+      "en": "> I made a long chair into a little hut,  \n> deep in the Añjana wood.  \n> I've reached the three knowledges.  \n> I've done what the Buddha taught.\n\n*(The three knowledges are remembering your past lives, seeing how beings die and are born again according to what they've done, and knowing that everything that clouds the mind has ended.)*",
+      "pali": "“Āsandiṁ kuṭikaṁ katvā, ogayha añjanaṁ vanaṁ; Tisso vijjā anuppattā, kataṁ buddhassa sāsanan”ti.",
+      "sujato": "I plunged into the Añjana wood and made a hut to live in. I’ve attained the three knowledges and fulfilled the Buddha’s instructions."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.55:1.5",
+      "pali": "… Añjanavaniyo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.1 āsandiṁ kuṭikaṁ katvā: the line literally says he made an āsandi (a long or high chair or couch) into a hut. The traditional commentary explains that he used one as the frame of a hut, as I recall it; I did not have the text to check. Sujato's English mentions only the hut and leaves out the āsandi. I kept it, as 'a long chair'. 'Couch' is also possible.",
+      "1.2 ogayha: this means plunging into or entering the wood. In the Pāli it comes before he attains the knowledges, but its order relative to making the hut is loose. 'Deep in the Añjana wood' folds the entering into the place. A more literal version would be 'I went deep into the Añjana wood'.",
+      "1.3 tisso vijjā: the verse does not list the three knowledges. The italic note gives the standard list from elsewhere in the canon, and can be cut if you want the poem alone.",
+      "Line 1, \"Āsandiṁ kuṭikaṁ katvā\": the draft takes the two accusatives as \"made a long chair into a hut\", which fits the grammar and the traditional explanation that the monk covered a long-legged couch and lived in it. Sujato leaves the chair out and says only that he made a hut. The title also depends on this reading, so a Pāli reader should confirm it."
+    ]
+  }
+}

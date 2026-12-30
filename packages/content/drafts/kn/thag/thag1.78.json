@@ -1,0 +1,61 @@
+{
+  "uid": "thag1.78",
+  "status": "AI draft, not reviewed",
+  "title": "Meṇḍasira's Verse",
+  "subtitle": "A monk named Meṇḍasira looks back over his many lives, in a poem of four lines. Told in plain modern English.",
+  "pali_name": "Meṇḍasirattheragāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "rebirth",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:11:45.765Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0676,
+    "output_tokens": 1801
+  },
+  "passages": [
+    {
+      "from": "thag1.78:1.1",
+      "to": "thag1.78:1.4",
+      "en": "> \"Through the round of many births  \n> I ran on and on, finding nothing.  \n> I was full of suffering,  \n> and that mass of suffering has dropped away.\"",
+      "pali": "“Anekajātisaṁsāraṁ, sandhāvissaṁ anibbisaṁ; Tassa me dukkhajātassa, dukkhakkhandho aparaddho”ti.",
+      "sujato": "Transmigrating through countless rebirths, I’ve journeyed without reward. I’ve suffered, but now the mass of suffering has fallen away."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.78:1.5",
+      "pali": "… Meṇḍasiro thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.78:1.1",
+        "problem": "\"What I needed\" supplies an object the Pāli leaves unstated, \"a man in pain\" adds \"a man\" and hides that the same word, dukkha, is used in both of the last two lines, and \"whole\" is not in the Pāli.",
+        "pali": "anibbisaṁ; dukkhajātassa, dukkhakkhandho aparaddho",
+        "before": "> \"Through the round of many births  \n> I ran on and on, and didn't find what I needed.  \n> I was a man in pain,  \n> and that whole mass of suffering has dropped away.\""
+      }
+    ],
+    "open_questions": [
+      "anibbisaṁ (1.2): read as 'not finding', as in the parallel verse at Dhp 153, where the commentary has the speaker failing to find the knowledge that ends rebirth. The Pāli gives no object, so 'what I needed' is supplied to complete the English. Sujato takes it as 'without reward' (not earning). Is the supplied object acceptable?",
+      "aparaddho (1.4): the usual sense is 'missed' or 'failed', and some editions may read differently. I followed the sense 'fallen away, gone', which fits the context and agrees with Sujato.",
+      "dukkhajātassa (1.3): taken as 'one who was in pain, subject to suffering'. The Pāli has no tense here, and the past 'was' is inferred from the last line.",
+      "anibbisaṁ (line 2) has no stated object. It can be read as \"not finding\" (as in the parallel line at Dhp 153, where the house-builder is what is sought) or as \"without earning or gaining anything\", which is closer to Sujato's \"without reward\". \"Finding nothing\" is meant to stay open to both. Is that the best choice?",
+      "dukkhajātassa (line 3) could mean \"afflicted by suffering\" or \"born to suffering\", which would echo jāti in line 1. The correction takes the first reading.",
+      "aparaddho (line 4) usually means \"missed\" or \"failed\". Here it is taken as \"has dropped away\". Should a human reader confirm this sense?"
+    ]
+  }
+}

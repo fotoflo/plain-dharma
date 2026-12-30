@@ -1,0 +1,78 @@
+{
+  "uid": "thag3.7",
+  "status": "AI draft, not reviewed",
+  "title": "Harm and Kindness",
+  "subtitle": "A short poem by the monk Vāraṇa on hurting living beings, caring for them, and what to practice. Told in plain modern English.",
+  "pali_name": "Vāraṇattheragāthā",
+  "category": "Everyday life",
+  "tags": [
+    "kindness",
+    "violence",
+    "karma",
+    "compassion",
+    "solitude"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:16:08.053Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0769,
+    "output_tokens": 1911
+  },
+  "passages": [
+    {
+      "from": "thag3.7:1.1",
+      "to": "thag3.7:1.4",
+      "en": "> Anyone here among human beings  \n> who hurts other living things  \n> falls away from both worlds:  \n> this one and the next.",
+      "pali": "“Yodha koci manussesu, parapāṇāni hiṁsati; Asmā lokā paramhā ca, ubhayā dhaṁsate naro.",
+      "sujato": "Anyone among men who harms other creatures: that person will fall both from this world and the next."
+    },
+    {
+      "from": "thag3.7:2.1",
+      "to": "thag3.7:2.4",
+      "en": "> But someone whose mind is full of goodwill,  \n> who cares about every living being,  \n> a person like that  \n> makes a great deal of merit.\n\n*(Merit is the good that builds up from good actions and brings happiness later, in this life or the next.)*",
+      "pali": "Yo ca mettena cittena, sabbapāṇānukampati; Bahuñhi so pasavati, puññaṁ tādisako naro.",
+      "sujato": "But someone with a mind of love, sympathetic for all creatures: a person like that brims with much merit."
+    },
+    {
+      "from": "thag3.7:3.1",
+      "to": "thag3.7:3.4",
+      "en": "> Train in what is well said,  \n> in spending time with holy people,  \n> in sitting alone, away from others,  \n> and in calming the mind.",
+      "pali": "Subhāsitassa sikkhetha, samaṇūpāsanassa ca; Ekāsanassa ca raho, cittavūpasamassa cā”ti.",
+      "sujato": "You should all train <j>to learn well-spoken words, to attend closely to ascetics, to sit alone in hidden places, and to settle the mind."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag3.7:3.5",
+      "pali": "… Vāraṇo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag3.7:3.1",
+        "problem": "\"Words well spoken\" is stiff, inverted English close to Sujato's \"well-spoken words\", and \"a quiet place\" turns raho (in private, away from people) into a matter of noise.",
+        "pali": "Subhāsitassa sikkhetha ... Ekāsanassa ca raho",
+        "before": "> Train in words well spoken,  \n> in spending time with holy people,  \n> in sitting alone in a quiet place,  \n> and in calming the mind."
+      }
+    ],
+    "open_questions": [
+      "Verse 1, 'dhaṁsate' with the ablatives 'asmā lokā paramhā ca': literally 'falls from this world and the next'. I took it as losing out on both worlds, and kept the image of falling away without explaining it.",
+      "Verse 3, 'subhāsitassa sikkhetha': this could mean learning the well-spoken teachings (the Buddha's words) or training to speak well oneself. 'Train in words well spoken' leaves both open.",
+      "Verse 3, 'samaṇūpāsana': literally sitting close to or attending on 'samaṇas', which implies serving and learning from them. I used 'spending time with holy people'; 'attending on' would be closer but less plain.",
+      "'Puñña' is kept as 'merit' with a short italic note, since the house word list gives no plain equivalent. The note's wording is an explanation, not part of the Pāli.",
+      "The Pāli title is only the monk's name, Vāraṇa. The English title is descriptive and was chosen for this version.",
+      "In 3.1, does subhāsitassa sikkhetha mean learning what has been well said (the teaching) or training to speak well oneself? \"Train in what is well said\" leaves both open.",
+      "In 3.2, samaṇūpāsana can mean attending on and serving holy people as well as keeping company with them. Is \"spending time with\" strong enough?"
+    ]
+  }
+}

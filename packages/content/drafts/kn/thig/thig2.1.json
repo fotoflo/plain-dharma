@@ -1,0 +1,73 @@
+{
+  "uid": "thig2.1",
+  "status": "AI draft, not reviewed",
+  "title": "Nandā, Look at This Body",
+  "subtitle": "A short poem from the early Buddhist nuns, telling Nandā to look hard at the body and let go of pride. Told in plain modern English.",
+  "pali_name": "Abhirūpanandātherīgāthā",
+  "category": "Meditation",
+  "tags": [
+    "body",
+    "pride",
+    "meditation",
+    "peace"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:03:55.494Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0985,
+    "output_tokens": 3050
+  },
+  "passages": [
+    {
+      "from": "thig2.1:1.1",
+      "to": "thig2.1:1.4",
+      "en": "> \"Nandā, look at this body, this heap of parts:  \n> sick, dirty, and rotting.  \n> Train your mind to see what isn't beautiful,  \n> with your mind gathered and completely still.",
+      "pali": "“Āturaṁ asuciṁ pūtiṁ, passa nande samussayaṁ; Asubhāya cittaṁ bhāvehi, ekaggaṁ susamāhitaṁ.",
+      "sujato": "Nandā, see this bag of bones as diseased, filthy, and rotten. With mind unified and serene, meditate on the ugly aspects of the body."
+    },
+    {
+      "from": "thig2.1:2.1",
+      "to": "thig2.1:2.4",
+      "en": "> \"And practice what has no signs.  \n> Throw out the pride that lies deep in you.  \n> Then, when you've seen through pride,  \n> you'll live in peace.\"\n\n*(This is often called \"the signless\": not fixing on the marks by which we recognize things.)*",
+      "pali": "Animittañca bhāvehi, mānānusayamujjaha; Tato mānābhisamayā, upasantā carissasī”ti.",
+      "sujato": "Meditate on the signless, give up the tendency to conceit; and when you comprehend conceit, you will live at peace."
+    },
+    {
+      "from": "thig2.1:3.1",
+      "to": "thig2.1:3.1",
+      "en": "That's how the senior nun Abhirūpanandā spoke these verses.",
+      "pali": "Itthaṁ sudaṁ abhirūpanandā therī gāthāyo abhāsitthāti.",
+      "sujato": "That is how the Buddha regularly advised the trainee nun Nandā with these verses."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig2.1:2.1",
+        "problem": "\"The stillness that has no signs\" adds the word \"stillness\", which is not in the Pāli, and the note then states that one reading as fact.",
+        "pali": "Animittañca bhāvehi",
+        "before": "> \"And practice the stillness that has no signs.  \n> Throw out the pride that lies deep in you.  \n> Then, when you've seen through pride,  \n> you'll live in peace.\"\n\n*(This stillness is often called \"the signless\": the mind doesn't fix on the marks by which we recognize things.)*"
+      }
+    ],
+    "open_questions": [
+      "3.1: The Pāli supplied says the senior nun Abhirūpanandā spoke these verses. Sujato's English says the Buddha regularly advised the trainee nun Nandā with them, which seems to follow a different reading of the closing line. I followed the Pāli supplied. Should the talk mention the other version?",
+      "1.1-2.4: The verses address Nandā but don't name the speaker. Tradition says the Buddha spoke them to her and she later repeated them as her own. I left the speaker unnamed in the subtitle and added no note.",
+      "1.2: 'Samussaya' literally means something heaped up or put together, and here it means the body. I used 'this body, this heap of parts' to keep both senses. Sujato has 'bag of bones'.",
+      "2.1: 'Animitta' (the signless) is a technical term, and its exact meaning is debated. I took it as a meditation without signs and explained it briefly in a note.",
+      "2.3: 'Mānābhisamayā' can mean fully understanding pride or breaking through it. 'Seen through pride' is meant to cover both.",
+      "thig2.1:3.1: The Pāli given here says the senior nun Abhirūpanandā spoke these verses, but Sujato has the Buddha regularly advising the trainee nun Nandā with them, which seems to follow a different reading of the closing line. The draft follows the Pāli given. Should a note say that the verses address Nandā by name and may be the Buddha's words to her?",
+      "thig2.1:2.1: Does animitta here mean a signless state of deep focus, or insight that drops the 'sign' of permanence? The corrected wording leaves this open.",
+      "thig2.1:1.2: samussaya can simply mean 'the body' or carry the sense of something heaped up. The draft gives both ('this body, this heap of parts'). Is the double rendering wanted?"
+    ]
+  }
+}

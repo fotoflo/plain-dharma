@@ -1,0 +1,100 @@
+{
+  "uid": "sn35.166",
+  "status": "AI draft, not reviewed",
+  "title": "Letting Go of the Belief in a Self",
+  "subtitle": "A monk asks the Buddha what you have to see to stop believing in a self. Told in plain modern English.",
+  "pali_name": "Sakkāyadiṭṭhipahānasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "not-self",
+    "suffering",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:41:37.697Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1127,
+    "output_tokens": 3403
+  },
+  "passages": [
+    {
+      "from": "sn35.166:1.1",
+      "to": "sn35.166:1.3",
+      "en": "A monk went to see the Buddha and asked him:\n\n\"Sir, how do you have to know and see things to let go of the belief in a self?\"",
+      "pali": "Atha kho aññataro bhikkhu …pe… etadavoca: “kathaṁ nu kho, bhante, jānato kathaṁ passato sakkāyadiṭṭhi pahīyatī”ti?",
+      "sujato": "Then a mendicant went up to the Buddha … and said to him: “Sir, how does one know and see so that substantialist view is given up?”"
+    },
+    {
+      "from": "sn35.166:1.4",
+      "to": "sn35.166:1.7",
+      "en": "\"When you know and see the eye as suffering, monk, you let go of the belief in a self.\n\n\"When you know and see sights as suffering, you let go of it. When you know and see the awareness that comes with seeing as suffering, you let go of it. When you know and see the eye's contact with sights as suffering, you let go of it.\n\n\"The same goes for whatever you feel because of that contact, whether it's pleasant, painful, or neutral. When you know and see that as suffering, you let go of the belief in a self.\n\n\"It's the same with the ear and sounds, the nose and smells, the tongue and tastes, the body and what it touches, and the mind and thoughts. It's the same with the awareness and the contact that come with each of them, and with whatever you feel because of that contact.",
+      "pali": "“Cakkhuṁ kho, bhikkhu, dukkhato jānato passato sakkāyadiṭṭhi pahīyati. Rūpe dukkhato jānato passato sakkāyadiṭṭhi pahīyati. Cakkhuviññāṇaṁ dukkhato jānato passato sakkāyadiṭṭhi pahīyati. Cakkhusamphassaṁ dukkhato jānato passato sakkāyadiṭṭhi pahīyati …pe…",
+      "sujato": "“Mendicant, knowing and seeing the eye, sights, eye consciousness, and eye contact as suffering, substantialist view is given up. …"
+    },
+    {
+      "from": "sn35.166:1.8",
+      "to": "sn35.166:1.8",
+      "en": "\"And so on, right up to whatever you feel because of the mind's contact with thoughts, whether it's pleasant, painful, or neutral. When you know and see that as suffering too, you let go of the belief in a self.",
+      "pali": "yampidaṁ manosamphassapaccayā uppajjati vedayitaṁ sukhaṁ vā dukkhaṁ vā adukkhamasukhaṁ vā tampi dukkhato jānato passato sakkāyadiṭṭhi pahīyati.",
+      "sujato": "And also knowing and seeing the pleasant, painful, or neutral feeling that arises dependent on mind contact as suffering, substantialist view is given up."
+    },
+    {
+      "from": "sn35.166:1.9",
+      "to": "sn35.166:1.9",
+      "en": "\"That's how you have to know and see things, monk, to let go of the belief in a self.\"\n\n*(The Pāli word for this belief is sakkāyadiṭṭhi. It means taking the body, feelings, perceptions, impulses, or awareness to be a self, to belong to one, to be inside one, or to have one inside it.)*",
+      "pali": "Evaṁ kho, bhikkhu, jānato evaṁ passato sakkāyadiṭṭhi pahīyatī”ti.",
+      "sujato": "This is how to know and see so that substantialist view is given up.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn35.166:1.10",
+      "pali": "Ekādasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn35.166:1.1",
+        "problem": "The monk asks how one must know and see, not what one must know, and the answer turns on the way of seeing (as suffering).",
+        "pali": "kathaṁ nu kho, bhante, jānato kathaṁ passato",
+        "before": "A monk went to see the Buddha and asked him:\n\n\"Sir, what do you have to know and see to let go of the belief in a self?\""
+      },
+      {
+        "from": "sn35.166:1.4",
+        "problem": "The summary of the other senses lists only awareness and contact, leaving out the feelings that come from each contact, which the abbreviated Pāli also covers.",
+        "pali": "Cakkhusamphassaṁ dukkhato jānato passato sakkāyadiṭṭhi pahīyati …pe…",
+        "before": "\"When you know and see the eye as suffering, monk, you let go of the belief in a self.\n\n\"When you know and see sights as suffering, you let go of it. When you know and see the awareness that comes with seeing as suffering, you let go of it. When you know and see the eye's contact with sights as suffering, you let go of it.\n\n\"The same goes for whatever you feel because of that contact, whether it's pleasant, painful, or neutral. When you know and see that as suffering, you let go of the belief in a self.\n\n\"It's the same with the ear and sounds, the nose and smells, the tongue and tastes, the body and what it touches, and the mind and thoughts. It's the same with the awareness and the contact that come with each of them."
+      },
+      {
+        "from": "sn35.166:1.8",
+        "problem": "This line is only about feeling that comes from the mind's contact, but the draft blurs it with \"that contact, right through to\", which is hard to follow and has no clear reference.",
+        "pali": "yampidaṁ manosamphassapaccayā uppajjati vedayitaṁ sukhaṁ vā dukkhaṁ vā adukkhamasukhaṁ vā tampi dukkhato jānato passato",
+        "before": "\"And it's the same with whatever you feel because of that contact, right through to the mind's contact with thoughts, whether it's pleasant, painful, or neutral. When you know and see that as suffering too, you let go of the belief in a self."
+      },
+      {
+        "from": "sn35.166:1.9",
+        "problem": "The closing line says \"this is how\", matching the monk's \"how\", and the note gave only two of the four standard ways of taking the five things as a self.",
+        "pali": "Evaṁ kho, bhikkhu, jānato evaṁ passato sakkāyadiṭṭhi pahīyati",
+        "before": "\"That's what you have to know and see, monk, to let go of the belief in a self.\"\n\n*(The Pāli word for this belief is sakkāyadiṭṭhi. It means taking the body, feelings, perceptions, impulses, or awareness to be a self, or to belong to one.)*"
+      }
+    ],
+    "open_questions": [
+      "Sakkāyadiṭṭhi is translated as 'the belief in a self'. Sujato has 'substantialist view', and others have 'identity view' or 'personality view'. The closing note explains the term from the standard definition elsewhere in the suttas (e.g. MN 44), not from this text.",
+      "The Pāli shortens the opening (…pe…). It is finished only as 'went to see the Buddha', without the usual bowing and sitting down.",
+      "The …pe… in 1.7 is filled out from the standard pattern of the six senses: the feeling that comes from eye contact, then the ear, nose, tongue, body, and mind with their objects, awareness, and contact. The Pāli here spells out only the eye series and the final feeling from mind contact.",
+      "Dhammā, as the object of the mind, is translated as 'thoughts', following the published Fire Sermon. The Pāli word is broader and can cover anything the mind knows.",
+      "Is \"the belief in a self\" the best plain wording for sakkāyadiṭṭhi? The next talk, SN 35.167, asks the same question about attānudiṭṭhi (view of self), so the two terms may need different English to keep them apart.",
+      "The Pāli says the view \"is given up\" (pahīyati, passive), as a result of knowing and seeing. Is the active \"you let go of\" acceptable, or does it make it sound too much like a separate act of will?"
+    ]
+  }
+}

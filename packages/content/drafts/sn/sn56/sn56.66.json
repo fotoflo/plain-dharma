@@ -1,0 +1,52 @@
+{
+  "uid": "sn56.66",
+  "status": "AI draft, not reviewed",
+  "title": "Few People Respect Their Mothers",
+  "subtitle": "The Buddha compares those who respect their mothers to a little dirt on his fingernail. Told in plain modern English.",
+  "pali_name": "Matteyyasutta",
+  "category": "Everyday life",
+  "tags": [
+    "family",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:43:49.289Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.079,
+    "output_tokens": 2389
+  },
+  "passages": [
+    {
+      "from": "sn56.66:1.1",
+      "to": "sn56.66:1.1",
+      "en": "The Buddha picked up a little dirt on his fingernail and said to the monks:\n\n\"What do you think, monks? Which is more: this little bit of dirt on my fingernail, or the whole earth?\"\n\n\"The whole earth is far more, sir. The dirt on your fingernail is tiny. Next to the earth, it doesn't even count.\"\n\n\"In the same way, monks, the living beings who respect their mothers are few. Those who don't are far more.\n\n\"Why? Because they haven't seen the four noble truths: suffering, where it comes from, how it ends, and the way there.\n\n\"So work at seeing this: 'This is suffering. This is where it comes from. This is how it ends. This is the way there.'\"",
+      "pali": "… “Evameva kho, bhikkhave, appakā te sattā ye matteyyā; atha kho eteva bahutarā sattā ye amatteyyā …pe….",
+      "sujato": "“… the sentient beings who respect their mothers are few, while those who don’t are many. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.66:1.2",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The source gives only one abbreviated sentence. The opening with the dirt on the fingernail and the closing on the four noble truths are filled in from the full pattern at the start of this series (SN 56.61), recalled from memory because that text was not supplied. Please check them against the Pāli of SN 56.61, and decide whether you want the talk expanded this way or kept to the single sentence.",
+      "'Matteyya' is translated as 'respect their mothers', the same sense Sujato gives. It can also suggest being good to one's mother or caring for her, which is a little wider than respect.",
+      "'Sattā' is kept as 'living beings', since the Pāli does not limit it to humans. The title says 'people' for plainness; change it if you want the two to match.",
+      "The Pāli given for this sutta is only the one sentence about mothers, with an ellipsis before it and …pe… after it. The draft fills in the fingernail opening and the four-truths ending from the pattern of the earlier suttas in this series (SN 56.61 onward). That matches the standard frame as I know it, but the frame's Pāli was not in the segments supplied, so please check it against SN 56.61.",
+      "In the filled-in ending, the Pāli frame gives the reason without a stated subject (adiṭṭhattā, 'because of not having seen'). The draft's 'they haven't seen' reads most naturally as the many who don't respect their mothers. Is that acceptable, or should it refer to beings in general?"
+    ]
+  }
+}

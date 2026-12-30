@@ -1,0 +1,90 @@
+{
+  "uid": "an5.6",
+  "status": "AI draft, not reviewed",
+  "title": "How Bad Gets In",
+  "subtitle": "Five things that keep you from falling into what's bad, and what takes over when they're gone. Told in plain modern English.",
+  "pali_name": "Samāpattisutta",
+  "category": "Working with your mind",
+  "tags": [
+    "faith",
+    "effort",
+    "wisdom",
+    "laziness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:25:23.798Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0899,
+    "output_tokens": 1994
+  },
+  "passages": [
+    {
+      "from": "an5.6:1.1",
+      "to": "an5.6:1.3",
+      "en": "\"Monks, you don't fall into what's bad as long as you have **faith** in place, faith in good qualities. But when faith disappears, and lack of faith takes over and stays, then you fall into what's bad.",
+      "pali": "“Na tāva, bhikkhave, akusalassa samāpatti hoti yāva saddhā paccupaṭṭhitā hoti kusalesu dhammesu. Yato ca kho, bhikkhave, saddhā antarahitā hoti, assaddhiyaṁ pariyuṭṭhāya tiṭṭhati; atha akusalassa samāpatti hoti.",
+      "sujato": "“Mendicants, you don’t become unskillful as long as faith is established in skillful qualities. But when faith vanishes and faithlessness takes over, you become unskillful."
+    },
+    {
+      "from": "an5.6:2.1",
+      "to": "an5.6:2.3",
+      "en": "\"You don't fall into what's bad as long as you have a **sense of shame** in place when it comes to good qualities. But when shame disappears, and shamelessness takes over and stays, then you fall into what's bad.",
+      "pali": "Na tāva, bhikkhave, akusalassa samāpatti hoti yāva hirī paccupaṭṭhitā hoti kusalesu dhammesu. Yato ca kho, bhikkhave, hirī antarahitā hoti, ahirikaṁ pariyuṭṭhāya tiṭṭhati; atha akusalassa samāpatti hoti.",
+      "sujato": "You don’t become unskillful as long as conscience … prudence … energy … wisdom is established in skillful qualities."
+    },
+    {
+      "from": "an5.6:3.1",
+      "to": "an5.6:3.3",
+      "en": "\"You don't fall into what's bad as long as you have a **fear of doing wrong** in place when it comes to good qualities. But when that fear disappears, and having no fear of doing wrong takes over and stays, then you fall into what's bad.",
+      "pali": "Na tāva, bhikkhave, akusalassa samāpatti hoti yāva ottappaṁ paccupaṭṭhitaṁ hoti kusalesu dhammesu. Yato ca kho, bhikkhave, ottappaṁ antarahitaṁ hoti, anottappaṁ pariyuṭṭhāya tiṭṭhati; atha akusalassa samāpatti hoti.",
+      "sujato": ""
+    },
+    {
+      "from": "an5.6:4.1",
+      "to": "an5.6:4.3",
+      "en": "\"You don't fall into what's bad as long as you have **energy** in place for good qualities. But when energy disappears, and laziness takes over and stays, then you fall into what's bad.",
+      "pali": "Na tāva, bhikkhave, akusalassa samāpatti hoti yāva vīriyaṁ paccupaṭṭhitaṁ hoti kusalesu dhammesu. Yato ca kho, bhikkhave, vīriyaṁ antarahitaṁ hoti, kosajjaṁ pariyuṭṭhāya tiṭṭhati; atha akusalassa samāpatti hoti.",
+      "sujato": ""
+    },
+    {
+      "from": "an5.6:5.1",
+      "to": "an5.6:5.3",
+      "en": "\"You don't fall into what's bad as long as you have **wisdom** in place when it comes to good qualities. But when wisdom disappears, and foolishness takes over and stays, then you fall into what's bad.\"",
+      "pali": "Na tāva, bhikkhave, akusalassa samāpatti hoti yāva paññā paccupaṭṭhitā hoti kusalesu dhammesu. Yato ca kho, bhikkhave, paññā antarahitā hoti, duppaññā pariyuṭṭhāya tiṭṭhati; atha akusalassa samāpatti hotī”ti.",
+      "sujato": "But when wisdom vanishes and witlessness takes over, you become unskillful.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.6:5.4",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.6:3.1",
+        "problem": "\"Not caring about the consequences\" explains the term instead of translating it, and it breaks the exact pair: anottappa is simply the lack of ottappa, the fear of doing wrong.",
+        "pali": "ottappaṁ antarahitaṁ hoti, anottappaṁ pariyuṭṭhāya tiṭṭhati",
+        "before": "\"You don't fall into what's bad as long as you have a **fear of doing wrong** in place when it comes to good qualities. But when that fear disappears, and not caring about the consequences takes over and stays, then you fall into what's bad."
+      }
+    ],
+    "open_questions": [
+      "\"Akusalassa samāpatti\" is literally \"attainment of, or entering into, the unwholesome.\" I read it as falling into what's bad. Sujato has the person becoming unskillful.",
+      "\"Kusalesu dhammesu\" (locative) could mean faith, shame and so on \"in\", \"about\" or \"with regard to\" good qualities. I used \"faith in\", \"energy for\", and \"when it comes to\" for the other three.",
+      "Hirī and ottappa are close in meaning. I took hirī as a sense of shame and ottappa as fear of doing wrong, following the usual explanation that ottappa looks to the consequences. The words \"not caring about the consequences\" for anottappa rest on that explanation, not on anything stated in this text.",
+      "The Pāli here doesn't name the speaker. The address \"bhikkhave\" implies the Buddha, so I added no \"The Buddha said to the monks\" line. The editor may want one, to match the other published talks.",
+      "Does the locative kusalesu dhammesu mean faith 'in' good qualities, and shame, fear of doing wrong, energy and wisdom 'when it comes to' them, as the draft has it, or should all five be read the same way ('with regard to good qualities')?",
+      "Is 'fall into what's bad' the best plain wording for akusalassa samāpatti, which literally means entering upon or attaining the unskillful?"
+    ]
+  }
+}

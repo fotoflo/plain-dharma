@@ -1,0 +1,67 @@
+{
+  "uid": "an5.214",
+  "status": "AI draft, not reviewed",
+  "title": "Talking Too Much",
+  "subtitle": "Five bad things that come from talking a lot, and five good things that come from talking thoughtfully. Told in plain modern English.",
+  "pali_name": "Bahubhāṇisutta",
+  "category": "Everyday life",
+  "tags": [
+    "speech",
+    "honesty",
+    "heaven and hell",
+    "karma",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:38:48.814Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0843,
+    "output_tokens": 2088
+  },
+  "passages": [
+    {
+      "from": "an5.214:1.1",
+      "to": "an5.214:1.4",
+      "en": "The Buddha said to the monks:\n\n\"There are five dangers for someone who talks a lot. Which five?\n\n1. They tell lies.\n2. They say things that turn people against each other.\n3. They speak harshly.\n4. They talk nonsense.\n5. When their body breaks down, after death, they're reborn in a world of misery, a bad place, a place of ruin, hell.\n\n\"Those are the five dangers for someone who talks a lot.",
+      "pali": "“Pañcime, bhikkhave, ādīnavā bahubhāṇismiṁ puggale. Katame pañca? Musā bhaṇati, pisuṇaṁ bhaṇati, pharusaṁ bhaṇati, samphappalāpaṁ bhaṇati, kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjati. Ime kho, bhikkhave, pañca ādīnavā bahubhāṇismiṁ puggale.",
+      "sujato": "“Mendicants, there are these five drawbacks for an individual who talks a lot. What five? They use speech that’s false, backbiting, harsh, and nonsensical. When their body breaks up, after death, they’re reborn in a place of loss, a bad place, the underworld, hell. These are the five drawbacks for an individual who talks a lot."
+    },
+    {
+      "from": "an5.214:2.1",
+      "to": "an5.214:2.4",
+      "en": "\"And there are five benefits for someone who talks thoughtfully. Which five?\n\n1. They don't tell lies.\n2. They don't say things that turn people against each other.\n3. They don't speak harshly.\n4. They don't talk nonsense.\n5. When their body breaks down, after death, they're reborn in a good place, a heavenly world.\n\n\"Those are the five benefits for someone who talks thoughtfully.\"",
+      "pali": "Pañcime, bhikkhave, ānisaṁsā mantabhāṇismiṁ puggale. Katame pañca? Na musā bhaṇati, na pisuṇaṁ bhaṇati, na pharusaṁ bhaṇati, na samphappalāpaṁ bhaṇati, kāyassa bhedā paraṁ maraṇā sugatiṁ saggaṁ lokaṁ upapajjati. Ime kho, bhikkhave, pañca ānisaṁsā mantabhāṇismiṁ puggale”ti.",
+      "sujato": "There are these five benefits for an individual who talks thoughtfully. What five? They don’t use speech that’s false, backbiting, harsh, and nonsensical. When their body breaks up, after death, they’re reborn in a good place, a heavenly realm. These are the five benefits for an individual who talks thoughtfully.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.214:2.5",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.214:1.1",
+        "problem": "In item 5, \"a place of loss, a bad place\" repeats Sujato's wording and is stiff, and \"a lower world\" loses the sense of falling into ruin in vinipāta.",
+        "pali": "apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjati",
+        "before": "The Buddha said to the monks:\n\n\"There are five dangers for someone who talks a lot. Which five?\n\n1. They tell lies.\n2. They say things that turn people against each other.\n3. They speak harshly.\n4. They talk nonsense.\n5. When their body breaks down, after death, they're reborn in a place of loss, a bad place, a lower world, hell.\n\n\"Those are the five dangers for someone who talks a lot."
+      }
+    ],
+    "open_questions": [
+      "mantabhāṇī (2.1, 2.4): taken as 'one who talks thoughtfully', from mantā, 'wisdom' or 'reflection', as Sujato also reads it. Since it is set against bahubhāṇī, 'one who talks a lot', some readers take it as 'one who speaks in moderation' (compare matta, 'measured').",
+      "The opening line 'The Buddha said to the monks' is not in the given segments. It is supplied from the address 'bhikkhave' and the setting shared by talks in this collection, to match the published talks.",
+      "mantabhāṇī: the draft's \"talks thoughtfully\" matches Sujato's wording. The commentaries link mantā with wisdom (paññā), so \"speaks wisely\" is possible, and the contrast with bahubhāṇī (\"talks a lot\") may also suggest speaking in moderation. Should it stay \"thoughtfully\"? If it changes, the subtitle and the second passage must change together."
+    ]
+  }
+}

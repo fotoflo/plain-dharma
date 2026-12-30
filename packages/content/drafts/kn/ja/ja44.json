@@ -1,0 +1,51 @@
+{
+  "uid": "ja44",
+  "status": "AI draft, not reviewed",
+  "title": "The Mosquito",
+  "subtitle": "A four-line verse about a foolish son, a mosquito, and his father's head. Told in plain modern English.",
+  "pali_name": "4. Makasajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "friendship",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:30:29.054Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0512,
+    "output_tokens": 991
+  },
+  "passages": [
+    {
+      "from": "ja44:1.1",
+      "to": "ja44:1.4",
+      "en": "> \"An enemy with good sense is better  \n> than a friend who has none.  \n> 'I'll kill that mosquito!' thought the stupid son,  \n> and he split his father's head open.\"",
+      "pali": "“Seyyo amitto matiyā upeto, Na tveva mitto mativippahīno; Makasaṁ vadhissanti hi eḷamūgo, Putto pitu abbhidā uttamaṅgan”ti.",
+      "sujato": "Better is a considerate foe than an inconsiderate friend. Thinking, “I shall kill the mosquito”, the idiot son split open his father’s head."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja44:2.1",
+      "pali": "Makasajātakaṁ catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Segment 1.3: 'vadhissanti' looks like a plural future verb, but the subject (the son) is singular. It is best read as 'vadhissaṁ' + 'ti', 'thinking, I will kill', which is also how Sujato takes it.",
+      "Segment 1.3: 'eḷamūga' can mean 'deaf and dumb' or 'drooling', but is also used for a stupid person. 'Stupid' fits the contrast with good sense in the first two lines.",
+      "The source given is only the verse. The background story (in the commentary, not in these segments) is not included, and the verse does not say who is speaking. Should the page carry a short note about the story?",
+      "ja44:1.3 eḷamūgo: the draft takes it as 'stupid', which fits the contrast with mati (good sense). The word can also suggest someone who is deaf and mute or who drools. Is plain 'stupid' the right strength here?"
+    ]
+  }
+}

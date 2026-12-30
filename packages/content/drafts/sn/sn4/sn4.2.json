@@ -1,0 +1,95 @@
+{
+  "uid": "sn4.2",
+  "status": "AI draft, not reviewed",
+  "title": "Māra and the Giant Elephant",
+  "subtitle": "Māra turns himself into a huge elephant to frighten the Buddha on a dark, rainy night. Told in plain modern English.",
+  "pali_name": "Hatthirājavaṇṇasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "fear"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:03:12.701Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1148,
+    "output_tokens": 3113
+  },
+  "passages": [
+    {
+      "from": "sn4.2:1.1",
+      "to": "sn4.2:1.3",
+      "en": "This happened when the Buddha was newly awakened. He was staying at Uruvelā, on the bank of the Nerañjarā River, at the foot of the goatherd's banyan tree.\n\nOne night, in pitch darkness, he was sitting out in the open while a light rain fell, drop by drop.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā uruvelāyaṁ viharati najjā nerañjarāya tīre ajapālanigrodhamūle paṭhamābhisambuddho. Tena kho pana samayena bhagavā rattandhakāratimisāyaṁ abbhokāse nisinno hoti, devo ca ekamekaṁ phusāyati.",
+      "sujato": "So I have heard. At one time, when he was first awakened, the Buddha was staying in Uruvelā at the root of the goatherd’s banyan tree on the bank of the Nerañjarā River. Now at that time the Buddha was meditating in the open during the dark of night, while a gentle rain drizzled down."
+    },
+    {
+      "from": "sn4.2:1.4",
+      "to": "sn4.2:1.4",
+      "en": "Māra, the Evil One, wanted to fill him with fear and dread and make his hair stand on end. So he turned himself into a huge king elephant and went up to the Buddha.\n\n*(Māra is the tempter in these talks, the one who tries to keep people from waking up.)*",
+      "pali": "Atha kho māro pāpimā bhagavato bhayaṁ chambhitattaṁ lomahaṁsaṁ uppādetukāmo mahantaṁ hatthirājavaṇṇaṁ abhinimminitvā yena bhagavā tenupasaṅkami.",
+      "sujato": "Then Māra the Wicked, wanting to make the Buddha feel fear, terror, and goosebumps, manifested in the form of a big elephant king and approached him."
+    },
+    {
+      "from": "sn4.2:1.5",
+      "to": "sn4.2:1.10",
+      "en": "The elephant's head was like a great black stone. Its tusks were like pure silver. Its trunk was like the long pole of a plow.",
+      "pali": "Seyyathāpi nāma mahāariṭṭhako maṇi; evamassa sīsaṁ hoti. Seyyathāpi nāma suddhaṁ rūpiyaṁ; evamassa dantā honti. Seyyathāpi nāma mahatī naṅgalīsā; evamassa soṇḍo hoti.",
+      "sujato": "Its head was like a big block of soapstone. Its tusks were like pure silver. Its trunk was like a long plough pole."
+    },
+    {
+      "from": "sn4.2:1.11",
+      "to": "sn4.2:2.4",
+      "en": "The Buddha knew, \"This is Māra, the Evil One,\" and he spoke to him in verse:\n\n> \"You've wandered on through life after life for so long,  \n> taking on shapes both beautiful and ugly.  \n> Enough of that, Evil One!  \n> You're beaten, End-Maker!\"",
+      "pali": "Atha kho bhagavā “māro ayaṁ pāpimā” iti viditvā māraṁ pāpimantaṁ gāthāya ajjhabhāsi: “Saṁsaraṁ dīghamaddhānaṁ, Vaṇṇaṁ katvā subhāsubhaṁ; Alaṁ te tena pāpima, Nihato tvamasi antakā”ti.",
+      "sujato": "Then the Buddha, knowing that this was Māra the Wicked, addressed him in verse: “Transmigrating for such a long time, you’ve made forms beautiful and ugly. Enough of this, Wicked One! You’re beaten, terminator!”"
+    },
+    {
+      "from": "sn4.2:3.1",
+      "to": "sn4.2:3.1",
+      "en": "Māra, the Evil One, thought, \"The Buddha knows who I am! The one who has gone the right way knows who I am!\" Miserable and downhearted, he vanished on the spot.",
+      "pali": "Atha kho māro pāpimā “jānāti maṁ bhagavā, jānāti maṁ sugato”ti dukkhī dummano tatthevantaradhāyīti.",
+      "sujato": "Then Māra the Wicked, thinking, “The Buddha knows me! The Holy One knows me!” miserable and sad, vanished right there."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn4.2:1.1",
+        "problem": "\"Had just woken up\" at the start of a night scene reads as waking from sleep, but the Pāli means he had newly become awakened.",
+        "pali": "paṭhamābhisambuddho",
+        "before": "This happened when the Buddha had just woken up. He was staying at Uruvelā, on the bank of the Nerañjarā River, at the foot of the goatherd's banyan tree.\n\nOne night, in pitch darkness, he was sitting out in the open while a light rain fell, drop by drop."
+      },
+      {
+        "from": "sn4.2:1.5",
+        "problem": "\"His head\" comes right after \"went up to the Buddha\" and a note, so it's unclear at first whose head is meant; the Pāli is describing the elephant.",
+        "pali": "evamassa sīsaṁ hoti",
+        "before": "His head was like a great black stone. His tusks were like pure silver. His trunk was like the long pole of a plow."
+      },
+      {
+        "from": "sn4.2:3.1",
+        "problem": "Māra's words repeat Sujato's exactly, and \"the Holy One\" is churchy and not what sugata (\"well gone\") says.",
+        "pali": "jānāti maṁ bhagavā, jānāti maṁ sugato",
+        "before": "Māra, the Evil One, thought, \"The Buddha knows me! The Holy One knows me!\" Miserable and downhearted, he vanished on the spot."
+      }
+    ],
+    "open_questions": [
+      "1.5 mahāariṭṭhako maṇi: the exact stone is uncertain. Sujato has 'a big block of soapstone'; ariṭṭhaka is also taken as a black or dark gem or stone. I chose 'a great black stone', which fits an elephant's head and the root sense of ariṭṭha as something dark, but the color is an interpretation.",
+      "2.1 saṁsaraṁ: read as a present participle describing Māra ('you, wandering on'), as Sujato does. The line has no explicit subject; it is supplied from 'te' and 'tvam' in the next lines.",
+      "2.4 antaka: a name for Māra as the one who makes an end, that is, Death. 'End-Maker' keeps the literal sense; 'Death' would be plainer but narrower.",
+      "3.1 sugata: literally 'well-gone', a title of the Buddha. Translated 'the Holy One', the same words Sujato uses, because it is a standard title and plain in English. The house may prefer another set rendering.",
+      "1.5 mahāariṭṭhako maṇi: the exact stone is uncertain. The draft has \"a great black stone\", while Sujato has soapstone. Is \"black\" well enough supported, given that the Pāli line names only the stone and no color?",
+      "2.4 antaka: \"End-Maker\" is literal, but it is a coined name. The word is also used for Death. Would \"Death\" or \"you who bring the end\" be clearer here?",
+      "3.1 sugata: is \"the one who has gone the right way\" the best plain rendering, and should the same wording be used across the Māra talks?"
+    ]
+  }
+}

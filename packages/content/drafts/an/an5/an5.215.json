@@ -1,0 +1,79 @@
+{
+  "uid": "an5.215",
+  "status": "AI draft, not reviewed",
+  "title": "Five Problems with Being Impatient",
+  "subtitle": "What impatience costs you, and what patience brings, in this life and the next. Told in plain modern English.",
+  "pali_name": "Paṭhamaakkhantisutta",
+  "category": "Working with your mind",
+  "tags": [
+    "patience",
+    "conflict",
+    "heaven and hell",
+    "rebirth",
+    "death"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:38:52.875Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0939,
+    "output_tokens": 2602
+  },
+  "passages": [
+    {
+      "from": "an5.215:1.1",
+      "to": "an5.215:1.4",
+      "en": "The Buddha said to the monks:\n\n\"There are five problems with being impatient, with not putting up with things. Which five?\n\n1. Many people don't like you or enjoy having you around.\n2. There's a lot of hostility in your life.\n3. You have a lot of faults.\n4. You die confused.\n5. After death, when your body falls apart, you're reborn in a state of misery, in a bad place, in a lower world, in hell.\n\n\"Those are the five problems with being impatient.",
+      "pali": "“Pañcime, bhikkhave, ādīnavā akkhantiyā. Katame pañca? Bahuno janassa appiyo hoti amanāpo, verabahulo ca hoti, vajjabahulo ca, sammūḷho kālaṁ karoti, kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjati. Ime kho, bhikkhave, pañca ādīnavā akkhantiyā.",
+      "sujato": "“Mendicants, there are these five drawbacks of intolerance. What five? You are disliked and disagreeable to most people. You have lots of enmity and many faults. You feel lost when you die. And when your body breaks up, after death, you’re reborn in a place of loss, a bad place, the underworld, hell. These are the five drawbacks to intolerance."
+    },
+    {
+      "from": "an5.215:2.1",
+      "to": "an5.215:2.4",
+      "heading": "Five Good Things About Patience",
+      "en": "\"And there are five good things about being patient. Which five?\n\n1. Many people like you and enjoy having you around.\n2. There isn't a lot of hostility in your life.\n3. You don't have a lot of faults.\n4. You don't die confused.\n5. After death, when your body falls apart, you're reborn in a good place, in heaven.\n\n\"Those are the five good things about being patient.\"",
+      "pali": "Pañcime, bhikkhave, ānisaṁsā khantiyā. Katame pañca? Bahuno janassa piyo hoti manāpo, na verabahulo hoti, na vajjabahulo, asammūḷho kālaṁ karoti, kāyassa bhedā paraṁ maraṇā sugatiṁ saggaṁ lokaṁ upapajjati. Ime kho, bhikkhave, pañca ānisaṁsā khantiyā”ti.",
+      "sujato": "There are these five benefits of tolerance. What five? You are liked and agreeable to most people. You have little enmity and few faults. You don’t feel lost when you die. And when your body breaks up, after death, you’re reborn in a good place, a heavenly realm. These are the five benefits of tolerance.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.215:2.5",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.215:1.1",
+        "problem": "\"Most people\" follows Sujato where the Pāli says \"many people\", \"a lot of enemies\" turns enmity (vera) into persons, and the rebirth line stays very close to Sujato's wording.",
+        "pali": "Bahuno janassa appiyo hoti amanāpo, verabahulo ca hoti ... kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjati",
+        "before": "The Buddha said to the monks:\n\n\"There are five problems with being impatient, with not putting up with things. Which five?\n\n1. Most people don't like you or enjoy having you around.\n2. You have a lot of enemies.\n3. You have a lot of faults.\n4. You die confused.\n5. When your body breaks up, after death, you're reborn in a place of loss, a bad place, a lower world, hell.\n\n\"Those are the five problems with being impatient."
+      },
+      {
+        "from": "an5.215:2.1",
+        "problem": "The same \"most people\" and \"enemies\" slips recur, and \"with a clear mind\" says more than \"not confused\" and loses the exact opposite of \"You die confused\".",
+        "pali": "Bahuno janassa piyo hoti manāpo, na verabahulo hoti ... asammūḷho kālaṁ karoti",
+        "before": "\"And there are five good things about being patient. Which five?\n\n1. Most people like you and enjoy having you around.\n2. You don't have a lot of enemies.\n3. You don't have a lot of faults.\n4. You die with a clear mind.\n5. When your body breaks up, after death, you're reborn in a good place, in heaven.\n\n\"Those are the five good things about being patient.\""
+      }
+    ],
+    "open_questions": [
+      "Khanti / akkhanti: translated as patience and impatience, with 'not putting up with things' added once to show the sense. Sujato has tolerance and intolerance. In modern English 'intolerance' suggests prejudice, and 'impatience' can suggest only dislike of waiting; the Pāli means failing to bear hardship, insults and the like.",
+      "Verabahulo: literally 'having much enmity'. This could mean hostility you feel, hostility others feel toward you, or both. 'You have a lot of enemies' leans toward the mutual or received sense.",
+      "Vajjabahulo: vajja can mean a fault or something blameworthy. 'A lot of faults' follows the usual reading, but 'a lot to be blamed for' is also possible.",
+      "Sammūḷho kālaṁ karoti: 'die confused' could describe the state of mind at the moment of death or dying as a deluded person. The wording leaves both open, but the opposite, 'with a clear mind', leans toward the first.",
+      "The source has no opening narration. 'The Buddha said to the monks' is supplied from the address 'bhikkhave', as in the published talks.",
+      "Akkhanti is broader than being in a hurry: it covers not being able to bear hardship, insults or other people. The draft adds \"with not putting up with things\" to show this. Is that gloss acceptable, or should one plain term carry it?",
+      "Verabahulo can mean hostility you feel, hostility others feel toward you, or both. The correction uses \"a lot of hostility in your life\" to leave this open. Is one side better supported?",
+      "Vajja can mean a fault or something blameworthy. Is \"a lot of faults\" right here, or would \"you do a lot that deserves blame\" be closer?"
+    ]
+  }
+}

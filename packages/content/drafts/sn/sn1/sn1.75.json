@@ -1,0 +1,72 @@
+{
+  "uid": "sn1.75",
+  "status": "AI draft, not reviewed",
+  "title": "Why Be Afraid of the Next World?",
+  "subtitle": "A god asks the Buddha how to live without fearing what comes after death. Told in plain modern English.",
+  "pali_name": "Bhītāsutta",
+  "category": "Life and death",
+  "tags": [
+    "fear",
+    "death",
+    "generosity",
+    "faith"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:50:25.864Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0934,
+    "output_tokens": 2732
+  },
+  "passages": [
+    {
+      "from": "sn1.75:1.1",
+      "to": "sn1.75:1.4",
+      "en": "> \"What are all these people here scared of,  \n> when the path has been explained in so many ways?  \n> Gotama, your wisdom is vast, so I ask you:  \n> where can you take your stand and not be afraid of the next world?\"",
+      "pali": "“Kiṁsūdha bhītā janatā anekā, Maggo canekāyatanappavutto; Pucchāmi taṁ gotama bhūripañña, Kismiṁ ṭhito paralokaṁ na bhāye”ti.",
+      "sujato": "“Why are so many people here afraid, when the path has been taught <j>with so many dimensions? I ask you, Gotama, whose wisdom is vast: Standing on what need one not fear the next world?”"
+    },
+    {
+      "from": "sn1.75:2.1",
+      "to": "sn1.75:2.6",
+      "en": "> \"Point your words and your mind the right way,  \n> and do nothing bad with your body.  \n> Living at home, with plenty to eat and drink,  \n> have faith, be gentle, share, and give when you're asked.  \n> Take your stand on these four things,  \n> take your stand on the teaching,  \n> and you won't be afraid of the next world.\"",
+      "pali": "“Vācaṁ manañca paṇidhāya sammā, Kāyena pāpāni akubbamāno; Bahvannapānaṁ gharamāvasanto, Saddho mudū saṁvibhāgī vadaññū; Etesu dhammesu ṭhito catūsu, Dhamme ṭhito paralokaṁ na bhāye”ti.",
+      "sujato": "“When speech and mind are directed right, and you don’t do anything bad with the body while dwelling at home with plenty of food and drink. Faithful, gentle, charitable, and bountiful: one who stands on these four principles, who stands on the teaching <j>need not fear the next world.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.75:1.1",
+        "problem": "The first line is Sujato's word for word and the second nearly so, and the last line is stiff English.",
+        "pali": "Kiṁsūdha bhītā janatā anekā, Maggo canekāyatanappavutto; Kismiṁ ṭhito paralokaṁ na bhāye",
+        "before": "> \"Why are so many people here afraid,  \n> when the path has been taught in so many ways?  \n> Gotama, your wisdom is vast, so I ask you:  \n> what can you stand on, and not fear the next world?\""
+      },
+      {
+        "from": "sn1.75:2.1",
+        "problem": "The closing line reuses Sujato's \"need not fear the next world\", which is also stiff, and it should match the wording of the question it answers.",
+        "pali": "Dhamme ṭhito paralokaṁ na bhāye",
+        "before": "> \"Point your words and your mind the right way,  \n> and do nothing bad with your body.  \n> Living at home, with plenty of food and drink,  \n> have faith, be gentle, share, and give when you're asked.  \n> Stand on these four things,  \n> stand on the teaching,  \n> and you need not fear the next world.\""
+      }
+    ],
+    "open_questions": [
+      "The verses never name the speakers. The subtitle says a god asks and the Buddha answers, because this talk is in the collection of conversations with gods (Devatāsaṁyutta) and the question is addressed to Gotama. Is that enough, or should a short note say so?",
+      "'These four things' (etesu dhammesu catūsu): I take these as the four qualities named just before: having faith, being gentle, sharing, and giving when asked. The count could also be made to include the right use of speech, mind and body from the opening lines. The translation keeps the Pāli order and does not number them.",
+      "anekāyatanappavutto (1.2): literally the path is 'taught with many āyatanas' (bases, grounds or dimensions). I read this as 'taught in so many ways'. It could refer more narrowly to many bases for meditation.",
+      "vadaññū (2.4): often translated 'bountiful' or 'generous'. I followed the sense of someone who responds to what people ask for, which also keeps it distinct from saṁvibhāgī, 'sharing'.",
+      "Which are the \"four things\" (etesu dhammesu catūsu)? The draft reads naturally as faith, gentleness, sharing and responding to requests (saddho, mudū, saṁvibhāgī, vadaññū), but the count could instead take in the right use of speech, mind and body from the opening lines.",
+      "vadaññū is taken as \"giving when you're asked\" (understanding what someone in need is saying). It can also be read more generally as \"generous\" or \"kindly in speech\".",
+      "Kiṁsūdha bhītā can be read as \"why are they afraid?\" or \"what are they afraid of?\". The correction uses the second; a Pāli reader should confirm.",
+      "anekāyatanappavutto is taken as the path being taught \"in many ways\". The sense of āyatana here (grounds, bases, methods) is not certain."
+    ]
+  }
+}

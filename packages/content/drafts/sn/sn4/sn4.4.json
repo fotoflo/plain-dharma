@@ -1,0 +1,92 @@
+{
+  "uid": "sn4.4",
+  "status": "AI draft, not reviewed",
+  "title": "Māra Says the Buddha Is Trapped",
+  "subtitle": "The Buddha tells his monks how he became free, and Māra tries to tell him he isn't. Told in plain modern English.",
+  "pali_name": "Paṭhamamārapāsasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:03:42.283Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1169,
+    "output_tokens": 3240
+  },
+  "passages": [
+    {
+      "from": "sn4.4:1.1",
+      "to": "sn4.4:1.6",
+      "en": "The Buddha was staying near Varanasi, in the deer park at Isipatana. He called out to the monks there, \"Monks!\"\n\n\"Yes, sir,\" they answered.\n\nThe Buddha said:",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā bārāṇasiyaṁ viharati isipatane migadāye. Tatra kho bhagavā bhikkhū āmantesi: “bhikkhavo”ti. “Bhadante”ti te bhikkhū bhagavato paccassosuṁ. Bhagavā etadavoca:",
+      "sujato": "So I have heard. At one time the Buddha was staying near Varanasi in the deer park at Isipatana. There the Buddha addressed the mendicants, “Mendicants!” “Venerable sir,” they replied. The Buddha said this:"
+    },
+    {
+      "from": "sn4.4:2.1",
+      "to": "sn4.4:2.2",
+      "en": "\"Monks, by paying careful attention and by making careful, right effort, I reached the highest freedom. I experienced it for myself.\n\n\"You too, monks: pay careful attention, make careful, right effort, and reach the highest freedom. Experience it for yourselves.\"",
+      "pali": "“Mayhaṁ kho, bhikkhave, yoniso manasikārā yoniso sammappadhānā anuttarā vimutti anuppattā, anuttarā vimutti sacchikatā. Tumhepi, bhikkhave, yoniso manasikārā yoniso sammappadhānā anuttaraṁ vimuttiṁ anupāpuṇātha, anuttaraṁ vimuttiṁ sacchikarothā”ti.",
+      "sujato": "“Mendicants, I have attained and realized supreme freedom through rational application of mind and rational right effort. You too should attain and realize supreme freedom through rational application of mind and rational right effort.”"
+    },
+    {
+      "from": "sn4.4:2.3",
+      "to": "sn4.4:2.3",
+      "en": "Then Māra the Wicked went up to the Buddha and spoke to him in verse.\n\n*(Māra is the tempter in these talks, the one who tries to keep people from waking up.)*",
+      "pali": "Atha kho māro pāpimā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ gāthāya ajjhabhāsi:",
+      "sujato": "Then Māra the Wicked went up to the Buddha and addressed him in verse:"
+    },
+    {
+      "from": "sn4.4:3.1",
+      "to": "sn4.4:3.4",
+      "en": "> \"You're caught in Māra's snares,  \n> the heavenly ones and the human ones.  \n> You're tied up in Māra's ropes.  \n> You won't get away from me, holy man!\"",
+      "pali": "“Baddhosi mārapāsena, ye dibbā ye ca mānusā; Mārabandhanabaddhosi, na me samaṇa mokkhasī”ti.",
+      "sujato": "“You’re bound by Māra’s snares, both human and heavenly. You’re bound by Māra’s bonds: you won’t escape me, ascetic!”"
+    },
+    {
+      "from": "sn4.4:4.1",
+      "to": "sn4.4:4.4",
+      "en": "The Buddha answered:\n\n> \"I'm free of Māra's snares,  \n> the heavenly ones and the human ones.  \n> I'm free of Māra's ropes.  \n> You're beaten, Death!\"",
+      "pali": "“Muttāhaṁ mārapāsena, Ye dibbā ye ca mānusā; Mārabandhanamuttomhi, Nihato tvamasi antakā”ti.",
+      "sujato": "“I’m freed from Māra’s snares, both human and heavenly. I’m freed from Māra’s bonds. You’re beaten, terminator!”"
+    },
+    {
+      "from": "sn4.4:5.1",
+      "to": "sn4.4:5.1",
+      "en": "Then Māra the Wicked thought, \"The Buddha knows me! He knows who I am!\" Miserable and disappointed, he vanished right there.",
+      "pali": "Atha kho māro pāpimā …pe… tatthevantaradhāyīti.",
+      "sujato": "Then Māra … vanished right there."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn4.4:5.1",
+        "problem": "\"The Holy One knows me!\" is churchy, matches Sujato's stock wording for this formula, and clashes with \"holy man\" (samaṇa) in Māra's verse, though the Pāli word behind it is a different one, sugata.",
+        "pali": "Atha kho māro pāpimā …pe… tatthevantaradhāyīti (the abbreviated stock ending in full: \"jānāti maṁ bhagavā, jānāti maṁ sugato\"ti dukkhī dummano tatthevantaradhāyi)",
+        "before": "Then Māra the Wicked thought, \"The Buddha knows me! The Holy One knows me!\" Miserable and disappointed, he vanished right there."
+      }
+    ],
+    "open_questions": [
+      "4.4 antaka: literally 'the one who makes an end', a name for Māra as the bringer of death. Translated as 'Death'; Sujato has 'terminator'.",
+      "5.1 …pe…: the Pāli abbreviates here. The missing words (Māra realizing that the Buddha knows him, and being miserable) are filled in from the standard ending in the neighbouring Māra talks, such as SN 4.1.",
+      "2.1 yoniso: it qualifies both attention (manasikāra) and right effort (sammappadhāna). It means roughly 'thoroughly, in a way that gets to the source'. Translated as 'careful' both times; Sujato has 'rational'.",
+      "3.2 and 4.2 ye dibbā ye ca mānusā: read as describing the snares, heavenly and human, though 'snare' is singular in the line before (mārapāsena) and the relative pronoun is plural. Sujato reads it the same way.",
+      "4.1: the Pāli doesn't name the speaker of the second verse. 'The Buddha answered' was added so readers can tell who is speaking.",
+      "sn4.4:5.1: The Pāli abbreviates here (…pe…). The draft fills it in from the stock ending used elsewhere in the Māra talks (\"jānāti maṁ bhagavā, jānāti maṁ sugato\"ti dukkhī dummano). Is the full ending wanted, and is it acceptable to replace the second title, sugata (\"well-gone\"), with \"he\"?",
+      "sn4.4:4.4: Antaka literally means \"end-maker\" and is a name for Māra as death. Is \"Death\" the best plain choice, given that the note at 2.3 introduces him only as the tempter?",
+      "sn4.4:2.1-2.2: Yoniso (\"from the source\", \"thoroughly\", \"properly\") is rendered \"careful\" with both attention and effort. Is that strong enough, or would \"proper\" or \"wise\" be closer?"
+    ]
+  }
+}

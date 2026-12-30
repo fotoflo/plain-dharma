@@ -1,0 +1,76 @@
+{
+  "uid": "sn35.154",
+  "status": "AI draft, not reviewed",
+  "title": "Mastering the Senses",
+  "subtitle": "A monk asks the Buddha what makes someone accomplished in the senses. Told in plain modern English.",
+  "pali_name": "Indriyasampannasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "freedom",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:39:59.748Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0934,
+    "output_tokens": 2424
+  },
+  "passages": [
+    {
+      "from": "sn35.154:1.1",
+      "to": "sn35.154:1.3",
+      "en": "A monk went to see the Buddha, sat down to one side, and asked:\n\n\"Sir, people talk about someone being 'accomplished in the senses.' What makes a person accomplished in the senses?\"",
+      "pali": "Atha kho aññataro bhikkhu yena bhagavā tenupasaṅkami …pe… ekamantaṁ nisinno kho so bhikkhu bhagavantaṁ etadavoca: “‘indriyasampanno, indriyasampanno’ti, bhante, vuccati. Kittāvatā nu kho, bhante, indriyasampanno hotī”ti?",
+      "sujato": "Then a mendicant went up to the Buddha … and asked him, “Sir, they speak of someone who is ‘accomplished in the faculties’. How is someone accomplished in the faculties defined?”"
+    },
+    {
+      "from": "sn35.154:2.1",
+      "to": "sn35.154:2.3",
+      "en": "\"If you keep watching how the sense of sight arises and passes away, you lose your fascination with it.\n\n\"It's the same with hearing, smell, taste, and touch: if you keep watching how each one arises and passes away, you lose your fascination with it.\n\n\"And if you keep watching how the mind arises and passes away, you lose your fascination with the mind too.\n\n*(The word for \"senses\" here is* indriya*, often translated as \"faculties.\" The mind is counted as one of them.)*",
+      "pali": "“Cakkhundriye ce, bhikkhu, udayabbayānupassī viharanto cakkhundriye nibbindati …pe… jivhindriye ce, bhikkhu, udayabbayānupassī viharanto jivhindriye nibbindati …pe… manindriye ce, bhikkhu, udayabbayānupassī viharanto manindriye nibbindati.",
+      "sujato": "“Mendicant, if someone meditates observing rise and fall in the eye faculty, they grow disillusioned with the eye faculty. If they meditate observing rise and fall in the ear faculty … nose faculty … tongue faculty … body faculty … mind faculty, they grow disillusioned with the mind faculty."
+    },
+    {
+      "from": "sn35.154:2.4",
+      "to": "sn35.154:2.6",
+      "en": "\"When the fascination goes, wanting fades away. When wanting fades away, you're free. And when you're free, you know you're free. You understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\n\n\"That, monk, is what makes a person accomplished in the senses.\"",
+      "pali": "Nibbindaṁ virajjati …pe… vimuttasmiṁ vimuttamiti ñāṇaṁ hoti. ‘Khīṇā jāti, vusitaṁ brahmacariyaṁ, kataṁ karaṇīyaṁ, nāparaṁ itthattāyā’ti pajānāti. Ettāvatā kho, bhikkhu, indriyasampanno hotī”ti.",
+      "sujato": "Being disillusioned, desire fades away. … When they’re freed, they know they’re freed. They understand: ‘Rebirth is ended, the spiritual journey has been completed, what had to be done has been done, there is nothing further for this place.’ This is how someone who is accomplished in the faculties is defined.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn35.154:2.7",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn35.154:2.1",
+        "problem": "\"The sixth sense\" is not in the Pāli and suggests psychic intuition in everyday English, and \"Say you... and you lose\" blurs the point that watching the rise and fall is what leads to the loss of fascination.",
+        "pali": "manindriye ce, bhikkhu, udayabbayānupassī viharanto manindriye nibbindati",
+        "before": "\"Say you keep watching how the sense of sight arises and passes away, and you lose your fascination with it.\n\n\"You do the same with hearing, smell, taste, and touch: you keep watching how each one arises and passes away, and you lose your fascination with it.\n\n\"And you keep watching how the mind, the sixth sense, arises and passes away, and you lose your fascination with it too.\n\n*(The word for \"senses\" here is* indriya*, often translated as \"faculties.\")*"
+      }
+    ],
+    "open_questions": [
+      "Indriyasampanna: 'indriya' can mean the six sense faculties or the five spiritual faculties (faith, energy, mindfulness, stillness, wisdom). The Buddha's answer names the six senses, so the translation uses 'accomplished in the senses'. The commentary takes the phrase to mean someone whose faculties are complete, which would suggest 'complete in the faculties' instead.",
+      "Nibbindati is translated as 'lose your fascination'. Stronger readings, such as 'grow weary of' or 'be repelled by', are also possible.",
+      "The title 'Mastering the Senses' is a loose fit for sampanna ('accomplished in, endowed with'). 'Accomplished in the Senses' would be closer.",
+      "The Pāli abbreviates the opening (…pe…). The standard full form also has the monk bow before sitting down; only what is written in the segment is translated here.",
+      "In 2.4 the abbreviated middle step (virāgā vimuccati) is filled in from the standard full passage as 'When wanting fades away, you're free.'",
+      "Indriyasampanna: the talk itself lists only the six senses, so \"accomplished in the senses\" fits. But indriya is also the word for the five spiritual faculties (faith, energy, mindfulness, stillness, wisdom), and the phrase may play on being complete in those. Should the note mention this?",
+      "Nibbindati is given as \"lose your fascination\". Is that strong enough, or should it be closer to \"grow disenchanted\" or \"turn away from\"?"
+    ]
+  }
+}

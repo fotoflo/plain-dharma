@@ -1,0 +1,82 @@
+{
+  "uid": "sn35.206",
+  "status": "AI draft, not reviewed",
+  "title": "The Senses Right Now Don't Last",
+  "subtitle": "The Buddha looks at the eye, the ear, and the other senses as they are in the present. Told in plain modern English.",
+  "pali_name": "Ajjhattapaccuppannayadaniccasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "not-self",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:43:48.289Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0834,
+    "output_tokens": 2014
+  },
+  "passages": [
+    {
+      "from": "sn35.206:1.1",
+      "to": "sn35.206:1.4",
+      "en": "\"Monks, the eye, in the present, doesn't last. What doesn't last is suffering. What is suffering is not self. And what is not self should be seen with right understanding, as it really is: 'This isn't mine. This isn't what I am. This isn't my self.'\n\n\"The ear, in the present, doesn't last. The nose, in the present, doesn't last. What doesn't last is suffering, and what is suffering is not self. Each of them should be seen in the same way, as it really is: 'This isn't mine. This isn't what I am. This isn't my self.'",
+      "pali": "“Cakkhu, bhikkhave, aniccaṁ paccuppannaṁ. Yadaniccaṁ, taṁ dukkhaṁ. Yaṁ dukkhaṁ, tadanattā. Yadanattā taṁ ‘netaṁ mama, nesohamasmi, na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ …pe…",
+      "sujato": "“Mendicants, in the present the eye, ear, nose, tongue, body, and mind are impermanent. What’s impermanent is suffering. …”"
+    },
+    {
+      "from": "sn35.206:1.5",
+      "to": "sn35.206:1.8",
+      "en": "\"The tongue, in the present, doesn't last. The body, in the present, doesn't last. They too are suffering, and not self, and each should be seen as it really is: 'This isn't mine. This isn't what I am. This isn't my self.'",
+      "pali": "jivhā aniccā paccuppannā. Yadaniccaṁ, taṁ dukkhaṁ. Yaṁ dukkhaṁ, tadanattā. Yadanattā, taṁ ‘netaṁ mama, nesohamasmi, na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ …pe…",
+      "sujato": ""
+    },
+    {
+      "from": "sn35.206:1.9",
+      "to": "sn35.206:1.12",
+      "en": "\"The mind, in the present, doesn't last. What doesn't last is suffering. What is suffering is not self. And what is not self should be seen with right understanding, as it really is: 'This isn't mine. This isn't what I am. This isn't my self.'\"",
+      "pali": "mano anicco paccuppanno. Yadaniccaṁ taṁ dukkhaṁ. Yaṁ dukkhaṁ tadanattā. Yadanattā, taṁ ‘netaṁ mama, nesohamasmi, na meso attā’ti evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ.",
+      "sujato": ""
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn35.206:1.13",
+      "pali": "Evaṁ passaṁ …pe…"
+    },
+    {
+      "id": "sn35.206:1.14",
+      "pali": "nāparaṁ itthattāyāti pajānātī”ti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn35.206:1.1",
+        "problem": "The shortened round for the ear and nose stops at 'not self' and drops the last step, how each should be seen, so it reads as if that step applies only to the eye.",
+        "pali": "Yadanattā taṁ 'netaṁ mama, nesohamasmi, na meso attā'ti evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ …pe…",
+        "before": "\"Monks, the eye, in the present, doesn't last. What doesn't last is suffering. What is suffering is not self. And what is not self should be seen with right understanding, as it really is: 'This isn't mine. This isn't what I am. This isn't my self.'\n\n\"The ear, in the present, doesn't last. Nor does the nose. The same is true of each of them: what doesn't last is suffering, and what is suffering is not self."
+      },
+      {
+        "from": "sn35.206:1.5",
+        "problem": "'It's the same with the tongue' follows a sentence already about the tongue, so it is muddled, and it leaves unclear that suffering, not self and the way of seeing are all said of the tongue and body too.",
+        "pali": "jivhā aniccā paccuppannā. Yadaniccaṁ, taṁ dukkhaṁ. Yaṁ dukkhaṁ, tadanattā. Yadanattā, taṁ 'netaṁ mama, nesohamasmi, na meso attā'ti evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ …pe…",
+        "before": "\"The tongue, in the present, doesn't last. It's the same with the tongue, and with the body, which doesn't last either."
+      }
+    ],
+    "open_questions": [
+      "The Pāli names only the eye, tongue, and mind, and marks the gaps with …pe…. The ear, nose, and body are filled in from the standard list of six senses.",
+      "\"Aniccaṁ\" is translated as \"doesn't last\"; \"is impermanent\" or \"changes\" would also be possible. \"Paccuppannaṁ\" is taken as describing the sense as it exists in the present, in contrast to the past and future versions in the neighbouring suttas.",
+      "The source gives no setting and does not name the speaker. The address \"Monks\" implies the Buddha, so he is named only in the subtitle."
+    ]
+  }
+}

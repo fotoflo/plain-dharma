@@ -1,0 +1,53 @@
+{
+  "uid": "thig1.13",
+  "status": "AI draft, not reviewed",
+  "title": "Wash Your Feet and Sit Down",
+  "subtitle": "A short poem by Visākhā, one of the first Buddhist nuns, urging others to practice. Told in plain modern English.",
+  "pali_name": "Visākhātherīgāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "effort",
+    "meditation",
+    "women"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:03:25.981Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0571,
+    "output_tokens": 1301
+  },
+  "passages": [
+    {
+      "from": "thig1.13:1.1",
+      "to": "thig1.13:1.4",
+      "en": "> \"Do what the Buddha taught.  \n> Once you've done it, you have no regrets.  \n> Quick, wash your feet,  \n> and sit down off to one side.\"",
+      "pali": "“Karotha buddhasāsanaṁ, yaṁ katvā nānutappati; Khippaṁ pādāni dhovitvā, ekamante nisīdathā”ti.",
+      "sujato": "Do the Buddha’s bidding, you won’t regret it. Having quickly washed your feet, sit in a discreet place to meditate."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig1.13:2.1",
+      "pali": "… Visākhā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "\"Ekamante\" literally means \"to one side\" or \"in a place apart\". Sujato takes it as a secluded place and adds \"to meditate\". The Pāli doesn't mention meditation, though it is very likely implied, so the translation leaves it out. Should a short italic note say so?",
+      "\"Buddhasāsanaṁ\" can mean the Buddha's teaching, instruction or bidding. With \"karotha\" (do, carry out) it means putting his instruction into practice, so it is translated as \"Do what the Buddha taught\".",
+      "The verbs \"karotha\" and \"nisīdathā\" are plural, so Visākhā is speaking to more than one person. The verse doesn't say who they are, and English \"you\" doesn't show the plural. The subtitle says only \"others\".",
+      "Line 1.4, ekamante nisīdatha: the draft keeps the literal 'sit down off to one side'. The word can also mean 'apart' or 'somewhere on your own', and Sujato takes it as sitting in a discreet place to meditate, though the Pāli does not mention meditation. Should the line stay literal, or say something like 'and sit down somewhere apart'?",
+      "The name Visākhā and the description 'one of the first Buddhist nuns' in the subtitle are not in the verse itself. They rest on the traditional title and commentary. Is that acceptable for the subtitle?"
+    ]
+  }
+}

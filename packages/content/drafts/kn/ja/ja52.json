@@ -1,0 +1,59 @@
+{
+  "uid": "ja52",
+  "status": "AI draft, not reviewed",
+  "title": "Keep Trying",
+  "subtitle": "A single verse about not giving up, from someone who made it out of the water, in a story of the Buddha's past lives. Told in plain modern English.",
+  "pali_name": "2. Cūḷajanakajātaka",
+  "category": "Working with your mind",
+  "tags": [
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:30:49.121Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0627,
+    "output_tokens": 1585
+  },
+  "passages": [
+    {
+      "from": "ja52:1.1",
+      "to": "ja52:1.4",
+      "en": "> \"A person should keep on trying.  \n> Someone wise shouldn't lose heart.  \n> I see myself now,  \n> pulled from the water, up onto dry land.\"",
+      "pali": "“Vāyametheva puriso, na nibbindeyya paṇḍito; Passāmi vohaṁ attānaṁ, udakā thalamubbhatan”ti.",
+      "sujato": "A man should make an effort the astute should not be disillusioned. Now I truly see myself, lifted from the water to the shore."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja52:2.1",
+      "pali": "Cūḷajanakajātakaṁ dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja52:1.1",
+        "problem": "\"I can see it in myself\" changes the meaning, since the Pāli says he sees himself, lifted out of the water; and \"wouldn't lose heart\" turns the second piece of advice into a description, though it is the same \"should\" form as the first line.",
+        "pali": "na nibbindeyya paṇḍito; Passāmi vohaṁ attānaṁ, udakā thalamubbhataṁ",
+        "before": "> \"A person should keep on trying.  \n> Someone wise wouldn't lose heart.  \n> I can see it in myself:  \n> pulled from the water, up onto dry land.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli title is Cūḷajanakajātaka, 'The Shorter Birth Story of Janaka'. The segments contain only the verse, with no speaker named and no story told. The traditional prose commentary, not included here, supplies the background. Should the page add a short note saying who Janaka is, or name him in the title?",
+      "'Na nibbindeyya': nibbindati can mean to be disillusioned (Sujato's choice) or to grow weary and lose heart. Beside 'vāyametheva' (should keep making an effort), 'lose heart' fits best, so I used that.",
+      "'Puriso' is literally 'a man'. I read it as a general rule and wrote 'a person'. If the masculine wording should be kept, the first line would be 'A man should keep on trying.'",
+      "'Vohaṁ': I take 'vo' as an emphatic particle with 'ahaṁ' (I), not as the pronoun 'you'. Sujato also does not translate it as 'you'.",
+      "'Ubbhataṁ' is a passive form, 'lifted' or 'pulled out'. The verse does not say who or what did the lifting, so I left that open.",
+      "Nibbindeyya usually means to become disillusioned or weary. Here, set against vāyametha (keep trying), it is read as \"lose heart\" or \"give up\". Is that the best sense?"
+    ]
+  }
+}

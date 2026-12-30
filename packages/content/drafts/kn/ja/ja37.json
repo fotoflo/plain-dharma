@@ -1,0 +1,53 @@
+{
+  "uid": "ja37",
+  "status": "AI draft, not reviewed",
+  "title": "The Partridge",
+  "subtitle": "A four-line verse on respecting your elders, from the stories of the Buddha's past lives. Told in plain modern English.",
+  "pali_name": "7. Tittirajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "community",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:30:13.504Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0565,
+    "output_tokens": 1279
+  },
+  "passages": [
+    {
+      "from": "ja37:1.1",
+      "to": "ja37:1.4",
+      "en": "> \"People who respect their elders  \n> know the teaching well.  \n> They're praised in this very life,  \n> and in the next, they're reborn somewhere good.\"",
+      "pali": "“Ye vuḍḍhamapacāyanti, narā dhammassa kovidā; Diṭṭheva dhamme pāsaṁsā, samparāye ca suggatī”ti.",
+      "sujato": "Those people who honor the elder are experts in the teaching; praised in this life, they’re destined for happiness in lives to come."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja37:2.1",
+      "pali": "Tittirajātakaṁ sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Lines 1-2: \"narā dhammassa kovidā\" can be read as a statement (people who respect their elders know the teaching well) or as part of the subject (people who know the teaching and respect their elders are praised). The draft takes it as a statement, as Sujato does.",
+      "\"Dhammassa\" is translated as \"the teaching\". In this verse it could also mean what is right, or good conduct, in particular the custom of respecting elders.",
+      "\"Suggati\" (literally \"a good destination\") is translated as \"reborn somewhere good\", since it is paired with \"samparāye\", the life to come. The Pāli does not name heaven here.",
+      "The source given is only the verse. The partridge of the title appears in the prose commentary story, which was not supplied, so the talk never mentions a partridge. You may want an editor's note about this.",
+      "ja37:1.2 `narā dhammassa kovidā`: the draft makes this a statement about people who respect elders (\"know the teaching well\"), as Sujato does. It can also be read as describing the subject: \"people skilled in the dhamma, who respect their elders, are praised...\". Which reading should stand?",
+      "ja37:1.2 `dhammassa`: this may mean the teaching in general, or more narrowly the right practice of honoring elders, which suits the story. Is \"the teaching\" the best choice here?"
+    ]
+  }
+}

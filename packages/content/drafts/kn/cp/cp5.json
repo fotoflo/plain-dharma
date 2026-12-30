@@ -1,0 +1,76 @@
+{
+  "uid": "cp5",
+  "status": "AI draft, not reviewed",
+  "title": "The High Priest Who Gave It All Away",
+  "subtitle": "The Buddha remembers a past life as Mahāgovinda, priest to seven kings, and says why he gave so much. Told in plain modern English.",
+  "pali_name": "Mahāgovindacariya",
+  "category": "The Buddha and his students",
+  "tags": [
+    "generosity",
+    "money",
+    "kings"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:25:46.875Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1007,
+    "output_tokens": 3055
+  },
+  "passages": [
+    {
+      "from": "cp5:1.1",
+      "to": "cp5:1.4",
+      "en": "*(The Buddha is talking about one of his past lives.)*\n\n> \"Then there was the time I was  \n> high priest to seven kings.  \n> Those gods among men honored me.  \n> I was the brahmin Mahāgovinda.",
+      "pali": "“Punāparaṁ yadā homi, sattarājapurohito; Pūjito naradevehi, mahāgovindabrāhmaṇo.",
+      "sujato": "“Then again when I was high priest for seven kings, I was venerated by the gods among men as the brahmin Mahāgovinda."
+    },
+    {
+      "from": "cp5:2.1",
+      "to": "cp5:2.4",
+      "en": "> \"Whatever gifts were brought to me  \n> in those seven kingdoms,  \n> I used them to give a great gift,  \n> as unshakable as the ocean.",
+      "pali": "Tadāhaṁ sattarajjesu, Yaṁ me āsi upāyanaṁ; Tena demi mahādānaṁ, Akkhobbhaṁ sāgarūpamaṁ.",
+      "sujato": "Then in all seven kingdoms what I received as tribute I used to give a great gift unwavering as the ocean."
+    },
+    {
+      "from": "cp5:3.1",
+      "to": "cp5:3.4",
+      "en": "> \"I didn't hate wealth or grain,  \n> and it's not that I had nothing stored away.  \n> What I loved was the goal of knowing everything.  \n> That's why I gave the finest wealth.\"",
+      "pali": "Na me dessaṁ dhanaṁ dhaññaṁ, Napi natthi nicayo mayi; Sabbaññutaṁ piyaṁ mayhaṁ, Tasmā demi varaṁ dhanan”ti.",
+      "sujato": "It was not because I disliked riches or grain, or because I had a store set aside, but because omniscience is precious to me, that is why I gave such fine riches.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "cp5:4.1",
+      "pali": "Mahāgovindacariyaṁ pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "cp5:3.1",
+        "problem": "\"Knowing everything was what I loved\" is easy to misread, as if he already knew everything or knew what he loved; the Pāli says that all-knowing itself, the goal he was giving for, was dear to him.",
+        "pali": "Sabbaññutaṁ piyaṁ mayhaṁ, Tasmā demi varaṁ dhanaṁ",
+        "before": "> \"I didn't hate wealth or grain,  \n> and it's not that I had nothing stored away.  \n> Knowing everything was what I loved.  \n> That's why I gave the finest wealth.\""
+      }
+    ],
+    "open_questions": [
+      "3.2 \"Napi natthi nicayo mayi\": the Pāli has a double negative, literally \"nor is there no store in me\". I read it as \"it's not that I had nothing stored away\". Sujato has the opposite sense, \"or because I had a store set aside\". Please check this against the commentary.",
+      "3.3 \"sabbaññutaṁ\" is the all-knowing of a Buddha. I wrote \"Knowing everything was what I loved\". A reader may not realize this means becoming a Buddha, so you may want a short note.",
+      "2.4 \"akkhobbhaṁ sāgarūpamaṁ\" describes the gift itself: it can't be shaken or disturbed, like the ocean. It could also suggest that the gift was too vast to be used up. I kept the literal sense.",
+      "The opening italic note about a past life is not in these verses. It comes from the setting of the Cariyāpiṭaka as a whole, where the Buddha recounts his past lives. Drop it if the site explains this elsewhere.",
+      "cp5:3.2 \"Napi natthi nicayo mayi\": the draft takes the double negative as \"nor is it that I had no store\", which fits the grammar. Sujato has \"or because I had a store set aside\", which drops one negative. I kept the draft's reading; a Pāli reader should confirm it.",
+      "Title: \"Gave It All Away\" may overstate the text. The verses say he gave a great gift from the tribute he received (2.2-2.3), and on the draft's reading of 3.2 he did have wealth stored. Something like \"The High Priest's Great Gift\" would be safer.",
+      "cp5:3.3 \"Sabbaññutaṁ\": the Pāli has only \"all-knowing\" being dear to him. \"The goal of\" is added in the correction to show that he did not have it yet. Should an italic note say that this means the all-knowing of a Buddha?"
+    ]
+  }
+}

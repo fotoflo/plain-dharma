@@ -1,0 +1,83 @@
+{
+  "uid": "sn46.36",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Things That Help You Grow",
+  "subtitle": "A very short talk on the seven qualities that lead to waking up, and what they do when you practice them. Told in plain modern English.",
+  "pali_name": "Buddhisutta",
+  "category": "Meditation",
+  "tags": [
+    "mindfulness",
+    "focus",
+    "effort",
+    "peace",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:35:46.856Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0743,
+    "output_tokens": 1947
+  },
+  "passages": [
+    {
+      "from": "sn46.36:1.1",
+      "to": "sn46.36:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are seven qualities of awakening. When you develop them and practice them often, they help you grow and keep you from slipping back. Which seven?",
+      "pali": "“Sattime, bhikkhave, bojjhaṅgā bhāvitā bahulīkatā buddhiyā aparihānāya saṁvattanti. Katame satta?",
+      "sujato": "“Mendicants, when the seven awakening factors are developed and cultivated they lead to growth and progress. What seven?"
+    },
+    {
+      "from": "sn46.36:1.3",
+      "to": "sn46.36:1.3",
+      "en": "1. Mindfulness\n2. Looking closely into the teaching\n3. Energy\n4. Joy\n5. Calm\n6. Deep focus\n7. Balance",
+      "pali": "Satisambojjhaṅgo …pe… upekkhāsambojjhaṅgo.",
+      "sujato": "The awakening factors of mindfulness, investigation of principles, energy, rapture, tranquility, immersion, and equanimity."
+    },
+    {
+      "from": "sn46.36:1.4",
+      "to": "sn46.36:1.4",
+      "en": "\"When you develop these seven qualities of awakening and practice them often, they help you grow and keep you from slipping back.\"\n\n*(These are often called the Seven Factors of Awakening. The last one, balance, is usually translated as equanimity.)*",
+      "pali": "Ime kho, bhikkhave, satta bojjhaṅgā bhāvitā bahulīkatā buddhiyā aparihānāya saṁvattantī”ti.",
+      "sujato": "When these seven awakening factors are developed and cultivated they lead to growth and progress.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn46.36:1.5",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn46.36:1.1",
+        "problem": "\"Factors of awakening\" is stiff textbook English, and using it here leaves the closing note with no hidden term to explain.",
+        "pali": "satta bojjhaṅgā bhāvitā bahulīkatā",
+        "before": "The Buddha said to the monks:\n\n\"There are seven factors of awakening. When you develop them and practice them often, they help you grow and keep you from slipping back. Which seven?"
+      },
+      {
+        "from": "sn46.36:1.4",
+        "problem": "It repeats the stiff \"factors of awakening\", and the note then says they are \"often called\" the very name the text has just used.",
+        "pali": "Ime kho, bhikkhave, satta bojjhaṅgā bhāvitā bahulīkatā",
+        "before": "\"When you develop these seven factors of awakening and practice them often, they help you grow and keep you from slipping back.\"\n\n*(These are often called the Seven Factors of Awakening. The last one, balance, is usually translated as equanimity.)*"
+      }
+    ],
+    "open_questions": [
+      "buddhiyā (1.1, 1.4): read as from \"b/vuddhi\", growth, paired with aparihānāya, \"not declining\", as Sujato does. The spelling could also be read as \"buddhi\", understanding or intelligence, which would give \"lead to understanding and to not falling back\". The pairing with aparihāna favors growth.",
+      "dhammavicaya (1.3, abbreviated in the Pāli): rendered \"looking closely into the teaching\". Dhamma here can also mean things or principles in general, as in Sujato's \"investigation of principles\".",
+      "The Pāli names only the first and last factors and abbreviates the rest (…pe…). The middle five are filled in from the standard list.",
+      "The Pāli given has no opening narration. \"The Buddha said to the monks\" is added from the address \"bhikkhave\", following the published talks.",
+      "The Pāli here reads buddhiyā, which could be taken as \"understanding\". Paired with aparihānāya (\"not declining\"), it is best read as vuddhiyā, \"growth\", as the draft and Sujato both do. Should that reading stand?",
+      "Dhammavicaya is given as \"looking closely into the teaching\". Dhamma here may instead mean qualities or things as they are experienced, such as good and bad states of mind. Which sense should the site use across the talks on the seven qualities?"
+    ]
+  }
+}

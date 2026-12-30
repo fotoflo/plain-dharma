@@ -1,0 +1,62 @@
+{
+  "uid": "sn1.5",
+  "status": "AI draft, not reviewed",
+  "title": "Cut How Many?",
+  "subtitle": "A god asks the Buddha a riddle in numbers, and he answers it in kind. Told in plain modern English.",
+  "pali_name": "Katichindasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:39:50.074Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.067,
+    "output_tokens": 1438
+  },
+  "passages": [
+    {
+      "from": "sn1.5:1.1",
+      "to": "sn1.5:1.2",
+      "en": "The Buddha was staying at Sāvatthī. A god stood to one side and spoke this verse to him:",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ ṭhitā kho sā devatā bhagavato santike imaṁ gāthaṁ abhāsi:",
+      "sujato": "At Sāvatthī. Standing to one side, that deity spoke this verse in the Buddha’s presence:"
+    },
+    {
+      "from": "sn1.5:2.1",
+      "to": "sn1.5:2.4",
+      "en": "> \"How many should you cut? How many should you let go?  \n> How many more should you develop?  \n> How many ties must a monk get past  \n> before he's called 'someone who has crossed the flood'?\"",
+      "pali": "“Kati chinde kati jahe, kati cuttari bhāvaye; Kati saṅgātigo bhikkhu, oghatiṇṇoti vuccatī”ti.",
+      "sujato": "“Cut how many? Drop how many? Develop how many more? When a mendicant slips how many chains are they said to have crossed the flood?”"
+    },
+    {
+      "from": "sn1.5:3.1",
+      "to": "sn1.5:3.4",
+      "en": "The Buddha answered:\n\n> \"Cut five. Let go of five.  \n> Develop five more.  \n> When a monk has got past five ties,  \n> he's called 'someone who has crossed the flood.'\"",
+      "pali": "“Pañca chinde pañca jahe, pañca cuttari bhāvaye; Pañca saṅgātigo bhikkhu, oghatiṇṇoti vuccatī”ti.",
+      "sujato": "“Five to cut, five to drop, and five more to develop. When a mendicant slips five chains they’re said to have crossed the flood.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli never says what the four sets of five are. The traditional commentary, as I recall it, explains them as the five lower fetters (cut), the five higher fetters (let go), the five faculties of faith, energy, mindfulness, stillness and wisdom (develop), and the five ties of greed, hatred, confusion, pride and views (get past). I left this out of the translation. Should a short italic note give it, once checked against the commentary?",
+      "The verse does not name the second speaker. I added 'The Buddha answered' because the god is speaking to him and the reply can only be his.",
+      "'Devatā' is grammatically feminine but does not settle the speaker's sex, so I used 'a god' and no pronoun for the speaker.",
+      "'Uttari' in 'cuttari bhāvaye' can mean 'further, in addition' or 'higher'. I read it as 'more', as Sujato does.",
+      "The verse never says what the fives are. The traditional commentary takes them as the five lower fetters (cut), the five higher fetters (let go), the five spiritual faculties (develop), and the five ties of greed, hatred, delusion, pride and wrong views (get past). The draft rightly leaves this out of the translation, but should an italic note tell readers, clearly marked as the commentary's explanation?",
+      "'Uttari' in 'kati cuttari bhāvaye' can mean 'further, in addition' (as in the draft's 'five more') or hint at something 'higher'. 'More' is well supported, but a Pāli reader may want to confirm it."
+    ]
+  }
+}

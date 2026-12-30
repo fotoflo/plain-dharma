@@ -1,0 +1,106 @@
+{
+  "uid": "sn22.30",
+  "status": "AI draft, not reviewed",
+  "title": "When Suffering Arises",
+  "subtitle": "A very short talk on how suffering, sickness, and death come and go with the five things that make up a person. Told in plain modern English.",
+  "pali_name": "Uppādasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "impermanence",
+    "aging",
+    "death"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:59:46.839Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0971,
+    "output_tokens": 2582
+  },
+  "passages": [
+    {
+      "from": "sn22.30:1.1",
+      "to": "sn22.30:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthinidānaṁ.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn22.30:1.2",
+      "to": "sn22.30:1.2",
+      "en": "\"Monks, when the body arises, continues, comes into being, and appears, that is suffering arising, diseases continuing, and old age and death appearing.",
+      "pali": "“Yo, bhikkhave, rūpassa uppādo ṭhiti abhinibbatti pātubhāvo, dukkhasseso uppādo rogānaṁ ṭhiti jarāmaraṇassa pātubhāvo.",
+      "sujato": "“Mendicants, the arising, continuation, and manifestation and regeneration of form is the arising of suffering, the continuation of diseases, and the manifestation of old age and death."
+    },
+    {
+      "from": "sn22.30:1.3",
+      "to": "sn22.30:1.6",
+      "en": "\"It's the same with feelings, with perceptions, and with impulses. And when awareness arises, continues, comes into being, and appears, that too is suffering arising, diseases continuing, and old age and death appearing.",
+      "pali": "Yo vedanāya …pe… yo saññāya …pe… yo saṅkhārānaṁ …pe… yo viññāṇassa uppādo ṭhiti abhinibbatti pātubhāvo, dukkhasseso uppādo rogānaṁ ṭhiti jarāmaraṇassa pātubhāvo.",
+      "sujato": "The arising, continuation, and manifestation and regeneration of feeling … perception … choices … consciousness is the arising of suffering, the continuation of diseases, and the manifestation of old age and death."
+    },
+    {
+      "from": "sn22.30:1.7",
+      "to": "sn22.30:1.7",
+      "en": "\"But when the body ends, settles down, and disappears, that is suffering ending, diseases settling down, and old age and death disappearing.",
+      "pali": "Yo ca kho, bhikkhave, rūpassa nirodho vūpasamo atthaṅgamo, dukkhasseso nirodho rogānaṁ vūpasamo jarāmaraṇassa atthaṅgamo.",
+      "sujato": "The cessation, settling, and disappearance of form is the cessation of suffering, the settling of diseases, and the disappearance of old age and death."
+    },
+    {
+      "from": "sn22.30:1.8",
+      "to": "sn22.30:1.11",
+      "en": "\"It's the same with feelings, with perceptions, and with impulses. And when awareness ends, settles down, and disappears, that too is suffering ending, diseases settling down, and old age and death disappearing.\"\n\n*(These five, body, feelings, perceptions, impulses, and awareness, are often called the Five Aggregates.)*",
+      "pali": "Yo vedanāya …pe… yo saññāya … yo saṅkhārānaṁ … yo viññāṇassa nirodho vūpasamo atthaṅgamo, dukkhasseso nirodho rogānaṁ vūpasamo jarāmaraṇassa atthaṅgamo”ti.",
+      "sujato": "The cessation, settling, and disappearance of feeling … perception … choices … consciousness is the cessation of suffering, the settling of diseases, and the disappearance of old age and death.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn22.30:1.12",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn22.30:1.2",
+        "problem": "\"Is produced\" is stiff and sounds like manufacturing, where the Pāli means coming into existence.",
+        "pali": "rūpassa uppādo ṭhiti abhinibbatti pātubhāvo",
+        "before": "\"Monks, when the body arises, continues, is produced, and appears, that is suffering arising, diseases continuing, and old age and death appearing."
+      },
+      {
+        "from": "sn22.30:1.3",
+        "problem": "The same stiff \"is produced\" is used for awareness, and it has to match the wording used for the body.",
+        "pali": "viññāṇassa uppādo ṭhiti abhinibbatti pātubhāvo",
+        "before": "\"It's the same with feelings, with perceptions, and with impulses. And when awareness arises, continues, is produced, and appears, that too is suffering arising, diseases continuing, and old age and death appearing."
+      },
+      {
+        "from": "sn22.30:1.7",
+        "problem": "\"Ceases\" and \"ceasing\" are bookish; the published talks say plainly that suffering \"ends\".",
+        "pali": "rūpassa nirodho vūpasamo atthaṅgamo, dukkhasseso nirodho",
+        "before": "\"But when the body ceases, settles down, and disappears, that is suffering ceasing, diseases settling down, and old age and death disappearing."
+      },
+      {
+        "from": "sn22.30:1.8",
+        "problem": "\"Ceases\" and \"ceasing\" are bookish here too, and the wording has to match the passage on the body.",
+        "pali": "viññāṇassa nirodho vūpasamo atthaṅgamo, dukkhasseso nirodho",
+        "before": "\"It's the same with feelings, with perceptions, and with impulses. And when awareness ceases, settles down, and disappears, that too is suffering ceasing, diseases settling down, and old age and death disappearing.\"\n\n*(These five, body, feelings, perceptions, impulses, and awareness, are often called the Five Aggregates.)*"
+      }
+    ],
+    "open_questions": [
+      "Abhinibbatti (1.2, 1.6) can mean production in general or rebirth in particular; Sujato has 'regeneration'. 'Is produced' keeps the general sense and does not bring out the possible reference to rebirth.",
+      "The Pāli lists four terms for the body (uppāda, ṭhiti, abhinibbatti, pātubhāva) but matches only three of them to suffering, diseases, and old age and death. The translation keeps that mismatch.",
+      "The source gives only 'At Sāvatthī' as the setting. The speaker is not named in the segments; 'the Buddha said to the monks' is supplied from the standard opening that this line abbreviates.",
+      "Abhinibbatti (1.2, 1.6) can mean simply coming into being, or more specifically being reborn (Sujato has \"regeneration\"). The corrected text uses the general sense, \"comes into being\". Should the rebirth sense be made explicit?"
+    ]
+  }
+}

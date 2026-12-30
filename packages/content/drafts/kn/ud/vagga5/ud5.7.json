@@ -1,0 +1,74 @@
+{
+  "uid": "ud5.7",
+  "status": "AI draft, not reviewed",
+  "title": "Revata the Doubter",
+  "subtitle": "The Buddha sees a monk who has got past his doubts, and speaks a short verse. Told in plain modern English.",
+  "pali_name": "Kaṅkhārevatasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "doubt",
+    "meditation",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:13:54.938Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0827,
+    "output_tokens": 1985
+  },
+  "passages": [
+    {
+      "from": "ud5.7:1.1",
+      "to": "ud5.7:1.3",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery Anāthapiṇḍika had given. A monk called Revata the Doubter was sitting not far from him, with his legs crossed and his back straight. He was looking back over how his own mind had been made pure by getting past doubt.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena āyasmā kaṅkhārevato bhagavato avidūre nisinno hoti pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya attano kaṅkhāvitaraṇavisuddhiṁ paccavekkhamāno.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Now at that time Venerable Revata the Doubter was sitting not far from the Buddha, cross-legged, with his body straight, reviewing his own purification by traversing doubt."
+    },
+    {
+      "from": "ud5.7:2.1",
+      "to": "ud5.7:3.1",
+      "en": "The Buddha saw Revata sitting there, looking back over this. He understood what it meant, and he was moved to say:",
+      "pali": "Addasā kho bhagavā āyasmantaṁ kaṅkhārevataṁ avidūre nisinnaṁ pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya attano kaṅkhāvitaraṇavisuddhiṁ paccavekkhamānaṁ. Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi:",
+      "sujato": "The Buddha saw him meditating there. Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment:"
+    },
+    {
+      "from": "ud5.7:4.1",
+      "to": "ud5.7:4.4",
+      "en": "> \"Whatever doubts there are, about this life or the next,  \n> about what you've known yourself or what others have known:  \n> people who meditate let go of them all,  \n> living the holy life with all their energy.\"",
+      "pali": "“Yā kāci kaṅkhā idha vā huraṁ vā, Sakavediyā vā paravediyā vā; Ye jhāyino tā pajahanti sabbā, Ātāpino brahmacariyaṁ carantā”ti.",
+      "sujato": "“Any doubts about this life or the next, about one’s own experiences or those of another: those who meditate give them all up, keenly practicing the spiritual life.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud5.7:4.5",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ud5.7:4.1",
+        "problem": "\"Steady effort\" turns the ardour of ātāpino into mere constancy, and the first line nearly repeats Sujato's \"Any doubts about this life or the next\".",
+        "pali": "Yā kāci kaṅkhā idha vā huraṁ vā ... Ātāpino brahmacariyaṁ carantā",
+        "before": "> \"Any doubts at all, about this life or the next,  \n> about what you've known yourself or what others have known:  \n> people who meditate let go of them all,  \n> living the holy life with steady effort.\""
+      }
+    ],
+    "open_questions": [
+      "4.2: sakavediyā vā paravediyā vā is terse. It is read here as doubts about what is experienced or known by oneself or by others. It could also describe the doubts themselves, as felt by oneself or by others, or, following the commentary as I recall it (not checked), doubts about one's own past and future existences or about other people's.",
+      "1.3: kaṅkhāvitaraṇavisuddhi (purification by getting past doubt) is also the name of a stage in the later list of seven purifications. It is translated here by its plain meaning, without assuming that scheme.",
+      "1.2: 'had given' is added to explain Anāthapiṇḍika's link to the monastery. The Pāli says only 'Anāthapiṇḍika's monastery'; the gift is well known from other texts.",
+      "ud5.7:4.2: sakavediyā vā paravediyā vā is very compressed. The draft takes it as doubts about what is known or experienced by oneself or by others. It could also mean doubts that arise about oneself or about other people. Is the draft's reading the best supported?",
+      "ud5.7:1.3: the Pāli says only \"his own purification by getting past doubt\" (attano kaṅkhāvitaraṇavisuddhiṁ). The draft supplies \"mind\" as the thing made pure. Is that acceptable as plain wording?"
+    ]
+  }
+}

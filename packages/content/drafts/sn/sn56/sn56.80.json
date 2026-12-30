@@ -1,0 +1,76 @@
+{
+  "uid": "sn56.80",
+  "status": "AI draft, not reviewed",
+  "title": "Flowers, Perfume, and Makeup",
+  "subtitle": "The Buddha compares the few who give up dressing themselves up with the many who don't. Told in plain modern English.",
+  "pali_name": "Gandhavilepanasutta",
+  "category": "Everyday life",
+  "tags": [
+    "simple living",
+    "suffering",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:45:52.237Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0782,
+    "output_tokens": 2271
+  },
+  "passages": [
+    {
+      "from": "sn56.80:1.1",
+      "to": "sn56.80:1.1",
+      "en": "The Buddha picked up a little dirt on his fingernail and asked the monks which was more: that bit of dirt, or the whole earth. The earth, they said. The dirt on his fingernail was tiny next to it.\n\n\"In the same way, monks,\" said the Buddha, \"few beings give up making themselves beautiful with garlands, perfume, and makeup. Many more don't give it up.\n\n\"Why is that? Because they haven't seen the four noble truths: suffering, where it comes from, how it ends, and the way there.\n\n\"So make the effort to understand: 'This is suffering. This is where it comes from. This is how it ends. This is the way there.'\"",
+      "pali": "… “Evameva kho, bhikkhave, appakā te sattā ye mālāgandhavilepanadhāraṇamaṇḍanavibhūsanaṭṭhānā paṭiviratā; atha kho eteva bahutarā sattā ye mālāgandhavilepanadhāraṇamaṇḍanavibhūsanaṭṭhānā appaṭiviratā …pe….",
+      "sujato": "“… the sentient beings who refrain from attiring and adorning themselves with garlands, fragrance, and makeup are few, while those who don’t refrain are many …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.80:1.2",
+      "pali": "Dasamaṁ."
+    },
+    {
+      "id": "sn56.80:1.3",
+      "pali": "Dutiyaāmakadhaññapeyyālavaggo aṭṭhamo."
+    },
+    {
+      "id": "sn56.80:2.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "sn56.80:2.1",
+      "pali": "Pāṇaṁ adinnaṁ kāmesu,"
+    },
+    {
+      "id": "sn56.80:2.2",
+      "pali": "musāvādañca pesuññaṁ;"
+    },
+    {
+      "id": "sn56.80:2.3",
+      "pali": "Pharusaṁ samphappalāpaṁ,"
+    },
+    {
+      "id": "sn56.80:2.4",
+      "pali": "bījañca vikālaṁ gandhanti."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli for this sutta is only one abbreviated sentence, with gaps before and after it. The fingernail comparison at the start and the four noble truths at the end are filled in, in short form, from memory of the full pattern that begins at SN 56.61. They were not in the supplied segment, so please check them against that sutta, and decide whether you want them here or only the one sentence.",
+      "'Vilepana' means creams, ointments, or cosmetics rubbed on the body. 'Makeup' is the plain choice, but it is narrower than the Pāli.",
+      "'Dhāraṇa', 'maṇḍana', and 'vibhūsana' (wearing, adorning, beautifying) are close in meaning and are combined as 'making themselves beautiful with'. The compound can also be read as three matched pairs: wearing garlands, adorning with perfume, and beautifying with cosmetics.",
+      "The source segment gives only the middle of the talk; the opening (dirt on the fingernail) and the ending (the four noble truths) are marked with '…' and '…pe…'. The draft fills them in from the pattern of the full talks earlier in this series (SN 56.61 onward). That matches the pattern as I know it, but the full Pāli was not supplied here, so someone should compare the frame with it."
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "uid": "an5.287-292",
+  "status": "AI draft, not reviewed",
+  "title": "Five Things That Lead to Hell or Heaven",
+  "subtitle": "The Buddha names five things that put nuns, novices, and ordinary followers in hell, and says that giving them up puts them in heaven. Told in plain modern English.",
+  "pali_name": "Bhikkhunīsuttādi",
+  "category": "Life and death",
+  "tags": [
+    "heaven and hell",
+    "karma",
+    "rebirth",
+    "alcohol"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:41:17.720Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1087,
+    "output_tokens": 3083
+  },
+  "passages": [
+    {
+      "from": "an5.287-292:1.1",
+      "to": "an5.287-292:1.2",
+      "heading": "Five Things That Lead to Hell",
+      "en": "The Buddha said to the monks:\n\n\"Someone who does five things ends up in hell, as surely as if they'd been carried off and put there. This is true of each of these people:\n\n1. A nun\n2. A trainee nun\n3. A novice monk\n4. A novice nun\n5. A layman\n6. A laywoman\n\n\"Which five things?",
+      "pali": "“Pañcahi, bhikkhave, dhammehi samannāgatā bhikkhunī …pe… sikkhamānā … sāmaṇero … sāmaṇerī … upāsako … upāsikā yathābhataṁ nikkhittā evaṁ niraye. Katamehi pañcahi?",
+      "sujato": "“A nun … trainee nun … novice monk … novice nun … layman … laywoman … with five qualities is placed in hell as if delivered there. What five?"
+    },
+    {
+      "from": "an5.287-292:1.3",
+      "to": "an5.287-292:1.4",
+      "en": "1. They kill living beings.\n2. They steal.\n3. They commit sexual misconduct.\n4. They lie.\n5. They drink beer, wine, and liquor, which make people careless.\n\n\"Anyone among them who does these five things ends up in hell, as surely as if they'd been carried off and put there.",
+      "pali": "Pāṇātipātinī hoti, adinnādāyinī hoti, kāmesumicchācārinī hoti, musāvādinī hoti, surāmerayamajjapamādaṭṭhāyinī hoti. Imehi kho, bhikkhave, pañcahi dhammehi samannāgatā upāsikā yathābhataṁ nikkhittā evaṁ niraye.",
+      "sujato": "They kill living creatures, steal, commit sexual misconduct, lie, and consume intoxicants of beer, wine, and liquor. With these five qualities they’re placed in hell as if delivered there."
+    },
+    {
+      "from": "an5.287-292:2.1",
+      "to": "an5.287-292:2.2",
+      "heading": "Five Things That Lead to Heaven",
+      "en": "\"And someone who stays away from five things ends up in heaven, as surely as if they'd been carried off and put there. This is true of a nun, a trainee nun, a novice monk, a novice nun, a layman, and a laywoman.\n\n\"Which five things?",
+      "pali": "Pañcahi, bhikkhave, dhammehi samannāgatā upāsikā yathābhataṁ nikkhittā evaṁ sagge. Katamehi pañcahi?",
+      "sujato": "A nun … trainee nun … novice monk … novice nun … layman … laywoman … with five qualities is placed in heaven as if delivered there. What five?"
+    },
+    {
+      "from": "an5.287-292:2.3",
+      "to": "an5.287-292:2.4",
+      "en": "1. They don't kill living beings.\n2. They don't steal.\n3. They don't commit sexual misconduct.\n4. They don't lie.\n5. They don't drink beer, wine, or liquor, which make people careless.\n\n\"Anyone among them who stays away from these five things ends up in heaven, as surely as if they'd been carried off and put there.\"",
+      "pali": "Pāṇātipātā paṭiviratā hoti, adinnādānā paṭiviratā hoti, kāmesumicchācārā paṭiviratā hoti, musāvādā paṭiviratā hoti, surāmerayamajjapamādaṭṭhānā paṭiviratā hoti. Imehi kho, bhikkhave, pañcahi dhammehi samannāgatā upāsikā yathābhataṁ nikkhittā evaṁ sagge”ti.",
+      "sujato": "They don’t kill living creatures, steal, commit sexual misconduct, lie, or consume intoxicants of beer, wine, and liquor. With these five qualities they’re placed in heaven as if delivered there.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.287-292:2.5",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.287-292:2.3",
+        "problem": "\"They don't drink beer, wine, and liquor\" can be read as only ruling out drinking all three together, but the Pāli means staying away from every kind of alcohol, so it needs \"or\".",
+        "pali": "surāmerayamajjapamādaṭṭhānā paṭiviratā hoti",
+        "before": "1. They don't kill living beings.\n2. They don't steal.\n3. They don't commit sexual misconduct.\n4. They don't lie.\n5. They don't drink beer, wine, and liquor, which make people careless.\n\n\"Anyone among them who stays away from these five things ends up in heaven, as surely as if they'd been carried off and put there.\""
+      }
+    ],
+    "open_questions": [
+      "The text folds six talks (AN 5.287 to 5.292) into one, and only the last, on the laywoman, is written out. Its third item is 'sexual misconduct' (kāmesumicchācāra), the rule for lay people. Nuns and novices are normally held to complete celibacy (abrahmacariya), so their unabbreviated versions may have said 'has sex' instead. I followed the wording as given for all six.",
+      "The second half names only the laywoman (upāsikā) in the Pāli. I listed all six people there, as Sujato does, because the opening abbreviation covers the whole set. Should the draft keep all six or name only the laywoman?",
+      "'Yathābhataṁ nikkhittā' literally means 'put down as if carried there'. I took it as a picture of certainty and added 'as surely as' to make that clear in English.",
+      "'Surāmerayamajjapamādaṭṭhāna' can be read as drinks that are a basis for carelessness, or as carelessness caused by drink. I chose the first. The exact kinds of drink meant by surā, meraya, and majja are also uncertain; 'beer, wine, and liquor' is approximate.",
+      "The Pāli given has no opening line naming the speaker. 'The Buddha said to the monks' is supplied from the address 'bhikkhave' (monks) and the style of the published talks.",
+      "The Pāli spells out the five items only for the last person, the laywoman, with kāmesumicchācārinī (sexual misconduct). For the nun, trainee nun and novices, the third item may be meant as abrahmacariya (any sex at all), as I recall it being for the monk in the talk just before this one (AN 5.286). Should a short note say so, or should the draft keep \"sexual misconduct\" for all six, as the abbreviated text and Sujato do?",
+      "Surāmerayamajjapamādaṭṭhāna can be read as drink that is a basis for carelessness, or as carelessness caused by drink. The draft takes the first reading (\"which make people careless\"). Is that the preferred one for the site?"
+    ]
+  }
+}

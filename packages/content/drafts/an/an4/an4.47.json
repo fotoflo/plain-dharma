@@ -1,0 +1,81 @@
+{
+  "uid": "an4.47",
+  "status": "AI draft, not reviewed",
+  "title": "Four Things Very Far Apart",
+  "subtitle": "The Buddha names four pairs that are a very long way from each other, ending with good people and bad people. Told in plain modern English.",
+  "pali_name": "Suvidūrasutta",
+  "category": "Everyday life",
+  "tags": [
+    "friendship",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:01:52.216Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0971,
+    "output_tokens": 2335
+  },
+  "passages": [
+    {
+      "from": "an4.47:1.1",
+      "to": "an4.47:1.2",
+      "en": "\"Monks, there are four things that are very, very far apart. Which four?",
+      "pali": "“Cattārimāni, bhikkhave, suvidūravidūrāni. Katamāni cattāri?",
+      "sujato": "“Mendicants, these four things are very far apart. What four?"
+    },
+    {
+      "from": "an4.47:1.3",
+      "to": "an4.47:1.10",
+      "en": "1. \"The sky and the earth. That's the first.\n2. \"The near shore of the ocean and the far shore. That's the second.\n3. \"The place where the sun comes up and the place where it goes down. That's the third.\n4. \"The teaching of good people and the teaching of bad people. That's the fourth.",
+      "pali": "Nabhañca, bhikkhave, pathavī ca; idaṁ paṭhamaṁ suvidūravidūre. Orimañca, bhikkhave, tīraṁ samuddassa pārimañca; idaṁ dutiyaṁ suvidūravidūre. Yato ca, bhikkhave, verocano abbhudeti yattha ca atthameti; idaṁ tatiyaṁ suvidūravidūre. Satañca, bhikkhave, dhammo asatañca dhammo; idaṁ catutthaṁ suvidūravidūre.",
+      "sujato": "The firmament and the earth. … The near and the far shore of the ocean. … Where the dazzling sun rises and where it sets. … The teaching of the virtuous and the teaching of the wicked. …"
+    },
+    {
+      "from": "an4.47:1.11",
+      "to": "an4.47:1.11",
+      "en": "\"Those are the four things that are very, very far apart.",
+      "pali": "Imāni kho, bhikkhave, cattāri suvidūravidūrānīti.",
+      "sujato": "These are the four things very far apart."
+    },
+    {
+      "from": "an4.47:2.1",
+      "to": "an4.47:2.6",
+      "en": "> \"The sky is far, and the earth is far.  \n> The ocean's other shore, they say, is far.  \n> Far, too, is the place where the shining sun comes up  \n> from the place where that bringer of light goes down.  \n> But even farther apart than these, they say,  \n> are the teaching of the good and the teaching of the bad.",
+      "pali": "Nabhañca dūre pathavī ca dūre, Pāraṁ samuddassa tadāhu dūre; Yato ca verocano abbhudeti, Pabhaṅkaro yattha ca atthameti; Tato have dūrataraṁ vadanti, Satañca dhammaṁ asatañca dhammaṁ.",
+      "sujato": "The firmament is far from the earth; they say the other shore of the ocean is far; and where the dazzling sun rises is far from where that beacon sets. But even further apart than that, they say, is the teaching of the virtuous from the wicked."
+    },
+    {
+      "from": "an4.47:3.1",
+      "to": "an4.47:3.4",
+      "en": "> \"When good people come together, it doesn't wear away.  \n> However long it lasts, it stays the same.  \n> When bad people come together, it soon falls apart.  \n> So the teaching of the good is far from the bad.\"",
+      "pali": "Abyāyiko hoti sataṁ samāgamo, Yāvāpi tiṭṭheyya tatheva hoti; Khippañhi veti asataṁ samāgamo, Tasmā sataṁ dhammo asabbhi ārakā”ti.",
+      "sujato": "The company of the virtuous is reliable; as long as it remains, it stays the same. But the company of the wicked is fickle, and so the teaching of the virtuous <j>is far from the wicked.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.47:3.5",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.9, 2.6, 3.4: 'dhamma' of the good and the bad could mean what they teach or, more broadly, their nature or way of living. I chose 'teaching', the house word, which also agrees with Sujato.",
+      "3.1 and 3.3: 'sataṁ samāgamo' could mean good people coming together with each other, or anyone's keeping company with good people. I read it as good people coming together, and likewise for the bad.",
+      "3.1: 'abyāyika' is taken as 'not wearing away, not perishing', in contrast with 'khippaṁ veti' (soon passes away) in 3.3. Sujato has 'reliable' and 'fickle'.",
+      "The source gives no setting and does not name the speaker, so no opening line such as 'The Buddha said to the monks' was added. The published talks usually have one, so an editor may want to supply it.",
+      "In 1.9, 2.6 and 3.4, does \"dhamma\" (satañca dhammo asatañca dhammo) mean the teaching of good and bad people, or their nature, qualities or way of living? The draft's \"teaching\" is well supported, but the verse about how they come together (samāgamo) could also suit \"ways\".",
+      "The subtitle says the list ends \"with good people and bad people\", but the fourth pair is their teachings (dhammo). Consider \"ending with the teachings of good people and bad people\". This is outside the passages, so it is not listed as a correction."
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "uid": "sn48.4",
+  "status": "AI draft, not reviewed",
+  "title": "Five Strengths and a Fully Awakened Monk",
+  "subtitle": "The Buddha names five abilities, and says who is free of holding on to them. Told in plain modern English.",
+  "pali_name": "Paṭhamaarahantasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "wisdom",
+    "faith",
+    "mindfulness",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:52:26.633Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.085,
+    "output_tokens": 2289
+  },
+  "passages": [
+    {
+      "from": "sn48.4:1.1",
+      "to": "sn48.4:1.3",
+      "en": "The Buddha said to the monks:\n\n\"There are these five abilities. Which five?\n\n1. Faith\n2. Energy\n3. Mindfulness\n4. A deeply focused mind\n5. Wisdom\n\n*(These are often called the Five Spiritual Faculties.)*",
+      "pali": "“Pañcimāni, bhikkhave, indriyāni. Katamāni pañca? Saddhindriyaṁ, vīriyindriyaṁ, satindriyaṁ, samādhindriyaṁ, paññindriyaṁ.",
+      "sujato": "“Mendicants, there are these five faculties. What five? The faculties of faith, energy, mindfulness, immersion, and wisdom."
+    },
+    {
+      "from": "sn48.4:1.4",
+      "to": "sn48.4:1.5",
+      "en": "\"Take a noble disciple who has understood these five abilities as they really are: what's enjoyable about them, what's wrong with them, and how to get free of them. When he has understood this, and is free because he no longer clings, he is called a fully awakened monk.\n\n\"Everything that clouded his mind has ended. He has lived the holy life and done what had to be done. He has put down the burden and reached his own true goal. The chains that tied him to being born again are completely gone. He has been truly set free by knowing things rightly.\"\n\n*(The original says \"an arahant,\" the word for someone who is fully awakened.)*",
+      "pali": "Yato kho, bhikkhave, ariyasāvako imesaṁ pañcannaṁ indriyānaṁ assādañca ādīnavañca nissaraṇañca yathābhūtaṁ viditvā anupādāvimutto hoti— ayaṁ vuccati, bhikkhave, bhikkhu arahaṁ khīṇāsavo vusitavā katakaraṇīyo ohitabhāro anuppattasadattho parikkhīṇabhavasaṁyojano sammadaññāvimutto”ti.",
+      "sujato": "A noble disciple comes to be freed by not grasping after truly understanding these five faculties’ gratification, drawback, and escape. Such a mendicant is called a perfected one, with defilements ended, who has completed the spiritual journey, done what had to be done, laid down the burden, achieved their heart’s goal, utterly ended the fetter of continued existence, and is rightly freed through enlightenment.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn48.4:1.6",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn48.4:1.4",
+        "problem": "The last line split one idea into two separate facts (\"He knows things rightly, and he is free\"), losing that he is freed through right and final knowledge; \"seen\" was also loose for \"viditvā\" (having understood), and \"ended the chains that tie him to further existence\" was stiff.",
+        "pali": "yathābhūtaṁ viditvā anupādāvimutto hoti; parikkhīṇabhavasaṁyojano sammadaññāvimutto",
+        "before": "\"Take a noble disciple who has seen these five abilities as they really are: what's enjoyable about them, what's wrong with them, and how to get free of them. When he has seen this, and is free because he no longer clings, he is called a fully awakened monk.\n\n\"Everything that clouded his mind has ended. He has lived the holy life and done what had to be done. He has put down the burden and reached his own true goal. He has completely ended the chains that tie him to further existence. He knows things rightly, and he is free.\"\n\n*(The original says \"an arahant,\" the word for someone who is fully awakened.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli has no opening narration in this segment set. 'The Buddha said to the monks' is supplied from the address 'bhikkhave', as in the published talks.",
+      "'Indriya' (faculty) has no house word. I used 'abilities' in the text and 'strengths' in the title. 'Strengths' could be confused with the five powers (bala), so the title may need changing.",
+      "'Anupādāvimutto' is read as 'freed through not clinging'. The clinging has no stated object in the Pāli, though the subtitle links it to the five abilities.",
+      "'Āsava' (in khīṇāsavo) has no house word. 'Everything that clouded his mind' is a loose rendering; the literal image is of outflows or taints.",
+      "'Sadattha' can be read as 'one's own goal' (sa + attha) or 'the true goal' (sad + attha). 'His own true goal' covers both.",
+      "'Sammadaññāvimutto' is read as 'freed through right final knowledge'. The English 'He knows things rightly, and he is free' states the causal link less strongly than the Pāli.",
+      "\"Sadattha\" in \"anuppattasadattho\" can be read as \"one's own goal\" (sa + attha) or \"the true goal\" (sad + attha). The draft's \"his own true goal\" blends both. Should it settle on one?",
+      "\"Bhavasaṁyojana\" is literally the fetter of existence or becoming. Is \"the chains that tied him to being born again\" close enough, or should it keep the wider sense of continued existence?"
+    ]
+  }
+}

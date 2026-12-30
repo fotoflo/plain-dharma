@@ -1,0 +1,60 @@
+{
+  "uid": "thag1.87",
+  "status": "AI draft, not reviewed",
+  "title": "Paviṭṭha: No More Lives to Come",
+  "subtitle": "A four-line poem by the monk Paviṭṭha, about the end of being born again and again. Told in plain modern English.",
+  "pali_name": "Paviṭṭhattheragāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "rebirth",
+    "freedom",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:12:04.108Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0638,
+    "output_tokens": 1588
+  },
+  "passages": [
+    {
+      "from": "thag1.87:1.1",
+      "to": "thag1.87:1.4",
+      "en": "> \"Body, feelings, perceptions, impulses, awareness:  \n> I've seen them as they really are.  \n> Every kind of existence is broken apart.  \n> The round of birth after birth is over.  \n> Now there is no other life to come.\"\n\n*(The first line spells out one Pāli word, khandhā: the five things we take ourselves to be.)*",
+      "pali": "“Khandhā diṭṭhā yathābhūtaṁ, bhavā sabbe padālitā; Vikkhīṇo jātisaṁsāro, natthi dāni punabbhavo”ti.",
+      "sujato": "The aggregates are seen as they truly are; all rebirths are shattered; transmigration through births is finished; now there’ll be no more future lives."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.87:1.5",
+      "pali": "… Paviṭṭho thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.87:1.1",
+        "problem": "The last line turns punabbhavo (existing again, another life) into the vague \"becoming\", which hides the plain statement that there is no rebirth and would puzzle a new reader.",
+        "pali": "natthi dāni punabbhavo",
+        "before": "> \"Body, feelings, perceptions, impulses, awareness:  \n> I've seen them as they really are.  \n> Every kind of existence is broken apart.  \n> The round of birth after birth is over.  \n> Now there is no more becoming.\"\n\n*(The first line spells out one Pāli word, khandhā: the five things we take ourselves to be.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli of 1.1 is passive and names no one who sees ('the khandhas are seen as they really are'). I used 'I've seen', since the verse is traditionally Paviṭṭha's own declaration of awakening. An impersonal version would be 'are seen as they really are'.",
+      "The Pāli says only 'khandhā'. I named all five so a new reader can follow, which turns four lines of verse into five. Is that acceptable, or would you prefer 'the five parts of a person'?",
+      "'Bhavā sabbe' (1.2) can mean all states of existence or, as Sujato takes it, all rebirths. I chose 'every kind of existence', which keeps the plural and stays distinct from 'punabbhavo' in 1.4.",
+      "'Punabbhavo' (1.4) is literally 'again-becoming', meaning another life. I used 'no more becoming' to echo the wording in the published talks. 'No more lives to come' would be plainer, and the title already says it.",
+      "In line 2, bhavā sabbe could mean every kind or realm of existence (as in the draft) or all one's own future lives (as Sujato takes it). The draft's reading is kept; a Pāli reader may want to confirm it."
+    ]
+  }
+}

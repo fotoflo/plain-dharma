@@ -1,0 +1,68 @@
+{
+  "uid": "sn19.20",
+  "status": "AI draft, not reviewed",
+  "title": "The Bad Novice Monk",
+  "subtitle": "Moggallāna sees a burning figure in the air, and the Buddha says who he used to be. Told in plain modern English.",
+  "pali_name": "Pāpasāmaṇerasutta",
+  "category": "Life and death",
+  "tags": [
+    "karma",
+    "rebirth",
+    "heaven and hell"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:51:31.700Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1097,
+    "output_tokens": 3833
+  },
+  "passages": [
+    {
+      "from": "sn19.20:1.1",
+      "to": "sn19.20:1.2",
+      "en": "Moggallāna said, \"I saw a young novice going by up in the air. His outer robe was on fire, blazing and glowing. So were his bowl, his belt, and his body. He was screaming in pain.\n\n\"I thought, 'How strange! How astonishing! To think there could be a being like that, a spirit like that, a life like that!'\"\n\n*(Moggallāna was one of the Buddha's two chief disciples, known for his psychic powers.)*",
+      "pali": "“Addasaṁ sāmaṇeraṁ vehāsaṁ gacchantaṁ. Tassa saṅghāṭipi ādittā …pe…",
+      "sujato": "“I saw a novice monk flying through the air. His outer robe was burning …” …"
+    },
+    {
+      "from": "sn19.20:1.3",
+      "to": "sn19.20:1.3",
+      "en": "The Buddha said to the monks, \"He used to be a bad novice monk, in the time when the Buddha Kassapa was teaching. Because of what he did, he burned in hell for many years, many hundreds of years, many thousands of years, many hundreds of thousands of years. Now, because of what's still left of the result of those same actions, he has a life like this.\"\n\n*(Kassapa was the Buddha before this one, long ago.)*",
+      "pali": "pāpasāmaṇero ahosi …pe….",
+      "sujato": "“He used to be a bad novice monk …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn19.20:1.4",
+      "pali": "Dasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn19.20:1.1",
+        "problem": "The opening sentence repeats Sujato's wording exactly (\"I saw a novice monk flying through the air\"), and gacchantaṁ only says he was going, not flying.",
+        "pali": "Addasaṁ sāmaṇeraṁ vehāsaṁ gacchantaṁ.",
+        "before": "Moggallāna said, \"I saw a novice monk flying through the air. His outer robe was on fire, blazing and glowing. So were his bowl, his belt, and his body. He was screaming in pain.\n\n\"I thought, 'How amazing! How incredible! To think there could be a being like that, a spirit like that, a life like that!'\"\n\n*(Moggallāna was one of the Buddha's two chief disciples, known for his psychic powers.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is heavily abbreviated (…pe…). The missing words (the bowl, belt and body on fire, the screaming, Moggallāna's amazement, the Buddha Kassapa's time, and the years in hell) are filled in from memory of the parallel talks in the same chapter, especially SN 19.17 and SN 19.1. Please check them against that text.",
+      "The speakers are not named in these segments. Moggallāna and the Buddha are supplied from the frame story in SN 19.1. That frame (Moggallāna smiling on the way down from Vulture Peak, Lakkhaṇa's question, and the Buddha saying he had seen such beings too) is left out here. Should each short talk in this chapter include it?",
+      "'Yakkha' in the filled-in passage is translated as 'spirit'. It could also be kept as 'yakkha' with a note.",
+      "'Paccitvā' in the filled-in passage is translated as 'burned' in hell. The verb literally means to be cooked or boiled, and is also used for being tormented there.",
+      "The source is heavily abbreviated (…pe…). The draft fills in the bowl, belt, body, screaming, Moggallāna's thought, Kassapa's time and the years in hell from the parallel talks in this chapter (SN 19.17 and 19.21). A Pāli reader should confirm those expansions against the full text.",
+      "In the full pattern of this chapter, the Buddha first says that his disciples can see such things, and that he had seen this being himself but didn't speak of it because people might not have believed him. The draft leaves this out. Should it be restored here, or is it enough that the fuller talks in the chapter include it?"
+    ]
+  }
+}

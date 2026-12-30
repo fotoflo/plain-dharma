@@ -1,0 +1,68 @@
+{
+  "uid": "an6.109",
+  "status": "AI draft, not reviewed",
+  "title": "Three Thoughts to Let Go Of",
+  "subtitle": "Three kinds of harmful thought, and the three kinds to grow so you can let them go. Told in plain modern English.",
+  "pali_name": "Vitakkasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "anger",
+    "violence",
+    "kindness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:50:03.097Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0718,
+    "output_tokens": 1627
+  },
+  "passages": [
+    {
+      "from": "an6.109:1.1",
+      "to": "an6.109:1.4",
+      "en": "\"Monks, there are these three things. Which three?\n\n1. Thoughts of wanting pleasure\n2. Thoughts of ill will\n3. Thoughts of cruelty\n\n\"Those are the three things.",
+      "pali": "“Tayome, bhikkhave, dhammā. Katame tayo? Kāmavitakko, byāpādavitakko, vihiṁsāvitakko. Ime kho, bhikkhave, tayo dhammā.",
+      "sujato": "“Mendicants, there are these three things. What three? Sensual, malicious, and cruel thoughts. These are the three things."
+    },
+    {
+      "from": "an6.109:1.5",
+      "to": "an6.109:1.8",
+      "en": "\"To give up these three things, there are three things to develop. Which three?\n\n1. To give up thoughts of wanting pleasure, develop thoughts of letting go.\n2. To give up thoughts of ill will, develop thoughts of goodwill.\n3. To give up thoughts of cruelty, develop thoughts of doing no harm.\n\n\"To give up those three things, these are the three things to develop.\"",
+      "pali": "Imesaṁ kho, bhikkhave, tiṇṇaṁ dhammānaṁ pahānāya tayo dhammā bhāvetabbā. Katame tayo? Kāmavitakkassa pahānāya nekkhammavitakko bhāvetabbo, byāpādavitakkassa pahānāya abyāpādavitakko bhāvetabbo, vihiṁsāvitakkassa pahānāya avihiṁsāvitakko bhāvetabbo. Imesaṁ kho, bhikkhave, tiṇṇaṁ dhammānaṁ pahānāya ime tayo dhammā bhāvetabbā”ti.",
+      "sujato": "To give up these three things you should develop three things. What three? You should develop thoughts of renunciation to give up sensual thoughts, thoughts of good will to give up malicious thoughts, and thoughts of harmlessness to give up cruel thoughts. These are the three things you should develop to give up those three things.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.109:1.9",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an6.109:1.5",
+        "problem": "\"Thoughts of giving pleasure up\" first reads as \"giving pleasure\", the opposite of the meaning, and it narrows nekkhamma, which the published talk on the same thoughts (MN 19) calls \"letting go\"; pahāna becomes \"give up\" so the two words stay distinct.",
+        "pali": "Kāmavitakkassa pahānāya nekkhammavitakko bhāvetabbo",
+        "before": "\"To let go of these three things, there are three things to develop. Which three?\n\n1. To let go of thoughts of wanting pleasure, develop thoughts of giving pleasure up.\n2. To let go of thoughts of ill will, develop thoughts of goodwill.\n3. To let go of thoughts of cruelty, develop thoughts of doing no harm.\n\n\"To let go of those three things, these are the three things to develop.\""
+      }
+    ],
+    "open_questions": [
+      "Kāmavitakka is given as 'thoughts of wanting pleasure', where the published 'Two Kinds of Thought' has 'thoughts of wanting'. 'Pleasure' was added because kāma means pleasures of the senses, not wanting in general. Should the two talks match?",
+      "Nekkhamma is given as 'giving pleasure up', to keep it the exact opposite of kāma. The word also suggests leaving home life to become a monk or nun, which this wording doesn't show. The published 'Two Kinds of Thought' has 'letting go', but that phrase is used here for pahāna.",
+      "Abyāpāda is literally 'non-ill-will'. It is given as 'goodwill', following the published 'Two Kinds of Thought'.",
+      "Nekkhamma means renunciation: turning away from sense pleasures, with an echo of leaving home. Is \"letting go\" (used in the published MN 19) specific enough here, where it is the direct opposite of kāma?",
+      "The published MN 19 translates kāmavitakka as \"thoughts of wanting\", while this draft has \"thoughts of wanting pleasure\". The draft is closer to kāma, but should the two talks match?"
+    ]
+  }
+}

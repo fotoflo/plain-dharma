@@ -1,0 +1,70 @@
+{
+  "uid": "sn45.25",
+  "status": "AI draft, not reviewed",
+  "title": "A Bad Person and a Good Person",
+  "subtitle": "The Buddha describes two kinds of people by the same eight things, done wrong or done right. Told in plain modern English.",
+  "pali_name": "Paṭhamaasappurisasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:18:23.015Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0793,
+    "output_tokens": 1820
+  },
+  "passages": [
+    {
+      "from": "sn45.25:1.1",
+      "to": "sn45.25:1.3",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, I'll teach you about the bad person and the good person. Listen.",
+      "pali": "Sāvatthinidānaṁ. “Asappurisañca vo, bhikkhave, desessāmi, sappurisañca. Taṁ suṇātha.",
+      "sujato": "At Sāvatthī. “Mendicants, I will teach you an untrue person and a true person. Listen …"
+    },
+    {
+      "from": "sn45.25:1.4",
+      "to": "sn45.25:1.6",
+      "en": "\"What is a bad person? It's someone who does eight things the wrong way:\n\n1. They see things wrongly.\n2. They live with the wrong intentions.\n3. They speak wrongly.\n4. They act wrongly.\n5. They earn their living in a wrong way.\n6. They make the wrong kind of effort.\n7. They're mindful in the wrong way.\n8. They focus in the wrong way.\n\n\"That's what is called a bad person.",
+      "pali": "Katamo ca, bhikkhave, asappuriso? Idha, bhikkhave, ekacco micchādiṭṭhiko hoti, micchāsaṅkappo, micchāvāco, micchākammanto, micchāājīvo, micchāvāyāmo, micchāsati, micchāsamādhi— ayaṁ vuccati, bhikkhave, asappuriso.",
+      "sujato": "And what is an untrue person? It’s someone who has wrong view, wrong purpose, wrong speech, wrong action, wrong livelihood, wrong effort, wrong mindfulness, and wrong immersion. This is called an untrue person."
+    },
+    {
+      "from": "sn45.25:2.1",
+      "to": "sn45.25:2.3",
+      "en": "\"And what is a good person? It's someone who does those eight things the right way:\n\n1. They see clearly.\n2. They live with intention.\n3. They speak honestly.\n4. They act decently.\n5. They earn a living that does no harm.\n6. They make steady effort.\n7. They stay mindful.\n8. They focus deeply.\n\n\"That's what is called a good person.\"\n\n*(These eight are often called the Noble Eightfold Path: Right View, Right Intention, Right Speech, Right Action, Right Livelihood, Right Effort, Right Mindfulness, and Right Concentration.)*",
+      "pali": "Katamo ca, bhikkhave, sappuriso? Idha, bhikkhave, ekacco sammādiṭṭhiko hoti, sammāsaṅkappo, sammāvāco, sammākammanto, sammāājīvo, sammāvāyāmo, sammāsati, sammāsamādhi— ayaṁ vuccati, bhikkhave, sappuriso”ti.",
+      "sujato": "And what is a true person? It’s someone who has right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion. This is called a true person.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn45.25:2.4",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn45.25:1.1",
+        "problem": "The quotation is closed after \"Listen.\" although the Buddha keeps speaking without a break into the next passage, so the closing quote mark wrongly suggests that his speech ends or the speaker changes.",
+        "pali": "Taṁ suṇātha. Katamo ca, bhikkhave, asappuriso? (the speech only closes at 2.3: sappuriso”ti)",
+        "before": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, I'll teach you about the bad person and the good person. Listen.\""
+      }
+    ],
+    "open_questions": [
+      "Asappurisa / sappurisa: Sujato has 'untrue person' and 'true person'. The sense could be 'true' (sat as real or genuine) or 'good' (sat as good, worthy). I chose 'bad person' and 'good person' as the plainest standard sense, but the same words 'bad' and 'good' are also the house words for akusala and kusala, which are different terms.",
+      "The Pāli lists the eight factors with only 'wrong' (micchā) and 'right' (sammā) before each. 'Does eight things the wrong way / the right way' and the count of eight are added as a frame for the numbered lists. The house wording for the right factors also hides the exact wrong/right pairing, so the frame and the note are there to keep it visible.",
+      "The Pāli opening is only 'Sāvatthinidānaṁ' (set at Sāvatthī). I filled it out with the Buddha speaking to the monks, which is implied by the address 'bhikkhave'."
+    ]
+  }
+}

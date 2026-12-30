@@ -1,0 +1,80 @@
+{
+  "uid": "sn18.5",
+  "status": "AI draft, not reviewed",
+  "title": "Do Feelings Last?",
+  "subtitle": "The Buddha asks his son Rāhula about the feelings that come through the six senses. Told in plain modern English.",
+  "pali_name": "Vedanāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "not-self",
+    "suffering",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:45:55.639Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0928,
+    "output_tokens": 2439
+  },
+  "passages": [
+    {
+      "from": "sn18.5:1.1",
+      "to": "sn18.5:1.1",
+      "en": "The Buddha was staying at Sāvatthī. He asked his son, the monk Rāhula:",
+      "pali": "Sāvatthiyaṁ viharati.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn18.5:1.2",
+      "to": "sn18.5:1.4",
+      "en": "\"What do you think, Rāhula? When your eyes make contact with something, a feeling comes from it. Does that feeling last, or does it change?\"\n\n\"It changes, sir.\"\n\n\"And if something changes, is it suffering or happiness?\"\n\n\"Suffering, sir.\"\n\n\"If something changes, and it's suffering, and it's bound to fall apart, does it make sense to look at it and say, 'This is mine, this is what I am, this is my self'?\"\n\n\"No, sir.\"",
+      "pali": "“Taṁ kiṁ maññasi, rāhula, cakkhusamphassajā vedanā niccā vā aniccā vā”ti? “Aniccā, bhante” …",
+      "sujato": "“What do you think, Rāhula? Is feeling born of eye contact permanent or impermanent?” “Impermanent, sir.” …"
+    },
+    {
+      "from": "sn18.5:1.5",
+      "to": "sn18.5:1.10",
+      "en": "The Buddha asked the same questions about the feelings that come from contact through the ears, the nose, the tongue, and the body. Then he asked:\n\n\"What about the feeling that comes from contact through the mind? Does it last, or does it change?\"\n\n\"It changes, sir.\"\n\nAnd Rāhula answered the other questions the same way: it's suffering, and it makes no sense to call it \"mine,\" \"what I am,\" or \"my self.\"",
+      "pali": "“sotasamphassajā vedanā …pe… ghānasamphassajā vedanā … jivhāsamphassajā vedanā … kāyasamphassajā vedanā … manosamphassajā vedanā niccā vā aniccā vā”ti? “Aniccā, bhante” …",
+      "sujato": "“… feeling born of ear contact … feeling born of nose contact … feeling born of tongue contact … feeling born of body contact … Is feeling born of mind contact permanent or impermanent?” “Impermanent, sir.” …"
+    },
+    {
+      "from": "sn18.5:1.11",
+      "to": "sn18.5:1.11",
+      "en": "\"When a noble student who has learned the teaching sees this, Rāhula, they lose their taste for the feelings that come from contact through the eyes, the ears, the nose, the tongue, the body, and the mind.\n\n\"When they lose their taste for them, wanting fades away. When wanting fades away, they're free. And when they're free, they know they're free. They know: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "“evaṁ passaṁ, rāhula, sutavā ariyasāvako cakkhusamphassajāya vedanāyapi nibbindati …pe… sota … ghāna … jivhā … kāya … manosamphassajāya vedanāyapi nibbindati …pe…",
+      "sujato": "“Seeing this, a learned noble disciple grows disillusioned with feeling born of eye contact, ear contact, nose contact, tongue contact, body contact, and mind contact. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn18.5:1.12",
+      "pali": "pajānātī”ti."
+    },
+    {
+      "id": "sn18.5:1.13",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli here abbreviates heavily. The questions about suffering and self, and the ending about wanting fading and being free, are filled in from the standard full pattern, given in the first talk of this chapter (SN 18.1). Check them against that talk.",
+      "The source only says 'he was staying at Sāvatthī'. The Buddha is supplied as the speaker, and Rāhula is identified as his son and a monk from common knowledge.",
+      "'Nibbindati' (Sujato: 'grows disillusioned') is given as 'lose their taste for'. It could also be 'grow weary of' or 'stop delighting in'. The choice should match the other talks in this chapter.",
+      "'Aniccā' is given as 'it changes' rather than 'impermanent', matching the published Not-Self talk.",
+      "The Pāli here abbreviates the follow-up questions and the ending (… and …pe…). The draft fills them in with the standard wording, apparently that of the first talk in this collection (SN 18.1). That text was not supplied here, so please confirm the expansion against it.",
+      "\"Lose their taste for\" is used for nibbindati, which is also read more strongly as being disenchanted with or weary of something. Is the milder wording strong enough, and does it match the other Rāhula talks in this collection?"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "uid": "an4.31",
+  "status": "AI draft, not reviewed",
+  "title": "Four Wheels",
+  "subtitle": "The Buddha names four things that soon bring gods and humans great wealth. Told in plain modern English.",
+  "pali_name": "Cakkasutta",
+  "category": "Everyday life",
+  "tags": [
+    "money",
+    "friendship",
+    "karma",
+    "happiness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:57:36.527Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0916,
+    "output_tokens": 2450
+  },
+  "passages": [
+    {
+      "from": "an4.31:1.1",
+      "to": "an4.31:1.2",
+      "en": "\"Monks, there are four wheels. When gods and humans have them, the four wheels roll, and before long their wealth grows great and plentiful. Which four?",
+      "pali": "“Cattārimāni, bhikkhave, cakkāni, yehi samannāgatānaṁ devamanussānaṁ catucakkaṁ vattati, yehi samannāgatā devamanussā nacirasseva mahantattaṁ vepullattaṁ pāpuṇanti bhogesu. Katamāni cattāri?",
+      "sujato": "“Mendicants, there are these four situations. When these situations come about, any god or human who takes advantage of them will soon acquire great and abundant wealth. What four?"
+    },
+    {
+      "from": "an4.31:1.3",
+      "to": "an4.31:1.3",
+      "en": "1. Living in a good place\n2. Relying on good people\n3. Setting yourself in the right direction\n4. Having done good in the past",
+      "pali": "Patirūpadesavāso, sappurisāvassayo, attasammāpaṇidhi, pubbe ca katapuññatā—",
+      "sujato": "Living in a suitable region, relying on true persons, being rightly resolved in oneself, and past merit."
+    },
+    {
+      "from": "an4.31:1.4",
+      "to": "an4.31:1.4",
+      "en": "\"Those are the four wheels. When gods and humans have them, the four wheels roll, and before long their wealth grows great and plentiful.",
+      "pali": "Imāni kho, bhikkhave, cattāri cakkāni, yehi samannāgatānaṁ devamanussānaṁ catucakkaṁ vattati, yehi samannāgatā devamanussā nacirasseva mahantattaṁ vepullattaṁ pāpuṇanti bhogesūti.",
+      "sujato": "These are the four situations. When these situations come about, any god or human who takes advantage of them will soon acquire great and abundant wealth."
+    },
+    {
+      "from": "an4.31:2.1",
+      "to": "an4.31:2.6",
+      "en": "> \"Live in a good place,  \n> make friends with the noble ones,  \n> be set in the right direction,  \n> and have good deeds behind you:  \n> then grain, riches, fame, a good name,  \n> and happiness come rolling in.\"",
+      "pali": "Patirūpe vase dese, ariyamittakaro siyā; Sammāpaṇidhisampanno, pubbe puññakato naro; Dhaññaṁ dhanaṁ yaso kitti, sukhañcetaṁdhivattatī”ti.",
+      "sujato": "When a man lives in a suitable region, making friends with noble ones, possessing right resolve, and having merit from the past, grain, riches, fame, reputation, and happiness come to them.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.31:2.7",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.31:1.4",
+        "problem": "The italic note adds an explanation the Pāli does not give (results \"in this life or in another one\") without naming a hidden term, and the quotation closes here although the Buddha is still speaking in the verse that follows.",
+        "pali": "Imāni kho, bhikkhave, cattāri cakkāni … nacirasseva mahantattaṁ vepullattaṁ pāpuṇanti bhogesūti.",
+        "before": "\"Those are the four wheels. When gods and humans have them, the four wheels roll, and before long their wealth grows great and plentiful.\n\n*(\"Good in the past\" means deeds that bring good results later, in this life or in another one.)*"
+      }
+    ],
+    "open_questions": [
+      "Cakka literally means 'wheel'. Sujato translates it as 'situations'. I kept 'wheels' because the Pāli verb vattati ('rolls, turns') goes with it, and the closing verse seems to pick up the same image with adhivattati.",
+      "Catucakkaṁ vattati could mean that the four wheels roll, or that a four-wheeled vehicle (such as a carriage) rolls along. I chose the first, since the text goes on to list four separate wheels.",
+      "Adhivattati in the last line may simply mean 'come to' a person, as Sujato has it. 'Come rolling in' brings out the wheel image, which is an interpretation.",
+      "Patirūpa means 'suitable' or 'fitting'. I used 'a good place' for plainness. The Pāli here does not say what makes a place suitable.",
+      "The verse says naro ('a man' or 'a person'). I used a general 'you', since the prose applies the teaching to gods and humans.",
+      "The note on 'good in the past' explains puñña (merit). The sutta itself does not say whether the past deeds belong to this life or earlier ones.",
+      "pubbe ca katapuññatā: \"in the past\" is often taken to mean merit made in past lives, but pubbe only says \"before\". The draft leaves it open. Should a note name the term \"merit\" (puñña) or mention past lives?",
+      "catucakkaṁ vattati: this may mean simply that the four wheels roll, or that a four-wheeled vehicle (an image for prosperity) rolls along for them. The draft takes the first reading.",
+      "patirūpadesa is literally a \"suitable\" or \"fitting\" place. Is \"a good place\" close enough, or would \"the right place\" be better in both the list and the verse?"
+    ]
+  }
+}

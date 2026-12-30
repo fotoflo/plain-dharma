@@ -1,0 +1,76 @@
+{
+  "uid": "ud2.9",
+  "status": "AI draft, not reviewed",
+  "title": "In Someone Else's Hands",
+  "subtitle": "Visākhā has business with the king, and it doesn't go the way she wanted. Told in plain modern English.",
+  "pali_name": "Visākhāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "freedom",
+    "happiness",
+    "kings"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:08:43.186Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0942,
+    "output_tokens": 2306
+  },
+  "passages": [
+    {
+      "from": "ud2.9:1.1",
+      "to": "ud2.9:1.4",
+      "en": "The Buddha was staying near Sāvatthī, in the Eastern Monastery, in the mansion of Visākhā, who was known as Migāra's mother.\n\nAt that time Visākhā had some business that depended on Pasenadi, the king of Kosala. But the king didn't settle it the way she wanted.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati pubbārāme migāramātupāsāde. Tena kho pana samayena visākhāya migāramātuyā kocideva attho raññe pasenadimhi kosale paṭibaddho hoti. Taṁ rājā pasenadi kosalo na yathādhippāyaṁ tīreti.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in the stilt longhouse of Migāra’s mother in the Eastern Monastery. Now at that time Visākhā was caught up in some business with King Pasenadi. But the king’s settlement did not meet her expectations."
+    },
+    {
+      "from": "ud2.9:2.1",
+      "to": "ud2.9:2.5",
+      "en": "So in the middle of the day she went to the Buddha, bowed, and sat down respectfully to one side.\n\n\"Visākhā,\" said the Buddha, \"where are you coming from in the middle of the day?\"\n\n\"Sir, I have some business that depends on King Pasenadi, and he isn't settling it the way I want.\"",
+      "pali": "Atha kho visākhā migāramātā divā divassa yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinnaṁ kho visākhaṁ migāramātaraṁ bhagavā etadavoca: “handa kuto nu tvaṁ, visākhe, āgacchasi divā divassā”ti? “Idha me, bhante, kocideva attho raññe pasenadimhi kosale paṭibaddho; taṁ rājā pasenadi kosalo na yathādhippāyaṁ tīretī”ti.",
+      "sujato": "Then, in the middle of the day, she went to the Buddha, bowed, and sat down. The Buddha said to her: “So, Visākhā, where are you coming from in the middle of the day?” “Sir, I am caught up in some business with King Pasenadi. But the king’s settlement did not meet my expectations.”"
+    },
+    {
+      "from": "ud2.9:3.1",
+      "to": "ud2.9:4.4",
+      "en": "The Buddha understood what this meant, and he spoke this verse from the heart:\n\n> \"Everything in someone else's hands is suffering.  \n> Everything in your own hands is happiness.  \n> People are troubled by what they share,  \n> because ties are hard to get free of.\"",
+      "pali": "Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Sabbaṁ paravasaṁ dukkhaṁ, sabbaṁ issariyaṁ sukhaṁ; Sādhāraṇe vihaññanti, yogā hi duratikkamā”ti.",
+      "sujato": "Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment: “All under another’s control is suffering, all under one’s own authority is pleasing; what’s shared is stressful for both parties, for yokes are hard to escape.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud2.9:4.5",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ud2.9:1.1",
+        "problem": "\"Longhouse\" is Sujato's distinctive word for pāsāda, and it is not an everyday word; the Pāli means a large, grand building.",
+        "pali": "pubbārāme migāramātupāsāde",
+        "before": "The Buddha was staying near Sāvatthī, in the Eastern Monastery, in the longhouse of Visākhā, who was known as Migāra's mother.\n\nAt that time Visākhā had some business that depended on Pasenadi, the king of Kosala. But the king didn't settle it the way she wanted."
+      }
+    ],
+    "open_questions": [
+      "4.3 sādhāraṇe vihaññanti: 'sādhāraṇe' is read as a locative, 'in regard to what is shared', with an unstated plural subject ('people'). Sujato has 'stressful for both parties'; the Pāli doesn't say 'both'. The commentary, as I recall it, takes this as a shared matter still to be settled, which should be checked.",
+      "4.4 yogā: this can mean ties or yokes in general, or the technical set of four yokes (sense pleasure, continued existence, views, ignorance). 'Ties' is used to keep both readings open.",
+      "4.2 issariya: literally 'mastery' or 'authority'. 'In your own hands' was chosen as the opposite of paravasa, 'under another's power'. It could also refer to worldly power or to mastery of one's own mind.",
+      "1.2: the Pāli says only 'the longhouse of Migāra's mother'. Visākhā is named here because 1.3 identifies her by that same title. Migāra was traditionally her father-in-law, which the translation doesn't explain.",
+      "ud2.9:4.3: sādhāraṇe vihaññanti has no stated subject. The draft takes it as people being troubled over what they share. It could also mean being troubled when a matter is shared with, and so depends on, others. Is the draft's reading the best one?",
+      "ud2.9:4.4: yogā literally means yokes or bonds, and can be the technical set of four (sensual desire, existence, views, ignorance). The draft's \"ties\" could be heard as only social ties. Should it be \"yokes\" or \"chains\", or have a short note?"
+    ]
+  }
+}

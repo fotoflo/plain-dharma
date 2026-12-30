@@ -1,0 +1,64 @@
+{
+  "uid": "sn1.74",
+  "status": "AI draft, not reviewed",
+  "title": "The Best Thing That Rises, the Best Thing That Falls",
+  "subtitle": "A four-part riddle in verse, answered in two different ways. Told in plain modern English.",
+  "pali_name": "Vuṭṭhisutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "community",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:50:20.310Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.088,
+    "output_tokens": 2377
+  },
+  "passages": [
+    {
+      "from": "sn1.74:1.1",
+      "to": "sn1.74:1.4",
+      "en": "> \"Of things that rise up, which is best?  \n> Of things that fall down, which is best?  \n> Of things that travel on foot, which is best?  \n> Of those who speak, who is best?\"",
+      "pali": "“Kiṁsu uppatataṁ seṭṭhaṁ, kiṁsu nipatataṁ varaṁ; Kiṁsu pavajamānānaṁ, kiṁsu pavadataṁ varan”ti.",
+      "sujato": "“What’s the best of things that rise? And what’s the finest thing to fall? And what of the things that go forth? And who’s the finest speaker?”"
+    },
+    {
+      "from": "sn1.74:2.1",
+      "to": "sn1.74:2.4",
+      "en": "> \"Of things that rise up, a seed is best.  \n> Of things that fall down, rain is best.  \n> Of things that travel on foot, cattle are best.  \n> Of those who speak, your own child is best.\"",
+      "pali": "“Bījaṁ uppatataṁ seṭṭhaṁ, vuṭṭhi nipatataṁ varā; Gāvo pavajamānānaṁ, putto pavadataṁ varo”ti.",
+      "sujato": "“A seed’s the best of things that rise. Rain’s the finest thing to fall. Cattle, of things that go forth. And a child is the finest speaker.”"
+    },
+    {
+      "from": "sn1.74:3.1",
+      "to": "sn1.74:3.4",
+      "en": "> \"Of things that rise up, knowledge is best.  \n> Of things that fall down, ignorance is best.  \n> Of things that travel on foot, the community of monks is best.  \n> Of those who speak, the Buddha is best.\"",
+      "pali": "“Vijjā uppatataṁ seṭṭhā, avijjā nipatataṁ varā; Saṅgho pavajamānānaṁ, buddho pavadataṁ varo”ti.",
+      "sujato": "“Knowledge is best of things that rise. Ignorance the finest thing to fall. The Saṅgha, of things that go forth. And the Buddha is the finest speaker.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli doesn't name the speakers. The commentary, as I recall it, has one god ask, another god give the first answer, and the Buddha give the second. I left the verses unattributed. Should a short italic note say this?",
+      "\"Pavajamānānaṁ\" can mean things that go forth or wander, and it echoes the word for leaving home to become a monk. I followed the commentary's sense, going on foot, because it fits both cattle and monks. The echo is lost in English.",
+      "\"Putto\" is literally \"son\" but can mean a child in general. I used \"your own child\" to show that it means someone's offspring, not just any young person. \"Your own\" is implied, not stated.",
+      "\"Saṅgho\" is given as \"the community of monks\", matching the published talks. It could also mean the wider community of awakened followers.",
+      "pavajamānānaṁ (1.3, 2.3, 3.3): the draft's \"travel on foot\" takes it as walking about, which suits both cattle and wandering monks. The word may also play on \"going forth\" into monastic life when the answer is the Saṅgha. Is it worth an italic note, or is the plain reading enough?",
+      "putto (2.4) is literally \"son\", and is often used for a child in general. The draft has \"your own child\", where \"your own\" brings out the family relationship that the bare word implies. Should it be \"son\" or \"child\"?",
+      "The Pāli does not name the speakers. The setting in this collection suggests that a god asks and the Buddha gives the last answer, and the second verse is usually taken as another god's reply. Should a short note say so, given that the verses themselves do not?"
+    ]
+  }
+}

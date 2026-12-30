@@ -1,0 +1,61 @@
+{
+  "uid": "an5.221",
+  "status": "AI draft, not reviewed",
+  "title": "Too Much Wandering",
+  "subtitle": "Five problems with always being on the road, and five good things about traveling in moderation. Told in plain modern English.",
+  "pali_name": "Paṭhamadīghacārikasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "friendship",
+    "sickness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:39:07.206Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.074,
+    "output_tokens": 1613
+  },
+  "passages": [
+    {
+      "from": "an5.221:1.1",
+      "to": "an5.221:1.4",
+      "en": "\"Monks, there are five problems with spending your life on long wanderings with no fixed plan. Which five?\n\n1. \"You don't hear teachings you haven't heard before.\n2. \"You don't get clear about the ones you have heard.\n3. \"You're unsure of yourself about some of what you've heard.\n4. \"You come down with a serious illness.\n5. \"You have no friends.\n\n\"Those are the five problems with spending your life on long wanderings with no fixed plan.",
+      "pali": "“Pañcime, bhikkhave, ādīnavā dīghacārikaṁ anavatthacārikaṁ anuyuttassa viharato. Katame pañca? Assutaṁ na suṇāti, sutaṁ na pariyodāpeti, sutenekaccena avisārado hoti, gāḷhaṁ rogātaṅkaṁ phusati, na ca mittavā hoti. Ime kho, bhikkhave, pañca ādīnavā dīghacārikaṁ anavatthacārikaṁ anuyuttassa viharato.",
+      "sujato": "“Mendicants, there are these five drawbacks for someone who likes long and aimless wandering. What five? You don’t learn new things. You don’t clarify what you’ve learned. You lack confidence in some things you have learned. You contract a severe illness. You don’t have any friends. These are the five drawbacks for someone who likes long and aimless wandering."
+    },
+    {
+      "from": "an5.221:2.1",
+      "to": "an5.221:2.4",
+      "en": "\"And there are five good things about wandering in moderation. Which five?\n\n1. \"You hear teachings you haven't heard before.\n2. \"You get clear about the ones you have heard.\n3. \"You're sure of yourself about some of what you've heard.\n4. \"You don't come down with a serious illness.\n5. \"You have friends.\n\n\"Those are the five good things about wandering in moderation.\"",
+      "pali": "Pañcime, bhikkhave, ānisaṁsā samavatthacāre. Katame pañca? Assutaṁ suṇāti, sutaṁ pariyodāpeti, sutenekaccena visārado hoti, na gāḷhaṁ rogātaṅkaṁ phusati, mittavā ca hoti. Ime kho, bhikkhave, pañca ānisaṁsā samavatthacāre”ti.",
+      "sujato": "There are these five benefits of a reasonable amount of wandering. What five? You learn new things. You clarify what you’ve learned. You have confidence in some things you have learned. You don’t contract severe illness. You have friends. These are the five benefits of a reasonable amount of wandering.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.221:2.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "sutenekaccena (1.3, 2.3): read as 'about some of what you've heard', with Sujato. In the positive list this sounds oddly limited; it could also be taken as 'through some of what you've heard'. The limit is kept in both lists because the Pāli has the same word in both.",
+      "anavatthacārika (1.1): read as wandering that is unsettled, without a fixed plan. Sujato has 'aimless'. It could also mean wandering without stopping to settle anywhere.",
+      "samavatthacāra (2.1): read as balanced or moderate wandering, in contrast with anavatthacārika. The word is rare, and it could instead stress wandering that is settled or well planned.",
+      "assuta / suta (1.3, 2.3): literally 'the unheard' and 'the heard'. 'Teachings' is supplied, since in this setting what a monk hears is the teaching.",
+      "anavatthacārika / samavatthacāra (1.1, 2.1): the Pāli sets up a pair, roughly 'unsettled' against 'settled' or 'measured' wandering. The draft has 'with no fixed plan' against 'in moderation', which are both defensible but do not read as direct opposites. Should the second be closer to 'settled, well-planned wandering'?",
+      "sutenekaccena (a)visārado (1.3, 2.3): the draft takes this as being unsure or sure about some of what you've heard. It could also be read as lacking or having confidence because of, or by means of, part of what you've heard. Is the draft's reading the one to keep?"
+    ]
+  }
+}

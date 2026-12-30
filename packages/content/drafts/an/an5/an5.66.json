@@ -1,0 +1,75 @@
+{
+  "uid": "an5.66",
+  "status": "AI draft, not reviewed",
+  "title": "Fit to Live With",
+  "subtitle": "Five qualities that make a monk fit to share his life with other monks. Told in plain modern English.",
+  "pali_name": "Sājīvasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "wisdom",
+    "focus",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:29:20.729Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0906,
+    "output_tokens": 2326
+  },
+  "passages": [
+    {
+      "from": "an5.66:1.1",
+      "to": "an5.66:1.2",
+      "en": "The Buddha said to the monks:\n\n\"A monk with five qualities is fit to share his life with the others who live the holy life with him. Which five?",
+      "pali": "“Pañcahi, bhikkhave, dhammehi samannāgato bhikkhu alaṁsājīvo sabrahmacārīnaṁ. Katamehi pañcahi?",
+      "sujato": "“Mendicants, a mendicant with five qualities is fit to share their life with their spiritual companions. What five?"
+    },
+    {
+      "from": "an5.66:1.3",
+      "to": "an5.66:1.7",
+      "en": "1. \"He has **good conduct** himself, and when the talk is about having good conduct, he answers the questions that are asked.\n2. \"He has **deep focus** himself, and when the talk is about having deep focus, he answers the questions that are asked.\n3. \"He has **wisdom** himself, and when the talk is about having wisdom, he answers the questions that are asked.\n4. \"He has **freedom** himself, and when the talk is about having freedom, he answers the questions that are asked.\n5. \"He himself has the **knowing and seeing that comes with freedom**, and when the talk is about having that, he answers the questions that are asked.",
+      "pali": "Idha, bhikkhave, bhikkhu attanā ca sīlasampanno hoti, sīlasampadāya kathāya ca kataṁ pañhaṁ byākattā hoti; attanā ca samādhisampanno hoti, samādhisampadāya kathāya ca kataṁ pañhaṁ byākattā hoti; attanā ca paññāsampanno hoti, paññāsampadāya kathāya ca kataṁ pañhaṁ byākattā hoti; attanā ca vimuttisampanno hoti, vimuttisampadāya kathāya ca kataṁ pañhaṁ byākattā hoti; attanā ca vimuttiñāṇadassanasampanno hoti, vimuttiñāṇadassanasampadāya kathāya ca kataṁ pañhaṁ byākattā hoti.",
+      "sujato": "A mendicant is personally accomplished in ethics, and answers questions posed when discussing accomplishment in ethics. They’re personally accomplished in immersion, and they answer questions posed when discussing accomplishment in immersion. They’re personally accomplished in wisdom, and they answer questions posed when discussing accomplishment in wisdom. They’re personally accomplished in freedom, and they answer questions posed when discussing accomplishment in freedom. They’re personally accomplished in the knowledge and vision of freedom, and they answer questions posed when discussing accomplishment in the knowledge and vision of freedom."
+    },
+    {
+      "from": "an5.66:1.8",
+      "to": "an5.66:1.8",
+      "en": "\"A monk with these five qualities is fit to share his life with the others who live the holy life with him.\"",
+      "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgato bhikkhu alaṁsājīvo sabrahmacārīnan”ti.",
+      "sujato": "A mendicant with these five qualities is fit to share their life with their spiritual companions.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.66:1.9",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.66:1.3",
+        "problem": "\"Accomplished in\" is stiff, scholarly English; in item 5 \"himself\" lands on the wrong words (\"that he is free himself\"); and \"he can answer\" turns the Pāli's plain statement that he answers into mere ability.",
+        "pali": "attanā ca vimuttiñāṇadassanasampanno hoti, vimuttiñāṇadassanasampadāya kathāya ca kataṁ pañhaṁ byākattā hoti",
+        "before": "1. \"He is accomplished in **good conduct** himself, and when the talk is about being accomplished in good conduct, he can answer the questions that are asked.\n2. \"He is accomplished in **deep focus** himself, and when the talk is about that, he can answer the questions that are asked.\n3. \"He is accomplished in **wisdom** himself, and when the talk is about that, he can answer the questions that are asked.\n4. \"He is accomplished in **freedom** himself, and when the talk is about that, he can answer the questions that are asked.\n5. \"He is accomplished in **knowing and seeing that he is free** himself, and when the talk is about that, he can answer the questions that are asked."
+      }
+    ],
+    "open_questions": [
+      "The Pāli gives no setting or speaker. 'The Buddha said to the monks' is supplied from the address 'bhikkhave', as in the published 'Trades' and 'Eight Excuses'.",
+      "'Kathāya ca kataṁ pañhaṁ byākattā hoti' is read as answering questions that come up in talk about each quality, which agrees with Sujato. It could also be read more loosely as answering questions put by way of such talk.",
+      "'Alaṁsājīvo' is read as 'fit to share his life with' (sājīva as living together). Sājīva can also mean a shared rule of life or training, and the related sutta AN 5.65 uses 'alaṁsākaccho', 'fit to hold a discussion with'.",
+      "alaṁsājīvo (1.1, 1.8): the draft takes sājīva as sharing a life together, as Sujato does. The commentary may instead explain it here as asking and answering questions together, which would fit the five items. Should a Pāli reader check this and confirm \"fit to share his life with\"?",
+      "vimuttiñāṇadassana (1.7): is this best put as the knowing and seeing that comes with freedom, or as knowing and seeing that one is free? The compound allows either, and the correction uses the first."
+    ]
+  }
+}

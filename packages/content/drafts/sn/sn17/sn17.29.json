@@ -1,0 +1,73 @@
+{
+  "uid": "sn17.29",
+  "status": "AI draft, not reviewed",
+  "title": "Fame Cuts to the Bone",
+  "subtitle": "The Buddha compares gifts, honor, and fame to a rough rope sawing through a leg. Told in plain modern English.",
+  "pali_name": "Rajjusutta",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "greed",
+    "pride"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:44:09.049Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0942,
+    "output_tokens": 2351
+  },
+  "passages": [
+    {
+      "from": "sn17.29:1.1",
+      "to": "sn17.29:1.3",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Gifts, honor, and fame are brutal, monks. They cut through your outer skin. Then they cut through the inner skin, then the flesh, then the sinews, then the bone. They don't stop until they reach the marrow, and there they stay.",
+      "pali": "Sāvatthiyaṁ viharati. “Dāruṇo, bhikkhave, lābhasakkārasiloko. Lābhasakkārasiloko, bhikkhave, chaviṁ chindati, chaviṁ chetvā cammaṁ chindati, cammaṁ chetvā maṁsaṁ chindati, maṁsaṁ chetvā nhāruṁ chindati, nhāruṁ chetvā aṭṭhiṁ chindati, aṭṭhiṁ chetvā aṭṭhimiñjaṁ āhacca tiṭṭhati.",
+      "sujato": "At Sāvatthī. “Possessions, honor, and popularity are grim … They cut through the outer skin, the inner skin, the flesh, sinews, and bones, until they reach the marrow and keep pressing."
+    },
+    {
+      "from": "sn17.29:2.1",
+      "to": "sn17.29:2.2",
+      "en": "\"Imagine a strong man who wraps a tough horsehair rope around your lower leg and saws it back and forth. It would cut through your outer skin, then the inner skin, then the flesh, then the sinews, then the bone. It wouldn't stop until it reached the marrow, and there it would stay.",
+      "pali": "Seyyathāpi, bhikkhave, balavā puriso daḷhāya vāḷarajjuyā jaṅghaṁ veṭhetvā ghaṁseyya. Sā chaviṁ chindeyya, chaviṁ chetvā cammaṁ chindeyya, cammaṁ chetvā maṁsaṁ chindeyya, maṁsaṁ chetvā nhāruṁ chindeyya, nhāruṁ chetvā aṭṭhiṁ chindeyya, aṭṭhiṁ chetvā aṭṭhimiñjaṁ āhacca tiṭṭheyya.",
+      "sujato": "Suppose a strong man was to twist a strong horse-hair rope around your shin and tighten it. It would cut through the outer skin, the inner skin, the flesh, sinews, and bones, until it reached the marrow and kept pressing."
+    },
+    {
+      "from": "sn17.29:2.3",
+      "to": "sn17.29:2.4",
+      "en": "\"Gifts, honor, and fame are the same. They cut through the outer skin, the inner skin, the flesh, the sinews, and the bone, until they reach the marrow, and there they stay.\n\n\"That's how brutal gifts, honor, and fame are. They're bitter and harsh, and they keep you from reaching the highest safety. So train yourselves like this: 'When gifts, honor, and fame come to us, we'll let them go. We won't let them take over our minds.'\"",
+      "pali": "Evameva kho, bhikkhave, lābhasakkārasiloko chaviṁ chindati, chaviṁ chetvā cammaṁ chindati, cammaṁ chetvā maṁsaṁ chindati, maṁsaṁ chetvā nhāruṁ chindati, nhāruṁ chetvā aṭṭhiṁ chindati, aṭṭhiṁ chetvā aṭṭhimiñjaṁ āhacca tiṭṭhati. Evaṁ dāruṇo kho, bhikkhave, lābhasakkārasiloko …pe…",
+      "sujato": "In the same way, possessions, honor, and popularity cut through the outer skin, the inner skin, the flesh, sinews, and bones, until they reach the marrow and keep pressing. So grim are possessions, honor, and popularity. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn17.29:2.5",
+      "pali": "evañhi vo, bhikkhave, sikkhitabban”ti."
+    },
+    {
+      "id": "sn17.29:2.6",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "2.4: The Pāli abbreviates the ending (…pe…). I filled it in from the full formula in the first talk of this collection (SN 17.1): bitter, harsh, an obstacle to the highest safety (yogakkhema), followed by the training. Please check that you want it written out here.",
+      "1.2: The opening line is also a shortened form of the same formula, though this text has no …pe… there. I kept it short and gave the full wording only at the end.",
+      "2.1: 'ghaṁseyya' literally means 'would rub'. I read it as sawing the rope back and forth, which explains the cutting. Sujato has 'tighten'.",
+      "1.3, 2.2, 2.3: 'āhacca tiṭṭhati' means roughly 'stays, having struck or reached'. I used 'reach the marrow, and there they stay'. Sujato has 'keep pressing'.",
+      "1.2: 'lābha' is gain in general. I used 'gifts' because monks' gains are what people give them. Sujato has 'possessions'.",
+      "At 2.4 the Pāli only has '…pe…'. The draft fills it in with the stock ending used in this chapter (kaṭuko pharuso antarāyiko anuttarassa yogakkhemassa adhigamāya … pajahissāma … cittaṁ pariyādāya ṭhassati). The expansion looks right, but it should match the wording used in the other SN 17 talks, including 'the highest safety' for anuttara yogakkhema.",
+      "The subtitle says the rope is 'sawing through a leg', but in the Pāli it cuts as far as the marrow and stays there (aṭṭhimiñjaṁ āhacca tiṭṭheyya). 'Sawing into a leg' would be more exact."
+    ]
+  }
+}

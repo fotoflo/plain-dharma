@@ -1,0 +1,66 @@
+{
+  "uid": "an11.30-69",
+  "status": "AI draft, not reviewed",
+  "title": "The Ear, Nose, Tongue, Body, and Mind",
+  "subtitle": "Forty very short talks on what a monk with eleven faults can't see in his own senses. Told in plain modern English.",
+  "pali_name": "~",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "not-self",
+    "suffering",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:02:00.936Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1065,
+    "output_tokens": 3640
+  },
+  "passages": [
+    {
+      "from": "an11.30-69:1.1",
+      "to": "an11.30-69:1.2",
+      "en": "*(These forty talks carry on from the ones just before them, about the eye. The original gives only the name of each sense, so the rest is filled in from those talks. There are eight talks for each sense.)*\n\n\"A cowherd with eleven faults can't look after a herd and make it grow. In the same way, a monk with eleven faults can't keep watching **the ear** in any of these eight ways:\n\n1. seeing that it doesn't last\n2. seeing that it's suffering\n3. seeing that it's not self\n4. seeing it wear out\n5. seeing it vanish\n6. seeing it fade away\n7. seeing it end\n8. seeing it let go of",
+      "pali": "… Sotasmiṁ…",
+      "sujato": "… “… ear …"
+    },
+    {
+      "from": "an11.30-69:1.3",
+      "to": "an11.30-69:1.6",
+      "en": "\"He can't do it with **the nose**, in any of these eight ways.\n\n\"He can't do it with **the tongue**.\n\n\"He can't do it with **the body**.\n\n\"And he can't do it with **the mind**.\"",
+      "pali": "ghānasmiṁ… jivhāya… kāyasmiṁ… manasmiṁ…",
+      "sujato": "nose … tongue … body … mind …”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "an11.30-69:1.1",
+        "problem": "The lead-in 'seeing these things in it' doesn't fit item 8, 'letting it go', which turns a thing the monk watches into something he does, and it hides that each of the eight is a separate thing he can't do.",
+        "pali": "Sotasmiṁ… (filled in from the eye talks, AN 11.22-29, quoted from memory: abhabbo cakkhusmiṁ aniccānupassī viharituṁ … paṭinissaggānupassī viharituṁ)",
+        "before": "*(These forty talks carry on from the ones just before them, about the eye. The original gives only the name of each sense, so the rest is filled in from those talks.)*\n\n\"A cowherd with eleven faults can't look after a herd and make it grow. In the same way, a monk with eleven faults can't keep watching **the ear** and seeing these things in it:\n\n1. that it doesn't last\n2. that it's suffering\n3. that it's not self\n4. that it wears out\n5. that it vanishes\n6. that it fades away\n7. that it ends\n8. letting it go"
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is only five words, the names of the senses in the locative case. The cowherd comparison, the eleven faults and the eight ways of watching are supplied from memory of the preceding talks on the eye (AN 11.22-29), which were not included in the source given. Please check them against that text.",
+      "The count supports this reading: five senses times eight ways of watching makes the forty talks numbered 30 to 69.",
+      "The eleven faults are mentioned but not listed, because this passage doesn't name them. Should the page link to the talk that does, or list them here?",
+      "The eight ways are read as anicca, dukkha, anatta, khaya, vaya, virāga, nirodha and paṭinissagga. Khaya, vaya, virāga and nirodha are close in meaning, and 'wears out', 'vanishes', 'fades away' and 'ends' are chosen to keep them distinct. Virāga could also be read as 'dispassion'.",
+      "The text is so abbreviated that it may read better joined to AN 11.22-29 on one page.",
+      "The segments given contain only the sense names. The cowherd comparison and the eight ways of watching are filled in from AN 11.22-29, which was not supplied here, so the wording should be checked against that text.",
+      "The Pāli of the earlier talks speaks of eleven 'aṅga' (factors) for the cowherd and eleven 'dhamma' (qualities) for the monk, which are neutral words. 'Faults' fits because all eleven are failings, but should it stay, and should a note tell readers where the eleven are listed?",
+      "Virāga (item 6) can mean fading away or dispassion, and paṭinissagga (item 8) can mean letting go or giving up. The draft's readings are well supported, but a Pāli reader should confirm them and keep them the same as in the eye talks."
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "uid": "sn22.77",
+  "status": "AI draft, not reviewed",
+  "title": "The Best in the World",
+  "subtitle": "The Buddha explains how seeing that nothing lasts sets a person free, and why the fully awakened are the best of all beings. Told in plain modern English.",
+  "pali_name": "Dutiyaarahantasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "not-self",
+    "freedom",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:07:22.736Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0938,
+    "output_tokens": 2389
+  },
+  "passages": [
+    {
+      "from": "sn22.77:1.1",
+      "to": "sn22.77:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthinidānaṁ.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn22.77:1.2",
+      "to": "sn22.77:1.5",
+      "en": "\"Monks, the body doesn't last. What doesn't last is suffering. What is suffering is not self. And what is not self should be seen with real understanding, just as it is: 'This isn't mine. This isn't what I am. This isn't my self.'\n\n\"The same is true of feelings, perceptions, impulses, and awareness.",
+      "pali": "“Rūpaṁ, bhikkhave, aniccaṁ. Yadaniccaṁ taṁ dukkhaṁ; yaṁ dukkhaṁ tadanattā; yadanattā taṁ ‘netaṁ mama, nesohamasmi, na meso attā’ti …pe… evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ.",
+      "sujato": "“Mendicants, form is impermanent. What’s impermanent is suffering. What’s suffering is not-self. And what’s not-self should be truly seen with right understanding like this: ‘This is not mine, I am not this, this is not my self.’"
+    },
+    {
+      "from": "sn22.77:2.1",
+      "to": "sn22.77:2.3",
+      "en": "\"When a student of the noble ones who has learned the teaching sees this, they lose their fascination with the body, with feelings, with perceptions, with impulses, and with awareness. When the fascination goes, wanting fades away. When wanting fades away, they're free. And when they're free, they know they're free. They know: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*",
+      "pali": "Evaṁ passaṁ, bhikkhave, sutavā ariyasāvako rūpasmimpi nibbindati, vedanāyapi … saññāyapi … saṅkhāresupi … viññāṇasmimpi nibbindati. Nibbindaṁ virajjati; virāgā vimuccati. Vimuttasmiṁ vimuttamiti ñāṇaṁ hoti. ‘Khīṇā jāti, vusitaṁ brahmacariyaṁ, kataṁ karaṇīyaṁ, nāparaṁ itthattāyā’ti pajānāti.",
+      "sujato": "Seeing this, a learned noble disciple grows disillusioned with form, feeling, perception, choices, and consciousness. Being disillusioned, desire fades away. When desire fades away they’re freed. When they’re freed, they know they’re freed. They understand: ‘Rebirth is ended, the spiritual journey has been completed, what had to be done has been done, there is nothing further for this place.’"
+    },
+    {
+      "from": "sn22.77:2.4",
+      "to": "sn22.77:2.4",
+      "en": "\"Monks, everywhere that beings live, all the way up to the highest level of existence, it's the fully awakened who are the highest and the greatest in the world.\"\n\n*(The original word here is \"arahants\": people who have reached the end of the path and are completely free.)*",
+      "pali": "Yāvatā, bhikkhave, sattāvāsā, yāvatā bhavaggaṁ, ete aggā, ete seṭṭhā lokasmiṁ yadidaṁ arahanto”ti.",
+      "sujato": "As far as there are abodes of sentient beings, even up until the pinnacle of existence, the perfected ones are the foremost and the best.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn22.77:2.5",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn22.77:2.4",
+        "problem": "\"The foremost\" and \"the best\" follow Sujato's wording, and \"dwell\" and \"foremost\" are stiff for a plain-English reader; the draft also attaches \"in the world\" only to the first of the two parallel phrases.",
+        "pali": "Yāvatā, bhikkhave, sattāvāsā, yāvatā bhavaggaṁ, ete aggā, ete seṭṭhā lokasmiṁ yadidaṁ arahanto",
+        "before": "\"Monks, wherever living beings dwell, all the way up to the highest level of existence, the fully awakened are the foremost in the world. They are the best.\"\n\n*(The original word here is \"arahants\": people who have reached the end of the path and are completely free.)*"
+      }
+    ],
+    "open_questions": [
+      "1.5: The \"…pe…\" comes in the middle of the 'not mine' formula, between the statement about the body and 'evametaṁ yathābhūtaṁ'. I read it as covering the same statements for feelings, perceptions, impulses and awareness, since 2.1 names all five, and so added the line 'The same is true of feelings, perceptions, impulses, and awareness.' Sujato's English does not spell this out.",
+      "2.1: 'Nibbindati' is translated as 'lose their fascination with'. Other renderings range from 'grows disillusioned' to the stronger 'feels revulsion'. The published Not-Self talk uses 'stop being so gripped by'.",
+      "2.4: 'Bhavagga' (the peak of existence) is usually taken as the highest realm of rebirth, the state of neither perception nor non-perception. I kept it general as 'the highest level of existence'.",
+      "2.4: 'Arahanto' is translated as 'the fully awakened', following the house use of 'fully awakened' for arahants, with a note giving the original word. The word covers awakened disciples as well as the Buddha.",
+      "At 1.5 the Pāli abbreviates with …pe… and never names the other four khandhas until 2.1. The draft's \"The same is true of feelings, perceptions, impulses, and awareness\" fills this in from the full pattern of the neighbouring sutta (SN 22.76). Is that the right expansion here?"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "uid": "snp5.9",
+  "status": "AI draft, not reviewed",
+  "title": "Hemaka's Question",
+  "subtitle": "Tired of hearsay, a man named Hemaka asks the Buddha for a teaching that destroys craving. Told in plain modern English.",
+  "pali_name": "Hemakamāṇavapucchā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "freedom",
+    "desire",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:04:02.884Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.11,
+    "output_tokens": 3152
+  },
+  "passages": [
+    {
+      "from": "snp5.9:1.1",
+      "to": "snp5.9:1.7",
+      "en": "Hemaka said:\n\n> \"Before I heard Gotama's teaching,  \n> when people explained things to me,  \n> they said, 'This is how it was,'  \n> or 'This is how it will be.'  \n> All of it was only hearsay.  \n> All of it just fed more guessing.  \n> I found no joy in it.",
+      "pali": "“Ye me pubbe viyākaṁsu, (iccāyasmā hemako) Huraṁ gotamasāsanā; Iccāsi iti bhavissati, Sabbaṁ taṁ itihītihaṁ; Sabbaṁ taṁ takkavaḍḍhanaṁ, Nāhaṁ tattha abhiramiṁ.",
+      "sujato": "“Those who have previously answered me,” said Venerable Hemaka, “before Gotama’s teaching, said ‘thus it was’ or ‘so it shall be’. All that was just the testament of hearsay; all that just fostered speculation: I found no delight in that."
+    },
+    {
+      "from": "snp5.9:2.1",
+      "to": "snp5.9:2.4",
+      "en": "> \"So teach me, sage,  \n> the teaching that destroys craving.  \n> Someone who understands it  \n> and lives mindfully  \n> can cross beyond the craving  \n> that ties us to the world.\"",
+      "pali": "Tvañca me dhammamakkhāhi, taṇhānigghātanaṁ muni; Yaṁ viditvā sato caraṁ, tare loke visattikaṁ”.",
+      "sujato": "But you, sage, explain to me the teaching that destroys craving. Having understood it, one who lives mindfully may cross over clinging in the world.”"
+    },
+    {
+      "from": "snp5.9:3.1",
+      "to": "snp5.9:3.4",
+      "en": "The Buddha said:\n\n> \"Here in this world, Hemaka,  \n> there are things we find lovely,  \n> things seen, heard, sensed, or known.  \n> Clearing away desire and passion for them  \n> is nirvana, the state that never passes away.",
+      "pali": "“Idha diṭṭhasutamutaviññātesu, Piyarūpesu hemaka; Chandarāgavinodanaṁ, Nibbānapadamaccutaṁ.",
+      "sujato": "“The removal of desire and lust, Hemaka, for pleasant things seen, heard, thought, or cognized here is extinguishment, the state that does not pass."
+    },
+    {
+      "from": "snp5.9:4.1",
+      "to": "snp5.9:4.4",
+      "en": "> \"Those who know this completely  \n> and stay mindful  \n> have reached nirvana in this very life.  \n> They are always at peace.  \n> They have crossed beyond the craving  \n> that ties us to the world.\"",
+      "pali": "Etadaññāya ye satā, Diṭṭhadhammābhinibbutā; Upasantā ca te sadā, Tiṇṇā loke visattikan”ti.",
+      "sujato": "Those who have fully understood this, mindful, are quenched in this very life. Always at peace, they’ve crossed over clinging to the world.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "snp5.9:4.5",
+      "pali": "Hemakamāṇavapucchā aṭṭhamā."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "snp5.9:4.1",
+        "problem": "\"Have their fires put out\" is awkward, sounds as if someone else does it, and hides the link to \"nirvana\" in the verse before; the first line also repeats Sujato's wording exactly.",
+        "pali": "Etadaññāya ye satā, / Diṭṭhadhammābhinibbutā (abhinibbutā is from the same root as nibbāna in 3.4)",
+        "before": "> \"Those who have fully understood this,  \n> and who are mindful,  \n> have their fires put out in this very life.  \n> They are always at peace.  \n> They have crossed beyond the craving  \n> that ties us to the world.\""
+      }
+    ],
+    "open_questions": [
+      "1.3 huraṁ gotamasāsanā: huraṁ is an unusual word here. I followed the common reading, 'before Gotama's teaching'. It could also mean 'outside' or 'apart from' that teaching.",
+      "2.4 and 4.4 visattikā: a word for craving, variously explained as what sticks, spreads, or entangles. Sujato has 'clinging'. I used 'the craving that ties us to the world' to keep it distinct from upādāna (clinging) and to show the sense of being stuck. Loke could also be read simply as 'in the world' rather than as what the craving is attached to.",
+      "3.1 muta: translated 'sensed', following the usual explanation that it covers smell, taste, and touch. Sujato takes it as 'thought'.",
+      "4.2 diṭṭhadhammābhinibbutā: read as 'quenched in this very life', as Sujato does. The compound could also be taken as 'quenched, having seen the teaching'. 'Have their fires put out' spells out the image in nibbuta; the Pāli has no separate word for 'fires'.",
+      "3.1: the Pāli does not name the speaker of the reply. 'The Buddha said' was added for clarity, since Hemaka is addressed by name.",
+      "snp5.9:4.2: diṭṭhadhammābhinibbutā is taken here as \"nirvana in this very life\". It could also be read as two words, diṭṭhadhammā abhinibbutā, \"having seen the teaching (or the truth), quenched\". Which reading should we follow?",
+      "snp5.9:2.4 and 4.4: visattikā is a different word from taṇhā (2.2), though it is traditionally explained as a name for craving. The draft says \"the craving that ties us to the world\" to carry its sense of sticking or clinging. Is that acceptable, or should it be a separate word such as \"clinging\", which the house list keeps for upādāna?",
+      "snp5.9:2.4 and 4.4: loke can mean craving \"in the world\" or craving \"for the world\". The draft's \"ties us to the world\" leans toward the second. Is that the better reading?",
+      "The subtitle says Hemaka is \"tired of hearsay\". The Pāli says only that he found no delight in it (nāhaṁ tattha abhiramiṁ). Should the subtitle be made more neutral?"
+    ]
+  }
+}

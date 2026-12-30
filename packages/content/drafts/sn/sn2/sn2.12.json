@@ -1,0 +1,74 @@
+{
+  "uid": "sn2.12",
+  "status": "AI draft, not reviewed",
+  "title": "Veṇḍu on Happy People",
+  "subtitle": "A god says how happy the Buddha's students are, and the Buddha answers him. Told in plain modern English.",
+  "pali_name": "Veṇḍusutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "happiness",
+    "effort",
+    "meditation",
+    "death",
+    "gods"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:53:18.194Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0961,
+    "output_tokens": 2873
+  },
+  "passages": [
+    {
+      "from": "sn2.12:1.1",
+      "to": "sn2.12:1.1",
+      "en": "Standing to one side, the young god Veṇḍu spoke this verse in front of the Buddha:",
+      "pali": "Ekamantaṁ ṭhito kho veṇḍu devaputto bhagavato santike imaṁ gāthaṁ abhāsi:",
+      "sujato": "Standing to one side, the godling Vishnu spoke this verse in the Buddha’s presence:"
+    },
+    {
+      "from": "sn2.12:2.1",
+      "to": "sn2.12:2.4",
+      "en": "> \"How happy those people are  \n> who spend time with the Buddha and honor him!  \n> They put Gotama's teaching to work,  \n> and train themselves with care.\"",
+      "pali": "“Sukhitāva te manujā, sugataṁ payirupāsiya; Yuñjaṁ gotamasāsane, appamattā nu sikkhare”ti.",
+      "sujato": "“Happy are the men who pay homage to the Holy One! They apply themselves to Gotama’s instructions, diligently training.”"
+    },
+    {
+      "from": "sn2.12:3.1",
+      "to": "sn2.12:3.5",
+      "en": "\"Veṇḍu,\" said the Buddha,\n\n> \"those who meditate, and follow  \n> the training I have taught,  \n> and are careful at the right time,  \n> won't fall into Death's power.\"",
+      "pali": "“Ye me pavutte siṭṭhipade, (veṇḍūti bhagavā) Anusikkhanti jhāyino; Kāle te appamajjantā, Na maccuvasagā siyun”ti.",
+      "sujato": "“Those who practice absorption <j>in accord with the training”, said the Buddha to Vishnu, “in the way of teaching I’ve proclaimed, diligent while there is still time; they won’t fall under the sway of Death.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn2.12:3.1",
+        "problem": "\"In the way of teaching I've laid out\" stays too close to Sujato's \"in the way of teaching I've proclaimed\", and \"taking care while it's time to\" is stiff and hard to follow on a first reading.",
+        "pali": "Ye me pavutte siṭṭhipade, anusikkhanti jhāyino; kāle te appamajjantā",
+        "before": "\"Veṇḍu,\" said the Buddha,\n\n> \"those who meditate, and train  \n> in the way of teaching I've laid out,  \n> taking care while it's time to,  \n> won't fall into Death's power.\""
+      }
+    ],
+    "open_questions": [
+      "Veṇḍu (1.1, 3.2): Sujato identifies this god with Vishnu, and the Pāli name may well be a form of that name. The text itself says nothing more about him, so the draft keeps the Pāli name and adds no note. Should a note mention Vishnu?",
+      "siṭṭhipade (3.1): the word is rare and the manuscripts vary (satthipade is another reading). The draft takes it as 'way of teaching' or 'path of instruction', in line with Sujato.",
+      "kāle (3.4): this can mean 'at the right time' or 'while there is still time', as Sujato has it. The draft says 'while it's time to', which stays close to the first and leaves room for the second.",
+      "payirupāsiya (2.2): the verb covers both staying close to a teacher and honoring him, so the draft gives both. 'Sugata', a title of the Buddha, is given simply as 'the Buddha'.",
+      "nu (2.4): this particle can mark a question or add emphasis. The draft reads the line as a statement, as Sujato does.",
+      "3.4 kāle: does it mean \"at the right time\" (used in the correction) or \"while there is still time\" (Sujato's reading)? The Pāli has only the locative \"in time\".",
+      "1.1 Veṇḍu: Sujato takes this god to be Vishnu. The draft keeps the Pāli name without comment. Should a short italic note mention the link?",
+      "3.1 siṭṭhipade: this rare compound is taken here as the instruction or training the Buddha has taught. Please confirm that nothing more specific, such as separate steps or sayings of instruction, is meant."
+    ]
+  }
+}

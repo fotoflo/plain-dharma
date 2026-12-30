@@ -1,0 +1,77 @@
+{
+  "uid": "sn7.4",
+  "status": "AI draft, not reviewed",
+  "title": "Dust Thrown into the Wind",
+  "subtitle": "An angry brahmin comes to the Buddha and stands there without a word. Told in plain modern English.",
+  "pali_name": "Bilaṅgikasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "anger",
+    "karma",
+    "conflict"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:14:25.522Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1154,
+    "output_tokens": 3287
+  },
+  "passages": [
+    {
+      "from": "sn7.4:1.1",
+      "to": "sn7.4:1.3",
+      "en": "The Buddha was staying near Rājagaha, in the Bamboo Grove, at a place where people fed the squirrels.\n\nA brahmin named Bilaṅgika Bhāradvāja heard some news: \"They say a brahmin of the Bhāradvāja clan has left home and become a monk under Gotama.\" Angry and upset, he went to the Buddha and stood to one side in silence.",
+      "pali": "Ekaṁ samayaṁ bhagavā rājagahe viharati veḷuvane kalandakanivāpe. Assosi kho bilaṅgikabhāradvājo brāhmaṇo: “bhāradvājagotto kira brāhmaṇo samaṇassa gotamassa santike agārasmā anagāriyaṁ pabbajito”ti kupito anattamano yena bhagavā tenupasaṅkami; upasaṅkamitvā tuṇhībhūto ekamantaṁ aṭṭhāsi.",
+      "sujato": "At one time the Buddha was staying near Rājagaha in the Bamboo Grove, the squirrels’ feeding ground. The brahmin Bhāradvāja the Bitter heard a rumor that a brahmin of the Bhāradvāja clan had gone forth from the lay life to homelessness in the presence of the ascetic Gotama. Angry and displeased he went to the Buddha and stood silently to one side."
+    },
+    {
+      "from": "sn7.4:1.4",
+      "to": "sn7.4:2.4",
+      "en": "The Buddha knew what he was thinking, and spoke to him in verse:\n\n> \"If someone turns on a man who has done no harm,  \n> a man who is pure and without a fault,  \n> the evil comes back to that very fool,  \n> like fine dust thrown into the wind.\"",
+      "pali": "Atha kho bhagavā bilaṅgikassa bhāradvājassa brāhmaṇassa cetasā cetoparivitakkamaññāya bilaṅgikaṁ bhāradvājaṁ brāhmaṇaṁ gāthāya ajjhabhāsi: “Yo appaduṭṭhassa narassa dussati, Suddhassa posassa anaṅgaṇassa; Tameva bālaṁ pacceti pāpaṁ, Sukhumo rajo paṭivātaṁva khitto”ti.",
+      "sujato": "Then the Buddha, knowing Bhāradvāja the Bitter’s train of thought, addressed him in verse: “Whoever wrongs a man who has done no wrong, a pure man who has not a blemish, the evil backfires on the fool, like fine dust thrown upwind.”"
+    },
+    {
+      "from": "sn7.4:3.1",
+      "to": "sn7.4:3.2",
+      "en": "At this, Bilaṅgika Bhāradvāja said to the Buddha:\n\n\"Wonderful, Master Gotama! Wonderful! It's as if you'd picked up something that had been knocked over, uncovered something hidden, shown the way to someone who was lost, or brought a lamp into the dark so people could see. I look to you, your teaching, and your community of monks for guidance. Master Gotama, may I become a monk under you?\"\n\nHe was ordained under the Buddha. He lived alone, away from distractions, and practiced with care, energy, and determination. Before long, he reached the goal that leads people to leave home and become monks. He experienced it for himself, in this very life.",
+      "pali": "Evaṁ vutte, bilaṅgikabhāradvājo brāhmaṇo bhagavantaṁ etadavoca: “abhikkantaṁ, bho gotama …pe…",
+      "sujato": "When he said this, the brahmin Bhāradvāja the Bitter said to the Buddha, “Excellent, worthy Gotama! …” …"
+    },
+    {
+      "from": "sn7.4:3.3",
+      "to": "sn7.4:3.4",
+      "en": "He knew: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\n\nBhāradvāja had become fully awakened.",
+      "pali": "abbhaññāsi. Aññataro ca panāyasmā bhāradvājo arahataṁ ahosīti.",
+      "sujato": "And Venerable Bhāradvāja became one of the perfected."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn7.4:1.4",
+        "problem": "The verse states a general rule in the third person, but the draft turns it into a direct insult to the brahmin (\"you, you fool\"), and it weakens \"evil\" to \"harm\".",
+        "pali": "Yo appaduṭṭhassa narassa dussati … Tameva bālaṁ pacceti pāpaṁ",
+        "before": "The Buddha knew what he was thinking, and spoke to him in verse:\n\n> \"If you turn on a man who has done no harm,  \n> a man who is pure and without a fault,  \n> the harm comes back to you, you fool,  \n> like fine dust thrown into the wind.\""
+      }
+    ],
+    "open_questions": [
+      "1.2: \"Bilaṅgika\" is kept as a name. Sujato translates it as \"the Bitter\". The word is linked to sour rice gruel, and the commentary, as I recall it, says he made his money selling it. Should the talk explain the nickname in a note?",
+      "3.2-3.3: The Pāli abbreviates here (…pe…). The praise, the request to become a monk, the ordination and the awakening are filled in from the standard passage, which I take to be the one given in full in SN 7.1. Please check the wording against that sutta.",
+      "2.1-2.3: The Pāli verse is in the third person (\"whoever wrongs... the harm comes back to that fool\"). It is put as a general \"you\" for plain reading, which makes \"you fool\" sound more directly aimed at the brahmin than the Pāli does. A third-person version would be: \"If someone turns on a man who has done no harm... the harm comes back to that fool.\"",
+      "2.4: \"Paṭivātaṁ\" means \"against the wind\". \"Into the wind\" is used in that sense, so the dust blows back on the thrower.",
+      "Bilaṅgika: the draft keeps it as part of the name. Sujato translates it as a nickname, \"the Bitter\", and it is usually linked to bilaṅga, a sour gruel. Should the name stay untranslated, or be explained in a short note?",
+      "appaduṭṭhassa (2.1) can mean a man who has done no wrong or a man who bears no ill will. The draft's \"has done no harm\" follows the first reading. Is that the better choice here?"
+    ]
+  }
+}

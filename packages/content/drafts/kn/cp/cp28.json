@@ -1,0 +1,53 @@
+{
+  "uid": "cp28",
+  "status": "AI draft, not reviewed",
+  "title": "The Holy Man Called Truth",
+  "subtitle": "In one short verse, the Buddha remembers a past life in which he protected the world by being truthful. Told in plain modern English.",
+  "pali_name": "Saccatāpasacariya",
+  "category": "The Buddha and his students",
+  "tags": [
+    "honesty",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:27:50.142Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0577,
+    "output_tokens": 1325
+  },
+  "passages": [
+    {
+      "from": "cp28:1.1",
+      "to": "cp28:1.4",
+      "en": "> \"In another life, I was a holy man,  \n> and Truth was the name I went by.  \n> With truth I kept the world safe,  \n> and I brought the people together.\"",
+      "pali": "“Punāparaṁ yadā homi, Tāpaso saccasavhayo; Saccena lokaṁ pālesiṁ, Samaggaṁ janamakāsahan”ti.",
+      "sujato": "“Then again when I was an ascetic known as Truthful, I protected the world with my truth, uniting the people.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "cp28:2.1",
+      "pali": "Saccatāpasacariyaṁ aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The name 'saccasavhaya' means 'called Sacca (Truth)'. Sujato has 'Truthful'. I used 'Truth', the plain sense of the noun; 'Truthful' is also possible. The Pāli name could be kept instead as 'Sacca'.",
+      "'Punāparaṁ yadā homi' is literally 'And again, when I was'. I wrote 'In another life' because the collection is about the Buddha's past lives, but the verse itself doesn't say 'life'. The verse also doesn't name the speaker: the subtitle takes him to be the Buddha from the collection as a whole.",
+      "'Saccena lokaṁ pālesiṁ' could mean he protected the world by speaking truth, by living truthfully, or by the power of truth. I kept 'With truth' so the line stays as open as the Pāli.",
+      "'Samaggaṁ janamakāsahaṁ' says he made the people united. The verse doesn't say what divided them or how he did it, so I added nothing.",
+      "`saccasavhayo` means 'called Sacca (Truth)'. The draft translates the name, which keeps the wordplay with `saccena` in the next line. The house rule is to keep names in Pāli, so should it be 'Sacca', perhaps with a note that it means 'truth'?",
+      "`punāparaṁ yadā homi` is literally 'again, further, when I was'. The draft's 'In another life' spells out the past-life setting, which comes from the collection as a whole and not from a word in this verse. Is that acceptable for a verse that stands alone?"
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "uid": "sn35.24",
+  "status": "AI draft, not reviewed",
+  "title": "Letting Go of Everything",
+  "subtitle": "The Buddha goes through the six senses and says what to let go of in each one. Told in plain modern English.",
+  "pali_name": "Pahānasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:49:43.540Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.085,
+    "output_tokens": 1893
+  },
+  "passages": [
+    {
+      "from": "sn35.24:1.1",
+      "to": "sn35.24:1.3",
+      "en": "The Buddha said to the monks:\n\n\"Monks, I'll teach you the way to let go of everything. Listen.\n\n\"What is the way to let go of everything?",
+      "pali": "“Sabbappahānāya vo, bhikkhave, dhammaṁ desessāmi. Taṁ suṇātha. Katamo ca, bhikkhave, sabbappahānāya dhammo?",
+      "sujato": "“Mendicants, I will teach you the principle for giving up the all. Listen … And what is the principle for giving up the all?"
+    },
+    {
+      "from": "sn35.24:1.4",
+      "to": "sn35.24:1.4",
+      "en": "\"Let go of the eye. Let go of the things it sees. Let go of the awareness that comes with seeing. Let go of the contact between the eye and what it sees. And whatever you feel because of that contact, pleasant, painful, or neutral, let go of that too.",
+      "pali": "Cakkhuṁ, bhikkhave, pahātabbaṁ, rūpā pahātabbā, cakkhuviññāṇaṁ pahātabbaṁ, cakkhusamphasso pahātabbo, yampidaṁ cakkhusamphassapaccayā uppajjati vedayitaṁ sukhaṁ vā dukkhaṁ vā adukkhamasukhaṁ vā tampi pahātabbaṁ …pe…",
+      "sujato": "The eye should be given up. Sights should be given up. Eye consciousness should be given up. Eye contact should be given up. The painful, pleasant, or neutral feeling that arises dependent on eye contact should also be given up."
+    },
+    {
+      "from": "sn35.24:1.5",
+      "to": "sn35.24:1.7",
+      "en": "\"Do the same with the ear and sounds, and with the nose and smells.\n\n\"Let go of the tongue. Let go of tastes. Let go of the awareness that comes with tasting. Let go of the contact between the tongue and what it tastes. And whatever you feel because of that contact, pleasant, painful, or neutral, let go of that too.\n\n\"Do the same with the body and the things it touches.",
+      "pali": "jivhā pahātabbā, rasā pahātabbā, jivhāviññāṇaṁ pahātabbaṁ, jivhāsamphasso pahātabbo, yampidaṁ jivhāsamphassapaccayā uppajjati vedayitaṁ sukhaṁ vā dukkhaṁ vā adukkhamasukhaṁ vā tampi pahātabbaṁ. Kāyo pahātabbo …",
+      "sujato": "The ear … nose … tongue … body …"
+    },
+    {
+      "from": "sn35.24:1.8",
+      "to": "sn35.24:1.8",
+      "en": "\"Let go of the mind. Let go of its thoughts. Let go of the awareness that comes with thinking. Let go of the contact between the mind and its thoughts. And whatever you feel because of that contact, pleasant, painful, or neutral, let go of that too.",
+      "pali": "mano pahātabbo, dhammā pahātabbā, manoviññāṇaṁ pahātabbaṁ, manosamphasso pahātabbo, yampidaṁ manosamphassapaccayā uppajjati vedayitaṁ sukhaṁ vā dukkhaṁ vā adukkhamasukhaṁ vā tampi pahātabbaṁ.",
+      "sujato": "mind should be given up. Ideas should be given up. Mind consciousness should be given up. Mind contact should be given up. The painful, pleasant, or neutral feeling that arises dependent on mind contact should be given up."
+    },
+    {
+      "from": "sn35.24:1.9",
+      "to": "sn35.24:1.9",
+      "en": "\"That, monks, is the way to let go of everything.\"",
+      "pali": "Ayaṁ kho, bhikkhave, sabbappahānāya dhammo”ti.",
+      "sujato": "This is the principle for giving up the all.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn35.24:1.10",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "\"Sabba\" (\"the all\") is a set term in this chapter: SN 35.23 defines it as the six senses and their objects. \"Everything\" is plainer but hides the technical sense. A short italic note could be added if wanted.",
+      "\"Dhammaṁ\" in sabbappahānāya dhammaṁ could mean the teaching, the principle, or the thing that leads to letting go. I used \"the way\", which fits the instructions that follow.",
+      "\"Pahātabba\" means \"to be given up\" or \"to be abandoned\". \"Let go of\" is a little softer. SN 22.33 and similar talks explain giving up as dropping what isn't yours, but this talk doesn't say what giving up the eye involves, so I added no explanation.",
+      "\"Dhammā\" as the objects of the mind is wider than thoughts: it covers anything the mind can know. I used \"thoughts\" to match the published Fire Sermon.",
+      "The Pāli has no opening line naming the speaker. I added \"The Buddha said to the monks:\", as in the published talks, since the Buddha is the speaker by convention here.",
+      "Segment 1.5 has no Pāli of its own. The ear and nose are supplied from the …pe… at the end of 1.4, and sounds, smells, and things touched are filled in from the standard list.",
+      "1.1, 1.3, 1.9: \"sabba\" (\"the all\") is a set term, defined in the talk just before this one (SN 35.23) as the six senses and what they meet. The draft says \"everything\", which is plain and works because the list follows. Should a short italic note say that \"everything\" here means the six senses and their objects?",
+      "1.8: \"dhammā\" as the object of the mind is given as \"its thoughts\". The Pāli word is wider and can cover anything the mind knows, including memories, ideas and mental states. Is \"thoughts\" close enough, given that the published talks also use it?"
+    ]
+  }
+}

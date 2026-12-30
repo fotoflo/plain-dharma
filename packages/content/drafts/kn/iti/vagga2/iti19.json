@@ -1,0 +1,100 @@
+{
+  "uid": "iti19",
+  "status": "AI draft, not reviewed",
+  "title": "A Community That Gets Along",
+  "subtitle": "The Buddha names one thing that brings happiness to gods and humans: harmony among the monks. Told in plain modern English.",
+  "pali_name": "Saṅghasāmaggīsutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "conflict",
+    "happiness",
+    "heaven and hell"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:22:58.084Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1109,
+    "output_tokens": 3100
+  },
+  "passages": [
+    {
+      "from": "iti19:1.1",
+      "to": "iti19:1.1",
+      "en": "The Buddha, the fully awakened one, said this. This is what I heard:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti19:2.1",
+      "to": "iti19:2.3",
+      "en": "\"Monks, there is one thing that, when it appears in the world, is good for many people and makes many people happy. It brings benefit, well-being, and happiness to many, to gods and humans. What one thing? Harmony in the Saṅgha.\"\n\n*(The Saṅgha is the Buddha's community of monks and nuns.)*",
+      "pali": "“Ekadhammo, bhikkhave, loke uppajjamāno uppajjati bahujanahitāya bahujanasukhāya bahuno janassa atthāya hitāya sukhāya devamanussānaṁ. Katamo ekadhammo? Saṅghasāmaggī.",
+      "sujato": "“One thing, mendicants, arises in the world for the welfare and happiness of the people, for the people, for the benefit, welfare, and happiness of gods and humans. What one thing? Harmony in the Saṅgha."
+    },
+    {
+      "from": "iti19:2.4",
+      "to": "iti19:2.5",
+      "en": "\"When the Saṅgha is in harmony, its members don't argue with each other, insult each other, shut each other out, or abandon each other. Then people who don't have faith come to have it, and people who already have faith gain even more.\"",
+      "pali": "Saṅghe kho pana, bhikkhave, samagge na ceva aññamaññaṁ bhaṇḍanāni honti, na ca aññamaññaṁ paribhāsā honti, na ca aññamaññaṁ parikkhepā honti, na ca aññamaññaṁ pariccajanā honti. Tattha appasannā ceva pasīdanti, pasannānañca bhiyyobhāvo hotī”ti.",
+      "sujato": "When the Saṅgha is in harmony, they don’t argue, insult, block, or forsake each other. This inspires confidence in those without it, and increases confidence in those who have it.”"
+    },
+    {
+      "from": "iti19:2.6",
+      "to": "iti19:2.7",
+      "en": "That's what the Buddha said. And about this, it is said:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti19:3.1",
+      "to": "iti19:3.6",
+      "en": "> \"Harmony in the Saṅgha is a happy thing,  \n> and so is helping those who live in harmony.  \n> Someone who loves harmony and stands by the teaching  \n> doesn't fall away from safety.  \n> Someone who brings the Saṅgha into harmony  \n> is joyful in heaven for an eon.\"",
+      "pali": "“Sukhā saṅghassa sāmaggī, samaggānañcanuggaho; Samaggarato dhammaṭṭho, yogakkhemā na dhaṁsati; Saṅghaṁ samaggaṁ katvāna, kappaṁ saggamhi modatī”ti.",
+      "sujato": "“A Saṅgha in harmony is happy, as is support for those in harmony. Taking a stand on the teaching, favoring harmony, they ruin no sanctuary. After creating harmony in the Saṅgha, they rejoice in heaven for an eon.”"
+    },
+    {
+      "from": "iti19:4.1",
+      "to": "iti19:4.1",
+      "en": "This too was said by the Buddha. That is what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti19:4.2",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti19:2.4",
+        "problem": "\"Confidence\" with no object reads as self-confidence in plain English and follows Sujato's word, but the Pāli means faith or trust inspired by the community's harmony.",
+        "pali": "Tattha appasannā ceva pasīdanti, pasannānañca bhiyyobhāvo hoti",
+        "before": "\"When the Saṅgha is in harmony, its members don't argue with each other, insult each other, shut each other out, or abandon each other. Then people who don't have confidence come to have it, and people who already have it gain even more.\""
+      }
+    ],
+    "open_questions": [
+      "3.4 yogakkhemā na dhaṁsati: I read yogakkhemā as 'from safety' (ablative) with dhaṁsati as 'falls away', giving 'doesn't fall away from safety'. Sujato takes it as 'they ruin no sanctuary'. Yogakkhema often points to final freedom, nirvana, but the verse doesn't say so outright, so I kept 'safety'.",
+      "2.4 parikkhepā: literally 'enclosing' or 'throwing around'. I chose 'shut each other out', close to Sujato's 'block'. It can also be understood as surrounding someone with abuse, which would overlap with 'insult'.",
+      "2.4 pariccajanā: I chose 'abandon each other'. It could also mean driving someone out of the community.",
+      "3.2 samaggānañcanuggaho: I read this as 'helping those who live in harmony' is also a happy thing. The Pāli could also mean the support that people in harmony give or receive.",
+      "The note explains Saṅgha as monks and nuns. The Pāli addresses only monks and does not define the word here.",
+      "Subtitle: it says \"harmony among the monks\", but the note in the talk explains the Saṅgha as monks and nuns. Should the subtitle say \"harmony in the community of monks and nuns\" to match?",
+      "iti19:3.2 samaggānañcanuggaho: the draft takes this as helping those who are in harmony (object genitive). It could also be read as the support that people in harmony give. Is the first reading right?",
+      "iti19:3.4 yogakkhemā na dhaṁsati: the draft reads yogakkhemā as ablative, \"doesn't fall away from safety\", which fits the grammar better than Sujato's \"ruin no sanctuary\". Should \"safety\" be made more specific, since yogakkhema often points to nirvana?",
+      "iti19:3.6 kappaṁ: the draft has \"for an eon\", while the published Prince Abhaya talk uses \"for an age\" for the same idea. Should these match?"
+    ]
+  }
+}

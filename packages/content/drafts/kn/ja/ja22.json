@@ -1,0 +1,50 @@
+{
+  "uid": "ja22",
+  "status": "AI draft, not reviewed",
+  "title": "The King's Dogs and the Rest of Us",
+  "subtitle": "A short verse from a past life story, in which a dog protests that only the weak are being killed. Told in plain modern English.",
+  "pali_name": "2. Kukkurajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "violence",
+    "kings"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:29:33.664Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0662,
+    "output_tokens": 1710
+  },
+  "passages": [
+    {
+      "from": "ja22:1.1",
+      "to": "ja22:1.4",
+      "en": "> \"The dogs brought up in the king's household,  \n> purebred, strong, and fine to look at,  \n> they aren't put to death. We are.  \n> This isn't killing all alike. It's killing the weak.\"",
+      "pali": "“Ye kukkurā rājakulamhi vaddhā, Koleyyakā vaṇṇabalūpapannā; Teme na vajjhā mayamasma vajjhā, Nāyaṁ saghaccā dubbalaghātikāyan”ti.",
+      "sujato": "The dogs raised in the royal family, pedigreed, handsome and strong, are not slaughtered, we are slaughtered— this is not the mutts deserving death, <j>this is the killing of the weak."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja22:2.1",
+      "pali": "Kukkurajātakaṁ dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "ja22:1.4 'saghaccā' is a rare and disputed word. I followed my recollection of the traditional commentary's explanation, killing all dogs without distinction, which contrasts well with 'killing the weak'. I had no copy of the commentary to check. Sujato takes the line differently, as about mutts deserving death. Please check this against the commentary.",
+      "The verse doesn't name its speaker. That a dog is speaking is inferred from 'we' set against the royal dogs, and it fits the traditional prose story, where the leader of the stray dogs speaks to the king. The prose isn't in the source given, so only the subtitle mentions the speaker. Should a short note give the background story?",
+      "ja22:1.4: saghaccā is a rare and disputed word. The draft's \"killing all alike\" follows the traditional commentary, which explains it as killing all without distinction, in contrast to dubbalaghātikā, killing only the weak. Sujato instead takes it as saying the dogs do not deserve death. A Pāli reader should confirm that the commentary's reading is the one to keep."
+    ]
+  }
+}

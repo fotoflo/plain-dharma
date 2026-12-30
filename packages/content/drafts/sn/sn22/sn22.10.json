@@ -1,0 +1,99 @@
+{
+  "uid": "sn22.10",
+  "status": "AI draft, not reviewed",
+  "title": "Suffering in the Past, Future, and Present",
+  "subtitle": "The Buddha says how to treat the body and mind you had, the ones you'll have, and the ones you have now. Told in plain modern English.",
+  "pali_name": "Kālattayadukkhasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "craving",
+    "body"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:57:05.525Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.099,
+    "output_tokens": 2614
+  },
+  "passages": [
+    {
+      "from": "sn22.10:1.1",
+      "to": "sn22.10:1.3",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, the body is suffering, in the past and in the future. How much more so the body in the present!",
+      "pali": "Sāvatthinidānaṁ. “Rūpaṁ, bhikkhave, dukkhaṁ atītānāgataṁ; ko pana vādo paccuppannassa.",
+      "sujato": "At Sāvatthī. “Mendicants, form of the past and future is suffering, let alone the present."
+    },
+    {
+      "from": "sn22.10:1.4",
+      "to": "sn22.10:1.6",
+      "en": "\"A noble disciple who has learned the teaching sees this. So they don't long for the body of the past, and they don't delight in the thought of a body in the future. As for the body of the present, they practice so that they lose their taste for it, their wanting for it fades, and it comes to an end.",
+      "pali": "Evaṁ passaṁ, bhikkhave, sutavā ariyasāvako atītasmiṁ rūpasmiṁ anapekkho hoti; anāgataṁ rūpaṁ nābhinandati; paccuppannassa rūpassa nibbidāya virāgāya nirodhāya paṭipanno hoti.",
+      "sujato": "Seeing this, a learned noble disciple is not concerned with past form, doesn’t look forward to enjoying future form, and they practice for disillusionment, dispassion, and cessation regarding present form."
+    },
+    {
+      "from": "sn22.10:1.7",
+      "to": "sn22.10:1.9",
+      "en": "\"Feelings are suffering, in the past and in the future. How much more so in the present! It's the same with perceptions, and the same with impulses. Seeing this, a noble disciple doesn't long for those of the past, and doesn't delight in the thought of those in the future. As for those of the present, they practice so that they lose their taste for them, their wanting for them fades, and they come to an end.",
+      "pali": "Vedanā dukkhā … saññā dukkhā … saṅkhārā dukkhā …",
+      "sujato": "Feeling … Perception … Choices …"
+    },
+    {
+      "from": "sn22.10:1.10",
+      "to": "sn22.10:1.11",
+      "en": "\"Awareness is suffering, in the past and in the future. How much more so awareness in the present!",
+      "pali": "viññāṇaṁ dukkhaṁ atītānāgataṁ; ko pana vādo paccuppannassa.",
+      "sujato": "Consciousness of the past and future is suffering, let alone the present."
+    },
+    {
+      "from": "sn22.10:1.12",
+      "to": "sn22.10:1.14",
+      "en": "\"A noble disciple who has learned the teaching sees this. So they don't long for the awareness of the past, and they don't delight in the thought of awareness in the future. As for the awareness of the present, they practice so that they lose their taste for it, their wanting for it fades, and it comes to an end.\"",
+      "pali": "Evaṁ passaṁ, bhikkhave, sutavā ariyasāvako atītasmiṁ viññāṇasmiṁ anapekkho hoti; anāgataṁ viññāṇaṁ nābhinandati; paccuppannassa viññāṇassa nibbidāya virāgāya nirodhāya paṭipanno hotī”ti.",
+      "sujato": "Seeing this, a learned noble disciple is not concerned with past consciousness, doesn’t look forward to enjoying future consciousness, and they practice for disillusionment, dispassion, and cessation regarding present consciousness.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn22.10:1.15",
+      "pali": "Dasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn22.10:1.4",
+        "problem": "The last sentence is not parallel and can be misread as the body or the disciple 'wanting to fade away', and 'disenchanted' and 'look forward with delight to' are stiff.",
+        "pali": "anāgataṁ rūpaṁ nābhinandati; paccuppannassa rūpassa nibbidāya virāgāya nirodhāya paṭipanno hoti",
+        "before": "\"A noble disciple who has learned the teaching sees this. So they don't long for the body of the past. They don't look forward with delight to a body in the future. And with the body of the present, they practice to be disenchanted with it, for wanting to fade away, and for it to end."
+      },
+      {
+        "from": "sn22.10:1.7",
+        "problem": "It has the same misreadable last sentence ('for wanting to fade away') and stiff wording as the body passage it repeats.",
+        "pali": "Vedanā dukkhā … saññā dukkhā … saṅkhārā dukkhā … (repeating nibbidāya virāgāya nirodhāya paṭipanno hoti)",
+        "before": "\"Feelings are suffering, in the past and in the future. How much more so in the present! It's the same with perceptions, and the same with impulses. Seeing this, a noble disciple doesn't long for those of the past or look forward with delight to those of the future. And with those of the present, they practice to be disenchanted with them, for wanting to fade away, and for them to end."
+      },
+      {
+        "from": "sn22.10:1.12",
+        "problem": "It has the same misreadable last sentence ('for wanting to fade away') and stiff wording as the body passage.",
+        "pali": "anāgataṁ viññāṇaṁ nābhinandati; paccuppannassa viññāṇassa nibbidāya virāgāya nirodhāya paṭipanno hoti",
+        "before": "\"A noble disciple who has learned the teaching sees this. So they don't long for the awareness of the past. They don't look forward with delight to awareness in the future. And with the awareness of the present, they practice to be disenchanted with it, for wanting to fade away, and for it to end.\""
+      }
+    ],
+    "open_questions": [
+      "Anapekkho (1.4, 1.12) can mean 'unconcerned with' or 'without longing for'. I chose 'don't long for', since it pairs with nābhinandati, 'doesn't delight in', said of the future.",
+      "Virāgāya (1.6, 1.14) is given as 'for wanting to fade away', taking virāga as the fading of desire. It could also mean the fading away of the body or awareness itself.",
+      "The Pāli says only 'Sāvatthinidānaṁ' (set at Sāvatthī). 'The Buddha was staying' and 'he said to the monks' fill out that abbreviated opening.",
+      "In 'paccuppannassa rūpassa … nirodhāya', nirodha is translated literally as the present body (and each of the other four) coming to an end. Should the wording stay that literal, or does it need a note so a reader doesn't take it as wanting to die?"
+    ]
+  }
+}

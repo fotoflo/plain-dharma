@@ -1,0 +1,55 @@
+{
+  "uid": "thag1.62",
+  "status": "AI draft, not reviewed",
+  "title": "Like a Log Left in the Woods",
+  "subtitle": "A short poem by the monk Vajjiputta about living alone in the forest. Told in plain modern English.",
+  "pali_name": "Vajjiputtattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "solitude",
+    "envy",
+    "nature",
+    "heaven and hell"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:10:58.411Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.058,
+    "output_tokens": 1313
+  },
+  "passages": [
+    {
+      "from": "thag1.62:1.1",
+      "to": "thag1.62:1.4",
+      "en": "> \"We live alone in the forest,  \n> like a log thrown away in the woods.  \n> Many people envy me,  \n> the way those in hell envy someone on the way to heaven.\"",
+      "pali": "“Ekakā mayaṁ araññe viharāma, Apaviddhaṁva vanasmiṁ dārukaṁ; Tassa me bahukā pihayanti, Nerayikā viya saggagāminan”ti.",
+      "sujato": "We dwell alone in the wilderness, like a log dumped in a forest. Lots of people are jealous of me, as beings in hell are of one going to heaven."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.62:1.5",
+      "pali": "… Vajjiputto thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli moves from plural (\"ekakā mayaṁ ... viharāma\", we live alone) to singular (\"tassa me\", me). The plural may be a poetic way for one speaker to refer to himself, or it may include other forest monks. The translation keeps the shift as it stands.",
+      "\"Pihayanti\" can mean \"envy\" or \"long for, wish to be like\". \"Envy\" was chosen because it fits the comparison with beings in hell and someone going to heaven.",
+      "The verse does not name its speaker. The subtitle takes the name Vajjiputta from the Pāli title, which marks him as the first of two monks with that name in the collection.",
+      "pihayanti can mean 'envy' or 'long for, wish to be like'. The draft's 'envy' fits the hell and heaven comparison, but a Pāli reader may want to confirm that no ill will is implied.",
+      "The Pāli moves from plural 'we' (mayaṁ ... viharāma) to singular 'me' (tassa me). The draft keeps the shift. Should it stay, or should the opening be read as a poetic plural and become 'I live alone'?",
+      "The title says 'Left in the Woods', but apaviddhaṁ means 'thrown away', as the poem itself has it. Consider 'Like a Log Thrown Away in the Woods' so the two match."
+    ]
+  }
+}

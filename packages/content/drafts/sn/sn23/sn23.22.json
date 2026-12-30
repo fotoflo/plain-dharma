@@ -1,0 +1,98 @@
+{
+  "uid": "sn23.22",
+  "status": "AI draft, not reviewed",
+  "title": "Things That End",
+  "subtitle": "A monk named Rādha asks the Buddha what it is that has to end. Told in plain modern English.",
+  "pali_name": "Nirodhadhammasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:22:28.443Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0739,
+    "output_tokens": 1785
+  },
+  "passages": [
+    {
+      "from": "sn23.22:1.1",
+      "to": "sn23.22:1.4",
+      "en": "The Buddha was staying at Sāvatthī. A monk named Rādha sat down to one side and asked him:\n\n\"Sir, people talk about 'something that is bound to end.' What is it that's bound to end?\"",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho āyasmā rādho bhagavantaṁ etadavoca: “‘nirodhadhammo, nirodhadhammo’ti, bhante, vuccati. Katamo nu kho, bhante, nirodhadhammo”ti?",
+      "sujato": "At Sāvatthī. Seated to one side, Venerable Rādha said to the Buddha: “Sir, they speak of a ‘liability to cease’. What has a liability to cease?”"
+    },
+    {
+      "from": "sn23.22:1.5",
+      "to": "sn23.22:1.5",
+      "en": "\"The body is bound to end, Rādha. Feelings are bound to end. Perceptions are bound to end. Impulses are bound to end. Awareness is bound to end.",
+      "pali": "“Rūpaṁ kho, rādha, nirodhadhammo, vedanā nirodhadhammo, saññā nirodhadhammo, saṅkhārā nirodhadhammo, viññāṇaṁ nirodhadhammo.",
+      "sujato": "“Rādha, form, feeling, perception, choices, and consciousness have a liability to cease."
+    },
+    {
+      "from": "sn23.22:1.6",
+      "to": "sn23.22:1.7",
+      "en": "\"When a well-taught student of the noble ones sees this, they lose their fascination with the body, feelings, perceptions, impulses, and awareness. With that, their wanting fades away. When it fades, they're free. And when they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "Evaṁ passaṁ …pe… nāparaṁ itthattāyāti pajānātī”ti.",
+      "sujato": "Seeing this … They understand: ‘… there is nothing further for this place.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn23.22:1.8",
+      "pali": "Dvādasamaṁ."
+    },
+    {
+      "id": "sn23.22:1.9",
+      "pali": "Dutiyamāravaggo."
+    },
+    {
+      "id": "sn23.22:2.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "sn23.22:2.1",
+      "pali": "Māro ca māradhammo ca,"
+    },
+    {
+      "id": "sn23.22:2.2",
+      "pali": "Aniccena apare duve;"
+    },
+    {
+      "id": "sn23.22:2.3",
+      "pali": "Dukkhena ca duve vuttā,"
+    },
+    {
+      "id": "sn23.22:2.4",
+      "pali": "Anattena tatheva ca;"
+    },
+    {
+      "id": "sn23.22:2.5",
+      "pali": "Khayavayasamudayaṁ,"
+    },
+    {
+      "id": "sn23.22:2.6",
+      "pali": "Nirodhadhammena dvādasāti."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.6: The Pāli abbreviates after 'Evaṁ passaṁ' (…pe…). The missing steps (the well-taught noble disciple, disenchantment with each of the five, fading of desire, freedom, knowing one is free) are filled in from the standard formula used throughout this collection. Please check the wording against the fullest version in the Rādha chapter.",
+      "1.3-1.4: 'Nirodhadhammo' can mean 'liable to cease', 'having the nature to cease', or 'a thing that ceases'. I chose 'bound to end', taking -dhammo as 'having the nature of', which fits how it is applied to each of the five.",
+      "1.7: 'Nāparaṁ itthattāya' is literally 'nothing further for this state of existence'. I used the site's established wording, 'there is no more becoming'.",
+      "1.6: The Pāli abbreviates here (…pe…). The draft fills the gap with the stock passage (sutavā ariyasāvako … nibbindati … virajjati … vimuccati). Is 'lose their fascination with' strong enough for nibbindati, which can also mean growing weary of or disenchanted with something?",
+      "1.3–1.5: nirodhadhamma is translated 'bound to end', taking -dhamma as 'having the nature of'. The subtitle's 'what it is that has to end' could be misread as 'what ought to end'. Would 'what it is that's bound to end' be safer?"
+    ]
+  }
+}

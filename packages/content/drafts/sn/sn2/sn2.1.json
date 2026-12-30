@@ -1,0 +1,79 @@
+{
+  "uid": "sn2.1",
+  "status": "AI draft, not reviewed",
+  "title": "Kassapa the Young God",
+  "subtitle": "A young god visits the Buddha at night and says in one short verse how a monk should train. Told in plain modern English.",
+  "pali_name": "Paṭhamakassapasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "solitude",
+    "speech",
+    "peace",
+    "gods"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:51:32.867Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0937,
+    "output_tokens": 2306
+  },
+  "passages": [
+    {
+      "from": "sn2.1:1.1",
+      "to": "sn2.1:1.3",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery given by Anāthapiṇḍika.\n\nLate one night, a young god named Kassapa came to see him. He was dazzlingly beautiful, and his light filled the whole of Jeta's Grove. He bowed to the Buddha, stood respectfully to one side, and said:",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Atha kho kassapo devaputto abhikkantāya rattiyā abhikkantavaṇṇo kevalakappaṁ jetavanaṁ obhāsetvā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ aṭṭhāsi. Ekamantaṁ ṭhito kho kassapo devaputto bhagavantaṁ etadavoca:",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Then, late at night, the glorious godling Kassapa, lighting up the entire Jeta’s Grove, went up to the Buddha, bowed, stood to one side, and said to him,"
+    },
+    {
+      "from": "sn2.1:1.4",
+      "to": "sn2.1:1.5",
+      "en": "\"You've explained what a monk is, sir, but not the instructions a monk should follow.\"\n\n\"Well then, Kassapa, tell us how you see it yourself.\"\n\nKassapa said:",
+      "pali": "“bhikkhuṁ bhagavā pakāsesi, no ca bhikkhuno anusāsan”ti. “Tena hi, kassapa, taññevettha paṭibhātū”ti.",
+      "sujato": "“The Buddha has revealed the mendicant, but not his instructions to a mendicant.” “Well then, Kassapa, clarify this matter yourself.”"
+    },
+    {
+      "from": "sn2.1:2.1",
+      "to": "sn2.1:2.4",
+      "en": "> \"Train in words that are well spoken,  \n> and in staying close to holy people.  \n> Train in sitting alone in a quiet place,  \n> and in making the mind calm.\"",
+      "pali": "“Subhāsitassa sikkhetha, samaṇūpāsanassa ca; Ekāsanassa ca raho, cittavūpasamassa cā”ti.",
+      "sujato": "“You should all train <j>to learn well-spoken words, to attend closely to ascetics, to sit alone in hidden places, and to settle the mind.”"
+    },
+    {
+      "from": "sn2.1:3.1",
+      "to": "sn2.1:3.3",
+      "en": "That's what Kassapa said, and the Buddha approved.\n\nKassapa saw this and thought, \"The Teacher approves of what I said.\" He bowed to the Buddha, walked around him respectfully, keeping him on his right, and vanished on the spot.",
+      "pali": "Idamavoca kassapo devaputto; samanuñño satthā ahosi. Atha kho kassapo devaputto “samanuñño me satthā”ti bhagavantaṁ abhivādetvā padakkhiṇaṁ katvā tatthevantaradhāyīti.",
+      "sujato": "That is what the godling Kassapa said, and the Teacher concurred. Then Kassapa, knowing that the Teacher concurred, bowed and respectfully circled the Buddha, keeping him on his right, before vanishing right there."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn2.1:1.4",
+        "problem": "\"How a monk should be taught\" sounds like a question about teaching methods, but the Pāli means the instruction given to a monk, which is what Kassapa's verse then supplies.",
+        "pali": "no ca bhikkhuno anusāsaṁ",
+        "before": "\"You've explained what a monk is, sir, but not how a monk should be taught.\"\n\n\"Well then, Kassapa, tell us how you see it yourself.\"\n\nKassapa said:"
+      }
+    ],
+    "open_questions": [
+      "1.3 devaputta (literally 'son of a god') is translated 'young god'. Sujato has 'godling'. Should this be the house term for all of SN 2?",
+      "1.4 anusāsa is taken as the instruction given to a monk, so 'how a monk should be taught'. The line is terse, and the Pāli does not say which earlier talk Kassapa has in mind.",
+      "2.1 subhāsitassa sikkhetha could mean learning well-spoken teachings or training to speak well. 'Train in words that are well spoken' leaves both open. The verb can also be read as singular ('one should train') or plural ('you should all train').",
+      "2.2 samaṇūpāsana is read as staying close to and attending on samaṇas, given here as 'holy people'. It could also be read as the practice proper to a samaṇa.",
+      "'Kassapa said:' before the verse is added to make the speaker clear. The Pāli marks the change of speaker only with quotation marks, and 3.1 confirms that the verse is his.",
+      "sn2.1:2.1: does subhāsitassa sikkhetha mean training to speak well, or learning well-spoken teachings? The draft's \"Train in words that are well spoken\" leaves both open.",
+      "sn2.1:2.2: samaṇūpāsana is taken here as attending on holy people (samaṇas). Should it be read more narrowly, as the practice a monk himself should attend to?"
+    ]
+  }
+}

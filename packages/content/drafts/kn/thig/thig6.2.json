@@ -1,0 +1,97 @@
+{
+  "uid": "thig6.2",
+  "status": "AI draft, not reviewed",
+  "title": "Vāseṭṭhī's Poem",
+  "subtitle": "A nun remembers losing her son, losing her mind, and meeting the Buddha. Told in plain modern English.",
+  "pali_name": "Vāseṭṭhītherīgāthā",
+  "category": "Life and death",
+  "tags": [
+    "grief",
+    "freedom",
+    "women"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:05:30.876Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0978,
+    "output_tokens": 2329
+  },
+  "passages": [
+    {
+      "from": "thig6.2:1.1",
+      "to": "thig6.2:1.4",
+      "en": "> \"I was crushed by grief for my son.  \n> My mind was gone. I'd lost my senses.  \n> Naked, with my hair hanging loose,  \n> I wandered from place to place.",
+      "pali": "“Puttasokenahaṁ aṭṭā, khittacittā visaññinī; Naggā pakiṇṇakesī ca, tena tena vicārihaṁ.",
+      "sujato": "Struck down with grief for my son, deranged, out of my mind, nude, my hair flying, I wandered here and there."
+    },
+    {
+      "from": "thig6.2:2.1",
+      "to": "thig6.2:2.4",
+      "en": "> \"On streets and garbage heaps,  \n> in graveyards and on the roads,  \n> I wandered for three years,  \n> tormented by hunger and thirst.",
+      "pali": "Vīthi saṅkārakūṭesu, susāne rathiyāsu ca; Acariṁ tīṇi vassāni, khuppipāsāsamappitā.",
+      "sujato": "I lived on rubbish heaps, in cemeteries and highways. For three years I wandered, stricken by hunger and thirst."
+    },
+    {
+      "from": "thig6.2:3.1",
+      "to": "thig6.2:3.4",
+      "en": "> \"Then I saw the Buddha  \n> on his way to the city of Mithilā,  \n> the one who tames the untamed,  \n> fully awakened, with nothing to fear from anywhere.",
+      "pali": "Athaddasāsiṁ sugataṁ, nagaraṁ mithilaṁ pati; Adantānaṁ dametāraṁ, sambuddhamakutobhayaṁ.",
+      "sujato": "Then I saw the Holy One back at the city of Mithilā. Tamer of the untamed, the Awakened One fears nothing from any quarter."
+    },
+    {
+      "from": "thig6.2:4.1",
+      "to": "thig6.2:4.4",
+      "en": "> \"I got my mind back.  \n> I bowed to him and sat down.  \n> Gotama taught me the teaching  \n> because he cared about me.\n\n*(Gotama is the Buddha's family name.)*",
+      "pali": "Sacittaṁ paṭiladdhāna, vanditvāna upāvisiṁ; So me dhammamadesesi, anukampāya gotamo.",
+      "sujato": "Regaining my mind, I paid homage and sat down. Out of compassion Gotama taught me the Dhamma."
+    },
+    {
+      "from": "thig6.2:5.1",
+      "to": "thig6.2:5.4",
+      "en": "> \"When I'd heard what he taught,  \n> I left home and became a nun.  \n> I worked at what the Teacher said,  \n> and I reached the place of peace for myself.",
+      "pali": "Tassa dhammaṁ suṇitvāna, pabbajiṁ anagāriyaṁ; Yuñjantī satthuvacane, sacchākāsiṁ padaṁ sivaṁ.",
+      "sujato": "After hearing his teaching, I went forth to homelessness. Applying myself to the Teacher’s words, I realized the state of grace."
+    },
+    {
+      "from": "thig6.2:6.1",
+      "to": "thig6.2:6.4",
+      "en": "> \"Every sorrow has been cut off  \n> and let go. This is where they end,  \n> because I've fully understood  \n> the things that grief comes from.\"",
+      "pali": "Sabbe sokā samucchinnā, pahīnā etadantikā; Pariññātā hi me vatthū, yato sokāna sambhavo”ti.",
+      "sujato": "All sorrows are cut off, given up, they end here. I’ve fully understood the basis from which grief comes to be."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig6.2:7.1",
+      "pali": "… Vāseṭṭhī therī …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig6.2:2.1",
+        "problem": "\"Always\" is not in the Pāli, \"hungry and thirsty\" is too mild for being afflicted by hunger and thirst, and \"lived like that\" loses the verb of wandering.",
+        "pali": "Acariṁ tīṇi vassāni, khuppipāsāsamappitā",
+        "before": "> \"On streets and garbage heaps,  \n> in graveyards and on the roads,  \n> I lived like that for three years,  \n> always hungry and thirsty."
+      }
+    ],
+    "open_questions": [
+      "3.2 'nagaraṁ mithilaṁ pati': 'pati' can mean 'towards' or 'at/near'. I took it as the Buddha heading to Mithilā. Sujato has him 'back at the city'. Some editions read 'gataṁ' (gone to) instead of 'pati'.",
+      "2.1 'Vīthi saṅkārakūṭesu': 'vīthi' (street) may be a separate word or part of a compound ('street garbage heaps'), and some editions have a different reading here. I kept both streets and garbage heaps.",
+      "6.2 'etadantikā' is literally 'having this as their end'. I took it to mean that her sorrows end here, as Sujato does.",
+      "6.3 'vatthū' (bases, grounds) is left general as 'the things that grief comes from'. The commentary identifies them as the five khandhas, but the verse doesn't say so.",
+      "5.4 'padaṁ sivaṁ' is literally 'the safe, blissful state', meaning nirvana. I used 'the place of peace' to keep the image. Should it name nirvana instead?",
+      "3.2 nagaraṁ mithilaṁ pati: the draft takes pati as \"towards\", so the Buddha is on his way to Mithilā. Sujato has \"back at the city of Mithilā\". The draft's reading fits the accusative with pati, but a Pāli reader should confirm it.",
+      "6.2 etadantikā: the draft reads it as \"this is where they end\". It is not stated what \"this\" refers to: her present attainment, or the full understanding named in the next line."
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "uid": "sn56.54",
+  "status": "AI draft, not reviewed",
+  "title": "Two or Three Drops Left",
+  "subtitle": "The Buddha compares the suffering that's over, for someone who has seen the truth, to the water of five great rivers. Told in plain modern English.",
+  "pali_name": "Dutiyasambhejjasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "wisdom",
+    "rebirth",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:42:15.292Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1103,
+    "output_tokens": 3164
+  },
+  "passages": [
+    {
+      "from": "sn56.54:1.1",
+      "to": "sn56.54:1.4",
+      "en": "The Buddha said to the monks:\n\n\"Think of a place where the great rivers meet and flow together: the Ganges, the Yamunā, the Aciravatī, the Sarabhū, and the Mahī. Suppose all that water dried up and was gone, except for two or three drops.\n\n\"What do you think, monks? Which is more: the water that has dried up and gone, or the two or three drops that are left?\"",
+      "pali": "“Seyyathāpi, bhikkhave, yatthimā mahānadiyo saṁsandanti samenti, seyyathidaṁ— gaṅgā, yamunā, aciravatī, sarabhū, mahī, taṁ udakaṁ parikkhayaṁ pariyādānaṁ gaccheyya, ṭhapetvā dve vā tīṇi vā udakaphusitāni. Taṁ kiṁ maññatha, bhikkhave, katamaṁ nu kho bahutaraṁ—yaṁ vā saṁbhejjaudakaṁ parikkhīṇaṁ pariyādinnaṁ, yāni dve vā tīṇi vā udakaphusitāni avasiṭṭhānī”ti?",
+      "sujato": "“Mendicants, there are places where the great rivers—the Ganges, Yamunā, Aciravatī, Sarabhū, and Mahī—join together and converge. Suppose that water dried up and evaporated except two or three drops. What do you think, mendicants? Which is more: the water in the confluence that has dried up and evaporated, or the two or three drops left?”"
+    },
+    {
+      "from": "sn56.54:1.5",
+      "to": "sn56.54:1.6",
+      "en": "\"The water that has dried up and gone is much more, sir. The two or three drops that are left are very little. Next to all the water that's gone, they don't count. They can't compare. They're not even a tiny fraction of it.\"",
+      "pali": "“Etadeva, bhante, bahutaraṁ saṁbhejjaudakaṁ yadidaṁ parikkhīṇaṁ pariyādinnaṁ; appamattakāni dve vā tīṇi vā udakaphusitāni avasiṭṭhāni. Saṅkhampi na upenti, upanidhampi na upenti, kalabhāgampi na upenti saṁbhejjaudakaṁ parikkhīṇaṁ pariyādinnaṁ upanidhāya dve vā tīṇi vā udakaphusitāni avasiṭṭhānī”ti.",
+      "sujato": "“Sir, the water in the confluence that has dried up and evaporated is certainly more. The two or three drops left are tiny. Compared to the water in the confluence that has dried up and evaporated, it doesn’t count, there’s no comparison, it’s not worth a fraction.”"
+    },
+    {
+      "from": "sn56.54:1.7",
+      "to": "sn56.54:1.7",
+      "en": "\"It's the same, monks, for a noble disciple, someone who sees clearly and has understood the truth. The suffering that's over and gone is much more. What's left is very little: seven more lives at most. Next to the whole mass of suffering that's gone, it doesn't count. It can't compare. It's not even a tiny fraction of it.\n\n\"This is someone who truly understands: 'This is suffering. This is where it comes from. This is how it ends. This is the way there.'",
+      "pali": "“Evameva kho, bhikkhave, ariyasāvakassa …pe…",
+      "sujato": "“In the same way, for a noble disciple …"
+    },
+    {
+      "from": "sn56.54:1.8",
+      "to": "sn56.54:1.8",
+      "en": "\"So, monks, work at understanding this: 'This is suffering. This is where it comes from. This is how it ends. This is the way there.'\"\n\n*(These are often called the Four Noble Truths.)*",
+      "pali": "yogo karaṇīyo”ti.",
+      "sujato": "That’s why you should practice meditation …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.54:1.9",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn56.54:1.7",
+        "problem": "The closing quote mark ends the Buddha's speech although he keeps speaking in the next passage, and 'There are seven more lives at most' stands alone as a stray fact when the full passage gives it as the measure of the suffering that is left.",
+        "pali": "ariyasāvakassa …pe… (in full in SN 56.51: appamattakaṁ avasiṭṭhaṁ … purimaṁ dukkhakkhandhaṁ parikkhīṇaṁ pariyādinnaṁ upanidhāya yadidaṁ sattakkhattuparamatā)",
+        "before": "\"It's the same, monks, for a noble disciple, someone who sees clearly and has understood the truth. The suffering that's over and gone is much more. What's left is very little. Next to the whole mass of suffering that's gone, it doesn't count. It can't compare. It's not even a tiny fraction of it. There are seven more lives at most.\n\n\"This is someone who truly understands: 'This is suffering. This is where it comes from. This is how it ends. This is the way there.'"
+      }
+    ],
+    "open_questions": [
+      "The Pāli abbreviates the ending with …pe… in 1.7. I filled it in from memory of the full pattern in the first talk of this chapter (SN 56.51), including the 'seven more lives at most' line and the four truths. Please check it against that text.",
+      "'Yogo karaṇīyo' (1.8) literally means 'effort should be made'. Sujato takes it as practicing meditation. I used 'work at understanding this', which keeps the sense of effort and ties it to the four truths.",
+      "The Pāli has no opening scene or named speaker here. I added 'The Buddha said to the monks:' as the published talks do, based on the address 'bhikkhave'.",
+      "'Yatthimā mahānadiyo saṁsandanti samenti' could mean one meeting place or several. I used one place, since the simile treats the water as a single body ('taṁ udakaṁ'); Sujato has 'places'.",
+      "The Pāli abbreviates 1.7 and 1.8 (…pe…). The full wording, including 'seven more lives at most' and the four truths, is filled in from the parallel passage in SN 56.51, quoted here from memory. Please confirm it against that text."
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "uid": "ja126",
+  "status": "AI draft, not reviewed",
+  "title": "Good for One, Bad for Another",
+  "subtitle": "A single verse from the stories of the Buddha's past lives, on how the same thing can turn out well or badly. Told in plain modern English.",
+  "pali_name": "6. Asilakkhaṇajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:32:00.649Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0612,
+    "output_tokens": 1509
+  },
+  "passages": [
+    {
+      "from": "ja126:1.1",
+      "to": "ja126:1.4",
+      "en": "> \"The very same thing is good for one person  \n> and bad for another.  \n> So not everything is good,  \n> and not everything is bad.\"",
+      "pali": "“Tadevekassa kalyāṇaṁ, tadevekassa pāpakaṁ; Tasmā sabbaṁ na kalyāṇaṁ, sabbaṁ vāpi na pāpakan”ti.",
+      "sujato": "That is good for some, ill for others. Therefore not all is good, nor is all ill."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja126:2.1",
+      "pali": "Asilakkhaṇajātakaṁ chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Lines 3-4 (sabbaṁ na kalyāṇaṁ, sabbaṁ vāpi na pāpakaṁ) can be read as 'not everything is good, and not everything is bad' or as 'nothing is entirely good, and nothing is entirely bad'. The first follows the wording more closely and is used here, but the first two lines, about one same thing (tadeva), also lend support to the second.",
+      "The source given is only the verse. The Pāli title, Asilakkhaṇajātaka, refers to reading the marks or signs of swords, but the story behind it is in the commentary and not in these segments. The verse names no speaker, so none is given. Should the page carry an editor's note about the story, or mention the sword in the title?",
+      "Lines 3-4 (sabbaṁ na kalyāṇaṁ, sabbaṁ vāpi na pāpakaṁ): the draft reads 'not everything is good, and not everything is bad', as Sujato does. The Pāli could also mean that nothing is good, or bad, in every case, which follows more closely from the first two lines. Should the wording lean that way?",
+      "The source given here is only the verse, so the draft does not say who speaks it or what 'the very same thing' (tadeva) refers to. The prose story that explains this belongs to the Jātaka commentary. Should a short note give that background?"
+    ]
+  }
+}

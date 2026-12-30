@@ -1,0 +1,69 @@
+{
+  "uid": "thag2.34",
+  "status": "AI draft, not reviewed",
+  "title": "Pleasures Don't Last, They Say",
+  "subtitle": "A short poem by the monk Isidinna, about followers who know the teaching by heart but don't live it. Told in plain modern English.",
+  "pali_name": "Isidinnattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "impermanence",
+    "family",
+    "money"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:15:04.599Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.075,
+    "output_tokens": 1893
+  },
+  "passages": [
+    {
+      "from": "thag2.34:1.1",
+      "to": "thag2.34:1.4",
+      "en": "> I've seen followers who live at home and know the teachings by heart.  \n> \"Pleasures don't last,\" they say.  \n> But they're madly in love with jewels and earrings,  \n> and they long for their children and wives.",
+      "pali": "“Diṭṭhā mayā dhammadharā upāsakā, Kāmā aniccā iti bhāsamānā; Sārattarattā maṇikuṇḍalesu, Puttesu dāresu ca te apekkhā.",
+      "sujato": "I’ve seen lay disciples <j>who have memorized discourses, saying, “Sensual pleasures are impermanent”. But they’re obsessed with jeweled earrings, concerned for their partners and children."
+    },
+    {
+      "from": "thag2.34:2.1",
+      "to": "thag2.34:2.4",
+      "en": "> The truth is, they don't really know the teaching,  \n> though they do say, \"Pleasures don't last.\"  \n> They don't have the strength to cut through their desire,  \n> and that's why they hold on to their children, their wives, and their money.",
+      "pali": "Addhā na jānanti yatodha dhammaṁ, Kāmā aniccā iti cāpi āhu; Rāgañca tesaṁ na balatthi chettuṁ, Tasmā sitā puttadāraṁ dhanañcā”ti.",
+      "sujato": "To be honest, they don’t know Dhamma, even though they say <j>“Sensual pleasures are impermanent”. They don’t have the power to cut their lust, so they cling to children, wives, and wealth."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.34:2.5",
+      "pali": "… Isidinno thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.34:2.1",
+        "problem": "The last line repeats Sujato's wording exactly (\"so they cling to children, wives, and wealth\"), and \"even though they say\" is also his phrase.",
+        "pali": "Kāmā aniccā iti cāpi āhu; … Tasmā sitā puttadāraṁ dhanañcā",
+        "before": "> The truth is, they don't really know the teaching,  \n> even though they say, \"Pleasures don't last.\"  \n> They don't have the strength to cut through their desire,  \n> so they cling to children, wives, and wealth."
+      }
+    ],
+    "open_questions": [
+      "1.3 maṇikuṇḍalesu can mean 'jeweled earrings' (Sujato) or 'jewels and earrings'. I took it as a pair; the plural allows either reading.",
+      "2.1 yatodha is unclear. It may be yato + idha ('since, here') or a form related to yathā/yathāva ('as it really is'). I took the line as saying they don't really know the teaching, which fits the context under either reading.",
+      "1.1 dhammadharā is literally 'bearers of the teaching'. I rendered it as knowing the teachings by heart, since the teachings were passed on by memory.",
+      "2.1 \"yatodha dhammaṁ\" is an uncertain reading. The draft's \"don't really know the teaching\" takes it as knowing the teaching as it really is (compare yathāva). Should that stand?",
+      "1.3 \"maṇikuṇḍalesu\" can mean \"jewels and earrings\" or \"jeweled earrings\". The draft takes it as two things, and Sujato as one. Both are possible.",
+      "1.4 \"apekkhā\" covers longing, attachment and concern. The draft has \"long for\". Would \"are attached to\" fit better, since these followers live at home with their families?"
+    ]
+  }
+}

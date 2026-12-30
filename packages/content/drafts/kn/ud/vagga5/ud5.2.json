@@ -1,0 +1,89 @@
+{
+  "uid": "ud5.2",
+  "status": "AI draft, not reviewed",
+  "title": "The Buddha's Mother",
+  "subtitle": "Ānanda is struck by how soon the Buddha's mother died, and the Buddha answers with a short verse. Told in plain modern English.",
+  "pali_name": "Appāyukasutta",
+  "category": "Life and death",
+  "tags": [
+    "death",
+    "impermanence",
+    "rebirth",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:13:32.238Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0972,
+    "output_tokens": 2352
+  },
+  "passages": [
+    {
+      "from": "ud5.2:1.1",
+      "to": "ud5.2:1.3",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery that Anāthapiṇḍika had given. Late in the afternoon, Ānanda finished meditating and went to see him. He bowed, sat down respectfully to one side, and said:",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Atha kho āyasmā ānando sāyanhasamayaṁ paṭisallānā vuṭṭhito yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho āyasmā ānando bhagavantaṁ etadavoca:",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Then in the late afternoon, Venerable Ānanda came out of retreat and went to the Buddha. He bowed, sat down to one side, and said to him:"
+    },
+    {
+      "from": "ud5.2:1.4",
+      "to": "ud5.2:1.5",
+      "en": "\"It's astonishing, sir! It's extraordinary! Your mother's life was so short. Seven days after you were born, she died, and she was reborn among the Tusita gods.\"\n\n*(Tusita is one of the heavens. The name means \"contented\" or \"joyful.\")*",
+      "pali": "“acchariyaṁ, bhante, abbhutaṁ, bhante. Yāva appāyukā hi, bhante, bhagavato mātā ahosi, sattāhajāte bhagavati bhagavato mātā kālamakāsi, tusitaṁ kāyaṁ upapajjī”ti.",
+      "sujato": "“It’s incredible, sir, it’s amazing! How short-lived was the Blessed One’s mother! For seven days after the Blessed One was born, his mother passed away and was reborn in the host of joyful gods.”"
+    },
+    {
+      "from": "ud5.2:2.1",
+      "to": "ud5.2:2.2",
+      "en": "\"That's how it is, Ānanda. The mothers of bodhisattas live short lives. Seven days after a bodhisatta is born, his mother dies, and she is reborn among the Tusita gods.\"\n\n*(A bodhisatta is someone on the way to becoming a Buddha.)*",
+      "pali": "“Evametaṁ, ānanda, appāyukā hi, ānanda, bodhisattamātaro honti. Sattāhajātesu bodhisattesu bodhisattamātaro kālaṁ karonti, tusitaṁ kāyaṁ upapajjantī”ti.",
+      "sujato": "“That’s so true, Ānanda! For the mothers of beings intent of awakening are short-lived. Seven days after the beings intent on awakening are born, their mothers pass away and are reborn in the host of joyful gods.”"
+    },
+    {
+      "from": "ud5.2:3.1",
+      "to": "ud5.2:3.1",
+      "en": "The Buddha understood what this meant, and he spoke this verse from the heart:",
+      "pali": "Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi:",
+      "sujato": "Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment:"
+    },
+    {
+      "from": "ud5.2:4.1",
+      "to": "ud5.2:4.4",
+      "en": "> \"All who have been born, and all who ever will be,  \n> will leave the body behind and go.  \n> Someone wise, who understands that everything is lost,  \n> should live the holy life with all their energy.\"",
+      "pali": "“Ye keci bhūtā bhavissanti ye vāpi, Sabbe gamissanti pahāya dehaṁ; Taṁ sabbajāniṁ kusalo viditvā, Ātāpiyo brahmacariyaṁ careyyā”ti.",
+      "sujato": "“Whether born or to be born, all depart, leaving the body behind. The skillful, understanding that all is lost, would keenly practice the spiritual life.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud5.2:4.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ud5.2:1.4",
+        "problem": "The opening exclamation repeats Sujato's wording almost exactly (\"It's incredible, sir, it's amazing!\").",
+        "pali": "acchariyaṁ, bhante, abbhutaṁ, bhante",
+        "before": "\"It's incredible, sir! It's amazing! Your mother's life was so short. Seven days after you were born, she died, and she was reborn among the Tusita gods.\"\n\n*(Tusita is one of the heavens. The name means \"contented\" or \"joyful.\")*"
+      }
+    ],
+    "open_questions": [
+      "4.3 sabbajāniṁ: read as 'the loss of everything' (sabba + jāni, loss), as Sujato does. It could also be taken as 'the loss of all' beings, meaning that everyone dies. 'Everything is lost' follows the first reading.",
+      "4.1 bhūtā: taken as 'those who have come to be', paired with bhavissanti, 'those who will be'. It can also simply mean 'beings'.",
+      "2.1 bodhisatta: kept as a Pāli word with a short note, because the talk depends on it. Sujato has 'intent on awakening'; the traditional Sanskrit-based sense is 'awakening being'. Should the house style use a plain phrase instead?",
+      "1.5 tusitaṁ kāyaṁ: 'the Tusita host', a group of gods. The name is kept and explained in a note, where Sujato translates it as 'joyful'.",
+      "In 4.3, does \"taṁ sabbajāniṁ\" mean the loss of everything that death brings, just described in the line before (\"that loss of everything\"), or a general statement that everything is lost? The draft's \"everything is lost\" leaves out \"taṁ\" and could be heard as the English idiom for hopelessness."
+    ]
+  }
+}

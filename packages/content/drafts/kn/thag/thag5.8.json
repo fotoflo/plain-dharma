@@ -1,0 +1,103 @@
+{
+  "uid": "thag5.8",
+  "status": "AI draft, not reviewed",
+  "title": "Vakkali in the Forest",
+  "subtitle": "A sick monk is asked how he'll manage alone in the forest, and he answers in verse. Told in plain modern English.",
+  "pali_name": "Vakkalittheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "sickness",
+    "solitude",
+    "effort",
+    "mindfulness",
+    "nature"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:17:58.148Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1205,
+    "output_tokens": 3624
+  },
+  "passages": [
+    {
+      "from": "thag5.8:1.1",
+      "to": "thag5.8:1.4",
+      "en": "> \"You've been brought down by a wind illness,  \n> living in the woods, in the forest.  \n> It's a harsh place, where little food is given.  \n> Monk, how will you manage?\"\n\n*(In ancient Indian medicine, \"wind\" was one of the forces in the body that could make you sick.)*",
+      "pali": "“Vātarogābhinīto tvaṁ, viharaṁ kānane vane; Paviṭṭhagocare lūkhe, kathaṁ bhikkhu karissasi”.",
+      "sujato": "“Struck by a wind ailment while dwelling in a forest grove, you’ve entered a tough place for gathering alms— how will you get by, monk?”"
+    },
+    {
+      "from": "thag5.8:2.1",
+      "to": "thag5.8:2.4",
+      "en": "> \"I'll fill this whole body  \n> with great joy and happiness.  \n> I'll put up with what's harsh,  \n> and I'll live in the forest.",
+      "pali": "“Pītisukhena vipulena, pharamāno samussayaṁ; Lūkhampi abhisambhonto, viharissāmi kānane.",
+      "sujato": "“Pervading this bag of bones with abundant rapture and happiness, putting up with what’s tough, I’ll dwell in the forest."
+    },
+    {
+      "from": "thag5.8:3.1",
+      "to": "thag5.8:3.4",
+      "en": "> \"I'll develop the four ways of staying mindful,  \n> the five abilities and the five powers,  \n> and the seven qualities of awakening,  \n> and I'll live in the forest.\n\n*(The five abilities are faith, energy, mindfulness, stillness, and wisdom. The five powers are the same five, grown strong.)*",
+      "pali": "Bhāvento satipaṭṭhāne, indriyāni balāni ca; Bojjhaṅgāni ca bhāvento, viharissāmi kānane.",
+      "sujato": "Developing mindfulness meditation, the faculties and the powers, developing the factors of awakening, I’ll dwell in the forest."
+    },
+    {
+      "from": "thag5.8:4.1",
+      "to": "thag5.8:4.4",
+      "en": "> \"I've seen people who are energetic and determined,  \n> always firm in their effort,  \n> living in harmony, united,  \n> and I'll live in the forest.",
+      "pali": "Āraddhavīriye pahitatte, Niccaṁ daḷhaparakkame; Samagge sahite disvā, Viharissāmi kānane.",
+      "sujato": "Having seen those who are energetic, resolute, always staunchly vigorous, harmonious and united, I’ll dwell in the forest."
+    },
+    {
+      "from": "thag5.8:5.1",
+      "to": "thag5.8:5.4",
+      "en": "> \"I'll keep the Buddha in mind,  \n> the highest of all, tamed, with a still mind.  \n> Never slacking, day or night,  \n> I'll live in the forest.\"",
+      "pali": "Anussaranto sambuddhaṁ, aggaṁ dantaṁ samāhitaṁ; Atandito rattindivaṁ, viharissāmi kānane”ti.",
+      "sujato": "Recollecting the Buddha— the best, the tamed, the serene— tireless all day and night I’ll dwell in the forest.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag5.8:5.5",
+      "pali": "… Vakkalitthero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag5.8:4.1",
+        "problem": "\"Monks\" is added: the Pāli only describes the people he has seen and doesn't name them.",
+        "pali": "Āraddhavīriye pahitatte … Samagge sahite disvā",
+        "before": "> \"I've seen monks who are energetic and determined,  \n> always firm in their effort,  \n> living in harmony, united,  \n> and I'll live in the forest."
+      },
+      {
+        "from": "thag5.8:5.1",
+        "problem": "\"I'll keep in mind the Buddha, the highest, tamed, his mind still\" is stiff and hard to follow on a first reading.",
+        "pali": "Anussaranto sambuddhaṁ, aggaṁ dantaṁ samāhitaṁ",
+        "before": "> \"I'll keep in mind the Buddha,  \n> the highest, tamed, his mind still.  \n> Never slacking, day or night,  \n> I'll live in the forest.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli does not name either speaker. The title gives the verses to Vakkali, and the traditional commentary says the Buddha asks the opening question. The translation leaves the questioner unnamed, and only the subtitle describes the setting.",
+      "1.1 vātarogābhinīta: 'wind illness' is kept literally, with a note. The exact disease is uncertain; the commentary connects it with poor food.",
+      "1.3 paviṭṭhagocare lūkhe: Sujato takes paviṭṭha as 'you've entered'. It can also be read as describing the forest, as a place where the alms range is poor. The translation says only that the place is harsh and little food is given, which fits both.",
+      "2.2 samussaya means the body as something heaped up. Sujato has 'bag of bones'; the plainer 'this whole body' is used here.",
+      "3.1-3.3: the Pāli gives no numbers for these groups. 'Four', 'five', 'five' and 'seven' are supplied from the standard lists to help the reader.",
+      "4.1-4.3: the Pāli has no noun for the people seen. 'Monks' is supplied from context.",
+      "The subtitle says the monk is asked how he'll manage \"alone\", but the Pāli never says he is alone. Suggested subtitle: \"A sick monk is asked how he'll manage in the forest, and he answers in verse. Told in plain modern English.\"",
+      "1.3 paviṭṭhagocare lūkhe: the draft's \"where little food is given\" fits the variant reading paviddhagocare (alms hard to come by). Read literally, paviṭṭha- means \"entered\", as in Sujato's \"you've entered a tough place for gathering alms\". Which reading should we follow?",
+      "The verses don't say who asks the opening question. The commentary tradition takes it to be the Buddha. Should a note say so, or should the speaker stay unnamed?",
+      "3.1-3.3: the numbers four, five, five and seven are not in the Pāli, though they are the standard sets. The note's \"grown strong\" is also an interpretation of how the powers differ from the abilities. Are both acceptable as help for the reader?",
+      "4.1-4.3: the people he has seen are most likely his fellow monks. Should that be stated in a note?",
+      "5.3 atandito rattindivaṁ (\"tireless day and night\") can go with remembering the Buddha or with living in the forest. The draft attaches it to living in the forest. Is that the better reading?"
+    ]
+  }
+}

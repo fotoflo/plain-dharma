@@ -1,0 +1,76 @@
+{
+  "uid": "an5.21",
+  "status": "AI draft, not reviewed",
+  "title": "Why Respect Comes First",
+  "subtitle": "The Buddha names five steps in a monk's training, each resting on the one before. Told in plain modern English.",
+  "pali_name": "Paṭhamaagāravasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "eightfold path",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:26:12.733Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1095,
+    "output_tokens": 2885
+  },
+  "passages": [
+    {
+      "from": "an5.21:1.1",
+      "to": "an5.21:1.5",
+      "en": "The Buddha said to the monks:\n\n\"Say a monk has no respect or regard for others, and doesn't live in harmony with them. There's no way he can fully practice good manners toward the other monks.\n\n\"If he hasn't fully practiced good manners, there's no way he can complete the training of a learner.\n\n\"If he hasn't completed the training of a learner, there's no way he can fully keep the moral rules.\n\n\"If he hasn't fully kept the moral rules, there's no way he can fully develop seeing clearly.\n\n\"And if he hasn't fully developed seeing clearly, there's no way he can fully develop focusing deeply.\n\n*(Seeing clearly and focusing deeply are often called Right View and Right Concentration, the first and last steps of the Noble Eightfold Path.)*",
+      "pali": "“So vata, bhikkhave, bhikkhu agāravo appatisso asabhāgavuttiko ‘sabrahmacārīsu ābhisamācārikaṁ dhammaṁ paripūressatī’ti netaṁ ṭhānaṁ vijjati. ‘Ābhisamācārikaṁ dhammaṁ aparipūretvā sekhaṁ dhammaṁ paripūressatī’ti netaṁ ṭhānaṁ vijjati. ‘Sekhaṁ dhammaṁ aparipūretvā sīlāni paripūressatī’ti netaṁ ṭhānaṁ vijjati. ‘Sīlāni aparipūretvā sammādiṭṭhiṁ paripūressatī’ti netaṁ ṭhānaṁ vijjati. ‘Sammādiṭṭhiṁ aparipūretvā sammāsamādhiṁ paripūressatī’ti netaṁ ṭhānaṁ vijjati.",
+      "sujato": "“Mendicants, it is quite impossible for a disrespectful and irreverent mendicant with incompatible lifestyle to fulfill the practice dealing with supplementary regulations regarding their spiritual companions. Without fulfilling the practice dealing with supplementary regulations, it’s impossible to fulfill the practice of a trainee. Without fulfilling the practice of a trainee, it’s impossible to fulfill ethics. Without fulfilling ethics, it’s impossible to fulfill right view. Without fulfilling right view, it’s impossible to fulfill right immersion."
+    },
+    {
+      "from": "an5.21:2.1",
+      "to": "an5.21:2.5",
+      "en": "\"But say a monk has respect and regard for others, and lives in harmony with them. Then he can fully practice good manners toward the other monks.\n\n\"Once he has fully practiced good manners, he can complete the training of a learner.\n\n\"Once he has completed the training of a learner, he can fully keep the moral rules.\n\n\"Once he has fully kept the moral rules, he can fully develop seeing clearly.\n\n\"And once he has fully developed seeing clearly, he can fully develop focusing deeply.\"",
+      "pali": "So vata, bhikkhave, bhikkhu sagāravo sappatisso sabhāgavuttiko ‘sabrahmacārīsu ābhisamācārikaṁ dhammaṁ paripūressatī’ti ṭhānametaṁ vijjati. ‘Ābhisamācārikaṁ dhammaṁ paripūretvā sekhaṁ dhammaṁ paripūressatī’ti ṭhānametaṁ vijjati. ‘Sekhaṁ dhammaṁ paripūretvā sīlāni paripūressatī’ti ṭhānametaṁ vijjati. ‘Sīlāni paripūretvā sammādiṭṭhiṁ paripūressatī’ti ṭhānametaṁ vijjati. ‘Sammādiṭṭhiṁ paripūretvā sammāsamādhiṁ paripūressatī’ti ṭhānametaṁ vijjatī”ti.",
+      "sujato": "But it is quite possible for a respectful and reverent mendicant with compatible lifestyle to fulfill the practice dealing with supplementary regulations regarding their spiritual companions. Having fulfilled the practice dealing with supplementary regulations, it’s possible to fulfill the practice of a trainee. Having fulfilled the practice of a trainee, it’s possible to fulfill ethics. Having fulfilled ethics, it’s possible to fulfill right view. Having fulfilled right view, it’s possible to fulfill right immersion.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.21:2.6",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.21:1.1",
+        "problem": "\"Good conduct\" and \"the rules of right behavior\" sound like the same thing, which hides the difference between the first step (proper manners toward fellow monks) and the third (the moral rules).",
+        "pali": "ābhisamācārikaṁ dhammaṁ … sīlāni",
+        "before": "The Buddha said to the monks:\n\n\"Say a monk has no respect or regard for others, and doesn't live in harmony with them. There's no way he can fully practice good conduct toward the other monks.\n\n\"If he hasn't fully practiced good conduct, there's no way he can complete the training of a learner.\n\n\"If he hasn't completed the training of a learner, there's no way he can fully keep the rules of right behavior.\n\n\"If he hasn't fully kept the rules of right behavior, there's no way he can fully develop seeing clearly.\n\n\"And if he hasn't fully developed seeing clearly, there's no way he can fully develop focusing deeply.\n\n*(Seeing clearly and focusing deeply are often called Right View and Right Concentration, the first and last steps of the Noble Eightfold Path.)*"
+      },
+      {
+        "from": "an5.21:2.1",
+        "problem": "The same blurring of manners and moral rules as in the first half; the wording must change here too so the two halves match.",
+        "pali": "ābhisamācārikaṁ dhammaṁ … sīlāni",
+        "before": "\"But say a monk has respect and regard for others, and lives in harmony with them. Then he can fully practice good conduct toward the other monks.\n\n\"Once he has fully practiced good conduct, he can complete the training of a learner.\n\n\"Once he has completed the training of a learner, he can fully keep the rules of right behavior.\n\n\"Once he has fully kept the rules of right behavior, he can fully develop seeing clearly.\n\n\"And once he has fully developed seeing clearly, he can fully develop focusing deeply.\""
+      }
+    ],
+    "open_questions": [
+      "Ābhisamācārika dhamma: this can mean good conduct and manners in general, or specifically the supplementary monastic regulations (Sujato's reading). I used 'good conduct toward the other monks', which leaves out the technical sense of a set of minor rules.",
+      "Sekha dhamma: rendered 'the training of a learner'. It could mean the training rules a monk in training follows, or the qualities of a sekha in the technical sense, someone on the path but not yet fully awakened. Its place before sīla suggests the former, but the text doesn't say.",
+      "Sīlāni: the plural is rendered 'the rules of right behavior'. The text doesn't say which precepts are meant, or how they differ from the two earlier steps.",
+      "Agārava, appatissa and sabhāgavuttika have no stated object in the Pāli. I supplied 'for others' and 'with them', based on the mention of fellow practitioners (sabrahmacārī) in the same sentence. Sabrahmacārīsu is rendered 'the other monks', though the word can cover all who share the spiritual life.",
+      "The segments have no opening narration. I added 'The Buddha said to the monks:' from the address 'bhikkhave', following the published talks.",
+      "Does sabrahmacārīsu go with ābhisamācārikaṁ dhammaṁ (good manners toward the other monks), as the quotation marks in this edition suggest, or with agāravo appatisso asabhāgavuttiko (no respect for the other monks)? The draft follows the quotation marks and supplies a general \"others\" for the respect.",
+      "Is \"good manners\" the best plain wording for ābhisamācārika dhamma, the lesser training in proper behavior and duties, or is it too narrow?",
+      "What exactly is sekha dhamma here: the training of someone on the path who is not yet fully awakened, or a set of training rules for monks? \"The training of a learner\" leaves this open."
+    ]
+  }
+}

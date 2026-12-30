@@ -1,0 +1,65 @@
+{
+  "uid": "sn10.6",
+  "status": "AI draft, not reviewed",
+  "title": "Hush, Piyaṅkara",
+  "subtitle": "A spirit mother quiets her little boy so they can listen to a monk reciting the teaching before dawn. Told in plain modern English.",
+  "pali_name": "Piyaṅkarasutta",
+  "category": "Everyday life",
+  "tags": [
+    "family",
+    "honesty",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:24:00.296Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0855,
+    "output_tokens": 2126
+  },
+  "passages": [
+    {
+      "from": "sn10.6:1.1",
+      "to": "sn10.6:1.3",
+      "en": "Anuruddha, one of the Buddha's monks, was staying near Sāvatthī, in Jeta's Grove, the monastery Anāthapiṇḍika had given.\n\nOne day he got up in the last part of the night, just before dawn, and was reciting verses of the teaching. A yakkha, a kind of spirit, heard him. She was known as Piyaṅkara's Mother, and she hushed her little boy like this:",
+      "pali": "Ekaṁ samayaṁ āyasmā anuruddho sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena āyasmā anuruddho rattiyā paccūsasamayaṁ paccuṭṭhāya dhammapadāni bhāsati. Atha kho piyaṅkaramātā yakkhinī puttakaṁ evaṁ tosesi:",
+      "sujato": "At one time Venerable Sāriputta was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Now at that time Venerable Anuruddha rose at the crack of dawn and recited passages of the teaching. Then the native spirit Piyaṅkara’s Mother soothed her little child, saying:"
+    },
+    {
+      "from": "sn10.6:2.1",
+      "to": "sn10.6:2.4",
+      "en": "> \"Don't make a sound, Piyaṅkara.  \n> A monk is reciting verses of the teaching.  \n> If we understand a verse  \n> and practice it, it will do us good.",
+      "pali": "“Mā saddaṁ kari piyaṅkara, Bhikkhu dhammapadāni bhāsati; Api ca dhammapadaṁ vijāniya, Paṭipajjema hitāya no siyā.",
+      "sujato": "“Don’t make a sound, Piyaṅkara! A mendicant recites passages of the teaching. When we understand a passage, we can practice for our welfare."
+    },
+    {
+      "from": "sn10.6:3.1",
+      "to": "sn10.6:3.4",
+      "en": "> \"Let's not harm living things.  \n> Let's not tell lies on purpose.  \n> Let's train ourselves to be good.  \n> Maybe then we'll be freed from life as goblins.\"",
+      "pali": "Pāṇesu ca saṁyamāmase, Sampajānamusā na bhaṇāmase; Sikkhema susīlyamattano, Api muccema pisācayoniyā”ti.",
+      "sujato": "Let us restrain ourselves from harming living creatures, and speak no lying words. We should train ourselves well in ethics, and hopefully we’ll be freed from the goblin realm.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.1: The Pāli names Anuruddha as the monk staying at Jeta's Grove, but the Sujato text supplied says Sāriputta. The Pāli has Anuruddha in both 1.1 and 1.2, so I followed it; the English looks like a slip.",
+      "1.2 and 2.2-2.3: 'dhammapadāni' could mean verses or passages of the teaching, or possibly the collection called the Dhammapada. I used 'verses of the teaching' and did not name a specific book.",
+      "1.3: 'tosesi' literally means 'pleased' or 'contented'. Since her first words are 'Don't make a sound', I took it as 'hushed'.",
+      "1.3: The Pāli does not state outright that she heard Anuruddha; 'heard him' is inferred from her words in 2.2. 'A kind of spirit' is a short gloss on yakkhinī.",
+      "3.4: 'pisācayoni' is literally the womb or realm of pisācas, a kind of goblin or demon, meaning rebirth in that state. 'Api' with the optative-like verb is read as a hope ('maybe'), as Sujato does.",
+      "1.1: The Pāli names Anuruddha as the monk staying at Sāvatthī, but the Sujato text supplied here says Sāriputta. The draft follows the Pāli, and 1.2 supports it. The English looks like a slip.",
+      "1.2, 2.2, 2.3: dhammapadāni can mean verses or passages of the teaching in general, or verses of the Dhammapada collection in particular. The draft's 'verses of the teaching' leaves this open. Should a note mention the Dhammapada?",
+      "1.3: The draft says the yakkha 'heard him'. The Pāli does not state this, though her words in 2.2 make it certain. Is this small link acceptable?"
+    ]
+  }
+}

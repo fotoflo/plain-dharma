@@ -1,0 +1,53 @@
+{
+  "uid": "thag1.3",
+  "status": "AI draft, not reviewed",
+  "title": "Like a Fire at Night",
+  "subtitle": "A short verse by the monk Revata the Doubter, on how Buddhas clear away doubt. Told in plain modern English.",
+  "pali_name": "Kaṅkhārevatattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "doubt",
+    "wisdom",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:07:55.071Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0588,
+    "output_tokens": 1210
+  },
+  "passages": [
+    {
+      "from": "thag1.3:1.1",
+      "to": "thag1.3:1.4",
+      "en": "> \"Look at this wisdom the Buddhas have!  \n> Like a fire burning bright at midnight,  \n> they give light, they give eyes to see,  \n> and they clear away the doubts of those who come to them.\"\n\n*(The original says \"the Tathāgatas,\" a name for the Buddha and for every Buddha: someone who finds the way when no one else knows it, and teaches it.)*",
+      "pali": "“Paññaṁ imaṁ passa tathāgatānaṁ, Aggi yathā pajjalito nisīthe; Ālokadā cakkhudadā bhavanti, Ye āgatānaṁ vinayanti kaṅkhan”ti.",
+      "sujato": "See this wisdom of the Realized Ones! Like a fire blazing in the night, giving light, giving vision, they dispel the doubt of those who’ve come."
+    },
+    {
+      "from": "thag1.3:1.5",
+      "to": "thag1.3:1.5",
+      "en": "That's the verse spoken by the senior monk Revata the Doubter.",
+      "pali": "Itthaṁ sudaṁ āyasmā kaṅkhārevato thero gāthaṁ abhāsitthāti.",
+      "sujato": "That is how this verse was recited by the senior venerable Revata the Doubter."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "thag1.3:1.2: \"nisīthe\" can mean midnight or the dead of night, or simply night (Sujato: \"in the night\"). I chose \"midnight\", the narrower sense.",
+      "thag1.3:1.3: \"ālokadā cakkhudadā bhavanti\" is plural, so grammatically it describes the Tathāgatas, not the wisdom or the fire. I made \"they\" the Buddhas. \"Cakkhudadā\" is literally \"givers of the eye\", rendered as \"give eyes to see\".",
+      "1.2 nisīthe can mean \"at midnight\" or more loosely \"in the dead of night\". The draft has \"midnight\" in the verse and \"Night\" in the title. Both are defensible, but a Pāli reader may want to choose one."
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "uid": "thag1.108",
+  "status": "AI draft, not reviewed",
+  "title": "A Monk at 120",
+  "subtitle": "A short poem by the father of the monk Dhammasava, who left home at a very great age. Told in plain modern English.",
+  "pali_name": "Dhammasavapituttheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "aging",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:12:50.662Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.053,
+    "output_tokens": 1055
+  },
+  "passages": [
+    {
+      "from": "thag1.108:1.1",
+      "to": "thag1.108:1.4",
+      "en": "> \"I was a hundred and twenty years old  \n> when I left home and became a monk.  \n> I've gained the three knowledges.  \n> I've done what the Buddha taught.\"\n\n*(The three knowledges are remembering your past lives, seeing how beings die and are born again according to what they've done, and knowing that everything that clouds the mind has ended.)*",
+      "pali": "“Sa vīsavassasatiko, pabbajiṁ anagāriyaṁ; Tisso vijjā anuppattā, kataṁ buddhassa sāsanan”ti.",
+      "sujato": "At 120 years old I went forth to homelessness. I’ve attained the three knowledges and fulfilled the Buddha’s instructions."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.108:1.5",
+      "pali": "… Dhammasavapitu thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The poem doesn't name its speaker. The title, Dhammasavapituttheragāthā, means 'verse of the senior monk who was Dhammasava's father', so the subtitle identifies him that way. His own name isn't given.",
+      "'Vīsavassasatika' is read as 120 years old (a hundred years plus twenty), the same as Sujato. The Pāli gives this as his age when he left home, not his age when he spoke the poem.",
+      "The italic note explaining the three knowledges (tisso vijjā) is not in this poem. It gives the standard list found elsewhere in the Pāli texts. Cut it if you want the poem to stand alone."
+    ]
+  }
+}

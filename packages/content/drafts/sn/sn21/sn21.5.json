@@ -1,0 +1,74 @@
+{
+  "uid": "sn21.5",
+  "status": "AI draft, not reviewed",
+  "title": "Sujāta Shines in Two Ways",
+  "subtitle": "The Buddha sees a handsome monk coming and tells the others what is beautiful about him. Told in plain modern English.",
+  "pali_name": "Sujātasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "body"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:53:43.268Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0842,
+    "output_tokens": 1880
+  },
+  "passages": [
+    {
+      "from": "sn21.5:1.1",
+      "to": "sn21.5:1.4",
+      "en": "The Buddha was staying at Sāvatthī when a monk named Sujāta came to see him. The Buddha saw him coming in the distance, and he said to the monks:",
+      "pali": "Sāvatthiyaṁ viharati. Atha kho āyasmā sujāto yena bhagavā tenupasaṅkami. Addasā kho bhagavā āyasmantaṁ sujātaṁ dūratova āgacchantaṁ. Disvāna bhikkhū āmantesi:",
+      "sujato": "At Sāvatthī. Then Venerable Sujāta went to the Buddha. The Buddha saw him coming off in the distance, and addressed the mendicants:"
+    },
+    {
+      "from": "sn21.5:1.5",
+      "to": "sn21.5:1.6",
+      "en": "\"Monks, this man from a good family shines in both ways.\n\n\"He's handsome, good-looking, and lovely to see, with the most beautiful complexion.\n\n\"And he has reached the highest goal of the holy life, the goal that leads people from good families to rightly leave home and become monks. He has known it and experienced it for himself, in this very life, and he lives in it.\"",
+      "pali": "“ubhayenevāyaṁ, bhikkhave, kulaputto sobhati— yañca abhirūpo dassanīyo pāsādiko paramāya vaṇṇapokkharatāya samannāgato, yassa catthāya kulaputtā sammadeva agārasmā anagāriyaṁ pabbajanti tadanuttaraṁ brahmacariyapariyosānaṁ diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharatī”ti.",
+      "sujato": "“This gentleman shines in both ways. He’s attractive, good-looking, lovely, of surpassing beauty. And he has realized the supreme culmination of the spiritual path in this very life. He lives having achieved with his own insight the goal for which gentlemen rightly go forth from the lay life to homelessness.”"
+    },
+    {
+      "from": "sn21.5:1.7",
+      "to": "sn21.5:1.8",
+      "en": "That's what the Buddha said. Then he, the Teacher, went on to say:",
+      "pali": "Idamavoca bhagavā …pe… satthā:",
+      "sujato": "That is what the Buddha said. Then the Holy One, the Teacher, went on to say:"
+    },
+    {
+      "from": "sn21.5:2.1",
+      "to": "sn21.5:2.6",
+      "en": "> \"How this monk shines!  \n> His mind is upright.  \n> He's unchained, he's untied,  \n> and by not clinging, he's at peace.  \n> He carries his last body,  \n> for he has beaten Māra and his army.\"\n\n*(Māra is the tempter in these talks, the one who tries to keep people from waking up.)*",
+      "pali": "“Sobhati vatāyaṁ bhikkhu, ujubhūtena cetasā; Vippayutto visaṁyutto, anupādāya nibbuto; Dhāreti antimaṁ dehaṁ, jetvā māraṁ savāhinin”ti.",
+      "sujato": "“This mendicant truly shines. His heart is upright, he’s unfettered, detached, quenched by not grasping. He bears his final body, having vanquished Māra with his legions.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn21.5:2.7",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "2.4 nibbuto: literally 'quenched' or 'cooled', the word related to nirvana. I used 'at peace', which reads plainly but hides that link. 'He has reached nirvana by not clinging' is an alternative.",
+      "2.6 savāhini(n): taken as 'with his army' (sa + vāhinī), the usual reading and Sujato's. The word can also be understood as 'with his mount'.",
+      "1.6 vaṇṇapokkharatā: vaṇṇa can mean complexion or beauty in general. I chose 'the most beautiful complexion'; Sujato has the broader 'surpassing beauty'.",
+      "1.5 kulaputta: rendered 'man from a good family'. It may be used more loosely for any respectable young man.",
+      "sn21.5:2.4 nibbuto: the draft has \"he's at peace\". The word literally means quenched or gone out, like a fire, and is the everyday relative of nirvana. Is \"at peace\" strong enough here, or should the line name nirvana, for example \"by not clinging, he has reached nirvana\"?",
+      "sn21.5:2.6 jetvā: the draft's \"for he has beaten Māra\" reads the absolutive (\"having beaten\") as the reason he carries his last body. That is a natural reading, but the Pāli only says the victory came first. Is the causal link acceptable?"
+    ]
+  }
+}

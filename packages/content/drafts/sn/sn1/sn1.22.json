@@ -1,0 +1,55 @@
+{
+  "uid": "sn1.22",
+  "status": "AI draft, not reviewed",
+  "title": "Dust Thrown into the Wind",
+  "subtitle": "Two short verses on what happens when you wrong someone who has done no wrong. Told in plain modern English.",
+  "pali_name": "Phusatisutta",
+  "category": "Life and death",
+  "tags": [
+    "karma",
+    "cause and effect"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:42:20.702Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0908,
+    "output_tokens": 2707
+  },
+  "passages": [
+    {
+      "from": "sn1.22:1.1",
+      "to": "sn1.22:1.4",
+      "en": "> \"It doesn't touch someone who doesn't touch.  \n> But if you touch, then it will touch you.  \n> So it touches the one who touches,  \n> the one who wrongs a person who's done no wrong.\"\n\n*(The original doesn't name the speakers. By tradition, a god speaks this first verse and the Buddha answers with the second. \"Touching\" here means doing harm, and \"it\" is the result that comes back to you.)*",
+      "pali": "“Nāphusantaṁ phusati ca, phusantañca tato phuse; Tasmā phusantaṁ phusati, appaduṭṭhapadosinan”ti.",
+      "sujato": "“It doesn’t impact one who doesn’t impact others. It impacts one because they impact others. That’s why it impacts one who impacts, who wrongs one who’s done no wrong.”"
+    },
+    {
+      "from": "sn1.22:2.1",
+      "to": "sn1.22:2.4",
+      "en": "> \"If you wrong someone who's done no wrong,  \n> someone pure, without a stain,  \n> the evil comes right back to you, the fool,  \n> like fine dust thrown into the wind.\"",
+      "pali": "“Yo appaduṭṭhassa narassa dussati, Suddhassa posassa anaṅgaṇassa; Tameva bālaṁ pacceti pāpaṁ, Sukhumo rajo paṭivātaṁva khitto”ti.",
+      "sujato": "“Whoever wrongs a man who has done no wrong, a pure man who has not a blemish, the evil backfires on the fool, like fine dust thrown upwind.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli names no speakers. The note follows the traditional reading for this collection: a god speaks the first verse and the Buddha replies with the second. Please confirm you want this in a note.",
+      "The first verse uses only the verb phusati ('touch') and gives no subject for what does the touching. The translation keeps 'touch' and 'it', and the note explains them, following the traditional reading, as doing harm and the result of that harm. Sujato has 'impact'.",
+      "Nara and posa are masculine words ('man') in the second verse. They are translated as 'someone' because the verse states a general rule.",
+      "In 1.1-1.3 the Pāli never says what 'touches' whom (phusati, phusantaṁ). The draft's note takes the subject as the result of a harmful act, and 'touching' as doing the harm. This fits appaduṭṭhapadosinaṁ in 1.4 and is close to the commentary, which speaks of kamma and its result, but the commentary also allows that it is the deed itself that does the touching. Should the note present this as the traditional explanation rather than as plain fact?",
+      "The source text names no speakers. Giving the first verse to a god and the second to the Buddha follows the usual reading of this part of the Saṁyutta. The note says so, but a Pāli reader may want to confirm it.",
+      "'Who's done no wrong' for appaduṭṭha (1.4, 2.1) is close to Sujato's wording. It is also the plainest literal rendering and keeps the Pāli's play on duṭṭha, padosin and dussati, so it was left alone. An editor may prefer 'innocent' or 'harmless', at the cost of the wordplay."
+    ]
+  }
+}

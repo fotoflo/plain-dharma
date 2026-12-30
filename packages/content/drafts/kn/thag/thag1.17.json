@@ -1,0 +1,60 @@
+{
+  "uid": "thag1.17",
+  "status": "AI draft, not reviewed",
+  "title": "Like a Big Fat Hog",
+  "subtitle": "A short poem by the monk Dāsaka about eating too much and sleeping too much. Told in plain modern English.",
+  "pali_name": "Dāsakattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "laziness",
+    "food",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:08:58.645Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.061,
+    "output_tokens": 1457
+  },
+  "passages": [
+    {
+      "from": "thag1.17:1.1",
+      "to": "thag1.17:1.4",
+      "en": "> When you're drowsy and you eat too much,  \n> when you're always sleeping, and roll around as you lie there  \n> like a big hog fattened on feed,  \n> you're a fool, and you go back into a womb again and again.",
+      "pali": "“Middhī yadā hoti mahagghaso ca, Niddāyitā samparivattasāyī; Mahāvarāhova nivāpapuṭṭho, Punappunaṁ gabbhamupeti mando”ti.",
+      "sujato": "One who gets drowsy from overeating, fond of sleep, rolling round the bed like a great hog stuffed with grain: that dullard returns to the womb again and again."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.17:1.5",
+      "pali": "… Dāsako thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.17:1.1",
+        "problem": "\"Tossing and turning\" is the English idiom for not being able to sleep, the opposite of the Pāli, which describes a heavy sleeper lying there and rolling about; \"love to sleep\" also adds a liking the Pāli doesn't state and sits close to Sujato's \"fond of sleep\".",
+        "pali": "Niddāyitā samparivattasāyī",
+        "before": "> When you're drowsy and you eat too much,  \n> when you love to sleep, and lie there tossing and turning  \n> like a big hog fattened on feed,  \n> you're a fool, and you go back into a womb again and again."
+      }
+    ],
+    "open_questions": [
+      "The Pāli lists being drowsy (middhī) and eating a lot (mahagghaso) side by side, joined by 'ca'. Sujato makes overeating the cause of the drowsiness. This version keeps them as two separate things.",
+      "'Mando' can mean dull, slow or foolish. 'Fool' was chosen as the plainest word; 'dullard' or 'lazy fool' would also be possible.",
+      "'Gabbhamupeti' is literally 'goes to a womb', meaning rebirth. The image of the womb is kept without a note.",
+      "The verse itself doesn't name its speaker. The subtitle credits Dāsaka because the title line does (Dāsakattheragāthā).",
+      "Does the hog simile (mahāvarāhova nivāpapuṭṭho) go only with the rolling about in line 2, or with the whole picture of overeating, drowsiness and sleep? The English word order leans toward the first."
+    ]
+  }
+}

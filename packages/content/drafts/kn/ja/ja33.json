@@ -1,0 +1,52 @@
+{
+  "uid": "ja33",
+  "status": "AI draft, not reviewed",
+  "title": "When the Birds Agree",
+  "subtitle": "A four-line verse about birds, a net, and what happens when they start to argue. Told in plain modern English.",
+  "pali_name": "3. Sammodamānajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "conflict",
+    "community"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:29:52.896Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0496,
+    "output_tokens": 951
+  },
+  "passages": [
+    {
+      "from": "ja33:1.1",
+      "to": "ja33:1.4",
+      "en": "> \"While they all agree, the birds get away,  \n> carrying the net along with them.  \n> But when they start to quarrel,  \n> then I'll have them in my power.\"",
+      "pali": "“Sammodamānā gacchanti, jālamādāya pakkhino; Yadā te vivadissanti, tadā ehinti me vasan”ti.",
+      "sujato": "In agreement, the birds fly, taking away the net. But when they start arguing they’ll come under my sway."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja33:2.1",
+      "pali": "Sammodamānajātakaṁ tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The verse does not name its speaker. In the traditional commentary's story, a bird catcher says it to his wife, about quails that fly off together with his net. That story is not in the segments given, so the translation leaves it out. Do you want a short italic note saying who is speaking?",
+      "The Pāli has only 'pakkhino' (birds). The commentary makes them quails. The translation keeps 'birds'.",
+      "'Gacchanti' is literally 'they go'. It is translated 'get away' because they take the net with them; 'fly off' would also fit.",
+      "The verse never says who \"me\" is. The commentary's story makes the speaker a bird-catcher whose net the quails carry off. Should a short italic note say so, or should the verse stand alone as in the Pāli?",
+      "\"Gacchanti\" is simply \"they go\". The draft's \"get away\" brings out the escape implied by carrying off the net. Is that acceptable, or would \"fly off\" or \"go\" be better?"
+    ]
+  }
+}

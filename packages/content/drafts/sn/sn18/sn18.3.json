@@ -1,0 +1,73 @@
+{
+  "uid": "sn18.3",
+  "status": "AI draft, not reviewed",
+  "title": "Awareness Doesn't Last",
+  "subtitle": "The Buddha questions his son Rāhula about the awareness that comes through each of the six senses. Told in plain modern English.",
+  "pali_name": "Viññāṇasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "not-self",
+    "freedom",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:45:48.228Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0994,
+    "output_tokens": 2695
+  },
+  "passages": [
+    {
+      "from": "sn18.3:1.1",
+      "to": "sn18.3:1.4",
+      "en": "The Buddha was staying at Sāvatthī. He asked his son, the monk Rāhula:\n\n\"What do you think, Rāhula? Take the awareness that comes through the eye. Does it last, or does it change?\"\n\n\"It changes, sir.\"\n\n\"And if something doesn't last, is it suffering or happiness?\"\n\n\"Suffering, sir.\"\n\n\"If something doesn't last, is suffering, and is bound to change, does it make sense to look at it and say, 'This is mine, this is what I am, this is my self'?\"\n\n\"No, sir.\"",
+      "pali": "Sāvatthiyaṁ viharati. “Taṁ kiṁ maññasi, rāhula, cakkhuviññāṇaṁ niccaṁ vā aniccaṁ vā”ti? “Aniccaṁ, bhante” …",
+      "sujato": "At Sāvatthī. “What do you think, Rāhula? Is eye consciousness permanent or impermanent?” “Impermanent, sir.” …"
+    },
+    {
+      "from": "sn18.3:1.5",
+      "to": "sn18.3:1.10",
+      "en": "The Buddha asked the same questions about the awareness that comes through the ear, the nose, the tongue, and the body. Each time, Rāhula gave the same answers.\n\n\"And the awareness that comes through the mind? Does it last, or does it change?\"\n\n\"It changes, sir.\"\n\nThe other questions followed, and Rāhula answered them the same way: it's suffering, and it makes no sense to call it 'mine,' 'what I am,' or 'my self.'",
+      "pali": "“sotaviññāṇaṁ …pe… ghānaviññāṇaṁ … jivhāviññāṇaṁ … kāyaviññāṇaṁ … manoviññāṇaṁ niccaṁ vā aniccaṁ vā”ti? “Aniccaṁ, bhante” …",
+      "sujato": "“… ear consciousness … nose consciousness … tongue consciousness … body consciousness … Is mind consciousness permanent or impermanent?” “Impermanent, sir.” …"
+    },
+    {
+      "from": "sn18.3:1.11",
+      "to": "sn18.3:1.12",
+      "en": "\"When a well-taught student of the noble ones sees this, Rāhula, they lose their fascination with the awareness that comes through the eye, the ear, the nose, the tongue, the body, and the mind.\n\n\"When the fascination goes, wanting fades away. When wanting fades away, they're free. And when they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "“evaṁ passaṁ, rāhula, sutavā ariyasāvako cakkhuviññāṇasmimpi nibbindati …pe… sotaviññāṇasmimpi nibbindati … ghānaviññāṇasmimpi nibbindati … jivhāviññāṇasmimpi nibbindati … kāyaviññāṇasmimpi nibbindati … manoviññāṇasmimpi nibbindati; nibbindaṁ virajjati …pe…",
+      "sujato": "“Seeing this, a learned noble disciple grows disillusioned with eye consciousness, ear consciousness, nose consciousness, tongue consciousness, body consciousness, and mind consciousness. Being disillusioned, desire fades away. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn18.3:1.13",
+      "pali": "pajānātī”ti."
+    },
+    {
+      "id": "sn18.3:1.14",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli abbreviates the questions after 'Aniccaṁ, bhante' and the ending after 'virajjati'. Both are filled in from the standard full pattern, as in SN 18.1. Please check them against that text.",
+      "Viññāṇa is given as 'awareness', the house word for the fifth khandha, so 'eye consciousness' becomes 'the awareness that comes through the eye'. The published Kaccāna and Kassapa talks use 'consciousness' for the same Pāli word. Is 'awareness' the right choice here?",
+      "Nibbindati is given as 'lose their fascination with'. Other readings are 'grow disillusioned with' or, more strongly, 'be repelled by'.",
+      "The Pāli names Rāhula but doesn't say who he is. 'His son, the monk' is added as well-established background.",
+      "The Pāli here abbreviates after \"Aniccaṁ, bhante\" and after \"nibbindaṁ virajjati\". The draft fills both gaps with the standard wording of SN 18.1 (dukkhaṁ vā taṁ sukhaṁ vā; etaṁ mama, esohamasmi, eso me attā; virāgā vimuccati; khīṇā jāti). Please confirm that this is the intended expansion.",
+      "\"Nibbindati\" is translated as \"lose their fascination with\". Some readers of the Pāli hear something stronger, such as weariness or revulsion. Is the milder wording right, and does it match the other talks in this Rāhula series?"
+    ]
+  }
+}

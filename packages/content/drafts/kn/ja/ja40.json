@@ -1,0 +1,79 @@
+{
+  "uid": "ja40",
+  "status": "AI draft, not reviewed",
+  "title": "The Pit of Burning Coals",
+  "subtitle": "A single verse from the stories of past lives, spoken by someone who would rather fall into hell than do wrong. Told in plain modern English.",
+  "pali_name": "10. Khadiraṅgārajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "generosity",
+    "heaven and hell"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:30:18.038Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0643,
+    "output_tokens": 1660
+  },
+  "passages": [
+    {
+      "from": "ja40:1.1",
+      "to": "ja40:1.4",
+      "en": "> \"I'd sooner fall into hell,  \n> feet up and head down,  \n> than do anything shameful.  \n> Here, take this food.\"",
+      "pali": "“Kāmaṁ patāmi nirayaṁ, uddhampādo avaṁsiro; Nānariyaṁ karissāmi, handa piṇḍaṁ paṭiggahā”ti.",
+      "sujato": "Fine, let me fall head over heels into hell, but I shall not do what is ignoble. Please accept my alms offering."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja40:2.1",
+      "pali": "Khadiraṅgārajātakaṁ dasamaṁ."
+    },
+    {
+      "id": "ja40:2.2",
+      "pali": "Kulāvakavaggo catuttho."
+    },
+    {
+      "id": "ja40:3.1",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "ja40:4.1",
+      "pali": "Sirimātali dhītara pakkhivaro,"
+    },
+    {
+      "id": "ja40:4.2",
+      "pali": "Ratiyāgato mātāpitā ca puna;"
+    },
+    {
+      "id": "ja40:4.3",
+      "pali": "Jagatīruha vuḍḍha sukakkaṭako,"
+    },
+    {
+      "id": "ja40:4.4",
+      "pali": "Tathā nandakapiṇḍavarena dasāti."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Kāmaṁ with the present tense patāmi is concessive: 'Granted, I fall into hell; I will not do what is ignoble.' I rendered it as 'I'd sooner fall... than do'. A more literal option is 'Let me fall into hell... I still won't do anything shameful.'",
+      "Anariya ('ignoble') is rendered 'shameful'. In the commentary's story, the shameful act would be failing to give because of the threat.",
+      "The verse does not name its speaker or setting. In the commentary, the Buddha in a past life is a rich merchant offering food to a Paccekabuddha (someone who wakes up alone), while Māra blocks the way with a pit of burning acacia coals. None of this is in the segments, so it was left out of the translation. Should a short italic note be added for readers?",
+      "Piṇḍa is almsfood, literally a lump of food given to someone collecting it. It is rendered simply as 'this food'.",
+      "The title drops the kind of wood (khadira, acacia) for plainness. 'The Pit of Acacia Coals' would be closer to the Pāli title.",
+      "The draft reads kāmaṁ ... na as 'I'd sooner ... than', which is idiomatic. A more literal reading is a concession followed by a flat vow: 'Let me fall into hell ... I won't do anything ignoble.' Is the comparison close enough, or should the vow (nānariyaṁ karissāmi) stand as its own statement?",
+      "Anariyaṁ is translated 'anything shameful'. The word means 'ignoble', and in the commentary's story it refers to holding back a gift out of fear. Is 'shameful' the best plain word, or would 'anything low' or 'anything unworthy' be closer?",
+      "The verse doesn't say who is speaking or who is being offered the food. The commentary's story has a rich donor offering food to a solitary Buddha across a pit of coals made by Māra. Should a short note say so, since the title mentions the pit but the verse does not?"
+    ]
+  }
+}

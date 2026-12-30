@@ -1,0 +1,78 @@
+{
+  "uid": "sn1.23",
+  "status": "AI draft, not reviewed",
+  "title": "Who Can Untangle This Tangle?",
+  "subtitle": "A god asks the Buddha who can get free of the tangle everyone is caught in. Told in plain modern English.",
+  "pali_name": "Jaṭāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "wisdom",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:42:26.447Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0988,
+    "output_tokens": 2749
+  },
+  "passages": [
+    {
+      "from": "sn1.23:1.1",
+      "to": "sn1.23:1.4",
+      "en": "> \"Tangled on the inside, tangled on the outside,  \n> people are all tangled up in tangles.  \n> So I ask you this, Gotama:  \n> who can untangle this tangle?\"",
+      "pali": "“Antojaṭā bahijaṭā, Jaṭāya jaṭitā pajā; Taṁ taṁ gotama pucchāmi, Ko imaṁ vijaṭaye jaṭan”ti.",
+      "sujato": "“Tangled within, tangled without: these people are tangled in tangles. I ask you this, Gotama: who can untangle this tangle?”"
+    },
+    {
+      "from": "sn1.23:2.1",
+      "to": "sn1.23:2.4",
+      "en": "> \"Someone wise, standing firmly on good conduct,  \n> who trains the mind and grows in wisdom,  \n> a monk who is determined and alert:  \n> he can untangle this tangle.",
+      "pali": "“Sīle patiṭṭhāya naro sapañño, Cittaṁ paññañca bhāvayaṁ; Ātāpī nipako bhikkhu, So imaṁ vijaṭaye jaṭaṁ.",
+      "sujato": "“A wise person grounded in ethics, developing the mind and wisdom, a keen and alert mendicant— they can untangle this tangle."
+    },
+    {
+      "from": "sn1.23:3.1",
+      "to": "sn1.23:3.4",
+      "en": "> \"Those whose wanting and hatred  \n> and not understanding have faded away,  \n> the fully awakened, whose inner poisons are gone:  \n> for them, the tangle is untangled.",
+      "pali": "Yesaṁ rāgo ca doso ca, avijjā ca virājitā; Khīṇāsavā arahanto, tesaṁ vijaṭitā jaṭā.",
+      "sujato": "Those in whom greed, hate, and ignorance have faded away; the perfected ones with defilements ended— they have untangled the tangle."
+    },
+    {
+      "from": "sn1.23:4.1",
+      "to": "sn1.23:4.4",
+      "en": "> \"Where mind and body  \n> come to an end, with nothing left over,  \n> where things stop striking the senses, and physical forms stop being perceived:  \n> that's where this tangle is cut.\"",
+      "pali": "Yattha nāmañca rūpañca, asesaṁ uparujjhati; Paṭighaṁ rūpasaññā ca, etthesā chijjate jaṭā”ti.",
+      "sujato": "And where name and form cease with no residue left behind; and impingement and perception of form: it’s here this tangle is cut.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.23:4.1",
+        "problem": "The third line is overlong and scholarly (\"the impact of things on the senses and the perception of form\"), so a reader new to Buddhism would not follow it the first time.",
+        "pali": "Paṭighaṁ rūpasaññā ca",
+        "before": "> \"Where mind and body  \n> come to an end, with nothing left over,  \n> and so do the impact of things on the senses and the perception of form:  \n> that's where this tangle is cut.\""
+      }
+    ],
+    "open_questions": [
+      "The verses don't name the speakers. The subtitle says a god asks because this talk belongs to the collection of conversations with gods (Devatāsaṁyutta), and the first verse addresses Gotama, so the reply is the Buddha's. Should a short line introducing the speakers be added to the talk itself?",
+      "Paṭighaṁ rūpasaññā ca (4.3) is very compressed. I read paṭigha as the impact of things on the senses, not as its other meaning, anger or aversion, because it is paired with perception of form, as in the standard description of the formless meditations. The commentary takes the pair as pointing to the sense-sphere and form realms, with the formless realm implied.",
+      "Line 4.3 has no verb of its own. I took it with 'come to an end' in 4.2, so that mind and body, impact, and perception of form all end in the same place.",
+      "Cittaṁ (2.2) is literally 'mind'. The commentary takes it here as deep stillness (samādhi), giving the set of conduct, stillness and wisdom. I kept the literal 'mind'.",
+      "Khīṇāsavā (3.3) is translated as 'whose inner poisons are gone'. The house word list has no term for āsava, so a standard choice is needed for use across the talks.",
+      "4.3 paṭighaṁ rūpasaññā ca: paṭigha is read here as things striking the senses, not as its other meaning, ill will. The commentary takes it as short for paṭighasaññā (perception of sense impact) and links the two terms to the sense realm and the form realm. Should the line say \"perception of\" both, or keep paṭigha as the impact itself?",
+      "The verses given do not name the speakers. The subtitle's \"A god asks the Buddha\" rests on the talk's place in the collection of talks with gods (Devatāsaṁyutta). Is that enough, or should the subtitle be more neutral?"
+    ]
+  }
+}

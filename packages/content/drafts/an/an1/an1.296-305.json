@@ -1,0 +1,78 @@
+{
+  "uid": "an1.296-305",
+  "status": "AI draft, not reviewed",
+  "title": "Ten Things That Lead to Nirvana",
+  "subtitle": "Ten things to keep in mind, any one of which leads to waking up. Told in plain modern English.",
+  "pali_name": "24. Paṭhamavagga",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "mindfulness",
+    "freedom",
+    "breath"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:54:48.455Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1197,
+    "output_tokens": 3597
+  },
+  "passages": [
+    {
+      "from": "an1.296:1.0",
+      "to": "an1.296:1.4",
+      "en": "The Buddha said to the monks:\n\n\"There's one thing that, when you develop it and practice it often, leads only one way: to losing your fascination with things, to the fading of desire, to ending, to peace, to direct knowledge, to waking up, and to nirvana.\n\n\"What one thing? Keeping the Buddha in mind.\n\n\"When you develop this one thing and practice it often, it leads only one way: to losing your fascination with things, to the fading of desire, to ending, to peace, to direct knowledge, to waking up, and to nirvana.\"",
+      "pali": "296 “Ekadhammo, bhikkhave, bhāvito bahulīkato ekantanibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṁvattati. Katamo ekadhammo? Buddhānussati. Ayaṁ kho, bhikkhave, ekadhammo bhāvito bahulīkato ekantanibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṁvattatī”ti.",
+      "sujato": "296 “One thing, mendicants, when developed and cultivated, leads solely to disillusionment, dispassion, cessation, peace, insight, awakening, and extinguishment. What one thing? Recollection of the Buddha. This one thing, when developed and cultivated, leads solely to disillusionment, dispassion, cessation, peace, insight, awakening, and extinguishment.”"
+    },
+    {
+      "from": "an1.297-305:1.0",
+      "to": "an1.297-305:1.4",
+      "heading": "Nine More",
+      "en": "The Buddha said the same about nine more things, one at a time:\n\n\"There's one thing that, when you develop it and practice it often, leads only one way: to losing your fascination with things, to the fading of desire, to ending, to peace, to direct knowledge, to waking up, and to nirvana. What one thing?\"\n\nEach time, he gave a different answer:\n\n1. \"Keeping the teaching in mind.\"\n2. \"Keeping the community in mind.\"\n3. \"Keeping good conduct in mind.\"\n4. \"Keeping generosity in mind.\"\n5. \"Keeping the gods in mind.\"\n6. \"Staying mindful of breathing.\"\n7. \"Staying mindful of death.\"\n8. \"Staying mindful of the body.\"\n9. \"Keeping peace in mind.\"\n\nAnd each time he said:\n\n\"When you develop this one thing and practice it often, it leads only one way: to losing your fascination with things, to the fading of desire, to ending, to peace, to direct knowledge, to waking up, and to nirvana.\"",
+      "pali": "297–305 “Ekadhammo, bhikkhave, bhāvito bahulīkato ekantanibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṁvattati. Katamo ekadhammo? Dhammānussati …pe… saṅghānussati … sīlānussati … cāgānussati … devatānussati … ānāpānassati … maraṇassati … kāyagatāsati … upasamānussati. Ayaṁ kho, bhikkhave, ekadhammo bhāvito bahulīkato ekantanibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṁvattatī”ti.",
+      "sujato": "297–305 “One thing, mendicants, when developed and cultivated, leads solely to disillusionment, dispassion, cessation, peace, insight, awakening, and extinguishment. What one thing? Recollection of the teaching. …” “Recollection of the Saṅgha. …” “Recollection of ethical conduct. …” “Recollection of generosity. …” “Recollection of the deities. …” “Mindfulness of breathing. …” “Mindfulness of death. …” “Mindfulness of the body. …” “Recollection of peace. This one thing, when developed and cultivated, leads solely to disillusionment, dispassion, cessation, peace, insight, awakening, and extinguishment.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an1.297-305:1.5",
+      "pali": "Vaggo paṭhamo."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an1.296:1.0",
+        "problem": "\"Wanting fading away, ending, peace\" can be misread as desiring those things, when the Pāli lists separate results, one of which is the fading of desire.",
+        "pali": "ekantanibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṁvattati",
+        "before": "The Buddha said to the monks:\n\n\"There's one thing that, when you develop it and practice it often, leads only to this: losing your fascination with things, wanting fading away, ending, peace, direct knowledge, waking up, and nirvana.\n\n\"What one thing? Keeping the Buddha in mind.\n\n\"When you develop this one thing and practice it often, it leads only to losing your fascination with things, wanting fading away, ending, peace, direct knowledge, waking up, and nirvana.\""
+      },
+      {
+        "from": "an1.297-305:1.0",
+        "problem": "\"What one thing?\" is answered with a list of nine, which blurs that each is the \"one thing\" of its own short talk, and \"wanting fading away, ending, peace\" can be misread as desiring those things.",
+        "pali": "Katamo ekadhammo? Dhammānussati …pe… saṅghānussati … upasamānussati. Ayaṁ kho, bhikkhave, ekadhammo … virāgāya nirodhāya upasamāya",
+        "before": "The Buddha said the same about each of these:\n\n\"There's one thing that, when you develop it and practice it often, leads only to losing your fascination with things, wanting fading away, ending, peace, direct knowledge, waking up, and nirvana.\n\n\"What one thing?\n\n1. \"Keeping the teaching in mind.\n2. \"Keeping the community in mind.\n3. \"Keeping good conduct in mind.\n4. \"Keeping generosity in mind.\n5. \"Keeping the gods in mind.\n6. \"Staying mindful of breathing.\n7. \"Staying mindful of death.\n8. \"Staying mindful of the body.\n9. \"Keeping peace in mind.\n\n\"When you develop this one thing and practice it often, it leads only to losing your fascination with things, wanting fading away, ending, peace, direct knowledge, waking up, and nirvana.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli names no speaker or setting here. \"The Buddha said to the monks\" is supplied from the address \"bhikkhave\" and the house style.",
+      "\"Ekanta-\" can mean \"only\" or \"entirely, for certain\". I chose \"only\", which agrees with Sujato's \"solely\".",
+      "\"Nibbidā\" is translated as \"losing your fascination with things\". Others read it more strongly, as \"revulsion\" or \"disgust\".",
+      "\"Cāga\" can mean generosity or giving up more broadly. I chose generosity, the usual sense in this list of things to keep in mind.",
+      "The Pāli abbreviates 297-305, which are nine separate short talks, one per item. They are combined here into one list, with a linking line (\"The Buddha said the same about each of these\") to show that each item is a \"one thing\" in its own right.",
+      "Sīlānussati and cāgānussati are explained elsewhere (e.g. AN 6.10) as recalling your own good conduct and your own generosity. The Pāli here doesn't say whose, so the wording is left general. Should it say \"your own\"?",
+      "Upasamānussati is traditionally explained as recalling the peace of nirvana. Is \"keeping peace in mind\" clear enough, or does it need a short italic note?",
+      "Nirodha is given as plain \"ending\" because the Pāli doesn't say what ends. Is that clear enough for a general reader?"
+    ]
+  }
+}

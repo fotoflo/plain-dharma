@@ -1,0 +1,101 @@
+{
+  "uid": "iti61",
+  "status": "AI draft, not reviewed",
+  "title": "Three Kinds of Eye",
+  "subtitle": "The Buddha names three eyes, and says which one frees you from suffering. Told in plain modern English.",
+  "pali_name": "Cakkhusutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "freedom",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:28:35.728Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0979,
+    "output_tokens": 2532
+  },
+  "passages": [
+    {
+      "from": "iti61:1.1",
+      "to": "iti61:1.1",
+      "en": "I heard that the Buddha, the fully awakened one, said this:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti61:2.1",
+      "to": "iti61:2.4",
+      "en": "\"Monks, there are these three eyes. Which three?\n\n1. The physical eye\n2. The divine eye\n3. The eye of wisdom\n\n\"These are the three eyes.\"\n\n*(The physical eye is literally \"the eye of flesh.\" In other talks, the divine eye is the power to see beings die and be reborn according to what they've done.)*",
+      "pali": "“Tīṇimāni, bhikkhave, cakkhūni. Katamāni tīṇi? Maṁsacakkhu, dibbacakkhu, paññācakkhu— imāni kho, bhikkhave, tīṇi cakkhūnī”ti.",
+      "sujato": "“Mendicants, there are these three eyes. What three? The eye of the flesh, the eye of clairvoyance, and the eye of wisdom. These are the three eyes.”"
+    },
+    {
+      "from": "iti61:2.5",
+      "to": "iti61:2.6",
+      "en": "That's what the Buddha said. And about this, it is said:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti61:3.1",
+      "to": "iti61:3.4",
+      "en": "> \"The physical eye, the divine eye,  \n> and the eye of wisdom, which nothing surpasses:  \n> these are the three eyes  \n> that the greatest of people taught.",
+      "pali": "“Maṁsacakkhu dibbacakkhu, paññācakkhu anuttaraṁ; Etāni tīṇi cakkhūni, akkhāsi purisuttamo.",
+      "sujato": "“The eye of flesh, the clairvoyant eye, the supreme eye of wisdom: these three eyes were taught by the supreme person."
+    },
+    {
+      "from": "iti61:4.1",
+      "to": "iti61:4.6",
+      "en": "> \"The arising of the physical eye  \n> is the path to the divine eye.  \n> When knowledge has arisen,  \n> that is the eye of wisdom, which nothing surpasses.  \n> Whoever gains that eye  \n> is freed from all suffering.\"",
+      "pali": "Maṁsacakkhussa uppādo, maggo dibbassa cakkhuno; Yato ñāṇaṁ udapādi, paññācakkhu anuttaraṁ; Yassa cakkhussa paṭilābhā, sabbadukkhā pamuccatī”ti.",
+      "sujato": "The arising of the eye of flesh is the path to the clairvoyant eye. When knowledge arises— the supreme eye of wisdom— one who gains that eye is released from all suffering.”"
+    },
+    {
+      "from": "iti61:5.1",
+      "to": "iti61:5.1",
+      "en": "This too was said by the Buddha. That's what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti61:5.2",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti61:1.1",
+        "problem": "The line repeats Sujato's wording almost word for word, and \"the Perfected One\" is a churchy title where the published talks say \"fully awakened\".",
+        "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ",
+        "before": "This was said by the Buddha, the Perfected One. That's what I heard:"
+      },
+      {
+        "from": "iti61:4.1",
+        "problem": "The second sentence is hard to follow: \"the eye of wisdom\" hangs loose between \"when\" and \"then whoever\", so the reader can't tell that the knowledge that arises is the eye of wisdom.",
+        "pali": "Yato ñāṇaṁ udapādi, paññācakkhu anuttaraṁ; Yassa cakkhussa paṭilābhā, sabbadukkhā pamuccati",
+        "before": "> \"The arising of the physical eye  \n> is the path to the divine eye.  \n> When knowledge has arisen,  \n> the eye of wisdom, which nothing surpasses,  \n> then whoever gains that eye  \n> is freed from all suffering.\""
+      }
+    ],
+    "open_questions": [
+      "4.3-4.6: The syntax of 'yato ... yassa' is loose. 'Yato' could mean 'when' or 'from which'. I read it as 'when', with 'the eye of wisdom' in apposition to 'knowledge', which agrees with Sujato. The other reading would be 'from which knowledge arose'.",
+      "2.3: 'Dibbacakkhu' is given literally as 'the divine eye', where Sujato has 'clairvoyance'. The italic note explaining it draws on the standard description in other suttas, not on this text. Editors may prefer to cut it.",
+      "4.1-4.2: The verse says the arising of the physical eye is the path ('maggo') to the divine eye, without explaining how. I kept this literal and added no explanation.",
+      "iti61:4.3: \"yato\" is read here as \"when\", with \"paññācakkhu anuttaraṁ\" naming the knowledge that arises. It could also be read as \"from which\", so that the knowledge comes from what was just described. Which reading should the verse follow?",
+      "iti61:4.1-4.2: the Pāli says only that the arising of the physical eye is the \"path\" (maggo) to the divine eye. The translation leaves this unexplained. Should a note say that this is usually taken to mean the physical eye is the basis for developing the divine eye?"
+    ]
+  }
+}

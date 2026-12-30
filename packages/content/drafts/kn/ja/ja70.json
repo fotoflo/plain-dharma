@@ -1,0 +1,77 @@
+{
+  "uid": "ja70",
+  "status": "AI draft, not reviewed",
+  "title": "The Spade",
+  "subtitle": "A short verse on which wins are worth having, from the stories of the Buddha's past lives. Told in plain modern English.",
+  "pali_name": "10. Kuddālajātaka",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:31:35.418Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0534,
+    "output_tokens": 1122
+  },
+  "passages": [
+    {
+      "from": "ja70:1.1",
+      "to": "ja70:1.4",
+      "en": "> \"A win that can be lost again  \n> is not a good win.  \n> A win that can't be lost again:  \n> that is a good win.\"",
+      "pali": "“Na taṁ jitaṁ sādhu jitaṁ, yaṁ jitaṁ avajīyati; Taṁ kho jitaṁ sādhu jitaṁ, yaṁ jitaṁ nāvajīyatī”ti.",
+      "sujato": "That victory is not a good victory which may be undone. That victory is a good victory which may not be undone."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja70:2.1",
+      "pali": "Kuddālajātakaṁ dasamaṁ."
+    },
+    {
+      "id": "ja70:2.2",
+      "pali": "Itthivaggo sattamo."
+    },
+    {
+      "id": "ja70:3.1",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "ja70:4.1",
+      "pali": "Sikhīsabbaghasopi ca vīṇavaro,"
+    },
+    {
+      "id": "ja70:4.2",
+      "pali": "Pisuṇā mittabhedikā nandī nadī;"
+    },
+    {
+      "id": "ja70:4.3",
+      "pali": "Mudulakkhaṇa sodariyā ca mano,"
+    },
+    {
+      "id": "ja70:4.4",
+      "pali": "Visa sādhujitena bhavanti dasāti."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The source gives only the verse. The title's spade (kuddāla) belongs to the prose story in the commentary, which was not supplied, so the verse does not explain it. Should the page carry an editor's note about the story?",
+      "The verse does not name its speaker, so none is given here. In the commentary the speaker is the Buddha in a past life, as a wise man called Kuddāla. This is from memory and should be checked before it is used.",
+      "avajīyati is read as 'is lost again' or 'is won back' (ava + the passive of ji). Sujato has 'may be undone'. The Pāli is a plain present, 'is lost again'; 'can be' brings out the general sense.",
+      "The title \"The Spade\" comes from the traditional name (Kuddāla Jātaka) and its commentary story, in which a man throws away the spade he keeps going back to and says he has won. The verse itself never mentions a spade, so should the title stay, or should it describe the verse, for example \"A Win That Lasts\"?",
+      "The verse does not say what kind of win it means. The category and tags follow the commentary story, where the win is over one's own wanting. Is that acceptable, given that only the verse is translated?",
+      "\"Avajīyati\" is read here as \"is lost again\" (a win later reversed), which fits the commentary; Sujato has \"undone\". Please confirm this reading."
+    ]
+  }
+}

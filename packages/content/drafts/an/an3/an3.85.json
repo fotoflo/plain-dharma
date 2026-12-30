@@ -1,0 +1,84 @@
+{
+  "uid": "an3.85",
+  "status": "AI draft, not reviewed",
+  "title": "What Makes Someone a Trainee",
+  "subtitle": "A monk asks the Buddha what it means to be called \"a trainee.\" Told in plain modern English.",
+  "pali_name": "Sekkhasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "freedom",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:40:19.678Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0981,
+    "output_tokens": 2601
+  },
+  "passages": [
+    {
+      "from": "an3.85:1.1",
+      "to": "an3.85:2.2",
+      "en": "A monk went to see the Buddha. He bowed, sat down respectfully to one side, and asked:\n\n\"Sir, people talk about 'a trainee.' What makes someone a trainee?\"",
+      "pali": "Atha kho aññataro bhikkhu yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho so bhikkhu bhagavantaṁ etadavoca: “‘Sekho, sekho’ti, bhante, vuccati. Kittāvatā nu kho, bhante, sekho hotī”ti?",
+      "sujato": "Then a mendicant went up to the Buddha, bowed, sat down to one side, and said to him: “Sir, they speak of the one called ‘a trainee’. How is a trainee defined?”"
+    },
+    {
+      "from": "an3.85:2.3",
+      "to": "an3.85:2.6",
+      "en": "\"They train, monk. That's why they're called a trainee. And what do they train in? They train in higher conduct, they train in the higher mind, and they train in higher wisdom. They train, and that's why they're called a trainee.\n\n*(These three are often called the Threefold Training: ethics, meditation, and wisdom.)*",
+      "pali": "“Sikkhatīti kho, bhikkhu, tasmā sekhoti vuccati. Kiñca sikkhati? Adhisīlampi sikkhati, adhicittampi sikkhati, adhipaññampi sikkhati. Sikkhatīti kho, bhikkhu, tasmā sekhoti vuccatīti.",
+      "sujato": "“They train, mendicant, that’s why they’re called ‘a trainee’. What is their training? They train in the higher ethics, the higher mind, and the higher wisdom. They train, that’s why they’re called ‘a trainee’."
+    },
+    {
+      "from": "an3.85:3.1",
+      "to": "an3.85:3.4",
+      "en": "> \"When a trainee is training,  \n> following the straight path,  \n> first comes the knowledge of ending,  \n> and right after that, awakening.",
+      "pali": "Sekhassa sikkhamānassa, ujumaggānusārino; Khayasmiṁ paṭhamaṁ ñāṇaṁ, tato aññā anantarā.",
+      "sujato": "As a trainee trains, following the straight road, first they know about ending; enlightenment follows in the same lifetime."
+    },
+    {
+      "from": "an3.85:4.1",
+      "to": "an3.85:4.4",
+      "en": "> \"Then, freed by that awakening,  \n> someone like this knows for sure,  \n> 'My freedom can't be shaken,'  \n> because the chains that tied them to more lives are gone.\"",
+      "pali": "Tato aññāvimuttassa, ñāṇaṁ ve hoti tādino; Akuppā me vimuttīti, bhavasaṁyojanakkhaye”ti.",
+      "sujato": "Then the knowledge comes such a one, freed through enlightenment, with the end of the fetters of continued existence: ‘My freedom is unshakable.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.85:4.5",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an3.85:4.1",
+        "problem": "The line \"with the chains that tie them to more lives ended\" is hard to parse, since it first reads as \"more lives ended\", and it splits \"knows for sure\" from what is known; the Pāli puts the ending of the chains last.",
+        "pali": "ñāṇaṁ ve hoti tādino; Akuppā me vimuttīti, bhavasaṁyojanakkhaye",
+        "before": "> \"Then, freed by that awakening,  \n> someone like this knows for sure,  \n> with the chains that tie them to more lives ended:  \n> 'My freedom can't be shaken.'\""
+      }
+    ],
+    "open_questions": [
+      "3.4 anantarā: translated in its usual sense, 'immediately after'. Sujato has 'in the same lifetime', which allows a gap between the knowledge of ending and full awakening.",
+      "3.3 khayasmiṁ paṭhamaṁ ñāṇaṁ: the verse doesn't say what ends. It could be the ending of the defilements or, in light of 4.4, of the fetters. I left it open as 'the knowledge of ending'.",
+      "3.4 and 4.1 aññā: this means the final knowledge of a fully awakened person. I used 'awakening' in both places, though the Pāli word is not bodhi.",
+      "4.2 tādino: literally 'such a one', often explained as someone steady and unaffected by events. I kept the plain 'someone like this'.",
+      "4.4 bhavasaṁyojanakkhaye: read as 'with the ending of the fetters of existence', describing when the knowledge comes. It could also be read as part of what is known, or as freedom 'in' that ending.",
+      "In 3.4, does \"anantarā\" mean that awakening (aññā) comes immediately after the knowledge of ending, as the draft has it, or within the same lifetime, as Sujato takes it? The draft follows the plain sense of the word.",
+      "In 3.3, \"khayasmiṁ ñāṇaṁ\" does not say what ends. The draft leaves it open as \"the knowledge of ending\"; should a note say that it is usually understood as the ending of the defilements?",
+      "In 4.4, the locative \"bhavasaṁyojanakkhaye\" could mean \"when\", \"with\" or \"because of\" the ending of the chains. The correction uses \"because\"; is that acceptable?"
+    ]
+  }
+}

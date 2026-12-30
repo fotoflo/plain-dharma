@@ -1,0 +1,79 @@
+{
+  "uid": "an5.96",
+  "status": "AI draft, not reviewed",
+  "title": "Five Things That Help You Practice with the Breath",
+  "subtitle": "The Buddha lists five things that help a monk who practices mindfulness of breathing reach a freedom that can't be shaken. Told in plain modern English.",
+  "pali_name": "Sutadharasutta",
+  "category": "Meditation",
+  "tags": [
+    "breath",
+    "mindfulness",
+    "simple living",
+    "meditation",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:31:32.041Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.11,
+    "output_tokens": 3185
+  },
+  "passages": [
+    {
+      "from": "an5.96:1.1",
+      "to": "an5.96:1.2",
+      "en": "The Buddha said to the monks:\n\n\"If a monk practices mindfulness of breathing and has five things, it won't be long before he breaks through to what can't be shaken. Which five?\"\n\n*(\"What can't be shaken\" is the freedom of someone fully awakened. It can't be lost.)*",
+      "pali": "“Pañcahi, bhikkhave, dhammehi samannāgato bhikkhu ānāpānassatiṁ āsevanto nacirasseva akuppaṁ paṭivijjhati. Katamehi pañcahi?",
+      "sujato": "“Mendicants, a mendicant cultivating mindfulness of breathing who has five things will soon penetrate the unshakable. What five?"
+    },
+    {
+      "from": "an5.96:1.3",
+      "to": "an5.96:1.7",
+      "en": "1. \"He doesn't take on much, and he doesn't have much to do. He's easy to support, and he's content with whatever he has to live on.\n2. \"He eats little, and he isn't bent on filling his belly.\n3. \"He isn't often drowsy, and he works at staying awake.\n4. \"He has learned a lot, and he remembers what he's learned and stores it up. These are teachings that are good at the start, good in the middle, and good at the end. They describe, in both meaning and wording, a holy life that is whole, complete, and pure. He has learned many teachings like these. He keeps them in memory, recites them aloud until he knows them well, turns them over in his mind, and sees deeply into what they mean.\n5. \"He looks back over his mind and sees how far it has been freed.",
+      "pali": "Idha, bhikkhave, bhikkhu appaṭṭho hoti appakicco subharo susantoso jīvitaparikkhāresu; appāhāro hoti anodarikattaṁ anuyutto; appamiddho hoti jāgariyaṁ anuyutto; bahussuto hoti sutadharo sutasannicayo, ye te dhammā ādikalyāṇā majjhekalyāṇā pariyosānakalyāṇā sātthaṁ sabyañjanaṁ kevalaparipuṇṇaṁ parisuddhaṁ brahmacariyaṁ abhivadanti, tathārūpāssa dhammā bahussutā honti dhātā vacasā paricitā manasānupekkhitā diṭṭhiyā suppaṭividdhā; yathāvimuttaṁ cittaṁ paccavekkhati.",
+      "sujato": "It’s when a mendicant has few obligations and duties, and is unburdensome and contented with life’s necessities. They eat little, not devoted to filling their stomach. They are rarely drowsy, and are dedicated to wakefulness. They’re very learned, remembering and keeping what they’ve learned. These teachings are good in the beginning, good in the middle, and good in the end, meaningful and well-phrased, describing a spiritual practice that’s entirely full and pure. They are very learned in such teachings, remembering them, rehearsing them, mentally scrutinizing them, and penetrating them theoretically. They review the extent of their mind’s freedom."
+    },
+    {
+      "from": "an5.96:1.8",
+      "to": "an5.96:1.8",
+      "en": "\"If a monk practices mindfulness of breathing and has these five things, it won't be long before he breaks through to what can't be shaken.\"",
+      "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgato bhikkhu ānāpānassatiṁ āsevanto nacirasseva akuppaṁ paṭivijjhatī”ti.",
+      "sujato": "A mendicant cultivating mindfulness of breathing who has these five things will soon penetrate the unshakable.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.96:1.9",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.96:1.3",
+        "problem": "In item 4, \"in their meaning and in their wording\" was attached to the teachings being good, but in the Pāli it goes with how the holy life is described; \"understands them deeply\" also lost the idea of seeing in diṭṭhiyā.",
+        "pali": "sātthaṁ sabyañjanaṁ kevalaparipuṇṇaṁ parisuddhaṁ brahmacariyaṁ abhivadanti; diṭṭhiyā suppaṭividdhā",
+        "before": "1. \"He doesn't take on much, and he doesn't have much to do. He's easy to support, and he's content with whatever he has to live on.\n2. \"He eats little, and he isn't bent on filling his belly.\n3. \"He isn't often drowsy, and he works at staying awake.\n4. \"He has learned a lot, and he remembers what he's learned and stores it up. These are teachings that are good at the start, good in the middle, and good at the end, in their meaning and in their wording. They describe a holy life that is whole, complete, and pure. He has learned many teachings like these. He keeps them in memory, recites them aloud until he knows them well, turns them over in his mind, and understands them deeply.\n5. \"He looks back over his mind and sees how far it has been freed."
+      }
+    ],
+    "open_questions": [
+      "1.1 akuppaṁ ('the unshakable') has no noun in the Pāli. The note takes it as the unshakable freedom of full awakening (akuppā cetovimutti, arahantship), which is the usual reading. Please confirm that the note is wanted.",
+      "1.1 The Pāli opens directly with the Buddha's words. 'The Buddha said to the monks' was added as a frame, following the published talks, because the speech is addressed to 'bhikkhave'.",
+      "1.6 diṭṭhiyā suppaṭividdhā is literally 'well penetrated by view'. Sujato takes this as theoretical understanding. The draft says 'understands them deeply', which leaves open whether the understanding is only theoretical.",
+      "1.6 sātthaṁ sabyañjanaṁ ('with meaning and with phrasing') can describe either the teachings or the holy life they set out. The draft takes it with the teachings, as Sujato does.",
+      "1.7 yathāvimuttaṁ cittaṁ paccavekkhati could mean reviewing how far the mind is freed, or reviewing the mind in the way it has been freed. The draft follows the first reading, as Sujato does.",
+      "1.1 and 1.8: akuppa (\"what can't be shaken\") has no noun in the Pāli. The note takes it as the unshakable freedom of a fully awakened person. Is that the right reading here, and is the note wanted?",
+      "1.6: diṭṭhiyā suppaṭividdhā is literally \"well penetrated by view\". Sujato takes it as theoretical understanding, while the draft and the correction take it as deep insight into the meaning. Which should the English suggest?",
+      "1.7: yathāvimuttaṁ cittaṁ paccavekkhati could mean reviewing how far the mind has been freed, or reviewing the mind just as it has been freed. The draft follows the first reading."
+    ]
+  }
+}

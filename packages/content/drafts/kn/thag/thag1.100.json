@@ -1,0 +1,93 @@
+{
+  "uid": "thag1.100",
+  "status": "AI draft, not reviewed",
+  "title": "Covered in the Flowers of Freedom",
+  "subtitle": "A four-line poem by Devasabha, one of the early monks, about someone on the way to final nirvana. Told in plain modern English.",
+  "pali_name": "(Dutiya) Devasabhattheragāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "effort",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:12:39.246Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0775,
+    "output_tokens": 2255
+  },
+  "passages": [
+    {
+      "from": "thag1.100:1.1",
+      "to": "thag1.100:1.4",
+      "en": "> \"With the four right efforts fully developed,  \n> and the four kinds of mindfulness as his home ground,  \n> covered in the flowers of freedom,  \n> free of every stain, he'll reach final nirvana.\"\n\n*(The four right efforts are to keep bad qualities from arising, drop the ones that have, bring up good qualities, and keep them growing. The four kinds of mindfulness are watching the body, feelings, the mind, and the contents of experience.)*",
+      "pali": "“Sammappadhānasampanno, Satipaṭṭhānagocaro; Vimuttikusumasañchanno, Parinibbissatyanāsavo”ti.",
+      "sujato": "Accomplished in the four right efforts, mindfulness meditation is your range; festooned with the flowers of liberation, undefiled, you’ll be fully quenched."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.100:1.5",
+      "pali": "… Devasabho thero …."
+    },
+    {
+      "id": "thag1.100:1.6",
+      "pali": "vaggo dasamo."
+    },
+    {
+      "id": "thag1.100:2.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "thag1.100:2.1",
+      "pali": "Paripuṇṇako ca vijayo,"
+    },
+    {
+      "id": "thag1.100:2.2",
+      "pali": "erako mettajī muni;"
+    },
+    {
+      "id": "thag1.100:2.3",
+      "pali": "Cakkhupālo khaṇḍasumano,"
+    },
+    {
+      "id": "thag1.100:2.4",
+      "pali": "tisso ca abhayo tathā;"
+    },
+    {
+      "id": "thag1.100:2.5",
+      "pali": "Uttiyo ca mahāpañño,"
+    },
+    {
+      "id": "thag1.100:2.6",
+      "pali": "thero devasabhopi cāti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.100:1.1",
+        "problem": "\"Skilled in\" turns having the right efforts in full into a matter of technique, and \"his mind\" is added, since the Pāli says the person himself is free of stains.",
+        "pali": "Sammappadhānasampanno (sampanno: endowed with, complete in); Parinibbissatyanāsavo (anāsavo describes the person, with no word for mind)",
+        "before": "> \"Skilled in the four right efforts,  \n> with the four kinds of mindfulness as his home ground,  \n> covered in the flowers of freedom,  \n> his mind free of every stain, he'll reach final nirvana.\"\n\n*(The four right efforts are to keep bad qualities from arising, drop the ones that have, bring up good qualities, and keep them growing. The four kinds of mindfulness are watching the body, feelings, the mind, and the contents of experience.)*"
+      }
+    ],
+    "open_questions": [
+      "Line 4: parinibbissati is third person (\"he will\"), with no subject named. Sujato has \"you'll\". I kept the third person. Devasabha may be speaking about himself, about another monk, or about anyone who practices this way.",
+      "Line 4: anāsavo (without the āsavas) is given as \"his mind free of every stain\". The house list has no set wording for āsava, so this may need to match other talks.",
+      "Line 4: parinibbissati is given as \"he'll reach final nirvana\", taken as the final nirvana at death. It could also mean being fully quenched in this life.",
+      "Lines 1 and 2: the Pāli doesn't state the number four for either set. I added it because both are standard sets of four, and the note spells them out. The note isn't part of the Pāli and can be cut.",
+      "The verb parinibbissati is third person (\"he will\"), as in the draft, while Sujato has \"you'll\". The verse doesn't name its subject, so should it stay \"he\", or be read as a general statement or as Devasabha speaking about himself?",
+      "Does parinibbissati here mean final nirvana at death, as \"final nirvana\" suggests, or becoming fully quenched more generally? If the second, \"he'll reach full nirvana\" may be safer."
+    ]
+  }
+}

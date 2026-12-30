@@ -1,0 +1,105 @@
+{
+  "uid": "an10.122",
+  "status": "AI draft, not reviewed",
+  "title": "Ten Things That Clear the Mind's Deepest Stains",
+  "subtitle": "The eight parts of the path, and two more that complete it. Told in plain modern English.",
+  "pali_name": "Āsavakkhayasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "freedom",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:54:27.459Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0734,
+    "output_tokens": 1846
+  },
+  "passages": [
+    {
+      "from": "an10.122:1.1",
+      "to": "an10.122:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are ten things that lead to the end of the mind's deepest stains, when you develop them and practice them often. Which ten?",
+      "pali": "“Dasayime, bhikkhave, dhammā bhāvitā bahulīkatā āsavānaṁ khayāya saṁvattanti. Katame dasa?",
+      "sujato": "“Mendicants, these ten things, when developed and cultivated, lead to the ending of defilements. What ten?"
+    },
+    {
+      "from": "an10.122:1.3",
+      "to": "an10.122:1.3",
+      "en": "1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n9. Knowing rightly\n10. Being rightly free",
+      "pali": "Sammādiṭṭhi, sammāsaṅkappo, sammāvācā, sammākammanto, sammāājīvo, sammāvāyāmo, sammāsati, sammāsamādhi, sammāñāṇaṁ, sammāvimutti—",
+      "sujato": "Right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, right immersion, right knowledge, and right freedom."
+    },
+    {
+      "from": "an10.122:1.4",
+      "to": "an10.122:1.4",
+      "en": "\"These are the ten things that lead to the end of the mind's deepest stains, when you develop them and practice them often.\"\n\n*(The first eight are often called the Noble Eightfold Path. The last two are often called Right Knowledge and Right Freedom.)*",
+      "pali": "ime kho, bhikkhave, dasa dhammā bhāvitā bahulīkatā āsavānaṁ khayāya saṁvattantī”ti.",
+      "sujato": "These ten things, when developed and cultivated, lead to the ending of defilements.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.122:1.5",
+      "pali": "Dasamaṁ."
+    },
+    {
+      "id": "an10.122:1.6",
+      "pali": "Paccorohaṇivaggo dutiyo."
+    },
+    {
+      "id": "an10.122:2.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "an10.122:2.1",
+      "pali": "Tayo adhammā ajito,"
+    },
+    {
+      "id": "an10.122:2.2",
+      "pali": "Saṅgāravo ca orimaṁ;"
+    },
+    {
+      "id": "an10.122:2.3",
+      "pali": "Dve ceva paccorohaṇī,"
+    },
+    {
+      "id": "an10.122:2.4",
+      "pali": "Pubbaṅgamaṁ āsavakkhayoti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.122:1.1",
+        "problem": "\"Put an end to\" says the ten things finish the job themselves, but the Pāli says they lead to that ending.",
+        "pali": "āsavānaṁ khayāya saṁvattanti",
+        "before": "The Buddha said to the monks:\n\n\"There are ten things that put an end to the mind's deepest stains, when you develop them and practice them often. Which ten?"
+      },
+      {
+        "from": "an10.122:1.4",
+        "problem": "The closing line has the same overstatement: the Pāli says the ten things lead to the ending, not that they put an end to the stains.",
+        "pali": "āsavānaṁ khayāya saṁvattanti",
+        "before": "\"These are the ten things that put an end to the mind's deepest stains, when you develop them and practice them often.\"\n\n*(The first eight are often called the Noble Eightfold Path. The last two are often called Right Knowledge and Right Freedom.)*"
+      }
+    ],
+    "open_questions": [
+      "Āsava has no house word. It literally means something that flows in or out, and is often translated as 'defilements', 'taints' or 'effluents'. I used 'the mind's deepest stains', where 'the mind's' and 'deepest' are interpretive. Please confirm or choose a standard wording for use across the talks.",
+      "Sammāñāṇa and sammāvimutti (items 9 and 10) have no house words. I used 'Knowing rightly' and 'Being rightly free', keeping sammā as 'rightly' so that item 9 stays distinct from 'Seeing clearly'. Please confirm.",
+      "The Pāli opens directly with the speech and names no speaker. I added 'The Buddha said to the monks:' to match the published talks, based on the address 'bhikkhave'.",
+      "āsava (literally an outflow or influx) is rendered \"the mind's deepest stains\", here and in the title. \"Deepest\" and \"the mind's\" are interpretation, not in the Pāli. Is this the wording you want for āsava across the site?",
+      "The title says the ten things \"clear\" the stains, while the Pāli says they lead to their ending (khayāya saṁvattanti). Should the title be changed to match, for example \"Ten Things That Lead to the End of the Mind's Deepest Stains\"?",
+      "sammāñāṇa and sammāvimutti are rendered \"Knowing rightly\" and \"Being rightly free\". The text does not explain them, so a Pāli reader should confirm this wording."
+    ]
+  }
+}

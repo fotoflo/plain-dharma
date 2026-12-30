@@ -1,0 +1,82 @@
+{
+  "uid": "sn46.41",
+  "status": "AI draft, not reviewed",
+  "title": "Three Ways of Comparing Yourself to Others",
+  "subtitle": "The Buddha names the seven things that everyone who stops measuring themselves against others has developed. Told in plain modern English.",
+  "pali_name": "Vidhāsutta",
+  "category": "Working with your mind",
+  "tags": [
+    "pride",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:36:28.610Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1044,
+    "output_tokens": 2878
+  },
+  "passages": [
+    {
+      "from": "sn46.41:1.1",
+      "to": "sn46.41:1.2",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"In the past, there were holy men and brahmins who gave up the three ways of comparing themselves to others. All of them did it by developing the seven factors of awakening and practicing them again and again.\"\n\n*(The three ways are spelled out in another talk, SN 45.162: thinking \"I'm better,\" \"I'm equal,\" or \"I'm worse.\")*",
+      "pali": "Sāvatthinidānaṁ. “Ye hi keci, bhikkhave, atītamaddhānaṁ samaṇā vā brāhmaṇā vā tisso vidhā pajahiṁsu, sabbe te sattannaṁ bojjhaṅgānaṁ bhāvitattā bahulīkatattā.",
+      "sujato": "At Sāvatthī. “Mendicants, all the ascetics and brahmins in the past who have given up the three discriminations have done so by developing and cultivating the seven awakening factors."
+    },
+    {
+      "from": "sn46.41:1.3",
+      "to": "sn46.41:1.4",
+      "en": "\"In the future, there will be holy men and brahmins who give up these three. All of them will do it by developing the same seven factors and practicing them again and again.\n\n\"And there are holy men and brahmins giving them up right now. All of them do it by developing the same seven factors and practicing them again and again.",
+      "pali": "Ye hi keci, bhikkhave, anāgatamaddhānaṁ samaṇā vā brāhmaṇā vā tisso vidhā pajahissanti, sabbe te sattannaṁ bojjhaṅgānaṁ bhāvitattā bahulīkatattā. Ye hi keci, bhikkhave, etarahi samaṇā vā brāhmaṇā vā tisso vidhā pajahanti, sabbe te sattannaṁ bojjhaṅgānaṁ bhāvitattā bahulīkatattā.",
+      "sujato": "All the ascetics and brahmins in the future who will give up the three discriminations will do so by developing and cultivating the seven awakening factors. All the ascetics and brahmins in the present who are giving up the three discriminations do so by developing and cultivating the seven awakening factors."
+    },
+    {
+      "from": "sn46.41:1.5",
+      "to": "sn46.41:1.6",
+      "en": "\"Which seven?\n\n1. Staying mindful\n2. Looking closely into how things are\n3. Energy\n4. Joy\n5. Calm\n6. Deep focus\n7. Balance",
+      "pali": "Katamesaṁ sattannaṁ bojjhaṅgānaṁ? Satisambojjhaṅgassa …pe… upekkhāsambojjhaṅgassa.",
+      "sujato": "What seven? The awakening factors of mindfulness, investigation of principles, energy, rapture, tranquility, immersion, and equanimity."
+    },
+    {
+      "from": "sn46.41:1.7",
+      "to": "sn46.41:1.9",
+      "en": "\"Whichever holy men and brahmins gave up the three ways of comparing in the past, or will give them up in the future, or are giving them up now, they all do it by developing these very seven and practicing them again and again.\"",
+      "pali": "Ye hi keci, bhikkhave, atītamaddhānaṁ samaṇā vā brāhmaṇā vā tisso vidhā pajahiṁsu …pe… pajahissanti …pe… pajahanti, sabbe te imesaṁyeva sattannaṁ bojjhaṅgānaṁ bhāvitattā bahulīkatattā”ti.",
+      "sujato": "All the ascetics and brahmins in the past … future … and present who give up the three discriminations do so by developing and cultivating the seven awakening factors.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn46.41:1.10",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn46.41:1.7",
+        "problem": "The Pāli again says this of holy men and brahmins, but the draft widened it to \"everyone\".",
+        "pali": "Ye hi keci, bhikkhave, atītamaddhānaṁ samaṇā vā brāhmaṇā vā tisso vidhā pajahiṁsu …pe… sabbe te imesaṁyeva sattannaṁ bojjhaṅgānaṁ bhāvitattā bahulīkatattā",
+        "before": "\"Everyone who gave up the three ways of comparing in the past, everyone who will give them up in the future, and everyone who is giving them up now does it by developing these very seven and practicing them again and again.\""
+      }
+    ],
+    "open_questions": [
+      "\"Tisso vidhā\" is not explained in this sutta. I read it as the three forms of conceit listed in SN 45.162 (\"I'm better,\" \"I'm equal,\" \"I'm worse\"), so the main text says \"three ways of comparing themselves to others\" and a note gives the list. Sujato has \"three discriminations.\"",
+      "The Pāli shortens the list of seven factors to the first and last (…pe…). The middle five are filled in from the standard list.",
+      "\"Dhammavicaya\" (the second factor) can mean looking into the teachings or looking into things as they are experienced. I chose \"looking closely into how things are.\"",
+      "The Pāli says only \"At Sāvatthī.\" The Buddha as speaker and the monks as audience are supplied from the standard opening and from \"bhikkhave.\"",
+      "\"Samaṇā vā brāhmaṇā vā\" is translated \"holy men and brahmins\" to match the published talks. The Pāli phrase is a general one for spiritual seekers.",
+      "The Pāli here does not say what the three vidhā are. The draft reads them as the three conceits (better, equal, worse) of SN 45.162, which is the best-supported reading. Should that stay in the title and main text, or only in the note?",
+      "Dhammavicaya, the second factor, is given as \"Looking closely into how things are\". Dhamma here could mean things and qualities of mind, or the Buddha's teaching. Is the broad wording acceptable?"
+    ]
+  }
+}

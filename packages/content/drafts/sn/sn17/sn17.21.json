@@ -1,0 +1,78 @@
+{
+  "uid": "sn17.21",
+  "status": "AI draft, not reviewed",
+  "title": "Stronger Than Desire for a Woman",
+  "subtitle": "The Buddha warns his monks how gifts, honor, and fame can take over the mind. Told in plain modern English.",
+  "pali_name": "Mātugāmasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "greed",
+    "desire",
+    "pride"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:42:56.154Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0951,
+    "output_tokens": 2991
+  },
+  "passages": [
+    {
+      "from": "sn17.21:1.1",
+      "to": "sn17.21:1.2",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, gifts, honor, and fame are brutal. They're bitter and harsh, and they get in the way of reaching the highest safety, freedom from all that ties us down.",
+      "pali": "Sāvatthiyaṁ viharati. “Dāruṇo, bhikkhave, lābhasakkārasiloko …pe…",
+      "sujato": "At Sāvatthī. “Possessions, honor, and popularity are grim …"
+    },
+    {
+      "from": "sn17.21:1.3",
+      "to": "sn17.21:1.3",
+      "en": "\"A man can be alone with a woman, just the two of them, and she doesn't take over his mind. Yet gifts, honor, and fame do.",
+      "pali": "na tassa, bhikkhave, mātugāmo eko ekassa cittaṁ pariyādāya tiṭṭhati yassa lābhasakkārasiloko cittaṁ pariyādāya tiṭṭhati.",
+      "sujato": "Even if you’re alone with a lady she might not occupy your mind, but possessions, honor and popularity would still occupy your mind."
+    },
+    {
+      "from": "sn17.21:1.4",
+      "to": "sn17.21:1.4",
+      "en": "\"That's how brutal gifts, honor, and fame are. They're bitter and harsh, and they get in the way of reaching the highest safety. So train yourselves like this: 'When gifts, honor, and fame come to us, we'll let them go. We won't let them take over our minds.'\"",
+      "pali": "Evaṁ dāruṇo kho, bhikkhave, lābhasakkārasiloko …pe…",
+      "sujato": "So grim are possessions, honor, and popularity. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn17.21:1.5",
+      "pali": "evañhi vo, bhikkhave, sikkhitabban”ti."
+    },
+    {
+      "id": "sn17.21:1.6",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn17.21:1.3",
+        "problem": "\"May not take over his mind\" can be read as \"is not allowed to\", while the Pāli plainly says that she does not take over the mind of a man whose mind gifts, honor, and fame do take over.",
+        "pali": "na tassa ... mātugāmo eko ekassa cittaṁ pariyādāya tiṭṭhati yassa lābhasakkārasiloko cittaṁ pariyādāya tiṭṭhati",
+        "before": "\"A woman, alone with a man, may not take over his mind, and yet gifts, honor, and fame do take it over."
+      }
+    ],
+    "open_questions": [
+      "Segments 1.2 and 1.4 are abbreviated in the Pāli (…pe…). I filled them in from memory of the stock wording that opens this chapter (SN 17.1): bitter, harsh, an obstacle to the unsurpassed safety (yogakkhema), and the closing training. Please check the wording against SN 17.1.",
+      "Segment 1.3 literally says that a woman, one on one, does not take over the mind of the man whose mind is taken over by gifts, honor, and fame. I read this as a comparison of strength: these can overpower a man even when a woman alone with him doesn't. Sujato reads it the same way. The Pāli doesn't say 'man', but the masculine pronouns and the contrast with 'woman' support it.",
+      "The title is descriptive. The Pāli title, Mātugāmasutta, just means 'A Woman', and the word 'desire' is not in the text, which speaks only of the mind being taken over.",
+      "The Pāli abbreviates the opening and closing with …pe…. The draft fills them in from the standard formula of this chapter (as in SN 17.1), including the closing training line. Is that the right amount to restore here?",
+      "The title speaks of \"desire for a woman\", but the Pāli only says that a woman does not take over the man's mind and does not name desire. Is the title acceptable as a reading of the point?"
+    ]
+  }
+}

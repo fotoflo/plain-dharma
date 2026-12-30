@@ -1,0 +1,80 @@
+{
+  "uid": "ud2.3",
+  "status": "AI draft, not reviewed",
+  "title": "Boys Hitting a Snake",
+  "subtitle": "The Buddha sees some boys hitting a snake with a stick, and speaks a short verse. Told in plain modern English.",
+  "pali_name": "Daṇḍasutta",
+  "category": "Everyday life",
+  "tags": [
+    "violence",
+    "happiness",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:07:46.343Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0797,
+    "output_tokens": 1638
+  },
+  "passages": [
+    {
+      "from": "ud2.3:1.1",
+      "to": "ud2.3:1.3",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery given by Anāthapiṇḍika. At that time, on the way between Sāvatthī and Jeta's Grove, a group of boys were hitting a snake with a stick.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena sambahulā kumārakā antarā ca sāvatthiṁ antarā ca jetavanaṁ ahiṁ daṇḍena hananti.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Now at that time, between Sāvatthī and the Jeta Grove, several boys were hitting a snake with a stick."
+    },
+    {
+      "from": "ud2.3:1.4",
+      "to": "ud2.3:1.5",
+      "en": "In the morning the Buddha got dressed, took his bowl and outer robe, and went into Sāvatthī to collect his food for the day. Between the city and the grove, he saw the boys hitting the snake with a stick.",
+      "pali": "Atha kho bhagavā pubbaṇhasamayaṁ nivāsetvā pattacīvaramādāya sāvatthiṁ piṇḍāya pāvisi. Addasā kho bhagavā sambahule kumārake antarā ca sāvatthiṁ antarā ca jetavanaṁ ahiṁ daṇḍena hanante.",
+      "sujato": "Then the Buddha robed up in the morning and, taking his bowl and robe, entered Sāvatthī for alms. He saw the boys hitting the snake."
+    },
+    {
+      "from": "ud2.3:2.1",
+      "to": "ud2.3:2.1",
+      "en": "The Buddha understood what this meant, and he was moved to speak this verse:",
+      "pali": "Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi:",
+      "sujato": "Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment:"
+    },
+    {
+      "from": "ud2.3:3.1",
+      "to": "ud2.3:3.4",
+      "en": "> \"All beings want to be happy.  \n> If you hurt them with a stick  \n> while looking for your own happiness,  \n> you won't find happiness after you die.",
+      "pali": "“Sukhakāmāni bhūtāni, yo daṇḍena vihiṁsati; Attano sukhamesāno, pecca so na labhate sukhaṁ.",
+      "sujato": "“Creatures love happiness, so if you harm them with a stick in search of your own happiness, after death you’ll find no happiness."
+    },
+    {
+      "from": "ud2.3:4.1",
+      "to": "ud2.3:4.4",
+      "en": "> \"All beings want to be happy.  \n> If you don't hurt them with a stick  \n> while looking for your own happiness,  \n> you will find happiness after you die.\"",
+      "pali": "Sukhakāmāni bhūtāni, yo daṇḍena na hiṁsati; Attano sukhamesāno, pecca so labhate sukhan”ti.",
+      "sujato": "Creatures love happiness, so if you don’t harm them with a stick in search of your own happiness, after death you will find happiness.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud2.3:4.5",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "\"Daṇḍa\" means a stick, but also violence or punishment in general. The verse keeps \"stick\" because the story is about one; the wider sense is likely also intended.",
+      "\"Sukhakāmāni bhūtāni\" has no word for \"all\". \"All beings\" is used because the Pāli makes a general statement about beings; \"Beings want to be happy\" would be more literal.",
+      "The Pāli says the Buddha \"entered\" Sāvatthī and then that he saw the boys between the city and the grove. The translation says he \"went into\" the city and keeps the Pāli order, though he presumably saw them on the way.",
+      "In the second verse (4.2-4.3), does 'attano sukhamesāno' describe the person who refrains from harm ('someone looking for their own happiness, who doesn't hurt them'), or the circumstance of the harming, as the draft's 'if you don't hurt them with a stick while looking for your own happiness' can also be read? The draft keeps the Pāli's parallel with the first verse, so it was left as is."
+    ]
+  }
+}

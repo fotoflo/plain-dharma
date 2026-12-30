@@ -1,0 +1,111 @@
+{
+  "uid": "sn55.14",
+  "status": "AI draft, not reviewed",
+  "title": "No More Fear of a Bad Rebirth",
+  "subtitle": "Four things that take a person beyond all fear of being reborn in a bad place. Told in plain modern English.",
+  "pali_name": "Duggatibhayasutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "faith",
+    "fear"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:24:12.245Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.114,
+    "output_tokens": 3589
+  },
+  "passages": [
+    {
+      "from": "sn55.14:1.1",
+      "to": "sn55.14:1.2",
+      "en": "The Buddha said to the monks:\n\n\"When a noble disciple has four things, they've left behind every fear of a bad rebirth. Which four?",
+      "pali": "“Catūhi, bhikkhave, dhammehi samannāgato ariyasāvako sabbaduggatibhayaṁ samatikkanto hoti. Katamehi catūhi?",
+      "sujato": "“Mendicants, a noble disciple who has four things has gone beyond all fear of being reborn in a bad place. What four?"
+    },
+    {
+      "from": "sn55.14:1.3",
+      "to": "sn55.14:1.4",
+      "en": "1. \"They have unshakable confidence in **the Buddha**: 'He is perfected and fully awakened. His knowledge and his conduct are complete. He has traveled well, and he knows the world. No one is better at training people who are ready to be trained. He is the teacher of gods and humans. He is awakened, and he is blessed.'",
+      "pali": "Idha, bhikkhave, ariyasāvako buddhe aveccappasādena samannāgato hoti— itipi so bhagavā …pe… satthā devamanussānaṁ buddho bhagavāti.",
+      "sujato": "It’s when a noble disciple has experiential confidence in the Buddha …"
+    },
+    {
+      "from": "sn55.14:1.5",
+      "to": "sn55.14:1.5",
+      "en": "2. \"They have unshakable confidence in **the teaching**: 'The Buddha has explained it well. You can see it for yourself in this life. It works without delay. It invites you to come and look. It leads onward, and wise people can know it for themselves.'",
+      "pali": "Dhamme …pe…",
+      "sujato": "the teaching …"
+    },
+    {
+      "from": "sn55.14:1.6",
+      "to": "sn55.14:1.6",
+      "en": "3. \"They have unshakable confidence in **the community**: 'The Buddha's disciples practice well. Their practice is straight, true, and proper. They are the four pairs, the eight kinds of noble person. They deserve gifts, hospitality, offerings, and respect. There is no better field in the world for planting good deeds.'",
+      "pali": "saṅghe …pe…",
+      "sujato": "the Saṅgha …"
+    },
+    {
+      "from": "sn55.14:1.7",
+      "to": "sn55.14:1.7",
+      "en": "4. \"They have **the good conduct that the noble ones love**. It is unbroken, with no holes, spots, or stains. It sets them free. Wise people praise it, it isn't clung to, and it leads to deep focus.",
+      "pali": "ariyakantehi sīlehi samannāgato hoti akhaṇḍehi …pe… samādhisaṁvattanikehi.",
+      "sujato": "And they have the ethical conduct loved by the noble ones … leading to immersion."
+    },
+    {
+      "from": "sn55.14:1.8",
+      "to": "sn55.14:1.8",
+      "en": "\"When a noble disciple has these four things, monks, they've left behind every fear of a bad rebirth.\"",
+      "pali": "Imehi kho, bhikkhave, catūhi dhammehi samannāgato ariyasāvako sabbaduggatibhayaṁ samatikkanto hotī”ti.",
+      "sujato": "A noble disciple who has these four things has gone beyond all fear of being reborn in a bad place.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn55.14:1.9",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn55.14:1.1",
+        "problem": "The sentence repeats Sujato's wording almost word for word (\"a noble disciple who has four things has gone beyond all fear of being reborn in a bad place\").",
+        "pali": "catūhi dhammehi samannāgato ariyasāvako sabbaduggatibhayaṁ samatikkanto hoti",
+        "before": "The Buddha said to the monks:\n\n\"A noble disciple who has four things has gone beyond all fear of being reborn in a bad place. Which four?"
+      },
+      {
+        "from": "sn55.14:1.5",
+        "problem": "The formula the Pāli abbreviates here has separate qualities sandiṭṭhiko (visible for yourself) and akāliko (immediate, not taking time), but the draft merges them into one, so a list item is lost.",
+        "pali": "Dhamme …pe… (in full: svākkhāto bhagavatā dhammo sandiṭṭhiko akāliko ehipassiko opaneyyiko paccattaṁ veditabbo viññūhi)",
+        "before": "2. \"They have unshakable confidence in **the teaching**: 'The Buddha has explained it well. You can see it for yourself, here and now. It invites you to come and look. It leads onward, and wise people can know it for themselves.'"
+      },
+      {
+        "from": "sn55.14:1.8",
+        "problem": "The closing sentence is Sujato's sentence word for word.",
+        "pali": "Imehi kho, bhikkhave, catūhi dhammehi samannāgato ariyasāvako sabbaduggatibhayaṁ samatikkanto hoti",
+        "before": "\"A noble disciple who has these four things has gone beyond all fear of being reborn in a bad place.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli shortens all four items with …pe…. I filled them in from the standard full formulas found elsewhere in this collection (as in SN 55.1). Should the page keep the full version, or a shorter one closer to the abbreviated text?",
+      "The source has no opening line naming the speaker. 'The Buddha said to the monks' is supplied, as in our other short talks.",
+      "aveccappasāda is translated 'unshakable confidence', following the traditional reading. Sujato has 'experiential confidence'; the word avecca points to confidence that comes from having understood. Is 'confidence that comes from seeing for themselves' preferable?",
+      "duggati is translated 'a bad place', with rebirth made explicit. The talk doesn't list the places; elsewhere they include hell, the animal realm, and the realm of ghosts.",
+      "akālika, in the filled-in formula for the teaching, is translated 'here and now', together with 'see it for yourself' (sandiṭṭhika). It is also often read as 'timeless'.",
+      "aparāmaṭṭha, in the filled-in formula for conduct, is translated 'isn't clung to'. It can also be read as 'not grasped wrongly' or 'untarnished'.",
+      "sabbaduggatibhayaṁ can be read as \"all fear of a bad rebirth\" or \"fear of all bad rebirths\". The correction uses the first; the practical meaning is nearly the same.",
+      "akāliko is read here as \"immediate, without delay\". Some take it as \"timeless\". Which should be the house wording?",
+      "The subtitle also uses Sujato's phrase \"beyond all fear of being reborn in a bad place\". Consider changing it to something like \"Four things that free a person from every fear of a bad rebirth. Told in plain modern English.\""
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "uid": "an4.273",
+  "status": "AI draft, not reviewed",
+  "title": "Seeing Things Wrongly, Seeing Clearly",
+  "subtitle": "Four things that put you in hell, and four that put you in heaven. Told in plain modern English.",
+  "pali_name": "Micchādiṭṭhisutta",
+  "category": "Life and death",
+  "tags": [
+    "heaven and hell",
+    "karma",
+    "belief"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:24:53.746Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0832,
+    "output_tokens": 2326
+  },
+  "passages": [
+    {
+      "from": "an4.273:1.1",
+      "to": "an4.273:1.1",
+      "en": "The Buddha said to the monks:\n\n\"Someone with four qualities ends up in hell, as surely as if they'd been carried there and put down. Which four?\n\n1. \"They see things wrongly themselves.\n2. \"They encourage others to see things wrongly.\n3. \"They approve of seeing things wrongly.\n4. \"They praise seeing things wrongly.\n\n\"Someone with these four qualities ends up in hell, as surely as if they'd been carried there and put down.",
+      "pali": "…pe… Attanā ca micchādiṭṭhiko hoti, parañca micchādiṭṭhiyā samādapeti, micchādiṭṭhiyā ca samanuñño hoti, micchādiṭṭhiyā ca vaṇṇaṁ bhāsati—imehi …pe….",
+      "sujato": "“… They themselves have wrong view …"
+    },
+    {
+      "from": "an4.273:2.1",
+      "to": "an4.273:2.2",
+      "en": "\"And someone with four other qualities ends up in heaven, as surely as if they'd been carried there and put down. Which four?\n\n1. \"They see clearly themselves.\n2. \"They encourage others to see clearly.\n3. \"They approve of seeing clearly.\n4. \"They praise seeing clearly.\n\n\"Monks, someone with these four qualities ends up in heaven, as surely as if they'd been carried there and put down.\"\n\n*(Seeing things wrongly and seeing clearly are often called Wrong View and Right View.)*",
+      "pali": "Attanā ca sammādiṭṭhiko hoti, parañca sammādiṭṭhiyā samādapeti, sammādiṭṭhiyā ca samanuñño hoti, sammādiṭṭhiyā ca vaṇṇaṁ bhāsati— imehi kho, bhikkhave, catūhi dhammehi samannāgato yathābhataṁ nikkhitto evaṁ saggeti.",
+      "sujato": "They themselves have right view; they encourage others to have right view; they approve of right view; and they praise right view. Someone with these four qualities is placed in heaven as if delivered there.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.273:2.3",
+      "pali": "Dasamaṁ."
+    },
+    {
+      "id": "an4.273:2.4",
+      "pali": "Kammapathavaggo sattamo."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli abbreviates the opening and the end of the first half (…pe…). I filled these in from the standard pattern of this chapter (AN 4.264 onward): someone with these four qualities is placed in hell (niraye) as if carried there. The matching introduction to the second half ('someone with four other qualities... Which four?') is also supplied from that pattern. Please check these against the full text of AN 4.264.",
+      "Micchādiṭṭhi and sammādiṭṭhi are not defined here. In lists of the ten ways of acting, wrong view usually means denying things such as the results of good and bad deeds and a life after this one. I left that out of the translation because this text does not say it. Should a note be added?",
+      "Yathābhataṁ nikkhitto is literally 'placed as if carried (there)'. 'As surely as' spells out the usual understanding of the idiom, that the result is certain.",
+      "This talk closes a series on the ten courses of action (killing, stealing and so on, up to view). There, micchādiṭṭhi usually means a specific view: that giving, good and bad deeds, and a next world count for nothing. 'See things wrongly' is broader. Should an italic note say so, or is the general wording enough?",
+      "The Pāli abbreviates the opening and the hell half (…pe…). The draft restores them from the parallel talks in the same series (catūhi, bhikkhave, dhammehi samannāgato yathābhataṁ nikkhitto evaṁ niraye). Please confirm that this restoration, and the matching opening for the heaven half, is wanted here.",
+      "Yathābhataṁ nikkhitto is read here as 'as surely as if they'd been carried there and put down'. The Pāli has only 'put there as if carried'; 'surely' spells out the implied certainty. Is that acceptable as the house wording for this stock phrase?"
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "uid": "an3.6",
+  "status": "AI draft, not reviewed",
+  "title": "How to Tell a Fool from a Wise Person",
+  "subtitle": "Three things that mark a fool, and three that mark someone wise. Told in plain modern English.",
+  "pali_name": "Akusalasutta",
+  "category": "Everyday life",
+  "tags": [
+    "wisdom",
+    "karma",
+    "speech"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T21:02:52.642Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0767,
+    "output_tokens": 1922
+  },
+  "passages": [
+    {
+      "from": "an3.6:1.1",
+      "to": "an3.6:1.4",
+      "en": "The Buddha said to the monks:\n\n\"You can know a fool by three things. Which three?\n\n1. Doing bad things\n2. Saying bad things\n3. Thinking bad things\n\n\"Those are the three things by which you can know a fool.",
+      "pali": "“Tīhi, bhikkhave, dhammehi samannāgato bālo veditabbo. Katamehi tīhi? Akusalena kāyakammena, akusalena vacīkammena, akusalena manokammena. Imehi kho, bhikkhave, tīhi dhammehi samannāgato bālo veditabbo.",
+      "sujato": "“A fool is known by three things. What three? Unskillful deeds by way of body, speech, and mind. These are the three things by which a fool is known."
+    },
+    {
+      "from": "an3.6:2.1",
+      "to": "an3.6:2.4",
+      "en": "\"And you can know a wise person by three things. Which three?\n\n1. Doing good things\n2. Saying good things\n3. Thinking good things\n\n\"Those are the three things by which you can know a wise person.",
+      "pali": "Tīhi, bhikkhave, dhammehi samannāgato paṇḍito veditabbo. Katamehi tīhi? Kusalena kāyakammena, kusalena vacīkammena, kusalena manokammena. Imehi kho, bhikkhave, tīhi dhammehi samannāgato paṇḍito veditabbo.",
+      "sujato": "An astute person is known by three things. What three? Skillful deeds by way of body, speech, and mind. These are the three things by which an astute person is known."
+    },
+    {
+      "from": "an3.6:2.5",
+      "to": "an3.6:2.5",
+      "en": "\"So train yourselves like this: 'We'll stay away from the three things that mark a fool, and we'll take up the three things that mark a wise person, and live by them.' That's how you should train.\"",
+      "pali": "Tasmātiha …pe….",
+      "sujato": "So you should train …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.6:2.6",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an3.6:1.1",
+        "problem": "The Pāli uses an exact pair of opposites, akusala and kusala, but the draft has \"harmful\" here against \"good\" in the next passage, which breaks the pair (the house pairs are bad/good or harmful/helpful).",
+        "pali": "Akusalena kāyakammena, akusalena vacīkammena, akusalena manokammena … Kusalena kāyakammena, kusalena vacīkammena, kusalena manokammena",
+        "before": "The Buddha said to the monks:\n\n\"You can know a fool by three things. Which three?\n\n1. Doing harmful things\n2. Saying harmful things\n3. Thinking harmful things\n\n\"Those are the three things by which you can know a fool."
+      }
+    ],
+    "open_questions": [
+      "an3.6:2.5: The Pāli gives only \"Tasmātiha …pe…\" (\"So…\"). I filled in the closing from the standard full wording found earlier in this chapter (as in AN 3.2): avoid the three things that mark a fool, take up the three that mark a wise person. That wording is from memory and was not in the segments supplied, so please check it against the source.",
+      "an3.6:1.1: The segments don't name the speaker. \"The Buddha said to the monks\" is added as a frame, based on the address \"bhikkhave\" and the style of the published talks.",
+      "an3.6:1.3 and 2.3: akusala / kusala are given as \"harmful\" / \"good\". The house words also allow \"bad\" / \"good\" or \"harmful\" / \"helpful\", if you want a stricter pair.",
+      "At 2.5 the Pāli only has \"Tasmātiha …pe…\". The draft fills this in with the training formula from the earlier suttas of the same chapter (as in AN 3.2: \"te tayo dhamme abhinivajjetvā … te tayo dhamme samādāya vattissāma\"). That looks right, but a Pāli reader should confirm the full wording, since it is not in the segments given."
+    ]
+  }
+}

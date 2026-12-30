@@ -1,0 +1,55 @@
+{
+  "uid": "thag1.14",
+  "status": "AI draft, not reviewed",
+  "title": "My Mind Has Gone to the Forest",
+  "subtitle": "A short poem by Sīvaka, a novice monk whose teacher tells him it's time to go. Told in plain modern English.",
+  "pali_name": "Sivakasāmaṇeragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "solitude",
+    "freedom",
+    "nature"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:08:48.030Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0687,
+    "output_tokens": 1780
+  },
+  "passages": [
+    {
+      "from": "thag1.14:1.1",
+      "to": "thag1.14:1.6",
+      "en": "> My teacher said to me,  \n> \"Sīvaka, let's go from here.\"  \n> My body stays in the village,  \n> but my mind has gone to the forest.  \n> Even lying down, I'm on my way.  \n> Nothing holds people who understand.",
+      "pali": "“Upajjhāyo maṁ avaca, ito gacchāma sīvaka; Gāme me vasati kāyo, araññaṁ me gato mano; Semānakopi gacchāmi, natthi saṅgo vijānatan”ti.",
+      "sujato": "My mentor said to me: “Let’s leave here, Sīvaka.” My body lives in the village, but my mind has gone to the wilderness. I go there even when lying down— you can’t chain those who know."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.14:1.7",
+      "pali": "… Vanavacchassa therassa (siviko) sāmaṇero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Where the teacher's words end: the Pāli doesn't mark it. I end the quotation after \"let's go from here\" (1.2), as Sujato does, and take the rest as Sīvaka's own words.",
+      "\"Semānakopi gacchāmi\" (1.5) is literally \"even lying down, I go.\" It could mean that his mind goes to the forest while his body lies still, or that he will go even if he has to go lying down, because he is ill. \"I'm on my way\" leaves both open.",
+      "\"Saṅgo\" (1.6) can mean a tie or attachment. I took \"natthi saṅgo vijānataṁ\" as \"there is no tie for those who understand,\" so \"Nothing holds people who understand.\" The Pāli doesn't say what it is they understand, and I left that unsaid.",
+      "\"Upajjhāya\" (1.1) is the senior monk who sponsors and guides a new monk. I used \"teacher\" as the plainest word; \"mentor\" would be more exact.",
+      "The name is spelled Sivaka in the Pāli title but Sīvaka in the verse. I followed the verse.",
+      "\"Semānakopi gacchāmi\" can mean that his mind is already travelling to the forest while he lies down, or that he will really go with his teacher even if he has to go lying down (the commentary's story, as I recall it, has him sick in the village). The draft's \"Even lying down, I'm on my way\" leaves both open. Should it stay open?",
+      "\"Saṅgo\" can be an outer tie or an inner attachment. The draft's \"Nothing holds people who understand\" covers both, but does it make the inner sense, that they have no clinging, clear enough?"
+    ]
+  }
+}

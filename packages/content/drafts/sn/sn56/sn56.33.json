@@ -1,0 +1,74 @@
+{
+  "uid": "sn56.33",
+  "status": "AI draft, not reviewed",
+  "title": "A Stick Thrown in the Air",
+  "subtitle": "The Buddha compares going from life to life to the way a tossed stick lands. Told in plain modern English.",
+  "pali_name": "Daṇḍasutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "suffering",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:39:14.467Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0744,
+    "output_tokens": 1602
+  },
+  "passages": [
+    {
+      "from": "sn56.33:1.1",
+      "to": "sn56.33:1.1",
+      "en": "The Buddha said to the monks:\n\n\"Imagine a stick thrown up into the air. Sometimes it lands on its bottom end, and sometimes it lands on its top end.",
+      "pali": "“Seyyathāpi, bhikkhave, daṇḍo uparivehāsaṁ khitto sakimpi mūlena nipatati, sakimpi aggena nipatati;",
+      "sujato": "“Mendicants, suppose a stick was tossed up in the air. Sometimes it’d fall on its bottom and sometimes the top."
+    },
+    {
+      "from": "sn56.33:1.2",
+      "to": "sn56.33:1.2",
+      "en": "\"It's the same with living beings. Blocked by not understanding and chained by craving, they run on and wander from life to life. Sometimes they go from this world to the other world, and sometimes they come from the other world to this one.",
+      "pali": "evameva kho, bhikkhave, avijjānīvaraṇā sattā taṇhāsaṁyojanā sandhāvantā saṁsarantā sakimpi asmā lokā paraṁ lokaṁ gacchanti, sakimpi parasmā lokā imaṁ lokaṁ āgacchanti.",
+      "sujato": "It’s the same for sentient beings roaming and transmigrating, shrouded by ignorance and fettered by craving. Sometimes they go from this world to the other world, and sometimes they come from the other world to this world."
+    },
+    {
+      "from": "sn56.33:1.3",
+      "to": "sn56.33:1.6",
+      "en": "\"Why? Because they haven't seen the four noble truths. Which four?\n\n1. The noble truth of suffering\n2. The noble truth of where suffering comes from\n3. The noble truth of how suffering ends\n4. The noble truth of the way that leads to its end",
+      "pali": "Taṁ kissa hetu? Adiṭṭhattā, bhikkhave, catunnaṁ ariyasaccānaṁ. Katamesaṁ catunnaṁ? Dukkhassa ariyasaccassa …pe… dukkhanirodhagāminiyā paṭipadāya ariyasaccassa.",
+      "sujato": "Why is that? It’s because they haven’t seen the four noble truths. What four? The noble truths of suffering, its origin, its cessation, and the path."
+    },
+    {
+      "from": "sn56.33:2.1",
+      "to": "sn56.33:2.1",
+      "en": "\"So, monks, make the effort to see: 'This is suffering.' Make the effort to see: 'This is where suffering comes from.' Make the effort to see: 'This is how suffering ends.' And make the effort to see: 'This is the way that leads to the end of suffering.'\"",
+      "pali": "Tasmātiha, bhikkhave, ‘idaṁ dukkhan’ti yogo karaṇīyo …pe… ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti yogo karaṇīyo”ti.",
+      "sujato": "That’s why you should practice meditation …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.33:2.2",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.1: The Pāli opens directly with the Buddha's words. 'The Buddha said to the monks' was added as a speaker tag, based on the address 'bhikkhave' and the style of the published talks.",
+      "1.1-1.2: 'sakimpi ... sakimpi' literally means 'once ... once' or 'at one time ... at another'. It is read here as 'sometimes ... sometimes', in agreement with Sujato.",
+      "2.1: 'yogo karaṇīyo' literally means 'effort should be made' or 'practice should be done'. Sujato takes it as practicing meditation. This version keeps the broader sense of effort, and supplies 'to see' to connect it to the quoted truths, following 'haven't seen' (adiṭṭhattā) in 1.4.",
+      "1.6 and 2.1: The Pāli abbreviates the second and third truths with …pe…. They are filled in here from the standard formula.",
+      "sn56.33:2.1: \"yogo karaṇīyo\" is literally \"effort (or practice) should be made\". The draft has \"make the effort to see\", where \"to see\" is supplied from context (adiṭṭhattā, \"because they haven't seen\"). Sujato takes yoga here as meditation. Is \"make the effort to see\" the wording to use across all the SN 56 talks with this ending?"
+    ]
+  }
+}

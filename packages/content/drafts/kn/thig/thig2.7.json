@@ -1,0 +1,76 @@
+{
+  "uid": "thig2.7",
+  "status": "AI draft, not reviewed",
+  "title": "Mittā's Poem",
+  "subtitle": "A nun looks back on the days when she hoped to join the gods. Told in plain modern English.",
+  "pali_name": "Mittātherīgāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "women",
+    "simple living",
+    "gods",
+    "peace"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:04:06.039Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0894,
+    "output_tokens": 2585
+  },
+  "passages": [
+    {
+      "from": "thig2.7:1.1",
+      "to": "thig2.7:2.2",
+      "en": "> \"On the fourteenth day and the fifteenth,  \n> on the eighth day of each half-month,  \n> and on the extra holy days too,  \n> I kept the holy day with all its eight parts,  \n> delighting in the company of the gods.\n\n*(The holy day is the Uposatha. The eight parts are the rules people keep for that day, such as not killing, not lying, and not eating after noon.)*",
+      "pali": "“Cātuddasiṁ pañcadasiṁ, yā ca pakkhassa aṭṭhamī; Pāṭihāriyapakkhañca, aṭṭhaṅgasusamāgataṁ. Uposathaṁ upāgacchiṁ, devakāyābhinandinī;",
+      "sujato": "I rejoiced in the host of gods, having observed the sabbath complete in all eight factors, on the fourteenth and the fifteenth days, and the eighth day of the fortnight, as well as on the fortnightly special displays."
+    },
+    {
+      "from": "thig2.7:2.3",
+      "to": "thig2.7:2.6",
+      "en": "> \"Today I eat one meal a day,  \n> my head is shaved, I wear the outer robe.  \n> I don't long for the company of the gods,  \n> now that I've removed the distress in my heart.\"",
+      "pali": "Sājja ekena bhattena, muṇḍā saṅghāṭipārutā; Devakāyaṁ na patthehaṁ, vineyya hadaye daran”ti.",
+      "sujato": "Today I eat just once a day, my head is shaven, I wear the outer robe. I don’t long for the heavenly host, for stress has been removed from my heart."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig2.7:3.1",
+      "pali": "… Mittā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig2.7:1.1",
+        "problem": "\"Extra special days\" reads as \"very special days\" when the Pāli means additional observance days, and \"hosts of gods\" is churchy, plural where the Pāli is singular, and close to Sujato's wording.",
+        "pali": "Pāṭihāriyapakkhañca; devakāyābhinandinī",
+        "before": "> \"On the fourteenth day and the fifteenth,  \n> on the eighth day of each half-month,  \n> and on the extra special days,  \n> I kept the holy day with all its eight parts,  \n> delighting in the hosts of gods.\n\n*(The holy day is the Uposatha. The eight parts are the rules people keep for that day, such as not killing, not lying, and not eating after noon.)*"
+      },
+      {
+        "from": "thig2.7:2.3",
+        "problem": "The last line was cut off as a separate statement, but \"vineyya\" (\"having removed\") ties it to no longer longing for the gods; \"hosts of gods\" is also changed to match the first passage, since the Pāli repeats the same word.",
+        "pali": "Devakāyaṁ na patthehaṁ, vineyya hadaye daran",
+        "before": "> \"Today I eat one meal a day,  \n> my head is shaved, I wear the outer robe.  \n> I don't long for the hosts of gods.  \n> I've removed the distress in my heart.\""
+      }
+    ],
+    "open_questions": [
+      "pāṭihāriyapakkha (1.3): the exact meaning is uncertain. It is usually taken as extra observance days or periods added to the regular holy days, and the commentary explains it in terms of days around the regular ones. I used 'extra special days'.",
+      "devakāyābhinandinī (2.2): literally 'delighting in the host of gods'. Line 2.5 ('I don't long for the host of gods') suggests she was hoping to be reborn among them. I kept the literal sense in the verse, but the subtitle says 'hoped to join the gods'.",
+      "vineyya hadaye daraṁ (2.6): vineyya is read as an absolutive, 'having removed the distress in the heart', which is why the last line is active. Sujato has a passive with 'for', giving it as the reason she no longer longs for the gods. The Pāli does not state that link. dara can mean distress, anxiety or fever, and the commentary takes it as the distress caused by defilements.",
+      "The note on the holy day is an addition for readers without background. The poem does not list the eight parts.",
+      "pāṭihāriyapakkha (1.3): the exact days meant are uncertain. It may be days next to the regular observance days or a longer special season. \"Extra holy days\" leaves this open.",
+      "devakāyābhinandinī (2.2): does this mean she delighted in the gods, or that she hoped to be reborn among them? The later line \"Devakāyaṁ na patthehaṁ\" supports the second, and the draft's subtitle assumes it. The verse keeps the more literal \"delighting in\".",
+      "daraṁ (2.6): is \"distress\" the best choice, or would \"anguish\" or \"fear\" be closer? The word can cover all of these."
+    ]
+  }
+}

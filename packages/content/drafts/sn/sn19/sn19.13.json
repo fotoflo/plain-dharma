@@ -1,0 +1,62 @@
+{
+  "uid": "sn19.13",
+  "status": "AI draft, not reviewed",
+  "title": "The Woman with No Skin",
+  "subtitle": "Moggallāna sees a woman in torment flying through the air, and the Buddha says what she had done. Told in plain modern English.",
+  "pali_name": "Nicchavitthisutta",
+  "category": "Life and death",
+  "tags": [
+    "karma",
+    "heaven and hell",
+    "rebirth",
+    "marriage"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:50:11.951Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1099,
+    "output_tokens": 3655
+  },
+  "passages": [
+    {
+      "from": "sn19.13:1.1",
+      "to": "sn19.13:1.3",
+      "en": "With the Buddha there, Moggallāna told the monk Lakkhaṇa what he had seen:\n\n\"Just now, friend, as I was coming down from Vulture's Peak, I saw a woman with no skin, moving through the air. Vultures, crows, and hawks kept flying after her, pecking at her and tearing her apart, while she screamed in pain.\n\n\"I thought, 'How strange! How amazing! To think there could be a being like that, a spirit like that, a life like that!'\"",
+      "pali": "“Idhāhaṁ, āvuso, gijjhakūṭā pabbatā orohanto addasaṁ nicchaviṁ itthiṁ vehāsaṁ gacchantiṁ. Tamenaṁ gijjhāpi kākāpi kulalāpi anupatitvā anupatitvā vitacchenti virājenti. Sā sudaṁ aṭṭassaraṁ karoti …pe…",
+      "sujato": "“Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a flayed woman flying through the air. Vultures, crows, and hawks kept chasing her, pecking and clawing as she screamed in pain. …” …"
+    },
+    {
+      "from": "sn19.13:1.4",
+      "to": "sn19.13:1.4",
+      "en": "Then the Buddha said to the monks:\n\n\"There are followers of mine who have the vision and the knowledge to see something like this for themselves. I had already seen that woman myself, but I didn't speak of it. If I had, others wouldn't have believed me, and that would have brought them harm and suffering for a long time.\n\n\"Monks, that woman used to live right here in Rājagaha, and she cheated on her husband. Because of what she did, she burned in hell for many years, for many hundreds of thousands of years. Now, because of what is still left of the result of that same act, this is the kind of life she has.\"",
+      "pali": "esā, bhikkhave, itthī imasmiṁyeva rājagahe aticārinī ahosi …pe….",
+      "sujato": "“That woman used to be an adulteress right here in Rājagaha. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn19.13:1.5",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli abbreviates this talk heavily (…pe…). The speakers, Moggallāna's amazement, the Buddha's remarks about his followers, and the account of hell are filled in from memory of the full pattern in SN 19.1, which was not in the supplied text. Please check them against SN 19.1.",
+      "The verbs vitacchenti virājenti vary between editions and between talks in this chapter. They are read here as pecking and tearing apart; Sujato has 'pecking and clawing'.",
+      "Aticārinī literally means a woman who transgresses, understood as being unfaithful in marriage. 'Cheated on her husband' makes the husband explicit, though the Pāli does not name him.",
+      "The Pāli here abbreviates with …pe…, and the draft fills it in from the full pattern in SN 19.1 (Moggallāna's amazement, the Buddha's words about his followers' vision, the years in hell, the leftover result). I checked that wording from memory because SN 19.1 was not among the segments supplied, so someone should compare it with the full text.",
+      "The Buddha's opening words to the monks strictly belong to the …pe… at the end of 1.3, but the draft puts them in the 1.4 passage so that the break falls at the change of speaker. Is that alignment acceptable?",
+      "The exact sense of 'virājenti' beside 'vitacchenti' is uncertain. The draft's 'tearing her apart' is a reasonable reading, but a Pāli reader may want to check the commentary and variant readings."
+    ]
+  }
+}

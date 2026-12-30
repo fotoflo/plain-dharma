@@ -1,0 +1,68 @@
+{
+  "uid": "an3.45",
+  "status": "AI draft, not reviewed",
+  "title": "Three Things Wise People Recommend",
+  "subtitle": "A short talk on giving, leaving home to become a monk, and looking after your parents. Told in plain modern English.",
+  "pali_name": "Paṇḍitasutta",
+  "category": "Everyday life",
+  "tags": [
+    "generosity",
+    "family"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T21:10:38.609Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0888,
+    "output_tokens": 2289
+  },
+  "passages": [
+    {
+      "from": "an3.45:1.1",
+      "to": "an3.45:1.6",
+      "en": "\"Monks, there are three things that wise and good people recommend. Which three?\n\n1. Giving\n2. Leaving home to live as a monk or nun\n3. Looking after your mother and father\n\n\"Those are the three things that wise and good people recommend.",
+      "pali": "“Tīṇimāni, bhikkhave, paṇḍitapaññattāni sappurisapaññattāni. Katamāni tīṇi? Dānaṁ, bhikkhave, paṇḍitapaññattaṁ sappurisapaññattaṁ. Pabbajjā, bhikkhave, paṇḍitapaññattā sappurisapaññattā. Mātāpitūnaṁ, bhikkhave, upaṭṭhānaṁ paṇḍitapaññattaṁ sappurisapaññattaṁ. Imāni kho, bhikkhave, tīṇi paṇḍitapaññattāni sappurisapaññattānīti.",
+      "sujato": "“Mendicants, these three things are recommended by astute true persons. What three? Giving, going forth, and taking care of your mother and father. These are the three things recommended by astute true persons."
+    },
+    {
+      "from": "an3.45:2.1",
+      "to": "an3.45:2.4",
+      "en": "> \"Good people recommend giving,  \n> doing no harm, restraint, and self-control,  \n> looking after your mother and father,  \n> and looking after the peaceful ones who live the holy life.",
+      "pali": "Sabbhi dānaṁ upaññattaṁ, ahiṁsā saṁyamo damo; Mātāpitu upaṭṭhānaṁ, santānaṁ brahmacārinaṁ.",
+      "sujato": "The virtuous recommend giving, harmlessness, restraint, and self-control; caring for mother and father, and peaceful spiritual practitioners."
+    },
+    {
+      "from": "an3.45:3.1",
+      "to": "an3.45:3.4",
+      "en": "> \"These are the things good people do,  \n> and a wise person should practice them.  \n> A noble one, who sees clearly,  \n> goes to a world of safety and peace.\"",
+      "pali": "Sataṁ etāni ṭhānāni, yāni sevetha paṇḍito; Ariyo dassanasampanno, sa lokaṁ bhajate sivan”ti.",
+      "sujato": "These are the things recommended by the good, which the astute should cultivate. A noble one, having vision, will enjoy a world of grace.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.45:3.5",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "2.3-2.4: The genitive 'santānaṁ brahmacārinaṁ' (peaceful ones who live the holy life) is taken with 'upaṭṭhānaṁ', so they are looked after along with parents. It could instead describe the parents themselves, or the good people whose practices these are.",
+      "3.1: 'Sataṁ etāni ṭhānāni' literally means 'these are the grounds (or practices) of the good'. I have 'the things good people do'; Sujato supplies 'recommended' from the earlier lines.",
+      "3.4: 'lokaṁ sivaṁ' (a safe, blissful world) may mean a heavenly rebirth or nirvana. The translation keeps it open as 'a world of safety and peace'.",
+      "1.4: 'Pabbajjā' is literally 'going forth'. I spelled it out as 'leaving home to live as a monk or nun'; the Pāli does not name monks or nuns.",
+      "2.4 santānaṁ brahmacārinaṁ: the draft takes this as a second group to look after, alongside mother and father. Could it instead describe the parents themselves, or stand in the verse for the 'leaving home' item (pabbajjā) in the prose? Worth checking against the commentary.",
+      "3.1 sataṁ etāni ṭhānāni is literally 'these are the things (or grounds) of the good'. The draft has 'the things good people do'. Is that best, or should it echo the opening and say 'recommend'?",
+      "3.4 lokaṁ sivaṁ: is the 'safe' or 'blessed' world a heaven, or a hint at nirvana? The draft's 'a world of safety and peace' leaves this open."
+    ]
+  }
+}

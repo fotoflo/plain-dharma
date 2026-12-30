@@ -1,0 +1,58 @@
+{
+  "uid": "sn56.114-116",
+  "status": "AI draft, not reviewed",
+  "title": "From Hell, Few Are Reborn as Humans",
+  "subtitle": "Three very short talks on where beings go when they die in hell. Told in plain modern English.",
+  "pali_name": "Nirayamanussanirayādisutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "heaven and hell",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:48:53.420Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0858,
+    "output_tokens": 2636
+  },
+  "passages": [
+    {
+      "from": "sn56.114-116:1.1",
+      "to": "sn56.114-116:1.1",
+      "en": "The Buddha picked up a little dirt on his fingernail and asked the monks which was more: that dirt, or the whole earth. The earth, they said. The dirt on his fingernail was next to nothing.\n\n\"It's the same with living beings, monks,\" said the Buddha. \"Few of those who die in hell are reborn as humans. Compared with them:\n\n1. \"Far more of those who die in hell are reborn in hell.\n2. \"Far more of those who die in hell are reborn as animals.\n3. \"Far more of those who die in hell are reborn as ghosts.\n\n\"Why? Because they haven't seen the four noble truths: suffering, where it comes from, how it ends, and the way there.\n\n\"So work to understand: 'This is suffering. This is where it comes from. This is how it ends. This is the way there.'\"",
+      "pali": "… “Evameva kho, bhikkhave, appakā te sattā ye nirayā cutā manussesu paccājāyanti; atha kho eteva bahutarā sattā ye nirayā cutā niraye paccājāyanti …pe… tiracchānayoniyā paccājāyanti …pe… pettivisaye paccājāyanti …pe….",
+      "sujato": "“… the sentient beings who die in hell and are reborn as humans are few, while those who die in hell and are reborn in hell, or the animal realm, or the ghost realm are many.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.114-116:1.2",
+      "pali": "Pannarasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn56.114-116:1.1",
+        "problem": "The draft pools the three destinations into one total (\"far more ... in one of these ways\"), but these are three separate talks, each saying that those reborn in that one place far outnumber those reborn as humans.",
+        "pali": "appakā te sattā ye nirayā cutā manussesu paccājāyanti; atha kho eteva bahutarā sattā ye nirayā cutā niraye paccājāyanti …pe… tiracchānayoniyā paccājāyanti …pe… pettivisaye paccājāyanti",
+        "before": "The Buddha picked up a little dirt on his fingernail and asked the monks which was more: that dirt, or the whole earth. The earth, they said. The dirt on his fingernail was next to nothing.\n\n\"It's the same with living beings, monks,\" said the Buddha. \"Few of those who die in hell are reborn as humans. Far more of those who die in hell are reborn in one of these ways:\n\n1. \"They're reborn in hell.\n2. \"They're reborn as animals.\n3. \"They're reborn as ghosts.\n\n\"Why? Because they haven't seen the four noble truths: suffering, where it comes from, how it ends, and the way there.\n\n\"So work to understand: 'This is suffering. This is where it comes from. This is how it ends. This is the way there.'\""
+      }
+    ],
+    "open_questions": [
+      "The source text given here is heavily abbreviated. The opening '…' and the final '…pe…' are filled in from the standard frame of this series (the dirt on the fingernail, the reason, and the closing call to practice). Please check these against the full text of the earlier talks in the chapter, or cut them if you want only the words printed in this segment.",
+      "The range 56.114-116 covers three separate talks, one each for rebirth in hell, as an animal, and as a ghost. They are combined here into one talk with a three-item list. Should the page say that more explicitly?",
+      "The opening with the dirt on the fingernail and the closing on the four noble truths are not in the Pāli given here, which abbreviates them (… and …pe…). They are filled in from the fuller talks earlier in the same series (such as SN 56.61). Please confirm the wording against that full text and that supplying it here is wanted."
+    ]
+  }
+}

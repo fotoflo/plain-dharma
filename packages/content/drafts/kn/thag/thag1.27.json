@@ -1,0 +1,59 @@
+{
+  "uid": "thag1.27",
+  "status": "AI draft, not reviewed",
+  "title": "Pushing Through the Grass",
+  "subtitle": "A short poem by the monk Lomasakaṅgiya about going off to be alone. Told in plain modern English.",
+  "pali_name": "Lomasakaṅgiyattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "solitude",
+    "nature"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:09:32.521Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.068,
+    "output_tokens": 1819
+  },
+  "passages": [
+    {
+      "from": "thag1.27:1.1",
+      "to": "thag1.27:1.4",
+      "en": "> \"Dabba grass, kusa grass, spiky grass,  \n> vetiver, reeds, and rushes:  \n> I'll push them aside with my chest  \n> as I deepen my solitude.\"",
+      "pali": "“Dabbaṁ kusaṁ poṭakilaṁ, usīraṁ muñjapabbajaṁ; Urasā panudissāmi, vivekamanubrūhayan”ti.",
+      "sujato": "With my chest I’ll thrust aside the grasses, vines, canes, the vetiver, rushes and reeds, and foster seclusion."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.27:1.5",
+      "pali": "… Lomasakaṅgiyo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.27:1.1",
+        "problem": "\"As I grow in solitude\" makes the speaker the one who grows, but in the Pāli solitude is the object: it is what he is cultivating.",
+        "pali": "vivekamanubrūhayaṁ (vivekaṁ + anubrūhayaṁ, \"developing, devoting myself to, seclusion\")",
+        "before": "> \"Dabba grass, kusa grass, spiky grass,  \n> vetiver, reeds, and rushes:  \n> I'll push them aside with my chest  \n> as I grow in solitude.\""
+      }
+    ],
+    "open_questions": [
+      "The plant names can't all be matched to exact species. Dabba and kusa are often treated as the same sacred grass, and 'dabbaṁ kusaṁ' could be read as one plant. I kept them as two items, following the Pāli word order. Poṭakila is rendered loosely as 'spiky grass'; muñja and pabbaja as 'reeds' and 'rushes'.",
+      "'Vivekamanubrūhayaṁ' literally means 'cultivating or increasing seclusion'. Viveka can mean being physically alone, or the mind's withdrawal from distractions. 'Grow in solitude' is meant to leave room for both.",
+      "The verse itself doesn't name its speaker. Lomasakaṅgiya's name in the subtitle comes from the title line of the Pāli.",
+      "Is \"spiky grass\" right for poṭakila? Dictionaries give it as a kind of grass (Saccharum spontaneum), while the commentary, as I recall it, takes it as a thorny shrub. The draft's wording sits between the two, so I left it.",
+      "Does viveka here mean only physical solitude in the forest, or also seclusion of the mind? \"Solitude\" leans toward the physical sense, which fits the image of pushing through grass."
+    ]
+  }
+}

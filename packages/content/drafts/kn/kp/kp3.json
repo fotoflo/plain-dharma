@@ -1,0 +1,54 @@
+{
+  "uid": "kp3",
+  "status": "AI draft, not reviewed",
+  "title": "The Thirty-Two Parts of the Body",
+  "subtitle": "A short list of what's in this body, from the hair on the head to urine. Told in plain modern English.",
+  "pali_name": "Dvattiṁsākāra",
+  "category": "Meditation",
+  "tags": [
+    "body",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:24:02.383Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0708,
+    "output_tokens": 1799
+  },
+  "passages": [
+    {
+      "from": "kp3:1.1",
+      "to": "kp3:1.1",
+      "en": "In this body there are:\n\n1. Hair on the head\n2. Hair on the body\n3. Nails\n4. Teeth\n5. Skin\n6. Flesh\n7. Tendons\n8. Bones\n9. Bone marrow\n10. Kidneys\n11. Heart\n12. Liver\n13. Membranes around the organs\n14. Spleen\n15. Lungs\n16. Intestines\n17. The tissue that holds the intestines in place\n18. Food in the stomach\n19. Feces\n20. Brain\n21. Bile\n22. Phlegm\n23. Pus\n24. Blood\n25. Sweat\n26. Fat\n27. Tears\n28. Grease\n29. Saliva\n30. Snot\n31. Fluid in the joints\n32. Urine",
+      "pali": "Atthi imasmiṁ kāye—Kesā lomā nakhā dantā taco, maṁsaṁ nhāru aṭṭhi aṭṭhimiñjaṁ vakkaṁ, hadayaṁ yakanaṁ kilomakaṁ pihakaṁ papphāsaṁ, antaṁ antaguṇaṁ udariyaṁ karīsaṁ matthaluṅgaṁ, pittaṁ semhaṁ pubbo lohitaṁ sedo medo, assu vasā kheḷo siṅghāṇikā lasikā muttanti.",
+      "sujato": "“In this body there is head hair, body hair, nails, teeth, skin, flesh, sinews, bones, bone marrow, kidneys, heart, liver, diaphragm, spleen, lungs, intestines, mesentery, undigested food, feces, brain, bile, phlegm, pus, blood, sweat, fat, tears, grease, saliva, snot, synovial fluid, urine.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "kp3:2.1",
+      "pali": "Dvattiṁsākāraṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "kilomaka (13): Sujato has \"diaphragm\"; others have \"pleura\" or \"membranes\". The commentarial tradition describes a covering membrane, both around the heart and kidneys and under the skin over the flesh, so I used \"membranes around the organs\". This leaves out the part under the skin.",
+      "antaguṇa (17): taken as the mesentery, as Sujato does, and put in plain words. Some translators read it as the small intestine or the bowel's contents.",
+      "vakka (10): translated as \"kidneys\", the usual reading and Sujato's. The Pāli is singular in form here.",
+      "vasā (28): kept as \"grease\", separate from medo, \"fat\" (26). The tradition explains it as an oily film on the skin, but the text itself doesn't say so.",
+      "The Pāli closes with a quotation marker (ti) but names no speaker, so I left out quote marks and did not add \"The Buddha said\".",
+      "Item 13, kilomakaṁ: the exact body part is uncertain. The draft's \"Membranes around the organs\" follows the commentarial explanation of a covering membrane; others take it as the pleura or the diaphragm (Sujato has \"diaphragm\"). Is the broad wording acceptable?",
+      "Item 17, antaguṇaṁ: the draft takes this as the mesentery, the tissue that holds the intestines in place. Some translators take it as the small intestine or the entrails. Is the mesentery reading preferred?"
+    ]
+  }
+}

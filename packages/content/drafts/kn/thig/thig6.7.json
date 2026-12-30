@@ -1,0 +1,99 @@
+{
+  "uid": "thig6.7",
+  "status": "AI draft, not reviewed",
+  "title": "Advice to Guttā",
+  "subtitle": "A short poem telling a nun named Guttā to remember why she left home, and which chains to break. Told in plain modern English.",
+  "pali_name": "Guttātherīgāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "rebirth",
+    "desire",
+    "women"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:06:02.949Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1299,
+    "output_tokens": 3940
+  },
+  "passages": [
+    {
+      "from": "thig6.7:1.1",
+      "to": "thig6.7:1.4",
+      "en": "> \"Guttā, you gave up your child and your wealth,  \n> dear as they were.  \n> Keep growing the very thing you left home for.  \n> Don't let your mind take control of you.",
+      "pali": "“Gutte yadatthaṁ pabbajjā, hitvā puttaṁ vasuṁ piyaṁ; Tameva anubrūhehi, mā cittassa vasaṁ gami.",
+      "sujato": "Guttā, you have given up your child, your wealth, and all that you love. Foster the goal for which you went forth; do not fall under the mind’s control."
+    },
+    {
+      "from": "thig6.7:2.1",
+      "to": "thig6.7:2.4",
+      "en": "> \"Fooled by the mind,  \n> happy in Māra's territory,  \n> beings who don't understand run on  \n> through birth after birth.\n\n*(Māra is the tempter in these talks, the one who tries to keep people from waking up.)*",
+      "pali": "Cittena vañcitā sattā, mārassa visaye ratā; Anekajātisaṁsāraṁ, sandhāvanti aviddasū.",
+      "sujato": "Beings deceived by the mind, playing in Māra’s domain, ignorant, they journey on, transmigrating through countless rebirths."
+    },
+    {
+      "from": "thig6.7:3.1",
+      "to": "thig6.7:3.4",
+      "en": "> \"Desire for pleasure, and ill will,  \n> and the belief in a self,  \n> clinging to rules and rituals,  \n> and doubt, which makes five:",
+      "pali": "Kāmacchandañca byāpādaṁ, sakkāyadiṭṭhimeva ca; Sīlabbataparāmāsaṁ, vicikicchañca pañcamaṁ.",
+      "sujato": "Sensual desire and ill will, and substantialist view; misapprehension of precepts and observances, and doubt as the fifth."
+    },
+    {
+      "from": "thig6.7:4.1",
+      "to": "thig6.7:4.4",
+      "en": "> \"these are the chains  \n> that tie you to the lower worlds.  \n> Once you've let them go, nun,  \n> you won't come back here again.",
+      "pali": "Saṁyojanāni etāni, pajahitvāna bhikkhunī; Orambhāgamanīyāni, nayidaṁ punarehisi.",
+      "sujato": "O nun, when you have given up these lower fetters, you won’t come back to this world again."
+    },
+    {
+      "from": "thig6.7:5.1",
+      "to": "thig6.7:5.4",
+      "en": "> \"Get rid of desire, pride,  \n> not understanding, and restlessness.  \n> When you've cut those chains,  \n> you'll put an end to suffering.",
+      "pali": "Rāgaṁ mānaṁ avijjañca, uddhaccañca vivajjiya; Saṁyojanāni chetvāna, dukkhassantaṁ karissasi.",
+      "sujato": "And when you’re rid of desire, conceit, ignorance, and restlessness, having cut the fetters, you’ll make an end to suffering."
+    },
+    {
+      "from": "thig6.7:6.1",
+      "to": "thig6.7:6.4",
+      "en": "> \"When you've finished with the round of births,  \n> and fully understood being born again,  \n> you'll be free of hunger in this very life,  \n> and you'll live at peace.\"",
+      "pali": "Khepetvā jātisaṁsāraṁ, pariññāya punabbhavaṁ; Diṭṭheva dhamme nicchātā, upasantā carissatī”ti.",
+      "sujato": "Having wiped out transmigration, and fully understood rebirth, hungerless in this very life, you will live at peace."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig6.7:7.1",
+      "pali": "… Guttā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig6.7:1.1",
+        "problem": "The draft follows Sujato in making \"what you loved\" a third thing given up, but piyaṁ (\"dear\") has no \"and\" and describes the child and the wealth.",
+        "pali": "hitvā puttaṁ vasuṁ piyaṁ",
+        "before": "> \"Guttā, you gave up your child,  \n> your wealth, and what you loved.  \n> Keep growing the very thing you left home for.  \n> Don't let your mind take control of you."
+      }
+    ],
+    "open_questions": [
+      "Speaker: the verses don't say who is talking to Guttā. The commentarial tradition gives them to the Buddha. The translation leaves the speaker unnamed.",
+      "1.2 \"puttaṁ vasuṁ piyaṁ\": \"piyaṁ\" (dear) can describe the child and the wealth (\"your dear child and wealth\") or stand as a further item (\"what you loved\"). I took it as a further item, as Sujato does.",
+      "4.3 \"orambhāgamanīyāni\": literally \"leading to the lower part\", the standard name for the five lower fetters. I rendered it \"that tie you to the lower worlds\", meaning the realm of the senses, including this human world.",
+      "5.1 \"rāgaṁ\": in the standard list of five higher fetters this covers two items, desire for rebirth in the realm of form and in the formless realm. The verse has only the one word, so I kept \"desire\" and did not add the distinction.",
+      "6.4 \"carissatī\": the verb is third person in form (\"she will live\"), although the poem addresses Guttā as \"you\" up to this point. I kept \"you\", as Sujato does.",
+      "1.2: Is piyaṁ an adjective with puttaṁ and vasuṁ (\"your dear child and wealth\"), as the correction takes it, or a separate item (\"and what is dear\"), as Sujato has it? Editions may also differ on the wording of this line, which is worth checking.",
+      "5.1: Rāgaṁ here stands where the standard list of the five higher fetters has desire for the form and formless realms. The draft's plain \"desire\" matches the word in the verse, but a reader may wonder how it differs from \"desire for pleasure\" in verse 3. Should a short note explain this?",
+      "The verses do not name their speaker. Tradition takes them as the Buddha's words to Guttā. Should the page say so, or leave the speaker unnamed as the draft does?"
+    ]
+  }
+}

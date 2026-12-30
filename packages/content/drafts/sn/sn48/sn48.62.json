@@ -1,0 +1,83 @@
+{
+  "uid": "sn48.62",
+  "status": "AI draft, not reviewed",
+  "title": "Five Strengths That Uproot Old Tendencies",
+  "subtitle": "A very short talk on five abilities that pull out the mind's hidden habits by the root. Told in plain modern English.",
+  "pali_name": "Anusayasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "faith",
+    "effort",
+    "mindfulness",
+    "focus",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:00:53.163Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0785,
+    "output_tokens": 2185
+  },
+  "passages": [
+    {
+      "from": "sn48.62:1.1",
+      "to": "sn48.62:1.2",
+      "en": "\"Monks, there are five abilities. When you develop them and practice them often, they lead to the tendencies deep in your mind being pulled out by the roots. Which five?",
+      "pali": "“Pañcimāni, bhikkhave, indriyāni bhāvitāni bahulīkatāni anusayasamugghātāya saṁvattanti. Katamāni pañca?",
+      "sujato": "“Mendicants, when these five faculties are developed and cultivated they lead to uprooting the underlying tendencies. What five?"
+    },
+    {
+      "from": "sn48.62:1.3",
+      "to": "sn48.62:1.3",
+      "en": "1. Faith\n2. Energy\n3. Mindfulness\n4. Deep focus\n5. Wisdom\n\n*(These are often called the Five Spiritual Faculties.)*",
+      "pali": "Saddhindriyaṁ …pe… paññindriyaṁ—",
+      "sujato": "The faculties of faith, energy, mindfulness, immersion, and wisdom."
+    },
+    {
+      "from": "sn48.62:1.4",
+      "to": "sn48.62:1.4",
+      "en": "\"Those are the five abilities, monks. When you develop them and practice them often, they lead to the tendencies deep in your mind being pulled out by the roots.\"",
+      "pali": "imāni kho, bhikkhave, pañcindriyāni bhāvitāni bahulīkatāni anusayasamugghātāya saṁvattantī”ti.",
+      "sujato": "When these five faculties are developed and cultivated they lead to uprooting the underlying tendencies.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn48.62:1.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn48.62:1.1",
+        "problem": "\"Lead to uprooting the ... tendencies\" repeats Sujato's wording, and the long nested sentence is stiff to read aloud.",
+        "pali": "indriyāni bhāvitāni bahulīkatāni anusayasamugghātāya saṁvattanti",
+        "before": "\"Monks, there are five abilities that, when you develop them and practice them often, lead to uprooting the tendencies that lie deep in the mind. Which five?"
+      },
+      {
+        "from": "sn48.62:1.4",
+        "problem": "\"They lead to uprooting the ... tendencies\" repeats Sujato's wording, and the closing line should match the reworded opening.",
+        "pali": "imāni kho, bhikkhave, pañcindriyāni bhāvitāni bahulīkatāni anusayasamugghātāya saṁvattanti",
+        "before": "\"When you develop these five abilities and practice them often, they lead to uprooting the tendencies that lie deep in the mind.\""
+      }
+    ],
+    "open_questions": [
+      "Indriya is translated as 'abilities' in the text and 'strengths' in the title. 'Strengths' could be confused with the five powers (bala), a separate list with the same five items. If the site covers both, consider 'Five Abilities That Uproot Old Tendencies' as the title and settle on one house word for indriya.",
+      "Anusaya is translated as 'tendencies that lie deep in the mind'. The Pāli here does not list them. Elsewhere there are seven: sensual desire, aversion, views, doubt, conceit, desire for existence, and ignorance. They are left unlisted because this talk does not name them.",
+      "The Pāli abbreviates the list (saddhindriyaṁ …pe… paññindriyaṁ). The three middle items, energy, mindfulness and deep focus (viriya, sati, samādhi), are filled in from the standard list.",
+      "The segments name no speaker or place, so none has been added. The talk is taken to be the Buddha's, as is usual in this collection.",
+      "The title says \"Strengths\" but the body says \"abilities\". The Pāli here is indriya (faculties); \"strengths\" better fits bala, the separate set of five powers. \"Old\" in the title is also not in the Pāli. Consider \"Five Abilities That Uproot Deep Tendencies\".",
+      "Anusaya is rendered as tendencies deep in the mind. \"In your mind\" is implied rather than stated. Should an italic note name the term (underlying tendencies), and should the site use one fixed wording for it?"
+    ]
+  }
+}

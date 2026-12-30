@@ -262,6 +262,7 @@ export default function MoreScreen() {
       <MenuGroup>
         <MenuRow icon="information-circle-outline" label={s.aboutApp} href="/about" />
         <MenuRow icon="list-outline" label={nav.glossary} href="/glossary" />
+        <MenuRow icon="sparkles-outline" label="Find a sutta, and AI drafts" href="/drafts" />
         <MenuRow icon="download-outline" label={s.downloadBook} href="/download" />
       </MenuGroup>
 

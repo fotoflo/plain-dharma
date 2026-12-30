@@ -1,0 +1,68 @@
+{
+  "uid": "thag3.1",
+  "status": "AI draft, not reviewed",
+  "title": "A Real Brahmin",
+  "subtitle": "A monk named Aṅgaṇikabhāradvāja looks back on the wrong way he once tried to become pure. Told in plain modern English.",
+  "pali_name": "Aṅgaṇikabhāradvājattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "happiness",
+    "freedom",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:16:02.309Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1088,
+    "output_tokens": 3337
+  },
+  "passages": [
+    {
+      "from": "thag3.1:1.1",
+      "to": "thag3.1:1.4",
+      "en": "> \"I wanted to be pure, but I went about it the wrong way.  \n> I tended a sacred fire in the forest.  \n> I didn't know the path to purity,  \n> so I punished my body, hoping never to die.",
+      "pali": "“Ayoni suddhimanvesaṁ, aggiṁ paricariṁ vane; Suddhimaggaṁ ajānanto, akāsiṁ amaraṁ tapaṁ.",
+      "sujato": "Seeking purity the wrong way, I served the sacred fire in a grove. Not knowing the path to purity, I practiced endless mortification."
+    },
+    {
+      "from": "thag3.1:2.1",
+      "to": "thag3.1:2.4",
+      "en": "> \"Now I've found happiness, and I reached it through happiness.  \n> See how good and true the teaching is!  \n> I've gained the three knowledges.  \n> I've done what the Buddha taught.\n\n*(The three knowledges are remembering your past lives, seeing how beings die and are born again according to what they've done, and knowing that everything that clouds the mind has ended.)*",
+      "pali": "Taṁ sukhena sukhaṁ laddhaṁ, passa dhammasudhammataṁ; Tisso vijjā anuppattā, kataṁ buddhassa sāsanaṁ.",
+      "sujato": "I’ve gained this happiness by means of happiness: behold the clear rightness of the teaching! I’ve attained the three knowledges and fulfilled the Buddha’s instructions."
+    },
+    {
+      "from": "thag3.1:3.1",
+      "to": "thag3.1:3.4",
+      "en": "> \"Before, I was a brahmin only by birth.  \n> Now I really am a brahmin!  \n> I have the three knowledges, and I've bathed clean.  \n> I'm learned in the sacred teachings, and I've mastered knowledge.\"\n\n*(Brahmins were the priests of the time. The last two lines use their own titles of honor: one who knows the three Vedas, their sacred texts; one who has taken the bath that ends a student's training; a scholar; and a master of the Vedas.)*",
+      "pali": "Brahmabandhu pure āsiṁ, idāni khomhi brāhmaṇo; Tevijjo nhātako camhi, sottiyo camhi vedagū”ti.",
+      "sujato": "I used to be brahmin only by kin, but now I really am a brahmin! I am master of the three knowledges, <j>I’m a bathed initiate, I’m a scholar and a knowledge master."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag3.1:3.5",
+      "pali": "… Aṅgaṇikabhāradvājo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.4 amaraṁ tapaṁ: literally 'immortal' or 'deathless' austerity. I read it as harsh practice done in order to become immortal. Sujato takes it as 'endless' austerity. If you prefer that, the line could be 'so I punished my body without end.'",
+      "2.1 sukhena sukhaṁ laddhaṁ: the Pāli says only that happiness was gained through happiness. I kept that bare, without spelling out the implied contrast with gaining it through pain.",
+      "3.1 brahmabandhu: literally 'kinsman of Brahmā' or 'brahmin by kin', a term for someone who is a brahmin in name only. I rendered it 'a brahmin only by birth'.",
+      "3.3-3.4 tevijjo, nhātako, sottiyo and vedagū are brahmin titles given a new Buddhist meaning. The wordplay can't be carried in plain English, so it is explained in a note. Please check that the note is welcome in such a short poem.",
+      "1.4 \"amaraṁ tapaṁ\": the draft reads this as harsh practice done in the hope of not dying, which fits the commentarial explanation of the phrase. Sujato takes it as \"endless\" mortification, and some editions may read \"aparaṁ\" instead. Is \"hoping never to die\" the reading we want?",
+      "3.4 \"sottiyo camhi vedagū\": both words are brahmin titles given a new Buddhist sense. The draft has \"learned in the sacred teachings\" and \"I've mastered knowledge\", with the Vedic sense explained in the note. Is that clear enough, or would plain titles such as \"a scholar\" work better in the verse?"
+    ]
+  }
+}

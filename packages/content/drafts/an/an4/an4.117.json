@@ -1,0 +1,90 @@
+{
+  "uid": "an4.117",
+  "status": "AI draft, not reviewed",
+  "title": "Four Times to Guard Your Mind",
+  "subtitle": "Four things that can take over your mind, and what it's like when they no longer can. Told in plain modern English.",
+  "pali_name": "Ārakkhasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "mindfulness",
+    "desire",
+    "anger",
+    "fear",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:12:45.498Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1165,
+    "output_tokens": 3543
+  },
+  "passages": [
+    {
+      "from": "an4.117:1.1",
+      "to": "an4.117:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are four times when, for your own good, you should be careful, stay mindful, and guard your mind. Which four?",
+      "pali": "“Catūsu, bhikkhave, ṭhānesu attarūpena appamādo sati cetaso ārakkho karaṇīyo. Katamesu catūsu?",
+      "sujato": "“Mendicants, in your own way you should practice diligence, mindfulness, and guarding of the mind in four situations. What four?"
+    },
+    {
+      "from": "an4.117:1.3",
+      "to": "an4.117:1.6",
+      "en": "1. \"Think, 'May my mind not be caught by **wanting** when it meets things that can stir up wanting.' For your own good, be careful, stay mindful, and guard your mind.\n2. \"Think, 'May my mind not be caught by **hatred** when it meets things that can stir up hatred.' Be careful, stay mindful, and guard your mind in the same way.\n3. \"Think, 'May my mind not be **confused** when it meets things that can confuse it.' Be careful, stay mindful, and guard your mind in the same way.\n4. \"Think, 'May my mind not be **intoxicated** when it meets things that can intoxicate it.' Be careful, stay mindful, and guard your mind in the same way.",
+      "pali": "‘Mā me rajanīyesu dhammesu cittaṁ rajjī’ti attarūpena appamādo sati cetaso ārakkho karaṇīyo; ‘mā me dosanīyesu dhammesu cittaṁ dussī’ti attarūpena appamādo sati cetaso ārakkho karaṇīyo; ‘mā me mohanīyesu dhammesu cittaṁ muyhī’ti attarūpena appamādo sati cetaso ārakkho karaṇīyo; ‘mā me madanīyesu dhammesu cittaṁ majjī’ti attarūpena appamādo sati cetaso ārakkho karaṇīyo.",
+      "sujato": "‘May my mind not be aroused by things that arouse greed.’ In your own way you should practice diligence, mindfulness, and guarding of the mind. ‘May my mind not be angered by things that provoke hate.’ … ‘May my mind not be deluded by things that promote delusion.’ … ‘May my mind not be intoxicated by things that intoxicate.’ …"
+    },
+    {
+      "from": "an4.117:2.1",
+      "to": "an4.117:2.1",
+      "en": "\"Say a monk's mind isn't caught by wanting when it meets things that can stir up wanting, because his wanting is gone. It isn't caught by hatred when it meets things that can stir up hatred, because his hatred is gone. It isn't confused by things that can confuse, because his confusion is gone. And it isn't intoxicated by things that can intoxicate, because his intoxication is gone.\n\n\"When that's so, he doesn't cower, shake, tremble, or panic. And he isn't swayed by what holy men say, either.\"",
+      "pali": "Yato kho, bhikkhave, bhikkhuno rajanīyesu dhammesu cittaṁ na rajjati vītarāgattā, dosanīyesu dhammesu cittaṁ na dussati vītadosattā, mohanīyesu dhammesu cittaṁ na muyhati vītamohattā, madanīyesu dhammesu cittaṁ na majjati vītamadattā, so na chambhati na kampati na vedhati na santāsaṁ āpajjati, na ca pana samaṇavacanahetupi gacchatī”ti.",
+      "sujato": "When a mendicant’s mind is no longer affected by greed, hate, delusion, or intoxication because they’ve got rid of these things, they don’t shake, tremble, quake, or get nervous, nor are they persuaded by the teachings of other ascetics.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.117:2.2",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.117:1.1",
+        "problem": "\"Four places\" reads as physical locations and clashes with the title's \"Four Times\"; here ṭhānesu means cases or occasions.",
+        "pali": "Catūsu, bhikkhave, ṭhānesu",
+        "before": "The Buddha said to the monks:\n\n\"There are four places where, for your own good, you should be careful, stay mindful, and guard your mind. Which four?"
+      },
+      {
+        "from": "an4.117:1.3",
+        "problem": "The things that stir up wanting, hatred, and so on belong inside the thought itself, but the draft moved them out into a \"when\" clause, as if the wanting had already been stirred up.",
+        "pali": "‘Mā me rajanīyesu dhammesu cittaṁ rajjī’ti",
+        "before": "1. \"When things stir up **wanting**, think, 'May my mind not be caught by wanting.' For your own good, be careful, stay mindful, and guard your mind.\n2. \"When things stir up **hatred**, think, 'May my mind not be caught by hatred.' Be careful, stay mindful, and guard your mind in the same way.\n3. \"When things stir up **confusion**, think, 'May my mind not be confused.' Be careful, stay mindful, and guard your mind in the same way.\n4. \"When things are **intoxicating**, think, 'May my mind not be intoxicated.' Be careful, stay mindful, and guard your mind in the same way."
+      },
+      {
+        "from": "an4.117:2.1",
+        "problem": "\"In time\" adds a promise the Pāli doesn't make (yato kho means \"when\"), \"when things stir up wanting\" contradicts the wanting being gone, and \"other\" holy men is not in the Pāli.",
+        "pali": "Yato kho, bhikkhave, bhikkhuno rajanīyesu dhammesu cittaṁ na rajjati vītarāgattā … na ca pana samaṇavacanahetupi gacchati",
+        "before": "\"In time, a monk's mind isn't caught by wanting when things stir up wanting, because his wanting is gone. It isn't caught by hatred when things stir up hatred, because his hatred is gone. It isn't confused by confusing things, because his confusion is gone. And it isn't intoxicated by intoxicating things, because his intoxication is gone.\n\n\"Then he doesn't cower, shake, tremble, or panic. And he isn't swayed by what other holy men say, either.\""
+      }
+    ],
+    "open_questions": [
+      "attarūpena (1.1, 1.3-1.6): the word is unusual. It could mean 'in a way that suits oneself' (Sujato: 'in your own way') or, as the commentary's gloss is often understood, 'as befits someone who wants their own good'. I chose 'for your own good'.",
+      "madanīya / majjati / mada (1.6, 2.1): this covers both intoxication and the vanity or pride that goes to one's head, for example over youth, health, or life. I kept 'intoxicating' so as not to narrow it, but readers may think only of alcohol and drugs.",
+      "na ca pana samaṇavacanahetupi gacchati (2.1): literally 'nor does he go, even because of the words of ascetics'. The Pāli doesn't say 'other' or say where he goes. I took it, as Sujato does, to mean that he isn't swayed by holy men from other traditions.",
+      "The source given has no opening narration. 'The Buddha said to the monks:' was added to match the published short talks, and it stands in for the address 'bhikkhave'.",
+      "attarūpena (1.1, 1.3-1.6): the draft's \"for your own good\" takes it as acting out of concern for yourself; Sujato reads \"in your own way\", and it could also mean \"as suits you\". Which should we use?",
+      "samaṇavacanahetupi gacchati (2.1): the Pāli says only that he doesn't go along because of what ascetics say. Should the text make clear that this means teachers from other traditions, as Sujato does, or stay as open as the Pāli?",
+      "madanīya / majjati / mada (1.6, 2.1): mada covers both intoxication and being drunk on pride, such as pride in youth, health or life. Is \"intoxicated\" clear enough, or will readers think only of alcohol?"
+    ]
+  }
+}

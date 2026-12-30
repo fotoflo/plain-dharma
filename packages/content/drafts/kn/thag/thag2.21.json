@@ -1,0 +1,74 @@
+{
+  "uid": "thag2.21",
+  "status": "AI draft, not reviewed",
+  "title": "Uttara Pulls Out Craving",
+  "subtitle": "A monk named Uttara says what he has finished, and what comes next, in two short verses. Told in plain modern English.",
+  "pali_name": "Uttarattheragāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:14:34.718Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0934,
+    "output_tokens": 2853
+  },
+  "passages": [
+    {
+      "from": "thag2.21:1.1",
+      "to": "thag2.21:1.4",
+      "en": "> \"I've fully understood body, feelings, perceptions, impulses, and awareness.  \n> I've pulled up craving by the root.  \n> I've developed the qualities that lead to awakening.  \n> I've reached the end of the mind's poisons.",
+      "pali": "“Khandhā mayā pariññātā, taṇhā me susamūhatā; Bhāvitā mama bojjhaṅgā, patto me āsavakkhayo.",
+      "sujato": "I’ve fully understood the aggregates; I’ve eradicated craving; I’ve developed the factors of awakening, I’ve attained the ending of defilements."
+    },
+    {
+      "from": "thag2.21:2.1",
+      "to": "thag2.21:2.4",
+      "en": "> \"Now that I've fully understood these five,  \n> now that I've pulled out the one with the net,  \n> now that I've developed the qualities that lead to awakening,  \n> free of the mind's poisons, I will pass into final nirvana.\"\n\n*(\"The one with the net\" is a name for craving, because it traps us.)*",
+      "pali": "Sohaṁ khandhe pariññāya, abbahitvāna jāliniṁ; Bhāvayitvāna bojjhaṅge, nibbāyissaṁ anāsavo”ti.",
+      "sujato": "Having fully understood the aggregates, having plucked out the weaver of the web, having developed the factors of awakening, being undefiled, I will be fully extinguished."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.21:2.5",
+      "pali": "… Uttaro thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.21:1.1",
+        "problem": "\"Body and feelings, perceptions, impulses, and awareness\" is a garbled list that seems to pair body with feelings, when the khandhas are five equal items.",
+        "pali": "Khandhā mayā pariññātā",
+        "before": "> \"I've fully understood body and feelings, perceptions, impulses, and awareness.  \n> I've pulled up craving by the root.  \n> I've developed the qualities that lead to awakening.  \n> I've reached the end of the mind's poisons."
+      },
+      {
+        "from": "thag2.21:2.1",
+        "problem": "\"Maker of the net\" adds an idea of making that is not in the Pāli and echoes Sujato's \"weaver of the web\"; jālinī means the one who has a net.",
+        "pali": "abbahitvāna jāliniṁ",
+        "before": "> \"Now that I've fully understood these five,  \n> now that I've pulled out the maker of the net,  \n> now that I've developed the qualities that lead to awakening,  \n> free of the mind's poisons, I will pass into final nirvana.\"\n\n*(\"The maker of the net\" is a name for craving, because it traps us.)*"
+      }
+    ],
+    "open_questions": [
+      "2.2 jāliniṁ literally means 'the one with a net' (feminine), a common epithet of craving (taṇhā). I kept the image as 'the maker of the net' and explained it in a note. Sujato has a weaver of a web.",
+      "2.4 nibbāyissaṁ is a future verb, literally 'I will go out', as a flame does. Since Uttara says in 1.4 that the poisons have already ended, I read it as final nirvana at death. 'Final' and 'pass into' are interpretive.",
+      "1.1 and 2.1 khandhā: the Pāli just says 'the khandhas'. I named all five in the first verse, using the house words, and wrote 'these five' in the second.",
+      "1.4 āsava and 2.4 anāsavo: there is no house word for āsava. I used 'the mind's poisons'. Please check this against other talks for consistency.",
+      "1.3 and 2.3 bojjhaṅgā: these are traditionally seven, but the verse gives no number, so I left it out.",
+      "nibbāyissaṁ (2.4) is simply \"I will be extinguished\" or \"I will reach nirvana\". The draft's \"final\" is an interpretation: he has already ended the poisons (1.4), so the future tense most likely points to his death. Should \"final\" stay?",
+      "jāliniṁ (2.2) literally means \"the one with a net\", a known name for craving. Is the literal image plus a note best, or should the line name craving directly?"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "uid": "an10.240-266",
+  "status": "AI draft, not reviewed",
+  "title": "Nine Reasons to Develop Ten Things",
+  "subtitle": "A very short talk on what to do about wanting, from understanding it to letting it go. Told in plain modern English.",
+  "pali_name": "~",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "greed"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:59:58.243Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1123,
+    "output_tokens": 3824
+  },
+  "passages": [
+    {
+      "from": "an10.240-266:1.1",
+      "to": "an10.240-266:1.9",
+      "en": "The Buddha said to the monks:\n\n\"To do any of these things:\n\n1. Fully understand wanting\n2. Wear it away completely\n3. Leave it behind\n4. Bring it to an end\n5. Make it vanish\n6. Lose the taste for it\n7. Make it stop\n8. Give it up\n9. Let it go",
+      "pali": "“Rāgassa, bhikkhave, pariññāya …pe… parikkhayāya … pahānāya … khayāya … vayāya … virāgāya … nirodhāya … (…) cāgāya … paṭinissaggāya …pe…",
+      "sujato": "“For the complete understanding of greed … complete ending … giving up … ending … vanishing … fading away … cessation … giving away … letting go …"
+    },
+    {
+      "from": "an10.240-266:1.10",
+      "to": "an10.240-266:1.10",
+      "en": "\"you should develop these ten things.\"\n\n*(The ten things aren't named here. The talks just before this one give three different lists of ten.)*",
+      "pali": "ime dasa dhammā bhāvetabbā”.",
+      "sujato": "these ten things should be developed.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.240-266:1.1",
+        "problem": "The main clause about developing ten things was moved up here from 1.10 and then said again there, and \"give it up\", \"fade away\" and \"give it away\" follow Sujato's wording, with \"give it away\" also sounding like handing wanting to someone else.",
+        "pali": "Rāgassa, bhikkhave, pariññāya … pahānāya … virāgāya … cāgāya … paṭinissaggāya (the clause \"ime dasa dhammā bhāvetabbā\" comes only in 1.10)",
+        "before": "The Buddha said to the monks:\n\n\"Monks, there are ten things to develop, for each of these reasons:\n\n1. To fully understand wanting\n2. To wear it away completely\n3. To give it up\n4. To bring it to an end\n5. To make it vanish\n6. To make it fade away\n7. To make it stop\n8. To give it away\n9. To let it go"
+      },
+      {
+        "from": "an10.240-266:1.10",
+        "problem": "\"For each of these, these ten things should be developed\" is stiff and repeats what the first passage had already said; it should simply finish the sentence begun there.",
+        "pali": "ime dasa dhammā bhāvetabbā",
+        "before": "\"For each of these, these ten things should be developed.\"\n\n*(The ten things aren't named here. The talks just before this one give three different lists of ten.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli says 'these ten things' without naming them. The numbering (240-266, 27 talks) fits nine purposes multiplied by the three lists of ten in AN 10.237-239: two lists of perceptions, and the eightfold path plus right knowledge and right freedom. I worked this out from memory of those talks, which were not in the source supplied, so please check it. I pointed to the lists in an italic note instead of adding them to the talk. Should they be written out?",
+      "The supplied text names no speaker or setting. 'The Buddha said to the monks' is added from the address 'bhikkhave' and the style of the published talks.",
+      "Rāga is translated 'wanting', to match the published talks. Sujato has 'greed'. If the neighbouring talks in this series use 'greed', this one should match.",
+      "Several of the nine terms are near-synonyms (parikkhaya, khaya, vaya; also pahāna, cāga, paṭinissagga). I kept all nine separate and in order, but the shades of difference between the English phrases are partly a matter of choice.",
+      "Segment 1.8 has '(…)' before cāgāya, which seems to mark a textual variant or omission. Nothing was added for it.",
+      "The number range covers 27 talks, which fits nine purposes times the three lists of ten in AN 10.237-239. Should the note say so, or name the lists, since a reader who lands here alone never learns what the ten things are?",
+      "Virāga can mean fading away or losing passion for something. The correction uses \"lose the taste for it\"; is that better here than a plain \"make it fade\"?",
+      "Several of the nine terms are near-synonyms (khaya/parikkhaya, pahāna/cāga/paṭinissagga). Are the English distinctions acceptable, or do they suggest sharper differences than the Pāli intends?",
+      "Rāga is given as \"wanting\", as in the other talks. Would \"greed\" or \"desire\" be clearer here, where the word stands alone without hatred and confusion beside it?"
+    ]
+  }
+}

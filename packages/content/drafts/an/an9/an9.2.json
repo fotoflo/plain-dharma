@@ -1,0 +1,94 @@
+{
+  "uid": "an9.2",
+  "status": "AI draft, not reviewed",
+  "title": "Something to Lean On",
+  "subtitle": "A monk asks the Buddha what it means to have good support. Told in plain modern English.",
+  "pali_name": "Nissayasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "faith",
+    "wisdom",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:38:10.147Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1024,
+    "output_tokens": 2531
+  },
+  "passages": [
+    {
+      "from": "an9.2:1.1",
+      "to": "an9.2:1.3",
+      "en": "A monk went to see the Buddha. He bowed, sat down respectfully to one side, and asked:\n\n\"Sir, people talk about a monk being 'well supported.' What does it take for a monk to be well supported?\"",
+      "pali": "Atha kho aññataro bhikkhu yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ …pe… ekamantaṁ nisinno kho so bhikkhu bhagavantaṁ etadavoca: “‘nissayasampanno nissayasampanno’ti, bhante, vuccati. Kittāvatā nu kho, bhante, bhikkhu nissayasampanno hotī”ti?",
+      "sujato": "Then a mendicant went up to the Buddha, bowed, sat down to one side, and said to him: “Sir, they speak of being ‘supported’. How is a mendicant who is supported defined?”"
+    },
+    {
+      "from": "an9.2:1.4",
+      "to": "an9.2:1.8",
+      "en": "\"Say a monk leans on **faith**, and with its support he gives up what's bad and develops what's good. Then he really has given up what's bad.\n\n\"Say he leans on his **sense of shame** about doing wrong, and with its support he gives up what's bad and develops what's good. Then he really has given up what's bad.\n\n\"It's the same if he leans on his **fear of doing wrong**, and the same if he leans on **energy**.\n\n\"And say he leans on **wisdom**, and with its support he gives up what's bad and develops what's good. Then he really has given up what's bad.",
+      "pali": "“Saddhañce, bhikkhu, bhikkhu nissāya akusalaṁ pajahati kusalaṁ bhāveti, pahīnamevassa taṁ akusalaṁ hoti. Hiriñce, bhikkhu, bhikkhu nissāya …pe… ottappañce, bhikkhu, bhikkhu nissāya …pe… vīriyañce, bhikkhu, bhikkhu nissāya …pe… paññañce, bhikkhu, bhikkhu nissāya akusalaṁ pajahati kusalaṁ bhāveti, pahīnamevassa taṁ akusalaṁ hoti.",
+      "sujato": "“Mendicant, if a mendicant supported by faith gives up the unskillful and develops the skillful, the unskillful is actually given up by them. If a mendicant supported by conscience … If a mendicant supported by prudence … If a mendicant supported by energy … If a mendicant supported by wisdom gives up the unskillful and develops the skillful, the unskillful is actually given up by them."
+    },
+    {
+      "from": "an9.2:1.9",
+      "to": "an9.2:1.9",
+      "en": "\"What's bad is given up, and completely given up, when he has given it up by seeing with noble wisdom.",
+      "pali": "Taṁ hissa bhikkhuno akusalaṁ pahīnaṁ hoti suppahīnaṁ, yaṁsa ariyāya paññāya disvā pahīnaṁ.",
+      "sujato": "What’s been given up is completely given up when it has been given up by seeing with noble wisdom."
+    },
+    {
+      "from": "an9.2:2.1",
+      "to": "an9.2:2.3",
+      "en": "\"Once a monk is standing firmly on these five things, there are four more he should rely on. Which four?\n\n1. \"After thinking it over, he uses some things.\n2. \"After thinking it over, he puts up with some things.\n3. \"After thinking it over, he avoids some things.\n4. \"After thinking it over, he gets rid of some things.",
+      "pali": "Tena ca pana, bhikkhu, bhikkhunā imesu pañcasu dhammesu patiṭṭhāya cattāro upanissāya vihātabbā. Katame cattāro? Idha, bhikkhu, bhikkhu saṅkhāyekaṁ paṭisevati, saṅkhāyekaṁ adhivāseti, saṅkhāyekaṁ parivajjeti, saṅkhāyekaṁ vinodeti.",
+      "sujato": "But then, a mendicant grounded on these five things should rely on four things. What four? After appraisal, a mendicant uses some things, endures some things, avoids some things, and dispels some things."
+    },
+    {
+      "from": "an9.2:2.4",
+      "to": "an9.2:2.4",
+      "en": "\"That's how a monk is well supported.\"",
+      "pali": "Evaṁ kho, bhikkhu, bhikkhu nissayasampanno hotī”ti.",
+      "sujato": "That’s how a mendicant is supported.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an9.2:2.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an9.2:1.9",
+        "problem": "\"Given up for good\" says it is permanent, while the Pāli says it is thoroughly or properly given up, and \"for good\" also reads oddly right after \"what's bad\".",
+        "pali": "pahīnaṁ hoti suppahīnaṁ",
+        "before": "\"What's bad is given up, and given up for good, when he has given it up by seeing with noble wisdom."
+      },
+      {
+        "from": "an9.2:2.1",
+        "problem": "\"He thinks it over, and there are things he uses\" is stilted and loosens the link in the Pāli, where he does each of the four things after reflecting.",
+        "pali": "saṅkhāyekaṁ paṭisevati, saṅkhāyekaṁ adhivāseti, saṅkhāyekaṁ parivajjeti, saṅkhāyekaṁ vinodeti",
+        "before": "\"Once a monk is standing firmly on these five things, there are four more he should rely on. Which four?\n\n1. \"He thinks it over, and there are things he uses.\n2. \"He thinks it over, and there are things he puts up with.\n3. \"He thinks it over, and there are things he avoids.\n4. \"He thinks it over, and there are things he gets rid of."
+      }
+    ],
+    "open_questions": [
+      "1.5-1.6: hiri and ottappa are given as 'sense of shame about doing wrong' and 'fear of doing wrong'. Sujato has 'conscience' and 'prudence'. The Pāli here does not define them, so the short glosses rest on their usual meaning.",
+      "1.9: the syntax of 'Taṁ hissa ... yaṁsa ariyāya paññāya disvā pahīnaṁ' is compressed. It is read as saying that the bad is thoroughly given up (suppahīnaṁ) when it is given up by seeing with noble wisdom. 'For good' renders suppahīnaṁ, literally 'well given up'; 'completely' is the more cautious alternative.",
+      "2.1: upanissāya vihātabbā is read as 'should rely on' four further things, in line with Sujato. The four are the acts of using, enduring, avoiding and getting rid of things after reflection. The Pāli does not say here which things belong under each.",
+      "In 1.9, does \"taṁ hissa ... ariyāya paññāya disvā pahīnaṁ\" sum up all five supports, or does it single out giving up through noble wisdom as the only complete kind? The translation leaves this open, as the Pāli does.",
+      "Hiri and ottappa are given as \"sense of shame about doing wrong\" and \"fear of doing wrong\". Sujato has \"conscience\" and \"prudence\". Should the site settle on one pair of house words for these?"
+    ]
+  }
+}

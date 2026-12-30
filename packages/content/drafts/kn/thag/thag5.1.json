@@ -1,0 +1,96 @@
+{
+  "uid": "thag5.1",
+  "status": "AI draft, not reviewed",
+  "title": "Rājadatta at the Charnel Ground",
+  "subtitle": "A monk's poem about feeling lust at the sight of a woman's corpse, and what happened next. Told in plain modern English.",
+  "pali_name": "Rājadattattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "body",
+    "death",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:17:27.985Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1158,
+    "output_tokens": 3398
+  },
+  "passages": [
+    {
+      "from": "thag5.1:1.1",
+      "to": "thag5.1:1.4",
+      "en": "> I'm a monk. I went to a place for dead bodies  \n> and saw a woman abandoned there,  \n> thrown away in the burial ground,  \n> covered in worms that were eating her.",
+      "pali": "“Bhikkhu sivathikaṁ gantvā, Addasa itthimujjhitaṁ; Apaviddhaṁ susānasmiṁ, Khajjantiṁ kimihī phuṭaṁ.",
+      "sujato": "I, a monk, went to a charnel ground and saw a woman’s body abandoned there, dumped in a cemetery, full of worms that devoured."
+    },
+    {
+      "from": "thag5.1:2.1",
+      "to": "thag5.1:2.4",
+      "en": "> Some people are disgusted  \n> to see a foul, dead body like that.  \n> But I felt lust.  \n> It was as if I were blind to what was oozing from her.",
+      "pali": "Yañhi eke jigucchanti, mataṁ disvāna pāpakaṁ; Kāmarāgo pāturahu, andhova savatī ahuṁ.",
+      "sujato": "Some men were disgusted, seeing her dead and rotten; but sexual desire arose in me, I was as if blind to her oozing body."
+    },
+    {
+      "from": "thag5.1:3.1",
+      "to": "thag5.1:3.4",
+      "en": "> In less time than it takes to cook rice,  \n> I got away from that place.  \n> Mindful and fully aware,  \n> I sat down, off to one side.",
+      "pali": "Oraṁ odanapākamhā, tamhā ṭhānā apakkamiṁ; Satimā sampajānohaṁ, ekamantaṁ upāvisiṁ.",
+      "sujato": "Quicker than the cooking of rice I left that place! Mindful and aware, I retired to a discreet place."
+    },
+    {
+      "from": "thag5.1:4.1",
+      "to": "thag5.1:4.4",
+      "en": "> Then I looked at it in the right way,  \n> down to the root.  \n> The danger became plain to me,  \n> and disenchantment took firm hold.",
+      "pali": "Tato me manasīkāro, yoniso udapajjatha; Ādīnavo pāturahu, nibbidā samatiṭṭhatha.",
+      "sujato": "Then the realization came upon me— the danger became clear, and I was firmly disillusioned."
+    },
+    {
+      "from": "thag5.1:5.1",
+      "to": "thag5.1:5.4",
+      "en": "> Then my mind was set free.  \n> See how good the teaching is!  \n> I've gained the three knowledges.  \n> I've done what the Buddha taught.\n\n*(The three knowledges are remembering your past lives, seeing how beings die and are born again according to what they've done, and knowing that everything that clouds the mind has ended.)*",
+      "pali": "Tato cittaṁ vimucci me, passa dhammasudhammataṁ; Tisso vijjā anuppattā, kataṁ buddhassa sāsanan”ti.",
+      "sujato": "Then my mind was freed— behold the clear rightness of the teaching! I’ve attained the three knowledges and fulfilled the Buddha’s instructions."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag5.1:5.5",
+      "pali": "… Rājadatto thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag5.1:1.1",
+        "problem": "The line \"a place where dead bodies are left\" is an added explanation, and it crowds out one of the two separate descriptions of the body: abandoned, and thrown away in the burial ground.",
+        "pali": "itthimujjhitaṁ; Apaviddhaṁ susānasmiṁ",
+        "before": "> I'm a monk. I went to a charnel ground,  \n> a place where dead bodies are left,  \n> and saw a woman's body thrown away there,  \n> covered in worms that were eating her."
+      },
+      {
+        "from": "thag5.1:4.1",
+        "problem": "\"Done with wanting\" adds an object the Pāli does not name and turns nibbidā (disenchantment) into the end of craving, before the mind is freed in the next verse.",
+        "pali": "nibbidā samatiṭṭhatha",
+        "before": "> Then I looked at it in the right way,  \n> down to the root.  \n> The danger became plain to me,  \n> and I was firmly done with wanting."
+      }
+    ],
+    "open_questions": [
+      "2.4 \"andhova savatī ahuṁ\": the grammar of \"savatī\" is difficult. I took it as referring to the oozing body, which he was as if blind to. This agrees with Sujato. It could also be read more loosely as being blind with lust while the body oozed.",
+      "4.4 \"nibbidā samatiṭṭhatha\": literally \"disenchantment became settled\", with no object stated. I wrote \"firmly done with wanting\", taking the object from the lust in 2.3. Please check that this isn't too specific.",
+      "4.1-4.2 \"manasīkāro yoniso\": I translated this as looking \"in the right way, down to the root\", to cover both the usual sense of \"yoniso\" (properly) and its literal sense (from the source). Sujato has \"realization\".",
+      "1.1 \"sivathikaṁ\": the phrase \"a place where dead bodies are left\" explains \"charnel ground\" and also stands in for \"susānasmiṁ\" (cemetery) in 1.3, so the two Pāli words for the place are merged.",
+      "5.3: the note on the three knowledges gives the standard list, which the poem itself doesn't spell out.",
+      "2.4 andhova savatī ahuṁ: the grammar of savatī is difficult. The draft takes it as the oozing body to which he was as if blind, as Sujato does. Should a Pāli reader confirm this, or is another reading better supported?"
+    ]
+  }
+}

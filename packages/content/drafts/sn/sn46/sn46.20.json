@@ -1,0 +1,109 @@
+{
+  "uid": "sn46.20",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Things That Lead to Waking Up",
+  "subtitle": "The Buddha names seven qualities to develop, and says where they lead. Told in plain modern English.",
+  "pali_name": "Nibbidāsutta",
+  "category": "Meditation",
+  "tags": [
+    "mindfulness",
+    "focus",
+    "effort",
+    "peace",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:33:49.149Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0843,
+    "output_tokens": 2339
+  },
+  "passages": [
+    {
+      "from": "sn46.20:1.1",
+      "to": "sn46.20:1.1",
+      "en": "The Buddha said to the monks:\n\n\"There are seven qualities of awakening. When you develop them and practice them often, they lead only one way: to losing your taste for things, to the fading of wanting, to ending, to peace, to knowing directly, to waking up, and to nirvana.",
+      "pali": "“Sattime, bhikkhave, bojjhaṅgā bhāvitā bahulīkatā ekantanibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṁvattanti.",
+      "sujato": "“Mendicants, the seven awakening factors, when developed and cultivated, lead solely to disillusionment, dispassion, cessation, peace, insight, awakening, and extinguishment."
+    },
+    {
+      "from": "sn46.20:1.2",
+      "to": "sn46.20:1.3",
+      "en": "\"Which seven?\n\n1. Staying mindful\n2. Looking closely into the teaching\n3. Energy\n4. Joy\n5. Calm\n6. Deep focus\n7. Balance",
+      "pali": "Katame satta? Satisambojjhaṅgo …pe… upekkhāsambojjhaṅgo—",
+      "sujato": "What seven? The awakening factors of mindfulness, investigation of principles, energy, rapture, tranquility, immersion, and equanimity."
+    },
+    {
+      "from": "sn46.20:1.4",
+      "to": "sn46.20:1.4",
+      "en": "\"When you develop these seven qualities of awakening and practice them often, they lead only one way: to losing your taste for things, to the fading of wanting, to ending, to peace, to knowing directly, to waking up, and to nirvana.\"",
+      "pali": "ime kho, bhikkhave, satta bojjhaṅgā bhāvitā bahulīkatā ekantanibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṁvattantī”ti.",
+      "sujato": "These seven awakening factors, when developed and cultivated, lead solely to disillusionment, dispassion, cessation, peace, insight, awakening, and extinguishment.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn46.20:1.5",
+      "pali": "Dasamaṁ."
+    },
+    {
+      "id": "sn46.20:1.6",
+      "pali": "Gilānavaggo dutiyo."
+    },
+    {
+      "id": "sn46.20:2.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "sn46.20:2.1",
+      "pali": "Pāṇā sūriyūpamā dve,"
+    },
+    {
+      "id": "sn46.20:2.2",
+      "pali": "gilānā apare tayo;"
+    },
+    {
+      "id": "sn46.20:2.3",
+      "pali": "Pāraṅgāmī viraddho ca,"
+    },
+    {
+      "id": "sn46.20:2.4",
+      "pali": "ariyo nibbidāya cāti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn46.20:1.1",
+        "problem": "\"That once held you\" is an explanation the Pāli does not give, \"to wanting fading away\" is hard to read, and \"factors\" is scholarly where our mindfulness talk already says \"qualities of awakening\".",
+        "pali": "bojjhaṅgā … ekantanibbidāya virāgāya",
+        "before": "The Buddha said to the monks:\n\n\"There are seven factors of awakening. When you develop them and practice them often, they lead only one way: to losing your taste for things that once held you, to wanting fading away, to ending, to peace, to knowing directly, to waking up, and to nirvana."
+      },
+      {
+        "from": "sn46.20:1.4",
+        "problem": "This has the same added words, awkward phrase and scholarly \"factors\" as the opening, and the Pāli repeats the opening formula exactly, so the two must match.",
+        "pali": "satta bojjhaṅgā … ekantanibbidāya virāgāya",
+        "before": "\"When you develop these seven factors of awakening and practice them often, they lead only one way: to losing your taste for things that once held you, to wanting fading away, to ending, to peace, to knowing directly, to waking up, and to nirvana.\""
+      }
+    ],
+    "open_questions": [
+      "Nibbidā is rendered 'losing your taste for things that once held you'. The Pāli is a single noun with no object, so 'things that once held you' is supplied for clarity. Alternatives are 'disillusionment' or 'revulsion'.",
+      "Ekanta- ('solely, entirely') is attached to nibbidā in the compound. Here, as in Sujato, it is taken to apply to the whole list ('lead only one way'). It could be read as 'complete disillusionment' alone.",
+      "Dhammavicaya, the second factor (abbreviated in the Pāli), is rendered 'looking closely into the teaching'. Dhamma here may instead mean mental qualities or phenomena, or principles, as Sujato has it.",
+      "The Pāli abbreviates the middle five factors with …pe…. They are supplied from the standard list.",
+      "Nirodha is given simply as 'ending', since the Pāli does not say what ends. Suffering is the usual understanding.",
+      "The opening line 'The Buddha said to the monks' is supplied from the address 'bhikkhave' and the setting of the collection. This segment has no narrative opening.",
+      "The Pāli abbreviates the list (satisambojjhaṅgo …pe… upekkhāsambojjhaṅgo). The second item, dhammavicaya, can mean looking into the teaching or looking into the things you experience. The draft chooses the teaching, while our mindfulness talk has \"genuine investigation\". Which should be the house wording?",
+      "Nirodha stands alone in the Pāli, with nothing said about what ends. Is the bare \"ending\" clear enough for readers, or should it be \"the ending of suffering\", which goes beyond the words here?"
+    ]
+  }
+}

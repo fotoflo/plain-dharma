@@ -1,0 +1,74 @@
+{
+  "uid": "ud1.7",
+  "status": "AI draft, not reviewed",
+  "title": "The Spirit Who Tried to Scare the Buddha",
+  "subtitle": "A spirit screams at the Buddha in the dark, and the Buddha answers with a short verse. Told in plain modern English.",
+  "pali_name": "Ajakalāpakasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "fear",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:06:59.910Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0885,
+    "output_tokens": 2187
+  },
+  "passages": [
+    {
+      "from": "ud1.7:1.1",
+      "to": "ud1.7:1.3",
+      "en": "The Buddha was staying at Pāvā, at the Ajakalāpaka Shrine, the home of a spirit named Ajakalāpaka.\n\nOne night, in the thick of the dark, the Buddha was sitting out in the open while a light rain fell.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā pāvāyaṁ viharati ajakalāpake cetiye, ajakalāpakassa yakkhassa bhavane. Tena kho pana samayena bhagavā rattandhakāratimisāyaṁ abbhokāse nisinno hoti; devo ca ekamekaṁ phusāyati.",
+      "sujato": "So I have heard. At one time the Buddha was staying in Pāvā at the Ajakalāpaka Shrine, the haunt of the native spirit Ajakalāpaka. Now at that time the Buddha was meditating in the open during the dark of night, while a gentle rain drizzled down."
+    },
+    {
+      "from": "ud1.7:1.4",
+      "to": "ud1.7:1.5",
+      "en": "Ajakalāpaka wanted to frighten him, to make him freeze with terror and his hair stand on end. So he went up to the Buddha, and from close by he made a terrible racket, screaming three times, \"Akkulo pakkulo!\"\n\n\"There's a demon for you, holy man!\" he said.",
+      "pali": "Atha kho ajakalāpako yakkho bhagavato bhayaṁ chambhitattaṁ lomahaṁsaṁ uppādetukāmo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavato avidūre tikkhattuṁ “akkulo pakkulo”ti akkulapakkulikaṁ akāsi: “eso te, samaṇa, pisāco”ti.",
+      "sujato": "Then Ajakalāpaka, wanting to make the Buddha feel fear, terror, and goosebumps, approached him, and while not far away yelled three times, “Havoc and heck!” Then he added, “Now that’s a goblin for you, ascetic!”"
+    },
+    {
+      "from": "ud1.7:2.1",
+      "to": "ud1.7:2.1",
+      "en": "The Buddha understood what was going on, and he spoke this verse from the heart:",
+      "pali": "Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi:",
+      "sujato": "Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment:"
+    },
+    {
+      "from": "ud1.7:3.1",
+      "to": "ud1.7:3.4",
+      "en": "> \"When a brahmin has gone all the way  \n> to the far shore in his own practice,  \n> he has gone beyond this demon  \n> and all his racket.\"\n\n*(Brahmins were the priests of the time. The Buddha often used the word for someone who is fully awakened.)*",
+      "pali": "“Yadā sakesu dhammesu, pāragū hoti brāhmaṇo; Atha etaṁ pisācañca, pakkulañcātivattatī”ti.",
+      "sujato": "“When a brahmin gets over their own issues, they transcend this goblin and his havoc.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud1.7:3.5",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "\"Akkulo pakkulo\" (1.4) has no certain meaning. It may be pure frightening noise, or play on ākula, 'confused, in turmoil'. I kept the Pāli sounds as a scream; Sujato translates them as 'Havoc and heck'. In the verse, pakkula is rendered 'racket' to match the 'terrible racket' in the story, so the exact echo of the scream is lost.",
+      "\"Sakesu dhammesu pāragū\" (3.1-3.2) is literally 'gone to the far shore in regard to his own dhammas'. Dhammas could mean the qualities or practices he has mastered, or his own mental states or issues that he has got past (Sujato: 'gets over their own issues'). I followed the first reading, with 'in his own practice'.",
+      "\"Eso te, samaṇa, pisāco\" (1.5) could mean that the spirit is calling himself the demon or pointing to one that is there. 'There's a demon for you' leaves this open.",
+      "Pisāca is a flesh-eating goblin or demon, a different word from yakkha, translated here as 'spirit'. I used 'demon' for pisāca to keep the two apart.",
+      "ud1.7:3.1 \"sakesu dhammesu\": the draft reads this as \"in his own practice\". The plural dhammā could also mean his own qualities, his own teachings, or the things that make up his own person (the five khandhas). Sujato takes it as \"their own issues\". Is \"practice\" the best plain choice?",
+      "ud1.7:1.4 and 3.4 \"akkulo pakkulo\" / \"pakkula\": the words are obscure and may be only a frightening noise, or may carry a sense like confusion or uproar. The draft keeps the cry in Pāli and uses \"racket\" for pakkula in the verse. Is that preferred to translating the cry?"
+    ]
+  }
+}

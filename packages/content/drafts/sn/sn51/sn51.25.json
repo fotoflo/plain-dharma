@@ -1,0 +1,75 @@
+{
+  "uid": "sn51.25",
+  "status": "AI draft, not reviewed",
+  "title": "Four Foundations for Psychic Power",
+  "subtitle": "The Buddha names four things to develop, and the two results a monk can expect from them. Told in plain modern English.",
+  "pali_name": "Paṭhamaphalasutta",
+  "category": "Meditation",
+  "tags": [
+    "focus",
+    "effort",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:10:19.133Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0791,
+    "output_tokens": 1898
+  },
+  "passages": [
+    {
+      "from": "sn51.25:1.1",
+      "to": "sn51.25:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Monks, there are four foundations for psychic power. Which four?",
+      "pali": "“Cattārome, bhikkhave, iddhipādā. Katame cattāro?",
+      "sujato": "“Mendicants, there are these four bases of psychic power. What four?"
+    },
+    {
+      "from": "sn51.25:1.3",
+      "to": "sn51.25:1.7",
+      "en": "1. \"A monk develops the foundation made of two things: deep focus that comes from **eagerness**, and determined effort.\n2. \"He develops the foundation made of deep focus that comes from **energy**, and determined effort.\n3. \"He develops the foundation made of deep focus that comes from **the mind**, and determined effort.\n4. \"He develops the foundation made of deep focus that comes from **investigation**, and determined effort.\n\n\"Those are the four foundations for psychic power.",
+      "pali": "Idha, bhikkhave, bhikkhu chandasamādhippadhānasaṅkhārasamannāgataṁ iddhipādaṁ bhāveti, vīriyasamādhi …pe… cittasamādhi … vīmaṁsāsamādhippadhānasaṅkhārasamannāgataṁ iddhipādaṁ bhāveti— ime kho, bhikkhave, cattāro iddhipādā.",
+      "sujato": "It’s when a mendicant develops the basis of psychic power that has immersion due to enthusiasm … energy … mental development … inquiry, and active effort. These are the four bases of psychic power."
+    },
+    {
+      "from": "sn51.25:1.8",
+      "to": "sn51.25:1.9",
+      "en": "\"When a monk has developed these four and practiced them again and again, he can expect one of two results: full awakening in this very life or, if there's still some clinging left, never coming back to this world.\"\n\n*(Someone who reaches the second result is often called a non-returner. They're reborn in a high heaven and become fully awakened there.)*",
+      "pali": "Imesaṁ kho, bhikkhave, catunnaṁ iddhipādānaṁ bhāvitattā bahulīkatattā bhikkhunā dvinnaṁ phalānaṁ aññataraṁ phalaṁ pāṭikaṅkhaṁ— diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā”ti.",
+      "sujato": "Because of developing and cultivating these four bases of psychic power, one of two results can be expected: enlightenment in this very life, or if there’s residue left behind, non-return.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn51.25:1.10",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn51.25:1.3",
+        "problem": "The stacked clauses \"the foundation that has deep focus that comes from\" are stiff and hard to follow on a first reading, and \"active effort\" repeats Sujato's wording for padhānasaṅkhāra.",
+        "pali": "chandasamādhippadhānasaṅkhārasamannāgataṁ iddhipādaṁ bhāveti",
+        "before": "1. \"A monk develops the foundation that has deep focus that comes from **eagerness**, together with active effort.\n2. \"He develops the foundation that has deep focus that comes from **energy**, together with active effort.\n3. \"He develops the foundation that has deep focus that comes from **mind**, together with active effort.\n4. \"He develops the foundation that has deep focus that comes from **investigation**, together with active effort.\n\n\"Those are the four foundations for psychic power."
+      }
+    ],
+    "open_questions": [
+      "\"Citta\" in the third foundation is given literally as \"mind\". Sujato takes it as \"mental development\"; others read it as intent or a mind set on the goal. The Pāli here doesn't say which.",
+      "\"Upādisesa\" is read here as a remainder of clinging (upādi related to upādāna). Sujato has the more neutral \"residue\". Some take it as a remainder of the fuel or basis for existence.",
+      "\"Padhānasaṅkhāra\" is given as \"active effort\", which is close to Sujato's wording. It literally means something like \"formations of striving\", and a plainer alternative could be \"the work of trying hard\".",
+      "The Pāli has no opening scene and doesn't name the speaker. \"The Buddha said to the monks\" is added to match the published talks.",
+      "In 1.9, upādisesa can be read as a remainder of clinging (as the draft has it) or more neutrally as \"something left over\" (Sujato: \"residue\"). Should the text keep \"some clinging left\" or say \"something still left\"?",
+      "In 1.5, citta as the source of deep focus is left as plain \"mind\". Sujato takes it as \"mental development\", and others as \"intent\". Is \"the mind\" clear enough for readers?"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "uid": "ja48",
+  "status": "AI draft, not reviewed",
+  "title": "Going After Gain the Wrong Way",
+  "subtitle": "A four-line verse from a past life story, about the men who killed Vedabbha. Told in plain modern English.",
+  "pali_name": "8. Vedabbajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "greed",
+    "money",
+    "violence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:30:39.652Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0626,
+    "output_tokens": 1577
+  },
+  "passages": [
+    {
+      "from": "ja48:1.1",
+      "to": "ja48:1.4",
+      "en": "> \"If you go after gain the wrong way,  \n> you're the one who gets hurt.  \n> The men of Ceta killed Vedabbha,  \n> and every one of them came to ruin.\"",
+      "pali": "“Anupāyena yo atthaṁ, Icchati so vihaññati; Cetā haniṁsu vedabbaṁ, Sabbe te byasanamajjhagūti.",
+      "sujato": "Who wishes to profit by inappropriate means is tormented. The Cetans who killed Vedabbha all fell into ruin."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja48:2.1",
+      "pali": "Vedabbajātakaṁ aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The segments contain only the verse. The prose story that explains it (who Vedabbha was, why he was killed, and how his killers died) belongs to the commentary and is not in the source given, so nothing from it has been added. Readers may find the verse hard to follow without it.",
+      "The verse does not name its speaker. In the commentary it is spoken by the Buddha-to-be in that past life. The translation leaves the speaker unnamed.",
+      "'Cetā' is taken as the people of Ceta (Cetans), as Sujato does. The commentary explains them as robbers from the Ceta country. 'Men' is supplied for readability; the Pāli has only the masculine plural 'Cetā'.",
+      "'Atthaṁ' can mean gain, profit, benefit or a goal. 'Gain' was chosen to fit the verse's warning, but 'what is good for you' is also possible.",
+      "'Vihaññati' can mean is hurt, is distressed or is tormented. 'Gets hurt' was chosen as the plain wording; Sujato has 'is tormented'.",
+      "The Pāli text here spells the name 'Vedabbaṁ' in the verse but 'Vedabba-' in the title. The translation uses 'Vedabbha', following Sujato.",
+      "\"so vihaññati\" (ja48:1.2) can mean being hurt, distressed or ruined. The draft's \"you're the one who gets hurt\" renders the yo ... so pairing, but in English it could suggest that nobody else is hurt, although Vedabbha is killed in the next line. Is \"you end up getting hurt\" safer?",
+      "\"atthaṁ\" (ja48:1.1) can mean gain or wealth, or more broadly one's good or one's aim. The draft's \"gain\" suits the background story about robbers and treasure, but should the verse keep the wider sense?"
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "uid": "sn46.21",
+  "status": "AI draft, not reviewed",
+  "title": "Why They're Called the Factors of Awakening",
+  "subtitle": "A monk asks the Buddha what the \"factors of awakening\" are, and why they have that name. Told in plain modern English.",
+  "pali_name": "Bodhāyasutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "mindfulness",
+    "focus",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:33:52.789Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0889,
+    "output_tokens": 2362
+  },
+  "passages": [
+    {
+      "from": "sn46.21:1.1",
+      "to": "sn46.21:2.2",
+      "en": "A monk went to see the Buddha, bowed, and sat down respectfully to one side. Then he said:\n\n\"Sir, people talk about 'the factors of awakening.' Why are they called that?\"",
+      "pali": "Atha kho aññataro bhikkhu yena bhagavā tenupasaṅkami …pe… ekamantaṁ nisinno kho so bhikkhu bhagavantaṁ etadavoca: “‘Bojjhaṅgā, bojjhaṅgā’ti, bhante, vuccanti. Kittāvatā nu kho, bhante, ‘bojjhaṅgā’ti vuccantī”ti?",
+      "sujato": "Then a mendicant went up to the Buddha … and said to him: “Sir, they speak of the ‘awakening factors’. How are the awakening factors defined?”"
+    },
+    {
+      "from": "sn46.21:2.3",
+      "to": "sn46.21:2.3",
+      "en": "\"They lead to awakening, monk. That's why they're called the factors of awakening.",
+      "pali": "“‘Bodhāya saṁvattantī’ti kho, bhikkhu, tasmā bojjhaṅgāti vuccanti.",
+      "sujato": "“Mendicant, they’re called awakening factors because they lead to awakening."
+    },
+    {
+      "from": "sn46.21:2.4",
+      "to": "sn46.21:2.5",
+      "en": "\"A monk develops these seven:\n\n1. Mindfulness\n2. Looking closely into the teaching\n3. Energy\n4. Joy\n5. Calm\n6. Deep focus\n7. Balance\n\n\"He develops each one by relying on seclusion, on the fading away of wanting, and on things coming to an end. And each one leads on to letting go.",
+      "pali": "Idha, bhikkhu, satisambojjhaṅgaṁ bhāveti vivekanissitaṁ …pe… upekkhāsambojjhaṅgaṁ bhāveti vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ.",
+      "sujato": "A mendicant develops the awakening factors of mindfulness, investigation of principles, energy, rapture, tranquility, immersion, and equanimity, which rely on seclusion, fading away, and cessation, and ripen as letting go."
+    },
+    {
+      "from": "sn46.21:2.6",
+      "to": "sn46.21:2.6",
+      "en": "\"They lead to awakening, monk. That's why they're called the factors of awakening.\"",
+      "pali": "‘Bodhāya saṁvattantī’ti kho, bhikkhu, tasmā ‘bojjhaṅgā’ti vuccantī”ti.",
+      "sujato": "They’re called awakening factors because they lead to awakening.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn46.21:2.7",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn46.21:2.4",
+        "problem": "The last sentence was stiff and easy to misread (\"the support of seclusion, of wanting fading away\"), and \"ripens into letting go\" stayed too close to Sujato's \"ripen as letting go\".",
+        "pali": "vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ",
+        "before": "\"A monk develops these seven:\n\n1. Mindfulness\n2. Looking closely into the teaching\n3. Energy\n4. Joy\n5. Calm\n6. Deep focus\n7. Balance\n\n\"He develops each one with the support of seclusion, of wanting fading away, and of things coming to an end, and each one ripens into letting go."
+      }
+    ],
+    "open_questions": [
+      "2.2: Kittāvatā literally asks 'to what extent' or 'in what way' they are called this. Sujato takes it as asking for a definition. I used 'Why are they called that?' because the Buddha's answer gives the reason for the name (tasmā).",
+      "2.4: The Pāli names only the first and last factors and abbreviates the rest (…pe…). The five in between, and the number seven, are filled in from the standard list.",
+      "2.4: Dhammavicaya is 'investigation of dhammas', which can mean the teaching, or mental qualities and principles (Sujato: 'principles'). I chose 'the teaching'; the other reading is also well supported.",
+      "2.5: Virāga can mean fading away in general or dispassion. 'Wanting fading away' makes the object explicit, where the Pāli leaves it unstated. Nirodha ('cessation') is likewise given without an object, so 'things coming to an end' is kept general.",
+      "2.2: kittāvatā literally asks \"in what way\" or \"to what extent\" they are called factors of awakening. The draft's \"Why are they called that?\" fits the answer (tasmā, \"that's why\"), but should it be closer to \"What makes something a factor of awakening?\"",
+      "2.4: the Pāli abbreviates the second factor, dhammavicaya. Is dhamma here the teaching, as in the draft, or mental qualities and things in general?",
+      "2.5: virāga and nirodha have no stated object. The translation takes virāga as the fading of wanting and leaves nirodha general (\"things coming to an end\"). Is that the best reading, or should both be left general?"
+    ]
+  }
+}

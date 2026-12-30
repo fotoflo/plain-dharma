@@ -1,0 +1,64 @@
+{
+  "uid": "thag1.34",
+  "status": "AI draft, not reviewed",
+  "title": "Posiya Leaves Without a Word",
+  "subtitle": "A short poem about the monk Posiya, who got up and walked out of a house. Told in plain modern English.",
+  "pali_name": "Posiyattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "women",
+    "solitude",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:10:01.614Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0967,
+    "output_tokens": 3192
+  },
+  "passages": [
+    {
+      "from": "thag1.34:1.1",
+      "to": "thag1.34:1.6",
+      "en": "> \"For anyone who understands, it's always better  \n> not to be near these women.  \n> From the village he came to the forest,  \n> and from there he went and sat in a house.  \n> He got up from there and went away.  \n> Posiya left without saying goodbye.\"",
+      "pali": "“Anāsannavarā etā, niccameva vijānatā; Gāmā araññamāgamma, tato gehaṁ upāvisi; Tato uṭṭhāya pakkāmi, anāmantetvā posiyo”ti.",
+      "sujato": "It’s always better for a smart person to avoid sharing a seat with such women. I went from the village to the wilderness; from there I entered a house. Though I was there to be fed, I got up and left without taking leave."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.34:1.7",
+      "pali": "… Posiyo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.34:1.1",
+        "problem": "\"If you understand, that's always so\" makes the truth of the statement depend on understanding, when the Pāli says that for someone who understands it is always better not to be near these women; the draft also blurs \"from there\" (tato) into \"and then\", and \"without a word\" is looser than leaving without taking leave.",
+        "pali": "Anāsannavarā etā, niccameva vijānatā; tato gehaṁ upāvisi; anāmantetvā posiyo",
+        "before": "> \"It's better not to stay near these women.  \n> If you understand, that's always so.  \n> From the village he came to the forest,  \n> and then he sat down in a house.  \n> He got up from there and went away.  \n> Posiya left without a word.\""
+      }
+    ],
+    "open_questions": [
+      "1.1: The Pāli has only the feminine pronoun 'etā' (these, them) and no noun. I supplied 'women', the usual reading, which Sujato shares. The poem doesn't say which women. The traditional background story, as I recall it, is that Posiya's former wife tried to win him back. I left this out because it isn't in the verse.",
+      "1.1: 'Anāsannavarā' is a rare compound. I read it as 'better when not near'. Sujato takes it more narrowly, as not sharing a seat.",
+      "1.3: 'Gāmā araññamāgamma' most simply means 'having come from the village to the forest', and I followed that. It fits awkwardly with then sitting down in a house, and I recall the commentary reversing the direction (from the forest to the village). Please check this against the commentary.",
+      "1.4: 'Upāvisi' can be read as 'sat down' or 'entered' (Sujato: 'entered'). I chose 'sat down' because the next line has him getting up.",
+      "1.4-1.6: The verbs can be read as third person or, as Sujato does, first person. I used the third person because I take 'posiyo' as the monk's name and the subject of the sentence. Sujato takes it as an ordinary word, 'there to be fed'. It may be a pun on both. If the editor prefers the first person, the lines would become 'I came', 'I sat down', and so on.",
+      "upāvisi (1.4) can be read as \"sat down\" (the usual sense of upavisati) or, with the accusative gehaṁ, as \"entered\" the house, as Sujato takes it. The correction covers both with \"went and sat in a house\", since uṭṭhāya (\"got up\") implies he was sitting. Is that acceptable?",
+      "The verbs upāvisi and pakkāmi and the name posiyo can be read as third person, or as Posiya speaking about himself, which is why Sujato uses \"I\". The third person is kept here because the name stands in the verse. Should it be \"I, Posiya\"?",
+      "etā (1.1) is only a feminine plural, \"these\". \"Women\" is supplied from the grammar and the traditional understanding of the verse. Is it clear enough without a note?",
+      "The title \"Posiya Leaves Without a Word\" has the same looseness as the last line of the draft. Should it become \"Posiya Leaves Without Saying Goodbye\" to match the corrected verse?"
+    ]
+  }
+}

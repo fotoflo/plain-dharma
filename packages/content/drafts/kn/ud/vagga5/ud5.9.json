@@ -1,0 +1,69 @@
+{
+  "uid": "ud5.9",
+  "status": "AI draft, not reviewed",
+  "title": "Talking Without Thinking",
+  "subtitle": "Some rowdy students walk past, and the Buddha speaks a short verse about careless talk. Told in plain modern English.",
+  "pali_name": "Sadhāyamānasutta",
+  "category": "Everyday life",
+  "tags": [
+    "speech",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:14:42.157Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0829,
+    "output_tokens": 2177
+  },
+  "passages": [
+    {
+      "from": "ud5.9:1.1",
+      "to": "ud5.9:1.4",
+      "en": "The Buddha was traveling through the land of Kosala with a large group of monks. Not far from him, a number of young students were going by, jeering as they went. The Buddha saw them pass.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā kosalesu cārikaṁ carati mahatā bhikkhusaṅghena saddhiṁ. Tena kho pana samayena sambahulā māṇavakā bhagavato avidūre sadhāyamānarūpā atikkamanti. Addasā kho bhagavā sambahule māṇavake avidūre sadhāyamānarūpe atikkante.",
+      "sujato": "So I have heard. At one time the Buddha was wandering in the land of the Kosalans together with a large Saṅgha of mendicants. Now at that time several young students were passing by not far from the Buddha in a teasing manner. The Buddha saw them."
+    },
+    {
+      "from": "ud5.9:2.1",
+      "to": "ud5.9:2.1",
+      "en": "He understood what this meant, and he was moved to say this verse:",
+      "pali": "Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi:",
+      "sujato": "Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment:"
+    },
+    {
+      "from": "ud5.9:3.1",
+      "to": "ud5.9:3.4",
+      "en": "> \"Muddled, but sounding wise,  \n> they talk, and talk is all they know.  \n> They open their mouths as wide as they like,  \n> and don't know what is leading them on.\"",
+      "pali": "“Parimuṭṭhā paṇḍitābhāsā, vācāgocarabhāṇino; Yāvicchanti mukhāyāmaṁ, yena nītā na taṁ vidū”ti.",
+      "sujato": "“Dolts pretending to be astute, they talk, their words out of bounds. They blab at will, their mouths agape, and no one knows what leads them on.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud5.9:3.5",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "sadhāyamānarūpā (1.3, 1.4, and the title): the word is uncertain and the manuscripts vary (saddāyamāna, 'making a noise'; padhāyamāna; and others). The commentary connects it with mocking or jeering talk. I followed that with 'jeering', which also suggests noise. The Pāli does not say who was being jeered at, so the translation doesn't either.",
+      "vācāgocarabhāṇino (3.2): I read this as people whose range is only speech, who talk without anything behind it ('talk is all they know'). Sujato divides it differently, as words that go out of bounds (agocara). Both readings are possible.",
+      "yena nītā na taṁ vidū (3.4): I took the talkers as the subject: they don't know what is leading them on. Sujato has 'no one knows what leads them on'. The Pāli names no separate subject, and the plural verb fits the talkers.",
+      "The same verse appears elsewhere in the canon about quarreling monks (for example MN 128). If that talk is published, the wording of the verse should match.",
+      "1.3 sadhāyamānarūpā: the word is rare and the manuscripts vary. The draft's \"jeering\" follows the commentary's sense of mocking talk; a variant reading, saddāyamāna-, would mean only that they were being noisy. Is \"jeering\" the right choice?",
+      "3.1 parimuṭṭhā: this can mean muddled, or more exactly forgetful, having lost mindfulness. The draft has \"Muddled\". Should the loss of mindfulness be made clearer?",
+      "3.2 vācāgocarabhāṇino: the draft takes this as people whose only range is talk (\"talk is all they know\"). Sujato takes it as words that go out of bounds. The compound is terse; which reading should stand?",
+      "3.4 yena nītā na taṁ vidū: the draft makes the talkers the ones who don't know what leads them on, which is the natural reading of the plural vidū. Sujato has \"no one knows\". Please confirm the draft's reading."
+    ]
+  }
+}

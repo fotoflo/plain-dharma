@@ -1,0 +1,67 @@
+{
+  "uid": "sn48.23",
+  "status": "AI draft, not reviewed",
+  "title": "Three Powers of Understanding",
+  "subtitle": "The Buddha names three powers, from setting out to know what you don't know yet to being someone who knows. Told in plain modern English.",
+  "pali_name": "Aññindriyasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:54:51.449Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0644,
+    "output_tokens": 1570
+  },
+  "passages": [
+    {
+      "from": "sn48.23:1.1",
+      "to": "sn48.23:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are three powers. Which three?",
+      "pali": "“Tīṇimāni, bhikkhave, indriyāni. Katamāni tīṇi?",
+      "sujato": "“Mendicants, there are these three faculties. What three?"
+    },
+    {
+      "from": "sn48.23:1.3",
+      "to": "sn48.23:1.4",
+      "en": "1. The power of 'I will know what I don't know yet'\n2. The power of knowing\n3. The power of someone who has fully known\n\n\"Those are the three powers.\"\n\n*(These are often called the three faculties. The knowing here is the knowing that comes with waking up.)*",
+      "pali": "Anaññātaññassāmītindriyaṁ, aññindriyaṁ, aññātāvindriyaṁ— imāni kho, bhikkhave, tīṇi indriyānī”ti.",
+      "sujato": "The faculty of understanding that enlightenment is imminent. The faculty of enlightenment. The faculty of one who is enlightened. These are the three faculties.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn48.23:1.5",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn48.23:1.3",
+        "problem": "The third item, \"someone who knows,\" loses the completed sense of the Pāli, so it hardly differs from the second item, \"knowing.\"",
+        "pali": "aññindriyaṁ, aññātāvindriyaṁ (aññātāvī: one who has known, whose knowing is complete)",
+        "before": "1. The power of 'I will know what I don't know yet'\n2. The power of knowing\n3. The power of someone who knows\n\n\"Those are the three powers.\"\n\n*(These are often called the three faculties. The knowing here is the knowing that comes with waking up.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli does not explain the three terms. The first is translated literally from anaññātaṁ ñassāmi, 'I will know what is not yet known'. Sujato reads it as understanding that enlightenment is imminent. The later tradition assigns the three to the path of stream-entry, the stages in between, and the fully awakened person. The translation leaves that out, and the closing note only says that the knowing belongs to waking up.",
+      "Indriya is translated as 'power', but the usual word is 'faculty'. If the site also publishes talks on the five powers (bala), a different word may be needed to keep indriya and bala apart.",
+      "The source segments start directly with the Buddha's words. 'The Buddha said to the monks' was added as a frame, following the published short talks, with 'monks' taken from bhikkhave.",
+      "If the third item is changed to \"someone who has fully known,\" should the subtitle's \"being someone who knows\" be changed to match?",
+      "\"Powers\" is used here for indriya. Other talks list the five indriya and the five bala separately, and bala also means \"powers.\" Should the site keep a different word for each?",
+      "The Pāli only names the three. The tradition explains them as stages: the first at the path of stream-entry, the second from there up to the path of full awakening, the third in someone fully awakened. Is the short note enough, or should it say this and mark it as later explanation?"
+    ]
+  }
+}

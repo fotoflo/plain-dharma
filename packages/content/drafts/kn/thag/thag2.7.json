@@ -1,0 +1,58 @@
+{
+  "uid": "thag2.7",
+  "status": "AI draft, not reviewed",
+  "title": "Rādha's Poem: Rain and the Roof",
+  "subtitle": "A short poem by the monk Rādha about how lust gets into the mind, and how it's kept out. Told in plain modern English.",
+  "pali_name": "Rādhattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:13:40.505Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0558,
+    "output_tokens": 1025
+  },
+  "passages": [
+    {
+      "from": "thag2.7:1.1",
+      "to": "thag2.7:1.4",
+      "en": "> \"When a house has a bad roof,  \n> the rain comes through.  \n> When a mind hasn't been trained,  \n> lust comes through.",
+      "pali": "“Yathā agāraṁ ducchannaṁ, vuṭṭhī samativijjhati; Evaṁ abhāvitaṁ cittaṁ, rāgo samativijjhati.",
+      "sujato": "Just as rain seeps into a poorly roofed house, lust seeps into an undeveloped mind."
+    },
+    {
+      "from": "thag2.7:2.1",
+      "to": "thag2.7:2.4",
+      "en": "> \"When a house has a good roof,  \n> the rain doesn't come through.  \n> When a mind has been trained well,  \n> lust doesn't come through.\"",
+      "pali": "Yathā agāraṁ succhannaṁ, Vuṭṭhī na samativijjhati; Evaṁ subhāvitaṁ cittaṁ, Rāgo na samativijjhatī”ti.",
+      "sujato": "Just as rain doesn’t seep into a well roofed house, lust doesn’t seep into a well-developed mind."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.7:2.5",
+      "pali": "… Rādho thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Rāga can mean sexual lust or, more broadly, passion or wanting. I chose 'lust', the usual reading here. The published talks use 'wanting' for the wider sense, so an editor may prefer that for consistency.",
+      "Bhāvita literally means 'developed' or 'cultivated'. I used 'trained' as the everyday word.",
+      "The Pāli text names Rādha only in the title, not in the verses. The subtitle relies on that title and on the collection being verses of senior monks.",
+      "Rāga is given as \"lust\" here, while other published talks use \"wanting\" for rāga. \"Lust\" is a sound reading, but in modern English it sounds mainly sexual, and rāga can be broader. Should the site use one word throughout?"
+    ]
+  }
+}

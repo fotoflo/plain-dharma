@@ -1,0 +1,119 @@
+{
+  "uid": "sn22.25",
+  "status": "AI draft, not reviewed",
+  "title": "Give Up Wanting",
+  "subtitle": "The Buddha tells his monks to give up desire and greed for five things, from the body to awareness itself. Told in plain modern English.",
+  "pali_name": "Chandarāgasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "desire",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:58:57.734Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1061,
+    "output_tokens": 2984
+  },
+  "passages": [
+    {
+      "from": "sn22.25:1.1",
+      "to": "sn22.25:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthinidānaṁ.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn22.25:1.2",
+      "to": "sn22.25:1.3",
+      "en": "\"Monks, whatever wanting and passion you have for the **body**, give it up. That way, the body will be given up. It will be cut at the root, like a palm tree with only bare ground where it stood. It will be gone completely, and it won't be able to arise again in the future.",
+      "pali": "“Yo, bhikkhave, rūpasmiṁ chandarāgo taṁ pajahatha. Evaṁ taṁ rūpaṁ pahīnaṁ bhavissati ucchinnamūlaṁ tālāvatthukataṁ anabhāvaṅkataṁ āyatiṁ anuppādadhammaṁ.",
+      "sujato": "“Mendicants, give up desire and greed for form. Thus that form will be given up, cut off at the root, made like a palm stump, obliterated, and unable to arise in the future."
+    },
+    {
+      "from": "sn22.25:1.4",
+      "to": "sn22.25:1.5",
+      "en": "\"Whatever wanting and passion you have for **feelings**, give it up. That way, feelings will be given up like the body: cut at the root, gone completely, never able to arise again.",
+      "pali": "Yo vedanāya chandarāgo taṁ pajahatha. Evaṁ sā vedanā pahīnā bhavissati ucchinnamūlā tālāvatthukatā anabhāvaṅkatā āyatiṁ anuppādadhammā.",
+      "sujato": "Give up desire and greed for feeling …"
+    },
+    {
+      "from": "sn22.25:1.6",
+      "to": "sn22.25:1.7",
+      "en": "\"Whatever wanting and passion you have for **perceptions**, give it up. Then perceptions will be given up in the same way.",
+      "pali": "Yo saññāya chandarāgo taṁ pajahatha. Evaṁ sā saññā pahīnā bhavissati ucchinnamūlā tālāvatthukatā anabhāvaṅkatā āyatiṁ anuppādadhammā.",
+      "sujato": "perception …"
+    },
+    {
+      "from": "sn22.25:1.8",
+      "to": "sn22.25:1.9",
+      "en": "\"Whatever wanting and passion you have for **impulses**, give it up. Then impulses will be given up in the same way.",
+      "pali": "Yo saṅkhāresu chandarāgo taṁ pajahatha. Evaṁ te saṅkhārā pahīnā bhavissanti ucchinnamūlā tālāvatthukatā anabhāvaṅkatā āyatiṁ anuppādadhammā.",
+      "sujato": "choices …"
+    },
+    {
+      "from": "sn22.25:1.10",
+      "to": "sn22.25:1.11",
+      "en": "\"Whatever wanting and passion you have for **awareness**, give it up. That way, awareness will be given up. It will be cut at the root, like a palm tree with only bare ground where it stood. It will be gone completely, and it won't be able to arise again in the future.\"",
+      "pali": "Yo viññāṇasmiṁ chandarāgo taṁ pajahatha. Evaṁ taṁ viññāṇaṁ pahīnaṁ bhavissati ucchinnamūlaṁ tālāvatthukataṁ anabhāvaṅkataṁ āyatiṁ anuppādadhamman”ti.",
+      "sujato": "consciousness. Thus that consciousness will be given up, cut off at the root, made like a palm stump, obliterated, and unable to arise in the future.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn22.25:1.12",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn22.25:1.2",
+        "problem": "\"Give up desire and greed for\" is Sujato's phrase word for word, and \"greed\" is a loose fit for rāga (passion, lust), since greed is normally lobha.",
+        "pali": "Yo, bhikkhave, rūpasmiṁ chandarāgo taṁ pajahatha. Evaṁ taṁ rūpaṁ pahīnaṁ bhavissati",
+        "before": "\"Monks, give up desire and greed for the **body**. Then the body will be given up. It will be cut off at the root, like a palm tree with only bare ground where it stood. It will be gone completely, and it won't be able to arise again in the future."
+      },
+      {
+        "from": "sn22.25:1.4",
+        "problem": "It repeats Sujato's \"give up desire and greed for\" and his \"unable to arise\", and \"greed\" is a loose fit for rāga.",
+        "pali": "Yo vedanāya chandarāgo taṁ pajahatha. … āyatiṁ anuppādadhammā",
+        "before": "\"Give up desire and greed for **feelings**. Then feelings will be given up in the same way: cut off at the root, gone completely, and unable to arise again."
+      },
+      {
+        "from": "sn22.25:1.6",
+        "problem": "It repeats Sujato's \"desire and greed for\", and \"greed\" is a loose fit for rāga.",
+        "pali": "Yo saññāya chandarāgo taṁ pajahatha.",
+        "before": "\"Give up desire and greed for **perceptions**. Then perceptions will be given up in the same way."
+      },
+      {
+        "from": "sn22.25:1.8",
+        "problem": "It repeats Sujato's \"desire and greed for\", and \"greed\" is a loose fit for rāga.",
+        "pali": "Yo saṅkhāresu chandarāgo taṁ pajahatha.",
+        "before": "\"Give up desire and greed for **impulses**. Then impulses will be given up in the same way."
+      },
+      {
+        "from": "sn22.25:1.10",
+        "problem": "It repeats Sujato's \"desire and greed for\", and \"greed\" is a loose fit for rāga.",
+        "pali": "Yo viññāṇasmiṁ chandarāgo taṁ pajahatha. Evaṁ taṁ viññāṇaṁ pahīnaṁ bhavissati",
+        "before": "\"Give up desire and greed for **awareness**. Then awareness will be given up. It will be cut off at the root, like a palm tree with only bare ground where it stood. It will be gone completely, and it won't be able to arise again in the future.\""
+      }
+    ],
+    "open_questions": [
+      "tālāvatthukata (1.3 and repeats): the compound is read either as 'made like a palm stump' (Sujato) or as 'made like the place where a palm once stood', with the tree pulled out (the commentaries' usual explanation, from vatthu, 'site'). I followed the second, since it fits 'cut off at the root'. Either way the point is that the palm can't grow back.",
+      "The opening (1.1) is only the tag 'Sāvatthinidānaṁ' ('set at Sāvatthī'). I filled it out to say that the Buddha was staying there and spoke to the monks, which the tag and the address 'bhikkhave' imply.",
+      "The subtitle also says \"desire and greed\". If the corrections are accepted, it should change to \"wanting and passion\" to match.",
+      "Chandarāga can be read as two things (desire and passion) or as one (passionate desire). The corrections keep two words but treat them as a single thing to give up, following the singular \"yo … taṁ\". Is that the best choice?",
+      "Tālāvatthukata is explained either as a palm reduced to a stump or as a palm pulled out so that only its bare site is left. The draft follows the second reading. Should that stand?"
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "uid": "thag2.47",
+  "status": "AI draft, not reviewed",
+  "title": "Anūpama Scolds His Own Mind",
+  "subtitle": "A short poem by a monk named Anūpama, who tells his mind to stop leading him into harm. Told in plain modern English.",
+  "pali_name": "Anūpamattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:15:55.794Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0901,
+    "output_tokens": 2709
+  },
+  "passages": [
+    {
+      "from": "thag2.47:1.1",
+      "to": "thag2.47:1.4",
+      "en": "> \"Mind, you've gone after pleasure,  \n> and you're putting yourself on the stake.  \n> You keep on going to the very place  \n> where the stake and the chopping block are.",
+      "pali": "“Nandamānāgataṁ cittaṁ, sūlamāropamānakaṁ; Tena teneva vajasi, yena sūlaṁ kaliṅgaraṁ.",
+      "sujato": "The conceited mind, addicted to pleasure, impales itself on its own stake. It always goes where there’s a stake, a chopping board."
+    },
+    {
+      "from": "thag2.47:2.1",
+      "to": "thag2.47:2.4",
+      "en": "> \"I call you a curse of a mind.  \n> I call you a traitor of a mind.  \n> You've found the Teacher, who is so hard to find.  \n> Don't push me into harm.\"\n\n*(The Teacher is the Buddha.)*",
+      "pali": "Tāhaṁ cittakaliṁ brūmi, taṁ brūmi cittadubbhakaṁ; Satthā te dullabho laddho, mānatthe maṁ niyojayī”ti.",
+      "sujato": "I declare you the loser mind! I declare you the insidious mind! You’ve found the Teacher so hard to find— don’t lead me away from the goal."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.47:2.5",
+      "pali": "… Anūpamo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.1 nandamānāgataṁ: I read this as the mind having come to delight (nandamāna + āgata), so 'gone after pleasure'. Sujato also has 'conceited', apparently finding māna (conceit) in the compound. I followed the simpler reading.",
+      "1.1-1.2: The Pāli describes the mind in the accusative or neuter, then switches to 'you go' (vajasi) in 1.3. I addressed the mind as 'you' from the first line so the poem reads clearly.",
+      "1.2 sūlamāropamānakaṁ: This could mean the mind is being lifted onto the stake, or is putting itself there. I chose the second, as Sujato does.",
+      "1.4 kaliṅgaraṁ: Literally a log or block of wood. Beside the execution stake, I took it as the executioner's chopping block.",
+      "2.1 cittakaliṁ: Kali is the losing throw at dice, and by extension bad luck or a wretch. 'A curse of a mind' keeps the sense of ruin but loses the dice image. Sujato has 'loser mind'.",
+      "2.4 mānatthe: I read mā anatthe, 'don't push me into what is harmful'. Attha can also mean 'goal', which is behind Sujato's 'don't lead me away from the goal'.",
+      "1.1 nandamānāgataṁ: the draft takes this as nandamāna + āgata, a mind that has come to delighting ('gone after pleasure'). Sujato's 'conceited' seems to find māna (conceit) in the compound. The participle reading looks better supported, but a Pāli reader should confirm it.",
+      "1.2 and 1.4 sūla: this is a sharpened stake for impaling people, not a stake for burning them. The draft's plain 'stake' is accurate, but should the wording make the impaling clearer for a modern reader?",
+      "2.4 mānatthe: the draft reads mā + anatthe ('don't push me into harm'), while Sujato has 'don't lead me away from the goal'. The draft's reading fits the locative with niyojayi, but anattha can also mean what is useless or not to one's good, so a Pāli reader may want to confirm 'harm'."
+    ]
+  }
+}

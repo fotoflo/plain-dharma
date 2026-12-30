@@ -1,0 +1,60 @@
+{
+  "uid": "sn56.95",
+  "status": "AI draft, not reviewed",
+  "title": "Few People Refrain from Bribery and Cheating",
+  "subtitle": "The Buddha uses a little dirt on his fingernail to show how few beings stay away from crooked dealing. Told in plain modern English.",
+  "pali_name": "Ukkoṭanasutta",
+  "category": "Everyday life",
+  "tags": [
+    "honesty",
+    "money"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:48:00.609Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0991,
+    "output_tokens": 3327
+  },
+  "passages": [
+    {
+      "from": "sn56.95:1.1",
+      "to": "sn56.95:1.1",
+      "en": "The Buddha picked up a little dirt on his fingernail and said to the monks:\n\n\"What do you think, monks? Which is more: this little bit of dirt on my fingernail, or the whole earth?\"\n\n\"The whole earth is far more, sir. The dirt on your fingernail is tiny. Next to the earth, it doesn't count. It can't be compared. It isn't even a fraction.\"\n\n\"In the same way, monks, the beings who stay away from bribery, deception, fraud, and crooked dealing are few. The beings who don't stay away from them are far more.\n\n\"Why is that? Because they haven't seen the four noble truths: suffering, where it comes from, how it ends, and the way there.\n\n\"So make the effort to understand: 'This is suffering.' 'This is where it comes from.' 'This is how it ends.' 'This is the way there.'\"",
+      "pali": "… “Evameva kho, bhikkhave, appakā te sattā ye ukkoṭanavañcananikatisāciyogā paṭiviratā; atha kho eteva bahutarā sattā ye ukkoṭanavañcananikatisāciyogā appaṭiviratā …pe….",
+      "sujato": "“… the sentient beings who refrain from bribery, fraud, cheating, and duplicity are few, while those who don’t refrain are many. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.95:1.2",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn56.95:1.1",
+        "problem": "\"Refrain from\" is stiff and repeats Sujato's wording, and the monks' reply, filled in from the opening talk of this series, drops two of its three comparisons (it can't be compared, it isn't even a fraction).",
+        "pali": "paṭiviratā … appaṭiviratā; and, in the full version the abbreviation points to (SN 56.61), saṅkhampi na upeti, upanidhampi na upeti, kalabhāgampi na upeti",
+        "before": "The Buddha picked up a little dirt on his fingernail and said to the monks:\n\n\"What do you think, monks? Which is more: this little bit of dirt on my fingernail, or the whole earth?\"\n\n\"The whole earth is far more, sir. The dirt on your fingernail is tiny. Next to the earth, it doesn't even count.\"\n\n\"In the same way, monks, the beings who refrain from bribery, deception, fraud, and crooked dealing are few. The beings who don't refrain from them are far more.\n\n\"Why is that? Because they haven't seen the four noble truths: suffering, where it comes from, how it ends, and the way there.\n\n\"So make the effort to understand: 'This is suffering.' 'This is where it comes from.' 'This is how it ends.' 'This is the way there.'\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is one abbreviated sentence, with text left out before and after it. The opening (the dirt on the fingernail) and the ending (the four noble truths) are filled in from the full pattern in this series, as in SN 56.61. That text was not in the segments supplied, so please check it against SN 56.61.",
+      "Ukkoṭana is taken as bribery, following the traditional explanation of taking bribes to pervert justice. The word itself can mean overturning or perverting a settled case more generally.",
+      "Sāciyoga is rendered 'crooked dealing', taking sāci as 'crooked'. Some read the whole compound as crooked practices consisting of bribery, deception, and fraud, instead of as a list of four things.",
+      "The title says \"People\" and \"Refrain\", but the Pāli has sattā (beings), and \"refrain\" is stiff. Consider \"Few Stay Away from Bribery and Cheating\".",
+      "The source gives only one sentence between abbreviation marks. The fingernail opening, the monks' reply, and the closing on the four noble truths are filled in from the pattern of SN 56.61 and the talks after it. Should the page have a note saying so?",
+      "The compound ukkoṭanavañcananikatisāciyogā can be read as four items, or with sāciyoga (crooked dealing) covering the other three. The draft and this correction treat it as four. Ukkoṭana is taken as bribery, following the usual explanation of taking bribes to cheat rightful owners. Is that the reading you want?"
+    ]
+  }
+}

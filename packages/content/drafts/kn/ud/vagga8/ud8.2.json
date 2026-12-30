@@ -1,0 +1,62 @@
+{
+  "uid": "ud8.2",
+  "status": "AI draft, not reviewed",
+  "title": "Hard to See",
+  "subtitle": "A short verse the Buddha spoke while teaching the monks about nirvana. Told in plain modern English.",
+  "pali_name": "Dutiyanibbānapaṭisaṁyuttasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "craving",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:18:44.910Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0809,
+    "output_tokens": 1955
+  },
+  "passages": [
+    {
+      "from": "ud8.2:1.1",
+      "to": "ud8.2:1.4",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery that Anāthapiṇḍika had given.\n\nHe was giving the monks a talk about nirvana. He taught them, encouraged them, stirred them up, and filled them with joy. The monks took it seriously. They gave it their whole mind and listened closely.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena bhagavā bhikkhū nibbānapaṭisaṁyuttāya dhammiyā kathāya sandasseti samādapeti samuttejeti sampahaṁseti. Tedha bhikkhū aṭṭhiṁ katvā manasi katvā sabbaṁ cetaso samannāharitvā ohitasotā dhammaṁ suṇanti.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Now at that time the Buddha was educating, encouraging, firing up, and inspiring the mendicants with a Dhamma talk about extinguishment. And those mendicants were paying attention, applying the mind, concentrating wholeheartedly, and actively listening."
+    },
+    {
+      "from": "ud8.2:2.1",
+      "to": "ud8.2:3.4",
+      "en": "The Buddha understood what this meant, and there and then he spoke this verse from the heart:\n\n> \"It's hard to see what's called 'the unbent,'  \n> because the truth isn't easy to see.  \n> Craving is seen through by one who knows.  \n> For one who sees, there is nothing.\"\n\n*(\"The unbent\" is a name for nirvana. It means what doesn't bend or lean toward anything, as a mind does when it craves.)*",
+      "pali": "Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Duddasaṁ anataṁ nāma, na hi saccaṁ sudassanaṁ; Paṭividdhā taṇhā jānato, passato natthi kiñcanan”ti.",
+      "sujato": "Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment: “It’s hard to see what they call the ‘uninclined’, for the truth is not easy to see. For one who has penetrated craving, who knows and sees, there is nothing.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud8.2:3.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "3.1: The reading varies. The text here has anataṁ ('unbent, uninclined'), which the commentary explains as nirvana, free of the bending toward things that is craving. Other editions read anattaṁ ('not-self') or anantaṁ ('endless'). I followed anataṁ, which is the reading given and fits the mention of craving in 3.3.",
+      "3.4: natthi kiñcanaṁ is literally 'there is nothing' or 'there is not anything'. Kiñcana can also mean a possession or something that holds a person back (greed, hatred and confusion are called kiñcana elsewhere), so it may mean 'nothing is left to hold them'. I kept the literal wording.",
+      "3.3-3.4: jānato and passato can be taken together ('for one who knows and sees'), as Sujato does, or one with each line. I kept one in each line, following the verse. The meaning is nearly the same.",
+      "1.2: The Pāli says only 'Anāthapiṇḍika's monastery'. 'Had given' relies on the well-known story that he donated it. Should this be cut back to 'Anāthapiṇḍika's monastery'?",
+      "ud8.2:3.1: The text here reads 'anataṁ' (unbent, uninclined), which the draft follows. Other editions and manuscripts have 'anattaṁ' (not-self) or 'anantaṁ' (endless). Is 'anataṁ' the reading to keep?",
+      "ud8.2:3.1: The italic note explains 'the unbent' as a name for nirvana, linked to the mind bending through craving. This fits the setting (a talk on nibbāna) and the commentary, but the verse itself does not say it. Is the note acceptable as worded?",
+      "ud8.2:3.4: 'natthi kiñcanaṁ' is translated literally as 'there is nothing'. It can also mean that nothing is left to own or hold on to, or that no greed, hatred or confusion remains. Should the literal wording stand without a note, given that a new reader could take it as 'nothing exists'?"
+    ]
+  }
+}

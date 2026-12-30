@@ -1,0 +1,84 @@
+{
+  "uid": "ja10",
+  "status": "AI draft, not reviewed",
+  "title": "Who Sleeps Well",
+  "subtitle": "A four-line verse, spoken to a king, about who really sleeps well. Told in plain modern English.",
+  "pali_name": "10. Sukhavihārijātaka",
+  "category": "Working with your mind",
+  "tags": [
+    "happiness",
+    "desire",
+    "peace",
+    "simple living"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:28:50.822Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0587,
+    "output_tokens": 1381
+  },
+  "passages": [
+    {
+      "from": "ja10:1.1",
+      "to": "ja10:1.4",
+      "en": "> \"No one stands guard over him,  \n> and he stands guard over no one.  \n> That man, king, truly sleeps well:  \n> he has no longing for pleasures.\"",
+      "pali": "“Yañca aññe na rakkhanti, yo ca aññe na rakkhati; Sa ve rāja sukhaṁ seti, kāmesu anapekkhavā”ti.",
+      "sujato": "He who is not guarded by others, and who does not guard others, truly sleeps at ease, O King, unconcerned for sensual pleasures."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja10:2.1",
+      "pali": "Sukhavihārijātakaṁ dasamaṁ."
+    },
+    {
+      "id": "ja10:2.2",
+      "pali": "Apaṇṇakavaggo paṭhamo."
+    },
+    {
+      "id": "ja10:3.1",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "ja10:4.1",
+      "pali": "Varāpaṇṇaka vaṇṇupatha serivaro,"
+    },
+    {
+      "id": "ja10:4.2",
+      "pali": "Suvicakkhaṇa taṇḍulanāḷikassā;"
+    },
+    {
+      "id": "ja10:4.3",
+      "pali": "Hiri puttavaruttagāmaṇinā,"
+    },
+    {
+      "id": "ja10:4.4",
+      "pali": "Yo ca na rakkhati tena dasāti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja10:1.1",
+        "problem": "\"He isn't looking for pleasure\" describes not seeking pleasure, but the Pāli says he has no longing for or attachment to pleasures, which is a state of mind and the reason he sleeps well.",
+        "pali": "kāmesu anapekkhavā",
+        "before": "> \"No one stands guard over him,  \n> and he stands guard over no one.  \n> That man, king, truly sleeps well:  \n> he isn't looking for pleasure.\""
+      }
+    ],
+    "open_questions": [
+      "The source gives only the verse. The speaker and the story behind it are found in the later commentary, so the translation doesn't name the speaker or add the story. Should the page carry an editor's note about this?",
+      "'Kāmesu anapekkhavā' means having no longing or concern for kāma, which can mean both pleasures of the senses and the desire for them. 'He isn't looking for pleasure' is the plain reading chosen here. 'He doesn't long for pleasures' would be a closer but stiffer alternative.",
+      "'Sukhaṁ seti' is literally 'sleeps (or lies) happily', and can also mean 'lives at ease', as the title Sukhavihāri ('one who lives at ease') suggests. The literal sense of sleeping was kept, since it fits the image of guards.",
+      "\"Sukhaṁ seti\" literally means \"sleeps (or lies) happily\", but it can also mean living at ease in general. The draft and title take it as sleep. Should the wider sense be shown?"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "uid": "sn20.3",
+  "status": "AI draft, not reviewed",
+  "title": "Families That Are Easy to Rob",
+  "subtitle": "The Buddha compares a mind without love to a house that thieves can easily rob. Told in plain modern English.",
+  "pali_name": "Kulasutta",
+  "category": "Meditation",
+  "tags": [
+    "kindness",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:51:50.254Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0791,
+    "output_tokens": 1761
+  },
+  "passages": [
+    {
+      "from": "sn20.3:1.1",
+      "to": "sn20.3:1.3",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, a family with many women and few men is easy for robbers and burglars to attack. In the same way, a monk who hasn't developed the freedom of mind that comes through love, and hasn't practiced it again and again, is easy for spirits to attack.\n\n*(The original says \"non-humans\": spirits and other unseen beings, some of them dangerous to people. The word for love is mettā, often translated as loving-kindness.)*",
+      "pali": "Sāvatthiyaṁ viharati. “Seyyathāpi, bhikkhave, yāni kānici kulāni bahutthikāni appapurisāni tāni suppadhaṁsiyāni honti corehi kumbhatthenakehi; evameva kho, bhikkhave, yassa kassaci bhikkhuno mettācetovimutti abhāvitā abahulīkatā so suppadhaṁsiyo hoti amanussehi.",
+      "sujato": "At Sāvatthī. “Mendicants, those families with many women and few men are easy prey for bandits and  grain-jar thieves. In the same way any mendicant who has not developed and cultivated the heart’s release by love is easy prey for non-humans."
+    },
+    {
+      "from": "sn20.3:1.4",
+      "to": "sn20.3:1.5",
+      "en": "\"A family with few women and many men is hard for robbers and burglars to attack. In the same way, a monk who has developed the freedom of mind that comes through love, and has practiced it again and again, is hard for spirits to attack.",
+      "pali": "Seyyathāpi, bhikkhave, yāni kānici kulāni appitthikāni bahupurisāni tāni duppadhaṁsiyāni honti corehi kumbhatthenakehi; evameva kho, bhikkhave, yassa kassaci bhikkhuno mettācetovimutti bhāvitā bahulīkatā so duppadhaṁsiyo hoti amanussehi.",
+      "sujato": "Those families with few women and many men are hard prey for bandits and grain-jar thieves. In the same way a mendicant who has developed and cultivated the heart’s release by love is hard prey for non-humans."
+    },
+    {
+      "from": "sn20.3:1.6",
+      "to": "sn20.3:1.8",
+      "en": "\"So train yourselves like this: 'We'll develop the freedom of mind that comes through love. We'll practice it again and again. We'll make it our vehicle and the ground we stand on. We'll keep it up, get to know it well, and take it up fully.'\n\n\"That's how you should train.\"",
+      "pali": "Tasmātiha, bhikkhave, evaṁ sikkhitabbaṁ: ‘mettā no cetovimutti bhāvitā bhavissati bahulīkatā yānīkatā vatthukatā anuṭṭhitā paricitā susamāraddhā’ti. Evañhi vo, bhikkhave, sikkhitabban”ti.",
+      "sujato": "So you should train like this: ‘We will develop the heart’s release by love. We’ll cultivate it, make it our vehicle and our basis, keep it up, consolidate it, and properly implement it.’ That’s how you should train.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn20.3:1.9",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "kumbhatthenaka (1.2, 1.4) is literally 'pot-thief'. The commentary explains it as thieves who enter houses by the light of a lamp held in a pot; Sujato takes it as thieves who steal grain jars. 'Burglars' covers both but loses the pot.",
+      "amanussa (1.3, 1.5) is literally 'non-humans'. I used 'spirits' for plainness and gave the literal term in a note. Is that preferred to keeping 'non-humans' in the text?",
+      "mettācetovimutti is translated 'the freedom of mind that comes through love'. The site's title for the Metta Sutta uses 'loving-kindness'; should the two match?",
+      "paricitā (1.7) can mean 'made familiar' or 'built up, consolidated' (Sujato). I chose 'get to know it well'.",
+      "1.2 kumbhatthenaka is literally 'pot-thief'. The draft's 'burglars' follows the sense of thieves who break in and steal, but the exact meaning is uncertain (thieves who steal pots, or who use a lamp hidden in a pot). Is 'burglars' acceptable?",
+      "1.7 susamāraddhā is rendered 'take it up fully'. It could also mean 'thoroughly undertaken' or 'well carried out'. Is the draft's wording the best fit as the last item in the list?"
+    ]
+  }
+}

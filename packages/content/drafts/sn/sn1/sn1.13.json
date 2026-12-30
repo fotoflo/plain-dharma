@@ -1,0 +1,63 @@
+{
+  "uid": "sn1.13",
+  "status": "AI draft, not reviewed",
+  "title": "No Love Like Love for a Child",
+  "subtitle": "A god tells the Buddha what is greatest in the world, and the Buddha gives his own list. Told in plain modern English.",
+  "pali_name": "Natthiputtasamasutta",
+  "category": "Everyday life",
+  "tags": [
+    "family",
+    "wisdom",
+    "money"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:40:48.755Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0684,
+    "output_tokens": 1489
+  },
+  "passages": [
+    {
+      "from": "sn1.13:1.1",
+      "to": "sn1.13:1.2",
+      "en": "The Buddha was staying at Sāvatthī. A god stood to one side and spoke this verse to him:",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ ṭhitā kho sā devatā bhagavato santike imaṁ gāthaṁ abhāsi:",
+      "sujato": "At Sāvatthī. Standing to one side, that deity spoke this verse in the Buddha’s presence:"
+    },
+    {
+      "from": "sn1.13:2.1",
+      "to": "sn1.13:2.4",
+      "en": "> \"There's no love like love for a child,  \n> no wealth like cattle,  \n> no light like the sun,  \n> and of all waters, the ocean is the greatest.\"",
+      "pali": "“Natthi puttasamaṁ pemaṁ, natthi gosamitaṁ dhanaṁ; Natthi sūriyasamā ābhā, samuddaparamā sarā”ti.",
+      "sujato": "“There’s no fondness like that for a child, no wealth equal to cattle, no light like that of the sun, and of streams the ocean is paramount.”"
+    },
+    {
+      "from": "sn1.13:3.1",
+      "to": "sn1.13:3.4",
+      "en": "The Buddha answered:\n\n> \"There's no love like love for yourself,  \n> no wealth like grain,  \n> no light like wisdom,  \n> and of all waters, the rain is the greatest.\"",
+      "pali": "“Natthi attasamaṁ pemaṁ, natthi dhaññasamaṁ dhanaṁ; Natthi paññāsamā ābhā, vuṭṭhi ve paramā sarā”ti.",
+      "sujato": "“There’s no fondness like that for oneself, no wealth equal to grain, no light like that of wisdom, and of streams the rain is paramount.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "sarā (2.4, 3.4): the word can mean lakes or bodies of water (saras), or things that flow, streams (from sarati). Sujato has \"streams\". I used \"waters\", which fits both the ocean and the rain.",
+      "gosamitaṁ (2.2): read as \"equal to cattle\" (go + samita), parallel to dhaññasamaṁ in 3.2. Some editions read gosamikaṁ, with the same sense.",
+      "The Pāli does not name the speaker of the second verse. \"The Buddha answered\" was added so the reader can follow the exchange. It rests on the usual pattern of these paired verses.",
+      "devatā (1.2) is grammatically feminine but does not settle the speaker's sex. I used \"a god\". The Pāli says \"that god\" (sā devatā), a stock phrase carried over from the earlier talks in the collection.",
+      "sarā (2.4, 3.4) can be read as 'lakes', 'streams' or bodies of water in general. The draft's 'waters' covers all of these and suits both the ocean and the rain. Is that the best choice?",
+      "The Pāli does not name the speaker of the second verse (3.1-3.4). The draft adds 'The Buddha answered:', which follows the usual pattern of this collection and the closing 'ti' after the god's verse. Is it fine to leave this unmarked?"
+    ]
+  }
+}

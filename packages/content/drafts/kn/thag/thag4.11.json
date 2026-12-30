@@ -1,0 +1,83 @@
+{
+  "uid": "thag4.11",
+  "status": "AI draft, not reviewed",
+  "title": "The River Behind My Cave",
+  "subtitle": "A monk named Sappaka's poem about cranes, storm clouds, frogs, and the river he loves. Told in plain modern English.",
+  "pali_name": "Sappakattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "nature",
+    "solitude",
+    "happiness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:17:23.767Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1228,
+    "output_tokens": 3867
+  },
+  "passages": [
+    {
+      "from": "thag4.11:1.1",
+      "to": "thag4.11:1.4",
+      "en": "> When the crane with her clean white wings,  \n> frightened by the black storm cloud,  \n> flies off to look for a safe place,  \n> then the river Ajakaraṇī makes me happy.",
+      "pali": "“Yadā balākā sucipaṇḍaracchadā, Kāḷassa meghassa bhayena tajjitā; Palehiti ālayamālayesinī, Tadā nadī ajakaraṇī rameti maṁ.",
+      "sujato": "When the crane with its beautiful white wings, startled by fear of the dark cloud, flees, seeking shelter— then the River Ajakaraṇī delights me."
+    },
+    {
+      "from": "thag4.11:2.1",
+      "to": "thag4.11:2.4",
+      "en": "> When the crane, pure bright white,  \n> frightened by the black storm cloud,  \n> searches for a cave and sees none,  \n> then the river Ajakaraṇī makes me happy.",
+      "pali": "Yadā balākā suvisuddhapaṇḍarā, Kāḷassa meghassa bhayena tajjitā; Pariyesati leṇamaleṇadassinī, Tadā nadī ajakaraṇī rameti maṁ.",
+      "sujato": "When the crane, so very pure and white, startled by fear of the dark rcloud, seeks a cave to shelter in, but can’t see one— then the River Ajakaraṇī delights me."
+    },
+    {
+      "from": "thag4.11:3.1",
+      "to": "thag4.11:3.4",
+      "en": "> Who wouldn't be happy there,  \n> with black plum trees on both sides,  \n> making the riverbanks beautiful  \n> behind my cave?",
+      "pali": "Kaṁ nu tattha na ramenti, jambuyo ubhato tahiṁ; Sobhenti āpagākūlaṁ, mama leṇassa pacchato.",
+      "sujato": "Who wouldn’t be delighted by the black plum trees that grace both banks of the river, there, behind my cave?"
+    },
+    {
+      "from": "thag4.11:4.1",
+      "to": "thag4.11:4.4",
+      "en": "> With the crowd of snakes well out of the way,  \n> the frogs softly croak:  \n> \"This is no day to leave the mountain streams.  \n> Ajakaraṇī is safe, blessed, and very lovely.\"",
+      "pali": "Tāmatamadasaṅghasuppahīnā, Bhekā mandavatī panādayanti; ‘Nājja girinadīhi vippavāsasamayo, Khemā ajakaraṇī sivā surammā’”ti.",
+      "sujato": "Well rid of the pack of jackals, <j>mad for the dead, the lazy frogs croak: “Today is no time to stray from mountain streams; Ajakaraṇī is safe, pleasant, and delightful.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag4.11:4.5",
+      "pali": "… Sappako thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag4.11:4.1",
+        "problem": "\"Well rid of the packs of...\" copies Sujato's phrasing, \"soft and slow\" turns one word into two, and \"kind\" gives the river a moral quality where sivā means blessed or auspicious.",
+        "pali": "Tāmatamadasaṅghasuppahīnā; mandavatī panādayanti; Khemā ajakaraṇī sivā surammā",
+        "before": "> Well rid of the packs of snakes,  \n> the frogs croak, soft and slow:  \n> \"This is no day to leave the mountain streams.  \n> Ajakaraṇī is safe, kind, and lovely.\""
+      }
+    ],
+    "open_questions": [
+      "4.1 Tāmatamadasaṅghasuppahīnā: the compound is obscure and possibly corrupt. I followed the traditional commentary, as I recall it, which takes the 'pack' to be snakes, the natural enemies of frogs. Sujato reads it as jackals 'mad for the dead' (mata + mada). Please check the commentary's wording.",
+      "4.2 mandavatī: the meaning is uncertain. I took it as describing the frogs' voices ('soft and slow'). Sujato takes it as describing the frogs themselves ('lazy').",
+      "4.3-4.4: I gave both lines to the frogs, following the quotation marks in the Pāli. The words could also be heard as Sappaka's own thought about staying by the river.",
+      "2.3 leṇa can mean a cave or any shelter. I used 'cave' to keep the link with Sappaka's own cave (leṇa) in 3.4.",
+      "1.1 balākā is translated 'crane', as Sujato does, but the white bird may be an egret or a small heron.",
+      "4.1 Tāmatamadasaṅghasuppahīnā is obscure. The commentary, as I recall it, takes amatamada as snakes, which the draft follows; Sujato reads it as jackals \"mad for the dead\" (mata). Should the snakes stay, and should the epithet itself be translated?",
+      "4.2 mandavatī is uncertain: it could describe a soft or feeble croak, a slow one, or the frogs themselves as slow (Sujato has \"lazy\"). I chose \"softly\"."
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "uid": "sn45.163",
+  "status": "AI draft, not reviewed",
+  "title": "Three Things That Cloud the Mind",
+  "subtitle": "The Buddha names three deep troubles of the mind, and the path that ends them. Told in plain modern English.",
+  "pali_name": "Āsavasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "craving",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:28:27.094Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0752,
+    "output_tokens": 1981
+  },
+  "passages": [
+    {
+      "from": "sn45.163:1.1",
+      "to": "sn45.163:1.4",
+      "en": "The Buddha said to the monks:\n\n\"There are three things that cloud the mind. Which three?\n\n1. Wanting pleasure\n2. Wanting to go on existing\n3. Not understanding\n\n\"These are the three things that cloud the mind.\n\n*(The Pāli word for these is āsava. It can mean something that flows in or oozes out, and it's often translated as \"taints.\")*",
+      "pali": "“Tayome, bhikkhave, āsavā. Katame tayo? Kāmāsavo, bhavāsavo, avijjāsavo— ime kho, bhikkhave, tayo āsavā.",
+      "sujato": "“Mendicants, there are these three defilements. What three? The defilements of sensuality, desire to be reborn, and ignorance. These are the three defilements."
+    },
+    {
+      "from": "sn45.163:1.5",
+      "to": "sn45.163:1.5",
+      "en": "\"To know these three directly, to understand them completely, to wear them away, and to give them up, practice the noble eightfold path: seeing clearly, living with intention, speaking honestly, acting decently, earning a living that does no harm, making steady effort, staying mindful, and focusing deeply.\"",
+      "pali": "Imesaṁ kho, bhikkhave, tiṇṇannaṁ āsavānaṁ abhiññāya pariññāya parikkhayāya pahānāya …pe… ayaṁ ariyo aṭṭhaṅgiko maggo bhāvetabbo”ti.",
+      "sujato": "The noble eightfold path should be developed for the direct knowledge, complete understanding, finishing, and giving up of these three defilements.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn45.163:1.6",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Āsava has no exact plain English equivalent (literally an inflow or outflow; also 'taint' or 'defilement'). 'Things that cloud the mind' gives the function, not the image, so the literal sense is in a note. Is this the wording you want to use across all the talks?",
+      "Bhavāsava is rendered 'wanting to go on existing'. Bhava can also be read as 'becoming' or existence in any realm, and Sujato has 'desire to be reborn'. The Pāli compound itself has no separate word for 'wanting'; the same goes for kāmāsava, 'wanting pleasure'.",
+      "The Pāli abbreviates with …pe… in 1.5. The full version, supplied from the earlier suttas in this chapter, lists the eight path factors, and may add for each one a formula such as 'relying on seclusion, fading away, and ending, and ripening in letting go'. Only the eight factors are spelled out here. Should that formula be added?",
+      "The segments give no speaker or setting. 'The Buddha said to the monks' is supplied from the address 'bhikkhave' and the collection's usual frame.",
+      "The …pe… in 1.5 stands for the fuller pattern set out in SN 45.161, where each path factor is developed with a set formula (such as vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ, relying on seclusion, fading away and ending, and leading to letting go). The draft fills the gap only by naming the eight factors. Should the formula be included here, or is it enough to give it in SN 45.161?",
+      "\"Things that cloud the mind\" for āsava is an interpretation, since the word suggests an inflow or a discharge. The published mindfulness talk also uses \"cloud the mind\" for the five hindrances (nīvaraṇa), so readers could confuse the two lists. Is a different house rendering for āsava wanted?"
+    ]
+  }
+}

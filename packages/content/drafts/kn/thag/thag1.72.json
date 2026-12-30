@@ -1,0 +1,53 @@
+{
+  "uid": "thag1.72",
+  "status": "AI draft, not reviewed",
+  "title": "Ātuma: Let Me Be a Monk",
+  "subtitle": "A short poem by a monk named Ātuma, who compares life with a wife to a bamboo shoot that has branched. Told in plain modern English.",
+  "pali_name": "Ātumattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "marriage",
+    "family"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:11:30.186Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0683,
+    "output_tokens": 1794
+  },
+  "passages": [
+    {
+      "from": "thag1.72:1.1",
+      "to": "thag1.72:1.4",
+      "en": "> \"When a young bamboo shoot has grown tall  \n> and put out branches, it's hard to pull free.  \n> I'd be the same with a wife brought home for me.  \n> Give me your permission. I'm a monk now.\"",
+      "pali": "“Yathā kaḷīro susu vaḍḍhitaggo, Dunnikkhamo hoti pasākhajāto; Evaṁ ahaṁ bhariyāyānitāya, Anumaññaṁ maṁ pabbajitomhi dānī”ti.",
+      "sujato": "A young bamboo is hard to extract when the point is grown and become all woody. That’s how I feel with the wife <j>who was arranged for me. Give me permission—now I’ve gone forth."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.72:1.5",
+      "pali": "… Ātumo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "bhariyāyānitāya (1.3): this can mean a wife who has already been brought home, or one who might be. Sujato reads it as a wife already arranged for him. I followed the traditional commentary's story, in which his family proposes a marriage and he becomes a monk instead, so the draft says \"I'd be the same\".",
+      "pasākhajāto (1.2): I took this literally as \"having put out branches\", which is what makes the shoot hard to pull free. Sujato has \"become all woody\".",
+      "anumaññaṁ maṁ (1.4): the verse doesn't say who is being asked for permission. The commentary's story points to his mother. I left the person unnamed because the Pāli does not name anyone.",
+      "Line 3, \"evaṁ ahaṁ bhariyāyānitāya\", has no finite verb. The draft reads it as hypothetical (\"I'd be the same with a wife brought home for me\"), which fits the traditional story that his family wanted to find him a wife. Sujato reads it as a wife already arranged. Should the hypothetical reading stand?",
+      "\"Pabbajitomhi dāni\" literally says he has now gone forth, yet he is still asking for permission (\"anumaññaṁ maṁ\"). The draft keeps both statements side by side, as the Pāli does. Is he already a monk, or announcing that he is leaving home now?",
+      "The subtitle says he compares \"life with a wife\" to the bamboo shoot, but in the Pāli it is he himself (\"evaṁ ahaṁ\") who would be like the shoot, hard to get out. Consider: \"A short poem by a monk named Ātuma, who says that with a wife he'd be as hard to pull free as a bamboo shoot that has branched. Told in plain modern English.\""
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "uid": "an10.179",
+  "status": "AI draft, not reviewed",
+  "title": "The Way of the Noble Ones",
+  "subtitle": "Ten things that belong to the noble ones' teaching, and ten that don't. Told in plain modern English.",
+  "pali_name": "Ariyadhammasutta",
+  "category": "Everyday life",
+  "tags": [
+    "speech",
+    "violence",
+    "honesty",
+    "greed",
+    "sex"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:56:53.715Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0778,
+    "output_tokens": 1875
+  },
+  "passages": [
+    {
+      "from": "an10.179:1.1",
+      "to": "an10.179:1.2",
+      "en": "The Buddha said to the monks:\n\n\"I'll teach you what the noble ones' teaching is, and what it isn't. Listen carefully, and I'll speak.\"\n\n*(\"The noble ones\" are people who are awakened, or well on the way to it.)*",
+      "pali": "“Ariyadhammañca vo, bhikkhave, desessāmi anariyadhammañca. Taṁ suṇātha …pe…",
+      "sujato": "“Mendicants, I will teach you the teaching of the noble ones, and what is not the teaching of the noble ones. Listen and apply your mind well, I will speak. …"
+    },
+    {
+      "from": "an10.179:1.3",
+      "to": "an10.179:1.6",
+      "en": "\"What isn't the noble ones' teaching?\n\n1. Killing living beings\n2. Stealing\n3. Sexual misconduct\n4. Lying\n5. Speaking to divide people\n6. Speaking harshly\n7. Talking nonsense\n8. Longing for what belongs to others\n9. Ill will\n10. Seeing things wrongly\n\n\"That's what isn't the noble ones' teaching.",
+      "pali": "katamo ca, bhikkhave, anariyo dhammo? Pāṇātipāto …pe… micchādiṭṭhi— ayaṁ vuccati, bhikkhave, anariyo dhammo.",
+      "sujato": "And what is not the teaching of the noble ones? Killing living creatures … wrong view. This is called what is not the teaching of the noble ones."
+    },
+    {
+      "from": "an10.179:2.1",
+      "to": "an10.179:2.4",
+      "en": "\"And what is the noble ones' teaching?\n\n1. Not killing living beings\n2. Not stealing\n3. Not committing sexual misconduct\n4. Not lying\n5. Not speaking to divide people\n6. Not speaking harshly\n7. Not talking nonsense\n8. Not longing for what belongs to others\n9. Having no ill will\n10. Seeing clearly\n\n\"That's the noble ones' teaching.\"",
+      "pali": "Katamo ca, bhikkhave, ariyo dhammo? Pāṇātipātā veramaṇī …pe… sammādiṭṭhi— ayaṁ vuccati, bhikkhave, ariyo dhammo”ti.",
+      "sujato": "And what is the teaching of the noble ones? Not killing living creatures … right view. This is called the teaching of the noble ones.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.179:2.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli abbreviates both lists (…pe…), giving only the first and last items. The middle eight are filled in from the standard list of ten ways of acting used throughout this part of AN 10. Please check them against the full wording in the neighbouring suttas.",
+      "The opening line naming the Buddha as speaker is not in the segments. It is added from the standard setting, as in the published talks.",
+      "'Dhamma' in ariyadhamma could mean 'teaching', 'principle' or 'quality'. The listed items are ways of acting, so 'way' would also fit. The text uses 'teaching', following the house word and Sujato, while the title uses 'Way'. Should the title match the text?",
+      "The note explaining 'the noble ones' is an editorial addition, based on the usual meaning of ariya.",
+      "Does \"anariyo dhammo\" mean \"what isn't the noble ones' teaching\" (as in the draft and Sujato), or more directly \"the ignoble way\" or \"the way of people who are not noble\"? The Pāli is a positive phrase with a negated adjective, and the items listed are kinds of conduct, so \"way\" could fit better than \"teaching\". The draft's title already says \"Way\" while its text says \"teaching\".",
+      "The Pāli here abbreviates the ten items with …pe…, giving only the first and last. The draft fills in the standard ten from the neighbouring suttas in short form. Is the short list enough, or should the fuller descriptions given elsewhere in the chapter be used?"
+    ]
+  }
+}

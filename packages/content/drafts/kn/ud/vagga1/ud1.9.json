@@ -1,0 +1,88 @@
+{
+  "uid": "ud1.9",
+  "status": "AI draft, not reviewed",
+  "title": "Water Doesn't Make You Pure",
+  "subtitle": "On freezing winter nights, the Buddha watches holy men trying to wash themselves pure. Told in plain modern English.",
+  "pali_name": "Jaṭilasutta",
+  "category": "Questions and debates",
+  "tags": [
+    "belief",
+    "honesty"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:07:24.784Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0979,
+    "output_tokens": 2654
+  },
+  "passages": [
+    {
+      "from": "ud1.9:1.1",
+      "to": "ud1.9:1.2",
+      "en": "The Buddha was once staying near Gayā, on the hill called Gayā Head.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā gayāyaṁ viharati gayāsīse.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Gayā on Gayā Head."
+    },
+    {
+      "from": "ud1.9:1.3",
+      "to": "ud1.9:1.4",
+      "en": "It was the coldest part of winter, the time when snow falls. On those cold nights, many holy men with matted hair were going down into the water at Gayā and coming up again, over and over. They poured water over themselves, and they made offerings to the sacred fire. They thought, \"This is what makes you pure.\"",
+      "pali": "Tena kho pana samayena sambahulā jaṭilā sītāsu hemantikāsu rattīsu antaraṭṭhake himapātasamaye gayāyaṁ ummujjantipi nimujjantipi, ummujjanimujjampi karonti osiñcantipi, aggimpi juhanti: “iminā suddhī”ti.",
+      "sujato": "Now at that time—during the cold spell when the snow falls in the January winter—many matted hair ascetics plunged in and out of the Gayā river. Plunging and showering, they served the sacred flame, thinking: “Through this there is purity.”"
+    },
+    {
+      "from": "ud1.9:2.1",
+      "to": "ud1.9:2.2",
+      "en": "The Buddha saw them there on those freezing nights, going down into the water and coming up, pouring it over themselves, and making their fire offerings, all with the thought, \"This is what makes you pure.\"",
+      "pali": "Addasā kho bhagavā te sambahule jaṭile sītāsu hemantikāsu rattīsu antaraṭṭhake himapātasamaye gayāyaṁ ummujjantepi nimujjantepi ummujjanimujjampi karonte osiñcantepi aggimpi juhante: “iminā suddhī”ti.",
+      "sujato": "The Buddha saw them plunging in and out."
+    },
+    {
+      "from": "ud1.9:3.1",
+      "to": "ud1.9:3.1",
+      "en": "He understood what this meant, and he was moved to say:",
+      "pali": "Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi:",
+      "sujato": "Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment:"
+    },
+    {
+      "from": "ud1.9:4.1",
+      "to": "ud1.9:4.4",
+      "en": "> \"Water doesn't make you pure,  \n> though many people bathe here.  \n> Whoever has truth and goodness in them  \n> is pure, and is a brahmin.\"\n\n*(Brahmins were the priestly class, born into their rank. Here the Buddha uses the word for anyone who is truly pure.)*",
+      "pali": "“Na udakena sucī hoti, bahvettha nhāyatī jano; Yamhi saccañca dhammo ca, so sucī so ca brāhmaṇo”ti.",
+      "sujato": "“Purity doesn’t come from water, no matter how many people bathe there. One who has truth and principle, they are pure, they are brahmins.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud1.9:4.5",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ud1.9:4.1",
+        "problem": "\"That's who is a brahmin\" is awkward to read aloud and turns the second of two parallel statements (he is pure, and he is a brahmin) into a separate, more emphatic claim.",
+        "pali": "so sucī so ca brāhmaṇo",
+        "before": "> \"Water doesn't make you pure,  \n> though many people bathe here.  \n> Whoever has truth and goodness in them  \n> is pure. That's who is a brahmin.\"\n\n*(Brahmins were the priestly class, born into their rank. Here the Buddha uses the word for anyone who is truly pure.)*"
+      }
+    ],
+    "open_questions": [
+      "4.3 \"dhammo\": I read this as a quality a person has, alongside truth, and wrote \"goodness\". Sujato has \"principle\". It could also mean the Buddha's teaching, or, as the commentary takes it, the realized paths and fruits of awakening.",
+      "1.3 \"antaraṭṭhake\": literally \"between the eights\", traditionally a period of about eight days at the turn of the months Māgha and Phagguna. I wrote \"the coldest part of winter\" and did not name a month or a number of days.",
+      "1.3 \"gayāyaṁ\": the Pāli only says \"at Gayā\". It may mean the river or a sacred bathing pool there, so I wrote \"the water at Gayā\". Sujato has \"the Gayā river\".",
+      "1.2 \"gayāsīse\": the Pāli doesn't say that Gayā Head is a hill. I added \"the hill called\" as a short place description. Please check that you're happy with it.",
+      "In 4.3, \"dhammo\" beside \"sacca\" is translated as \"goodness\". It could also mean the teaching, or the truth the Buddha realised. Is \"goodness\" the best choice here?",
+      "In 1.3, \"gayāyaṁ\" only says \"at Gayā\". The draft says \"the water at Gayā\", while Sujato says the Gayā river; the commentary may point to a particular river or bathing pond. Is the neutral wording best?"
+    ]
+  }
+}

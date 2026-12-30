@@ -1,0 +1,78 @@
+{
+  "uid": "ud4.7",
+  "status": "AI draft, not reviewed",
+  "title": "Sāriputta Sits Nearby",
+  "subtitle": "The Buddha sees Sāriputta sitting in meditation and speaks a short verse about a mind beyond sorrow. Told in plain modern English.",
+  "pali_name": "Sāriputtasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "peace",
+    "meditation",
+    "mindfulness",
+    "grief",
+    "solitude"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:12:33.069Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0942,
+    "output_tokens": 2484
+  },
+  "passages": [
+    {
+      "from": "ud4.7:1.1",
+      "to": "ud4.7:1.3",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery that Anāthapiṇḍika had given.\n\nSāriputta was sitting not far from him, with his legs crossed and his body straight. He wanted little and was content with what he had. He lived apart and didn't get caught up in company. He was full of energy, and devoted to training the higher mind.\n\n*(The \"higher mind\" is the mind made still and clear by deep meditation.)*",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena āyasmā sāriputto bhagavato avidūre nisinno hoti pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya appiccho santuṭṭho pavivitto asaṁsaṭṭho āraddhavīriyo adhicittamanuyutto.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Now at that time Venerable Sāriputta was sitting not far from the Buddha, cross-legged, with his body straight. He was of few wishes, content, secluded, aloof, energetic, dedicated to the higher mind."
+    },
+    {
+      "from": "ud4.7:2.1",
+      "to": "ud4.7:2.1",
+      "en": "The Buddha saw Sāriputta sitting there like that: legs crossed, body straight, wanting little, content, living apart, keeping out of company, full of energy, and devoted to training the higher mind.",
+      "pali": "Addasā kho bhagavā āyasmantaṁ sāriputtaṁ avidūre nisinnaṁ pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya appicchaṁ santuṭṭhaṁ pavivittaṁ asaṁsaṭṭhaṁ āraddhavīriyaṁ adhicittamanuyuttaṁ.",
+      "sujato": "The Buddha saw him meditating there."
+    },
+    {
+      "from": "ud4.7:3.1",
+      "to": "ud4.7:4.4",
+      "en": "Understanding what this meant, the Buddha was moved to speak this verse:\n\n> \"A sage with the higher mind, never careless,  \n> training in the ways of wisdom:  \n> no sorrows come to someone so steady,  \n> at peace, and always mindful.\"",
+      "pali": "Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Adhicetaso appamajjato, Munino monapathesu sikkhato; Sokā na bhavanti tādino, Upasantassa sadā satīmato”ti.",
+      "sujato": "Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment: “A sage of higher consciousness, diligent, training in the ways of sagacity: there are no sorrows for the unaffected, calm and ever mindful.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud4.7:4.5",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ud4.7:3.1",
+        "problem": "\"Mind is raised high\" can sound like elation or pride and hides that the verse picks up the \"higher mind\" just used of Sāriputta; the draft also moves the line about sorrows from third place to last.",
+        "pali": "Adhicetaso (echoing adhicittamanuyutto); Sokā na bhavanti tādino, / Upasantassa sadā satīmato",
+        "before": "Understanding what this meant, the Buddha was moved to speak this verse:\n\n> \"Someone whose mind is raised high, who is never careless,  \n> a sage who trains in the ways of wisdom,  \n> steady, at peace, and always mindful:  \n> for someone like this, there are no sorrows.\""
+      }
+    ],
+    "open_questions": [
+      "4.1 adhicetaso: read as 'having the higher mind', matching adhicitta in the prose, and rendered 'whose mind is raised high'. It could be tied more closely to the prose with 'higher mind'.",
+      "4.2 monapathesu: 'the ways of wisdom' follows the sense of mona as a sage's wisdom. The word is also linked with silence, so 'the ways of silence' is a possible but less well-supported reading.",
+      "4.3 tādino: literally 'such a one', used of someone unmoved by gain or loss. Rendered with both 'steady' and 'someone like this'. Sujato has 'the unaffected'.",
+      "4.3-4.4: the line about having no sorrows comes third in the Pāli. It is moved to the end here so the sentence reads easily.",
+      "1.2: 'that Anāthapiṇḍika had given' explains the Pāli 'Anāthapiṇḍika's monastery' from the well-known story of the gift. The Pāli here only has the possessive.",
+      "monapathesu (4.2): \"mona\" is the quality of a muni, a sage. It can be taken as wisdom (the commentaries' reading), sagehood, or silence. \"The ways of wisdom\" follows the commentaries, but it loses the wordplay between munino and mona.",
+      "tādino (4.3): literally \"such a one\", used of someone who stays the same whatever happens. \"Steady\" is a reasonable choice, but a reader of Pāli should confirm it over \"unaffected\" or simply \"someone like this\"."
+    ]
+  }
+}

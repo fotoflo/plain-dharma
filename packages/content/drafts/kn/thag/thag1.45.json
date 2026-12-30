@@ -1,0 +1,59 @@
+{
+  "uid": "thag1.45",
+  "status": "AI draft, not reviewed",
+  "title": "Like a Horse That Stumbles",
+  "subtitle": "A short verse by the monk Ramaṇīyavihārin about losing your footing and finding it again. Told in plain modern English.",
+  "pali_name": "Ramaṇīyavihārittheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "effort",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:10:19.366Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0737,
+    "output_tokens": 2103
+  },
+  "passages": [
+    {
+      "from": "thag1.45:1.1",
+      "to": "thag1.45:1.4",
+      "en": "> \"A fine, well-bred animal stumbles,  \n> then finds its footing again.  \n> It's the same with someone who sees clearly,  \n> a follower of the fully awakened Buddha.\"",
+      "pali": "“Yathāpi bhaddo ājañño, khalitvā patitiṭṭhati; Evaṁ dassanasampannaṁ, sammāsambuddhasāvakan”ti.",
+      "sujato": "Though a fine thoroughbred may stumble, it soon stands firm again. Even so is one accomplished in vision, a disciple of the Buddha."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.45:1.5",
+      "pali": "… Ramaṇīyavihāritthero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.45:1.1",
+        "problem": "\"Horse\" is added, since the Pāli says only a fine animal of good breeding (elsewhere in these verses the same phrase is used of a plough ox), and \"fine thoroughbred\" and \"stand firm again\" repeat Sujato's wording.",
+        "pali": "bhaddo ājañño, khalitvā patitiṭṭhati",
+        "before": "> \"A fine thoroughbred horse can stumble,  \n> then stand firm again.  \n> It's the same with someone who sees clearly,  \n> a follower of the fully awakened Buddha.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli puts 'dassanasampannaṁ' and 'sammāsambuddhasāvakaṁ' in the accusative with no verb. A verb such as 'remember me as' or 'know' may be implied (compare the similar verse at Thag 2.27, which has 'dhāretha maṁ'). I translated it as a general statement, as Sujato does, and did not supply a verb.",
+      "'Dassanasampanna' (accomplished in vision) usually refers to someone who has reached at least stream-entry. 'Someone who sees clearly' follows the house wording but does not show that technical sense. A note could be added if wanted.",
+      "'Ājañña' means a thoroughbred and does not name the animal. It can be used of horses, bulls or elephants. I added 'horse' for clarity, but the closely related verse at Thag 2.27 may point to a bull, so please check this choice.",
+      "Is the animal (bhaddo ājañño) a horse or an ox? The verse doesn't say. Thag 1.16 uses the same phrase of a plough animal, and the commentary's background story, as I recall it, is about a cart ox that stumbles; please check it. The title \"Like a Horse That Stumbles\" has the same problem as the passage. If the horse can't be confirmed, a neutral title such as \"Finding Your Footing Again\" would be safer.",
+      "Dassanasampannaṁ and sammāsambuddhasāvakaṁ are accusative with no verb. A fuller parallel verse in the Theragāthā continues with \"ājānīyaṁ maṁ dhāretha\" (\"remember me as a thoroughbred\"), so the monk may be speaking about himself here. The draft reads it as a general statement, as Sujato does. Should the implied \"remember me\" be shown?"
+    ]
+  }
+}

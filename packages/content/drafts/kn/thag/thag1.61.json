@@ -1,0 +1,57 @@
+{
+  "uid": "thag1.61",
+  "status": "AI draft, not reviewed",
+  "title": "Who Sees Whom",
+  "subtitle": "A four-line poem by the monk Vappa about people who see and people who don't. Told in plain modern English.",
+  "pali_name": "Vappattheragāthā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:10:56.557Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.056,
+    "output_tokens": 1263
+  },
+  "passages": [
+    {
+      "from": "thag1.61:1.1",
+      "to": "thag1.61:1.4",
+      "en": "> \"Someone who sees can see who else sees,  \n> and can see who doesn't.  \n> Someone who doesn't see can't see who else doesn't,  \n> and can't see who does.\"",
+      "pali": "“Passati passo passantaṁ, apassantañca passati; Apassanto apassantaṁ, passantañca na passatī”ti.",
+      "sujato": "One who sees sees those who see and those who don’t. One who doesn’t see sees neither."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.61:1.5",
+      "pali": "… Vappo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.61:1.1",
+        "problem": "The poem uses one verb, \"see\", all the way through, but the draft changes it to \"can tell\" for the main verb of every line, which narrows the meaning to judging people and loses the play on the word.",
+        "pali": "Passati passo passantaṁ, apassantañca passati; Apassanto apassantaṁ, passantañca na passati",
+        "before": "> \"Someone who sees can tell who else sees,  \n> and can tell who doesn't.  \n> Someone who doesn't see can't tell who else doesn't,  \n> and can't tell who does.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli uses one plain verb, passati ('sees'), throughout and never says what is seen. The traditional reading is seeing the truth of the teaching. The translation leaves this unstated.",
+      "The Pāli says literally that one who sees 'sees' the seeing and the unseeing person. 'Can tell who sees' takes this as recognizing what kind of person someone is, which is the likely sense but slightly more specific than the bare verb.",
+      "The verse itself does not name its speaker. Vappa comes from the title line (Vappattheragāthā), so he is named only in the subtitle.",
+      "The verse never says what is seen. Seeing here is probably seeing the truth, so that the wise recognise both the wise and the unwise. The translation leaves this open, as the Pāli does. Should an italic note explain it?"
+    ]
+  }
+}

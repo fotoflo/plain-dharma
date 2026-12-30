@@ -1,0 +1,87 @@
+{
+  "uid": "sn35.99",
+  "status": "AI draft, not reviewed",
+  "title": "Focus Deeply and See Things as They Are",
+  "subtitle": "A short talk on what a focused mind understands about the senses. Told in plain modern English.",
+  "pali_name": "Samādhisutta",
+  "category": "Meditation",
+  "tags": [
+    "focus",
+    "impermanence",
+    "meditation",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:59:18.431Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.091,
+    "output_tokens": 2109
+  },
+  "passages": [
+    {
+      "from": "sn35.99:1.1",
+      "to": "sn35.99:1.3",
+      "en": "\"Monks, develop deep focus. A monk whose mind is deeply focused understands things as they really are.\n\n*(The Pāli word for this deep focus is samādhi, often translated as \"concentration.\")*\n\n\"What does he understand as it really is?",
+      "pali": "“Samādhiṁ, bhikkhave, bhāvetha. Samāhito, bhikkhave, bhikkhu yathābhūtaṁ pajānāti. Kiñca yathābhūtaṁ pajānāti?",
+      "sujato": "“Mendicants, develop immersion. A mendicant who has immersion truly understands. What do they truly understand?"
+    },
+    {
+      "from": "sn35.99:1.4",
+      "to": "sn35.99:1.8",
+      "en": "\"He understands, as it really is, that the eye doesn't last. The things it sees don't last. The awareness that comes with seeing doesn't last. The eye's contact with what it sees doesn't last. And whatever he feels because of that contact, pleasant, painful, or neutral, doesn't last either.\n\n\"He understands the same about the ear and sounds, the nose and smells, the tongue and tastes, and the body and what it touches. In each case, the awareness, the contact, and whatever he feels because of that contact don't last.",
+      "pali": "‘Cakkhu aniccan’ti yathābhūtaṁ pajānāti; ‘rūpā aniccā’ti yathābhūtaṁ pajānāti; ‘cakkhuviññāṇaṁ aniccan’ti yathābhūtaṁ pajānāti; ‘cakkhusamphasso anicco’ti yathābhūtaṁ pajānāti. ‘Yampidaṁ cakkhusamphassapaccayā uppajjati vedayitaṁ sukhaṁ vā dukkhaṁ vā adukkhamasukhaṁ vā tampi aniccan’ti yathābhūtaṁ pajānāti …pe…",
+      "sujato": "They truly understand that the eye is impermanent. They truly understand that sights … eye consciousness … eye contact … the pleasant, painful, or neutral feeling that arises dependent on eye contact is impermanent. …"
+    },
+    {
+      "from": "sn35.99:1.9",
+      "to": "sn35.99:1.13",
+      "en": "\"He understands, as it really is, that the mind doesn't last. The thoughts it knows don't last. The awareness that comes with thinking doesn't last. The mind's contact with its thoughts doesn't last. And whatever he feels because of that contact, pleasant, painful, or neutral, doesn't last either.",
+      "pali": "‘mano aniccan’ti yathābhūtaṁ pajānāti. Dhammā … manoviññāṇaṁ … manosamphasso … ‘yampidaṁ manosamphassapaccayā uppajjati vedayitaṁ sukhaṁ vā dukkhaṁ vā adukkhamasukhaṁ vā tampi aniccan’ti yathābhūtaṁ pajānāti.",
+      "sujato": "They truly understand that the mind is impermanent. They truly understand that ideas … mind consciousness … mind contact … the pleasant, painful, or neutral feeling that arises dependent on mind contact is impermanent."
+    },
+    {
+      "from": "sn35.99:1.14",
+      "to": "sn35.99:1.15",
+      "en": "\"Monks, develop deep focus. A monk whose mind is deeply focused understands things as they really are.\"",
+      "pali": "Samādhiṁ, bhikkhave, bhāvetha. Samāhito, bhikkhave, bhikkhu yathābhūtaṁ pajānātī”ti.",
+      "sujato": "Mendicants, develop immersion. A mendicant who has immersion truly understands.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn35.99:1.16",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn35.99:1.1",
+        "problem": "\"Learn to focus deeply\" turns an instruction to develop and build up deep focus into one about learning a skill for the first time.",
+        "pali": "Samādhiṁ, bhikkhave, bhāvetha.",
+        "before": "\"Monks, learn to focus deeply. A monk whose mind is deeply focused understands things as they really are.\n\n*(The Pāli word for this deep focus is samādhi, often translated as \"concentration.\")*\n\n\"What does he understand as it really is?"
+      },
+      {
+        "from": "sn35.99:1.14",
+        "problem": "The closing line repeats the opening instruction word for word in the Pāli, so it needs the same fix: \"develop\", not \"learn to\".",
+        "pali": "Samādhiṁ, bhikkhave, bhāvetha.",
+        "before": "\"Monks, learn to focus deeply. A monk whose mind is deeply focused understands things as they really are.\""
+      }
+    ],
+    "open_questions": [
+      "Anicca is given as \"doesn't last\". The published talks also use \"something that changes\" (Not-Self). Confirm which wording the site prefers.",
+      "Dhammā as the object of the mind (1.10) is given as \"thoughts\", matching the Fire Sermon. The Pāli term is wider and can cover anything the mind knows.",
+      "The Pāli abbreviates the ear, nose, tongue and body with …pe… (1.8). They are filled in here in shortened form, following the standard pattern.",
+      "In 1.10, dhammā as the objects of the mind is translated \"the thoughts it knows\". The Pāli word can cover anything the mind takes as its object, not only thoughts. Is \"thoughts\" wide enough here?"
+    ]
+  }
+}

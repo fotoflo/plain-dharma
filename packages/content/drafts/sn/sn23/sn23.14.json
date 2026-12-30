@@ -1,0 +1,66 @@
+{
+  "uid": "sn23.14",
+  "status": "AI draft, not reviewed",
+  "title": "What It Means to Be Bound to Change",
+  "subtitle": "A monk named Rādha asks the Buddha what it is that can't last. Told in plain modern English.",
+  "pali_name": "Aniccadhammasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:21:33.550Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0706,
+    "output_tokens": 1619
+  },
+  "passages": [
+    {
+      "from": "sn23.14:1.1",
+      "to": "sn23.14:1.4",
+      "en": "The Buddha was at Sāvatthī. A monk named Rādha, sitting to one side, said to him:\n\n\"Sir, people say 'bound to change, bound to change.' What is it that's bound to change?\"",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho āyasmā rādho bhagavantaṁ etadavoca: “‘aniccadhammo, aniccadhammo’ti, bhante, vuccati. Katamo nu kho, bhante, aniccadhammo”ti?",
+      "sujato": "At Sāvatthī. Seated to one side, Venerable Rādha said to the Buddha: “Sir, they speak of having ‘impermanent nature’. What is of impermanent nature?”"
+    },
+    {
+      "from": "sn23.14:1.5",
+      "to": "sn23.14:1.5",
+      "en": "\"The body is bound to change, Rādha. Feelings are bound to change. Perceptions are bound to change. Impulses are bound to change. Awareness is bound to change.",
+      "pali": "“Rūpaṁ kho, rādha, aniccadhammo, vedanā aniccadhammo, saññā aniccadhammo, saṅkhārā aniccadhammo, viññāṇaṁ aniccadhammo.",
+      "sujato": "“Rādha, form, feeling, perception, choices, and consciousness are of impermanent nature."
+    },
+    {
+      "from": "sn23.14:1.6",
+      "to": "sn23.14:1.7",
+      "en": "\"When a well-taught student of the noble ones sees this, they lose their fascination with the body, feelings, perceptions, impulses, and awareness. Losing that fascination, their desire fades away. When it fades, they're free. And when they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "Evaṁ passaṁ …pe… nāparaṁ itthattāyāti pajānātī”ti.",
+      "sujato": "Seeing this … They understand: ‘… there is nothing further for this place.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn23.14:1.8",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli abbreviates the ending (Evaṁ passaṁ …pe… nāparaṁ itthattāyāti pajānātī). It is filled in here from the standard passage used across this collection: sutavā ariyasāvako … nibbindati, virajjati, vimuccati, then the knowledge of being free.",
+      "Aniccadhammo is literally 'of impermanent nature' or 'liable to impermanence.' 'Bound to change' matches the wording of the published Not-Self talk, but neighbouring talks in this chapter ask about anicca, vayadhamma (liable to vanish) and similar terms, so the wording should be kept distinct across the set.",
+      "Nāparaṁ itthattāya is literally close to 'nothing further for this state of existence.' The house wording 'there is no more becoming' is kept to match the published talks.",
+      "Nibbindati is given as 'lose their fascination.' Other choices are 'grow disillusioned' or 'turn away.'",
+      "\"Aniccadhammo\" is rendered \"bound to change\". It literally means \"having an impermanent nature\", so \"bound not to last\" is also possible. Whichever is chosen should stay distinct from the wording used for the neighbouring talks in this chapter on anicca (SN 23.13) and on things bound to end, vanish or cease (khayadhamma, vayadhamma, nirodhadhamma)."
+    ]
+  }
+}

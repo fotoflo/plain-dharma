@@ -1,0 +1,74 @@
+{
+  "uid": "an3.46",
+  "status": "AI draft, not reviewed",
+  "title": "When Good Monks and Nuns Live Nearby",
+  "subtitle": "Three ways the people of a town or village make merit when good monks and nuns live nearby. Told in plain modern English.",
+  "pali_name": "Sīlavantasutta",
+  "category": "Everyday life",
+  "tags": [
+    "karma",
+    "community"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T21:10:46.786Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0808,
+    "output_tokens": 2241
+  },
+  "passages": [
+    {
+      "from": "an3.46:1.1",
+      "to": "an3.46:1.4",
+      "en": "\"Monks, say there are people who have left home for the holy life, and they live good, moral lives. They stay near a town or village and depend on it. Then the people of that place make a lot of merit in three ways. Which three?\n\n1. With their bodies\n2. With their words\n3. With their minds\n\n*(Merit is the good that comes from good actions, in this life and in lives to come.)*",
+      "pali": "“Yaṁ, bhikkhave, sīlavanto pabbajitā gāmaṁ vā nigamaṁ vā upanissāya viharanti. Tattha manussā tīhi ṭhānehi bahuṁ puññaṁ pasavanti. Katamehi tīhi? Kāyena, vācāya, manasā.",
+      "sujato": "“Mendicants, when ethical renunciates are supported by a town or village, the people there brim with much merit in three ways. What three? By way of body, speech, and mind."
+    },
+    {
+      "from": "an3.46:1.5",
+      "to": "an3.46:1.6",
+      "en": "\"Monks, when good, moral people who have left home for the holy life stay near a town or village and depend on it, these are the three ways the people of that place make a lot of merit.\"",
+      "pali": "Yaṁ, bhikkhave, sīlavanto pabbajitā gāmaṁ vā nigamaṁ vā upanissāya viharanti. Tattha manussā imehi tīhi ṭhānehi bahuṁ puññaṁ pasavantī”ti.",
+      "sujato": "When ethical renunciates are supported by a town or village, the people there brim with much merit in these three ways.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.46:1.7",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an3.46:1.1",
+        "problem": "The meaning is right, but the opening sentence is stiff and hard to follow on a first reading, because two inserted clauses separate the subject from its verb.",
+        "pali": "sīlavanto pabbajitā gāmaṁ vā nigamaṁ vā upanissāya viharanti. Tattha manussā tīhi ṭhānehi bahuṁ puññaṁ pasavanti.",
+        "before": "\"Monks, when people who have left home for the holy life, and who live by good moral rules, stay near a town or village and depend on it, the people there make a lot of merit in three ways. Which three?\n\n1. With their bodies\n2. With their words\n3. With their minds\n\n*(Merit is the good that comes from good actions, in this life and in lives to come.)*"
+      },
+      {
+        "from": "an3.46:1.5",
+        "problem": "It has the same overloaded sentence as the opening, and it drops the repeated address to the monks.",
+        "pali": "Yaṁ, bhikkhave, sīlavanto pabbajitā gāmaṁ vā nigamaṁ vā upanissāya viharanti. Tattha manussā imehi tīhi ṭhānehi bahuṁ puññaṁ pasavantī",
+        "before": "\"When people who have left home for the holy life, and who live by good moral rules, stay near a town or village and depend on it, these are the three ways the people there make a lot of merit.\""
+      }
+    ],
+    "open_questions": [
+      "\"Pabbajitā\" means people who have \"gone forth\" from home life. The Pāli doesn't limit it to Buddhist monks and nuns, so the talk itself says \"people who have left home for the holy life\". The title and subtitle use \"monks and nuns\" for short. Is that acceptable?",
+      "\"Upanissāya viharanti\" can mean living near a place, depending on it for support, or both. The draft keeps both senses, while Sujato has only \"supported by\".",
+      "The Pāli doesn't say what the townspeople do with body, speech and mind. The draft leaves this unexplained.",
+      "\"Puñña\" is kept as \"merit\" with a short note, since the house word list doesn't cover it. Is there a preferred plain word?",
+      "The source names no speaker or setting. Only the address \"bhikkhave\" (\"Monks\") shows who is being spoken to, so no \"The Buddha said\" line was added.",
+      "The title and subtitle say \"monks and nuns\", but the Pāli has only \"sīlavanto pabbajitā\", moral people who have gone forth. Is \"monks and nuns\" acceptable there, or should it be the broader \"people who have left home\"?",
+      "The Pāli does not say what the townspeople do with body, speech and mind to make merit. Should a short note explain this from the commentary, or should the talk stay as bare as the original?"
+    ]
+  }
+}

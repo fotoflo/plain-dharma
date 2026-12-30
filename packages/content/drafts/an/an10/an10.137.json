@@ -1,0 +1,86 @@
+{
+  "uid": "an10.137",
+  "status": "AI draft, not reviewed",
+  "title": "What Helps and What Harms",
+  "subtitle": "The Buddha lists ten things that do harm when they're wrong, and the same ten that help when they're right. Told in plain modern English.",
+  "pali_name": "Atthasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:55:24.503Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0983,
+    "output_tokens": 2961
+  },
+  "passages": [
+    {
+      "from": "an10.137:1.1",
+      "to": "an10.137:1.2",
+      "en": "\"Monks, I'll teach you what helps and what harms. Listen closely, and I'll tell you.",
+      "pali": "“Atthañca vo, bhikkhave, desessāmi anatthañca. Taṁ suṇātha …pe…",
+      "sujato": "“I will teach you the beneficial and the harmful. …"
+    },
+    {
+      "from": "an10.137:1.3",
+      "to": "an10.137:1.5",
+      "en": "\"And what harms, monks?\n\n1. Seeing things wrongly\n2. Living with the wrong intention\n3. Speaking wrongly\n4. Acting wrongly\n5. Earning a living the wrong way\n6. Making the wrong kind of effort\n7. Being mindful in the wrong way\n8. Focusing in the wrong way\n9. Wrong knowledge\n10. Wrong freedom\n\n\"That, monks, is what's called harmful.",
+      "pali": "katamo ca, bhikkhave, anattho? Micchādiṭṭhi …pe… micchāvimutti— ayaṁ vuccati, bhikkhave, anattho.",
+      "sujato": "And what is the harmful? Wrong view, wrong purpose, wrong speech, wrong action, wrong livelihood, wrong effort, wrong mindfulness, wrong immersion, wrong knowledge, and wrong freedom. This is called the harmful."
+    },
+    {
+      "from": "an10.137:1.6",
+      "to": "an10.137:1.8",
+      "en": "\"And what helps, monks?\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n9. Right knowledge\n10. Right freedom\n\n\"That, monks, is what's called helpful.\"\n\n*(The first eight are often called the Noble Eightfold Path.)*",
+      "pali": "Katamo ca, bhikkhave, attho? Sammādiṭṭhi …pe… sammāvimutti— ayaṁ vuccati, bhikkhave, attho”ti.",
+      "sujato": "And what is the beneficial? Right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, right immersion, right knowledge, and right freedom. This is called the beneficial.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.137:1.9",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.137:1.1",
+        "problem": "The closing quote mark ends the Buddha's speech here, but he goes on speaking in the next passage, so the quote should stay open.",
+        "pali": "Taṁ suṇātha …pe… katamo ca, bhikkhave, anattho?",
+        "before": "\"Monks, I'll teach you what helps and what harms. Listen closely, and I'll tell you.\""
+      },
+      {
+        "from": "an10.137:1.3",
+        "problem": "\"This is called what harms\" is stiff and hard to follow, and the list mixes plain wording with stock terms like \"Wrong speech\" and \"Wrong mindfulness\", so it doesn't line up with the plain list of opposites that follows.",
+        "pali": "Micchādiṭṭhi …pe… micchāvimutti— ayaṁ vuccati, bhikkhave, anattho.",
+        "before": "\"What harms, monks?\n\n1. Seeing things wrongly\n2. Living with the wrong intention\n3. Wrong speech\n4. Acting wrongly\n5. Earning a living the wrong way\n6. Wrong effort\n7. Wrong mindfulness\n8. Focusing in the wrong way\n9. Wrong knowledge\n10. Wrong freedom\n\n\"This is called what harms."
+      },
+      {
+        "from": "an10.137:1.6",
+        "problem": "\"This is called what helps\" is stiff English, and the address to the monks in the closing line was dropped.",
+        "pali": "ayaṁ vuccati, bhikkhave, attho",
+        "before": "\"And what helps, monks?\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n9. Right knowledge\n10. Right freedom\n\n\"This is called what helps.\"\n\n*(The first eight are often called the Noble Eightfold Path.)*"
+      }
+    ],
+    "open_questions": [
+      "Attha can mean benefit, goal, or meaning, and anattha its opposite. This version follows the sense of benefit and harm, as Sujato does. 'What helps' and 'what harms' are close to the house words for kusala and akusala, which are the subject of a neighbouring talk, so the wording may need to be kept distinct across the series.",
+      "The Pāli abbreviates both lists (…pe…) and names only the first and last items. The ten have been filled in from the standard list of ten wrong and ten right factors.",
+      "The Pāli abbreviates the opening after 'Listen to this'. It has been finished with the stock phrase 'listen closely, and I'll tell you'. The monks' usual reply, 'Yes, sir', is not in the segments and has been left out.",
+      "The text does not explain wrong knowledge (micchāñāṇa) or wrong freedom (micchāvimutti), so they are left unexplained here.",
+      "Attha and anattha can mean benefit and harm, but attha can also mean 'goal' or 'meaning'. The draft's 'what helps / what harms' fits the contrast here; a Pāli reader may want to confirm it, and check that it stays distinct from the wording used for kusala and akusala in the neighbouring talks."
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "uid": "sn1.39",
+  "status": "AI draft, not reviewed",
+  "title": "The Rain God's Daughter",
+  "subtitle": "A goddess named Kokanadā lights up the forest at night and speaks to the Buddha in verse. Told in plain modern English.",
+  "pali_name": "Paṭhamapajjunnadhītusutta",
+  "category": "Life and death",
+  "tags": [
+    "gods",
+    "heaven and hell",
+    "faith",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:45:55.719Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1149,
+    "output_tokens": 3048
+  },
+  "passages": [
+    {
+      "from": "sn1.39:1.1",
+      "to": "sn1.39:1.2",
+      "en": "The Buddha was staying near Vesālī, in the Great Wood, in the hall with the peaked roof.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā vesāliyaṁ viharati mahāvane kūṭāgārasālāyaṁ.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Vesālī, at the Great Wood, in the hall with the peaked roof."
+    },
+    {
+      "from": "sn1.39:1.3",
+      "to": "sn1.39:1.4",
+      "en": "Late one night, Kokanadā, the daughter of the rain god Pajjunna, came to see him. She was dazzlingly beautiful, and her light filled the whole of the Great Wood. She bowed to the Buddha and stood to one side. Standing there, the goddess spoke these verses to him:",
+      "pali": "Atha kho kokanadā pajjunnassa dhītā abhikkantāya rattiyā abhikkantavaṇṇā kevalakappaṁ mahāvanaṁ obhāsetvā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ aṭṭhāsi. Ekamantaṁ ṭhitā kho sā devatā kokanadā pajjunnassa dhītā bhagavato santike imā gāthāyo abhāsi:",
+      "sujato": "Then, late at night, the glorious Kokanadā, Pajjunna’s daughter, lighting up the entire Great Wood, went up to the Buddha, bowed, stood to one side, and recited these verses in the Buddha’s presence:"
+    },
+    {
+      "from": "sn1.39:2.1",
+      "to": "sn1.39:2.4",
+      "en": "> \"To the Buddha, the highest of beings,  \n> staying in the wood at Vesālī,  \n> I bow down. I am Kokanadā,  \n> Kokanadā, Pajjunna's daughter.",
+      "pali": "“Vesāliyaṁ vane viharantaṁ, Aggaṁ sattassa sambuddhaṁ; Kokanadāhamasmi abhivande, Kokanadā pajjunnassa dhītā.",
+      "sujato": "“Staying in the woods of Vesālī is the Buddha, best of creation. Kokanadā am I who worships him, Kokanadā, Pajjuna’s daughter."
+    },
+    {
+      "from": "sn1.39:3.1",
+      "to": "sn1.39:3.4",
+      "en": "> \"Before, I had only heard about the teaching  \n> that the one who sees has woken up to.  \n> Now I'm here to know it for myself,  \n> as the sage who has gone the good way teaches it.",
+      "pali": "Sutameva pure āsi, Dhammo cakkhumatānubuddho; Sāhaṁ dāni sakkhi jānāmi, Munino desayato sugatassa.",
+      "sujato": "Previously I had only heard the teaching realized by the Clear-eyed One. But now I know it as a witness while the sage, the Holy One teaches."
+    },
+    {
+      "from": "sn1.39:4.1",
+      "to": "sn1.39:4.4",
+      "en": "> \"The fools who go around  \n> running down the noble teaching  \n> go to the terrible Hell of Screams  \n> and suffer there for a long, long time.",
+      "pali": "Ye keci ariyaṁ dhammaṁ, Vigarahantā caranti dummedhā; Upenti roruvaṁ ghoraṁ, Cirarattaṁ dukkhaṁ anubhavanti.",
+      "sujato": "There are simpletons who go about denouncing the teaching of the noble ones. They fall into the terrible Hell of Screams where they suffer long."
+    },
+    {
+      "from": "sn1.39:5.1",
+      "to": "sn1.39:5.4",
+      "en": "> \"But those who accept the noble teaching  \n> and are at peace in it  \n> will leave this human body behind  \n> and fill the ranks of the gods.\"",
+      "pali": "Ye ca kho ariye dhamme, Khantiyā upasamena upetā; Pahāya mānusaṁ dehaṁ, Devakāyaṁ paripūressantī”ti.",
+      "sujato": "There are those who have found  <j>acceptance and peace in the teaching of the noble ones. After giving up this human body, they swell the heavenly host.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.39:1.3",
+        "problem": "The note about Pajjunna comes between the colon and the verses it introduces, so it interrupts her speech; a few words where he is first named do the job.",
+        "pali": "kokanadā pajjunnassa dhītā ... imā gāthāyo abhāsi",
+        "before": "Late one night, Kokanadā, the daughter of Pajjunna, came to see him. She was dazzlingly beautiful, and her light filled the whole of the Great Wood. She bowed to the Buddha and stood to one side. Standing there, the goddess spoke these verses to him:\n\n*(Pajjunna is the god of rain.)*"
+      },
+      {
+        "from": "sn1.39:3.1",
+        "problem": "The last two lines reuse Sujato's wording almost word for word (\"know it as a witness while the sage, the Holy One teaches\"), and \"Holy One\" is churchy and is not what sugata literally says (\"well gone\").",
+        "pali": "Sāhaṁ dāni sakkhi jānāmi, Munino desayato sugatassa",
+        "before": "> \"Before, I had only heard about the teaching  \n> that the one who sees has woken up to.  \n> Now I know it, as a witness,  \n> while the sage, the Holy One, teaches."
+      },
+      {
+        "from": "sn1.39:5.1",
+        "problem": "\"Have acceptance and peace in the noble teaching\" is stiff and follows Sujato's \"found acceptance and peace in the teaching of the noble ones\" too closely.",
+        "pali": "ariye dhamme, Khantiyā upasamena upetā",
+        "before": "> \"But those who have acceptance and peace  \n> in the noble teaching  \n> will leave this human body behind  \n> and fill the ranks of the gods.\""
+      }
+    ],
+    "open_questions": [
+      "2.2: \"Aggaṁ sattassa sambuddhaṁ\" is read as \"the Buddha, the highest of beings\", taking the singular \"sattassa\" as collective. This agrees with Sujato's \"best of creation\".",
+      "3.2: \"cakkhumatānubuddho\" is read as \"cakkhumatā anubuddho\", the teaching understood by the one with eyes, meaning the Buddha. \"The one who sees\" is a plain rendering of that title.",
+      "5.2: \"Khantiyā upasamena upetā\" could mean having acceptance of the noble teaching along with peace, or having patience and peace in relation to it. \"Khanti\" covers both patience and acceptance. The draft uses \"acceptance\", as Sujato does.",
+      "1.3: The note calling Pajjunna the god of rain is not in this text. It rests on the name (Sanskrit Parjanya) and on his usual role in Pāli literature. The title depends on it too.",
+      "sn1.39:5.2: khantiyā is taken here as acceptance of the noble teaching, but it can also mean patience as a quality of character (\"those who have patience and calm\"). Which reading should the talk follow?",
+      "sn1.39:3.4: sugata (literally \"well gone\") is given as \"who has gone the good way\". Is there a preferred house wording for this title of the Buddha?",
+      "sn1.39:4.1 and 5.1: ariya dhamma can mean \"the noble teaching\" or \"the teaching of the noble ones\". The draft uses the first; please confirm."
+    ]
+  }
+}

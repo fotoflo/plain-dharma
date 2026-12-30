@@ -46,6 +46,8 @@ export function Footer() {
           <Link href="/remix">{s.footer.remixLink}</Link>
           {/* EN-only, like Remix. */}
           <Link href="/more-suttas" className="whitespace-nowrap">{s.footer.moreSuttasLink}</Link>
+          {/* EN-only: machine drafts, marked "AI draft, not reviewed" wherever they show. */}
+          <Link href="/drafts" className="whitespace-nowrap">AI drafts</Link>
           {/* Quotes are EN-only too: the graphics are English. */}
           <Link href="/quotes">{s.footer.quotesLink}</Link>
           {/* /print DOES have a ZH twin — the copy-shop spec is the one thing a

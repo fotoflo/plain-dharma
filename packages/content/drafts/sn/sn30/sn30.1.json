@@ -1,0 +1,72 @@
+{
+  "uid": "sn30.1",
+  "status": "AI draft, not reviewed",
+  "title": "Four Ways Supaṇṇas Are Born",
+  "subtitle": "The Buddha lists the four ways that supaṇṇas, great mythical birds, come to be born. Told in plain modern English.",
+  "pali_name": "Suddhikasutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:37:26.672Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0762,
+    "output_tokens": 2076
+  },
+  "passages": [
+    {
+      "from": "sn30.1:1.1",
+      "to": "sn30.1:1.3",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, there are four ways that supaṇṇas are born. Which four?\n\n*(In these talks, supaṇṇas are huge, powerful birds. They're also called garuḍas.)*",
+      "pali": "Sāvatthinidānaṁ. “Catasso imā, bhikkhave, supaṇṇayoniyo. Katamā catasso?",
+      "sujato": "At Sāvatthī. “Mendicants, phoenixes reproduce in these four ways. What four?"
+    },
+    {
+      "from": "sn30.1:1.4",
+      "to": "sn30.1:1.5",
+      "en": "1. Some supaṇṇas are born from eggs.\n2. Some are born from a womb.\n3. Some are born from moisture.\n4. Some are born by simply appearing.\n\n\"Those are the four ways that supaṇṇas are born.\"",
+      "pali": "Aṇḍajā supaṇṇā, jalābujā supaṇṇā, saṁsedajā supaṇṇā, opapātikā supaṇṇā— imā kho, bhikkhave, catasso supaṇṇayoniyo”ti.",
+      "sujato": "Phoenixes are born from eggs, from a womb, from moisture, or spontaneously. These are the four ways that phoenixes reproduce.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn30.1:1.6",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn30.1:1.1",
+        "problem": "The note calls supaṇṇas creatures of \"Indian myth\", which explains them away, while the Buddha speaks of them as real beings with real ways of being born.",
+        "pali": "Catasso imā, bhikkhave, supaṇṇayoniyo",
+        "before": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, there are four ways that supaṇṇas are born. Which four?\n\n*(Supaṇṇas are huge, powerful birds in Indian myth, also called garuḍas.)*"
+      },
+      {
+        "from": "sn30.1:1.4",
+        "problem": "The fourth item adds an explanation, \"without egg, womb, or moisture\", that the Pāli does not give, and it drops the idea of being born that all four items share.",
+        "pali": "opapātikā supaṇṇā",
+        "before": "1. Some supaṇṇas are born from eggs.\n2. Some are born from a womb.\n3. Some are born from moisture.\n4. Some appear all at once, without egg, womb, or moisture.\n\n\"Those are the four ways that supaṇṇas are born.\""
+      }
+    ],
+    "open_questions": [
+      "supaṇṇa: kept in Pāli with a short note, since these are the garuḍas of Indian myth. Sujato has \"phoenixes\", but the phoenix of Western myth is a different bird that is reborn from its ashes, which could mislead in a talk about birth. Should the site use \"supaṇṇas\", \"garuḍas\", or an English word throughout SN 30?",
+      "opapātikā: usually translated \"spontaneously born\". The Pāli has only this one word. \"Appear all at once, without egg, womb, or moisture\" spells out its meaning by contrast with the other three.",
+      "yoni can mean womb, origin, or kind of birth. It is read here as \"way of being born\", which fits the four items listed.",
+      "Sāvatthinidānaṁ is only a short tag for the setting. It is filled out as \"The Buddha was staying at Sāvatthī, and he said to the monks\", with the audience taken from \"bhikkhave\".",
+      "The subtitle calls supaṇṇas \"great mythical birds\". Should \"mythical\" be cut, for example to \"supaṇṇas, huge and powerful birds\", so that it does not explain them away?",
+      "Opapātikā is given as \"born by simply appearing\". Is that the best plain wording for spontaneous birth, and should it match the wording used wherever the four kinds of birth appear in other talks?"
+    ]
+  }
+}

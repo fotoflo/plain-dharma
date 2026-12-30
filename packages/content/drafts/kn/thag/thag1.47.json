@@ -1,0 +1,60 @@
+{
+  "uid": "thag1.47",
+  "status": "AI draft, not reviewed",
+  "title": "Ujjaya's Verse",
+  "subtitle": "A monk named Ujjaya honors the Buddha in a single verse. Told in plain modern English.",
+  "pali_name": "Ujjayattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "faith"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:10:22.019Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0661,
+    "output_tokens": 1747
+  },
+  "passages": [
+    {
+      "from": "thag1.47:1.1",
+      "to": "thag1.47:1.4",
+      "en": "> \"Buddha, hero, I bow to you.  \n> You are completely free, in every way.  \n> Living by your teaching,  \n> I live with nothing left that clouds the mind.\"",
+      "pali": "“Namo te buddha vīratthu, vippamuttosi sabbadhi; Tuyhāpadāne viharaṁ, viharāmi anāsavo”ti.",
+      "sujato": "Homage to you, O Buddha, O hero, freed in every way! Meditating in the fruits of your practice, I live without defilements."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.47:1.5",
+      "pali": "… Ujjayo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.47:1.1",
+        "problem": "\"What you taught us\" adds an \"us\" that is not in the Pāli, where the monk speaks only of the Buddha (\"your\") and himself (\"I live\").",
+        "pali": "Tuyhāpadāne viharaṁ, viharāmi anāsavo",
+        "before": "> \"Buddha, hero, I bow to you.  \n> You are completely free, in every way.  \n> Living by what you taught us,  \n> I live with nothing left that clouds the mind.\""
+      }
+    ],
+    "open_questions": [
+      "tuyhāpadāne (1.3): apadāna is uncertain here. It can mean instruction or advice (compare ovāda), which is the reading chosen, 'what you taught us'. It can also mean a legacy or great deed, or the reaping of a result, which is closer to Sujato's 'fruits of your practice'.",
+      "viharaṁ (1.3): Sujato takes this as 'meditating'. The draft keeps the plain sense, 'living', since the same verb is repeated in 1.4.",
+      "anāsavo (1.4): literally 'without āsavas', the deep tendencies whose ending marks full awakening. There is no house word for this, so 'nothing left that clouds the mind' is a plain paraphrase that needs an editor's check.",
+      "sabbadhi (1.2): it can mean 'everywhere' or 'in every respect'. The draft uses 'in every way'.",
+      "What does apadāna mean in \"tuyhāpadāne\"? It could be the Buddha's teaching or instruction, the path he himself walked, or the fruits of his practice (Sujato). The text here follows the first, but \"Following the path you walked\" is also possible.",
+      "Is \"nothing left that clouds the mind\" strong enough for anāsavo? The word means that the āsavas are gone, which is a claim to full awakening, and a reader may miss that. A short italic note could say so."
+    ]
+  }
+}

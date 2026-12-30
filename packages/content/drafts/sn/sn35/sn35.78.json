@@ -1,0 +1,69 @@
+{
+  "uid": "sn35.78",
+  "status": "AI draft, not reviewed",
+  "title": "Rādha and What Isn't You",
+  "subtitle": "The Buddha tells a monk named Rādha to give up desire for everything that isn't his self. Told in plain modern English.",
+  "pali_name": "Rādhaanattasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "not-self",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:55:48.128Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0698,
+    "output_tokens": 1477
+  },
+  "passages": [
+    {
+      "from": "sn35.78:1.1",
+      "to": "sn35.78:1.2",
+      "en": "\"Rādha,\" said the Buddha, \"when something isn't your self, you should give up your desire for it. And what isn't your self?",
+      "pali": "“Yo kho, rādha, anattā tatra te chando pahātabbo. Ko ca, rādha, anattā?",
+      "sujato": "“Rādha, you should give up desire for what is not-self. …”"
+    },
+    {
+      "from": "sn35.78:1.3",
+      "to": "sn35.78:1.7",
+      "en": "\"Your eyes aren't your self. Give up your desire for them.\n\n\"The things you see aren't your self. The awareness that comes with seeing isn't your self. The contact between them isn't your self. And whatever you feel because of that contact, pleasant, painful, or neutral, isn't your self either. Give up your desire for all of it.\n\n\"It's the same with your ears and sounds, your nose and smells, your tongue and tastes, and your body and what it touches. It's the same with the awareness, the contact, and the feelings that come with each of them. None of it is your self. Give up your desire for all of it.",
+      "pali": "Cakkhu kho, rādha, anattā. Tatra te chando pahātabbo. Rūpā … cakkhuviññāṇaṁ … cakkhusamphasso … yampidaṁ cakkhusamphassapaccayā …pe…",
+      "sujato": ""
+    },
+    {
+      "from": "sn35.78:1.8",
+      "to": "sn35.78:1.12",
+      "en": "\"Your mind isn't your self. The things you think about aren't your self. The awareness that comes with thinking isn't your self. The contact between them isn't your self. And whatever you feel because of that contact, pleasant, painful, or neutral, isn't your self either. Give up your desire for all of it.\"",
+      "pali": "mano anattā … dhammā … manoviññāṇaṁ … manosamphasso … yampidaṁ manosamphassapaccayā uppajjati vedayitaṁ sukhaṁ vā dukkhaṁ vā adukkhamasukhaṁ vā tampi anattā. Tatra te chando pahātabbo.",
+      "sujato": ""
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn35.78:1.13",
+      "pali": "Yo kho, rādha, anattā tatra te chando pahātabbo”ti."
+    },
+    {
+      "id": "sn35.78:1.14",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli abbreviates the ear, nose, tongue, and body with '…pe…' at 1.7. They are filled in here in shortened form, following the standard six-sense pattern.",
+      "'Anattā' is translated 'isn't your self', to match the published talks. The Pāli has no 'your': it says only 'not-self' or 'not a self'.",
+      "'Dhammā' at 1.9, the objects of the mind, is translated 'the things you think about'. The Pāli term is broader and covers anything the mind can be aware of.",
+      "The segments given have no opening scene and don't name the speaker. 'Said the Buddha' is supplied from the setting of the neighbouring talks to Rādha, and the subtitle's description of Rādha as a monk also comes from outside this text."
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "uid": "an7.76",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Things That Make an Expert in the Monks' Rules",
+  "subtitle": "The Buddha lists what a monk needs to be an expert in the rules, from knowing what breaks them to freeing his own mind. Told in plain modern English.",
+  "pali_name": "Dutiyavinayadharasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "wisdom",
+    "meditation",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:56:35.933Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.095,
+    "output_tokens": 2501
+  },
+  "passages": [
+    {
+      "from": "an7.76:1.1",
+      "to": "an7.76:1.2",
+      "en": "The Buddha said to the monks:\n\n\"A monk who has seven things is an expert in the monks' rules. Which seven?",
+      "pali": "“Sattahi, bhikkhave, dhammehi samannāgato bhikkhu vinayadharo hoti. Katamehi sattahi?",
+      "sujato": "“Mendicants, a mendicant with seven qualities is an expert in the monastic law. What seven?"
+    },
+    {
+      "from": "an7.76:1.3",
+      "to": "an7.76:1.9",
+      "en": "1. \"He knows what breaks the rules.\n2. \"He knows what doesn't break the rules.\n3. \"He knows which offenses are light.\n4. \"He knows which offenses are serious.\n5. \"He has learned both sets of rules well and in full detail, the one for monks and the one for nuns. He has them clearly sorted, recites them smoothly, and judges them soundly, rule by rule and phrase by phrase.\n6. \"He can enter the four stages of deep stillness whenever he wants, with no trouble or difficulty. They belong to the higher mind, and they're a happy way to live in this very life.\n7. \"He has ended his deep-rooted flaws. So in this very life he reaches a freedom of mind and a freedom through wisdom that have none of those flaws. He knows it directly, for himself, and he lives in it.",
+      "pali": "Āpattiṁ jānāti, anāpattiṁ jānāti, lahukaṁ āpattiṁ jānāti, garukaṁ āpattiṁ jānāti, ubhayāni kho panassa pātimokkhāni vitthārena svāgatāni honti suvibhattāni suppavattīni suvinicchitāni suttaso anubyañjanaso, catunnaṁ jhānānaṁ ābhicetasikānaṁ diṭṭhadhammasukhavihārānaṁ nikāmalābhī hoti akicchalābhī akasiralābhī, āsavānaṁ khayā anāsavaṁ cetovimuttiṁ paññāvimuttiṁ diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharati.",
+      "sujato": "They know what is an offense. They know what is not an offense. They know what is a light offense. They know what is a heavy offense. Both monastic codes have been passed down to them in detail, well analyzed, well mastered, well evaluated in both the rules and accompanying material. They get the four absorptions—blissful meditations in this life that belong to the higher mind—when they want, without trouble or difficulty. They realize the undefiled freedom of heart and freedom by wisdom, and live having realized it with their own insight in this very life due to the ending of defilements."
+    },
+    {
+      "from": "an7.76:1.10",
+      "to": "an7.76:1.10",
+      "en": "\"A monk who has these seven things is an expert in the monks' rules.\"\n\n*(The four stages of deep stillness are called the jhānas. The flaws are called the āsavas: wanting pleasure, wanting to go on existing, and not understanding.)*",
+      "pali": "Imehi kho, bhikkhave, sattahi dhammehi samannāgato bhikkhu vinayadharo hotī”ti.",
+      "sujato": "A mendicant with these seven qualities is an expert in the monastic law.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.76:1.11",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an7.76:1.3",
+        "problem": "Item 7 adds an explanation the Pāli does not have (\"that keep the mind trapped\"); the text only says the āsavas have ended, and the closing note already explains them.",
+        "pali": "āsavānaṁ khayā anāsavaṁ cetovimuttiṁ paññāvimuttiṁ",
+        "before": "1. \"He knows what breaks the rules.\n2. \"He knows what doesn't break the rules.\n3. \"He knows which offenses are light.\n4. \"He knows which offenses are serious.\n5. \"He has learned both sets of rules well and in full detail, the one for monks and the one for nuns. He has them clearly sorted, recites them smoothly, and judges them soundly, rule by rule and phrase by phrase.\n6. \"He can enter the four stages of deep stillness whenever he wants, with no trouble or difficulty. They belong to the higher mind, and they're a happy way to live in this very life.\n7. \"He has ended the deep-rooted flaws that keep the mind trapped. So in this very life he reaches a freedom of mind and a freedom through wisdom that have none of those flaws. He knows it directly, for himself, and he lives in it."
+      }
+    ],
+    "open_questions": [
+      "1.7 suttaso anubyañjanaso: taken as 'rule by rule and phrase by phrase'. Sujato takes it as the rules and their accompanying material. The exact sense of anubyañjana here is debated.",
+      "1.7 ubhayāni pātimokkhāni: the Pāli says only 'both Pātimokkhas'. This is taken, as is usual, to mean the monks' and the nuns' codes, and the translation spells that out.",
+      "1.9 āsava: there is no house word for this, so it is given as 'deep-rooted flaws that keep the mind trapped', with a note. The note lists the common set of three (pleasure, existence, ignorance); some texts add views as a fourth.",
+      "1.1 The Pāli starts directly with the Buddha's words. 'The Buddha said to the monks' was added to show who is speaking, as in the published talks.",
+      "1.7 suttaso anubyañjanaso: the draft reads \"rule by rule and phrase by phrase\"; Sujato takes it as the rules and their accompanying material. Which is better supported here?",
+      "1.1 vinayadharo: the draft says \"expert in the monks' rules\", but item 5 covers the nuns' code as well. Would \"expert in the monastic rules\" or \"expert in the rules\" be more exact in the title and in 1.1 and 1.10?"
+    ]
+  }
+}

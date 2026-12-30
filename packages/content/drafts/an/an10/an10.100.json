@@ -1,0 +1,97 @@
+{
+  "uid": "an10.100",
+  "status": "AI draft, not reviewed",
+  "title": "Ten Things to Give Up",
+  "subtitle": "The Buddha lists ten things that keep a person from becoming fully awakened. Told in plain modern English.",
+  "pali_name": "Abhabbasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "anger",
+    "envy",
+    "pride",
+    "desire",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:53:06.246Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0801,
+    "output_tokens": 1938
+  },
+  "passages": [
+    {
+      "from": "an10.100:1.1",
+      "to": "an10.100:1.4",
+      "en": "\"Monks, there are ten things you have to give up. If you don't, you can't become fully awakened. Which ten?\n\n1. Wanting\n2. Hatred\n3. Confusion\n4. Anger\n5. Holding grudges\n6. Belittling the good in others\n7. Setting yourself up as a rival to others\n8. Envy\n9. Stinginess\n10. Pride\n\n\"If you don't give up these ten things, you can't become fully awakened.\n\n*(The original word for being fully awakened here is \"arahatta,\" the state of an arahant: someone who is completely free and won't be born again.)*",
+      "pali": "“Dasayime, bhikkhave, dhamme appahāya abhabbo arahattaṁ sacchikātuṁ. Katame dasa? Rāgaṁ, dosaṁ, mohaṁ, kodhaṁ, upanāhaṁ, makkhaṁ, paḷāsaṁ, issaṁ, macchariyaṁ, mānaṁ— ime kho, bhikkhave, dasa dhamme appahāya abhabbo arahattaṁ sacchikātuṁ.",
+      "sujato": "“Mendicants, without giving up ten things you can’t realize perfection. What ten? Greed, hate, delusion, anger, acrimony, disdain, contempt, jealousy, stinginess, and conceit. Without giving up these ten things you can’t realize perfection."
+    },
+    {
+      "from": "an10.100:2.1",
+      "to": "an10.100:2.4",
+      "en": "\"Monks, there are ten things to give up. If you do, you can become fully awakened. Which ten? The same ten: wanting, hatred, confusion, anger, holding grudges, belittling the good in others, setting yourself up as a rival to others, envy, stinginess, and pride.\n\n\"If you give up these ten things, you can become fully awakened.\"",
+      "pali": "Dasayime, bhikkhave, dhamme pahāya bhabbo arahattaṁ sacchikātuṁ. Katame dasa? Rāgaṁ, dosaṁ, mohaṁ, kodhaṁ, upanāhaṁ, makkhaṁ, paḷāsaṁ, issaṁ, macchariyaṁ, mānaṁ— ime kho, bhikkhave, dasa dhamme pahāya bhabbo arahattaṁ sacchikātun”ti.",
+      "sujato": "After giving up ten things you can realize perfection. What ten? Greed, hate, delusion, anger, acrimony, disdain, contempt, jealousy, stinginess, and conceit. After giving up these ten things you can realize perfection.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.100:2.5",
+      "pali": "Dasamaṁ."
+    },
+    {
+      "id": "an10.100:2.6",
+      "pali": "Upālivaggo pañcamo."
+    },
+    {
+      "id": "an10.100:3.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "an10.100:3.1",
+      "pali": "Kāmabhogī bhayaṁ diṭṭhi,"
+    },
+    {
+      "id": "an10.100:3.2",
+      "pali": "vajjiyamāhituttiyā;"
+    },
+    {
+      "id": "an10.100:3.3",
+      "pali": "Kokanudo āhuneyyo,"
+    },
+    {
+      "id": "an10.100:3.4",
+      "pali": "thero upāli abhabboti."
+    },
+    {
+      "id": "an10.100:3.5",
+      "pali": "Dutiyo paṇṇāsako samatto."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.100:2.1",
+        "problem": "The opening sentence is ungrammatical (\"ten things that, once you give them up, you can become fully awakened\"), so a reader stumbles on the main point.",
+        "pali": "Dasayime, bhikkhave, dhamme pahāya bhabbo arahattaṁ sacchikātuṁ.",
+        "before": "\"There are ten things that, once you give them up, you can become fully awakened. Which ten? The same ten: wanting, hatred, confusion, anger, holding grudges, belittling the good in others, setting yourself up as a rival to others, envy, stinginess, and pride.\n\n\"Once you give up these ten things, you can become fully awakened.\""
+      }
+    ],
+    "open_questions": [
+      "makkha (an10.100:1.3, 2.3): Sujato has 'disdain'. The word is linked to smearing over or wiping out, and the commentaries explain it as running down another person's good qualities, so I used 'belittling the good in others'. Some translators take it as hypocrisy or hiding one's own faults.",
+      "paḷāsa (an10.100:1.3, 2.3): Sujato has 'contempt'. The commentaries explain it as claiming to be equal to someone better, a kind of rivalry, so I used 'setting yourself up as a rival to others'. Other translations include 'spite' and 'insolence'.",
+      "arahattaṁ sacchikātuṁ: literally 'to realize arahantship' (Sujato: 'realize perfection'). I used 'become fully awakened', following the published Kassapa talk, and added a short note giving the original term. Please check that the note is wanted.",
+      "The Pāli gives no setting and doesn't name the speaker. I left the text that way, and only the subtitle names the Buddha.",
+      "Makkha and paḷāsa are rendered \"belittling the good in others\" and \"setting yourself up as a rival to others\", following the traditional explanations. Sujato has \"disdain\" and \"contempt\". A Pāli reader should confirm these and keep them the same across other talks with this list."
+    ]
+  }
+}

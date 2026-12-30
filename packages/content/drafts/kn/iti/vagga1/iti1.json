@@ -1,0 +1,90 @@
+{
+  "uid": "iti1",
+  "status": "AI draft, not reviewed",
+  "title": "Give Up Greed",
+  "subtitle": "The Buddha names one thing to give up, and makes a promise to anyone who does. Told in plain modern English.",
+  "pali_name": "Lobhasutta",
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-27T23:45:57.845Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.4308,
+    "output_tokens": 2654
+  },
+  "category": "Working with your mind",
+  "tags": [
+    "greed",
+    "rebirth",
+    "freedom"
+  ],
+  "passages": [
+    {
+      "from": "iti1:1.1",
+      "to": "iti1:1.1",
+      "en": "The Buddha, the perfected one, said this. This is how I heard it:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti1:2.1",
+      "to": "iti1:2.5",
+      "en": "\"Monks, give up one thing, and I guarantee that you'll be non-returners.\n\n*(A non-returner is someone who will never be reborn in this world. It's the last stage before full awakening.)*\n\n\"What one thing? Greed. Give up that one thing, monks, and I guarantee that you'll be non-returners.\"",
+      "pali": "“Ekadhammaṁ, bhikkhave, pajahatha; ahaṁ vo pāṭibhogo anāgāmitāya. Katamaṁ ekadhammaṁ? Lobhaṁ, bhikkhave, ekadhammaṁ pajahatha; ahaṁ vo pāṭibhogo anāgāmitāyā”ti.",
+      "sujato": "“Mendicants, give up one thing and I guarantee you non-return. What one thing? Greed is the one thing. Give it up, and I guarantee you non-return.”"
+    },
+    {
+      "from": "iti1:2.6",
+      "to": "iti1:2.7",
+      "en": "That's what the Buddha said. And about this, it is said:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti1:3.1",
+      "to": "iti1:3.6",
+      "en": "> \"Caught up in greed,  \n> beings are reborn in a bad place.  \n> Those who see clearly  \n> understand that greed rightly, and give it up.  \n> Once they've given it up,  \n> they never come back to this world.\"",
+      "pali": "“Yena lobhena luddhāse, sattā gacchanti duggatiṁ; Taṁ lobhaṁ sammadaññāya, pajahanti vipassino; Pahāya na punāyanti, imaṁ lokaṁ kudācanan”ti.",
+      "sujato": "“When overcome by greed beings go to a bad place. Having rightly understood that greed, the discerning give it up. Once they’ve given it up, they never return to this world.”"
+    },
+    {
+      "from": "iti1:4.1",
+      "to": "iti1:4.1",
+      "en": "This too was said by the Buddha. This is how I heard it.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti1:4.2",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti1:2.6",
+        "problem": "\"There is a verse\" is not in the Pāli, which says only that \"this is said\" about the matter, so the draft added a description and dropped the verb of saying.",
+        "pali": "Tatthetaṁ iti vuccati",
+        "before": "That's what the Buddha said. And about this, there is a verse:"
+      }
+    ],
+    "open_questions": [
+      "\"Anāgāmitā\" (2.2, 2.5) is a technical term for the third of four stages of awakening. I kept \"non-returners\" and explained it in a note. The note's \"last stage before full awakening\" is background knowledge, not in this text.",
+      "\"Duggati\" (3.2) is literally \"a bad destination\", meaning a bad rebirth such as hell, the animal world, or the ghost world. I made the rebirth explicit with \"reborn in a bad place\", though the Pāli verb is just \"go\".",
+      "\"Lobha\" (2.4) is \"greed\" here. The published talks often use \"wanting\" for this idea. \"Greed\" seemed clearer as the single thing to give up, but the editor may prefer to match the other talks.",
+      "\"Vipassino\" (3.4) is \"those who see clearly\". This is close to the house phrase \"seeing clearly\" for right view, but the Pāli word is different and relates to vipassanā, insight.",
+      "\"Iti vuccati\" (2.7) is literally \"it is said thus\". I wrote \"there is a verse\" because verse follows. The Pāli doesn't say who speaks it, though the closing line attributes the matter to the Buddha.",
+      "iti1:2.7: \"iti vuccati\" is passive and names no speaker. Should the verse be left unattributed, as here, or credited to the Buddha because the closing line (\"Ayampi attho vutto bhagavatā\") says this too was spoken by him? Whatever is chosen should be used across the whole Itivuttaka, since the formula repeats.",
+      "iti1:3.5: \"Once they've given it up\" is word for word the same as Sujato's line, but it is also the plainest literal rendering of \"Pahāya\". I left it. Change it if the house rule against reusing his phrasing covers short literal matches like this."
+    ]
+  }
+}

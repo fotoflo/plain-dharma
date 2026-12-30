@@ -1,0 +1,82 @@
+{
+  "uid": "an9.52",
+  "status": "AI draft, not reviewed",
+  "title": "A Safe Place",
+  "subtitle": "One monk asks another what the Buddha meant by \"a safe place.\" Told in plain modern English.",
+  "pali_name": "Khemasutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "focus",
+    "peace",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:42:31.798Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1135,
+    "output_tokens": 3573
+  },
+  "passages": [
+    {
+      "from": "an9.52:1.1",
+      "to": "an9.52:1.2",
+      "en": "\"Friend, people talk about 'a safe place.' What did the Buddha mean by a safe place?\"",
+      "pali": "“‘Khemaṁ, kheman’ti, āvuso, vuccati. Kittāvatā nu kho, āvuso, khemaṁ vuttaṁ bhagavatā”ti?",
+      "sujato": "“Reverend, they speak of ‘a safe place’. In what way did the Buddha speak of a safe place?”"
+    },
+    {
+      "from": "an9.52:2.1",
+      "to": "an9.52:2.2",
+      "en": "\"Friend, take a monk who leaves behind the pleasures of the senses and everything harmful in the mind. He enters the first stage of deep stillness and stays there. He's still thinking and exploring, and he feels the joy and happiness that come from leaving those things behind. The Buddha called even this a safe place, but only in a limited sense.\n\n\"The same is true of each stage after that:\n\n2. The second stage of stillness, where thinking stops and there is joy and happiness.\n3. The third, where joy fades and he is balanced, mindful, and at ease.\n4. The fourth, beyond pleasure and pain, where balance makes his mindfulness pure.\n5. The state of endless space.\n6. The state of endless awareness.\n7. The state of nothing at all.\n8. The state of neither perceiving nor not perceiving.\n\n\"The Buddha called each of these a safe place, but only in a limited sense.\n\n*(Stages one to four are often called the four jhānas.)*",
+      "pali": "“Idhāvuso, bhikkhu vivicceva kāmehi …pe… paṭhamaṁ jhānaṁ upasampajja viharati. Ettāvatāpi kho, āvuso, khemaṁ vuttaṁ bhagavatā pariyāyena …pe….",
+      "sujato": "“First, take a mendicant who, quite secluded from sensual pleasures … enters and remains in the first absorption. To this extent the Buddha spoke of a safe place in a qualified sense. …"
+    },
+    {
+      "from": "an9.52:3.1",
+      "to": "an9.52:3.2",
+      "en": "\"Then, friend, a monk goes completely beyond the state of neither perceiving nor not perceiving. He enters the state where perceiving and feeling stop, and he stays there. He sees with wisdom, and the poisons in his mind come to an end. This is what the Buddha called a safe place in the full sense.\"",
+      "pali": "Puna caparaṁ, āvuso, bhikkhu sabbaso nevasaññānāsaññāyatanaṁ samatikkamma saññāvedayitanirodhaṁ upasampajja viharati, paññāya cassa disvā āsavā parikkhīṇā honti. Ettāvatāpi kho, āvuso, khemaṁ vuttaṁ bhagavatā nippariyāyenā”ti.",
+      "sujato": "Furthermore, take a mendicant who, going totally beyond the dimension of neither perception nor non-perception, enters and remains in the cessation of perception and feeling. And, having seen with wisdom, their defilements come to an end. To this extent the Buddha spoke of a safe place in a definitive sense.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an9.52:3.3",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an9.52:2.1",
+        "problem": "The list numbers the second stage as 1, and the note's \"These first four stages\" then seems to point to list items 1 to 4, which wrongly makes endless space a jhāna and leaves out the first stage.",
+        "pali": "paṭhamaṁ jhānaṁ upasampajja viharati … pariyāyena …pe…",
+        "before": "\"Friend, take a monk who leaves behind the pleasures of the senses and everything harmful in the mind. He enters the first stage of deep stillness and stays there. He's still thinking and exploring, and he feels the joy and happiness that come from leaving those things behind. The Buddha called even this a safe place, but only in a limited sense.\n\n\"The same is true of each stage after that:\n\n1. The second stage of stillness, where thinking stops and there is joy and happiness.\n2. The third, where joy fades and he is balanced, mindful, and at ease.\n3. The fourth, beyond pleasure and pain, where balance makes his mindfulness pure.\n4. The state of endless space.\n5. The state of endless awareness.\n6. The state of nothing at all.\n7. The state of neither perceiving nor not perceiving.\n\n\"The Buddha called each of these a safe place, but only in a limited sense.\n\n*(These first four stages are often called the four jhānas.)*"
+      },
+      {
+        "from": "an9.52:3.1",
+        "problem": "\"With no limits\" is an extra phrase that can be read as describing the safe place itself, while the Pāli only says the Buddha used the words without qualification.",
+        "pali": "khemaṁ vuttaṁ bhagavatā nippariyāyenā",
+        "before": "\"Then a monk goes completely beyond the state of neither perceiving nor not perceiving. He enters the state where perceiving and feeling stop, and he stays there. He sees with wisdom, and the poisons in his mind come to an end. This is what the Buddha called a safe place in the full sense, with no limits.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli names neither speaker. Nearby talks in this part of the Numbered Discourses (such as AN 9.42) have Udāyī asking and Ānanda answering, so the same pair may be meant here. I left them unnamed in the text. The subtitle calls them monks, based on the address 'āvuso' and that context.",
+      "The Pāli abbreviates everything between the first jhāna and the cessation of perception and feeling. I filled in the remaining three jhānas and the four formless states briefly from the standard sequence, along with the rest of the first jhāna formula. Please check that this is as much detail as you want.",
+      "'Āsavā' has no house word. I used 'the poisons in his mind'; other options are 'corruptions' or 'taints'.",
+      "'Pariyāyena' and 'nippariyāyena' are taken as 'in a limited sense' and 'in the full sense, with no limits'. They could also be rendered 'in a manner of speaking' and 'literally' or 'definitively'.",
+      "Khemaṁ can mean \"safety\" or \"security\" as well as \"a safe place\". Is \"a safe place\" the best choice for a state of mind?",
+      "The Pāli of this talk does not name the speakers. The subtitle's \"One monk asks another\" rests on the address āvuso and the pattern of nearby talks (AN 9.42 has Udāyī asking Ānanda). Should they be named or left unnamed?"
+    ]
+  }
+}

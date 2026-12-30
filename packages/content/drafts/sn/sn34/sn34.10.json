@@ -1,0 +1,77 @@
+{
+  "uid": "sn34.10",
+  "status": "AI draft, not reviewed",
+  "title": "Doing What Helps You Focus",
+  "subtitle": "The Buddha compares four kinds of meditators, and says which one is best. Told in plain modern English.",
+  "pali_name": "Samādhimūlakasappāyakārīsutta",
+  "category": "Meditation",
+  "tags": [
+    "focus",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:43:57.887Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0664,
+    "output_tokens": 1300
+  },
+  "passages": [
+    {
+      "from": "sn34.10:1.1",
+      "to": "sn34.10:1.3",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"There are four kinds of meditators. Which four?",
+      "pali": "Sāvatthinidānaṁ. “Cattārome, bhikkhave, jhāyī. Katame cattāro?",
+      "sujato": "At Sāvatthī. “Mendicants, there are these four meditators. What four?"
+    },
+    {
+      "from": "sn34.10:1.4",
+      "to": "sn34.10:1.7",
+      "en": "1. \"One meditator is skilled in deep focus, but doesn't do what helps it.\n2. \"Another does what helps deep focus, but isn't skilled in it.\n3. \"Another isn't skilled in deep focus, and doesn't do what helps it either.\n4. \"Another is skilled in deep focus, and also does what helps it.",
+      "pali": "Idha, bhikkhave, ekacco jhāyī samādhismiṁ samādhikusalo hoti, na samādhismiṁ sappāyakārī. Idha pana, bhikkhave, ekacco jhāyī samādhismiṁ sappāyakārī hoti, na samādhismiṁ samādhikusalo. Idha pana, bhikkhave, ekacco jhāyī neva samādhismiṁ samādhikusalo hoti, na ca samādhismiṁ sappāyakārī. Idha pana, bhikkhave, ekacco jhāyī samādhismiṁ samādhikusalo ca hoti, samādhismiṁ sappāyakārī ca.",
+      "sujato": "One meditator is skilled in immersion but not in doing what’s conducive to it. …”"
+    },
+    {
+      "from": "sn34.10:1.8",
+      "to": "sn34.10:1.8",
+      "en": "\"Of these four meditators, the one who is skilled in deep focus and also does what helps it is the first, the best, the leading one, the highest, and the finest.\"",
+      "pali": "Tatra, bhikkhave, yvāyaṁ jhāyī samādhismiṁ samādhikusalo ca hoti samādhismiṁ sappāyakārī ca ayaṁ imesaṁ catunnaṁ jhāyīnaṁ aggo ca seṭṭho ca mokkho ca uttamo ca pavaro ca.",
+      "sujato": ""
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn34.10:1.9",
+      "pali": "Seyyathāpi, bhikkhave, gavā khīraṁ …pe…"
+    },
+    {
+      "id": "sn34.10:1.10",
+      "pali": "pavaro cā”ti."
+    },
+    {
+      "id": "sn34.10:1.11",
+      "pali": "Dasamaṁ."
+    },
+    {
+      "id": "sn34.10:1.12",
+      "pali": "(Samādhimūlakaṁ.)"
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Sappāyakārī (1.4-1.8) means 'doing what is suitable or beneficial'. I read it, with Sujato's 'doing what's conducive to it', as doing what supports samādhi. The Pāli doesn't say what those things are, so the translation doesn't either.",
+      "Mokkho (1.8) could look like the word for 'release', but in this string of near-synonyms for 'best' it is better taken as 'foremost' (compare pāmokkha). I translated it as 'the leading one'.",
+      "The segments given end at 1.8, with no simile. Other talks in this chapter follow this line with a comparison to milk, curds, butter and ghee. I haven't added it, since it isn't in the Pāli supplied here.",
+      "In 1.8, \"mokkho\" is read as \"chief, leading\" (as in pāmokkho), which fits the string of words for \"best\". The same form can also mean \"release\". Is \"the leading one\" the right choice?"
+    ]
+  }
+}

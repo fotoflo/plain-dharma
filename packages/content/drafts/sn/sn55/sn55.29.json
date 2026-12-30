@@ -1,0 +1,70 @@
+{
+  "uid": "sn55.29",
+  "status": "AI draft, not reviewed",
+  "title": "Five Fears Laid to Rest",
+  "subtitle": "The Buddha tells the monks when a follower can say for themselves that they're sure to wake up. Told in plain modern English.",
+  "pali_name": "Dutiyabhayaverūpasantasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "rebirth",
+    "heaven and hell",
+    "faith",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:28:00.519Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0953,
+    "output_tokens": 2819
+  },
+  "passages": [
+    {
+      "from": "sn55.29:1.1",
+      "to": "sn55.29:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthinidānaṁ …pe…",
+      "sujato": "At Sāvatthī. …"
+    },
+    {
+      "from": "sn55.29:1.2",
+      "to": "sn55.29:1.3",
+      "en": "\"Say a noble follower has laid five fears and hatreds to rest. They have the four qualities of someone who has entered the stream. And with wisdom, they've clearly seen the noble way things work, and understood it deeply. Then, if they want to, they can say this about themselves:\n\n\"'I'm done with hell. I'm done with being born as an animal. I'm done with the world of ghosts. I'm done with every place of loss, every bad place, every lower world. I've entered the stream. I can't fall into the lower worlds. My course is set, and I'm headed for awakening.'\"\n\n*(The talk just before this one spells out the lists. The five fears and hatreds are the ones people create by killing, stealing, sexual misconduct, lying, and drinking. The four qualities are firm trust in the Buddha, in the teaching, and in the community, and good conduct. The noble way things work is that things arise from causes, and end when those causes end.)*\n\n*(\"Entering the stream\" is the first stage of awakening. Someone who reaches it is certain to wake up fully.)*",
+      "pali": "“yato kho, bhikkhave, ariyasāvakassa imāni pañca bhayāni verāni vūpasantāni honti, imehi catūhi sotāpattiyaṅgehi samannāgato hoti, ayañcassa ariyo ñāyo paññāya sudiṭṭho hoti suppaṭividdho; so ākaṅkhamāno attanāva attānaṁ byākareyya: ‘khīṇanirayomhi khīṇatiracchānayoni khīṇapettivisayo khīṇāpāyaduggativinipāto; sotāpannohamasmi avinipātadhammo niyato sambodhiparāyaṇo’”ti.",
+      "sujato": "“Mendicants, when a noble disciple has quelled five fears and enmities, possesses the four factors of stream-entry, and has clearly seen and penetrated the noble system with wisdom, they may, if they wish, declare of themselves: ‘I’ve finished with rebirth in hell, the animal realm, and the ghost realm. I’ve finished with all places of loss, bad places, the underworld. I am a stream-enterer! I’m not liable to be reborn in the underworld, and am assured, destined for awakening.’”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn55.29:1.4",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn55.29:1.2",
+        "problem": "\"I can't fall into the lower worlds again\" adds \"again\", which the Pāli does not say; it only says the person is no longer liable to fall there.",
+        "pali": "avinipātadhammo",
+        "before": "\"Say a noble follower has laid five fears and hatreds to rest. They have the four qualities of someone who has entered the stream. And with wisdom, they've clearly seen the noble way things work, and understood it deeply. Then, if they want to, they can say this about themselves:\n\n\"'I'm done with hell. I'm done with being born as an animal. I'm done with the world of ghosts. I'm done with every place of loss, every bad place, every lower world. I've entered the stream. I can't fall into the lower worlds again. My course is set, and I'm headed for awakening.'\"\n\n*(The talk just before this one spells out the lists. The five fears and hatreds are the ones people create by killing, stealing, sexual misconduct, lying, and drinking. The four qualities are firm trust in the Buddha, in the teaching, and in the community, and good conduct. The noble way things work is that things arise from causes, and end when those causes end.)*\n\n*(\"Entering the stream\" is the first stage of awakening. Someone who reaches it is certain to wake up fully.)*"
+      }
+    ],
+    "open_questions": [
+      "This talk names the five fears, the four qualities and the 'noble way things work' (ariyo ñāyo) without listing them. The first note fills them in from the preceding talk, SN 55.28. Should the note stay, or link to that talk instead?",
+      "The Pāli 'bhayāni verāni' could mean 'fears and enmities' or 'dangers and hatreds'. I chose 'fears and hatreds', meaning the fear and hatred that harmful acts create.",
+      "'Ñāya' can mean 'method', 'system' or 'right way'. I chose 'the noble way things work' because SN 55.28 explains it as dependent origination.",
+      "The opening is abbreviated in the Pāli (Sāvatthinidānaṁ …pe…). I filled it in only with the Buddha staying at Sāvatthī and speaking to the monks, who are addressed in the next segment.",
+      "\"Ariyo ñāyo\" is rendered \"the noble way things work\", following SN 55.28, where it is explained as dependent origination. Ñāya can also mean \"method\" or \"system\". Is the plain rendering acceptable?",
+      "The five fears, the four qualities and the noble way are not spelled out in this talk. The note takes them from SN 55.28. Is one long note the right place for them?"
+    ]
+  }
+}

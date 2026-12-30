@@ -1,0 +1,77 @@
+{
+  "uid": "an10.175",
+  "status": "AI draft, not reviewed",
+  "title": "Ten Ways Around",
+  "subtitle": "The Buddha lists ten kinds of harm, and the way around each one. Told in plain modern English.",
+  "pali_name": "Parikkamanasutta",
+  "category": "Everyday life",
+  "tags": [
+    "speech",
+    "honesty",
+    "violence",
+    "sex",
+    "greed"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:56:44.168Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0953,
+    "output_tokens": 2315
+  },
+  "passages": [
+    {
+      "from": "an10.175:1.1",
+      "to": "an10.175:1.2",
+      "en": "The Buddha said to the monks:\n\n\"This teaching has a way around. It's not a teaching with no way around. How is that?",
+      "pali": "“Saparikkamano ayaṁ, bhikkhave, dhammo, nāyaṁ dhammo aparikkamano. Kathañca, bhikkhave, saparikkamano ayaṁ dhammo, nāyaṁ dhammo aparikkamano?",
+      "sujato": "“Mendicants, this teaching provides a bypass, it doesn’t lack a bypass. And how does this teaching provide a bypass, not lacking a bypass?"
+    },
+    {
+      "from": "an10.175:1.3",
+      "to": "an10.175:1.12",
+      "en": "1. \"For someone who kills living beings, the way around is to stop killing.\n2. \"For someone who steals, the way around is to stop stealing.\n3. \"For someone who does wrong when it comes to sex, the way around is to stop doing that wrong.\n4. \"For someone who lies, the way around is to stop lying.\n5. \"For someone whose words turn people against each other, the way around is to stop talking like that.\n6. \"For someone who speaks harshly, the way around is to stop speaking harshly.\n7. \"For someone who talks nonsense, the way around is to stop talking nonsense.\n8. \"For someone who longs for what other people have, the way around is to be free of that longing.\n9. \"For someone with a mind full of ill will, the way around is to have no ill will.\n10. \"For someone who sees things wrongly, the way around is seeing clearly.",
+      "pali": "Pāṇātipātissa, bhikkhave, pāṇātipātā veramaṇī parikkamanaṁ hoti. Adinnādāyissa, bhikkhave, adinnādānā veramaṇī parikkamanaṁ hoti. Kāmesumicchācārissa, bhikkhave, kāmesumicchācārā veramaṇī parikkamanaṁ hoti. Musāvādissa, bhikkhave, musāvādā veramaṇī parikkamanaṁ hoti. Pisuṇavācassa, bhikkhave, pisuṇāya vācāya veramaṇī parikkamanaṁ hoti. Pharusavācassa, bhikkhave, pharusāya vācāya veramaṇī parikkamanaṁ hoti. Samphappalāpissa, bhikkhave, samphappalāpā veramaṇī parikkamanaṁ hoti. Abhijjhālussa, bhikkhave, anabhijjhā parikkamanaṁ hoti. Byāpannacittassa, bhikkhave, abyāpādo parikkamanaṁ hoti. Micchādiṭṭhissa, bhikkhave, sammādiṭṭhi parikkamanaṁ hoti.",
+      "sujato": "Not killing living creatures bypasses killing living creatures. Not stealing bypasses stealing. Refraining from sexual misconduct bypasses sexual misconduct. Not lying bypasses lying. Refraining from divisive speech bypasses divisive speech. Refraining from harsh speech bypasses harsh speech. Refraining from talking nonsense bypasses talking nonsense. Contentment bypasses covetousness. Good will bypasses ill will. Right view bypasses wrong view."
+    },
+    {
+      "from": "an10.175:1.13",
+      "to": "an10.175:1.13",
+      "en": "\"That's how this teaching has a way around. It's not a teaching with no way around.\"\n\n*(Seeing clearly is often called Right View, the first step of the Noble Eightfold Path.)*",
+      "pali": "Evaṁ kho, bhikkhave, saparikkamano ayaṁ dhammo, nāyaṁ dhammo aparikkamano”ti.",
+      "sujato": "That’s how this teaching provides a bypass, it doesn’t lack a bypass.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.175:1.14",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.175:1.3",
+        "problem": "In item 3, \"does wrong in sex\" is unnatural English and could be misread as being bad at sex, when the Pāli means sexual misconduct.",
+        "pali": "Kāmesumicchācārissa, bhikkhave, kāmesumicchācārā veramaṇī parikkamanaṁ hoti.",
+        "before": "1. \"For someone who kills living beings, the way around is to stop killing.\n2. \"For someone who steals, the way around is to stop stealing.\n3. \"For someone who does wrong in sex, the way around is to stop doing that.\n4. \"For someone who lies, the way around is to stop lying.\n5. \"For someone whose words turn people against each other, the way around is to stop talking like that.\n6. \"For someone who speaks harshly, the way around is to stop speaking harshly.\n7. \"For someone who talks nonsense, the way around is to stop talking nonsense.\n8. \"For someone who longs for what other people have, the way around is to be free of that longing.\n9. \"For someone with a mind full of ill will, the way around is to have no ill will.\n10. \"For someone who sees things wrongly, the way around is seeing clearly."
+      }
+    ],
+    "open_questions": [
+      "Parikkamana is a rare word, literally 'going around'. I took it as a way around or past something harmful, in line with Sujato's 'bypass'. It could also be read as a way of avoiding or getting away from it.",
+      "The Pāli names a person in each item (for example pāṇātipātissa, 'for one who kills'), which Sujato leaves out. I kept the person. Veramaṇī means 'refraining', and I wrote 'stop' because the person described is already doing the harm.",
+      "The Pāli given here has no opening that names the speaker. I added 'The Buddha said to the monks' to match the published talks, based on the address 'bhikkhave'.",
+      "Kāmesumicchācāra is translated as 'does wrong in sex'. The text here does not say which acts it covers, so I did not spell them out.",
+      "Parikkamana is a rare word. The draft takes it as a path that goes around something (as in the uneven road and the even road that avoids it in MN 8). Should it be \"a way around\", or something closer to \"a way to avoid\" or \"a way out\"?",
+      "Veramaṇī means refraining. The draft says \"stop\", which fits because each line is about someone who does the act (pāṇātipātissa and so on), but \"not killing\" or \"keeping from killing\" would also be possible. Is \"stop\" the best choice?"
+    ]
+  }
+}

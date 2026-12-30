@@ -1,0 +1,83 @@
+{
+  "uid": "an10.192",
+  "status": "AI draft, not reviewed",
+  "title": "The Way of Good People and Bad People",
+  "subtitle": "The Buddha lists ten things that mark a bad person's way, and the ten that mark a good person's. Told in plain modern English.",
+  "pali_name": "Sappurisadhammasutta",
+  "category": "Everyday life",
+  "tags": [
+    "speech",
+    "honesty",
+    "violence",
+    "greed"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:57:49.184Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0923,
+    "output_tokens": 2627
+  },
+  "passages": [
+    {
+      "from": "an10.192:1.1",
+      "to": "an10.192:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Monks, I'll teach you the way of good people and the way of bad people. Listen to this.",
+      "pali": "“Sappurisadhammañca vo, bhikkhave, desessāmi asappurisadhammañca. Taṁ suṇātha …pe…",
+      "sujato": "“Mendicants, I will teach you the teaching of the true persons and the teaching of the untrue persons."
+    },
+    {
+      "from": "an10.192:1.3",
+      "to": "an10.192:1.6",
+      "en": "\"What is the way of bad people?\n\n1. Killing living beings\n2. Stealing\n3. Sexual misconduct\n4. Lying\n5. Saying things that divide people\n6. Speaking harshly\n7. Talking nonsense\n8. Wanting what belongs to others\n9. Ill will\n10. Seeing things wrongly\n\n\"This is called the way of bad people.",
+      "pali": "katamo ca, bhikkhave, asappurisadhammo? Pāṇātipāto …pe… micchādiṭṭhi— ayaṁ vuccati, bhikkhave, asappurisadhammo.",
+      "sujato": "And what is the teaching of the untrue persons? Killing living creatures … wrong view. This is the teaching of the untrue persons."
+    },
+    {
+      "from": "an10.192:2.1",
+      "to": "an10.192:2.4",
+      "en": "\"And what is the way of good people?\n\n1. Not killing living beings\n2. Not stealing\n3. Not committing sexual misconduct\n4. Not lying\n5. Not saying things that divide people\n6. Not speaking harshly\n7. Not talking nonsense\n8. Not wanting what belongs to others\n9. Having no ill will\n10. Seeing clearly\n\n\"This is called the way of good people.\"\n\n*(Seeing clearly is often called Right View, the first step of the Noble Eightfold Path.)*",
+      "pali": "Katamo ca, bhikkhave, sappurisadhammo? Pāṇātipātā veramaṇī …pe… sammādiṭṭhi— ayaṁ vuccati, bhikkhave, sappurisadhammo”ti.",
+      "sujato": "And what is the teaching of the true persons? Not killing living creatures … right view. This is the teaching of the true persons.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.192:2.5",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.192:1.3",
+        "problem": "Item 8 uses \"craving\", the house word for taṇhā, but the item abbreviated here is abhijjhā, wanting what belongs to someone else.",
+        "pali": "Pāṇātipāto …pe… micchādiṭṭhi (the abbreviated list includes abhijjhā, not taṇhā)",
+        "before": "\"What is the way of bad people?\n\n1. Killing living beings\n2. Stealing\n3. Sexual misconduct\n4. Lying\n5. Saying things that divide people\n6. Speaking harshly\n7. Talking nonsense\n8. Craving what belongs to others\n9. Ill will\n10. Seeing things wrongly\n\n\"This is called the way of bad people."
+      },
+      {
+        "from": "an10.192:2.1",
+        "problem": "Item 8 uses \"craving\", the house word for taṇhā, but the item abbreviated here is anabhijjhā, not wanting what belongs to someone else.",
+        "pali": "Pāṇātipātā veramaṇī …pe… sammādiṭṭhi (the abbreviated list includes anabhijjhā)",
+        "before": "\"And what is the way of good people?\n\n1. Not killing living beings\n2. Not stealing\n3. Not committing sexual misconduct\n4. Not lying\n5. Not saying things that divide people\n6. Not speaking harshly\n7. Not talking nonsense\n8. Not craving what belongs to others\n9. Having no ill will\n10. Seeing clearly\n\n\"This is called the way of good people.\"\n\n*(Seeing clearly is often called Right View, the first step of the Noble Eightfold Path.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli gives only the first and last item of each list (\"Pāṇātipāto …pe… micchādiṭṭhi\"). The eight in between are filled in from the standard list of ten ways of acting used throughout this part of AN 10. Please check them against a neighbouring sutta that gives the list in full.",
+      "\"Dhamma\" in sappurisadhamma can mean a teaching, a quality or a way of behaving. Sujato has \"teaching\". Since what follows is a list of conduct, this draft uses \"way\".",
+      "\"Sappurisa\" and \"asappurisa\" are given as \"good people\" and \"bad people\". More literally they are \"true persons\" and \"untrue persons\".",
+      "The opening line \"The Buddha said to the monks\" is not in the segments. It is added from the address \"bhikkhave\", following the published talks.",
+      "The Pāli abbreviates after \"Taṁ suṇātha\" (\"listen to this\"). The usual full formula adds \"pay close attention, I will speak\" and the monks' reply. This draft keeps only the words that are given.",
+      "Sappurisadhamma and asappurisadhamma: dhamma here could mean the \"way\", the \"qualities\" or the \"teaching\" of good and bad people. The draft's \"way\" fits a list of ten kinds of conduct, but Sujato has \"teaching\". Please confirm.",
+      "The Pāli gives only the first and last items of each list (…pe…). The eight in between are filled in from the standard list of ten ways of acting (kammapatha) used in the neighbouring talks. Please confirm that this is the list meant here."
+    ]
+  }
+}

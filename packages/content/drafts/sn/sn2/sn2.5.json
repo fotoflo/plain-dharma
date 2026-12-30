@@ -1,0 +1,77 @@
+{
+  "uid": "sn2.5",
+  "status": "AI draft, not reviewed",
+  "title": "Dāmali and the River",
+  "subtitle": "A young god says the work never lets up, and the Buddha answers with a swimmer who has reached the shore. Told in plain modern English.",
+  "pali_name": "Dāmalisutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "effort",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:52:00.148Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.102,
+    "output_tokens": 2559
+  },
+  "passages": [
+    {
+      "from": "sn2.5:1.1",
+      "to": "sn2.5:1.3",
+      "en": "The Buddha was staying at Sāvatthī. Late one night a young god named Dāmali came to see him, so beautiful that he lit up the whole of Jeta's Grove. He bowed, stood to one side, and spoke this verse to the Buddha:",
+      "pali": "Sāvatthinidānaṁ. Atha kho dāmali devaputto abhikkantāya rattiyā abhikkantavaṇṇo kevalakappaṁ jetavanaṁ obhāsetvā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ aṭṭhāsi. Ekamantaṁ ṭhito kho dāmali devaputto bhagavato santike imaṁ gāthaṁ abhāsi:",
+      "sujato": "At Sāvatthī. Then, late at night, the glorious godling Dāmali, lighting up the entire Jeta’s Grove, went up to the Buddha, bowed, stood to one side, and spoke this verse in the Buddha’s presence:"
+    },
+    {
+      "from": "sn2.5:2.1",
+      "to": "sn2.5:2.4",
+      "en": "> \"This is what a brahmin has to do:  \n> keep trying, and never tire.  \n> By giving up the pleasures of the senses,  \n> he doesn't long for another life.\"",
+      "pali": "“Karaṇīyametaṁ brāhmaṇena, Padhānaṁ akilāsunā; Kāmānaṁ vippahānena, Na tenāsīsate bhavan”ti.",
+      "sujato": "“This is what should be done by a brahmin: unrelenting striving. Then, with the giving up of sensual pleasures, they won’t hope to be reborn.”"
+    },
+    {
+      "from": "sn2.5:3.1",
+      "to": "sn2.5:3.7",
+      "en": "\"Dāmali,\" said the Buddha,\n\n> \"there's nothing a brahmin has to do.  \n> A brahmin's work is done.  \n> While someone in a river can't find a foothold,  \n> they struggle with their whole body.  \n> But once they've found one, and stand on dry land,  \n> they don't struggle. They've reached the far shore.\n\n*(\"Brahmin\" usually means a member of the priestly class. Here the Buddha uses it for someone who is fully awakened.)*",
+      "pali": "“Natthi kiccaṁ brāhmaṇassa, (dāmalīti bhagavā) Katakicco hi brāhmaṇo; Yāva na gādhaṁ labhati nadīsu, Āyūhati sabbagattebhi jantu; Gādhañca laddhāna thale ṭhito yo, Nāyūhatī pāragato hi sova.",
+      "sujato": "“The brahmin has nothing left to do,” said the Buddha to Dāmali, “for they’ve completed their task. So long as a personage fails to gain a footing in the river, they swim with every limb. But someone who has gained a footing <j>and stands on dry land need not swim, <j>for they have reached the far shore."
+    },
+    {
+      "from": "sn2.5:4.1",
+      "to": "sn2.5:4.4",
+      "en": "> \"That's a picture of the brahmin, Dāmali,  \n> wise, meditating, his inner poisons gone.  \n> He's come to the end of birth and death.  \n> He doesn't struggle. He's reached the far shore.\"",
+      "pali": "Esūpamā dāmali brāhmaṇassa, Khīṇāsavassa nipakassa jhāyino; Pappuyya jātimaraṇassa antaṁ, Nāyūhatī pāragato hi so”ti.",
+      "sujato": "Dāmali, this is a simile for the brahmin, alert, a meditator who has ended defilements. Since they’ve reached the end of rebirth and death, they need not swim, <j>for they have reached the far shore.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn2.5:3.1",
+        "problem": "\"They struggle with their arms and legs\" drops \"all\" from the Pāli, and it can be misread as struggling against their own limbs.",
+        "pali": "Āyūhati sabbagattebhi jantu",
+        "before": "\"Dāmali,\" said the Buddha,\n\n> \"there's nothing a brahmin has to do.  \n> A brahmin's work is done.  \n> While someone in a river can't find a foothold,  \n> they struggle with their arms and legs.  \n> But once they've found one, and stand on dry land,  \n> they don't struggle. They've reached the far shore.\n\n*(\"Brahmin\" usually means a member of the priestly class. Here the Buddha uses it for someone who is fully awakened.)*"
+      }
+    ],
+    "open_questions": [
+      "2.4 'Na tenāsīsate bhavaṁ': read as 'because of that, he doesn't long for another existence (bhava)'. The syntax of 'tena' is compressed; it is taken here with 'by giving up' in 2.3.",
+      "3.5 and 3.7 'āyūhati': the word can mean both to strive and, in this river image, to swim or struggle in the water. 'Struggle' was chosen to keep the link with Dāmali's call for effort, but it makes the swimming less explicit.",
+      "4.2 'khīṇāsava': the house list gives no plain wording for 'āsava'. 'Inner poisons' is used here; please confirm or supply a house term.",
+      "4.2 'nipaka': rendered 'wise'; Sujato has 'alert'. The word covers being prudent, sensible and discerning.",
+      "sn2.5:3.5, 3.7 and 4.4: āyūhati can mean to strive or exert oneself, and in the river image it can mean to swim. The draft's \"struggle\" covers both and keeps the link to Dāmali's point about effort. Is that better than \"swim\"?",
+      "sn2.5:2.3-2.4: does tena refer to giving up pleasures (as in the draft), or to the tireless effort of the line before, or to both?"
+    ]
+  }
+}

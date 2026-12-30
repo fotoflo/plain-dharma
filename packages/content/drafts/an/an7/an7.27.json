@@ -1,0 +1,77 @@
+{
+  "uid": "an7.27",
+  "status": "AI draft, not reviewed",
+  "title": "Seven Things to Keep Seeing",
+  "subtitle": "Seven ways of seeing that keep a community of monks from declining. Told in plain modern English.",
+  "pali_name": "Saññāsutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "community",
+    "impermanence",
+    "not-self",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:52:30.889Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0994,
+    "output_tokens": 2717
+  },
+  "passages": [
+    {
+      "from": "an7.27:1.1",
+      "to": "an7.27:1.3",
+      "en": "\"Monks, I'll teach you seven things that prevent decline. Listen, and pay close attention. I'll speak.\"\n\n\"Yes, sir,\" the monks answered.\n\nThe Buddha said:\n\n\"What are the seven things that prevent decline?",
+      "pali": "“Satta vo, bhikkhave, aparihāniye dhamme desessāmi. Taṁ suṇātha, sādhukaṁ manasi karotha …pe…. Katame ca, bhikkhave, satta aparihāniyā dhammā?",
+      "sujato": "“Mendicants, I will teach you seven principles that prevent decline. Listen and apply your mind well … And what are the seven principles that prevent decline?"
+    },
+    {
+      "from": "an7.27:1.4",
+      "to": "an7.27:1.4",
+      "en": "1. \"As long as the monks practice seeing that things don't last, you can expect them to grow, not decline.",
+      "pali": "Yāvakīvañca, bhikkhave, bhikkhū aniccasaññaṁ bhāvessanti; vuddhiyeva, bhikkhave, bhikkhūnaṁ pāṭikaṅkhā, no parihāni.",
+      "sujato": "As long as the mendicants develop the perception of impermanence …"
+    },
+    {
+      "from": "an7.27:2.1",
+      "to": "an7.27:3.1",
+      "en": "2. \"As long as they practice seeing that things are not self, you can expect them to grow, not decline.\n3. \"As long as they practice seeing that the body isn't beautiful, you can expect the same.\n4. \"As long as they practice seeing the drawbacks of things, you can expect the same.\n5. \"As long as they practice seeing how to give things up, you can expect the same.\n6. \"As long as they practice seeing how desire fades away, you can expect the same.\n7. \"As long as they practice seeing how things end, you can expect them to grow, not decline.\n\n\"As long as these seven things last among the monks, and the monks are seen living by them, you can expect the monks to grow, not decline.\"",
+      "pali": "Yāvakīvañca, bhikkhave, bhikkhū anattasaññaṁ bhāvessanti …pe… asubhasaññaṁ bhāvessanti … ādīnavasaññaṁ bhāvessanti … pahānasaññaṁ bhāvessanti … virāgasaññaṁ bhāvessanti … nirodhasaññaṁ bhāvessanti; vuddhiyeva, bhikkhave, bhikkhūnaṁ pāṭikaṅkhā, no parihāni. Yāvakīvañca, bhikkhave, ime satta aparihāniyā dhammā bhikkhūsu ṭhassanti, imesu ca sattasu aparihāniyesu dhammesu, bhikkhū sandississanti; vuddhiyeva, bhikkhave, bhikkhūnaṁ pāṭikaṅkhā, no parihānī”ti.",
+      "sujato": "not-self … ugliness … drawbacks … giving up … fading away … cessation, they can expect growth, not decline. As long as these seven principles that prevent decline last among the mendicants, and as long as the mendicants are seen following them, they can expect growth, not decline.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.27:3.2",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an7.27:2.1",
+        "problem": "Item 5 says \"the need to give things up\", but the Pāli names only the perception of giving up and says nothing about a need.",
+        "pali": "pahānasaññaṁ bhāvessanti",
+        "before": "2. \"As long as they practice seeing that things are not self, you can expect them to grow, not decline.\n3. \"As long as they practice seeing that the body isn't beautiful, you can expect the same.\n4. \"As long as they practice seeing the drawbacks of things, you can expect the same.\n5. \"As long as they practice seeing the need to give things up, you can expect the same.\n6. \"As long as they practice seeing how desire fades away, you can expect the same.\n7. \"As long as they practice seeing how things end, you can expect them to grow, not decline.\n\n\"As long as these seven things last among the monks, and the monks are seen living by them, you can expect the monks to grow, not decline.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli gives only the names of the seven perceptions (saññā), without saying what each applies to. 'The body' for asubha follows the explanation in AN 10.60. That talk explains ādīnava as the drawbacks of the body (its illnesses), pahāna as giving up harmful thoughts, and virāga and nirodha in terms of nirvana. I kept those four general here.",
+      "Virāga can mean 'fading away' or 'dispassion' (the absence of desire). 'How desire fades away' combines the two; Sujato has only 'fading away'.",
+      "Asubha is literally 'not beautiful'. Sujato has 'ugliness'; 'isn't beautiful' stays closer to the Pāli negative.",
+      "The …pe… at 1.2 is filled in with the standard opening ('I'll speak.' 'Yes, sir,' the monks answered. The Buddha said:). The text given here does not spell it out or name the place.",
+      "asubhasaññā (2.2): the Pāli here doesn't name the body. The draft supplies it, in line with AN 10.60, where this perception is explained through the parts of the body. Is that acceptable, and is \"isn't beautiful\" strong enough, or should it be \"ugly\"?",
+      "ādīnavasaññā (2.3): AN 10.60 explains this as the drawbacks of the body, especially its illnesses. Should the general \"drawbacks of things\" stay?",
+      "virāgasaññā and nirodhasaññā (2.5 and 2.6): virāga can mean fading away in general or the fading of desire, and AN 10.60 explains both perceptions in terms of nirvana. Are \"how desire fades away\" and \"how things end\" the best plain readings?"
+    ]
+  }
+}

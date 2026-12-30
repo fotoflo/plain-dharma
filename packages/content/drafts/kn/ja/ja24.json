@@ -1,0 +1,51 @@
+{
+  "uid": "ja24",
+  "status": "AI draft, not reviewed",
+  "title": "The Thoroughbred",
+  "subtitle": "A four-line verse, from a story of the Buddha's past lives, about what sets a thoroughbred horse apart. Told in plain modern English.",
+  "pali_name": "4. Ājaññajātaka",
+  "category": "Working with your mind",
+  "tags": [
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:29:35.560Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.059,
+    "output_tokens": 1391
+  },
+  "passages": [
+    {
+      "from": "ja24:1.1",
+      "to": "ja24:1.4",
+      "en": "> \"No matter when, no matter where,  \n> no matter where, no matter when,  \n> a thoroughbred puts on speed,  \n> and there the common horses fall behind.\"",
+      "pali": "“Yadā yadā yattha yadā, yattha yattha yadā yadā; Ājañño kurute vegaṁ, hāyanti tattha vāḷavā”ti.",
+      "sujato": "Whenever whenever, wherever whenever, wherever wherever, whenever whenever: the thoroughbred drives onward, while the geldings fade right there."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja24:2.1",
+      "pali": "Ājaññajātakaṁ catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "vāḷavā (1.4): the word usually means 'mares', but here it is contrasted with ājañña, 'thoroughbred', and is traditionally understood as inferior, ordinary horses. I used 'common horses'. Sujato has 'geldings'.",
+      "hāyanti (1.4) can mean 'fall behind', 'fall short' or 'fade'. I chose 'fall behind' because the line before is about speed.",
+      "Lines 1.1 and 1.2 pile up 'whenever' and 'wherever' (yadā, yattha) without spelling out the situations. I kept the repetition as 'no matter when, no matter where' and did not add the meanings a commentary might supply.",
+      "The source given is only the verse, without the prose story, so the translation does not say who is speaking or what is happening.",
+      "ja24:1.4 vāḷavā: the word normally means 'mares', but the commentary, as I recall it, explains it here as inferior or common horses, and Sujato has 'geldings'. The draft's 'common horses' follows the commentary's sense. A Pāli reader should confirm that this is preferred over the literal 'mares'."
+    ]
+  }
+}

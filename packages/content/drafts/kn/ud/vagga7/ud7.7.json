@@ -1,0 +1,74 @@
+{
+  "uid": "ud7.7",
+  "status": "AI draft, not reviewed",
+  "title": "When the Mind Stops Spinning",
+  "subtitle": "A short verse the Buddha spoke while looking back on what he had let go of. Told in plain modern English.",
+  "pali_name": "Papañcakhayasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:18:17.158Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0858,
+    "output_tokens": 2277
+  },
+  "passages": [
+    {
+      "from": "ud7.7:1.1",
+      "to": "ud7.7:1.3",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery given by Anāthapiṇḍika. He was sitting and looking back on something he had let go of: the ideas and judgments that come from a mind that keeps spinning things out of what it perceives.\n\n*(The Pāli word for this spinning is papañca, often translated as \"proliferation.\")*",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena bhagavā attano papañcasaññāsaṅkhāpahānaṁ paccavekkhamāno nisinno hoti.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Now at that time the Buddha was sitting reviewing his own giving up of the judgments driven by the proliferation of perceptions."
+    },
+    {
+      "from": "ud7.7:2.1",
+      "to": "ud7.7:2.1",
+      "en": "Knowing that he had let go of all that, the Buddha was moved to speak this verse:",
+      "pali": "Atha kho bhagavā attano papañcasaññāsaṅkhāpahānaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi:",
+      "sujato": "Then, understanding his own giving up of the judgments driven by the proliferation of perceptions, on that occasion the Buddha expressed this heartfelt sentiment:"
+    },
+    {
+      "from": "ud7.7:3.1",
+      "to": "ud7.7:3.4",
+      "en": "> \"Someone whose mind doesn't spin, and isn't stuck anywhere,  \n> who has got past the rope and the bar across the gate,  \n> a sage who lives without craving:  \n> no one in the world looks down on them, not even the gods.\"",
+      "pali": "“Yassa papañcā ṭhiti ca natthi, Sandānaṁ palighañca vītivatto; Taṁ nittaṇhaṁ muniṁ carantaṁ, Nāvajānāti sadevakopi loko”ti.",
+      "sujato": "“There is no proliferation remaining in those who have passed beyond the halter and cross-bar. The sage who lives without craving is never scorned by the world with its gods.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud7.7:3.5",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ud7.7:3.1",
+        "problem": "\"Doesn't stand still anywhere\" makes the sage sound restless, but the Pāli says there is no \"ṭhiti\" in them, meaning no fixed footing or place where they stay stuck.",
+        "pali": "Yassa papañcā ṭhiti ca natthi",
+        "before": "> \"Someone whose mind doesn't spin, and doesn't stand still anywhere,  \n> who has got past the rope and the bar across the gate,  \n> a sage who lives without craving:  \n> no one in the world looks down on them, not even the gods.\""
+      }
+    ],
+    "open_questions": [
+      "3.1 `papañcā ṭhiti ca`: `ṭhiti` (standing, staying, remaining) can be read as a second item, so that the sage has neither proliferation nor any standing place, or as the persistence of proliferation, as Sujato's 'no proliferation remaining' suggests. I followed the `ca` and kept two items. 'Anywhere' is added to make 'stand still' readable as the mind settling on or staying in something.",
+      "1.3 and 2.1 `papañcasaññāsaṅkhā`: the compound is disputed. It may mean judgments or reckonings born of proliferating perception, or perceptions and reckonings born of proliferation. I used 'ideas and judgments that come from a mind that keeps spinning things out of what it perceives'.",
+      "3.2 `sandānaṁ palighañca`: a tether or halter, and a cross-bar. The commentary reads these as figures for craving and views, and for ignorance. I kept the images without explaining them. 'Across the gate' is added to make clear what kind of bar is meant.",
+      "3.4 `sadevakopi loko`: literally 'even the world with its gods'. I rendered it as 'no one in the world ... not even the gods'.",
+      "In 3.1, is \"ṭhiti\" a second thing the sage lacks (a footing, or being stuck somewhere), as \"ca\" suggests, or does it mean the continuing of the \"papañcā\", as Sujato takes it (\"no proliferation remaining\")? The correction follows the first reading.",
+      "The compound \"papañcasaññāsaṅkhā\" (1.3, 2.1) is debated: it can be read as judgments or reckonings that come from proliferating perception, or as perceptions and notions that come from proliferation. Is \"ideas and judgments that come from a mind that keeps spinning things out of what it perceives\" an acceptable plain version?"
+    ]
+  }
+}

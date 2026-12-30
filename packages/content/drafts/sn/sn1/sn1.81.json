@@ -1,0 +1,69 @@
+{
+  "uid": "sn1.81",
+  "status": "AI draft, not reviewed",
+  "title": "Who Is Free of Conflict?",
+  "subtitle": "A god asks the Buddha six short questions, and one answer fits them all. Told in plain modern English.",
+  "pali_name": "Araṇasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "freedom",
+    "peace",
+    "conflict",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:51:32.823Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1228,
+    "output_tokens": 3657
+  },
+  "passages": [
+    {
+      "from": "sn1.81:1.1",
+      "to": "sn1.81:2.4",
+      "en": "A god asked the Buddha:\n\n> \"Who in this world is free of conflict?  \n> Whose way of life never goes to waste?  \n> Who here fully understands wanting?  \n> Who is always free, and no one's slave?\n\n> \"Who do mother, father, and brothers bow to,  \n> when that person stands firm?  \n> Who here, even if born low,  \n> do nobles greet with respect?\"",
+      "pali": "“Kesūdha araṇā loke, kesaṁ vusitaṁ na nassati; Kedha icchaṁ parijānanti, kesaṁ bhojissiyaṁ sadā. Kiṁsu mātā pitā bhātā, vandanti naṁ patiṭṭhitaṁ; Kiṁsu idha jātihīnaṁ, abhivādenti khattiyā”ti.",
+      "sujato": "“Who in the world is free of strife? Whose life is not wasted? Who here completely understands desire? Who always lives as their own master? To whom do mother, father, and brothers bow when they’re established? Who here, though low born, is bowed to even by aristocrats?”"
+    },
+    {
+      "from": "sn1.81:3.1",
+      "to": "sn1.81:4.4",
+      "en": "The Buddha answered:\n\n> \"Holy people are free of conflict in this world.  \n> Holy people's way of life never goes to waste.  \n> Holy people fully understand wanting.  \n> Holy people are always free, and no one's slave.\n\n> \"Mother, father, and brothers bow to a holy person  \n> who stands firm.  \n> A holy person here, even if born low,  \n> is greeted with respect by nobles.\"",
+      "pali": "“Samaṇīdha araṇā loke, Samaṇānaṁ vusitaṁ na nassati; Samaṇā icchaṁ parijānanti, Samaṇānaṁ bhojissiyaṁ sadā. Samaṇaṁ mātā pitā bhātā, vandanti naṁ patiṭṭhitaṁ; Samaṇīdha jātihīnaṁ, abhivādenti khattiyā”ti.",
+      "sujato": "“Ascetics are free of strife in the world. The life of ascetics is not wasted. Ascetics completely understand desire. Ascetics always live as their own master. Mother, father, and brothers bow to ascetics when they’re established. Even though an ascetic is low born, they’re bowed to even by aristocrats.”"
+    },
+    {
+      "from": "sn1.81:4.5",
+      "to": "sn1.81:5.5",
+      "en": "*(This is the last talk in the eighth chapter, and it ends the collection of talks with gods.)*",
+      "pali": "Chetvāvaggo aṭṭhamo. Tassuddānaṁ Chetvā rathañca cittañca, vuṭṭhi bhītā najīrati; Issaraṁ kāmaṁ pātheyyaṁ, pajjoto araṇena cāti. Devatāsaṁyuttaṁ samattaṁ.",
+      "sujato": "The Linked Discourses on Deities are complete."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli gives only the verses and never names the speakers. \"A god asked the Buddha\" and \"The Buddha answered\" are added from the setting of the collection (Devatāsaṁyutta, the talks with gods). Keep these lines, or run the verses without them?",
+      "\"Samaṇa\" is translated as \"holy people\" and \"holy person\", close to the \"holy men\" of the published talks but not limited to men. It means someone who has left home for the spiritual life. The traditional commentary takes it here to mean fully awakened ones, which the translation does not spell out.",
+      "\"Araṇa\" is translated as \"free of conflict\". The commentary explains it as free of the mind's corruptions, so it may point to inner peace as much as to not quarreling with others.",
+      "\"Vusitaṁ\" literally means \"what has been lived\", and probably refers to the holy life. \"Way of life\" keeps it general.",
+      "\"Bhojissiyaṁ\" is the state of someone who is not a slave, or has been freed. \"No one's slave\" keeps that image, where Sujato has living as one's own master.",
+      "\"Patiṭṭhitaṁ\" (\"stands firm\") does not say in what. The commentary takes it as being established in ethical conduct. The translation leaves it open.",
+      "Segments 4.5 to 5.4 are the chapter ending and a memory verse listing the chapter's talks by keyword: Slain, Chariot, Mind, Rain, Afraid, Doesn't Grow Old, Sovereignty, Desire, Provisions, Lamp, and Free of Conflict. The list is left out as an index, and only the closing information is given in a note. Should the list be shown, or the note dropped?",
+      "samaṇa (3.1-4.3) is given as \"holy people\" / \"a holy person\", which fits the house wording for samaṇas but does not show that they have left home and family. That may be part of why it is striking that parents and nobles bow to them. Should it be \"monks\", or should a short note explain it?",
+      "patiṭṭhitaṁ (2.2, 4.2) is given as \"stands firm\", without saying in what. The Pāli does not say either; it is often taken as firm in good conduct or in the holy life. Is the open wording clear enough for readers?",
+      "vusitaṁ na nassati (1.2, 3.2) is given as \"way of life never goes to waste\". vusitaṁ is a past participle, so \"the life they have lived is not lost\" is also possible. Which is better?",
+      "The closing lines (4.5-5.5) are an editors' colophon with a memory verse listing the chapter's talk titles. The draft reduces them to a one-line note and does not mention the list. Is that the policy for all chapter endings?"
+    ]
+  }
+}

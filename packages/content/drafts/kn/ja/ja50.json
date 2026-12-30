@@ -1,0 +1,78 @@
+{
+  "uid": "ja50",
+  "status": "AI draft, not reviewed",
+  "title": "A Thousand Fools",
+  "subtitle": "A single verse from the stories of the Buddha's past lives, about a promise to sacrifice a thousand fools. Told in plain modern English.",
+  "pali_name": "10. Dummedhajātaka",
+  "category": "The Buddha and his students",
+  "tags": [
+    "violence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:30:46.498Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0637,
+    "output_tokens": 1640
+  },
+  "passages": [
+    {
+      "from": "ja50:1.1",
+      "to": "ja50:1.4",
+      "en": "> \"I made a vow to sacrifice  \n> a thousand fools.  \n> Now I'll make that sacrifice:  \n> so many people do wrong.\"",
+      "pali": "“Dummedhānaṁ sahassena, yañño me upayācito; Idāni khohaṁ yajissāmi, bahu adhammiko jano”ti.",
+      "sujato": "A sacrifice of simpletons by the thousand was pledged by me. Now I shall sacrifice many an unrighteous man."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja50:2.1",
+      "pali": "Dummedhajātakaṁ dasamaṁ."
+    },
+    {
+      "id": "ja50:2.2",
+      "pali": "Atthakāmavaggo pañcamo."
+    },
+    {
+      "id": "ja50:3.1",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "ja50:4.1",
+      "pali": "Atha mittaka mātu kapotavaro,"
+    },
+    {
+      "id": "ja50:4.2",
+      "pali": "Tathā veḷuka eḷamūgo rohiṇī;"
+    },
+    {
+      "id": "ja50:4.3",
+      "pali": "Kapi vāruṇi cetacarā ca puna,"
+    },
+    {
+      "id": "ja50:4.4",
+      "pali": "Tathā tāraka yaññavarena dasāti."
+    },
+    {
+      "id": "ja50:5.1",
+      "pali": "Paṭhamo paṇṇāsako."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Line 1.4, \"bahu adhammiko jano\", is in the nominative, so it reads most naturally as its own statement: \"there are many people who do wrong\", meaning there is no shortage of victims. Sujato takes it as the object of \"I shall sacrifice\". I followed the grammar of the Pāli. The sense is close either way.",
+      "The verse does not say who is speaking or explain the vow. In the traditional commentary, the speaker is the Buddha in a past life, as a king of Varanasi who announces the vow to frighten people out of killing animals and other wrongdoing, and nobody is actually sacrificed. That is not in the segments, so I left it out. Without it, readers may take the verse as a sincere threat. Should the page carry a short editor's note?",
+      "ja50:1.4: \"bahu adhammiko jano\" is nominative, so the draft reads it as a separate statement giving the reason or occasion (\"so many people do wrong\"). Sujato makes it the object of \"yajissāmi\" (\"I shall sacrifice many an unrighteous man\"). The draft's reading fits the grammar better, but a Pāli reader should confirm it.",
+      "The verse does not say who is speaking. In the commentary's story it is the Buddha-to-be, as a king of Benares who uses the threat to stop people from doing wrong. Should the page add a short note saying so, marked as coming from the commentary? Without it, the verse can read as a sincere plan for human sacrifice."
+    ]
+  }
+}

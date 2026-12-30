@@ -1,0 +1,65 @@
+{
+  "uid": "an9.56",
+  "status": "AI draft, not reviewed",
+  "title": "A Place Without Fear",
+  "subtitle": "One monk asks another what the Buddha meant by \"a place without fear.\" Told in plain modern English.",
+  "pali_name": "Abhayasutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "fear",
+    "focus",
+    "freedom",
+    "peace"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:43:07.852Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1294,
+    "output_tokens": 4795
+  },
+  "passages": [
+    {
+      "from": "an9.56:1.1",
+      "to": "an9.56:1.1",
+      "en": "\"Friend, people talk about 'freedom from fear.' What did the Buddha say it is?\"\n\n\"Friend, take a monk who goes through these stages, one after another:\n\n1. Away from the pleasures of the senses and from everything harmful, he enters the first stage of deep stillness. There is joy and ease that come from being apart from those things, while thinking and exploring go on.\n2. The thinking and exploring settle down, and he enters the second stage. He is confident inside, his mind is unified, and there is joy and ease that come from stillness.\n3. The joy fades, and he enters the third stage. He is balanced, mindful, and clearly aware, and he feels ease in his body. The noble ones say of this, 'Balanced and mindful, he lives at ease.'\n4. He leaves pleasure and pain behind, and the gladness and sadness he had before are gone. He enters the fourth stage, with neither pain nor pleasure, where balance and mindfulness are pure.\n5. He goes completely beyond perceptions of form. Perceptions of things pressing on the senses end, and he pays no attention to perceptions of variety. Aware that 'space is infinite,' he enters the state of infinite space.\n6. He goes completely beyond that. Aware that 'consciousness is infinite,' he enters the state of infinite consciousness.\n7. He goes completely beyond that. Aware that 'there is nothing at all,' he enters the state of nothingness.\n8. He goes completely beyond that, and enters the state of neither perception nor non-perception.\n\n\"The Buddha called each of these freedom from fear, but only in a limited sense.\n\n\"Then the monk goes completely beyond the state of neither perception nor non-perception, and enters the state where perception and feeling stop. He sees with wisdom, and everything that was still polluting his mind comes to an end. This is what the Buddha called freedom from fear in the full sense.\"",
+      "pali": "“‘Abhayaṁ, abhayan’ti, āvuso, vuccati ….",
+      "sujato": "“Reverend, they speak of ‘a place without fear’. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an9.56:1.2",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an9.56:1.1",
+        "problem": "\"A place without fear\" copies Sujato's wording and adds a \"place\" that the Pāli does not mention, since abhaya simply means freedom from fear; also, \"the mind is still thinking\" could be misread as the mind being still.",
+        "pali": "‘Abhayaṁ, abhayan’ti, āvuso, vuccati",
+        "before": "\"Friend, people talk about 'a place without fear.' What did the Buddha say it is?\"\n\n\"Friend, take a monk who goes through these stages, one after another:\n\n1. Away from the pleasures of the senses and from everything harmful, he enters the first stage of deep stillness. There is joy and ease that come from being apart from those things, and the mind is still thinking and exploring.\n2. The thinking and exploring settle down, and he enters the second stage. He is confident inside, his mind is unified, and there is joy and ease that come from stillness.\n3. The joy fades, and he enters the third stage. He is balanced, mindful, and clearly aware, and he feels ease in his body. The noble ones say of this, 'Balanced and mindful, he lives at ease.'\n4. He leaves pleasure and pain behind, and the gladness and sadness he had before are gone. He enters the fourth stage, with neither pain nor pleasure, where balance and mindfulness are pure.\n5. He goes completely beyond perceptions of form. Perceptions of things pressing on the senses end, and he pays no attention to perceptions of variety. Aware that 'space is infinite,' he enters the state of infinite space.\n6. He goes completely beyond that. Aware that 'consciousness is infinite,' he enters the state of infinite consciousness.\n7. He goes completely beyond that. Aware that 'there is nothing at all,' he enters the state of nothingness.\n8. He goes completely beyond that, and enters the state of neither perception nor non-perception.\n\n\"The Buddha called each of these a place without fear, but only in a limited sense.\n\n\"Then the monk goes completely beyond the state of neither perception nor non-perception, and enters the state where perception and feeling stop. He sees with wisdom, and everything that was still polluting his mind comes to an end. This is what the Buddha called a place without fear in the full sense.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli given here is only one abbreviated line: \"'Without fear, without fear,' friend, it is said ….\" Everything after the opening statement, including the question itself, is filled in from memory of the pattern in the nearby talks of this set (such as AN 9.52 on 'a safe place' and AN 9.42 onward). Check it against the full Pāli of those talks before publishing.",
+      "The segment doesn't name the speakers. In the nearby talks they appear to be Udāyī asking and Ānanda answering. The text leaves them unnamed, and the subtitle calls them monks because of the address 'āvuso' and that context. Should they be named?",
+      "'Abhaya' literally means 'fearless' or 'without fear.' 'A place' is an interpretation, matching Sujato and the parallel 'khema' (safe, a safe place). It could also be read as 'freedom from fear' or 'safety.'",
+      "The restored text contrasts 'pariyāyena' with 'nippariyāyena,' rendered here as 'in a limited sense' and 'in the full sense.' They could also be read as 'in a manner of speaking' and 'literally.'",
+      "'Āsavā' in the restored ending is rendered 'everything that was still polluting his mind.' There is no house word for it yet.",
+      "The title \"A Place Without Fear\" and the subtitle use the same borrowed phrase. If the correction is accepted, change them too, for example to \"Freedom from Fear\" and \"One monk asks another what the Buddha meant by 'freedom from fear.' Told in plain modern English.\"",
+      "The Pāli given here is only the opening line, followed by an abbreviation. Everything after it is filled in from the pattern of the neighbouring talks (AN 9.42 onward). A Pāli reader should confirm the full expansion, including the closing contrast between pariyāyena (in a limited sense) and nippariyāyena (in the full sense).",
+      "Abhaya can mean freedom from fear or safety from danger. Should the talk say \"freedom from fear\" or \"safety\"? The choice should also be kept distinct from khema (AN 9.52) and carried through to AN 9.57."
+    ]
+  }
+}

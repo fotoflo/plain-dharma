@@ -1,0 +1,76 @@
+{
+  "uid": "an4.231",
+  "status": "AI draft, not reviewed",
+  "title": "Four Kinds of Poets",
+  "subtitle": "A very short talk that lists four ways of being a poet. Told in plain modern English.",
+  "pali_name": "Kavisutta",
+  "category": "Everyday life",
+  "tags": [
+    "speech"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:22:24.080Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0545,
+    "output_tokens": 1132
+  },
+  "passages": [
+    {
+      "from": "an4.231:1.1",
+      "to": "an4.231:1.4",
+      "en": "The Buddha said to the monks:\n\n\"There are four kinds of poets. Which four?\n\n1. The poet who thinks a poem up\n2. The poet who works from what they've heard\n3. The poet who works from the meaning\n4. The poet who makes it up on the spot\n\n\"Those are the four kinds of poets.\"",
+      "pali": "“Cattārome, bhikkhave, kavī. Katame cattāro? Cintākavi, sutakavi, atthakavi, paṭibhānakavi— Ime kho, bhikkhave, cattāro kavī”ti.",
+      "sujato": "“Mendicants, there are these four poets. What four? A poet who thoughtfully composes their own work, a poet who repeats the oral transmission, a poet who educates, and a poet who improvises. These are the four poets.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.231:1.5",
+      "pali": "Ekādasamaṁ."
+    },
+    {
+      "id": "an4.231:1.6",
+      "pali": "Duccaritavaggo tatiyo."
+    },
+    {
+      "id": "an4.231:2.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "an4.231:2.1",
+      "pali": "Duccaritaṁ diṭṭhi akataññū ca,"
+    },
+    {
+      "id": "an4.231:2.2",
+      "pali": "Pāṇātipātāpi dve maggā;"
+    },
+    {
+      "id": "an4.231:2.3",
+      "pali": "Dve vohārapathā vuttā,"
+    },
+    {
+      "id": "an4.231:2.4",
+      "pali": "Ahirikaṁ duppaññakavinā cāti."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli gives only the four names, with no explanation. The short descriptions here follow the parts of each compound: cintā (thinking), suta (what is heard), attha (meaning), paṭibhāna (quick inspiration).",
+      "Sutakavi: 'works from what they've heard' leaves open whether the poet repeats inherited poems (Sujato: 'repeats the oral transmission') or composes new ones from what they have heard.",
+      "Atthakavi: attha can mean 'meaning', 'benefit' or 'matter'. I chose 'meaning'. Sujato takes it as a poet who educates.",
+      "The opening line 'The Buddha said to the monks' is not in these segments. It is supplied from the address 'bhikkhave' and the usual setting, to match the published talks.",
+      "atthakavi (1.3): the Pāli gives only the bare compound, and attha can mean 'meaning', 'matter' or 'benefit'. The draft's 'works from the meaning' fits the commentary as I recall it (a poet who composes on the basis of a given matter or meaning), while Sujato has 'a poet who educates'. A Pāli reader should confirm the choice.",
+      "sutakavi (1.3): the draft has a poet who composes from what they've heard, while Sujato has one who repeats the oral transmission. The bare compound allows either, so a Pāli reader should confirm."
+    ]
+  }
+}

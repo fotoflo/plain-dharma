@@ -1,0 +1,53 @@
+{
+  "uid": "ja66",
+  "status": "AI draft, not reviewed",
+  "title": "One Wish Leads to Another",
+  "subtitle": "A four-line verse about getting what you wanted, from the stories of the Buddha's past lives. Told in plain modern English.",
+  "pali_name": "6. Mudulakkhaṇajātaka",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:31:27.919Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0635,
+    "output_tokens": 1597
+  },
+  "passages": [
+    {
+      "from": "ja66:1.1",
+      "to": "ja66:1.4",
+      "en": "> \"I had just one wish before,  \n> when Mudulakkhaṇā wasn't yet mine.  \n> But once I had her, with her big, wide eyes,  \n> that wish gave birth to another.\"\n\n*(Mudulakkhaṇā is a queen in the old story that goes with this verse.)*",
+      "pali": "“Ekā icchā pure āsi, aladdhā mudulakkhaṇaṁ; Yato laddhā aḷārakkhī, icchā icchaṁ vijāyathā”ti.",
+      "sujato": "One wish I had in the past, before I won Queen Sweetheart. But when I won the moon-eyed lady, wish upon wish was born."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja66:2.1",
+      "pali": "Mudulakkhaṇajātakaṁ chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The source gives only the verse, with no speaker named. In the traditional commentary's story, the speaker is a holy man who fell in love with the queen. The translation leaves the speaker unnamed. Should the page tell that background story in a note?",
+      "Aḷārakkhī is translated as having big, wide eyes, the usual sense of aḷāra with eyes. Sujato has 'moon-eyed'.",
+      "Mudulakkhaṇā is kept as a Pāli name, following the house rule on names. Sujato translates it as 'Queen Sweetheart'; the parts of the name mean roughly 'soft' and 'mark' or 'feature'.",
+      "Icchā icchaṁ vijāyatha is literally 'wish gave birth to wish'. It is read here as the first wish producing a further one. Sujato's 'wish upon wish' suggests a whole series, which the Pāli may also imply.",
+      "\"icchā icchaṁ vijāyatha\" is literally \"wish gave birth to wish\". The draft reads it as the first wish giving birth to another one; Sujato reads it as wish upon wish, an ongoing series. The singular Pāli allows both. Should the line suggest one further wish or an endless chain?",
+      "\"aḷārakkhī\" is taken as \"with big, wide eyes\", while Sujato has \"moon-eyed\". Is \"wide-eyed\" the best-supported sense of aḷāra here?"
+    ]
+  }
+}

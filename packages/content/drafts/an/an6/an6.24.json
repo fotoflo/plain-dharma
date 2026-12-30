@@ -1,0 +1,76 @@
+{
+  "uid": "an6.24",
+  "status": "AI draft, not reviewed",
+  "title": "Strong Enough to Shatter the Himalayas",
+  "subtitle": "Six skills in deep focus that could break a mountain, and ignorance too. Told in plain modern English.",
+  "pali_name": "Himavantasutta",
+  "category": "Meditation",
+  "tags": [
+    "focus",
+    "meditation",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:43:24.941Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0804,
+    "output_tokens": 2089
+  },
+  "passages": [
+    {
+      "from": "an6.24:1.1",
+      "to": "an6.24:1.1",
+      "en": "The Buddha said to the monks:\n\n\"A monk with six qualities could shatter the Himalayas, the king of mountains, never mind this miserable ignorance.",
+      "pali": "“Chahi, bhikkhave, dhammehi samannāgato bhikkhu himavantaṁ pabbatarājaṁ padāleyya, ko pana vādo chavāya avijjāya.",
+      "sujato": "“Mendicants, a mendicant who has six qualities could shatter Himalaya, the king of mountains, let alone this wretched ignorance!"
+    },
+    {
+      "from": "an6.24:1.2",
+      "to": "an6.24:1.3",
+      "en": "\"Which six? The monk is skilled in deep focus in these ways:\n\n1. He's skilled at going into it.\n2. He's skilled at staying in it.\n3. He's skilled at coming out of it.\n4. He's skilled at making the mind ready for it.\n5. He's skilled at knowing its territory.\n6. He's skilled at directing it.",
+      "pali": "Katamehi chahi? Idha, bhikkhave, bhikkhu samādhissa samāpattikusalo hoti, samādhissa ṭhitikusalo hoti, samādhissa vuṭṭhānakusalo hoti, samādhissa kallitakusalo hoti, samādhissa gocarakusalo hoti, samādhissa abhinīhārakusalo hoti.",
+      "sujato": "What six? It’s when a mendicant is skilled in entering immersion, skilled in remaining in immersion, skilled in emerging from immersion, skilled in positivity for immersion, skilled in the territory of immersion, and skilled in projecting the mind purified by immersion."
+    },
+    {
+      "from": "an6.24:1.4",
+      "to": "an6.24:1.4",
+      "en": "\"A monk with these six qualities could shatter the Himalayas, the king of mountains, never mind this miserable ignorance.\"",
+      "pali": "Imehi kho, bhikkhave, chahi dhammehi samannāgato bhikkhu himavantaṁ pabbatarājaṁ padāleyya, ko pana vādo chavāya avijjāyā”ti.",
+      "sujato": "A mendicant who possesses these six qualities could shatter Himalaya, the king of mountains, let alone this wretched ignorance!”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.24:1.5",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an6.24:1.2",
+        "problem": "Item 5 adds an explanation the Pāli doesn't have (\"where the mind should be while focusing\"), and item 6 makes the mind the thing being directed, when the Pāli speaks of directing the deep focus itself.",
+        "pali": "samādhissa gocarakusalo hoti, samādhissa abhinīhārakusalo hoti",
+        "before": "\"Which six? The monk is skilled in deep focus in these ways:\n\n1. He's skilled at going into it.\n2. He's skilled at staying in it.\n3. He's skilled at coming out of it.\n4. He's skilled at making the mind ready for it.\n5. He's skilled in its territory, where the mind should be while focusing.\n6. He's skilled at directing the mind with it."
+      }
+    ],
+    "open_questions": [
+      "samādhissa kallitakusalo (1.3): kallita is rare. It is related to kalla, 'fit, ready', and is read here as making the mind ready for deep focus. Sujato takes it as 'positivity', close to the explanation of gladdening the mind.",
+      "samādhissa gocarakusalo (1.3): gocara is literally a 'pasture' or 'range'. It may mean the meditation object, or the places and conditions that suit practice. The draft keeps 'territory' and adds a short gloss, 'where the mind should be while focusing', which leans toward the first reading. Please check whether to keep the gloss.",
+      "samādhissa abhinīhārakusalo (1.3): abhinīhāra is 'directing' or 'aiming'. It may mean directing the focused mind toward higher knowledge, as Sujato takes it, or directing the focus itself toward higher stages. The Pāli does not name a target, so the draft doesn't either.",
+      "The Pāli gives no opening scene or speaker. 'The Buddha said to the monks' is supplied from the address 'bhikkhave', as in the published AN talks.",
+      "kallitakusalo: is this skill in making the mind fit and ready for deep focus, as the draft has it, or skill in gladdening the mind, closer to Sujato's \"positivity\"? The word seems to allow both.",
+      "gocarakusalo: does the \"territory\" of deep focus mean the object the mind rests on, or the conditions and surroundings that suit it? The corrected text leaves this open.",
+      "abhinīhārakusalo: is the deep focus being directed toward higher attainments, or is the focused mind being directed toward knowledge, as Sujato's expanded wording suggests? The corrected text says only \"directing it\"."
+    ]
+  }
+}

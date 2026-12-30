@@ -1,0 +1,79 @@
+{
+  "uid": "an6.93",
+  "status": "AI draft, not reviewed",
+  "title": "Six Things You Can't Do Once You See Clearly",
+  "subtitle": "A short list of what becomes impossible for someone who sees clearly. Told in plain modern English.",
+  "pali_name": "Dutiyaabhabbaṭṭhānasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "not-self",
+    "impermanence",
+    "belief",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:49:26.593Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0906,
+    "output_tokens": 2546
+  },
+  "passages": [
+    {
+      "from": "an6.93:1.1",
+      "to": "an6.93:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are six things that can't be done. Which six?",
+      "pali": "“Chayimāni, bhikkhave, abhabbaṭṭhānāni. Katamāni cha?",
+      "sujato": "“Mendicants, these six things can’t be done. What six?"
+    },
+    {
+      "from": "an6.93:1.3",
+      "to": "an6.93:1.3",
+      "en": "\"Someone who has come to see clearly can't do any of these:\n\n1. They can't take anything that arises from causes to be permanent.\n2. They can't take anything that arises from causes to be happiness.\n3. They can't take anything at all to be their self.\n4. They can't do any of the acts that bring their result immediately, in the very next life.\n5. They can't go back to looking for purity in superstitions and lucky signs.\n6. They can't look outside this community for people worthy of religious gifts.\n\n*(Someone who \"has come to see clearly\" has reached at least the first stage of awakening. The acts in number four are traditionally counted as five: killing your mother, killing your father, killing a fully awakened person, wounding a Buddha, and splitting the community of monks. They lead straight to hell.)*",
+      "pali": "Abhabbo diṭṭhisampanno puggalo kañci saṅkhāraṁ niccato upagantuṁ, abhabbo diṭṭhisampanno puggalo kañci saṅkhāraṁ sukhato upagantuṁ, abhabbo diṭṭhisampanno puggalo kañci dhammaṁ attato upagantuṁ, abhabbo diṭṭhisampanno puggalo ānantariyaṁ kammaṁ kātuṁ, abhabbo diṭṭhisampanno puggalo kotūhalamaṅgalena suddhiṁ paccāgantuṁ, abhabbo diṭṭhisampanno puggalo ito bahiddhā dakkhiṇeyyaṁ gavesituṁ.",
+      "sujato": "An individual accomplished in view can’t take conditions to be permanent. They cannot take conditions to be happiness. They cannot take anything to be the self. They can’t do deeds with fixed result in the next life. They can’t fall back on purification through boisterous, superstitious rites. They can’t seek outside of the Buddhist community for those worthy of religious donations."
+    },
+    {
+      "from": "an6.93:1.4",
+      "to": "an6.93:1.4",
+      "en": "\"Those are the six things that can't be done.\"",
+      "pali": "Imāni kho, bhikkhave, cha abhabbaṭṭhānānī”ti.",
+      "sujato": "These are the six things that can’t be done.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.93:1.5",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an6.93:1.3",
+        "problem": "\"Lucky charms\" suggests objects, but maṅgala here means signs and omens believed to bring luck; \"right in the next life\" in item 4 was also unclear about the result coming immediately after death.",
+        "pali": "kotūhalamaṅgalena suddhiṁ paccāgantuṁ; ānantariyaṁ kammaṁ kātuṁ",
+        "before": "\"Someone who has come to see clearly can't do any of these:\n\n1. They can't take anything that arises from causes to be permanent.\n2. They can't take anything that arises from causes to be happiness.\n3. They can't take anything at all to be their self.\n4. They can't do any of the acts that bring their result right in the next life.\n5. They can't go back to looking for purity in superstitions and lucky charms.\n6. They can't look outside this community for people worthy of religious gifts.\n\n*(Someone who \"has come to see clearly\" has reached at least the first stage of awakening. The acts in number four are traditionally counted as five: killing your mother, killing your father, killing a fully awakened person, wounding a Buddha, and splitting the community of monks. They lead straight to hell.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli gives no setting or named speaker. \"The Buddha said to the monks\" is supplied from the address \"bhikkhave\" and the style of the published talks.",
+      "\"Ānantariyaṁ kammaṁ\" is read as the acts whose result follows immediately in the next life. The sutta doesn't list them, so the traditional five are given in a note. The neighbouring sutta AN 6.94 names the five acts, and adds a sixth item, turning to another teacher.",
+      "\"Kotūhalamaṅgala\" is rendered \"superstitions and lucky charms\". \"Maṅgala\" covers omens, lucky signs and rites, and \"kotūhala\" suggests excitement or commotion. Sujato takes it as boisterous rites, so the exact sense is uncertain.",
+      "\"Paccāgantuṁ\" literally means to come back or fall back. It is taken here as going back to such practices as a source of purity.",
+      "\"Ito bahiddhā\" is literally \"outside of here\". It is taken to mean outside the Buddha's own community.",
+      "The third item changes from \"saṅkhāra\" (things that arise from causes) to \"dhamma\" (anything at all). The wording keeps that difference.",
+      "kotūhalamaṅgala: is \"superstitions and lucky signs\" the best reading (the commentary takes it as omens in things seen, heard or sensed), or does it mean noisy, superstitious rites, as Sujato has it?",
+      "ito bahiddhā literally means only \"outside of here\". The draft reads it as \"outside this community\"; should it be \"outside this teaching\" instead?"
+    ]
+  }
+}

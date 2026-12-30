@@ -1,0 +1,59 @@
+{
+  "uid": "thag1.102",
+  "status": "AI draft, not reviewed",
+  "title": "Fooled by Pride",
+  "subtitle": "A short verse by the monk Setuccha on what keeps people from a still mind. Told in plain modern English.",
+  "pali_name": "Setucchattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "pride",
+    "focus",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:12:36.374Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0588,
+    "output_tokens": 1379
+  },
+  "passages": [
+    {
+      "from": "thag1.102:1.1",
+      "to": "thag1.102:1.4",
+      "en": "> \"Fooled by pride,  \n> becoming soiled among things made by causes,  \n> shaken up by getting and not getting,  \n> they don't reach deep stillness.\"",
+      "pali": "“Mānena vañcitāse, Saṅkhāresu saṅkilissamānāse; Lābhālābhena mathitā, Samādhiṁ nādhigacchantī”ti.",
+      "sujato": "Deceived by conceit, defiled among conditions, oppressed by gain and loss, they don’t reach immersion."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.102:1.5",
+      "pali": "… Setuccho thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.102:1.1",
+        "problem": "Line 2 adds \"their part in\" and \"don't last\", which the Pāli does not say; \"winning and losing\" suggests contests where the Pāli means getting things and not getting them; and \"never\" is stronger than the plain negative.",
+        "pali": "Saṅkhāresu saṅkilissamānāse; Lābhālābhena mathitā; nādhigacchanti",
+        "before": "> \"Fooled by pride,  \n> soiled by their part in things that are made and don't last,  \n> shaken up by winning and losing,  \n> they never reach deep stillness of mind.\""
+      }
+    ],
+    "open_questions": [
+      "saṅkhāresu saṅkilissamānāse (1.2): saṅkhārā could mean conditioned things in general or the mind's own impulses. I read it as conditioned things, with the locative giving where people become soiled. The Pāli has only the one word; 'made and don't last' unpacks it, and 'don't last' is implied rather than stated.",
+      "The verse names no subject. I used 'they', from the plural verb nādhigacchanti; it could also be read as people in general.",
+      "samādhi (1.4) is given as 'deep stillness of mind'. The house wording for the path factor is 'focusing deeply', which could be used instead if you want the link to be visible.",
+      "In line 2, saṅkhāresu is read broadly as conditioned things, \"things made by causes\". It could be taken more narrowly as the five khandhas or as the mind's own impulses. Should the broad reading stand?"
+    ]
+  }
+}

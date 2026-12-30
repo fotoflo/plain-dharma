@@ -1,0 +1,86 @@
+{
+  "uid": "iti64",
+  "status": "AI draft, not reviewed",
+  "title": "Three Ways to Do Wrong",
+  "subtitle": "The Buddha names three ways of behaving badly, and says where they lead. Told in plain modern English.",
+  "pali_name": "Duccaritasutta",
+  "category": "Life and death",
+  "tags": [
+    "karma",
+    "heaven and hell",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:29:00.687Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0792,
+    "output_tokens": 1726
+  },
+  "passages": [
+    {
+      "from": "iti64:1.1",
+      "to": "iti64:1.1",
+      "en": "This was said by the Buddha, the fully awakened one. This is how I heard it:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti64:2.1",
+      "to": "iti64:2.4",
+      "en": "\"Monks, there are three ways of behaving badly. Which three?\n\n1. Doing bad things with your body\n2. Doing bad things with your speech\n3. Doing bad things with your mind\n\n\"Those are the three ways of behaving badly.\"",
+      "pali": "“Tīṇimāni, bhikkhave, duccaritāni. Katamāni tīṇi? Kāyaduccaritaṁ, vacīduccaritaṁ, manoduccaritaṁ— imāni kho, bhikkhave, tīṇi duccaritānī”ti.",
+      "sujato": "“Mendicants, there are these three kinds of bad conduct. What three? Bad conduct by way of body, speech, and mind. These are the three kinds of bad conduct.”"
+    },
+    {
+      "from": "iti64:2.5",
+      "to": "iti64:2.6",
+      "en": "That's what the Buddha said. And about this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti64:3.1",
+      "to": "iti64:4.4",
+      "en": "> \"Someone does bad things with their body,  \n> and bad things with their speech,  \n> and bad things with their mind,  \n> and anything else that's tied up with wrong.\n>\n> They haven't done good deeds,  \n> and they've done a lot of bad.  \n> When their body falls apart, that foolish person  \n> is reborn in hell.\"",
+      "pali": "“Kāyaduccaritaṁ katvā, vacīduccaritāni ca; Manoduccaritaṁ katvā, yañcaññaṁ dosasaṁhitaṁ. Akatvā kusalaṁ kammaṁ, katvānākusalaṁ bahuṁ; Kāyassa bhedā duppañño, nirayaṁ sopapajjatī”ti.",
+      "sujato": "“Having done bad things by way of body, speech, and mind, and whatever else is corrupt; not having done good deeds, and having done many bad, when their body breaks up, that witless person is reborn in hell.”"
+    },
+    {
+      "from": "iti64:5.1",
+      "to": "iti64:5.1",
+      "en": "This too was said by the Buddha. That's how I heard it.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti64:5.2",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti64:3.1",
+        "problem": "\"Anything else that's corrupt\" and \"when their body breaks up\" repeat Sujato's wording, and \"corrupt\" is not a plain rendering of dosasaṁhitaṁ, which means bound up with fault.",
+        "pali": "yañcaññaṁ dosasaṁhitaṁ; Kāyassa bhedā duppañño",
+        "before": "> \"Someone does bad things with their body,  \n> and bad things with their speech,  \n> and bad things with their mind,  \n> and anything else that's corrupt.\n>\n> They haven't done good deeds,  \n> and they've done a lot of bad.  \n> When their body breaks up, that foolish person  \n> is reborn in hell.\""
+      }
+    ],
+    "open_questions": [
+      "3.4 dosasaṁhitaṁ: dosa can mean 'fault, corruption' or 'hatred', so the line could also be read 'anything else bound up with hatred'. I followed the broader sense, 'corrupt', which fits a catch-all line and agrees with Sujato.",
+      "1.1 arahatā: rendered 'the fully awakened one', since the house word list has no set wording for arahant as a title of the Buddha. Please confirm or choose a standard phrase for all the Itivuttaka openings.",
+      "In iti64:3.4, dosasaṁhitaṁ could mean \"connected with fault\" (dosa as fault or corruption) or \"connected with hatred\" (dosa as hatred). The correction takes the broader sense of fault, since the line sums up any other wrongdoing. Should this stand?"
+    ]
+  }
+}

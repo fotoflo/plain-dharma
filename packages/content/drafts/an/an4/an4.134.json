@@ -1,0 +1,74 @@
+{
+  "uid": "an4.134",
+  "status": "AI draft, not reviewed",
+  "title": "Living Off Effort, Living Off Past Deeds",
+  "subtitle": "Four kinds of people, sorted by what they live on: their own effort, their past deeds, both, or neither. Told in plain modern English.",
+  "pali_name": "Uṭṭhānaphalasutta",
+  "category": "Life and death",
+  "tags": [
+    "karma",
+    "effort"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:15:16.999Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0826,
+    "output_tokens": 2262
+  },
+  "passages": [
+    {
+      "from": "an4.134:1.1",
+      "to": "an4.134:1.2",
+      "en": "\"Monks, there are four kinds of people in the world. Which four?",
+      "pali": "“Cattārome, bhikkhave, puggalā santo saṁvijjamānā lokasmiṁ. Katame cattāro?",
+      "sujato": "“These four individuals are found in the world. What four?"
+    },
+    {
+      "from": "an4.134:1.3",
+      "to": "an4.134:1.6",
+      "en": "1. Someone who lives on the results of their effort, but not on the results of their deeds\n2. Someone who lives on the results of their deeds, but not on the results of their effort\n3. Someone who lives on the results of both their effort and their deeds\n4. Someone who lives on the results of neither their effort nor their deeds\n\n*(The word for \"deeds\" here is kamma, better known as karma.)*",
+      "pali": "Uṭṭhānaphalūpajīvī na kammaphalūpajīvī, kammaphalūpajīvī na uṭṭhānaphalūpajīvī, uṭṭhānaphalūpajīvī ceva kammaphalūpajīvī ca, neva uṭṭhānaphalūpajīvī na kammaphalūpajīvī—",
+      "sujato": "One who lives off the fruit of initiative, but not deeds; one who lives off the fruit of deeds, but not initiative; one who lives off the fruit of both deeds and initiative; one who lives off the fruit of neither initiative nor deeds."
+    },
+    {
+      "from": "an4.134:1.7",
+      "to": "an4.134:1.7",
+      "en": "\"These are the four kinds of people in the world.\"",
+      "pali": "Ime kho, bhikkhave, cattāro puggalā santo saṁvijjamānā lokasmin”ti.",
+      "sujato": "These are the four individuals found in the world.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.134:1.8",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.134:1.3",
+        "problem": "The note adds an interpretation the Pāli doesn't give (good deeds, done in the past, including past lives), and the list repeats Sujato's phrase \"lives off the fruit of\" where plainer wording works.",
+        "pali": "Uṭṭhānaphalūpajīvī na kammaphalūpajīvī … neva uṭṭhānaphalūpajīvī na kammaphalūpajīvī",
+        "before": "1. Someone who lives off the fruit of their effort, but not the fruit of their deeds\n2. Someone who lives off the fruit of their deeds, but not the fruit of their effort\n3. Someone who lives off the fruit of both their effort and their deeds\n4. Someone who lives off the fruit of neither their effort nor their deeds\n\n*(\"Deeds\" here is the Pāli word* kamma*, or karma. It's usually taken to mean good things done in the past, including past lives.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli does not say what kind of deeds (kamma) are meant or when they were done. The translation keeps the plain word \"deeds\" in the list and puts the usual reading, good deeds from the past including past lives, in the note and \"past deeds\" in the title and subtitle. Please check this against the commentary, which I have not consulted directly.",
+      "The commentary, as I recall it, gives examples for the four: people who live by daily work, gods, kings and their ministers, and beings in hell. These are not in the sutta, so they are left out. The exact examples should be checked before being used anywhere.",
+      "Uṭṭhāna (literally \"getting up\") is translated as \"effort\". It could also be \"initiative\" or \"hard work\". It seems to mean working for a living here, not effort in meditation.",
+      "The source has no opening line naming the speaker or place, so none was added. \"Monks\" comes from bhikkhave in the first line.",
+      "The title and subtitle say \"past deeds\", but the Pāli has only kamma, with no word for \"past\". Should they be changed to match the text, for example \"Living on Effort, Living on Karma\", with \"their deeds\" in the subtitle?",
+      "The sutta doesn't explain the four types. As I recall, the commentary takes kamma here as the fruit of merit and gives examples: people who get by on daily work, gods, kings and their ministers, and beings in hell. Should a reader who knows the commentary check this, and should any of it appear in a note marked as later explanation?"
+    ]
+  }
+}

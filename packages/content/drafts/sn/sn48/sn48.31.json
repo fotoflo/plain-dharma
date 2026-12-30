@@ -1,0 +1,61 @@
+{
+  "uid": "sn48.31",
+  "status": "AI draft, not reviewed",
+  "title": "Five Ways of Feeling",
+  "subtitle": "A very short talk that names the five faculties of feeling. Told in plain modern English.",
+  "pali_name": "Suddhikasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "happiness",
+    "pain"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:55:54.179Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0722,
+    "output_tokens": 1961
+  },
+  "passages": [
+    {
+      "from": "sn48.31:1.1",
+      "to": "sn48.31:1.4",
+      "en": "\"Monks, there are these five faculties. Which five?\n\n1. Pleasure\n2. Pain\n3. Happiness\n4. Sadness\n5. Neutral feeling\n\n\"These are the five faculties.\"\n\n*(A \"faculty,\" indriya in Pāli, is something that has charge of its own part of our experience. Other talks in this same group explain the five: pleasure and pain are felt in the body, happiness and sadness are felt in the mind, and neutral feeling can be either.)*",
+      "pali": "“Pañcimāni, bhikkhave, indriyāni. Katamāni pañca? Sukhindriyaṁ, dukkhindriyaṁ, somanassindriyaṁ, domanassindriyaṁ, upekkhindriyaṁ— imāni kho, bhikkhave, pañcindriyānī”ti.",
+      "sujato": "“Mendicants, there are these five faculties. What five? The faculties of pleasure, pain, happiness, sadness, and equanimity. These are the five faculties.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn48.31:1.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn48.31:1.1",
+        "problem": "The Buddha's opening line adds \"of feeling\", which the Pāli does not say; \"Equanimity\" is a scholarly word that suggests a calm virtue where this list means neutral feeling; and the closing note is long and stiff.",
+        "pali": "Pañcimāni, bhikkhave, indriyāni … upekkhindriyaṁ",
+        "before": "\"Monks, there are these five faculties of feeling. Which five?\n\n1. Pleasure\n2. Pain\n3. Happiness\n4. Sadness\n5. Equanimity\n\n\"These are the five faculties.\"\n\n*(\"Faculty\" is the usual word for indriya, a power that governs its own part of experience. In the talks that follow this one, pleasure and pain are explained as feelings of the body, happiness and sadness as feelings of the mind, and equanimity as a feeling of either kind that is neither pleasant nor unpleasant.)*"
+      }
+    ],
+    "open_questions": [
+      "Indriya: kept as \"faculty\", with a note, because the house word list has no plain equivalent. \"Powers\" would be plainer but could be confused with the five powers (bala).",
+      "The Pāli says only \"five faculties\". \"Of feeling\" was added in the first line so that a reader knows what kind of faculties these are. Cut it if you want the line strictly literal.",
+      "Upekkhā: here it is a neutral feeling, not the balanced state of mind the word often names elsewhere. \"Equanimity\" was kept as the standard term and explained in the note; \"neutral feeling\" is a plainer option.",
+      "The note draws on the analysis in the nearby talks of the same chapter (SN 48.36 to 48.38), not on this talk itself. Check that you are happy to include it.",
+      "The source text names no speaker or place. The talk is left as a bare quotation; \"The Buddha said to the monks:\" could be added to match the other published talks.",
+      "Upekkhindriya is given as \"neutral feeling\" because SN 48.36 to 48.38 explain it as bodily or mental feeling that is neither pleasant nor unpleasant. Should the more familiar \"equanimity\" be kept instead?",
+      "Indriya has no house word. \"Faculties\" is kept here and explained in the note; should a plainer word be chosen and used across all the SN 48 talks?"
+    ]
+  }
+}

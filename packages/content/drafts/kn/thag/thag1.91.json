@@ -1,0 +1,52 @@
+{
+  "uid": "thag1.91",
+  "status": "AI draft, not reviewed",
+  "title": "Better Than the Food of the Gods",
+  "subtitle": "A short poem by the monk Paripuṇṇaka about the best thing he ever tasted. Told in plain modern English.",
+  "pali_name": "Paripuṇṇakattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "faith",
+    "food"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:12:14.136Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0669,
+    "output_tokens": 1753
+  },
+  "passages": [
+    {
+      "from": "thag1.91:1.1",
+      "to": "thag1.91:1.4",
+      "en": "> \"Food of the gods, with its hundred flavors,  \n> isn't prized like what I enjoyed today:  \n> the teaching given by Gotama,  \n> the Buddha, who sees without limit.\"",
+      "pali": "“Na tathā mataṁ satarasaṁ, Sudhannaṁ yaṁ mayajja paribhuttaṁ; Aparimitadassinā gotamena, Buddhena desito dhammo”ti.",
+      "sujato": "What I consumed today is considered better than delicious grain of a hundred flavors— the Dhamma taught by the Buddha, Gotama of infinite vision."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.91:1.5",
+      "pali": "… Paripuṇṇako thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Sudhannaṁ (1.2): read here as sudhā + anna, 'nectar food', the food of the gods. Sujato has 'delicious grain', which seems to take it as su + dhañña or a similar form. The reading 'food of the gods' fits 'a hundred flavors' well, but should be checked against the commentary.",
+      "Syntax of 1.1-1.2: yaṁ mayajja paribhuttaṁ ('what I enjoyed today') is taken as the teaching, set against the hundred-flavored food. It could also be read as describing the food itself, eaten today and now valued less than the teaching. Sujato takes it as the teaching too.",
+      "The subtitle's 'the best thing he ever tasted' is a loose summary. The verse itself says only that the food of the gods is not prized as much as what he enjoyed that day.",
+      "sudhannaṁ: the draft (and its title) reads it as sudhā + anna, 'food of the gods', while Sujato has 'delicious grain'. The gods' food reading fits the compound and the comparison well, but a Pāli reader should confirm it.",
+      "The subtitle's 'the best thing he ever tasted' goes slightly beyond the verse, which only says that what he took in today is prized above the hundred-flavored food. Consider 'about something better than the finest food'."
+    ]
+  }
+}

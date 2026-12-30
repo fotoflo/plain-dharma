@@ -1,0 +1,77 @@
+{
+  "uid": "an10.174",
+  "status": "AI draft, not reviewed",
+  "title": "Where Harmful Actions Come From",
+  "subtitle": "The Buddha traces ten harmful actions back to three causes: wanting, hatred, and confusion. Told in plain modern English.",
+  "pali_name": "Kammanidānasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "karma",
+    "cause and effect",
+    "greed",
+    "anger"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:56:36.583Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0957,
+    "output_tokens": 2003
+  },
+  "passages": [
+    {
+      "from": "an10.174:1.1",
+      "to": "an10.174:1.2",
+      "en": "The Buddha said to the monks:\n\n\"I say there are three kinds of killing living beings: killing caused by wanting, killing caused by hatred, and killing caused by confusion.\n\n*(These three causes are often translated as greed, hatred, and delusion.)*",
+      "pali": "“Pāṇātipātampāhaṁ, bhikkhave, tividhaṁ vadāmi— lobhahetukampi, dosahetukampi, mohahetukampi.",
+      "sujato": "“Mendicants, I say that killing living creatures is threefold: caused by greed, hate, or delusion."
+    },
+    {
+      "from": "an10.174:2.1",
+      "to": "an10.174:10.2",
+      "en": "\"I say the same about each of these. There are three kinds, one caused by wanting, one by hatred, and one by confusion:\n\n1. Stealing\n2. Sexual misconduct\n3. Lying\n4. Saying things that turn people against each other\n5. Speaking harshly\n6. Talking nonsense\n7. Longing for what belongs to someone else\n8. Ill will\n9. Seeing things wrongly",
+      "pali": "Adinnādānampāhaṁ, bhikkhave, tividhaṁ vadāmi— lobhahetukampi, dosahetukampi, mohahetukampi. Kāmesumicchācārampāhaṁ, bhikkhave, tividhaṁ vadāmi— lobhahetukampi, dosahetukampi, mohahetukampi. Musāvādampāhaṁ, bhikkhave, tividhaṁ vadāmi— lobhahetukampi, dosahetukampi, mohahetukampi. Pisuṇavācampāhaṁ, bhikkhave, tividhaṁ vadāmi— lobhahetukampi, dosahetukampi, mohahetukampi. Pharusavācampāhaṁ, bhikkhave, tividhaṁ vadāmi— lobhahetukampi, dosahetukampi, mohahetukampi. Samphappalāpampāhaṁ, bhikkhave, tividhaṁ vadāmi— lobhahetukampi, dosahetukampi, mohahetukampi. Abhijjhampāhaṁ, bhikkhave, tividhaṁ vadāmi— lobhahetukampi, dosahetukampi, mohahetukampi. Byāpādampāhaṁ, bhikkhave, tividhaṁ vadāmi— lobhahetukampi, dosahetukampi, mohahetukampi. Micchādiṭṭhimpāhaṁ, bhikkhave, tividhaṁ vadāmi— lobhahetukampi, dosahetukampi, mohahetukampi.",
+      "sujato": "I say that stealing is threefold: caused by greed, hate, or delusion. I say that sexual misconduct is threefold: caused by greed, hate, or delusion. I say that lying is threefold: caused by greed, hate, or delusion. I say that backbiting is threefold: caused by greed, hate, or delusion. I say that harsh speech is threefold: caused by greed, hate, or delusion. I say that talking nonsense is threefold: caused by greed, hate, or delusion. I say that covetousness is threefold: caused by greed, hate, or delusion. I say that ill will is threefold: caused by greed, hate, or delusion. I say that wrong view is threefold: caused by greed, hate, or delusion."
+    },
+    {
+      "from": "an10.174:10.3",
+      "to": "an10.174:10.4",
+      "en": "\"So wanting is a source of actions, and actions arise from it. Hatred is a source of actions, and actions arise from it. Confusion is a source of actions, and actions arise from it.\n\n\"When wanting ends, that source of actions ends. When hatred ends, that source of actions ends. When confusion ends, that source of actions ends.\"",
+      "pali": "Iti kho, bhikkhave, lobho kammanidānasambhavo, doso kammanidānasambhavo, moho kammanidānasambhavo. Lobhakkhayā kammanidānasaṅkhayo, dosakkhayā kammanidānasaṅkhayo, mohakkhayā kammanidānasaṅkhayo”ti.",
+      "sujato": "And so greed, hate, and delusion are sources and origins for deeds. With the ending of greed, hate, and delusion, the sources of deeds are ended.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.174:10.5",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.174:1.1",
+        "problem": "\"Killing\" alone drops the object in the Pāli, so a reader may think only of killing people, when it covers any living being.",
+        "pali": "Pāṇātipātampāhaṁ, bhikkhave, tividhaṁ vadāmi",
+        "before": "The Buddha said to the monks:\n\n\"I say there are three kinds of killing: killing caused by wanting, killing caused by hatred, and killing caused by confusion.\n\n*(These three causes are often translated as greed, hatred, and delusion.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli has no opening narration. 'The Buddha said to the monks' is supplied from the address 'bhikkhave' and the style of the published talks.",
+      "Kammanidānasambhavo (10.3) can be read as 'a source and origin of actions' or as 'the arising of a source of actions'. The first reading is used here, in agreement with Sujato.",
+      "Kammanidānasaṅkhayo (10.4) is singular and repeated for each of the three. It is read here as each source ending when its own root ends. It could also mean that the whole chain of causes behind action ends when all three are gone.",
+      "Kamma is translated as 'actions' throughout. The Pāli in the closing lines does not say 'harmful actions', although the ten examples are all harmful. Only the title and subtitle add 'harmful'.",
+      "The Pāli gives one list of ten. Killing is stated in full first and the other nine are numbered 1 to 9, so an editor may prefer a single list numbered 1 to 10.",
+      "In 10.3, kammanidānasambhavo can be read as 'a source and origin of actions' or as 'the arising of a source of actions'. The draft follows the first reading, with 'a source of actions, and actions arise from it'. Is that the best choice?",
+      "In 10.4, kammanidānasaṅkhayo is taken as the ending of that source of actions, not of all action. Should the English make this clearer?"
+    ]
+  }
+}

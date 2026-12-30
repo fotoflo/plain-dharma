@@ -1,0 +1,62 @@
+{
+  "uid": "thag1.23",
+  "status": "AI draft, not reviewed",
+  "title": "Gosāla Goes Back to His Hill",
+  "subtitle": "A short poem by the monk Gosāla about a sweet meal, careful looking, and going back to be alone. Told in plain modern English.",
+  "pali_name": "Gosālattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "solitude",
+    "impermanence",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:09:20.800Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0785,
+    "output_tokens": 2232
+  },
+  "passages": [
+    {
+      "from": "thag1.23:1.1",
+      "to": "thag1.23:1.6",
+      "en": "> \"In a bamboo thicket,  \n> I've eaten milk-rice with honey.  \n> Skillfully looking into body, feelings, perceptions, impulses, and awareness,  \n> how they arise and how they pass away,  \n> I'll go back to the hill  \n> and give myself more and more to being alone.\"\n\n*(These five are often called the Five Aggregates. The Pāli uses just one word for them, khandhas.)*",
+      "pali": "“Ahaṁ kho veḷugumbasmiṁ, bhutvāna madhupāyasaṁ; Padakkhiṇaṁ sammasanto, khandhānaṁ udayabbayaṁ; Sānuṁ paṭigamissāmi, vivekamanubrūhayan”ti.",
+      "sujato": "I’ll eat honey and milk-rice in Veḷugumba. And then, dexterously probing the rise and fall of the aggregates, I’ll return to my forest hill and foster seclusion."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.23:1.7",
+      "pali": "… Gosālo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.23:1.1",
+        "problem": "\"How they come and go\" comes before the reader knows what \"they\" are, \"come and go\" is vague for arising and passing away, and \"Now\" is not in the Pāli.",
+        "pali": "Padakkhiṇaṁ sammasanto, khandhānaṁ udayabbayaṁ",
+        "before": "> \"In a bamboo thicket,  \n> I've eaten milk-rice with honey.  \n> Now, skillfully looking into how they come and go,  \n> body, feelings, perceptions, impulses, and awareness,  \n> I'll go back to the hill  \n> and give myself more and more to being alone.\"\n\n*(These five are often called the Five Aggregates. The Pāli uses just one word for them, khandhas.)*"
+      }
+    ],
+    "open_questions": [
+      "veḷugumbasmiṁ (1.1): this can mean 'in a bamboo thicket' or be a place name, as Sujato takes it (Veḷugumba). I used the plain meaning, since nothing in the verse itself marks it as a name.",
+      "bhutvāna (1.2): the form means 'having eaten', and the only future verb is paṭigamissāmi, 'I will go back'. I put the meal in the past. Sujato has the meal still to come ('I'll eat'), which is possible if the whole verse is a plan.",
+      "padakkhiṇaṁ (1.3): literally 'to the right', so by extension 'respectfully' or 'skillfully'. I took it as an adverb with sammasanto, 'skillfully looking into', close to Sujato's sense. It could also suggest taking instruction well.",
+      "khandhānaṁ (1.4): the Pāli has only the one word. I named all five so a new reader can follow, and explained this in the note. Please confirm that spelling them out is acceptable in so short a verse.",
+      "sānuṁ (1.5): this can mean a hilltop, ridge, or forested slope. I used 'the hill'. The Pāli does not say 'my', though 'go back' implies he had been there before.",
+      "veḷugumbasmiṁ: is this an ordinary bamboo thicket, as in the draft, or a place name, as Sujato takes it (\"in Veḷugumba\")?",
+      "padakkhiṇaṁ: does it mean \"skillfully\" here, as in the draft, or \"respectfully\", in the sense of taking up the teacher's instruction the right way?"
+    ]
+  }
+}

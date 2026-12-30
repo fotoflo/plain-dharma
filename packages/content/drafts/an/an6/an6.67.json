@@ -1,0 +1,89 @@
+{
+  "uid": "an6.67",
+  "status": "AI draft, not reviewed",
+  "title": "Good Friends, Bad Friends",
+  "subtitle": "How the friends a monk keeps decide how far he can go, one step at a time. Told in plain modern English.",
+  "pali_name": "Mittasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "friendship",
+    "desire",
+    "community"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:47:42.345Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1083,
+    "output_tokens": 2816
+  },
+  "passages": [
+    {
+      "from": "an6.67:1.1",
+      "to": "an6.67:1.1",
+      "en": "\"Monks, take a monk who has bad friends, bad companions, and bad company. He seeks them out, spends his time with them, stays close to them, and follows their example. There's no way he will master the basics of good conduct.",
+      "pali": "“‘So vata, bhikkhave, bhikkhu pāpamitto pāpasahāyo pāpasampavaṅko, pāpamitte sevamāno bhajamāno payirupāsamāno, tesañca diṭṭhānugatiṁ āpajjamāno ābhisamācārikaṁ dhammaṁ paripūressatī’ti netaṁ ṭhānaṁ vijjati.",
+      "sujato": "“Mendicants, it is quite impossible that a mendicant with bad friends, companions, and associates, while frequenting, accompanying, and attending, and following their example, will fulfill the practice dealing with the supplementary regulations."
+    },
+    {
+      "from": "an6.67:1.2",
+      "to": "an6.67:1.4",
+      "en": "\"If he hasn't mastered the basics of good conduct, there's no way he will master the practice of a monk in training.\n\n\"If he hasn't mastered the practice of a monk in training, there's no way he will live a fully ethical life.\n\n\"And if he doesn't live a fully ethical life, there's no way he will give up desire for the pleasures of the senses, desire for the worlds of form, or desire for the formless worlds.\n\n*(The worlds of form and the formless worlds are high heavens where people can be reborn.)*",
+      "pali": "‘Ābhisamācārikaṁ dhammaṁ aparipūretvā sekhaṁ dhammaṁ paripūressatī’ti netaṁ ṭhānaṁ vijjati. ‘Sekhaṁ dhammaṁ aparipūretvā sīlāni paripūressatī’ti netaṁ ṭhānaṁ vijjati. ‘Sīlāni aparipūretvā kāmarāgaṁ vā rūparāgaṁ vā arūparāgaṁ vā pajahissatī’ti netaṁ ṭhānaṁ vijjati.",
+      "sujato": "Without fulfilling the practice dealing with supplementary regulations, it’s impossible to fulfill the practice of a trainee. Without fulfilling the practice of a trainee, it’s impossible to fulfill ethics. Without fulfilling ethics, it’s impossible to give up sensual desire, or desire to be reborn in the realm of luminous form or in the formless realm."
+    },
+    {
+      "from": "an6.67:2.1",
+      "to": "an6.67:2.1",
+      "en": "\"Now take a monk who has good friends, good companions, and good company. He seeks them out, spends his time with them, stays close to them, and follows their example. It's possible that he will master the basics of good conduct.",
+      "pali": "‘So vata, bhikkhave, bhikkhu kalyāṇamitto kalyāṇasahāyo kalyāṇasampavaṅko, kalyāṇamitte sevamāno bhajamāno payirupāsamāno, tesañca diṭṭhānugatiṁ āpajjamāno ābhisamācārikaṁ dhammaṁ paripūressatī’ti ṭhānametaṁ vijjati.",
+      "sujato": "It’s quite possible that a mendicant with good friends, companions, and associates, while frequenting, accompanying, and attending, and following their example, will fulfill the practice dealing with the supplementary regulations."
+    },
+    {
+      "from": "an6.67:2.2",
+      "to": "an6.67:2.4",
+      "en": "\"Once he has mastered the basics of good conduct, it's possible that he will master the practice of a monk in training.\n\n\"Once he has mastered the practice of a monk in training, it's possible that he will live a fully ethical life.\n\n\"And once he lives a fully ethical life, it's possible that he will give up desire for the pleasures of the senses, desire for the worlds of form, or desire for the formless worlds.\"",
+      "pali": "‘Ābhisamācārikaṁ dhammaṁ paripūretvā sekhaṁ dhammaṁ paripūressatī’ti ṭhānametaṁ vijjati. ‘Sekhaṁ dhammaṁ paripūretvā sīlāni paripūressatī’ti ṭhānametaṁ vijjati. ‘Sīlāni paripūretvā kāmarāgaṁ vā rūparāgaṁ vā arūparāgaṁ vā pajahissatī’ti ṭhānametaṁ vijjatī”ti.",
+      "sujato": "Having fulfilled the practice dealing with supplementary regulations, it’s possible to fulfill the practice of a trainee. Having fulfilled the practice of a trainee, it’s possible to fulfill ethics. Having fulfilled ethics, it’s possible to give up sensual desire, and desire to be reborn in the realm of luminous form and in the formless realm.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.67:2.5",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an6.67:1.2",
+        "problem": "\"Master living ethically\" is stiff and hard to follow, and it loses the plain sense of fulfilling ethical conduct completely.",
+        "pali": "sīlāni paripūressatī; Sīlāni aparipūretvā",
+        "before": "\"If he hasn't mastered the basics of good conduct, there's no way he will master the practice of a monk in training.\n\n\"If he hasn't mastered the practice of a monk in training, there's no way he will master living ethically.\n\n\"And if he hasn't mastered living ethically, there's no way he will give up desire for the pleasures of the senses, desire for the worlds of form, or desire for the formless worlds.\n\n*(The worlds of form and the formless worlds are high heavens where people can be reborn.)*"
+      },
+      {
+        "from": "an6.67:2.2",
+        "problem": "The last line joins the three desires with \"and\", following Sujato, where the Pāli repeats \"or\" exactly as in the first half; \"master living ethically\" is also stiff.",
+        "pali": "Sīlāni paripūretvā kāmarāgaṁ vā rūparāgaṁ vā arūparāgaṁ vā pajahissatī",
+        "before": "\"Once he has mastered the basics of good conduct, it's possible that he will master the practice of a monk in training.\n\n\"Once he has mastered the practice of a monk in training, it's possible that he will master living ethically.\n\n\"And once he has mastered living ethically, it's possible that he will give up desire for the pleasures of the senses, desire for the worlds of form, and desire for the formless worlds.\""
+      }
+    ],
+    "open_questions": [
+      "ābhisamācārika dhamma (1.1): this can mean good conduct and manners in general, or specifically the minor rules of monastic etiquette (Sujato: 'supplementary regulations'). I used 'the basics of good conduct', since it comes first in the sequence. Is that clear enough, or should it mention monks' everyday rules?",
+      "sekha dhamma (1.2): 'the practice of a monk in training' is literal. 'Sekha' often means someone who has reached a stage of awakening but isn't finished, but here it comes before ethics, so it seems to mean a more basic level of training. The exact scope is uncertain.",
+      "sīlāni (1.3): the plural may mean the main ethical precepts or rules, not ethics in general. I used 'living ethically'.",
+      "rūparāga and arūparāga (1.4, 2.4): I took these as desire for the form and formless worlds, meaning rebirth there, as Sujato does. They can also cover attachment to the matching states of deep meditation. The italic note explains only the rebirth sense.",
+      "vā ... vā (2.4): the Pāli has 'or' in both halves. I used 'or' in the negative half and 'and' in the positive half, as Sujato does. A strictly literal version would have 'or' in both.",
+      "Ābhisamācārika dhamma is rendered \"the basics of good conduct\". It can also mean more narrowly the minor rules of manners and duties in the monastery (Sujato: \"supplementary regulations\"). Is the broader wording clear enough, and distinct enough from sīlāni (\"a fully ethical life\")?",
+      "Rūparāga and arūparāga are taken as desire for the worlds of form and the formless worlds, meaning rebirth there. They can also cover attachment to the matching meditation states. Should the note mention this?"
+    ]
+  }
+}

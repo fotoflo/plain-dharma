@@ -1,0 +1,90 @@
+{
+  "uid": "sn7.16",
+  "status": "AI draft, not reviewed",
+  "title": "The Man Who Loved to Disagree",
+  "subtitle": "A brahmin plans to contradict every word the Buddha says. Told in plain modern English.",
+  "pali_name": "Paccanīkasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "conflict",
+    "anger",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:16:49.812Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1093,
+    "output_tokens": 2799
+  },
+  "passages": [
+    {
+      "from": "sn7.16:1.1",
+      "to": "sn7.16:1.5",
+      "en": "This happened at Sāvatthī. A brahmin named Paccanīkasāta was living in the city at the time.\n\n*(Brahmins were the priestly class. This one's name means \"he who loves to disagree.\")*\n\nHe thought, \"Why don't I go and see the holy man Gotama? Whatever he says, I'll say the opposite.\"",
+      "pali": "Sāvatthinidānaṁ. Tena kho pana samayena paccanīkasāto nāma brāhmaṇo sāvatthiyaṁ paṭivasati. Atha kho paccanīkasātassa brāhmaṇassa etadahosi: “yannūnāhaṁ yena samaṇo gotamo tenupasaṅkameyyaṁ. Yaṁ yadeva samaṇo gotamo bhāsissati taṁ tadevassāhaṁ paccanīkāssan”ti.",
+      "sujato": "At Sāvatthī. Now at that time a brahmin named Contraphile, who loved contradiction, was residing in Sāvatthī. Then Contraphile thought, “Why don’t I go to the ascetic Gotama and contradict everything he says?”"
+    },
+    {
+      "from": "sn7.16:1.6",
+      "to": "sn7.16:1.8",
+      "en": "The Buddha was walking up and down in the open air. Paccanīkasāta went up to him and said to him as he walked, \"Holy man, give us your teaching.\"",
+      "pali": "Tena kho pana samayena bhagavā abbhokāse caṅkamati. Atha kho paccanīkasāto brāhmaṇo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ caṅkamantaṁ etadavoca: “bhaṇa samaṇadhamman”ti.",
+      "sujato": "At that time the Buddha was walking mindfully in the open air. Then the brahmin Contraphile went up to the Buddha, and said to him as he was walking, “Ascetic, preach the Dhamma.”"
+    },
+    {
+      "from": "sn7.16:2.1",
+      "to": "sn7.16:2.4",
+      "en": "The Buddha said:\n\n> \"Good words aren't easily understood  \n> by someone who loves to disagree,  \n> whose mind is stained,  \n> and who's always ready for a fight.",
+      "pali": "“Na paccanīkasātena, suvijānaṁ subhāsitaṁ; Upakkiliṭṭhacittena, sārambhabahulena ca.",
+      "sujato": "“Fine words aren’t easy to understand by a lover of contradiction, whose mind is tainted and full of aggression."
+    },
+    {
+      "from": "sn7.16:3.1",
+      "to": "sn7.16:3.4",
+      "en": "> \"But someone who gets rid of that urge to fight  \n> and the mistrust in their heart,  \n> and lets go of ill will,  \n> can understand good words.\"",
+      "pali": "Yo ca vineyya sārambhaṁ, appasādañca cetaso; Āghātaṁ paṭinissajja, sa ve jaññā subhāsitan”ti.",
+      "sujato": "But when you’ve dispelled aggression, and your suspicious mind, and you’ve got rid of resentment, then you’ll understand fine words.”"
+    },
+    {
+      "from": "sn7.16:4.1",
+      "to": "sn7.16:4.3",
+      "en": "\"Wonderful, Master Gotama! Wonderful!\" said Paccanīkasāta. \"It's as if you'd picked up something that had been knocked over, uncovered something hidden, shown the way to someone who was lost, or brought a lamp into the dark so people could see. I look to you, your teaching, and your community of monks for guidance. Please accept me as a follower, from today, for as long as I live.\"",
+      "pali": "Evaṁ vutte, paccanīkasāto brāhmaṇo bhagavantaṁ etadavoca: “abhikkantaṁ, bho gotama, abhikkantaṁ, bho gotama …pe… upāsakaṁ maṁ bhavaṁ gotamo dhāretu ajjatagge pāṇupetaṁ saraṇaṁ gatan”ti.",
+      "sujato": "When he had spoken, the brahmin Contraphile said to the Buddha, “Excellent, worthy Gotama! Excellent! … From this day forth, may the worthy Gotama remember me as a lay follower who has gone for refuge for life.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn7.16:2.1",
+        "problem": "The line \"and full of aggression\" is Sujato's wording word for word, and \"whose mind is dirtied\" is stiff English.",
+        "pali": "Upakkiliṭṭhacittena, sārambhabahulena ca",
+        "before": "The Buddha said:\n\n> \"Good words aren't easily understood  \n> by someone who loves to disagree,  \n> whose mind is dirtied  \n> and full of aggression."
+      },
+      {
+        "from": "sn7.16:3.1",
+        "problem": "\"Aggression\" again follows Sujato's word choice, and this line must pick up the same term (sārambha) as the verse before it, which has been reworded.",
+        "pali": "Yo ca vineyya sārambhaṁ",
+        "before": "> \"But someone who clears away aggression  \n> and the mistrust in their heart,  \n> and lets go of ill will,  \n> can understand good words.\""
+      }
+    ],
+    "open_questions": [
+      "The name Paccanīkasāta (1.2) means roughly 'one who delights in opposition'. I kept the Pāli name and explained it in a note, where Sujato translates it as 'Contraphile'. The same word in the verse (2.1) can be read as his name or as a description; I translated it as a description, 'someone who loves to disagree', since the note lets the reader hear the pun.",
+      "In 1.8, 'bhaṇa samaṇadhammaṁ' can be read as 'speak, ascetic, the teaching' (samaṇa as a form of address) or as 'speak the ascetic's teaching' (a compound, as this text prints it). I followed the first, as Sujato does. The difference in meaning is small.",
+      "In 3.2, 'appasādañca cetaso' is literally the mind's lack of confidence or clarity. I chose 'mistrust in their heart'; 'lack of clarity' is also possible.",
+      "The Pāli abbreviates the brahmin's reply at 4.2 (…pe…). I filled it in with the standard passage, worded as in the published talks.",
+      "1.8: The text here prints samaṇadhammaṁ as one compound (\"speak the teaching of a holy man\"), but it can also be divided as samaṇa dhammaṁ (\"holy man, speak the teaching\"). The draft and Sujato follow the second reading. Should that stand?",
+      "3.2: appasāda can mean mistrust, lack of confidence, or displeasure. The draft's \"mistrust\" fits a man who comes meaning to oppose the Buddha, but is it the best choice?"
+    ]
+  }
+}

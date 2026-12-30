@@ -1,0 +1,85 @@
+{
+  "uid": "sn33.4",
+  "status": "AI draft, not reviewed",
+  "title": "Not Knowing Impulses",
+  "subtitle": "A wanderer named Vacchagotta asks the Buddha why people hold so many different views about the world. Told in plain modern English.",
+  "pali_name": "Saṅkhāraaññāṇasutta",
+  "category": "Questions and debates",
+  "tags": [
+    "belief",
+    "wisdom",
+    "cause and effect"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:40:48.914Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0954,
+    "output_tokens": 2522
+  },
+  "passages": [
+    {
+      "from": "sn33.4:1.1",
+      "to": "sn33.4:1.2",
+      "en": "The Buddha was staying at Sāvatthī. Vacchagotta, a wanderer from another tradition, sat down to one side and asked him:",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho vacchagotto paribbājako bhagavantaṁ etadavoca:",
+      "sujato": "At Sāvatthī. Then the wanderer Vacchagotta said to the Buddha:"
+    },
+    {
+      "from": "sn33.4:1.3",
+      "to": "sn33.4:1.5",
+      "en": "\"Master Gotama, why do all these different views come up in the world? What's the cause? What's the reason? People say:\n\n1. \"'The world lasts forever.'\n2. \"'The world doesn't last forever.'\n3. \"'The world has an end.'\n4. \"'The world has no end.'\n5. \"'The soul and the body are the same thing.'\n6. \"'The soul is one thing and the body is another.'\n7. \"'A Tathāgata exists after death.'\n8. \"'A Tathāgata doesn't exist after death.'\n9. \"'A Tathāgata both exists and doesn't exist after death.'\n10. \"'A Tathāgata neither exists nor doesn't exist after death.'\"\n\n*(\"Tathāgata\" is the Buddha's name for himself and for every Buddha: someone who finds the way when no one else knows it, and teaches it.)*",
+      "pali": "“ko nu kho, bho gotama, hetu, ko paccayo, yānimāni anekavihitāni diṭṭhigatāni loke uppajjanti— sassato lokoti vā, asassato lokoti vā …pe… neva hoti na na hoti tathāgato paraṁ maraṇāti vā”ti?",
+      "sujato": "“What is the cause, worthy Gotama, what is the reason why these various misconceptions arise in the world? …”"
+    },
+    {
+      "from": "sn33.4:1.6",
+      "to": "sn33.4:1.9",
+      "en": "\"It comes from not knowing impulses, Vaccha. It comes from not knowing where impulses come from, not knowing how they end, and not knowing the way that leads to their ending. That's why all these different views come up in the world, from 'The world lasts forever' and 'The world doesn't last forever' through to 'A Tathāgata neither exists nor doesn't exist after death.'",
+      "pali": "“Saṅkhāresu kho, vaccha, aññāṇā, saṅkhārasamudaye aññāṇā, saṅkhāranirodhe aññāṇā, saṅkhāranirodhagāminiyā paṭipadāya aññāṇā; evamimāni anekavihitāni diṭṭhigatāni loke uppajjanti— sassato lokoti vā, asassato lokoti vā …pe… neva hoti na na hoti tathāgato paraṁ maraṇāti vāti.",
+      "sujato": "“Vaccha, it is because of not knowing choices, their origin, their cessation, and the practice that leads to their cessation …”"
+    },
+    {
+      "from": "sn33.4:1.10",
+      "to": "sn33.4:1.10",
+      "en": "\"That's the cause, Vaccha, and that's the reason, why all these different views come up in the world.\"",
+      "pali": "Ayaṁ kho, vaccha, hetu, ayaṁ paccayo, yānimāni anekavihitāni diṭṭhigatāni loke uppajjanti—",
+      "sujato": ""
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn33.4:1.11",
+      "pali": "sassato lokoti vā, asassato lokoti vā …pe…"
+    },
+    {
+      "id": "sn33.4:1.12",
+      "pali": "neva hoti na na hoti tathāgato paraṁ maraṇāti vā”ti."
+    },
+    {
+      "id": "sn33.4:1.13",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Saṅkhārā is translated 'impulses', the house word for the fourth of the five khandhas. Sujato has 'choices'. This talk belongs to a series that goes through the khandhas one by one, so the khandha sense fits.",
+      "The Pāli shortens the list of views with …pe… and gives only the first two and the last. The middle seven are filled in from the standard list of ten.",
+      "The second pair of views, antavā and anantavā, is translated 'has an end' and 'has no end'. It is usually taken to mean finite or infinite in extent, not in time. Check that readers won't confuse it with the first pair.",
+      "The last segment supplied (1.10) ends with a dash, so the source seems to go on and repeat the list of views. No later segments were supplied, so the talk closes here with the list shortened to 'all these different views'.",
+      "'From another tradition' is added to explain paribbājaka (wanderer). It isn't stated in this Pāli, but Vacchagotta addresses the Buddha as 'bho gotama', as outsiders do.",
+      "In the four views about what happens after death, the commentaries sometimes gloss 'tathāgato' as a living being in general, not a Buddha. The draft's note explains it only as the Buddha's name for himself and for every Buddha. Should the note stay as it is?",
+      "'Diṭṭhigatāni' often carries a critical sense (mistaken or speculative views; Sujato has 'misconceptions'). The draft uses the neutral 'views', which suits Vacchagotta as the speaker. Is that neutral enough, or too neutral, in the Buddha's reply?",
+      "Segment 1.10 breaks off with a dash after 'loke uppajjanti', which suggests the list of views is meant to be repeated once more. The draft ends the sentence there. Is that acceptable as shortened repetition?"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "uid": "an5.293",
+  "status": "AI draft, not reviewed",
+  "title": "Five Things That Take an Ājīvaka to Hell",
+  "subtitle": "The Buddha lists five things that land a holy man from another tradition in hell. Told in plain modern English.",
+  "pali_name": "Ājīvakasutta",
+  "category": "Life and death",
+  "tags": [
+    "heaven and hell",
+    "karma",
+    "violence",
+    "sex",
+    "alcohol"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:41:14.821Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0654,
+    "output_tokens": 1481
+  },
+  "passages": [
+    {
+      "from": "an5.293:1.1",
+      "to": "an5.293:1.2",
+      "en": "The Buddha said to the monks:\n\n\"An Ājīvaka who does five things ends up in hell, as surely as if he'd been carried off and put there. Which five?\n\n*(The Ājīvakas were holy men from another tradition of the time.)*",
+      "pali": "“Pañcahi, bhikkhave, dhammehi samannāgato ājīvako yathābhataṁ nikkhitto evaṁ niraye. Katamehi pañcahi?",
+      "sujato": "“Mendicants, an Ājīvaka ascetic with five qualities is placed in hell as if delivered there. What five?"
+    },
+    {
+      "from": "an5.293:1.3",
+      "to": "an5.293:1.3",
+      "en": "1. He kills living beings.\n2. He steals.\n3. He has sex.\n4. He lies.\n5. He drinks alcohol, which makes people careless.",
+      "pali": "Pāṇātipātī hoti, adinnādāyī hoti, abrahmacārī hoti, musāvādī hoti, surāmerayamajjapamādaṭṭhāyī hoti.",
+      "sujato": "They kill living creatures, steal, have sex, lie, and consume intoxicants of beer, wine, and liquor."
+    },
+    {
+      "from": "an5.293:1.4",
+      "to": "an5.293:1.4",
+      "en": "\"An Ājīvaka who does these five things ends up in hell, as surely as if he'd been carried off and put there.\"",
+      "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgato ājīvako yathābhataṁ nikkhitto evaṁ niraye”ti.",
+      "sujato": "An Ājīvaka ascetic with these five qualities is placed in hell as if delivered there.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.293:1.5",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "yathābhataṁ nikkhitto: literally 'put down as if carried (there)'. I took it as an image of certainty, 'as surely as if he'd been carried off and put there'. The words 'as surely' bring out the sense and are not separate words in the Pāli.",
+      "abrahmacārī hoti: literally 'he is not celibate'. I translated it as 'has sex', since the rule here is full celibacy, not only avoiding sexual misconduct.",
+      "surāmerayamajjapamādaṭṭhāyī: the compound can be read as 'alcoholic drinks that are a basis for carelessness' or as 'carelessness due to alcoholic drinks'. I followed the first reading, and covered the separate drink words (surā, meraya, majja) with 'alcohol'.",
+      "The opening line 'The Buddha said to the monks' is not in the segments. It is supplied from the address 'bhikkhave' and the setting of the collection, as in the published talks.",
+      "yathābhataṁ nikkhitto is an idiom whose exact sense is debated: 'as if carried there and put down' (the draft's reading) or 'put there just as he was brought'. The draft's 'as surely as' brings out the certainty, which the Pāli only implies. Is that acceptable, and does it match how the phrase is handled in the neighbouring talks?"
+    ]
+  }
+}

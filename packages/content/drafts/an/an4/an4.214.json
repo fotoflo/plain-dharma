@@ -1,0 +1,62 @@
+{
+  "uid": "an4.214",
+  "status": "AI draft, not reviewed",
+  "title": "Four Things That Lead to Hell or Heaven",
+  "subtitle": "Killing, stealing, sexual misconduct, and lying, and where you end up if you do them or don't. Told in plain modern English.",
+  "pali_name": "Pāṇātipātīsutta",
+  "category": "Life and death",
+  "tags": [
+    "heaven and hell",
+    "karma",
+    "violence",
+    "honesty",
+    "sex"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:21:49.733Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0847,
+    "output_tokens": 2566
+  },
+  "passages": [
+    {
+      "from": "an4.214:1.1",
+      "to": "an4.214:1.1",
+      "en": "\"Monks, someone who does four things ends up in hell, as surely as if they'd been carried there and put down. Which four?\n\n1. They kill living beings.\n2. They steal.\n3. They commit sexual misconduct.\n4. They lie.\n\n\"Someone who does these four things ends up in hell, as surely as if they'd been carried there and put down.\n\n\"And someone who does four things ends up in heaven, as surely as if they'd been carried there and put down. Which four?\n\n1. They stay away from killing living beings.\n2. They stay away from stealing.\n3. They stay away from sexual misconduct.\n4. They stay away from lying.\n\n\"Someone who does these four things ends up in heaven, as surely as if they'd been carried there and put down.\"",
+      "pali": "…pe… Pāṇātipātī hoti, adinnādāyī hoti, kāmesumicchācārī hoti, musāvādī hoti …pe… pāṇātipātā paṭivirato hoti, adinnādānā paṭivirato hoti, kāmesumicchācārā paṭivirato hoti, musāvādā paṭivirato hoti.",
+      "sujato": "“Someone with four qualities is placed in hell as if delivered there. … They kill living creatures, steal, commit sexual misconduct, and lie. … Someone with four qualities is placed in heaven as if delivered there. … They don’t kill living creatures, steal, commit sexual misconduct, or lie. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.214:1.2",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.214:1.1",
+        "problem": "In the heaven half, the draft says the person \"stays away from four things\" but then lists the four as \"They don't kill\" and so on, so the question and its answer don't match; the Pāli puts the staying away in each list item, as the four things that are true of the person.",
+        "pali": "pāṇātipātā paṭivirato hoti, adinnādānā paṭivirato hoti, kāmesumicchācārā paṭivirato hoti, musāvādā paṭivirato hoti",
+        "before": "\"Monks, someone who does four things ends up in hell, as surely as if they'd been carried there and put down. Which four?\n\n1. They kill living beings.\n2. They steal.\n3. They commit sexual misconduct.\n4. They lie.\n\n\"Someone who does these four things ends up in hell, as surely as if they'd been carried there and put down.\n\n\"And someone who stays away from four things ends up in heaven, as surely as if they'd been carried there and put down. Which four?\n\n1. They don't kill living beings.\n2. They don't steal.\n3. They don't commit sexual misconduct.\n4. They don't lie.\n\n\"Someone who stays away from these four things ends up in heaven, as surely as if they'd been carried there and put down.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here gives only the two lists of four and abbreviates everything around them (…pe…). The frame about hell and heaven, the address to the monks, and the closing lines are filled in from the standard pattern of this chapter (yathābhataṃ nikkhitto evaṃ niraye / sagge). Please check them against the full wording in the neighbouring suttas.",
+      "The stock phrase yathābhataṃ nikkhitto is compact and its exact sense is debated. It is read here as 'as if carried there and put down', which agrees with Sujato's 'as if delivered there'. 'As surely as' spells out the implied certainty.",
+      "The Pāli frame says 'having four qualities' (catūhi dhammehi samannāgato). Because all four are actions, it is put here as 'does four things' and 'stays away from four things'.",
+      "Kāmesumicchācāra is kept general as 'sexual misconduct'. The published Kalama talk says 'sleeping with someone else's partner', which is narrower than the Pāli term.",
+      "The Pāli here gives only the two lists, with …pe… for the rest. The framing sentences (\"Monks\", \"Which four?\", hell and heaven \"as if carried there and put down\") are filled in from the neighbouring talks in the same chapter. Please confirm that the wording matches the full formula there (yathābhataṁ nikkhitto evaṁ niraye / evaṁ sagge)."
+    ]
+  }
+}

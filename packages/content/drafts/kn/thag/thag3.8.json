@@ -1,0 +1,82 @@
+{
+  "uid": "thag3.8",
+  "status": "AI draft, not reviewed",
+  "title": "The Only One in the Family with Faith",
+  "subtitle": "A monk named Vassika remembers how he scolded his family out of love, and what became of them. Told in plain modern English.",
+  "pali_name": "Vassikattheragāthā",
+  "category": "Everyday life",
+  "tags": [
+    "family",
+    "faith",
+    "heaven and hell",
+    "compassion"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:16:20.778Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1019,
+    "output_tokens": 3130
+  },
+  "passages": [
+    {
+      "from": "thag3.8:1.1",
+      "to": "thag3.8:1.4",
+      "en": "> \"When a family has no faith,  \n> even one member who is wise and has faith,  \n> who stands firm in the teaching and acts decently,  \n> does the whole family good.",
+      "pali": "“Ekopi saddho medhāvī, assaddhānīdha ñātinaṁ; Dhammaṭṭho sīlasampanno, hoti atthāya bandhunaṁ.",
+      "sujato": "I was the only one in my family who had faith and wisdom. It’s good for my relatives that I’m firm in principle, and ethical."
+    },
+    {
+      "from": "thag3.8:2.1",
+      "to": "thag3.8:2.4",
+      "en": "> \"I was hard on my relatives and scolded them  \n> because I felt compassion for them.  \n> I did it out of love for my family.  \n> They gave their help to the monks,",
+      "pali": "Niggayha anukampāya, coditā ñātayo mayā; Ñātibandhavapemena, kāraṁ katvāna bhikkhusu.",
+      "sujato": "I curbed my family out of sympathy, telling them off out of love for my family and relatives. They performed a service for the monks"
+    },
+    {
+      "from": "thag3.8:3.1",
+      "to": "thag3.8:3.4",
+      "en": "> \"and when their time came, they died  \n> and reached the happiness of heaven.  \n> My brothers and my mother are rejoicing there,  \n> with every pleasure they could want.\"",
+      "pali": "Te abbhatītā kālaṅkatā, pattā te tidivaṁ sukhaṁ; Bhātaro mayhaṁ mātā ca, modanti kāmakāmino”ti.",
+      "sujato": "and then they passed away, finding happiness in the Third Heaven. There, my brothers and mother enjoy all the pleasures they desire."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag3.8:3.5",
+      "pali": "… Vassiko thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag3.8:1.1",
+        "problem": "\"Lives a good life\" can be read as living comfortably, which hides the point that this person's conduct is good.",
+        "pali": "sīlasampanno",
+        "before": "> \"When a family has no faith,  \n> even one member who is wise and has faith,  \n> who stands firm in the teaching and lives a good life,  \n> does the whole family good."
+      },
+      {
+        "from": "thag3.8:2.1",
+        "problem": "\"Pushed them to do better\" adds a goal the Pāli does not state, and \"cared about\" is weak for the compassion given as his reason.",
+        "pali": "Niggayha anukampāya, coditā ñātayo mayā",
+        "before": "> \"I cared about my relatives,  \n> so I scolded them and pushed them to do better.  \n> I did it out of love for my family.  \n> They gave their help to the monks,"
+      }
+    ],
+    "open_questions": [
+      "1.1-1.4: The Pāli has no \"I\" or \"my\" and uses the present tense (hoti), so it is translated as a general truth that Vassika's own story then illustrates. Sujato reads it as Vassika speaking directly about himself.",
+      "3.2: \"Tidiva\" can mean heaven in general or the heaven of the Thirty-Three gods in particular. Sujato has \"the Third Heaven\". The plain \"heaven\" is used here.",
+      "2.4: \"Kāraṁ katvāna\" (having done a service) has no stated subject. It is read with the relatives who then died, as Sujato does, and not with Vassika. The kind of service is not specified.",
+      "3.2 tidivaṁ: the draft says simply \"heaven\". The word can mean heaven in general or the heaven of the Thirty-Three in particular (Sujato has \"the Third Heaven\"). Should the specific heaven be named?",
+      "1.1-1.4: the Pāli is in the third person (hoti), so the draft reads it as a general rule, while Sujato makes it Vassika speaking about himself. The general reading seems closer to the grammar, but a Pāli reader should confirm it.",
+      "2.4 kāraṁ katvāna: the subject is not stated until the next verse. The draft, like Sujato, takes it as the relatives who served the monks. Please confirm, and decide whether \"help\" is right or whether kāra here means offerings or acts of honor."
+    ]
+  }
+}

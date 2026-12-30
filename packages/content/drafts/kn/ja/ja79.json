@@ -1,0 +1,58 @@
+{
+  "uid": "ja79",
+  "status": "AI draft, not reviewed",
+  "title": "The Harsh Drum",
+  "subtitle": "A four-line verse about a man who turns up beating a drum after the raid is over. Told in plain modern English.",
+  "pali_name": "9. Kharassarajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "violence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:32:02.915Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0737,
+    "output_tokens": 2107
+  },
+  "passages": [
+    {
+      "from": "ja79:1.1",
+      "to": "ja79:1.4",
+      "en": "> \"When the cattle had been stolen and slaughtered,  \n> the houses burned, and the people carried off,  \n> then he came, the son of a mother who has lost her son,  \n> beating his harsh-sounding drum.\"",
+      "pali": "“Yato viluttā ca hatā ca gāvo, Daḍḍhāni gehāni jano ca nīto; Athāgamā puttahatāya putto, Kharassaraṁ ḍiṇḍimaṁ vādayanto”ti.",
+      "sujato": "When cows were plundered and killed, houses burned down, and people abducted, then came the son of she whose son is dead, sounding the harsh drum of war."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja79:2.1",
+      "pali": "Kharassarajātakaṁ navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja79:1.1",
+        "problem": "\"Loud\" is added, since the Pāli says only that the drum sounds harsh; the \"when... then\" link that gives the verse its point (he comes only once the damage is done) was also weakened, and \"whose son is dead\" repeats Sujato's wording.",
+        "pali": "Yato ... Athāgamā puttahatāya putto, Kharassaraṁ ḍiṇḍimaṁ vādayanto",
+        "before": "> \"The cattle had been stolen and slaughtered,  \n> the houses burned, and the people carried off.  \n> Then he came, the son of a mother whose son is dead,  \n> beating his harsh, loud drum.\""
+      }
+    ],
+    "open_questions": [
+      "ja79:1.3, puttahatāya putto: this odd phrase literally means 'the son of a woman whose son is dead'. The traditional commentary takes it as an insult: the man is so shameless that his mother effectively has no living son. I kept the literal wording and did not explain the insult in the text.",
+      "ja79:1.4, ḍiṇḍima: this is a kind of drum. Sujato has 'the harsh drum of war', but the Pāli has no word for war, so I left it out.",
+      "The source given is only the verse. The background story, found in the commentary, tells of a village headman who secretly arranged with robbers to leave the village undefended, then came back with drums beating once they had gone. It is not in these segments, so I left it out. Without it, readers won't know who 'he' is or who is speaking. Should the page carry a short editor's note?",
+      "\"Puttahatāya putto\" is literally \"the son of a woman whose son is dead\". The commentary takes it as an insult: a man so shameless that his mother might as well have no living son. The literal wording is kept, but a reader may miss the insult or think a brother has died. Should a short italic note explain it?",
+      "The verse alone does not say who the drummer is or why his late arrival is shameful. In the commentary's story he is a village headman who was in league with the robbers. Should a note give this background, marked as coming from the commentary?"
+    ]
+  }
+}

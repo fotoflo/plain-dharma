@@ -1,0 +1,113 @@
+{
+  "uid": "thig5.1",
+  "status": "AI draft, not reviewed",
+  "title": "Twenty-Five Years Without Peace",
+  "subtitle": "A nun whose name we don't know tells how she finally found peace, in a short poem. Told in plain modern English.",
+  "pali_name": "Aññataratherīgāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "peace",
+    "desire",
+    "freedom",
+    "women",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:04:56.889Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1216,
+    "output_tokens": 3588
+  },
+  "passages": [
+    {
+      "from": "thig5.1:1.1",
+      "to": "thig5.1:1.4",
+      "en": "> \"For twenty-five years,  \n> ever since I became a nun,  \n> my mind had not been at peace,  \n> not even for a snap of the fingers.",
+      "pali": "“Paṇṇavīsativassāni, yato pabbajitā ahaṁ; Nāccharāsaṅghātamattampi, cittassūpasamajjhagaṁ.",
+      "sujato": "In the twenty-five years since I went forth, I have not found peace of mind, even as long as a finger-snap."
+    },
+    {
+      "from": "thig5.1:2.1",
+      "to": "thig5.1:2.4",
+      "en": "> \"I could find no peace of heart.  \n> I was soaked through with desire for pleasure.  \n> Throwing up my arms and crying,  \n> I went into the monastery.",
+      "pali": "Aladdhā cetaso santiṁ, kāmarāgenavassutā; Bāhā paggayha kandantī, vihāraṁ pāvisiṁ ahaṁ.",
+      "sujato": "Failing to find peace of heart, festering with sensual desire, I cried with flailing arms as I entered a dwelling."
+    },
+    {
+      "from": "thig5.1:3.1",
+      "to": "thig5.1:3.4",
+      "en": "> \"I went up to a nun,  \n> one I trusted.  \n> She gave me the teaching:  \n> what makes up a person, the senses and what they sense, and the elements.\n\n*(What makes up a person is five things: body, feelings, perceptions, impulses, and awareness. They are often called the Five Aggregates.)*",
+      "pali": "Sā bhikkhuniṁ upāgacchiṁ, yā me saddhāyikā ahu; Sā me dhammamadesesi, khandhāyatanadhātuyo.",
+      "sujato": "I approached a nun in whom I had faith. She taught me the Dhamma: the aggregates, sense fields, and elements."
+    },
+    {
+      "from": "thig5.1:4.1",
+      "to": "thig5.1:4.4",
+      "en": "> \"I heard her teaching  \n> and sat down off to one side.  \n> I know my past lives.  \n> My divine eye has been made pure.",
+      "pali": "Tassā dhammaṁ suṇitvāna, ekamante upāvisiṁ; Pubbenivāsaṁ jānāmi, dibbacakkhu visodhitaṁ.",
+      "sujato": "When I heard her teaching, I retired to a discreet place. I know my past lives; my clairvoyance is purified;"
+    },
+    {
+      "from": "thig5.1:5.1",
+      "to": "thig5.1:5.6",
+      "en": "> \"I know the minds of others.  \n> My divine ear has been made pure.  \n> I've gained psychic powers too,  \n> and I've reached the end of everything that clouded my mind.  \n> I've gained all six higher knowledges.  \n> I've done what the Buddha taught.\"\n\n*(The six are the ones she has just listed. The divine eye sees beings die and be reborn. The divine ear hears sounds both heavenly and human, near and far.)*",
+      "pali": "Cetopariccañāṇañca, sotadhātu visodhitā; Iddhīpi me sacchikatā, patto me āsavakkhayo; Chaḷabhiññā sacchikatā, kataṁ buddhassa sāsanan”ti.",
+      "sujato": "I encompass the minds of others; my clairaudience is purified; I’ve realized the psychic powers, and attained the ending of defilements. I have realized the six kinds of direct knowledge, and fulfilled the Buddha’s instructions."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig5.1:6.1",
+      "pali": "… Aññatarā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig5.1:2.1",
+        "problem": "\"The nuns' house\" adds an owner the Pāli does not mention; it only says she went into a vihāra.",
+        "pali": "vihāraṁ pāvisiṁ ahaṁ",
+        "before": "> \"I could find no peace of heart.  \n> I was soaked through with desire for pleasure.  \n> Throwing up my arms and crying,  \n> I went into the nuns' house."
+      },
+      {
+        "from": "thig5.1:3.1",
+        "problem": "The note explaining the list in this verse was placed in the next passage, away from the words it explains, and \"taught me the teaching\" was clumsy.",
+        "pali": "Sā me dhammamadesesi, khandhāyatanadhātuyo",
+        "before": "> \"I went up to a nun,  \n> one I trusted.  \n> She taught me the teaching:  \n> what makes up a person, the senses and what they sense, and the elements."
+      },
+      {
+        "from": "thig5.1:4.1",
+        "problem": "The passage opened with a note that belongs to the verse before, and \"is clear\" lost the sense that her divine eye had been purified.",
+        "pali": "dibbacakkhu visodhitaṁ",
+        "before": "*(These are three ways of looking at experience. The first is the five parts of a person: body, feelings, perceptions, impulses, and awareness.)*\n\n> \"I heard her teaching  \n> and sat down off to one side.  \n> I know my past lives.  \n> My divine eye is clear."
+      },
+      {
+        "from": "thig5.1:5.1",
+        "problem": "\"Is clear\" lost the sense that her divine ear had been purified, the same word used of the divine eye.",
+        "pali": "sotadhātu visodhitā",
+        "before": "> \"I know the minds of others.  \n> My divine ear is clear.  \n> I've gained psychic powers too,  \n> and I've reached the end of everything that clouded my mind.  \n> I've gained all six higher knowledges.  \n> I've done what the Buddha taught.\"\n\n*(The six are the ones she has just listed. The divine eye sees beings die and be reborn. The divine ear hears sounds both heavenly and human, near and far.)*"
+      }
+    ],
+    "open_questions": [
+      "1.3-1.4: ajjhagaṁ is a past form ('I found'). Sujato has 'I have not found'. I used 'had not been at peace' because the poem goes on to say that she did find peace.",
+      "2.2: avassuta literally means 'leaking' or 'soaked', used of a mind wet with desire. I chose 'soaked through'; Sujato has 'festering'.",
+      "2.4: vihāra can mean a single dwelling or a monastery. I chose 'the nuns' house' because she meets a nun there, but the Pāli doesn't say whose dwelling it was.",
+      "3.1-3.2: The trusted nun is not named. The same lines appear in other poems in the collection, and the tradition offers suggestions about who she was. I left her unnamed, as the Pāli does.",
+      "3.4: dhātuyo is given as 'the elements'. It most likely means the eighteen elements (six senses, their objects, and the six kinds of consciousness), but it could be taken as the physical elements. The text doesn't specify.",
+      "4.2: ekamante upāvisiṁ is literally 'I sat down to one side'. Sujato takes it as withdrawing to a private place, presumably to meditate. I kept the literal sense.",
+      "5.4: āsava has no house word. I used 'everything that clouded my mind' for āsavakkhaya; the literal image is of something that flows or leaks.",
+      "In 2.4, vihāra can mean a monastery or a single dwelling or hut. Is \"the monastery\" right here, or should it be the place where she was living?",
+      "In 3.4, dhātuyo could mean the eighteen elements (senses, their objects, and the matching kinds of awareness) or the physical elements such as earth and water. The translation leaves \"the elements\" open. Should a note say which is meant?",
+      "In 2.2, kāmarāga could be desire for pleasure in general or sexual desire in particular. Is \"desire for pleasure\" strong enough?"
+    ]
+  }
+}

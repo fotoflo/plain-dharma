@@ -1,0 +1,53 @@
+{
+  "uid": "thag1.56",
+  "status": "AI draft, not reviewed",
+  "title": "Who Is in the Hut?",
+  "subtitle": "A short poem in which someone asks who is in a hut, and a monk answers. Told in plain modern English.",
+  "pali_name": "Kuṭivihārittheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "solitude",
+    "freedom",
+    "peace",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:10:39.992Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0553,
+    "output_tokens": 1163
+  },
+  "passages": [
+    {
+      "from": "thag1.56:1.1",
+      "to": "thag1.56:1.4",
+      "en": "> \"Who's in the hut?\"  \n> \"There's a monk in the hut.  \n> He's free of wanting, and his mind is perfectly still.  \n> Know this, friend:  \n> the hut you built was not for nothing.\"",
+      "pali": "“Ko kuṭikāyaṁ bhikkhu kuṭikāyaṁ, Vītarāgo susamāhitacitto; Evaṁ jānāhi āvuso, Amoghā te kuṭikā katā”ti.",
+      "sujato": "“Who is in this hut?” “A monk is in this hut, free of lust, his mind serene. Reverend, you should know this: your hut wasn’t built in vain.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.56:1.5",
+      "pali": "… Kuṭivihāritthero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli does not mark who speaks which words. I read \"Ko kuṭikāyaṁ\" as the question and everything after it as the monk's reply, as Sujato does. The question and the reply share the first line of the Pāli, so they are split over two lines here.",
+      "The Pāli does not say who the questioner is. \"Te kuṭikā katā\" can mean \"the hut made by you\" or \"your hut was made\". I took it as \"the hut you built\", which fits the traditional story that the monk had sheltered in a field watchman's hut, but that story comes from the commentary and not the verse.",
+      "\"Āvuso\" is translated \"friend\". Sujato has \"Reverend\", which would suggest the questioner is another monk. The word itself doesn't settle this.",
+      "In \"amoghā te kuṭikā katā\", \"te\" can mean \"by you\" (the hut you built) or \"your\" (your hut was built). The draft takes it as \"by you\", which fits a monk speaking to the hut's owner. The verse itself does not say who the questioner is, so a Pāli reader may want to confirm this."
+    ]
+  }
+}

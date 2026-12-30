@@ -1,0 +1,75 @@
+{
+  "uid": "sn20.4",
+  "status": "AI draft, not reviewed",
+  "title": "A Hundred Pots of Food",
+  "subtitle": "The Buddha compares a huge gift of food with a brief moment of goodwill. Told in plain modern English.",
+  "pali_name": "Okkhāsutta",
+  "category": "Meditation",
+  "tags": [
+    "kindness",
+    "meditation",
+    "generosity"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:51:58.495Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0925,
+    "output_tokens": 2556
+  },
+  "passages": [
+    {
+      "from": "sn20.4:1.1",
+      "to": "sn20.4:1.1",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:",
+      "pali": "Sāvatthiyaṁ viharati.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn20.4:1.2",
+      "to": "sn20.4:1.2",
+      "en": "\"Monks, suppose someone gave away a hundred big pots of food in the morning, a hundred at midday, and a hundred in the evening.\n\n\"And suppose someone developed a mind of goodwill in the morning, at midday, or in the evening, even if only for the time it takes to give a cow's teat one squeeze. That would bear more fruit than the gifts.",
+      "pali": "“Yo, bhikkhave, pubbaṇhasamayaṁ okkhāsataṁ dānaṁ dadeyya, yo majjhanhikasamayaṁ okkhāsataṁ dānaṁ dadeyya, yo sāyanhasamayaṁ okkhāsataṁ dānaṁ dadeyya, yo vā pubbaṇhasamayaṁ antamaso gadduhanamattampi mettacittaṁ bhāveyya, yo vā majjhanhikasamayaṁ antamaso gadduhanamattampi mettacittaṁ bhāveyya, yo vā sāyanhasamayaṁ antamaso gadduhanamattampi mettacittaṁ bhāveyya, idaṁ tato mahapphalataraṁ.",
+      "sujato": "“Mendicants, suppose one person was to give a gift of a hundred cauldrons of rice in the morning, at midday, and in the evening. And someone else was to develop a heart of love, even just as long as it takes to pull a cow’s udder. The latter would be more fruitful."
+    },
+    {
+      "from": "sn20.4:1.3",
+      "to": "sn20.4:1.5",
+      "en": "\"So train yourselves like this, monks: 'We'll develop the freedom of mind that comes through goodwill. We'll practice it often. We'll make it our vehicle and the ground we stand on. We'll keep it up, get to know it well, and take it up fully and properly.'\n\n\"That's how you should train.\"\n\n*(\"Goodwill\" here is mettā, often called loving-kindness.)*",
+      "pali": "Tasmātiha, bhikkhave, evaṁ sikkhitabbaṁ: ‘mettā no cetovimutti bhāvitā bhavissati bahulīkatā yānīkatā vatthukatā anuṭṭhitā paricitā susamāraddhā’ti. Evañhi vo, bhikkhave, sikkhitabban”ti.",
+      "sujato": "So you should train like this: ‘We will develop the heart’s release by love. We’ll cultivate it, make it our vehicle and our basis, keep it up, consolidate it, and properly implement it.’ That’s how you should train.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn20.4:1.6",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn20.4:1.2",
+        "problem": "\"Filled their mind with goodwill\" overstates bhāveyya, which means \"develop\" (the same verb the draft translates as \"develop\" in 1.4), and \"pull on a cow's udder\" follows Sujato's wording, where the traditional explanation is a single tug on the teat.",
+        "pali": "antamaso gadduhanamattampi mettacittaṁ bhāveyya",
+        "before": "\"Monks, suppose someone gave away a hundred big pots of food in the morning, a hundred at midday, and a hundred in the evening.\n\n\"And suppose someone filled their mind with goodwill in the morning, at midday, or in the evening, even if only for as long as one pull on a cow's udder. That would bear more fruit than the gifts."
+      }
+    ],
+    "open_questions": [
+      "okkhāsataṁ (1.2): The Pāli says only 'a hundred okkhā' as a gift. I follow the usual explanation, that these are large cooking pots, given full of food. Sujato specifies rice; the Pāli names no contents, so I say 'food'. There is a variant reading, ukkhā, and some have connected the word with other meanings.",
+      "gadduhanamattaṁ (1.2): This is taken as the time of one pull on a cow's udder when milking. Another explanation takes it as the time needed for a small sniff of scent (gandha-ūhana). I chose the milking sense, as Sujato does.",
+      "vā in the second half (1.2): The gifts are listed without 'or', but the moments of goodwill are each marked with vā, 'or'. I read this as all three gifts together compared with goodwill at any one of the three times. Sujato's wording leaves this contrast out.",
+      "gadduhanamattaṁ (1.2): the commentary explains it as the time of one pull on a cow's teat, but also records another reading, the time it takes to sniff a pinch of perfume. The milking image is kept here. Should the other reading be mentioned?",
+      "okkhāsataṁ (1.2): the word is rare and has variant spellings such as ukkhā. The Pāli says only \"a hundred okkhā\" as a gift. \"Big pots of food\" follows the commentary, which takes them as large cooking pots full of food. Is that acceptable without a note?",
+      "The three gifts are listed without \"or\", while the three times for goodwill are joined by vā (\"or\"). The draft therefore reads all three gifts together against goodwill at any one of the three times. Sujato has \"and\" for the gifts and does not state the times for goodwill. Please confirm the draft's reading."
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "uid": "an4.18",
+  "status": "AI draft, not reviewed",
+  "title": "Four Ways to Stay Fair",
+  "subtitle": "Four things that don't lead a fair person the wrong way, and a short verse about the moon. Told in plain modern English.",
+  "pali_name": "Dutiyaagatisutta",
+  "category": "Everyday life",
+  "tags": [
+    "anger",
+    "fear",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:54:55.319Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0727,
+    "output_tokens": 1767
+  },
+  "passages": [
+    {
+      "from": "an4.18:1.1",
+      "to": "an4.18:1.3",
+      "en": "\"Monks, there are four ways of not going wrong. Which four?\n\n1. You don't go wrong by playing favorites.\n2. You don't go wrong out of hatred.\n3. You don't go wrong out of confusion.\n4. You don't go wrong out of fear.",
+      "pali": "“Cattārimāni, bhikkhave, nāgatigamanāni. Katamāni cattāri? Na chandāgatiṁ gacchati, na dosāgatiṁ gacchati, na mohāgatiṁ gacchati, na bhayāgatiṁ gacchati—",
+      "sujato": "“Mendicants, there are these four ways of making unprejudiced decisions. What four? Making decisions unprejudiced by favoritism, hostility, stupidity, and cowardice."
+    },
+    {
+      "from": "an4.18:1.4",
+      "to": "an4.18:1.4",
+      "en": "\"Those are the four ways of not going wrong.",
+      "pali": "Imāni kho, bhikkhave, cattāri nāgatigamanānīti.",
+      "sujato": "These are the four ways of making unprejudiced decisions."
+    },
+    {
+      "from": "an4.18:2.1",
+      "to": "an4.18:2.4",
+      "en": "> \"If favoritism, hatred, fear, or confusion  \n> never makes you go against what's right,  \n> your good name grows fuller and fuller,  \n> like the moon in the bright half of the month.\"",
+      "pali": "Chandā dosā bhayā mohā, yo dhammaṁ nātivattati; Āpūrati tassa yaso, sukkapakkheva candimā”ti.",
+      "sujato": "If you don’t act against the teaching out of favoritism, hostility, cowardice, and stupidity, your fame swells, like the moon in the waxing fortnight.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.18:2.5",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.18:2.1",
+        "problem": "The last line adds \"night by night\", which the Pāli does not say, and drops the bright half of the month that it does say; \"waxes\" is also not an everyday word.",
+        "pali": "sukkapakkheva candimā",
+        "before": "> \"If favoritism, hatred, fear, or confusion  \n> never makes you go against what's right,  \n> your good name grows fuller and fuller,  \n> like the moon as it waxes, night by night.\""
+      }
+    ],
+    "open_questions": [
+      "Agati literally means 'not a way to go' or 'a wrong course'. Sujato takes it as prejudice in making decisions. This draft keeps the broader 'going wrong' in the text, and only the title and subtitle bring in fairness.",
+      "Chanda can mean desire in general. Here, beside hatred, confusion and fear as a cause of going wrong, it is read as partiality, so 'playing favorites' and 'favoritism'.",
+      "Dhamma in the verse (dhammaṁ nātivattati) could mean the Buddha's teaching, as Sujato has it, or what is right and just. This draft uses 'what's right' because the subject is fair conduct.",
+      "The verse lists fear before confusion, while the prose lists confusion before fear. The draft keeps each order as it stands in the Pāli.",
+      "Sukkapakkha is the bright fortnight, when the moon is waxing. 'Night by night' spells out that gradual growth and is not a separate word in the Pāli.",
+      "In \"yo dhammaṁ nātivattati\", dhamma could be \"what's right\" (justice, fairness) or \"the teaching\". The draft's \"what's right\" fits the topic of bias and has been kept, but Sujato reads it as \"the teaching\".",
+      "\"Agati\" is literally a \"wrong course\" or \"not the way to go\". The draft says \"going wrong\", while Sujato narrows it to prejudiced decisions. Is \"going wrong\" clear enough without mentioning bias or unfairness?"
+    ]
+  }
+}

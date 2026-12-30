@@ -1,0 +1,67 @@
+{
+  "uid": "sn43.9",
+  "status": "AI draft, not reviewed",
+  "title": "Five Powers That Lead to the Unconditioned",
+  "subtitle": "A very short talk on the path to what isn't made by causes. Told in plain modern English.",
+  "pali_name": "Balasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:11:28.450Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1,
+    "output_tokens": 3403
+  },
+  "passages": [
+    {
+      "from": "sn43.9:1.1",
+      "to": "sn43.9:1.1",
+      "en": "The Buddha said to the monks:\n\n\"And what is the path that leads to what isn't made by causes?\n\n*(This is often called the unconditioned. The first talk in this set says what it is: the end of wanting, hatred, and confusion.)*",
+      "pali": "“Katamo ca, bhikkhave, asaṅkhatagāmimaggo?",
+      "sujato": "“And what is the path that leads to the unconditioned?"
+    },
+    {
+      "from": "sn43.9:1.2",
+      "to": "sn43.9:1.2",
+      "en": "\"The five powers. That's the path that leads to what isn't made by causes.\"\n\n*(Other talks list the five powers: faith, energy, mindfulness, stillness of mind, and wisdom.)*\n\n\"So I have taught you what isn't made by causes, and I have taught you the path that leads there. What a teacher should do for his students, out of care for them, I have done for you.\n\n\"Here are the roots of trees. Here are empty huts. Meditate, monks. Don't put it off, or you'll regret it later. That's my advice to you.\"",
+      "pali": "Pañca balāni. Ayaṁ vuccati, bhikkhave, asaṅkhatagāmimaggo …pe….",
+      "sujato": "The five powers. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn43.9:1.3",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn43.9:1.1",
+        "problem": "The speaker is never named, and closing the quotation after the question makes the next line, \"The five powers,\" read as the monks' answer, when the Buddha asks and answers it himself.",
+        "pali": "Katamo ca, bhikkhave, asaṅkhatagāmimaggo? Pañca balāni. Ayaṁ vuccati, bhikkhave, asaṅkhatagāmimaggo",
+        "before": "\"And what is the path, monks, that leads to what isn't made by causes?\"\n\n*(This is often called the unconditioned. The first talk in this set says what it is: the end of wanting, hatred, and confusion.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli breaks off with …pe… after 'this is called the path that leads to the unconditioned'. I filled in the closing from the full pattern in SN 43.1 (what a teacher should do, roots of trees, empty huts). I did this from memory, so please check it against that text.",
+      "The full pattern in SN 43.1 also opens with the Buddha offering to teach the unconditioned and the path to it, then defining the unconditioned as the end of greed, hatred and delusion. This text starts after that, with no …pe… to mark it, so I put the definition in a note and did not add the opening. Should the opening be restored?",
+      "Asaṅkhata is translated as 'what isn't made by causes', with 'the unconditioned' in a note and in the title. 'Unmade' or 'not put together' would also be possible. The choice should match the other talks in SN 43.",
+      "The Pāli names the five powers only as a group. The list in the note is the standard one (saddhā, viriya, sati, samādhi, paññā) and is not in this text.",
+      "The Pāli breaks off at …pe… after \"asaṅkhatagāmimaggo\". The draft fills in the closing passage from SN 43.1 (\"Iti kho, bhikkhave, desitaṁ vo mayā asaṅkhataṁ…\" to \"ayaṁ vo amhākaṁ anusāsanī\"). This looks like the right expansion, but should the short talks in this set all carry it in full?",
+      "Asaṅkhata is rendered \"what isn't made by causes\" in the text, but the title uses the scholarly word \"Unconditioned\". Should the title use the plain wording too, and is \"isn't made by causes\" the best plain rendering across SN 43?"
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "uid": "an10.131",
+  "status": "AI draft, not reviewed",
+  "title": "Ten Things That Lead All the Way to Nirvana",
+  "subtitle": "A short list of ten things to develop, found only in the Buddha's training. Told in plain modern English.",
+  "pali_name": "Navamasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "freedom",
+    "wisdom",
+    "peace"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:55:02.058Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0885,
+    "output_tokens": 2484
+  },
+  "passages": [
+    {
+      "from": "an10.131:1.1",
+      "to": "an10.131:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are ten things that, when you develop them and practice them often, lead only to turning away, to desire fading, to things coming to an end, to peace, to direct knowledge, to awakening, and to nirvana. But that doesn't happen anywhere outside the Buddha's training. Which ten?",
+      "pali": "“Dasayime, bhikkhave, dhammā bhāvitā bahulīkatā ekantanibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṁvattanti, nāññatra sugatavinayā. Katame dasa?",
+      "sujato": "“Mendicants, these ten things when developed and cultivated don’t lead solely to disillusionment, dispassion, cessation, peace, insight, awakening, and extinguishment apart from the Holy One’s training. What ten?"
+    },
+    {
+      "from": "an10.131:1.3",
+      "to": "an10.131:1.3",
+      "en": "1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n9. Knowing rightly\n10. Being truly free\n\n*(The first eight are often called the Noble Eightfold Path. The last two are often called Right Knowledge and Right Freedom.)*",
+      "pali": "Sammādiṭṭhi …pe… sammāvimutti—",
+      "sujato": "Right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, right immersion, right knowledge, and right freedom."
+    },
+    {
+      "from": "an10.131:1.4",
+      "to": "an10.131:1.4",
+      "en": "\"These are the ten things that, when you develop them and practice them often, lead only to turning away, to desire fading, to things coming to an end, to peace, to direct knowledge, to awakening, and to nirvana. But that doesn't happen anywhere outside the Buddha's training.\"",
+      "pali": "ime kho, bhikkhave, dasa dhammā bhāvitā bahulīkatā ekantanibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṁvattanti, nāññatra sugatavinayā”ti.",
+      "sujato": "These are the ten things that when developed and cultivated don’t lead solely to disillusionment, dispassion, cessation, peace, insight, awakening, and extinguishment apart from the Holy One’s training.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an10.131:1.5",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an10.131:1.1",
+        "problem": "\"The things that hold you\" is an added explanation, since the Pāli gives no object for nibbidā, and the bare word \"ending\" in the middle of the list is hard to follow.",
+        "pali": "ekantanibbidāya virāgāya nirodhāya upasamāya",
+        "before": "The Buddha said to the monks:\n\n\"There are ten things that, when you develop them and practice them often, lead only to this: losing interest in the things that hold you, letting desire fade, ending, peace, direct knowledge, awakening, and nirvana. But that doesn't happen anywhere outside a Buddha's training. Which ten?"
+      },
+      {
+        "from": "an10.131:1.4",
+        "problem": "The closing repeats the added phrase \"the things that hold you\" and the unclear bare \"ending\", and it must match the opening because the Pāli is the same.",
+        "pali": "ekantanibbidāya virāgāya nirodhāya upasamāya",
+        "before": "\"These are the ten things that, when you develop them and practice them often, lead only to losing interest in the things that hold you, letting desire fade, ending, peace, direct knowledge, awakening, and nirvana. But that doesn't happen anywhere outside a Buddha's training.\""
+      }
+    ],
+    "open_questions": [
+      "\"Nāññatra sugatavinayā\" could mean that the ten things lead to nirvana only within the Buddha's training, or that the ten things themselves are found only there. The draft follows the first reading, which fits the grammar here and agrees with Sujato. The subtitle says \"found only in the Buddha's training\", which leans toward the second and may need adjusting.",
+      "\"Sugata\" (\"the one who has gone well\", Sujato's \"Holy One\") is a title of the Buddha. It is given here as \"a Buddha\"; \"the Buddha's training\" is also possible.",
+      "\"Nibbidā\" (often \"disenchantment\" or \"disillusionment\") is given as \"losing interest in the things that hold you\". The Pāli names no object, so \"the things that hold you\" is supplied for clarity.",
+      "\"Nirodha\" is given as the bare word \"ending\", because the Pāli does not say here what ends. Elsewhere it is usually the ending of suffering.",
+      "The opening line \"The Buddha said to the monks\" is not in the segments. It is supplied from the address \"bhikkhave\", as in the published talks.",
+      "nibbidā and nirodha have no stated object here. Are \"turning away\" and \"things coming to an end\" the best plain wordings, and do they match the other talks in this series?",
+      "sugatavinaya: should this be \"the Buddha's training\" (this Buddha, as in the subtitle) or \"a Buddha's training\" (any Buddha)? The corrections use \"the\" to agree with the subtitle."
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "uid": "sn4.7",
+  "status": "AI draft, not reviewed",
+  "title": "Māra Finds the Buddha Asleep",
+  "subtitle": "Māra taunts the Buddha for sleeping after sunrise, and the Buddha answers him. Told in plain modern English.",
+  "pali_name": "Supatisutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "craving",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:04:09.535Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1071,
+    "output_tokens": 2911
+  },
+  "passages": [
+    {
+      "from": "sn4.7:1.1",
+      "to": "sn4.7:1.3",
+      "en": "The Buddha was staying near Rājagaha, in the Bamboo Grove, at a place where people fed the squirrels.\n\nHe walked up and down in the open air for much of the night. Then, just before dawn, he washed his feet and went into his hut. He lay down on his right side, the way a lion lies, with one foot resting on the other. He was mindful and fully aware, and he kept in mind when he would get up.",
+      "pali": "Ekaṁ samayaṁ bhagavā rājagahe viharati veḷuvane kalandakanivāpe. Atha kho bhagavā bahudevarattiṁ abbhokāse caṅkamitvā rattiyā paccūsasamayaṁ pāde pakkhāletvā vihāraṁ pavisitvā dakkhiṇena passena sīhaseyyaṁ kappesi pāde pādaṁ accādhāya sato sampajāno uṭṭhānasaññaṁ manasi karitvā.",
+      "sujato": "At one time the Buddha was staying near Rājagaha in the Bamboo Grove, the squirrels’ feeding ground. He spent much of the night walking mindfully in the open. At the crack of dawn he washed his feet and entered his dwelling. He laid down in the lion’s posture—on the right side, placing one foot on top of the other—mindful and aware, and focused on the time of getting up."
+    },
+    {
+      "from": "sn4.7:1.4",
+      "to": "sn4.7:1.4",
+      "en": "Then Māra, the Evil One, went up to the Buddha and spoke to him in verse:\n\n*(Māra is the tempter in these talks, the one who tries to keep people from waking up.)*",
+      "pali": "Atha kho māro pāpimā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ gāthāya ajjhabhāsi:",
+      "sujato": "Then Māra the Wicked went up to the Buddha and addressed him in verse:"
+    },
+    {
+      "from": "sn4.7:2.1",
+      "to": "sn4.7:2.4",
+      "en": "> \"What, asleep? Are you really asleep?  \n> Why do you sleep like some poor wretch?  \n> You sleep because you think the hut is empty.  \n> Why are you sleeping when the sun is up?\"",
+      "pali": "“Kiṁ soppasi kiṁ nu soppasi, Kimidaṁ soppasi dubbhago viya; Suññamagāranti soppasi, Kimidaṁ soppasi sūriye uggate”ti.",
+      "sujato": "“What, you’re asleep? <j>Really, you’re asleep? You sleep like a loser—<j>what’s up with that? You sleep, thinking that the hut is empty. You sleep when the sun has come up—<j>what’s up with that?”"
+    },
+    {
+      "from": "sn4.7:3.1",
+      "to": "sn4.7:3.4",
+      "en": "The Buddha answered:\n\n> \"The Buddha has no craving left, that clinging net,  \n> to lead him anywhere.  \n> With all holding on ended, he sleeps.  \n> What is that to you, Māra?\"",
+      "pali": "“Yassa jālinī visattikā, Taṇhā natthi kuhiñci netave; Sabbūpadhiparikkhayā buddho, Soppati kiṁ tavettha mārā”ti.",
+      "sujato": "“For them there is no craving— the weaver, the clinger—<j>to track them anywhere. With the ending of all attachments <j>the awakened Buddha sleeps. What’s that got to do with you, Māra?”"
+    },
+    {
+      "from": "sn4.7:4.1",
+      "to": "sn4.7:4.1",
+      "en": "Then Māra, the Evil One, thought, \"The Buddha knows me! He knows who I am!\" Sad and disappointed, he vanished right there.",
+      "pali": "Atha kho māro pāpimā …pe… tatthevantaradhāyīti.",
+      "sujato": "Then Māra … vanished right there."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn4.7:3.1",
+        "problem": "The draft turns the description of craving into a separate general statement and then says \"he has none\" before saying who \"he\" is, so the main point, that the Buddha has no craving to lead him anywhere, is hard to follow on a first reading.",
+        "pali": "Yassa jālinī visattikā, Taṇhā natthi kuhiñci netave",
+        "before": "The Buddha answered:\n\n> \"Craving spreads its net and clings,  \n> but he has none to lead him anywhere.  \n> With all holding on ended, the Buddha sleeps.  \n> What is that to you, Māra?\""
+      }
+    ],
+    "open_questions": [
+      "2.2 dubbhago: the reading is uncertain, and editions and commentary vary (some have a word meaning 'like one dead' or 'like a wretch'). I followed the given text, 'unlucky, wretched': 'like some poor wretch'.",
+      "3.2 netave: this can be taken as 'to lead (him) anywhere', with craving as what leads, or, as Sujato has it, as tracking the person down. I took it as craving leading him, which fits the infinitive of neti, 'to lead'.",
+      "3.3 upadhi: rendered 'holding on', the house wording for clinging (upādāna). Upadhi is a broader word, covering attachments and the things that are a basis for more rebirth. Is a separate house word wanted?",
+      "4.1: the Pāli abbreviates with …pe…. I filled in Māra's stock reaction from the earlier talks in this collection: 'The Buddha knows me, the Holy One knows me', then sad and disappointed. The two titles are merged into 'The Buddha knows me! He knows who I am!'",
+      "3.1: 'The Buddha answered' is added to mark the change of speaker, which the Pāli shows only by the closing and opening of the verses.",
+      "sn4.7:3.3: \"upadhi\" is broader than \"upādāna\" (attachments, possessions, or the basis for further rebirth). Is \"all holding on\" close enough, given that it is also the house wording for upādāna?",
+      "sn4.7:3.3: \"Sabbūpadhiparikkhayā\" can be read with \"buddho\" (awakened through the ending of all attachments) or with \"soppati\" (he sleeps, with all attachments ended). The draft and the correction take the second reading.",
+      "sn4.7:2.2: \"dubbhago\" (unlucky, wretched) is textually uncertain, and editions may read it differently. Is \"like some poor wretch\" the best-supported sense?"
+    ]
+  }
+}

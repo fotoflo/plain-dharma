@@ -1,0 +1,63 @@
+{
+  "uid": "thag1.57",
+  "status": "AI draft, not reviewed",
+  "title": "The Monk Who Wanted a New Hut",
+  "subtitle": "A four-line poem to a monk who has a hut and wants another one. Told in plain modern English.",
+  "pali_name": "Dutiyakuṭivihārittheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "craving",
+    "suffering",
+    "simple living"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:10:55.787Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.071,
+    "output_tokens": 1959
+  },
+  "passages": [
+    {
+      "from": "thag1.57:1.1",
+      "to": "thag1.57:1.4",
+      "en": "> \"This hut was the old one.  \n> Now you want another one, a new one.  \n> Drop your longing for a hut.  \n> Monk, a new hut is suffering all over again.\"",
+      "pali": "“Ayamāhu purāṇiyā kuṭi, Aññaṁ patthayase navaṁ kuṭiṁ; Āsaṁ kuṭiyā virājaya, Dukkhā bhikkhu puna navā kuṭī”ti.",
+      "sujato": "This was your old hut, but you still want a new hut. Let go of hope for a hut, monk! A new hut will only bring more suffering."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.57:1.5",
+      "pali": "… Dutiyakuṭivihāritthero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.57:1.1",
+        "problem": "The first line is word for word Sujato's, including a \"your\" that is not in the Pāli, and \"monk\" follows his placement in line 3 when the Pāli has it in line 4.",
+        "pali": "Ayamāhu purāṇiyā kuṭi; Dukkhā bhikkhu puna navā kuṭi",
+        "before": "> \"This was your old hut.  \n> Now you want another one, a new one.  \n> Drop your longing for a hut, monk.  \n> A new hut is suffering all over again.\""
+      }
+    ],
+    "open_questions": [
+      "Line 1, \"āhu\": this can be read as \"was\" (a form of ahu) or as \"they say\" (\"This, they say, is the old hut\"). I followed \"was\", as Sujato does. The word \"your\" is not in the Pāli; it is implied by \"you want\" in the next line.",
+      "Line 4, \"dukkhā ... puna navā kuṭī\": \"puna\" (again) can go with \"suffering\" (a new hut is suffering again) or with \"new hut\" (yet another new hut is suffering). I took it with \"suffering\".",
+      "The verse doesn't say who is speaking. As I recall, the traditional commentary has a god say it to the monk Kuṭivihārin, who then took it to heart. I haven't checked this against the commentary, and left it out of the translation because it isn't in the Pāli given here.",
+      "\"Hut\" may also hint at the body, with a \"new hut\" meaning another rebirth. The verse doesn't say so, so I kept the literal hut and added no note.",
+      "In 1.1, āhu is read as \"was\" (a form of ahu). It could also be read as \"they say\", giving \"This, they say, is the old hut.\" Which reading should stand?",
+      "In 1.4, puna may go with dukkhā (\"suffering again\", as here) or with navā kuṭi (\"a new hut again is suffering\"). Is the first reading the better one?",
+      "The verse does not name its speaker. The commentary tradition, as I recall it, gives the words to a deity addressing the monk, who then repeated them as his own verse. Should a short note say so, once checked?"
+    ]
+  }
+}

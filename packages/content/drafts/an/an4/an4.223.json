@@ -1,0 +1,79 @@
+{
+  "uid": "an4.223",
+  "status": "AI draft, not reviewed",
+  "title": "Ungrateful and Grateful",
+  "subtitle": "Four things that mark a foolish person, and four that mark a wise one. Told in plain modern English.",
+  "pali_name": "Akataññutāsutta",
+  "category": "Everyday life",
+  "tags": [
+    "gratitude",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:22:09.626Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0775,
+    "output_tokens": 2027
+  },
+  "passages": [
+    {
+      "from": "an4.223:1.1",
+      "to": "an4.223:1.2",
+      "en": "\"Monks, a foolish, incapable, bad person who has four things keeps himself broken and damaged. He's at fault, wise people criticize him, and he creates a lot of bad karma. Which four?",
+      "pali": "“Catūhi, bhikkhave, dhammehi samannāgato bālo abyatto asappuriso khataṁ upahataṁ attānaṁ pariharati, sāvajjo ca hoti sānuvajjo viññūnaṁ, bahuñca apuññaṁ pasavati. Katamehi catūhi?",
+      "sujato": "“When a foolish, incompetent untrue person has four qualities they keep themselves broken and damaged. They deserve to be blamed and criticized by sensible people, and they brim with much wickedness. What four?"
+    },
+    {
+      "from": "an4.223:1.3",
+      "to": "an4.223:1.3",
+      "en": "1. Acting badly\n2. Speaking badly\n3. Thinking badly\n4. Being ungrateful and not acknowledging what others have done for him",
+      "pali": "Kāyaduccaritena, vacīduccaritena, manoduccaritena, akataññutā akataveditā—",
+      "sujato": "Bad conduct by way of body, speech, and mind, and being ungrateful and thankless."
+    },
+    {
+      "from": "an4.223:1.4",
+      "to": "an4.223:1.4",
+      "en": "\"A foolish person who has these four things keeps himself broken and damaged.\n\n\"A wise, capable, good person who has four things keeps himself unbroken and undamaged. He's not at fault, wise people don't criticize him, and he creates a lot of good karma. Which four?\n\n1. Acting well\n2. Speaking well\n3. Thinking well\n4. Being grateful and acknowledging what others have done for him\n\n\"A wise person who has these four things keeps himself unbroken and undamaged.\"",
+      "pali": "imehi …pe… kāyasucaritena, vacīsucaritena, manosucaritena kataññutākataveditā …pe….",
+      "sujato": "An astute person … brims with much merit. … Good conduct by way of body, speech, and mind, and being grateful and thankful. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.223:1.5",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.223:1.3",
+        "problem": "The closing sentence about the foolish person translates \"imehi …pe…\", which is in segment 1.4, so it is in the wrong passage.",
+        "pali": "Kāyaduccaritena, vacīduccaritena, manoduccaritena, akataññutā akataveditā—",
+        "before": "1. Acting badly\n2. Speaking badly\n3. Thinking badly\n4. Being ungrateful and not acknowledging what others have done for him\n\n\"A foolish person who has these four things keeps himself broken and damaged."
+      },
+      {
+        "from": "an4.223:1.4",
+        "problem": "The passage left out the opening \"imehi …pe…\", which closes the section on the foolish person and had been placed in the passage before.",
+        "pali": "imehi …pe… kāyasucaritena, vacīsucaritena, manosucaritena kataññutākataveditā …pe….",
+        "before": "\"A wise, capable, good person who has four things keeps himself unbroken and undamaged. He's not at fault, wise people don't criticize him, and he creates a lot of good karma. Which four?\n\n1. Acting well\n2. Speaking well\n3. Thinking well\n4. Being grateful and acknowledging what others have done for him\n\n\"A wise person who has these four things keeps himself unbroken and undamaged.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli shortens the second half with …pe…. The description of the wise person is filled in from the standard full formula used in parallel talks (paṇḍito viyatto sappuriso akkhataṁ anupahataṁ attānaṁ pariharati, anavajjo ca hoti ananuvajjo viññūnaṁ, bahuñca puññaṁ pasavati). Please check it against the full wording earlier in this chapter.",
+      "Apuñña and puñña (often 'demerit' and 'merit') are given as 'bad karma' and 'good karma'. The Pāli does not use the word kamma here, and there is no house word for this pair. Is this wording acceptable?",
+      "Akataññutā and akataveditā are close in meaning. They are taken here as not feeling gratitude and not acknowledging what was done; Sujato has 'ungrateful and thankless'.",
+      "The source does not name the speaker or the place. The address 'bhikkhave' implies the Buddha speaking to the monks, but no introduction was added.",
+      "\"Apuñña\" and \"puñña\" (demerit and merit) are given as \"bad karma\" and \"good karma\". This is plain and close in sense, but the Pāli does not use the word kamma here. Is this the house choice?"
+    ]
+  }
+}

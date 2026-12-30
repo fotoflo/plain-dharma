@@ -1,0 +1,96 @@
+{
+  "uid": "thig5.7",
+  "status": "AI draft, not reviewed",
+  "title": "Sakulā's Poem",
+  "subtitle": "A nun looks back on her path, from hearing a monk teach to the end of craving. Told in plain modern English.",
+  "pali_name": "Sakulātherīgāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "women",
+    "freedom",
+    "family",
+    "not-self",
+    "impermanence"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:05:14.248Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0982,
+    "output_tokens": 2527
+  },
+  "passages": [
+    {
+      "from": "thig5.7:1.1",
+      "to": "thig5.7:1.4",
+      "en": "> \"When I was still living at home,  \n> I heard a monk teach.  \n> I saw the spotless truth:  \n> nirvana, the place that never passes away.",
+      "pali": "“Agārasmiṁ vasantīhaṁ, dhammaṁ sutvāna bhikkhuno; Addasaṁ virajaṁ dhammaṁ, nibbānaṁ padamaccutaṁ.",
+      "sujato": "While staying at home I heard the teaching from a monk. I saw the stainless Dhamma, extinguishment, the state that does not pass."
+    },
+    {
+      "from": "thig5.7:2.1",
+      "to": "thig5.7:2.4",
+      "en": "> \"I left my son and my daughter,  \n> my money and my grain.  \n> I had my hair cut off,  \n> and I left home to become a nun.",
+      "pali": "Sāhaṁ puttaṁ dhītarañca, dhanadhaññañca chaḍḍiya; Kese chedāpayitvāna, pabbajiṁ anagāriyaṁ.",
+      "sujato": "Leaving behind my son and my daughter, my riches and my grain, I had my hair cut off, and went forth to homelessness."
+    },
+    {
+      "from": "thig5.7:3.1",
+      "to": "thig5.7:3.4",
+      "en": "> \"While I was still in training,  \n> I practiced the straight path.  \n> I gave up wanting and hatred,  \n> and the deep-rooted flaws that go with them.",
+      "pali": "Sikkhamānā ahaṁ santī, bhāventī maggamañjasaṁ; Pahāsiṁ rāgadosañca, tadekaṭṭhe ca āsave.",
+      "sujato": "As a trainee nun, I developed the direct path. I gave up greed and hate, along with associated defilements."
+    },
+    {
+      "from": "thig5.7:4.1",
+      "to": "thig5.7:4.4",
+      "en": "> \"When I was fully ordained as a nun,  \n> I remembered my past lives.  \n> My divine eye was made pure,  \n> spotless and well developed.\n\n*(The \"divine eye\" is the power to see beings die and be born again.)*",
+      "pali": "Bhikkhunī upasampajja, pubbajātimanussariṁ; Dibbacakkhu visodhitaṁ, vimalaṁ sādhubhāvitaṁ.",
+      "sujato": "When I was fully ordained as a nun, I recollected my past lives, and purified my clairvoyance, immaculate and fully developed."
+    },
+    {
+      "from": "thig5.7:5.1",
+      "to": "thig5.7:5.4",
+      "en": "> \"I saw the things that make up this life as other, not as me:  \n> born from causes, and falling apart.  \n> I gave up every deep-rooted flaw.  \n> I've grown cool. My fires are out.\"",
+      "pali": "Saṅkhāre parato disvā, hetujāte palokite; Pahāsiṁ āsave sabbe, sītibhūtāmhi nibbutā”ti.",
+      "sujato": "Conditions are born of causes, crumbling; having seen them as other, I gave up all defilements, I’m cooled and quenched."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig5.7:6.1",
+      "pali": "… Sakulā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig5.7:5.1",
+        "problem": "The Pāli says she saw conditioned things 'as other', but the draft turns this into a stated doctrine ('are not my self'), adds 'all', and uses the stiff phrase 'things made by conditions'.",
+        "pali": "Saṅkhāre parato disvā, hetujāte palokite",
+        "before": "> \"I saw that all things made by conditions are not my self.  \n> They are born from causes, and they fall apart.  \n> I gave up every deep-rooted flaw.  \n> I've grown cool. My fires are out.\""
+      }
+    ],
+    "open_questions": [
+      "1.3 dhammaṁ: this could be 'the teaching', 'the truth' or 'reality'. I chose 'truth' because the next line identifies it with nirvana.",
+      "3.4 and 5.3 āsava: there is no house word for this. I used 'deep-rooted flaws'; other options are 'defilements', 'taints' or 'outflows'. The editors may want to settle one term for all the talks.",
+      "3.4 tadekaṭṭhe: literally 'standing in the same place as those', taken here as the āsavas that go along with wanting and hatred.",
+      "5.1 parato: literally 'as other' or 'as alien'. I took it in its usual sense of 'not self' and said so plainly, which is slightly more explicit than the Pāli.",
+      "5.2 palokite: read as 'crumbling, falling apart' (from paloka), in agreement with saṅkhāre and with Sujato. A derivation from 'looked at' is possible but fits less well.",
+      "5.4 nibbutā: 'My fires are out' spells out the image of a fire going out, which the Pāli carries in one word.",
+      "The subtitle says 'the end of craving' as a short summary; the poem itself speaks of giving up all the āsavas.",
+      "Saṅkhāre (5.1) is rendered 'the things that make up this life'. It could mean all conditioned things or, more narrowly, the five khandhas. Is the plain wording broad enough?",
+      "Parato (5.1) literally means 'as other' or 'as alien'. The correction adds 'not as me' to make that clear. Is this acceptable, or should it read only 'as something other'?",
+      "Sikkhamānā (3.1) can be the formal stage of a trainee nun before full ordination. The draft's 'still in training' is understandable, but should it name the stage, for example 'As a trainee nun'?",
+      "The subtitle says 'to the end of craving', but the poem speaks of giving up rāga, dosa and all the āsavas, and never mentions taṇhā. Consider 'to full freedom' instead."
+    ]
+  }
+}

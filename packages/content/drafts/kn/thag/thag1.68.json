@@ -1,0 +1,55 @@
+{
+  "uid": "thag1.68",
+  "status": "AI draft, not reviewed",
+  "title": "No Sorrows",
+  "subtitle": "A four-line poem by the monk Ekudāniya about a mind that sorrow can't reach. Told in plain modern English.",
+  "pali_name": "Ekudāniyattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "grief",
+    "peace",
+    "mindfulness"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:11:14.356Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0586,
+    "output_tokens": 1362
+  },
+  "passages": [
+    {
+      "from": "thag1.68:1.1",
+      "to": "thag1.68:1.4",
+      "en": "> For a sage with a higher mind, who is never careless,  \n> who trains in the ways of the wise,  \n> who is steady, at peace, and always mindful,  \n> there are no sorrows.",
+      "pali": "“Adhicetaso appamajjato, Munino monapathesu sikkhato; Sokā na bhavanti tādino, Upasantassa sadā satīmato”ti.",
+      "sujato": "A sage of higher consciousness, diligent, training in the ways of sagacity: there are no sorrows for the unaffected, calm and ever mindful."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.68:1.5",
+      "pali": "… Ekudāniyo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "\"Adhicetaso\" (1.1) is translated as \"with a higher mind\". It can refer to the mind developed in deep meditation (adhicitta) or more generally to a lofty mind. The verse doesn't say which, so the wording is left open.",
+      "\"Monapathesu\" (1.2) literally means \"in the paths of mona\", the sagehood or wisdom of a muni. It is also linked with silence. \"The ways of the wise\" follows the sagehood sense.",
+      "\"Tādino\" (1.3) literally means \"such\", and describes someone who stays the same whatever happens. It is translated as \"steady\"; Sujato has \"unaffected\".",
+      "The Pāli puts \"there are no sorrows\" in the third line. It is moved to the end here so the sentence reads easily in English.",
+      "`Adhicetaso` is given as \"with a higher mind\". The term usually points to the mind developed in deep meditation (adhicitta). Is the literal wording clear enough for a new reader, or would something like \"whose mind is highly trained\" be better?",
+      "`Tādino` is given as \"steady\". The word literally means \"such\" and is used of someone who stays the same whatever happens. Is \"steady\" enough, or should it be closer to \"unshaken by anything\"?",
+      "`Monapathesu` is given as \"the ways of the wise\". This loses the link between `muni` (sage) and `mona` (sagehood, also connected with silence). Would \"the ways of a sage\" be preferable?"
+    ]
+  }
+}

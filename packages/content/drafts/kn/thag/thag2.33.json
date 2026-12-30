@@ -1,0 +1,69 @@
+{
+  "uid": "thag2.33",
+  "status": "AI draft, not reviewed",
+  "title": "Hot Water for the Buddha",
+  "subtitle": "A short poem by the monk Upavāṇa, asking a brahmin for hot water when the Buddha was ill. Told in plain modern English.",
+  "pali_name": "Upavāṇattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "sickness",
+    "generosity"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:15:05.111Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0801,
+    "output_tokens": 2223
+  },
+  "passages": [
+    {
+      "from": "thag2.33:1.1",
+      "to": "thag2.33:1.4",
+      "en": "> \"The fully awakened one, who has gone the good way in this world,  \n> the sage, is sick from winds.  \n> If you have hot water, brahmin,  \n> give it to the sage.\n\n*(In ancient India, some illnesses were blamed on winds moving inside the body.)*",
+      "pali": "“Arahaṁ sugato loke, vātehābādhiko muni; Sace uṇhodakaṁ atthi, munino dehi brāhmaṇa.",
+      "sujato": "The perfected one, the Holy One in the world, the sage is afflicted by winds. If there’s hot water, give it to the sage, brahmin."
+    },
+    {
+      "from": "thag2.33:2.1",
+      "to": "thag2.33:2.4",
+      "en": "> \"Those who deserve honor honor him.  \n> Those who deserve respect respect him.  \n> Those who deserve reverence revere him.  \n> He's the one I want to take it to.\"",
+      "pali": "Pūjito pūjaneyyānaṁ, sakkareyyāna sakkato; Apacitopaceyyānaṁ, tassa icchāmi hātave”ti.",
+      "sujato": "I wish to bring it to the one who is esteemed by the estimable, honored by the honorable, and venerated by the venerable."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.33:2.5",
+      "pali": "… Upavāṇo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.33:1.1",
+        "problem": "\"Give it for the sage\" blurs the plain request to give the water to the sage, \"the Buddha\" flattens the separate title sugato (\"gone well\") into a repeat of \"the awakened one\", \"in this world\" was moved from the titles to \"sage\", and \"sick with a wind illness\" is stiff.",
+        "pali": "Arahaṁ sugato loke, vātehābādhiko muni; … munino dehi brāhmaṇa",
+        "before": "> \"The awakened one, the Buddha, the sage in this world,  \n> is sick with a wind illness.  \n> If you have hot water, brahmin,  \n> give it for the sage.\n\n*(In ancient India, some illnesses were blamed on winds moving inside the body.)*"
+      }
+    ],
+    "open_questions": [
+      "1.1: 'Arahaṁ' and 'sugato' are two separate titles of the Buddha. 'Sugato' (literally 'well-gone') has no house word, so it is given here as 'the Buddha'. Please confirm, or choose a plain rendering of the title.",
+      "1.2: 'Vātehi' (by winds) is taken as the ancient Indian medical idea of illness caused by winds in the body. The italic note explains this and is not in the Pāli.",
+      "2.1-2.3: The genitive plurals 'pūjaneyyānaṁ', 'sakkareyyāna' and 'apacitopaceyyānaṁ' are read as the agents: he is honored by those who themselves deserve honor. They could also be read as 'honored among those worthy of honor'.",
+      "2.4: 'Hātave' is read as an infinitive meaning 'to bring' or 'to take', with the hot water as the unstated object.",
+      "Subtitle: The verses name neither the speaker nor the patient. Upavāṇa comes from the title, and the patient is identified as the Buddha from the titles in 1.1 and the parallel story in SN 7.13, where the brahmin is Devahita.",
+      "Sugato (1.1) is a standard title of the Buddha, literally \"gone well\". Should it be spelled out, as in \"who has gone the good way\", or simply given as \"the Buddha\"?",
+      "Loke (1.1) could go with sugato alone or with both titles, arahaṁ and sugato. The correction attaches it to sugato, the nearest word.",
+      "In 2.1 to 2.3 the genitive plurals (pūjaneyyānaṁ and so on) are read as the people doing the honoring: \"honored by those who deserve honor\". They could also mean \"honored among those who deserve honor\". The draft follows the first reading, as Sujato does."
+    ]
+  }
+}

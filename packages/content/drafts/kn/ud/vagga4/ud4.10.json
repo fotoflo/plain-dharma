@@ -1,0 +1,114 @@
+{
+  "uid": "ud4.10",
+  "status": "AI draft, not reviewed",
+  "title": "Sāriputta at Peace",
+  "subtitle": "The Buddha sees Sāriputta sitting nearby, looking back over his own peace, and speaks a short verse. Told in plain modern English.",
+  "pali_name": "Sāriputtaupasamasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "peace",
+    "freedom",
+    "rebirth",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:13:09.824Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0885,
+    "output_tokens": 2290
+  },
+  "passages": [
+    {
+      "from": "ud4.10:1.1",
+      "to": "ud4.10:1.3",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery that Anāthapiṇḍika had given. Sāriputta, one of his two chief students, was sitting not far from him, legs crossed and body straight, reflecting on his own peace.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena āyasmā sāriputto bhagavato avidūre nisinno hoti pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya attano upasamaṁ paccavekkhamāno.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Now at that time Venerable Sāriputta was sitting not far from the Buddha, cross-legged, with his body straight, reviewing his own peacefulness."
+    },
+    {
+      "from": "ud4.10:2.1",
+      "to": "ud4.10:2.1",
+      "en": "The Buddha saw Sāriputta sitting there nearby, legs crossed and body straight, reflecting on his own peace.",
+      "pali": "Addasā kho bhagavā āyasmantaṁ sāriputtaṁ avidūre nisinnaṁ pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya attano upasamaṁ paccavekkhamānaṁ.",
+      "sujato": "The Buddha saw him meditating there."
+    },
+    {
+      "from": "ud4.10:3.1",
+      "to": "ud4.10:4.4",
+      "en": "Understanding what this meant, the Buddha was moved to say this verse:\n\n> \"When a monk's mind is calm and at peace,  \n> and he has cut the cord,  \n> his wandering from birth to birth is over.  \n> He is free from Māra's chains.\"\n\n*(The cord is the craving that pulls us on to another life. Māra is the tempter in these talks, the one who tries to keep people from waking up.)*",
+      "pali": "Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Upasantasantacittassa, netticchinnassa bhikkhuno; Vikkhīṇo jātisaṁsāro, mutto so mārabandhanā”ti.",
+      "sujato": "Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment: “With mind at peace, so full of peace, for a mendicant who has cut the cord, transmigration through births is finished: they’re freed from Māra’s bonds.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud4.10:4.5",
+      "pali": "Dasamaṁ."
+    },
+    {
+      "id": "ud4.10:4.6",
+      "pali": "Meghiyavaggo catuttho."
+    },
+    {
+      "id": "ud4.10:5.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "ud4.10:5.1",
+      "pali": "Meghiyo uddhatā gopālo,"
+    },
+    {
+      "id": "ud4.10:5.2",
+      "pali": "yakkho nāgena pañcamaṁ;"
+    },
+    {
+      "id": "ud4.10:5.3",
+      "pali": "Piṇḍolo sāriputto ca,"
+    },
+    {
+      "id": "ud4.10:5.4",
+      "pali": "sundarī bhavati aṭṭhamaṁ;"
+    },
+    {
+      "id": "ud4.10:5.5",
+      "pali": "Upaseno vaṅgantaputto,"
+    },
+    {
+      "id": "ud4.10:5.6",
+      "pali": "sāriputto ca te dasāti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ud4.10:1.1",
+        "problem": "\"Looking back over the peace he had found\" puts the peace in the past and adds the idea of finding it, but the Pāli says only that he was reflecting on his own peace as he sat there.",
+        "pali": "attano upasamaṁ paccavekkhamāno",
+        "before": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery that Anāthapiṇḍika had given. Sāriputta, one of his two chief students, was sitting not far from him, legs crossed and body straight, looking back over the peace he had found in himself."
+      },
+      {
+        "from": "ud4.10:2.1",
+        "problem": "\"Looking back over his own peace\" again sounds like remembering a past peace, when the Pāli describes him reflecting on it now.",
+        "pali": "attano upasamaṁ paccavekkhamānaṁ",
+        "before": "The Buddha saw Sāriputta sitting there nearby, legs crossed and body straight, looking back over his own peace."
+      }
+    ],
+    "open_questions": [
+      "4.2 netticchinnassa: netti is literally something that leads, a guide or cord. It is translated here as 'cord', and the note follows the traditional explanation that it means craving for further existence (bhavanetti). The verse itself does not say 'craving'.",
+      "4.1 upasantasantacittassa: the doubled 'peace' (upasanta + santa) could be emphasis ('utterly peaceful') or two linked ideas ('peaceful, with a calm mind'). It is translated as 'calm and at peace'.",
+      "1.3 upasama: this is his own inner peace. The commentary takes it as the peace of full awakening, with the defilements ended. The translation leaves this unstated, since the Pāli says only 'his own peace'.",
+      "1.2 and 1.3: 'had given' (Anāthapiṇḍika's gift of the monastery) and 'one of his two chief students' are brief identifications from common knowledge, not in the Pāli of this talk.",
+      "The subtitle also says \"looking back over his own peace\". If the corrections are accepted, it should change to match: \"The Buddha sees Sāriputta sitting nearby, reflecting on his own peace, and speaks a short verse. Told in plain modern English.\"",
+      "The verse says only \"netti\" (cord, or what leads one on). The note's explanation of it as the craving that leads to another life follows the traditional reading (compare bhavanetti), not words in this verse. Is it fine to state that as plain fact in the note?"
+    ]
+  }
+}

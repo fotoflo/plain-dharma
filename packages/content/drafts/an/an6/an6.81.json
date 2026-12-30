@@ -1,0 +1,104 @@
+{
+  "uid": "an6.81",
+  "status": "AI draft, not reviewed",
+  "title": "Six Things That Lead to Hell or Heaven",
+  "subtitle": "The Buddha lists six things that land a person in hell, and six that land a person in heaven. Told in plain modern English.",
+  "pali_name": "Paṭhamanirayasutta",
+  "category": "Life and death",
+  "tags": [
+    "heaven and hell",
+    "karma",
+    "rebirth",
+    "honesty",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:48:42.421Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0877,
+    "output_tokens": 2192
+  },
+  "passages": [
+    {
+      "from": "an6.81:1.1",
+      "to": "an6.81:1.2",
+      "en": "\"Monks, a person with six qualities ends up in hell, as surely as if they'd been carried there and put down. Which six?",
+      "pali": "“Chahi, bhikkhave, dhammehi samannāgato yathābhataṁ nikkhitto evaṁ niraye. Katamehi chahi?",
+      "sujato": "“Mendicants, someone with six qualities is placed in hell as if delivered there. What six?"
+    },
+    {
+      "from": "an6.81:1.3",
+      "to": "an6.81:1.3",
+      "en": "1. \"They kill living beings.\n2. \"They steal.\n3. \"They do wrong when it comes to sex.\n4. \"They lie.\n5. \"They have bad desires.\n6. \"They see things wrongly.",
+      "pali": "Pāṇātipātī hoti, adinnādāyī hoti, kāmesumicchācārī hoti, musāvādī hoti, pāpiccho ca, micchādiṭṭhi ca.",
+      "sujato": "They kill living creatures, steal, commit sexual misconduct, and lie. And they have corrupt wishes and wrong view."
+    },
+    {
+      "from": "an6.81:1.4",
+      "to": "an6.81:1.4",
+      "en": "\"A person with these six qualities ends up in hell, as surely as if they'd been carried there and put down.",
+      "pali": "Imehi kho, bhikkhave, chahi dhammehi samannāgato yathābhataṁ nikkhitto evaṁ niraye.",
+      "sujato": "Someone with these six qualities is placed in hell as if delivered there."
+    },
+    {
+      "from": "an6.81:2.1",
+      "to": "an6.81:2.2",
+      "heading": "The Way to Heaven",
+      "en": "\"Monks, a person with six qualities ends up in heaven, as surely as if they'd been carried there and put down. Which six?",
+      "pali": "Chahi, bhikkhave, dhammehi samannāgato yathābhataṁ nikkhitto evaṁ sagge. Katamehi chahi?",
+      "sujato": "Someone with six qualities is placed in heaven as if delivered there. What six?"
+    },
+    {
+      "from": "an6.81:2.3",
+      "to": "an6.81:2.3",
+      "en": "1. \"They don't kill living beings.\n2. \"They don't steal.\n3. \"They don't do wrong when it comes to sex.\n4. \"They don't lie.\n5. \"They have few desires.\n6. \"They see clearly.\n\n*(Seeing clearly is often called Right View, the first step of the Noble Eightfold Path. Its opposite, seeing things wrongly, is called wrong view.)*",
+      "pali": "Pāṇātipātā paṭivirato hoti, adinnādānā paṭivirato hoti, kāmesumicchācārā paṭivirato hoti, musāvādā paṭivirato hoti, appiccho ca, sammādiṭṭhi ca.",
+      "sujato": "They don’t kill living creatures, steal, commit sexual misconduct, or lie. And they have few desires and right view."
+    },
+    {
+      "from": "an6.81:2.4",
+      "to": "an6.81:2.4",
+      "en": "\"A person with these six qualities ends up in heaven, as surely as if they'd been carried there and put down.\"",
+      "pali": "Imehi kho, bhikkhave, chahi dhammehi samannāgato yathābhataṁ nikkhitto evaṁ sagge”ti.",
+      "sujato": "Someone with these six qualities is placed in heaven as if delivered there.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.81:2.5",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an6.81:1.3",
+        "problem": "\"Commit sexual misconduct\" is Sujato's exact phrase and is stiff, formal English rather than plain wording.",
+        "pali": "kāmesumicchācārī hoti",
+        "before": "1. \"They kill living beings.\n2. \"They steal.\n3. \"They commit sexual misconduct.\n4. \"They lie.\n5. \"They have bad desires.\n6. \"They see things wrongly."
+      },
+      {
+        "from": "an6.81:2.3",
+        "problem": "\"Commit sexual misconduct\" is Sujato's exact phrase and is stiff, formal English, and it must match the wording in the first list.",
+        "pali": "kāmesumicchācārā paṭivirato hoti",
+        "before": "1. \"They don't kill living beings.\n2. \"They don't steal.\n3. \"They don't commit sexual misconduct.\n4. \"They don't lie.\n5. \"They have few desires.\n6. \"They see clearly.\n\n*(Seeing clearly is often called Right View, the first step of the Noble Eightfold Path. Its opposite, seeing things wrongly, is called wrong view.)*"
+      }
+    ],
+    "open_questions": [
+      "yathābhataṁ nikkhitto: read as 'put down just as if carried there', a stock idiom for a certain result. The Pāli has no word for 'surely'; it was added to make the idiom's force clear. Some translators take the phrase as 'as if brought and placed there' and leave the certainty implied.",
+      "pāpiccho: rendered 'bad desires'. Elsewhere the term is often explained more narrowly, as wanting to be admired for good qualities one doesn't have. The text here doesn't define it, so the wording stays general.",
+      "kāmesumicchācārī: kept as 'sexual misconduct', since this text doesn't say what it covers. Elsewhere it is spelled out as sex with people who are off limits, such as those who are married or under a guardian's protection.",
+      "pāpiccho (1.3): \"bad desires\" is the literal sense, but elsewhere the term often means wanting to be admired for good qualities one doesn't have. Should the wording stay general, as here?",
+      "kāmesumicchācārī (1.3, 2.3): the Pāli is a general phrase for wrong conduct in sexual matters, and other suttas spell it out as sex with people who are protected or already committed. Is \"do wrong when it comes to sex\" clear enough, or should the site settle on one house wording?"
+    ]
+  }
+}

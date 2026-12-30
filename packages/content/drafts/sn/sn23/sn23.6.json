@@ -1,0 +1,86 @@
+{
+  "uid": "sn23.6",
+  "status": "AI draft, not reviewed",
+  "title": "Holy Men Who Understand, and Those Who Don't",
+  "subtitle": "The Buddha tells a monk named Rādha what makes someone a true holy man or brahmin. Told in plain modern English.",
+  "pali_name": "Dutiyasamaṇasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:20:40.412Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0951,
+    "output_tokens": 2674
+  },
+  "passages": [
+    {
+      "from": "sn23.6:1.1",
+      "to": "sn23.6:1.2",
+      "en": "The Buddha was staying at Sāvatthī. A monk named Rādha was sitting respectfully to one side, and the Buddha said to him:",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinnaṁ kho āyasmantaṁ rādhaṁ bhagavā etadavoca:",
+      "sujato": "At Sāvatthī. When Venerable Rādha was seated to one side, the Buddha said to him:"
+    },
+    {
+      "from": "sn23.6:1.3",
+      "to": "sn23.6:1.5",
+      "en": "\"Rādha, there are five things people cling to. Which five?\n\n1. The body\n2. Feelings\n3. Perceptions\n4. Impulses\n5. Awareness\n\n*(These are often called the Five Aggregates of Clinging.)*",
+      "pali": "“pañcime, rādha, upādānakkhandhā. Katame pañca? Rūpupādānakkhandho …pe… viññāṇupādānakkhandho.",
+      "sujato": "“Rādha, there are these five grasping aggregates. What five? The grasping aggregates of form, feeling, perception, choices, and consciousness."
+    },
+    {
+      "from": "sn23.6:1.6",
+      "to": "sn23.6:1.6",
+      "en": "\"Rādha, some holy men and brahmins don't truly understand these five things: how they arise, how they pass away, what's enjoyable about them, what's wrong with them, and how to be free of them. I don't count them as true holy men or true brahmins. They haven't reached the goal of being a holy man or a brahmin. They don't know it and experience it for themselves, and live in it, in this very life.",
+      "pali": "Ye hi keci, rādha, samaṇā vā brāhmaṇā vā imesaṁ pañcannaṁ upādānakkhandhānaṁ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṁ nappajānanti …pe…",
+      "sujato": "There are ascetics and brahmins who don’t truly understand these five grasping aggregates’ origin, disappearance, gratification, drawback, and escape … Those venerables don’t realize the goal of life as an ascetic or brahmin …"
+    },
+    {
+      "from": "sn23.6:1.7",
+      "to": "sn23.6:1.7",
+      "en": "\"But some holy men and brahmins do truly understand these five things: how they arise, how they pass away, what's enjoyable about them, what's wrong with them, and how to be free of them. I count them as true holy men and true brahmins. They have reached the goal of being a holy man or a brahmin. They know it and experience it for themselves, and live in it, in this very life.\"",
+      "pali": "sayaṁ abhiññā sacchikatvā upasampajja viharantī”ti.",
+      "sujato": "There are ascetics and brahmins who do truly understand … Those venerables realize the goal of life as an ascetic or brahmin, and live having realized it with their own insight.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn23.6:1.8",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn23.6:1.6",
+        "problem": "\"They don't live having known it and experienced it for themselves\" is stiff and hard to follow, \"the goal of that life\" blurs the two goals the full formula names, and the address to Rādha was dropped.",
+        "pali": "Ye hi keci, rādha, samaṇā vā brāhmaṇā vā … nappajānanti …pe… (the elided formula, as in SN 23.5: sāmaññatthaṁ vā brahmaññatthaṁ vā diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharanti)",
+        "before": "\"Some holy men and brahmins don't truly understand these five things: how they arise, how they pass away, what's enjoyable about them, what's wrong with them, and how to be free of them. I don't count them as true holy men or true brahmins. They haven't reached the goal of that life, and they don't live having known it and experienced it for themselves, in this very life."
+      },
+      {
+        "from": "sn23.6:1.7",
+        "problem": "\"They live having known it and experienced it for themselves\" is the same stiff, word-for-word phrasing, and it needs to mirror the corrected negative half.",
+        "pali": "sayaṁ abhiññā sacchikatvā upasampajja viharantī",
+        "before": "\"But some holy men and brahmins do truly understand these five things: how they arise, how they pass away, what's enjoyable about them, what's wrong with them, and how to be free of them. I count them as true holy men and true brahmins. They have reached the goal of that life, and they live having known it and experienced it for themselves, in this very life.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli abbreviates heavily (…pe…) in 1.6 and 1.7. The missing words, including 'I don't count them as true holy men or true brahmins' and its positive counterpart, are filled in from the standard full version of this formula, as in the preceding talk, SN 23.5. Please check them against that text.",
+      "The ellipsis hides where the negative half ends and the positive half begins. The closing words in 1.7 (viharanti, without a negative) belong to the positive half, so the whole positive half is placed there and the whole negative half in 1.6.",
+      "Upādānakkhandha is rendered 'things people cling to'. The compound can also mean the aggregates that come from clinging or that fuel it.",
+      "The Pāli abbreviates most of the formula (…pe…). The lines \"I don't count them / I count them as true holy men and true brahmins\" and \"in this very life\" are filled in from the standard wording, as in the preceding talk, SN 23.5. Is that expansion acceptable here?",
+      "\"Five things people cling to\" takes upādānakkhandha as the objects of clinging. The compound can also be read as the khandhas connected with, or produced by, clinging. Is the simpler reading fine for this talk?"
+    ]
+  }
+}

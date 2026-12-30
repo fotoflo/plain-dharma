@@ -1,0 +1,73 @@
+{
+  "uid": "an4.240",
+  "status": "AI draft, not reviewed",
+  "title": "Four Things That Lead to Hell or Heaven",
+  "subtitle": "The Buddha lists four harmful things that land a person in hell, and four harmless ones that land a person in heaven. Told in plain modern English.",
+  "pali_name": "Abyābajjhasutta",
+  "category": "Life and death",
+  "tags": [
+    "heaven and hell",
+    "karma",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:22:58.252Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0844,
+    "output_tokens": 2189
+  },
+  "passages": [
+    {
+      "from": "an4.240:1.1",
+      "to": "an4.240:1.4",
+      "en": "The Buddha said to the monks:\n\n\"Someone with four things ends up in hell, as if they'd been carried there and put down. Which four?\n\n1. What they do is harmful.\n2. What they say is harmful.\n3. What they think is harmful.\n4. Their view of things is harmful.\n\n\"Someone with these four things ends up in hell, as if they'd been carried there and put down.",
+      "pali": "“Catūhi, bhikkhave, dhammehi samannāgato yathābhataṁ nikkhitto evaṁ niraye. Katamehi catūhi? Sabyābajjhena kāyakammena, sabyābajjhena vacīkammena, sabyābajjhena manokammena, sabyābajjhāya diṭṭhiyā— imehi kho, bhikkhave, catūhi dhammehi samannāgato yathābhataṁ nikkhitto evaṁ niraye.",
+      "sujato": "“Mendicants, someone with four qualities is placed in hell as if delivered there. What four? Hurtful deeds by way of body, speech, and mind, and hurtful view. Someone with these four qualities is placed in hell as if delivered there."
+    },
+    {
+      "from": "an4.240:2.1",
+      "to": "an4.240:2.4",
+      "en": "\"Someone with four things ends up in heaven, as if they'd been carried there and put down. Which four?\n\n1. What they do is harmless.\n2. What they say is harmless.\n3. What they think is harmless.\n4. Their view of things is harmless.\n\n\"Someone with these four things ends up in heaven, as if they'd been carried there and put down.\"",
+      "pali": "Catūhi, bhikkhave, dhammehi samannāgato yathābhataṁ nikkhitto evaṁ sagge. Katamehi catūhi? Abyābajjhena kāyakammena, abyābajjhena vacīkammena, abyābajjhena manokammena, abyābajjhāya diṭṭhiyā— imehi kho, bhikkhave, catūhi dhammehi samannāgato yathābhataṁ nikkhitto evaṁ sagge”ti.",
+      "sujato": "Someone with four qualities is placed in heaven as if delivered there. What four? Pleasing deeds by way of body, speech, and mind, and pleasing view. Someone with these four qualities is placed in heaven as if delivered there.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.240:2.5",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.240:1.1",
+        "problem": "\"Things that hurt\" is ambiguous, since \"they think things that hurt\" can be read as having painful thoughts, while the Pāli means acts, words, thoughts and a view that are harmful; \"as surely as\" also adds a claim of certainty to what is only a comparison.",
+        "pali": "Sabyābajjhena kāyakammena, sabyābajjhena vacīkammena, sabyābajjhena manokammena, sabyābajjhāya diṭṭhiyā; yathābhataṁ nikkhitto evaṁ niraye",
+        "before": "The Buddha said to the monks:\n\n\"Someone with four things ends up in hell, as surely as if they'd been carried there and put down. Which four?\n\n1. They do things that hurt.\n2. They say things that hurt.\n3. They think things that hurt.\n4. They hold views that hurt.\n\n\"Someone with these four things ends up in hell, as surely as if they'd been carried there and put down."
+      },
+      {
+        "from": "an4.240:2.1",
+        "problem": "\"Things that don't hurt\" has the same ambiguity, suggesting thoughts that aren't painful instead of acts, words, thoughts and a view that do no harm, and \"as surely as\" again adds certainty the Pāli doesn't state.",
+        "pali": "Abyābajjhena kāyakammena, abyābajjhena vacīkammena, abyābajjhena manokammena, abyābajjhāya diṭṭhiyā; yathābhataṁ nikkhitto evaṁ sagge",
+        "before": "\"Someone with four things ends up in heaven, as surely as if they'd been carried there and put down. Which four?\n\n1. They do things that don't hurt.\n2. They say things that don't hurt.\n3. They think things that don't hurt.\n4. They hold views that don't hurt.\n\n\"Someone with these four things ends up in heaven, as surely as if they'd been carried there and put down.\""
+      }
+    ],
+    "open_questions": [
+      "abyābajjha: Sujato has \"pleasing\". I read it as the direct negative of sabyābajjha (\"hurtful\"), so \"don't hurt\", which keeps the pair exact. The Pāli doesn't say who is hurt, and the English leaves that open too.",
+      "yathābhataṁ nikkhitto: literally \"put down as if carried [there]\". I took the image to mean certainty and added \"as surely as\" to make that clear. The Pāli has only the comparison.",
+      "The opening line \"The Buddha said to the monks\" is not in the segments supplied. It is added to match the published talks, based on the address \"bhikkhave\".",
+      "Sabyābajjha / abyābajjha can mean harmful / harmless, or afflicted / free of affliction (bound up with pain or not). Harmful / harmless is used here; Sujato has \"hurtful\" and \"pleasing\". Is that the best choice, especially for diṭṭhi (view)?",
+      "Yathābhataṁ nikkhitto is an idiom, literally something like \"put down as if carried there\". The corrected text keeps the bare comparison. Should the sense of certainty that some readers find in it be spelled out?"
+    ]
+  }
+}

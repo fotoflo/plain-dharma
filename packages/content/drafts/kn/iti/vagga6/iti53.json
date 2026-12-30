@@ -1,0 +1,118 @@
+{
+  "uid": "iti53",
+  "status": "AI draft, not reviewed",
+  "title": "Three Ways to See Feelings",
+  "subtitle": "A short talk on how to look at pleasant, painful, and neutral feelings, with a poem at the end. Told in plain modern English.",
+  "pali_name": "Dutiyavedanāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "impermanence",
+    "pain",
+    "craving",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:27:42.493Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1258,
+    "output_tokens": 3612
+  },
+  "passages": [
+    {
+      "from": "iti53:1.1",
+      "to": "iti53:1.1",
+      "en": "This was said by the Buddha, the perfected one. This is how I heard it:",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti53:2.1",
+      "to": "iti53:2.3",
+      "en": "\"Monks, there are three kinds of feelings. Which three?\n\n1. Pleasant feelings\n2. Painful feelings\n3. Feelings that are neither painful nor pleasant",
+      "pali": "“Tisso imā, bhikkhave, vedanā. Katamā tisso? Sukhā vedanā, dukkhā vedanā, adukkhamasukhā vedanā.",
+      "sujato": "“Mendicants, there are these three feelings. What three? Pleasant, painful, and neutral feeling."
+    },
+    {
+      "from": "iti53:2.4",
+      "to": "iti53:2.6",
+      "en": "\"See a pleasant feeling as suffering. See a painful feeling as an arrow. See a feeling that's neither as something that doesn't last.",
+      "pali": "Sukhā, bhikkhave, vedanā dukkhato daṭṭhabbā; dukkhā vedanā sallato daṭṭhabbā; adukkhamasukhā vedanā aniccato daṭṭhabbā.",
+      "sujato": "Pleasant feeling should be seen as suffering. Painful feeling should be seen as a dart. Neutral feeling should be seen as impermanent."
+    },
+    {
+      "from": "iti53:2.7",
+      "to": "iti53:2.8",
+      "en": "\"When a monk has seen pleasant feelings as suffering, painful feelings as an arrow, and feelings that are neither as something that doesn't last, he's called 'a noble monk who sees clearly. He has cut off craving and thrown off the chains, and by rightly seeing through pride, he has put an end to suffering.'\"",
+      "pali": "Yato kho, bhikkhave, bhikkhuno sukhā vedanā dukkhato diṭṭhā hoti, dukkhā vedanā sallato diṭṭhā hoti, adukkhamasukhā vedanā aniccato diṭṭhā hoti; ayaṁ vuccati, bhikkhave, ‘bhikkhu ariyo, sammaddaso, acchecchi taṇhaṁ, vivattayi saṁyojanaṁ, sammā mānābhisamayā antamakāsi dukkhassā’”ti.",
+      "sujato": "When a mendicant has seen these three feelings in this way, they’re called a noble mendicant who sees rightly, has cut off craving, cast off the fetters, and by rightly comprehending conceit has made an end of suffering.”"
+    },
+    {
+      "from": "iti53:2.9",
+      "to": "iti53:2.10",
+      "en": "That's what the Buddha said. And about this, there is a poem:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti53:3.1",
+      "to": "iti53:4.4",
+      "en": "> \"He has seen pleasure as suffering,  \n> and seen pain as an arrow.  \n> The peaceful feeling that is neither,  \n> he has seen as something that doesn't last.\n>\n> That monk truly sees clearly,  \n> since he is free from these feelings.  \n> At peace, complete in what he knows for himself,  \n> that sage has truly gone beyond the ties.\"",
+      "pali": "“Yo sukhaṁ dukkhato adda, Dukkhamaddakkhi sallato; Adukkhamasukhaṁ santaṁ, Adakkhi naṁ aniccato. Sa ve sammaddaso bhikkhu, yato tattha vimuccati; Abhiññāvosito santo, sa ve yogātigo munī”ti.",
+      "sujato": "“A mendicant who sees pleasure as pain, and suffering as a dart, and that peaceful, neutral feeling as impermanent sees rightly. And when freed in regards to that, that peaceful sage, with perfect insight, has truly slipped their yokes.”"
+    },
+    {
+      "from": "iti53:5.1",
+      "to": "iti53:5.1",
+      "en": "This too was said by the Buddha. This is how I heard it.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti53:5.2",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti53:2.4",
+        "problem": "\"Stuck in you\" is an explanation added to the image; the Pāli only says to see painful feeling as an arrow.",
+        "pali": "dukkhā vedanā sallato daṭṭhabbā",
+        "before": "\"See a pleasant feeling as suffering. See a painful feeling as an arrow stuck in you. See a feeling that's neither as something that doesn't last."
+      },
+      {
+        "from": "iti53:2.7",
+        "problem": "The draft lost the link that suffering ends by rightly seeing through pride, and it left most of what the monk is called outside the description; \"sees rightly\" is also stiff beside the house wording \"sees clearly\".",
+        "pali": "ayaṁ vuccati, bhikkhave, ‘bhikkhu ariyo, sammaddaso, acchecchi taṇhaṁ, vivattayi saṁyojanaṁ, sammā mānābhisamayā antamakāsi dukkhassā’",
+        "before": "\"When a monk has seen pleasant feelings as suffering, painful feelings as an arrow, and feelings that are neither as something that doesn't last, he's called a noble monk who sees rightly. He has cut off craving and thrown off the chains. He has fully seen through pride, and he has put an end to suffering.\""
+      },
+      {
+        "from": "iti53:3.1",
+        "problem": "\"And so he is freed there\" reverses the link made by yato (\"since\" or \"when\") and is unclear English, \"his insight perfect\" echoes Sujato's \"with perfect insight\", and \"every\" is added to the ties.",
+        "pali": "Sa ve sammaddaso bhikkhu, yato tattha vimuccati; Abhiññāvosito santo, sa ve yogātigo munī",
+        "before": "> \"He has seen pleasure as suffering,  \n> and seen pain as an arrow.  \n> The peaceful feeling that is neither,  \n> he has seen as something that doesn't last.\n>\n> That monk truly sees rightly,  \n> and so he is freed there.  \n> At peace, his insight perfect,  \n> that sage has gone beyond every tie.\""
+      }
+    ],
+    "open_questions": [
+      "2.5 and 3.2, salla: this can mean an arrow, a dart, or a spike lodged in the body. I chose \"arrow\" and added \"stuck in you\" once, because the word implies something lodged in the flesh.",
+      "2.8, sammā mānābhisamayā: abhisamaya can mean fully understanding conceit or breaking through it. \"Fully seen through pride\" is meant to cover both, and matches the wording in How to Stop Bad Thoughts.",
+      "4.2, yato tattha vimuccati: yato could mean \"since\", \"when\" or \"because of which\", and tattha (\"there\") could refer to the three feelings or to the ending of craving. I read it as describing the monk's freedom and left \"there\" open. Sujato attaches the line to what follows: \"when freed in regards to that\".",
+      "4.4, yogātigo: the yogas (\"yokes\") are traditionally four: sensual desire, continued existence, views, and ignorance. The verse doesn't list them, so I used \"every tie\" without a note. \"Every\" reflects the plural sense of the compound and is not a separate word in the Pāli.",
+      "In 4.2, should yato be read as \"since\" (he sees clearly, since he is freed) or \"when\" (once he is freed)? The correction uses \"since\".",
+      "In 4.2, does tattha (\"there\", \"in regard to that\") refer to the three feelings, as the correction takes it, or more widely to what has been seen and let go?",
+      "In 1.1, arahatā is given as \"the perfected one\", which matches Sujato's wording; should the site use its own standard phrase, such as \"the fully awakened one\", for this opening in all the Itivuttaka talks?"
+    ]
+  }
+}

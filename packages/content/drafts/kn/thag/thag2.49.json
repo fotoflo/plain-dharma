@@ -1,0 +1,125 @@
+{
+  "uid": "thag2.49",
+  "status": "AI draft, not reviewed",
+  "title": "One Thought of the Buddha",
+  "subtitle": "A monk named Sandhita looks back thirty-one eons to a moment under a tree. Told in plain modern English.",
+  "pali_name": "Sandhitattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "mindfulness",
+    "freedom",
+    "rebirth",
+    "faith"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:15:50.957Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0799,
+    "output_tokens": 2218
+  },
+  "passages": [
+    {
+      "from": "thag2.49:1.1",
+      "to": "thag2.49:1.4",
+      "en": "> \"Under a sacred fig tree,  \n> shining green and fully grown,  \n> I was mindful, and I gained  \n> one perception, of the Buddha.",
+      "pali": "“Assatthe haritobhāse, saṁvirūḷhamhi pādape; Ekaṁ buddhagataṁ saññaṁ, alabhitthaṁ patissato.",
+      "sujato": "Beneath the Bodhi Tree, bright green and growing, being mindful, my perception became one with the Buddha."
+    },
+    {
+      "from": "thag2.49:2.1",
+      "to": "thag2.49:2.4",
+      "en": "> \"It was thirty-one eons ago  \n> that I gained that perception.  \n> Because of that perception,  \n> I've reached the end of everything that taints the mind.\"\n\n*(An eon is an immensely long age of the world. Sandhita is talking about a past life.)*",
+      "pali": "Ekatiṁse ito kappe, yaṁ saññamalabhiṁ tadā; Tassā saññāya vāhasā, patto me āsavakkhayo”ti.",
+      "sujato": "It’s been thirty one eons since I gained that perception; and it’s due to that perception that I’ve attained the ending of defilements."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag2.49:2.5",
+      "pali": "… Sandhito thero …"
+    },
+    {
+      "id": "thag2.49:2.6",
+      "pali": "vaggo pañcamo."
+    },
+    {
+      "id": "thag2.49:3.0",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "thag2.49:3.1",
+      "pali": "Kumārakassapo thero,"
+    },
+    {
+      "id": "thag2.49:3.2",
+      "pali": "dhammapālo ca brahmāli;"
+    },
+    {
+      "id": "thag2.49:3.3",
+      "pali": "Mogharājā visākho ca,"
+    },
+    {
+      "id": "thag2.49:3.4",
+      "pali": "cūḷako ca anūpamo;"
+    },
+    {
+      "id": "thag2.49:3.5",
+      "pali": "Vajjito sandhito thero,"
+    },
+    {
+      "id": "thag2.49:3.6",
+      "pali": "kilesarajavāhanoti."
+    },
+    {
+      "id": "thag2.49:3.7",
+      "pali": "Dukanipāto niṭṭhito."
+    },
+    {
+      "id": "thag2.49:4.0",
+      "pali": "Tatruddānaṁ"
+    },
+    {
+      "id": "thag2.49:4.1",
+      "pali": "Gāthādukanipātamhi,"
+    },
+    {
+      "id": "thag2.49:4.2",
+      "pali": "navuti ceva aṭṭha ca;"
+    },
+    {
+      "id": "thag2.49:4.3",
+      "pali": "Therā ekūnapaññāsaṁ,"
+    },
+    {
+      "id": "thag2.49:4.4",
+      "pali": "bhāsitā nayakovidāti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag2.49:1.1",
+        "problem": "The draft makes the content of the perception \"my mind was on the Buddha\", which the Pāli does not say: he gained a single perception that was directed to the Buddha, and the verb is the same \"gained\" that the second verse picks up.",
+        "pali": "Ekaṁ buddhagataṁ saññaṁ, alabhitthaṁ patissato",
+        "before": "> \"Under a sacred fig tree,  \n> shining green and fully grown,  \n> I was mindful, and one perception came to me:  \n> my mind was on the Buddha."
+      }
+    ],
+    "open_questions": [
+      "1.1: 'Assattha' is the sacred fig, the kind of tree the Buddha woke up under. Sujato takes it as the Bodhi Tree itself. The Pāli only names the kind of tree, so the draft says 'a sacred fig tree'.",
+      "1.3: 'Ekaṁ buddhagataṁ saññaṁ' is read as 'one perception directed to the Buddha', with 'ekaṁ' describing the perception. Sujato has the perception becoming one with the Buddha. The Pāli verb is 'I gained', and 'buddhagata' normally means 'concerned with the Buddha', so the draft does not speak of merging.",
+      "1.3: The verse doesn't say which Buddha is meant. Thirty-one eons ago would be long before Gotama, so it should be a Buddha of the past. The draft leaves this unstated.",
+      "2.4: 'Āsavakkhaya' (the ending of the āsavas) has no house wording. The draft uses 'the end of everything that taints the mind'. Please confirm or choose a standard phrase.",
+      "Assattha is the sacred fig, the kind of tree the Buddha woke up under. Should the verse say \"a Bodhi tree\", as Sujato does, or keep the plain name of the tree? The Pāli has only the tree's name.",
+      "Does ekaṁ buddhagataṁ saññaṁ mean one single perception with the Buddha as its object (the reading used here), or a unified perception absorbed in the Buddha, as Sujato's \"became one with the Buddha\" suggests?"
+    ]
+  }
+}

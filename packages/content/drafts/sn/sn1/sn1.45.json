@@ -1,0 +1,50 @@
+{
+  "uid": "sn1.45",
+  "status": "AI draft, not reviewed",
+  "title": "Look at Him",
+  "subtitle": "A four-line verse in praise of the Buddha. Told in plain modern English.",
+  "pali_name": "Anomasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "wisdom",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:46:43.682Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0666,
+    "output_tokens": 1726
+  },
+  "passages": [
+    {
+      "from": "sn1.45:1.1",
+      "to": "sn1.45:1.4",
+      "en": "> \"His name has no equal. He sees the subtle truth.  \n> He gives wisdom, and the pull of pleasure doesn't hold him.  \n> Look at him: he knows everything, his mind is keen,  \n> a great sage, walking the noble path.\"",
+      "pali": "“Anomanāmaṁ nipuṇatthadassiṁ, Paññādadaṁ kāmālaye asattaṁ; Taṁ passatha sabbaviduṁ sumedhaṁ, Ariye pathe kamamānaṁ mahesin”ti.",
+      "sujato": "“Behold him of peerless name <j>who sees the subtle meaning, giver of wisdom, <j>unattached to the realm of sensuality: the all-knower, so very intelligent, the great seer treading the noble road.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli names neither the speaker nor the person praised. The subtitle takes him to be the Buddha, as the epithets (all-knowing, great sage) and tradition suggest. Most verses in this collection are spoken by a deity, but this text doesn't say so, so the translation doesn't either.",
+      "anomanāma: read as 'whose name has no equal' (peerless name). It could also be taken as 'of perfect name', meaning a name that lacks nothing because he has every good quality.",
+      "kāmālaye asattaṁ: ālaya can mean a home or realm, or attachment. 'The realm of pleasure' and 'attachment to pleasure' are both possible. 'The pull of pleasure doesn't hold him' follows the second.",
+      "mahesi: rendered 'great sage' (from mahā + isi). Some explain it as 'seeker of the great'.",
+      "nipuṇatthadassiṁ: attha can mean meaning, matter or goal. 'The subtle truth' stands for 'subtle meaning' or 'subtle matters'.",
+      "kāmālaye asattaṁ (1.2): ālaya can mean a home or realm, or attachment itself. The draft's \"the pull of pleasure doesn't hold him\" leans toward attachment, while Sujato reads \"realm\". Is the draft's reading acceptable, or should the image of a place be kept?",
+      "nipuṇatthadassiṁ (1.1): attha can mean meaning, matter or goal. Is \"the subtle truth\" close enough, or would \"subtle meaning\" be safer?",
+      "The verse names neither its speaker nor the Buddha. It sits in the collection of talks with gods (Devatāsaṁyutta), so the speaker is presumably a god. The subtitle's \"in praise of the Buddha\" rests on context, not on the words of the verse. Should the subtitle also mention the god?"
+    ]
+  }
+}

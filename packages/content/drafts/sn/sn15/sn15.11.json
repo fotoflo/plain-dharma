@@ -1,0 +1,86 @@
+{
+  "uid": "sn15.11",
+  "status": "AI draft, not reviewed",
+  "title": "When You See Someone Badly Off",
+  "subtitle": "What the Buddha says to remember when you see someone who has fallen on hard times. Told in plain modern English.",
+  "pali_name": "Duggatasutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "suffering"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:54:56.255Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1007,
+    "output_tokens": 2954
+  },
+  "passages": [
+    {
+      "from": "sn15.11:1.1",
+      "to": "sn15.11:1.2",
+      "en": "The Buddha was staying near Sāvatthī, and he said to the monks:",
+      "pali": "Ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati. Tatra kho …pe…",
+      "sujato": "At one time the Buddha was staying near Sāvatthī."
+    },
+    {
+      "from": "sn15.11:1.3",
+      "to": "sn15.11:1.4",
+      "en": "\"Monks, this wandering from life to life has no beginning that anyone can find. Living beings are blocked by not understanding and tied down by craving. They run on and wander on, and no first point can be seen.",
+      "pali": "“Anamataggoyaṁ, bhikkhave, saṁsāro. Pubbā koṭi na paññāyati avijjānīvaraṇānaṁ sattānaṁ taṇhāsaṁyojanānaṁ sandhāvataṁ saṁsarataṁ.",
+      "sujato": "“Mendicants, this transmigration has no known beginning. No first point is found of sentient beings roaming and transmigrating, shrouded by ignorance and fettered by craving."
+    },
+    {
+      "from": "sn15.11:1.5",
+      "to": "sn15.11:1.6",
+      "en": "\"When you see someone who is badly off and in a terrible state, you can be sure of this: 'We've been through the same thing ourselves, in all this long time.'",
+      "pali": "Yaṁ, bhikkhave, passeyyātha duggataṁ durūpetaṁ niṭṭhamettha gantabbaṁ: ‘amhehipi evarūpaṁ paccanubhūtaṁ iminā dīghena addhunā’ti.",
+      "sujato": "When you see someone in a sorry state, in distress, you should conclude: ‘In all this long time, we too have undergone the same thing.’"
+    },
+    {
+      "from": "sn15.11:1.7",
+      "to": "sn15.11:1.8",
+      "en": "\"Why is that? Because this wandering from life to life has no beginning that anyone can find. Living beings are blocked by not understanding and tied down by craving. They run on and wander on, and no first point can be seen.\n\n\"For such a long time you've gone through suffering, agony, and disaster, and filled the cemeteries. That's enough, monks, to grow tired of everything that arises from causes. It's enough to let your desire for it fade, and enough to be free of it.\"",
+      "pali": "Taṁ kissa hetu …pe… yāvañcidaṁ, bhikkhave, alameva sabbasaṅkhāresu nibbindituṁ alaṁ virajjituṁ alaṁ vimuccitun”ti.",
+      "sujato": "Why is that? This transmigration has no known beginning. … This is quite enough for you to become disillusioned, dispassionate, and freed regarding all conditions.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn15.11:1.9",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn15.11:1.5",
+        "problem": "The closing double quote ends the Buddha's speech here, but he goes on speaking in the next passage, so only the inner quote should close.",
+        "pali": "‘amhehipi evarūpaṁ paccanubhūtaṁ iminā dīghena addhunā’ti. Taṁ kissa hetu …pe…",
+        "before": "\"When you see someone who is badly off and in a terrible state, you can be sure of this: 'We've been through the same thing ourselves, in all this long time.'"
+      },
+      {
+        "from": "sn15.11:1.7",
+        "problem": "\"Disenchanted\" is a stiff, bookish word for nibbindituṁ (to grow weary of something), and the restored passage drops the \"such\" (evaṁ) that ties the long suffering to the wandering just described.",
+        "pali": "alameva sabbasaṅkhāresu nibbindituṁ; in the full passage at SN 15.1 that …pe… stands for: Evaṁ dīgharattaṁ vo, bhikkhave, dukkhaṁ paccanubhūtaṁ",
+        "before": "\"Why is that? Because this wandering from life to life has no beginning that anyone can find. Living beings are blocked by not understanding and tied down by craving. They run on and wander on, and no first point can be seen.\n\n\"For a long time you've gone through suffering, agony, and disaster, and filled the cemeteries. That's enough, monks, to be disenchanted with everything that arises from causes. It's enough to let your desire for it fade, and enough to be free of it.\""
+      }
+    ],
+    "open_questions": [
+      "1.7: The Pāli abbreviates here (…pe…). I filled it in from the full wording in SN 15.1, including the lines about long suffering and filling the cemeteries. Sujato restores only the opening line and marks the rest with an ellipsis. If you want only what is printed in this sutta, cut the sentence beginning 'For a long time you've gone through suffering'.",
+      "1.5: 'Durūpetaṁ' is a rare word, and could mean in a bad condition generally or, more narrowly, looking wretched or misshapen. I took it broadly, as 'in a terrible state', close to Sujato's 'in distress'.",
+      "1.8: 'Sabbasaṅkhāresu' is translated as 'everything that arises from causes'. The house word 'impulses' is for saṅkhārā as one of the five khandhas, and here the sense is wider: all conditioned things.",
+      "At 1.7 the Pāli has only \"Taṁ kissa hetu …pe…\". The draft fills this in from the full passage in SN 15.1, including the line about suffering, agony, disaster and filling the cemeteries. Sujato restores only the \"no known beginning\" line. Should the full passage be kept here?",
+      "At 1.8, sabbasaṅkhāresu is translated as \"everything that arises from causes\". Is that the best plain wording here, given that the house word for saṅkhārā as one of the five khandhas is \"impulses\"?"
+    ]
+  }
+}

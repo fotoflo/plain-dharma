@@ -1,0 +1,78 @@
+{
+  "uid": "snp5.13",
+  "status": "AI draft, not reviewed",
+  "title": "Bhadrāvudha's Question",
+  "subtitle": "A student asks the Buddha to teach a crowd from many lands, and hears how holding on keeps people within death's reach. Told in plain modern English.",
+  "pali_name": "Bhadrāvudhamāṇavapucchā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "freedom",
+    "death"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:04:35.337Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1057,
+    "output_tokens": 2852
+  },
+  "passages": [
+    {
+      "from": "snp5.13:1.1",
+      "to": "snp5.13:1.5",
+      "en": "Bhadrāvudha said:\n\n> \"You left home, you cut off craving, and nothing stirs you.  \n> You left delight behind, you crossed the flood, and you're free.  \n> You left all imagining behind. Wise one, I beg you to speak.  \n> Once they've heard you, great one, people will go on their way.",
+      "pali": "“Okañjahaṁ taṇhacchidaṁ anejaṁ, (iccāyasmā bhadrāvudho) Nandiñjahaṁ oghatiṇṇaṁ vimuttaṁ; Kappañjahaṁ abhiyāce sumedhaṁ, Sutvāna nāgassa apanamissanti ito.",
+      "sujato": "“I beseech you, the bastion-leaver, the craving-cutter, the imperturbable,” said Venerable Bhadrāvudha, “the delight-leaver, the flood-crosser, the freed, the formulation-leaver, the intelligent. Different people have gathered <j>from across the nations"
+    },
+    {
+      "from": "snp5.13:2.1",
+      "to": "snp5.13:2.4",
+      "en": "> \"All kinds of people have come here from many lands,  \n> longing to hear what you say, hero.  \n> Please explain it to them well,  \n> because you truly know this teaching.\"",
+      "pali": "Nānājanā janapadehi saṅgatā, Tava vīra vākyaṁ abhikaṅkhamānā; Tesaṁ tuvaṁ sādhu viyākarohi, Tathā hi te vidito esa dhammo”.",
+      "sujato": "wishing to hear your word, O hero. After hearing the spiritual giant <j>they will depart from here. Please, sage, answer them clearly, for truly you understand this matter.”"
+    },
+    {
+      "from": "snp5.13:3.1",
+      "to": "snp5.13:3.5",
+      "en": "The Buddha said:\n\n> \"Clear away all the craving that makes you grasp at things,  \n> above, below, all around, and in the middle.  \n> Whatever people hold on to in the world,  \n> that's the very thing Māra follows them by.\n\n*(Māra is the tempter in these talks, the one who tries to keep people from waking up. He is also linked with death.)*",
+      "pali": "“Ādānataṇhaṁ vinayetha sabbaṁ, (bhadrāvudhāti bhagavā Uddhaṁ adho tiriyañcāpi majjhe; Yaṁ yañhi lokasmimupādiyanti, Teneva māro anveti jantuṁ.",
+      "sujato": "“Dispel all craving for attachments,” replied the Buddha, “above, below, all round, between. For whatever a personage grasps in the world, Māra pursues them right there."
+    },
+    {
+      "from": "snp5.13:4.1",
+      "to": "snp5.13:4.4",
+      "en": "> \"So a monk who understands this and stays mindful  \n> shouldn't hold on to anything in all the world.  \n> He sees that these people, stuck on grasping,  \n> are caught in the realm of death.\"",
+      "pali": "Tasmā pajānaṁ na upādiyetha, Bhikkhu sato kiñcanaṁ sabbaloke; Ādānasatte iti pekkhamāno, Pajaṁ imaṁ maccudheyye visattan”ti.",
+      "sujato": "So let a mindful mendicant who understands not grasp anything in all the world, observing that, in clinging to attachments, these people cling to the domain of death.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "snp5.13:4.5",
+      "pali": "Bhadrāvudhamāṇavapucchā dvādasamā."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.4 kappañjaha: kappa can mean mental constructing or imagining, or an age of time. I chose 'left all imagining behind', which is close to Sujato's 'formulation-leaver'. The other reading would be 'left time behind'.",
+      "1.5 The supplied Sujato lines for 1.5 to 2.2 don't line up with the Pāli: his text for 1.5 translates 2.1, 2.1 translates 2.2, and 2.2 translates 1.5. I followed the Pāli order.",
+      "1.5 nāga (a great serpent or bull elephant, used as a title for a great person) is given as 'great one', so the animal image is lost.",
+      "2.4 dhammo could mean 'this matter' (Sujato) or 'this teaching'. I chose 'teaching'.",
+      "3.1 ādānataṇhā is read as the craving that does the grasping. It could also be read as craving for the things grasped, as Sujato does.",
+      "4.3 ādānasatte can be read as 'people stuck on grasping' or as 'stuck on the things that are grasped'. I took it as describing the people (pajaṁ) in 4.4. Sujato takes it as clinging to attachments.",
+      "1.1 okañjahaṁ: oka is literally 'home' or 'shelter', and the draft takes it as 'You left home'. It can also mean leaving behind whatever the mind settles in or clings to. Should the plain literal reading stand?",
+      "1.4 kappañjahaṁ: kappa is read here as mental constructing ('imagining'). It could also mean 'formulations' or views, or the ages of time (leaving behind future rebirth). Is 'imagining' the best choice?",
+      "4.3 ādānasatte: this can be read as people 'stuck on grasping' (the draft's reading), as 'beings who grasp', or as a locative, 'stuck in what is grasped'. The overall sense is close in each case, but a Pāli reader should confirm."
+    ]
+  }
+}

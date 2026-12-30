@@ -1,0 +1,78 @@
+{
+  "uid": "sn11.7",
+  "status": "AI draft, not reviewed",
+  "title": "Don't Betray Even an Enemy",
+  "subtitle": "The king of the gods makes himself a promise, and his enemy comes to test it. Told in plain modern English.",
+  "pali_name": "Nadubbhiyasutta",
+  "category": "Everyday life",
+  "tags": [
+    "conflict",
+    "honesty",
+    "gods"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:26:29.974Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1026,
+    "output_tokens": 2628
+  },
+  "passages": [
+    {
+      "from": "sn11.7:1.1",
+      "to": "sn11.7:1.3",
+      "en": "The Buddha was at Sāvatthī, and he said to the monks:\n\n\"Once, Sakka, the king of the gods, was alone in a quiet place, and he had this thought: 'Even if someone is my worst enemy, I shouldn't betray him.'",
+      "pali": "Sāvatthiyaṁ. “Bhūtapubbaṁ, bhikkhave, sakkassa devānamindassa rahogatassa paṭisallīnassa evaṁ cetaso parivitakko udapādi: ‘yopi me assa supaccatthiko tassapāhaṁ na dubbheyyan’ti.",
+      "sujato": "At Sāvatthī. “Once upon a time, mendicants, as Sakka, lord of gods, was in private retreat this thought came to his mind, ‘I should never betray even a sworn enemy.’"
+    },
+    {
+      "from": "sn11.7:1.4",
+      "to": "sn11.7:1.7",
+      "en": "\"Vepacitti, the king of the asuras, read Sakka's mind and knew what he was thinking. So he went to see him.\n\n*(The asuras are powerful beings who are at war with the gods.)*\n\n\"Sakka saw Vepacitti coming in the distance, and said to him, 'Stop, Vepacitti! You're caught!'",
+      "pali": "Atha kho, bhikkhave, vepacitti asurindo sakkassa devānamindassa cetasā cetoparivitakkamaññāya yena sakko devānamindo tenupasaṅkami. Addasā kho, bhikkhave, sakko devānamindo vepacittiṁ asurindaṁ dūratova āgacchantaṁ. Disvāna vepacittiṁ asurindaṁ etadavoca: ‘tiṭṭha, vepacitti, gahitosī’ti.",
+      "sujato": "And then Vepacitti, lord of titans, knowing Sakka’s train of thought, approached him. Sakka saw Vepacitti coming off in the distance, and said to him, ‘Stop, Vepacitti, you’re caught!’"
+    },
+    {
+      "from": "sn11.7:2.1",
+      "to": "sn11.7:2.1",
+      "en": "\"'Good sir, don't give up the thought you had before.'",
+      "pali": "‘Yadeva te, mārisa, pubbe cittaṁ, tadeva tvaṁ mā pajahāsī’ti.",
+      "sujato": "‘Good fellow, don’t give up the idea you just had!’"
+    },
+    {
+      "from": "sn11.7:3.1",
+      "to": "sn11.7:3.1",
+      "en": "\"'Then swear to me, Vepacitti, that you won't betray me.'",
+      "pali": "‘Sapassu ca me, vepacitti, adubbhāyā’ti.",
+      "sujato": "‘Swear, Vepacitti, that you won’t betray me.’"
+    },
+    {
+      "from": "sn11.7:4.1",
+      "to": "sn11.7:4.6",
+      "en": "\"Vepacitti said:\n\n> 'The evil that comes to a liar,  \n> the evil that comes to someone who insults the noble ones,  \n> the evil that comes to someone who betrays a friend,  \n> the evil that comes to someone ungrateful:  \n> may that same evil touch anyone  \n> who betrays you, husband of Sujā.'\"\n\n*(Sujā is Sakka's wife. The \"noble ones\" are people who have reached one of the stages of awakening.)*",
+      "pali": "‘Yaṁ musā bhaṇato pāpaṁ, Yaṁ pāpaṁ ariyūpavādino; Mittadduno ca yaṁ pāpaṁ, Yaṁ pāpaṁ akataññuno; Tameva pāpaṁ phusatu, Yo te dubbhe sujampatī’”ti.",
+      "sujato": "‘Whatever bad things happen to a liar, or to someone who slanders the noble ones, or to someone who betrays a friend, or to someone who’s ungrateful, the same bad things impact anyone who betrays you, Sujā’s husband.’”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.3 and 4.6: the verb dubbhati can mean to betray, or more broadly to harm or plot against someone. I used 'betray' throughout, which fits mittadduno (one who betrays a friend) in 4.3.",
+      "3.1: the text of Sakka's demand varies between editions, and the form sapassu is unusual. I read it as 'swear', which fits the oath that follows.",
+      "4.1-4.5: pāpa can mean the wrong itself or its bad result. I kept 'evil' and read it as what comes to the wrongdoer, because of phusatu ('may it touch').",
+      "1.4: 'asuras' is kept in Pāli with a short note, where Sujato has 'titans'. A house word may be needed for consistency across talks.",
+      "4.1: the Pāli doesn't name the speaker of the verse. 'Vepacitti said' was added because he is the one asked to swear.",
+      "The subtitle says Sakka 'makes himself a promise' and that his enemy 'comes to test it'. The Pāli only says Sakka had a thought (cetaso parivitakko) and that Vepacitti, knowing it, came to him; it gives no motive. Consider: 'The king of the gods decides he shouldn't betray even his worst enemy, and then his enemy turns up. Told in plain modern English.'",
+      "In 4.1-4.6, pāpaṁ could mean the bad results that come to a liar and the others, or the wrong itself that falls on them. The draft's 'the evil that comes to' leans toward the results. Is that the best reading?"
+    ]
+  }
+}

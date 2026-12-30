@@ -1,0 +1,57 @@
+{
+  "uid": "ja57",
+  "status": "AI draft, not reviewed",
+  "title": "Four Strengths of a Monkey King",
+  "subtitle": "A short verse to a monkey king about the four qualities that get you past an enemy. Told in plain modern English.",
+  "pali_name": "7. Vānarindajātaka",
+  "category": "Working with your mind",
+  "tags": [
+    "honesty",
+    "wisdom",
+    "effort",
+    "generosity"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:31:04.842Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0724,
+    "output_tokens": 2065
+  },
+  "passages": [
+    {
+      "from": "ja57:1.1",
+      "to": "ja57:1.4",
+      "en": "> \"King of the monkeys,  \n> anyone who has these four qualities, as you do,  \n> truth, good judgment, determination, and giving,  \n> gets past the enemy they face.\"",
+      "pali": "“Yassete caturo dhammā, vānarinda yathā tava; Saccaṁ dhammo dhiti cāgo, diṭṭhaṁ so ativattatī”ti.",
+      "sujato": "Whoever possesses these four qualities like you, lord of langurs— truth, principle, steadfastness, and generosity— escapes the visible foe."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja57:2.1",
+      "pali": "Vānarindajātakaṁ sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.4 diṭṭhaṁ literally means 'what is seen'. The traditional commentary takes it as an enemy, and Sujato has 'the visible foe'. I followed that reading with 'the enemy they face'.",
+      "1.3 dhammo is broad here: it could mean principle, right conduct, or the teaching. The commentary explains it as the wisdom to weigh up what to do, so I chose 'good judgment'. Sujato has 'principle'. If you prefer the broader sense, 'doing right' would fit.",
+      "1.3 cāgo is 'giving' or 'giving up'. The commentary takes it as the monkey's willingness to give up his own life. I kept the more general 'giving'.",
+      "1.2 vānara is a general word for a monkey. Sujato has 'langur'. I used 'monkey' as the plainer word.",
+      "The verse does not name its speaker. In the prose story that comes with it, a crocodile says it to the monkey who has just outwitted him. That story is not in the segments supplied, so I left it out. Would you like an italic note giving that background?",
+      "`dhammo` (1.3): \"good judgment\" follows the traditional commentary, as I recall it, which explains the word here as the wisdom that thinks things through. On its own the word would more naturally mean \"principle\" or \"doing right\". Should the commentary's sense stay in the text?",
+      "`cāgo` (1.3): \"giving\" is the ordinary sense. As I recall it, the commentary takes it here as giving oneself up, because in the story the monkey offers to jump to the crocodile. Is \"giving\" enough, or would \"self-sacrifice\" be better?",
+      "`diṭṭhaṁ` (1.4): literally \"what is seen\", but read here as \"enemy\". The draft's \"the enemy they face\" covers both senses. Please confirm that reading."
+    ]
+  }
+}

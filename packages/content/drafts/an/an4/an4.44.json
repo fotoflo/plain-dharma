@@ -1,0 +1,100 @@
+{
+  "uid": "an4.44",
+  "status": "AI draft, not reviewed",
+  "title": "Four Things People Put Before the Teaching",
+  "subtitle": "Anger, running people down, getting things, and being honored, each weighed against the true teaching. Told in plain modern English.",
+  "pali_name": "Dutiyakodhagarusutta",
+  "category": "Working with your mind",
+  "tags": [
+    "anger",
+    "greed",
+    "pride"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:01:39.649Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1043,
+    "output_tokens": 2897
+  },
+  "passages": [
+    {
+      "from": "an4.44:1.1",
+      "to": "an4.44:1.4",
+      "en": "The Buddha said to the monks:\n\n\"Four things go against the true teaching. Which four?\n\n1. Putting anger first, and not the true teaching\n2. Putting running down the good in others first, and not the true teaching\n3. Putting getting things first, and not the true teaching\n4. Putting being honored first, and not the true teaching\n\n\"Those are the four things that go against the true teaching.",
+      "pali": "“Cattārome, bhikkhave, asaddhammā. Katame cattāro? Kodhagarutā na saddhammagarutā, makkhagarutā na saddhammagarutā, lābhagarutā na saddhammagarutā, sakkāragarutā na saddhammagarutā. Ime kho, bhikkhave, cattāro asaddhammā.",
+      "sujato": "“Mendicants, these four things oppose the true teaching. What four? Valuing anger, denigration, material things, and honor rather than the true teaching. These are the four things that oppose the true teaching."
+    },
+    {
+      "from": "an4.44:2.1",
+      "to": "an4.44:2.4",
+      "en": "\"And four things are in line with the true teaching. Which four?\n\n1. Putting the true teaching first, and not anger\n2. Putting the true teaching first, and not running down the good in others\n3. Putting the true teaching first, and not getting things\n4. Putting the true teaching first, and not being honored\n\n\"Those are the four things that are in line with the true teaching.",
+      "pali": "Cattārome, bhikkhave, saddhammā. Katame cattāro? Saddhammagarutā na kodhagarutā, saddhammagarutā na makkhagarutā, saddhammagarutā na lābhagarutā, saddhammagarutā na sakkāragarutā. Ime kho, bhikkhave, cattāro saddhammāti.",
+      "sujato": "These four things are the true teaching. What four? Valuing the true teaching rather than anger, denigration, material things, and honor. These are the four things that are the true teaching."
+    },
+    {
+      "from": "an4.44:3.1",
+      "to": "an4.44:3.4",
+      "en": "> \"A monk who puts anger first, or running others down,  \n> or getting things, or being honored,  \n> is like a rotten seed in a good field:  \n> he doesn't grow in the true teaching.",
+      "pali": "Kodhamakkhagaru bhikkhu, lābhasakkāragāravo; Sukhette pūtibījaṁva, saddhamme na virūhati.",
+      "sujato": "A mendicant who values anger and denigration, possessions and honor, doesn’t grow in the true teaching, like a rotten seed in a good field."
+    },
+    {
+      "from": "an4.44:4.1",
+      "to": "an4.44:4.4",
+      "en": "> \"But those who put the true teaching first,  \n> who have lived that way and live that way now,  \n> they do grow in the teaching,  \n> like healing plants fed by moisture.\"",
+      "pali": "Ye ca saddhammagaruno, vihaṁsu viharanti ca; Te ve dhamme virūhanti, snehānvayamivosadhā”ti.",
+      "sujato": "But those who value the true teaching, who have lived it, and are living it now, these do grow in the teaching, like well-watered herbs.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.44:4.5",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.44:1.1",
+        "problem": "\"Caring about anger\" can be read as being concerned about anger as a problem, while the Pāli means giving it weight or priority; \"Monks\" is also said twice in a row.",
+        "pali": "Kodhagarutā na saddhammagarutā",
+        "before": "The Buddha said to the monks:\n\n\"Monks, four things go against the true teaching. Which four?\n\n1. Caring about anger, and not about the true teaching\n2. Caring about running down the good in others, and not about the true teaching\n3. Caring about getting things, and not about the true teaching\n4. Caring about being honored, and not about the true teaching\n\n\"Those are the four things that go against the true teaching."
+      },
+      {
+        "from": "an4.44:2.1",
+        "problem": "\"Caring about the true teaching, and not about anger\" sounds as if anger doesn't matter, while the Pāli means giving weight to the teaching and not to anger.",
+        "pali": "Saddhammagarutā na kodhagarutā",
+        "before": "\"And four things are in line with the true teaching. Which four?\n\n1. Caring about the true teaching, and not about anger\n2. Caring about the true teaching, and not about running down the good in others\n3. Caring about the true teaching, and not about getting things\n4. Caring about the true teaching, and not about being honored\n\n\"Those are the four things that are in line with the true teaching."
+      },
+      {
+        "from": "an4.44:3.1",
+        "problem": "\"Cares about anger\" has the same ambiguity as in the lists, and the verse should use the same wording for garu.",
+        "pali": "Kodhamakkhagaru bhikkhu, lābhasakkāragāravo",
+        "before": "> \"A monk who cares about anger and running others down,  \n> about getting things and being honored,  \n> is like a rotten seed in a good field:  \n> he doesn't grow in the true teaching."
+      },
+      {
+        "from": "an4.44:4.1",
+        "problem": "\"Care about\" should match the clearer wording for garu used above, and \"that have had moisture\" is stiff and hides the image of plants growing because of moisture.",
+        "pali": "saddhammagaruno; snehānvayamivosadhā",
+        "before": "> \"But those who care about the true teaching,  \n> who have lived that way and live that way now,  \n> they do grow in the teaching,  \n> like healing plants that have had moisture.\""
+      }
+    ],
+    "open_questions": [
+      "Saddhammā / asaddhammā (1.1, 2.1): the plural can mean 'true teachings' and 'false teachings', or 'good qualities' and 'bad qualities'. I used 'in line with' and 'go against the true teaching' to keep the link with saddhamma in each list item.",
+      "Makkha (1.3): often 'denigration' or 'contempt', but also explained as smearing over or hiding another person's good qualities. I chose 'running down the good in others', shortened to 'running others down' in the verse.",
+      "Snehānvayamivosadhā (4.4): sneha is moisture or sap, and osadha is a medicinal herb or plant. I read it as plants that have had moisture. It could also mean plants fed by their own sap.",
+      "The Pāli given has no opening narration. I added 'The Buddha said to the monks:' to match the published talks, since the monks are addressed in 1.1.",
+      "Asaddhammā and saddhammā are plural here: should they be read as things against or in line with the true teaching, as in the draft, or more simply as four bad qualities and four good qualities?",
+      "Vihaṁsu viharanti ca has no stated object: does it mean they lived and live valuing the true teaching, as in the draft, or that they lived and live the teaching itself?"
+    ]
+  }
+}

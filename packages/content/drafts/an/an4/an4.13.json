@@ -1,0 +1,87 @@
+{
+  "uid": "an4.13",
+  "status": "AI draft, not reviewed",
+  "title": "Four Ways to Make an Effort",
+  "subtitle": "The Buddha lists the four kinds of right effort, then praises the people who made them. Told in plain modern English.",
+  "pali_name": "Padhānasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "effort",
+    "eightfold path"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:54:00.345Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1075,
+    "output_tokens": 2851
+  },
+  "passages": [
+    {
+      "from": "an4.13:1.1",
+      "to": "an4.13:1.2",
+      "en": "The Buddha said to the monks:\n\n\"There are four right ways to make an effort. Which four?",
+      "pali": "“Cattārimāni, bhikkhave, sammappadhānāni. Katamāni cattāri?",
+      "sujato": "“Mendicants, there are these four right efforts. What four?"
+    },
+    {
+      "from": "an4.13:1.3",
+      "to": "an4.13:1.6",
+      "en": "1. \"Say there are bad, harmful things that haven't come up in a monk yet. He works to **keep them from coming up**. He stirs up the desire to do it, he tries, he rouses his energy, he pushes his mind, and he keeps at it.\n2. \"There are bad, harmful things that have already come up. He works to **let them go**. He stirs up the desire to do it, he tries, he rouses his energy, he pushes his mind, and he keeps at it.\n3. \"There are good things that haven't come up yet. He works to **bring them up**. He stirs up the desire to do it, he tries, he rouses his energy, he pushes his mind, and he keeps at it.\n4. \"There are good things that have already come up. He works to **keep them going**, so that they aren't lost, but increase, grow full, and are developed all the way. He stirs up the desire to do it, he tries, he rouses his energy, he pushes his mind, and he keeps at it.",
+      "pali": "Idha, bhikkhave, bhikkhu anuppannānaṁ pāpakānaṁ akusalānaṁ dhammānaṁ anuppādāya chandaṁ janeti vāyamati vīriyaṁ ārabhati cittaṁ paggaṇhāti padahati; uppannānaṁ pāpakānaṁ akusalānaṁ dhammānaṁ pahānāya chandaṁ janeti vāyamati vīriyaṁ ārabhati cittaṁ paggaṇhāti padahati; anuppannānaṁ kusalānaṁ dhammānaṁ uppādāya chandaṁ janeti vāyamati vīriyaṁ ārabhati cittaṁ paggaṇhāti padahati; uppannānaṁ kusalānaṁ dhammānaṁ ṭhitiyā asammosāya bhiyyobhāvāya vepullāya bhāvanāya pāripūriyā chandaṁ janeti vāyamati vīriyaṁ ārabhati cittaṁ paggaṇhāti padahati.",
+      "sujato": "A mendicant generates enthusiasm, tries, makes an effort, exerts the mind, and strives so that bad, unskillful qualities don’t arise. They generate enthusiasm, try, make an effort, exert the mind, and strive so that bad, unskillful qualities that have arisen are given up. They generate enthusiasm, try, make an effort, exert the mind, and strive so that skillful qualities arise. They generate enthusiasm, try, make an effort, exert the mind, and strive so that skillful qualities that have arisen remain, are not lost, but increase, mature, and are fully developed."
+    },
+    {
+      "from": "an4.13:1.7",
+      "to": "an4.13:1.7",
+      "en": "\"Those are the four right ways to make an effort.\n\n*(This is often called Right Effort, the sixth step of the Noble Eightfold Path.)*",
+      "pali": "Imāni kho, bhikkhave, cattāri sammappadhānānīti.",
+      "sujato": "These are the four right efforts."
+    },
+    {
+      "from": "an4.13:2.1",
+      "to": "an4.13:2.4",
+      "en": "> \"By right effort they've overcome Māra's realm.  \n> Holding on to nothing, they've crossed to the far side of the fear of birth and death.  \n> Content and unshaken, they've beaten Māra and his army.  \n> They've got past all of Namuci's forces, and they're happy.\"\n\n*(Māra is the tempter in these talks, the one who tries to keep people from waking up. Namuci is another name for him.)*",
+      "pali": "Sammappadhānā māradheyyābhibhūtā, Te asitā jātimaraṇabhayassa pāragū; Te tusitā jetvā māraṁ savāhiniṁ te anejā, Sabbaṁ namucibalaṁ upātivattā te sukhitā”ti.",
+      "sujato": "By rightly striving, <j>they’ve crushed Māra’s sovereignty; unattached, they’ve gone beyond  <j>the peril of birth and death. Contented and unstirred, they’ve vanquished Māra with his legions; now they’ve gone beyond all Namuci’s forces, <j>they’re happy.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.13:2.5",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.13:1.3",
+        "problem": "The first item says \"in him\" before any person has been mentioned, so the reader can't tell who \"him\" is; the Pāli names the monk first.",
+        "pali": "Idha, bhikkhave, bhikkhu anuppannānaṁ pāpakānaṁ akusalānaṁ dhammānaṁ anuppādāya",
+        "before": "1. \"There are bad, harmful things that haven't come up in him yet. A monk works to **keep them from coming up**. He stirs up the desire to do it, he tries, he rouses his energy, he pushes his mind, and he keeps at it.\n2. \"There are bad, harmful things that have already come up. He works to **let them go**. He stirs up the desire to do it, he tries, he rouses his energy, he pushes his mind, and he keeps at it.\n3. \"There are good things that haven't come up yet. He works to **bring them up**. He stirs up the desire to do it, he tries, he rouses his energy, he pushes his mind, and he keeps at it.\n4. \"There are good things that have already come up. He works to **keep them going**, so that they aren't lost, but increase, grow full, and are developed all the way. He stirs up the desire to do it, he tries, he rouses his energy, he pushes his mind, and he keeps at it."
+      },
+      {
+        "from": "an4.13:2.1",
+        "problem": "The second line repeats Sujato's \"they've gone beyond the ... of birth and death\" and loses the Pāli image of reaching the far shore.",
+        "pali": "Te asitā jātimaraṇabhayassa pāragū",
+        "before": "> \"By right effort they overcame Māra's realm.  \n> Holding on to nothing, they've gone beyond the fear of birth and death.  \n> Content and unshaken, they've beaten Māra and his army.  \n> They've gone past all of Namuci's forces, and they're happy.\"\n\n*(Māra is the tempter in these talks, the one who tries to keep people from waking up. Namuci is another name for him.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli has no opening scene or named speaker. 'The Buddha said to the monks' is added to match the other published talks, since the monks are addressed directly (bhikkhave).",
+      "1.3: chandaṁ janeti is translated 'stirs up the desire to do it'. Chanda here is the helpful wish to act, not craving (taṇhā). 'Enthusiasm' or 'the will' would also be possible.",
+      "2.1: māradheyyābhibhūtā could be read as 'overcome by Māra's realm', but the context and Sujato both support the active sense, 'having overcome Māra's realm'.",
+      "2.2: jātimaraṇabhayassa can mean the fear of birth and death or the danger of them. 'Fear' is used here; Sujato has 'peril'.",
+      "In 2.1, is sammappadhānā best read as \"by right effort\" (ablative), as here, or as a nominative plural describing the people, \"those who strive rightly\"?",
+      "In 2.2, bhaya can mean the fear of birth and death or the danger of them. The draft's \"fear\" is kept; should it be \"danger\"?"
+    ]
+  }
+}

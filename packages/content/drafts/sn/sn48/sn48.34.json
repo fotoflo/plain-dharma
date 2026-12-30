@@ -1,0 +1,88 @@
+{
+  "uid": "sn48.34",
+  "status": "AI draft, not reviewed",
+  "title": "Five Kinds of Feeling, and Who Really Understands Them",
+  "subtitle": "The Buddha says what a holy man has to understand about pleasure and pain to be worthy of the name. Told in plain modern English.",
+  "pali_name": "Paṭhamasamaṇabrāhmaṇasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "happiness",
+    "pain",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:56:24.767Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1152,
+    "output_tokens": 3379
+  },
+  "passages": [
+    {
+      "from": "sn48.34:1.1",
+      "to": "sn48.34:1.3",
+      "en": "The Buddha said to the monks:\n\n\"There are five powers of feeling. Which five?\n\n1. Pleasure in the body\n2. Pain in the body\n3. Happiness in the mind\n4. Sadness in the mind\n5. Neutral feeling, neither pleasant nor painful\n\n*(The Pāli word for these powers is* indriya*, often translated \"faculties.\" Each one takes the lead in our experience while it's there.)*",
+      "pali": "“Pañcimāni, bhikkhave, indriyāni. Katamāni pañca? Sukhindriyaṁ, dukkhindriyaṁ, somanassindriyaṁ, domanassindriyaṁ, upekkhindriyaṁ.",
+      "sujato": "“Mendicants, there are these five faculties. What five? The faculties of pleasure, pain, happiness, sadness, and equanimity."
+    },
+    {
+      "from": "sn48.34:1.4",
+      "to": "sn48.34:1.5",
+      "en": "\"Take any holy men or brahmins who don't understand these five as they really are: how they arise, how they end, what's enjoyable about them, what's wrong with them, and how to be free of them. I don't count them as true holy men or true brahmins. They haven't reached the goal of being a holy man or a brahmin. They don't know it and experience it for themselves, and live in it, in this very life.",
+      "pali": "Ye hi keci, bhikkhave, samaṇā vā brāhmaṇā vā imesaṁ pañcannaṁ indriyānaṁ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṁ nappajānanti, na me te, bhikkhave, samaṇā vā brāhmaṇā vā samaṇesu vā samaṇasammatā brāhmaṇesu vā brāhmaṇasammatā, na ca panete āyasmanto sāmaññatthaṁ vā brahmaññatthaṁ vā diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharanti.",
+      "sujato": "There are ascetics and brahmins who don’t truly understand the origin, disappearance, gratification, drawback, and escape when it comes to these five faculties. I don’t deem them as true ascetics and brahmins. Those venerables don’t realize the goal of life as an ascetic or brahmin, and don’t live having realized it with their own insight in this very life."
+    },
+    {
+      "from": "sn48.34:2.1",
+      "to": "sn48.34:2.2",
+      "en": "\"But take any holy men or brahmins who do understand these five as they really are: how they arise, how they end, what's enjoyable about them, what's wrong with them, and how to be free of them. I do count them as true holy men and true brahmins. They have reached the goal of being a holy man or a brahmin. They know it and experience it for themselves, and live in it, in this very life.\"",
+      "pali": "Ye ca kho keci, bhikkhave, samaṇā vā brāhmaṇā vā imesaṁ pañcannaṁ indriyānaṁ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṁ pajānanti, te kho me, bhikkhave, samaṇā vā brāhmaṇā vā samaṇesu ceva samaṇasammatā brāhmaṇesu ca brāhmaṇasammatā, te ca panāyasmanto sāmaññatthañca brahmaññatthañca diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharantī”ti.",
+      "sujato": "There are ascetics and brahmins who do truly understand the origin, disappearance, gratification, drawback, and escape when it comes to these five faculties. I deem them as true ascetics and brahmins. Those venerables realize the goal of life as an ascetic or brahmin, and live having realized it with their own insight.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn48.34:2.3",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn48.34:1.1",
+        "problem": "\"There are these five faculties\" and \"Equanimity\" repeat Sujato's wording and are scholarly terms a first-time reader won't follow; the Pāli here lists five kinds of feeling, the fifth being neutral feeling.",
+        "pali": "Pañcimāni, bhikkhave, indriyāni ... sukhindriyaṁ, dukkhindriyaṁ, somanassindriyaṁ, domanassindriyaṁ, upekkhindriyaṁ",
+        "before": "The Buddha said to the monks:\n\n\"There are these five faculties. Which five?\n\n1. Physical pleasure\n2. Physical pain\n3. Happiness\n4. Sadness\n5. Equanimity, feeling neither good nor bad\n\n*(A faculty, or indriya, is a power that takes the lead in our experience. These five are the ways we feel. The first two are felt in the body, and the next two in the mind.)*"
+      },
+      {
+        "from": "sn48.34:1.4",
+        "problem": "\"Some holy men\" turns a general rule (\"any who don't understand\") into a remark about certain people, and \"They don't live having known it\" is stiff and hard to follow.",
+        "pali": "Ye hi keci, bhikkhave, samaṇā vā brāhmaṇā vā ... nappajānanti, na me te ... sayaṁ abhiññā sacchikatvā upasampajja viharanti",
+        "before": "\"Some holy men and brahmins don't understand these five as they really are. They don't understand how they arise, how they end, what's enjoyable about them, what's wrong with them, and how to be free of them. I don't count them as true holy men or true brahmins. They haven't reached the goal of being a holy man or a brahmin. They don't live having known it and experienced it for themselves, in this very life."
+      },
+      {
+        "from": "sn48.34:2.1",
+        "problem": "\"Some holy men\" again hides the general rule (\"any who do understand\"), and \"They live having known it\" is stiff English.",
+        "pali": "Ye ca kho keci, bhikkhave, samaṇā vā brāhmaṇā vā ... pajānanti, te kho me ... sayaṁ abhiññā sacchikatvā upasampajja viharanti",
+        "before": "\"But some holy men and brahmins do understand these five as they really are. They understand how they arise, how they end, what's enjoyable about them, what's wrong with them, and how to be free of them. I do count them as true holy men and true brahmins. They have reached the goal of being a holy man and a brahmin. They live having known it and experienced it for themselves, in this very life.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli lists only bare names for the five faculties. 'Physical' for sukha and dukkha, and 'neither good nor bad' for upekkhā, follow the definitions given nearby in SN 48.36-38. Is it right to build them into the list, or should they stay in the note only?",
+      "'Faculty' is kept for indriya, with a note, because no everyday word covers it. Is there a plainer house word to use across SN 48?",
+      "'Holy men' is used for samaṇā, as in the published talks. The Pāli does not say whether these are the Buddha's own monks, people from other traditions, or both.",
+      "The opening 'The Buddha said to the monks' is supplied from the address 'bhikkhave', since the source segments have no narrative opening.",
+      "How should indriya be put in plain English across this chapter? \"Powers of feeling\" is used here, with \"faculties\" given in the note, but the same word also covers the five spiritual faculties and the senses.",
+      "The split between body (sukha, dukkha) and mind (somanassa, domanassa), and upekkhā as neutral feeling, are not spelled out in this talk. They rest on the definitions in the nearby talks SN 48.36-38. Is it right to build them into the list here?"
+    ]
+  }
+}

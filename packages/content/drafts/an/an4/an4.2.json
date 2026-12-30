@@ -1,0 +1,88 @@
+{
+  "uid": "an4.2",
+  "status": "AI draft, not reviewed",
+  "title": "Four Things That Keep You from Falling",
+  "subtitle": "The Buddha names four things: without them you've fallen away from his teaching, and with them you haven't. Told in plain modern English.",
+  "pali_name": "Papatitasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "freedom",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:51:58.577Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1232,
+    "output_tokens": 3540
+  },
+  "passages": [
+    {
+      "from": "an4.2:1.1",
+      "to": "an4.2:1.7",
+      "en": "The Buddha said to the monks:\n\n\"Someone who lacks four things is said to have 'fallen away from this teaching and training.' Which four?\n\n1. Someone who lacks noble **conduct** is said to have fallen away.\n2. Someone who lacks noble **focus** is said to have fallen away.\n3. Someone who lacks noble **wisdom** is said to have fallen away.\n4. Someone who lacks noble **freedom** is said to have fallen away.\n\n\"Someone who lacks these four things is said to have 'fallen away from this teaching and training.'",
+      "pali": "“Catūhi, bhikkhave, dhammehi asamannāgato ‘imasmā dhammavinayā papatito’ti vuccati. Katamehi catūhi? Ariyena, bhikkhave, sīlena asamannāgato ‘imasmā dhammavinayā papatito’ti vuccati. Ariyena, bhikkhave, samādhinā asamannāgato ‘imasmā dhammavinayā papatito’ti vuccati. Ariyāya, bhikkhave, paññāya asamannāgato ‘imasmā dhammavinayā papatito’ti vuccati. Ariyāya, bhikkhave, vimuttiyā asamannāgato ‘imasmā dhammavinayā papatito’ti vuccati. Imehi kho, bhikkhave, catūhi dhammehi asamannāgato ‘imasmā dhammavinayā papatito’ti vuccati.",
+      "sujato": "“Someone without four things is said to have ‘fallen from this teaching and training’. What four? Noble ethics, immersion, wisdom, and freedom. Someone without these four things is said to have ‘fallen from this teaching and training’."
+    },
+    {
+      "from": "an4.2:2.1",
+      "to": "an4.2:2.7",
+      "en": "\"Someone who has four things is said to be 'not fallen away from this teaching and training.' Which four?\n\n1. Someone who has noble **conduct** is said to be not fallen.\n2. Someone who has noble **focus** is said to be not fallen.\n3. Someone who has noble **wisdom** is said to be not fallen.\n4. Someone who has noble **freedom** is said to be not fallen.\n\n\"Someone who has these four things is said to be 'not fallen away from this teaching and training.'",
+      "pali": "Catūhi, bhikkhave, dhammehi samannāgato ‘imasmā dhammavinayā apapatito’ti vuccati. Katamehi catūhi? Ariyena, bhikkhave, sīlena samannāgato ‘imasmā dhammavinayā apapatito’ti vuccati. Ariyena, bhikkhave, samādhinā samannāgato ‘imasmā dhammavinayā apapatito’ti vuccati. Ariyāya, bhikkhave, paññāya samannāgato ‘imasmā dhammavinayā apapatito’ti vuccati. Ariyāya, bhikkhave, vimuttiyā samannāgato ‘imasmā dhammavinayā apapatito’ti vuccati. Imehi kho, bhikkhave, catūhi dhammehi samannāgato ‘imasmā dhammavinayā apapatito’ti vuccatīti.",
+      "sujato": "Someone with four things is said to be ‘secure in this teaching and training’. What four? Noble ethics, immersion, wisdom, and freedom. Someone with these four things is said to be ‘secure in this teaching and training’."
+    },
+    {
+      "from": "an4.2:3.1",
+      "to": "an4.2:3.4",
+      "en": "> \"They slip, they fall, they lie fallen.  \n> Greedy, they come back again.  \n> The task is done, what is delightful has been enjoyed,  \n> and happiness has come through happiness.\"",
+      "pali": "Cutā patanti patitā, giddhā ca punarāgatā; Kataṁ kiccaṁ rataṁ rammaṁ, sukhenānvāgataṁ sukhan”ti.",
+      "sujato": "They fall, collapsed and fallen; greedy, they return. The work is done, the joyful is enjoyed, happiness is found through happiness.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.2:3.5",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.2:1.1",
+        "problem": "The passage closes the quotation at the end, though the Buddha keeps speaking in the next passage; only the last paragraph of a long quotation should close.",
+        "pali": "Imehi kho, bhikkhave, catūhi dhammehi asamannāgato … vuccati. / Catūhi, bhikkhave, dhammehi samannāgato …",
+        "before": "The Buddha said to the monks:\n\n\"Someone who lacks four things is said to have 'fallen away from this teaching and training.' Which four?\n\n1. Someone who lacks noble **conduct** is said to have fallen away.\n2. Someone who lacks noble **focus** is said to have fallen away.\n3. Someone who lacks noble **wisdom** is said to have fallen away.\n4. Someone who lacks noble **freedom** is said to have fallen away.\n\n\"Someone who lacks these four things is said to have 'fallen away from this teaching and training.'"
+      },
+      {
+        "from": "an4.2:2.1",
+        "problem": "\"Is said to have not fallen away\" is stiff English, and the quotation is closed although the Buddha goes on to speak the verse.",
+        "pali": "‘imasmā dhammavinayā apapatito’ti vuccati",
+        "before": "\"Someone who has four things is said to have 'not fallen away from this teaching and training.' Which four?\n\n1. Someone who has noble **conduct** is said to have not fallen away.\n2. Someone who has noble **focus** is said to have not fallen away.\n3. Someone who has noble **wisdom** is said to have not fallen away.\n4. Someone who has noble **freedom** is said to have not fallen away.\n\n\"Someone who has these four things is said to have 'not fallen away from this teaching and training.'"
+      },
+      {
+        "from": "an4.2:3.1",
+        "problem": "\"There they are\" and \"still\" are not in the Pāli, and \"the joy has been enjoyed\" blurs rammaṁ, the delightful thing that is enjoyed, while staying close to Sujato's wording.",
+        "pali": "Cutā patanti patitā, giddhā ca punarāgatā; Kataṁ kiccaṁ rataṁ rammaṁ",
+        "before": "> \"They slip, they fall, and there they are, fallen.  \n> Still greedy, they come back again.  \n> The task is done, the joy has been enjoyed,  \n> and happiness has come through happiness.\""
+      }
+    ],
+    "open_questions": [
+      "3.1-3.2: The grammar of 'cutā patanti patitā, giddhā ca punarāgatā' is very compressed. I read it as one group of people who slip, fall, and, still greedy, come back again. 'Come back' (punarāgatā) most likely means coming back to another life, but the Pāli doesn't say so, so I left it open.",
+      "3.3: 'Rataṁ rammaṁ' is read as 'what is enjoyable has been enjoyed', in line with Sujato. The verse doesn't name who has done the task, so the English leaves that unstated too.",
+      "3.4: 'Sukhenānvāgataṁ sukhaṁ' could mean happiness reached through happiness, or happiness followed by more happiness. I chose the first, in line with Sujato.",
+      "2.1: 'Apapatito' is literally 'not fallen'. Sujato has 'secure'. I kept the literal wording to preserve the exact opposite of 'papatito'.",
+      "The Pāli has no opening scene. 'The Buddha said to the monks' is supplied from the address 'bhikkhave', as in the published talks.",
+      "The verse is very compressed. Does \"cutā patanti patitā, giddhā ca punarāgatā\" describe people who fall from the teaching and are reborn because of greed (the reading used here), or can \"cutā\" and \"punarāgatā\" be taken more narrowly as leaving and returning?",
+      "In \"kataṁ kiccaṁ rataṁ rammaṁ, sukhenānvāgataṁ sukhaṁ\", the subject is unstated. It is taken here as the awakened person, in contrast to those who fall. Should \"sukhena\" be read as happiness reached \"through\" happiness, or happiness following on happiness?"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "uid": "sn45.63",
+  "status": "AI draft, not reviewed",
+  "title": "One Thing That Helps: Good Friends",
+  "subtitle": "The Buddha names the one thing that does most to get the eightfold path started. Told in plain modern English.",
+  "pali_name": "Kalyāṇamittasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "friendship",
+    "eightfold path"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:21:20.279Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0821,
+    "output_tokens": 1784
+  },
+  "passages": [
+    {
+      "from": "sn45.63:1.1",
+      "to": "sn45.63:1.4",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, there's one thing that's a great help in bringing the noble eightfold path to life. Which one thing? Having good friends.",
+      "pali": "Sāvatthinidānaṁ. “Ekadhammo, bhikkhave, bahūpakāro ariyassa aṭṭhaṅgikassa maggassa uppādāya. Katamo ekadhammo? Yadidaṁ—kalyāṇamittatā.",
+      "sujato": "At Sāvatthī. “Mendicants, one thing helps give rise to the noble eightfold path. What one thing? It’s good friendship."
+    },
+    {
+      "from": "sn45.63:1.5",
+      "to": "sn45.63:1.6",
+      "en": "\"When a monk has good friends, you can expect that he'll develop the noble eightfold path and keep practicing it.\n\n\"And how does a monk with good friends develop the noble eightfold path and keep practicing it?",
+      "pali": "Kalyāṇamittassetaṁ, bhikkhave, bhikkhuno pāṭikaṅkhaṁ—ariyaṁ aṭṭhaṅgikaṁ maggaṁ bhāvessati, ariyaṁ aṭṭhaṅgikaṁ maggaṁ bahulīkarissati. Kathañca, bhikkhave, bhikkhu kalyāṇamitto ariyaṁ aṭṭhaṅgikaṁ maggaṁ bhāveti, ariyaṁ aṭṭhaṅgikaṁ maggaṁ bahulīkaroti?",
+      "sujato": "A mendicant with good friends can expect to develop and cultivate the noble eightfold path. And how does a mendicant with good friends develop and cultivate the noble eightfold path?"
+    },
+    {
+      "from": "sn45.63:1.7",
+      "to": "sn45.63:1.7",
+      "en": "\"He develops these eight things:\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n\n\"He develops each one with the support of seclusion, of desire fading away, and of things coming to an end, and each one ripens into letting go.",
+      "pali": "Idha, bhikkhave, bhikkhu sammādiṭṭhiṁ bhāveti vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ …pe… sammāsamādhiṁ bhāveti vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ.",
+      "sujato": "It’s when a mendicant develops right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion, which rely on seclusion, fading away, and cessation, and ripen as letting go."
+    },
+    {
+      "from": "sn45.63:1.8",
+      "to": "sn45.63:1.8",
+      "en": "\"That's how a monk with good friends develops the noble eightfold path and keeps practicing it.\"",
+      "pali": "Evaṁ kho, bhikkhave, bhikkhu kalyāṇamitto ariyaṁ aṭṭhaṅgikaṁ maggaṁ bhāveti, ariyaṁ aṭṭhaṅgikaṁ maggaṁ bahulīkarotī”ti.",
+      "sujato": "That’s how a mendicant with good friends develops and cultivates the noble eightfold path.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn45.63:1.9",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.2: \"bahūpakāro\" is literally \"very helpful\". The translation keeps the \"very\" as \"a great help\", where Sujato has only \"helps\". The subtitle's \"does most\" goes slightly further than the Pāli, which does not rank this against other things; \"a great help in getting the eightfold path started\" would be safer.",
+      "1.4: \"kalyāṇamittatā\" can mean having good friends or being a good friend. Since 1.5 speaks of what can be expected of a monk who is \"kalyāṇamitta\", it is read here as having good friends.",
+      "1.7: \"virāga\" can mean fading away in general or the fading of desire (dispassion). \"Desire fading away\" follows the second sense; Sujato leaves it as \"fading away\".",
+      "1.7: \"nirodha\" is given as \"things coming to an end\". The Pāli does not say what ends; it is often understood as the ending of suffering, or nirvana.",
+      "1.7: \"viveka\" is given as \"seclusion\". It can mean physical solitude or the mind's separation from harmful states, and the Pāli does not specify which.",
+      "The subtitle overstates the Pāli: \"the one thing that does most to get the eightfold path started\" makes good friendship the greatest help, but \"ekadhammo ... bahūpakāro\" (1.2) only says it is one thing that helps greatly. Suggested subtitle: \"The Buddha names one thing that's a great help in starting the eightfold path. Told in plain modern English.\"",
+      "In 1.7, \"virāga\" and \"nirodha\" stand without an object. The draft supplies \"desire\" fading away and \"things\" coming to an end. Both are defensible, but nirodha could also be read as the ending of suffering or craving. Is the general wording the best choice?"
+    ]
+  }
+}

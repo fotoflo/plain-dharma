@@ -1,0 +1,71 @@
+{
+  "uid": "an7.17",
+  "status": "AI draft, not reviewed",
+  "title": "Seven People Who See the Suffering in Things",
+  "subtitle": "Seven people who see suffering in everything that arises from causes, and how each one gets free. Told in plain modern English.",
+  "pali_name": "Dukkhānupassīsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "suffering",
+    "freedom",
+    "wisdom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:52:01.528Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1294,
+    "output_tokens": 4599
+  },
+  "passages": [
+    {
+      "from": "an7.17:1.1",
+      "to": "an7.17:1.2",
+      "en": "The Buddha said to the monks:\n\n\"Monks, there are seven kinds of people who deserve gifts, a warm welcome, offerings, and a respectful bow with joined palms. There's no better field in the world for planting good deeds. Which seven?",
+      "pali": "Sattime, bhikkhave, puggalā āhuneyyā …pe… anuttaraṁ puññakkhettaṁ lokassa. Katame satta?",
+      "sujato": "“Mendicants, these seven individuals are worthy of offerings dedicated to the gods, worthy of hospitality, worthy of a religious donation, worthy of greeting with cupped palms, and are the supreme field of merit for the world. What seven?"
+    },
+    {
+      "from": "an7.17:1.3",
+      "to": "an7.17:1.3",
+      "en": "\"All seven keep watching the suffering in everything that arises from causes. They perceive it as suffering and experience it as suffering, constantly, steadily, without a break. They set their hearts on this and look deeply into it with wisdom.\n\n1. \"The first puts an end to everything that pollutes the mind. In this very life, they reach a pure freedom of heart and freedom through wisdom. They know it for themselves, and they live in it.\n2. \"For the second, the end of what pollutes the mind and the end of their life come at the very same time.\n3. \"The third breaks the five lower chains, and reaches nirvana in between this life and the next.\n4. \"The fourth breaks the five lower chains, and reaches nirvana as soon as they arrive in the next life.\n5. \"The fifth breaks the five lower chains, and reaches nirvana without having to strive for it.\n6. \"The sixth breaks the five lower chains, and reaches nirvana by striving for it.\n7. \"The seventh breaks the five lower chains, and goes upstream, all the way to the Akaniṭṭha heaven.\n\n\"These are the seven kinds of people who deserve gifts, a warm welcome, offerings, and a respectful bow with joined palms. There's no better field in the world for planting good deeds.\"\n\n*(The five lower chains tie people to rebirth in the lower worlds, including this one. They are belief in a self, doubt, clinging to rules and rituals, desire for pleasure, and ill will.)*",
+      "pali": "Idha, bhikkhave, ekacco puggalo sabbasaṅkhāresu dukkhānupassī viharati …pe….",
+      "sujato": "First, take an individual who meditates observing suffering in all conditions. They perceive suffering and experience suffering. Constantly, continually, and without interruption, they apply the mind and fathom with wisdom. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.17:1.4",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an7.17:1.3",
+        "problem": "The line \"What differs is how each one gets free\" is the drafter's own comment and not in the Pāli, \"upon landing\" and \"without/with extra effort\" repeat Sujato's stock wording, and the first person's living in that freedom (upasampajja viharati) was dropped.",
+        "pali": "sabbasaṅkhāresu dukkhānupassī viharati …pe… (filled in from AN 7.16: sacchikatvā upasampajja viharati; upahaccaparinibbāyī; asaṅkhāraparinibbāyī; sasaṅkhāraparinibbāyī)",
+        "before": "\"All seven keep watching the suffering in everything that arises from causes. They perceive it as suffering and experience it as suffering, constantly, steadily, without a break. They set their hearts on this and look deeply into it with wisdom. What differs is how each one gets free.\n\n1. \"The first puts an end to everything that pollutes the mind. In this very life, they reach a pure freedom of heart and freedom through wisdom, and they know it for themselves.\n2. \"For the second, the end of what pollutes the mind and the end of their life come at the very same time.\n3. \"The third breaks the five lower chains, and reaches nirvana in between one life and the next.\n4. \"The fourth breaks the five lower chains, and reaches nirvana upon landing in the next life.\n5. \"The fifth breaks the five lower chains, and reaches nirvana without extra effort.\n6. \"The sixth breaks the five lower chains, and reaches nirvana with extra effort.\n7. \"The seventh breaks the five lower chains, and goes upstream, all the way to the Akaniṭṭha heaven.\n\n\"These are the seven kinds of people who deserve gifts, a warm welcome, offerings, and a respectful bow with joined palms. There's no better field in the world for planting good deeds.\"\n\n*(The five lower chains tie people to rebirth in the lower worlds, including this one. They are belief in a self, doubt, clinging to rules and rituals, desire for pleasure, and ill will.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is heavily abbreviated: it gives only the opening and the first words about the first person. I filled in the seven people and the closing line from memory of the parallel talk just before it, AN 7.16, whose text was not supplied. Please check them against that text.",
+      "The source names no speaker or setting. 'The Buddha said to the monks' was added to match the published talks.",
+      "'Sabbasaṅkhāresu' is taken as 'everything that arises from causes' (all conditioned things), not as the 'impulses' of the five khandhas.",
+      "'Upahaccaparinibbāyī' (the fourth person) is disputed. I followed the reading 'upon landing' in the next life. The traditional commentary takes it as someone who reaches nirvana after the midpoint of that life, or near its end.",
+      "'Antarāparinibbāyī' (the third person) is also disputed. I followed 'in between one life and the next'. The Theravāda commentary takes it as reaching nirvana in the first half of the next life.",
+      "The Pāli here is cut short with …pe…, so the list of seven people is filled in from the preceding talk, AN 7.16. Please confirm that the full list belongs here.",
+      "The meanings of antarāparinibbāyī and upahaccaparinibbāyī are disputed. The draft takes them as reaching nirvana between lives and on arrival in the next life. The Theravāda Abhidhamma and commentaries take them as reaching it before the middle of the next life, and after the middle or close to its end.",
+      "Asaṅkhāraparinibbāyī and sasaṅkhāraparinibbāyī are read as reaching nirvana without and with striving. Is that the best plain wording for saṅkhāra here?"
+    ]
+  }
+}

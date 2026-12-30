@@ -1,0 +1,60 @@
+{
+  "uid": "thag1.75",
+  "status": "AI draft, not reviewed",
+  "title": "Why It's Good to Meet Good People",
+  "subtitle": "A short poem by the monk Susārada on what good company does for you. Told in plain modern English.",
+  "pali_name": "Susāradattheragāthā",
+  "category": "Everyday life",
+  "tags": [
+    "friendship",
+    "wisdom",
+    "doubt"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:11:36.386Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0605,
+    "output_tokens": 1433
+  },
+  "passages": [
+    {
+      "from": "thag1.75:1.1",
+      "to": "thag1.75:1.4",
+      "en": "> It's good to see people who have trained themselves well.  \n> Your doubts are cut away, and your understanding grows.  \n> They make even a fool wise.  \n> So it's good to spend time with good people.",
+      "pali": "“Sādhu suvihitāna dassanaṁ, Kaṅkhā chijjati buddhi vaḍḍhati; Bālampi karonti paṇḍitaṁ, Tasmā sādhu sataṁ samāgamo”ti.",
+      "sujato": "Good is the sight of those who’ve practiced well: doubt is cut off and intelligence grows— even a fool grows wise! That’s why it’s good to meet good people."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.75:1.5",
+      "pali": "… Susārado thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.75:1.1",
+        "problem": "A small point: \"They can make even a fool wise\" turns a flat statement into a mere possibility, but the Pāli says they do make a fool wise.",
+        "pali": "Bālampi karonti paṇḍitaṁ",
+        "before": "> It's good to see people who have trained themselves well.  \n> Your doubts are cut away, and your understanding grows.  \n> They can make even a fool wise.  \n> So it's good to spend time with good people."
+      }
+    ],
+    "open_questions": [
+      "In 1.1, suvihitāna is a shortened genitive plural, literally 'of the well-arranged' or 'well-prepared'. It is read here as people whose conduct and training are in good order, close to Sujato's 'those who've practiced well'.",
+      "In 1.3, karonti is plural with no stated subject. It is read here as the good people of 1.1 making even a fool wise, where Sujato has the fool growing wise.",
+      "In 1.4, samāgamo can mean a meeting or keeping company. 'Spend time with' is used in the verse, and the title uses 'meet'.",
+      "The title \"Why It's Good to Meet Good People\" nearly repeats Sujato's last line (\"That's why it's good to meet good people\"). It can't be fixed as a passage correction, so consider something like \"What Good Company Does for You\".",
+      "The subtitle names the monk Susārada as the speaker, but the segments supplied don't include the verse's title or closing attribution. Please confirm the name against the full source."
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "uid": "an5.3",
+  "status": "AI draft, not reviewed",
+  "title": "Five Things That Make Life Miserable",
+  "subtitle": "Five qualities that bring a monk suffering now and after death, and the five that bring happiness. Told in plain modern English.",
+  "pali_name": "Dukkhasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "happiness",
+    "faith",
+    "laziness",
+    "wisdom",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:25:21.218Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1157,
+    "output_tokens": 3314
+  },
+  "passages": [
+    {
+      "from": "an5.3:1.1",
+      "to": "an5.3:1.2",
+      "en": "The Buddha said to the monks:\n\n\"A monk with five qualities lives in suffering in this very life. It's a life of trouble, despair, and burning. And after he dies and his body breaks up, he can expect a bad rebirth. Which five?",
+      "pali": "“Pañcahi, bhikkhave, dhammehi samannāgato bhikkhu diṭṭheva dhamme dukkhaṁ viharati savighātaṁ saupāyāsaṁ sapariḷāhaṁ, kāyassa ca bhedā paraṁ maraṇā duggati pāṭikaṅkhā. Katamehi pañcahi?",
+      "sujato": "“Mendicants, when a mendicant has five qualities they live unhappily in this very life—with distress, anguish, and fever—and when the body breaks up, after death, they can expect a bad rebirth. What five?"
+    },
+    {
+      "from": "an5.3:1.3",
+      "to": "an5.3:1.3",
+      "en": "1. He has no faith.\n2. He has no sense of shame.\n3. He isn't afraid of doing wrong.\n4. He's lazy.\n5. He has no wisdom.",
+      "pali": "Idha, bhikkhave, bhikkhu assaddho hoti, ahiriko hoti, anottappī hoti, kusīto hoti, duppañño hoti.",
+      "sujato": "It’s when a mendicant is faithless, shameless, imprudent, lazy, and witless."
+    },
+    {
+      "from": "an5.3:1.4",
+      "to": "an5.3:1.4",
+      "en": "\"A monk with these five qualities lives in suffering in this very life, and after death he can expect a bad rebirth.",
+      "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgato bhikkhu diṭṭheva dhamme dukkhaṁ viharati savighātaṁ saupāyāsaṁ sapariḷāhaṁ, kāyassa ca bhedā paraṁ maraṇā duggati pāṭikaṅkhā.",
+      "sujato": "When a mendicant possesses these five qualities they live unhappily in this very life—with distress, anguish, and fever—and when the body breaks up, after death, they can expect a bad rebirth."
+    },
+    {
+      "from": "an5.3:2.1",
+      "to": "an5.3:2.2",
+      "heading": "Five Things That Make Life Happy",
+      "en": "\"A monk with five other qualities lives happily in this very life. It's a life without trouble, despair, or burning. And after he dies and his body breaks up, he can expect a good rebirth. Which five?",
+      "pali": "Pañcahi, bhikkhave, dhammehi samannāgato bhikkhu diṭṭheva dhamme sukhaṁ viharati avighātaṁ anupāyāsaṁ apariḷāhaṁ, kāyassa ca bhedā paraṁ maraṇā sugati pāṭikaṅkhā. Katamehi pañcahi?",
+      "sujato": "When a mendicant has five qualities they live happily in this very life—without distress, anguish, or fever—and when the body breaks up, after death, they can expect a good rebirth. What five?"
+    },
+    {
+      "from": "an5.3:2.3",
+      "to": "an5.3:2.3",
+      "en": "1. He has faith.\n2. He has a sense of shame.\n3. He's afraid of doing wrong.\n4. He makes a steady effort.\n5. He's wise.",
+      "pali": "Idha, bhikkhave, bhikkhu saddho hoti, hirīmā hoti, ottappī hoti, āraddhavīriyo hoti, paññavā hoti.",
+      "sujato": "It’s when a mendicant is faithful, conscientious, prudent, energetic, and wise."
+    },
+    {
+      "from": "an5.3:2.4",
+      "to": "an5.3:2.4",
+      "en": "\"A monk with these five qualities lives happily in this very life, and after death he can expect a good rebirth.\"",
+      "pali": "Imehi kho, bhikkhave, pañcahi dhammehi samannāgato bhikkhu diṭṭheva dhamme sukhaṁ viharati avighātaṁ anupāyāsaṁ apariḷāhaṁ, kāyassa ca bhedā paraṁ maraṇā sugati pāṭikaṅkhā”ti.",
+      "sujato": "When a mendicant possesses these five qualities they live happily in this very life—without distress, anguish, or fever—and when the body breaks up, after death, they can expect a good rebirth.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an5.3:2.5",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an5.3:1.1",
+        "problem": "\"With distress, anguish, and fever\" and \"when his body breaks up, after death, he can expect\" copy Sujato almost word for word, \"fever\" reads as an illness, and nothing tells the reader who is speaking, which our other talks of this kind do in a short opening line.",
+        "pali": "dukkhaṁ viharati savighātaṁ saupāyāsaṁ sapariḷāhaṁ, kāyassa ca bhedā paraṁ maraṇā duggati pāṭikaṅkhā",
+        "before": "\"Monks, a monk with five qualities lives in suffering in this very life, with distress, anguish, and fever. And when his body breaks up, after death, he can expect a bad rebirth. Which five?"
+      },
+      {
+        "from": "an5.3:2.1",
+        "problem": "\"Without distress, anguish, or fever\" and the rebirth clause copy Sujato almost word for word, and the wording has to stay the exact opposite of the first half.",
+        "pali": "sukhaṁ viharati avighātaṁ anupāyāsaṁ apariḷāhaṁ, kāyassa ca bhedā paraṁ maraṇā sugati pāṭikaṅkhā",
+        "before": "\"A monk with five other qualities lives happily in this very life, without distress, anguish, or fever. And when his body breaks up, after death, he can expect a good rebirth. Which five?"
+      },
+      {
+        "from": "an5.3:2.3",
+        "problem": "\"Energetic\" is Sujato's word and sounds like a lively personality, but the Pāli means someone who has roused effort and applies it, the opposite of lazy.",
+        "pali": "āraddhavīriyo hoti",
+        "before": "1. He has faith.\n2. He has a sense of shame.\n3. He's afraid of doing wrong.\n4. He's energetic.\n5. He's wise."
+      }
+    ],
+    "open_questions": [
+      "Hirī and ottappa are close in meaning. They are translated here as 'a sense of shame' and being 'afraid of doing wrong', following the traditional distinction between inner shame and fear of the consequences or of blame. Sujato has 'conscientious' and 'prudent'.",
+      "Pariḷāha is literally 'burning' or 'fever'. Here it most likely means mental torment, but the image is kept as 'fever'.",
+      "The Pāli given has no opening line naming the speaker, so the talk starts directly with the Buddha's words. An editor may want to add 'The Buddha said to the monks:' as in other published talks.",
+      "ottappī / anottappī: the draft has \"afraid of doing wrong\". Should this be fear of the wrongdoing itself, or of its consequences (blame, punishment, a bad rebirth)?",
+      "sapariḷāhaṁ / apariḷāhaṁ: pariḷāha can be bodily fever or mental burning. I took it as the burning of distress in general. Is plain \"burning\" clear enough?"
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "uid": "thig5.8",
+  "status": "AI draft, not reviewed",
+  "title": "Soṇā, Mother of Ten",
+  "subtitle": "A nun's poem about ten sons, old age, and the end of rebirth. Told in plain modern English.",
+  "pali_name": "Soṇātherīgāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "women",
+    "aging",
+    "freedom",
+    "rebirth",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:05:29.993Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1136,
+    "output_tokens": 3282
+  },
+  "passages": [
+    {
+      "from": "thig5.8:1.1",
+      "to": "thig5.8:1.4",
+      "en": "> \"I gave birth to ten sons  \n> with this body, this heap of parts.  \n> Then, weak and worn with age,  \n> I went to see a nun.",
+      "pali": "“Dasa putte vijāyitvā, asmiṁ rūpasamussaye; Tatohaṁ dubbalā jiṇṇā, bhikkhuniṁ upasaṅkamiṁ.",
+      "sujato": "I gave birth to ten sons in this form, this bag of bones. Then, when feeble and old, I approached a nun."
+    },
+    {
+      "from": "thig5.8:2.1",
+      "to": "thig5.8:2.4",
+      "en": "> \"She taught me the teaching:  \n> the five parts of a person, the senses and what they sense, the elements.  \n> When I'd heard what she taught,  \n> I cut off my hair and became a nun.\n\n*(The five parts are body, feelings, perceptions, impulses, and awareness.)*",
+      "pali": "Sā me dhammamadesesi, khandhāyatanadhātuyo; Tassā dhammaṁ suṇitvāna, kese chetvāna pabbajiṁ.",
+      "sujato": "She taught me the Dhamma: the aggregates, sense fields, and elements. When I heard her teaching, I shaved off my hair and went forth."
+    },
+    {
+      "from": "thig5.8:3.1",
+      "to": "thig5.8:3.4",
+      "en": "> \"While I was still in training,  \n> my divine eye was made clear.  \n> I know my past lives,  \n> and where I lived before.\n\n*(The divine eye is the power to see what ordinary eyes can't, such as beings dying and being reborn.)*",
+      "pali": "Tassā me sikkhamānāya, dibbacakkhu visodhitaṁ; Pubbenivāsaṁ jānāmi, yattha me vusitaṁ pure.",
+      "sujato": "When I was a trainee nun, my clairvoyance was clarified, and I knew my past lives, the places I used to live."
+    },
+    {
+      "from": "thig5.8:4.1",
+      "to": "thig5.8:4.4",
+      "en": "> \"I meditate on what has no signs,  \n> my mind gathered and perfectly still.  \n> I was freed at once,  \n> and with no more clinging, I've reached nirvana.\n\n*(\"No signs\" means the mind isn't fixing on the marks by which we recognize things.)*",
+      "pali": "Animittañca bhāvemi, ekaggā susamāhitā; Anantarāvimokkhāsiṁ, anupādāya nibbutā.",
+      "sujato": "I meditate on the signless, my mind unified and serene. I achieved the immediate liberation, quenched by not grasping."
+    },
+    {
+      "from": "thig5.8:5.1",
+      "to": "thig5.8:5.4",
+      "en": "> \"The five parts are fully understood.  \n> They're still here, but their root is cut.  \n> Damn you, miserable old age!  \n> Now there will be no more lives.\"",
+      "pali": "Pañcakkhandhā pariññātā, tiṭṭhanti chinnamūlakā; Dhi tavatthu jare jamme, natthi dāni punabbhavo”ti.",
+      "sujato": "The five aggregates are fully understood; they remain, but their root is cut. Curse you, wretched old age! now there’ll be no more future lives."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig5.8:6.1",
+      "pali": "… Soṇā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig5.8:4.1",
+        "problem": "\"All fires out\" is obscure on a first reading and makes fires the subject, while the Pāli word describes the nun herself as having reached nirvana.",
+        "pali": "anupādāya nibbutā",
+        "before": "> \"I meditate on what has no signs,  \n> my mind gathered and perfectly still.  \n> I was freed at once,  \n> with no more clinging, all fires out.\n\n*(\"No signs\" means the mind isn't fixing on the marks by which we recognize things.)*"
+      }
+    ],
+    "open_questions": [
+      "1.2 rūpasamussaya: literally a heap or accumulation of form, meaning the body. I used 'this body, this heap of parts'. Sujato's 'bag of bones' is more colorful than the Pāli.",
+      "4.1 animitta: 'what has no signs' is literal, and the note gives a brief explanation. The meditation is described in different ways in the texts and by scholars.",
+      "4.3 anantarāvimokkhāsiṁ: read as 'I was one with immediate liberation'. The commentary takes this as the freedom of the final fruit arising immediately after the path. 'Freed at once' could be misheard as 'freed quickly', so an editor may want to check it.",
+      "4.4 nibbutā: rendered 'all fires out' to keep the image of a fire going out. The Pāli has only the one word, 'quenched', with no separate word for fires.",
+      "5.3 Dhi tavatthu jare jamme: the text and word division vary between editions. I followed the reading given here, a curse addressed to old age, as Sujato does.",
+      "4.3 Anantarāvimokkhāsiṁ: does this mean she was freed instantly, or is it the technical sense of a freedom that follows the path with no gap in between? The draft's \"freed at once\" leans toward the first but can cover both.",
+      "5.3 Dhi tavatthu jare jamme: I recall that some editions print a quite different line here, about being stable or unshakeable rather than cursing old age. This is from memory and should be checked against the variant readings. The draft correctly follows the text supplied.",
+      "1.2 rūpasamussaye: is \"this heap of parts\" the best wording for the heap that is the physical body, given that \"the five parts\" is used later for the khandhas, of which the body is only one?"
+    ]
+  }
+}

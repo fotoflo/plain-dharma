@@ -1,0 +1,80 @@
+{
+  "uid": "sn45.6",
+  "status": "AI draft, not reviewed",
+  "title": "What Is the Holy Life?",
+  "subtitle": "A monk asks the Buddha what the holy life is, and where it ends. Told in plain modern English.",
+  "pali_name": "Paṭhamaaññatarabhikkhusutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:16:14.208Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0728,
+    "output_tokens": 1596
+  },
+  "passages": [
+    {
+      "from": "sn45.6:1.1",
+      "to": "sn45.6:1.2",
+      "en": "The Buddha was staying at Sāvatthī. A monk came to see him, bowed, sat down to one side, and asked:",
+      "pali": "Sāvatthinidānaṁ. Atha kho aññataro bhikkhu yena bhagavā tenupasaṅkami …pe… ekamantaṁ nisinno kho so bhikkhu bhagavantaṁ etadavoca:",
+      "sujato": "At Sāvatthī. Then a mendicant went up to the Buddha … and asked him,"
+    },
+    {
+      "from": "sn45.6:1.3",
+      "to": "sn45.6:1.4",
+      "en": "\"Sir, people talk about 'the holy life.' What is the holy life? And what is its final goal?\"",
+      "pali": "“‘brahmacariyaṁ, brahmacariyan’ti, bhante, vuccati. Katamaṁ nu kho, bhante, brahmacariyaṁ, katamaṁ brahmacariyapariyosānan”ti?",
+      "sujato": "“Sir, they speak of this thing called the ‘spiritual path’. What is the spiritual path? And what is the culmination of the spiritual path?”"
+    },
+    {
+      "from": "sn45.6:2.1",
+      "to": "sn45.6:2.2",
+      "en": "\"The holy life, monk, is just this noble eightfold path:\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply",
+      "pali": "“Ayameva kho, bhikkhu, ariyo aṭṭhaṅgiko maggo brahmacariyaṁ, seyyathidaṁ— sammādiṭṭhi …pe… sammāsamādhi.",
+      "sujato": "“Mendicant, the spiritual path is simply this noble eightfold path, that is: right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion."
+    },
+    {
+      "from": "sn45.6:2.3",
+      "to": "sn45.6:2.4",
+      "en": "\"The end of wanting, the end of hatred, and the end of confusion: that is the final goal of the holy life.\"",
+      "pali": "Yo kho, bhikkhu, rāgakkhayo dosakkhayo mohakkhayo— idaṁ brahmacariyapariyosānan”ti.",
+      "sujato": "The ending of greed, hate, and delusion. This is the culmination of the spiritual path.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn45.6:2.5",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn45.6:2.1",
+        "problem": "The draft drops the emphatic 'eva': the Buddha says the holy life is just this path, not merely that it is this path.",
+        "pali": "Ayameva kho, bhikkhu, ariyo aṭṭhaṅgiko maggo brahmacariyaṁ",
+        "before": "\"The holy life, monk, is this noble eightfold path:\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply"
+      }
+    ],
+    "open_questions": [
+      "\"Brahmacariya\" is translated \"the holy life\" to match the published talks (\"the holy life has been lived\"). It can also mean celibacy or, as Sujato has it, \"spiritual path.\" A reader may need a short note if the phrase feels churchy.",
+      "\"Pariyosāna\" means end, conclusion or culmination. \"Final goal\" was chosen because \"end\" alone could sound as if the holy life simply stops.",
+      "\"Rāga\" is translated \"wanting\" to match the published talks' wanting, hatred and confusion. \"Greed\" or \"lust\" would be narrower.",
+      "The Pāli abbreviates the monk's arrival (…pe…). The bow and sitting down are filled in from the standard formula.",
+      "The subtitle says 'where it ends' for brahmacariyapariyosāna, while the talk itself says 'final goal'. The word can mean both end and culmination, but 'where it ends' could sound as if the holy life simply stops. Should the subtitle say 'what its final goal is' instead?"
+    ]
+  }
+}

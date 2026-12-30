@@ -1,0 +1,108 @@
+{
+  "uid": "sn56.7",
+  "status": "AI draft, not reviewed",
+  "title": "What to Think About Instead",
+  "subtitle": "Three kinds of thought to drop, and four thoughts to think in their place. Told in plain modern English.",
+  "pali_name": "Vitakkasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "suffering",
+    "wisdom",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T20:36:16.681Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1169,
+    "output_tokens": 3443
+  },
+  "passages": [
+    {
+      "from": "sn56.7:1.1",
+      "to": "sn56.7:1.2",
+      "en": "The Buddha said:\n\n\"Monks, don't think bad, harmful thoughts: thoughts of wanting pleasure, thoughts of ill will, and thoughts of cruelty.",
+      "pali": "“Mā, bhikkhave, pāpake akusale vitakke vitakkeyyātha, seyyathidaṁ— kāmavitakkaṁ, byāpādavitakkaṁ, vihiṁsāvitakkaṁ.",
+      "sujato": "“Mendicants, don’t think bad, unskillful thoughts, such as sensual, malicious, and cruel thoughts."
+    },
+    {
+      "from": "sn56.7:1.3",
+      "to": "sn56.7:1.4",
+      "en": "\"Why not? Because those thoughts do you no good, and they have nothing to do with the basics of the holy life. They don't lead to disenchantment, to the fading of wanting, to the end of suffering, to peace, to direct knowledge, to waking up, or to nirvana.",
+      "pali": "Taṁ kissa hetu? Nete, bhikkhave, vitakkā atthasaṁhitā nādibrahmacariyakā na nibbidāya na virāgāya na nirodhāya na upasamāya na abhiññāya na sambodhāya na nibbānāya saṁvattanti.",
+      "sujato": "Why is that? Because those thoughts aren’t beneficial or relevant to the fundamentals of the spiritual life. They don’t lead to disillusionment, dispassion, cessation, peace, insight, awakening, and extinguishment."
+    },
+    {
+      "from": "sn56.7:2.1",
+      "to": "sn56.7:2.1",
+      "en": "\"When you do think, think these thoughts:\n\n1. 'This is suffering.'\n2. 'This is where suffering comes from.'\n3. 'This is the end of suffering.'\n4. 'This is the way to the end of suffering.'\n\n*(These are often called the Four Noble Truths.)*",
+      "pali": "Vitakkentā ca kho tumhe, bhikkhave, ‘idaṁ dukkhan’ti vitakkeyyātha, ‘ayaṁ dukkhasamudayo’ti vitakkeyyātha, ‘ayaṁ dukkhanirodho’ti vitakkeyyātha, ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti vitakkeyyātha.",
+      "sujato": "When you think, you should think: ‘This is suffering’ … ‘This is the origin of suffering’ … ‘This is the cessation of suffering’ … ‘This is the practice that leads to the cessation of suffering’."
+    },
+    {
+      "from": "sn56.7:2.2",
+      "to": "sn56.7:2.3",
+      "en": "\"Why? Because these thoughts do you good, and they belong to the basics of the holy life. They lead to disenchantment, to the fading of wanting, to the end of suffering, to peace, to direct knowledge, to waking up, and to nirvana.",
+      "pali": "Taṁ kissa hetu? Ete, bhikkhave, vitakkā atthasaṁhitā ete ādibrahmacariyakā ete nibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṁvattanti.",
+      "sujato": "Why is that? Because those thoughts are beneficial and relevant to the fundamentals of the spiritual life. They lead to disillusionment, dispassion, cessation, peace, insight, awakening, and extinguishment."
+    },
+    {
+      "from": "sn56.7:3.1",
+      "to": "sn56.7:3.1",
+      "en": "\"So, monks, work at seeing this: 'This is suffering.' Work at seeing: 'This is where suffering comes from.' Work at seeing: 'This is the end of suffering.' And work at seeing: 'This is the way to the end of suffering.'\"",
+      "pali": "Tasmātiha, bhikkhave, ‘idaṁ dukkhan’ti yogo karaṇīyo …pe… ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti yogo karaṇīyo”ti.",
+      "sujato": "That’s why you should practice meditation …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn56.7:3.2",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn56.7:1.3",
+        "problem": "\"In things that bring suffering\" is an explanation the Pāli does not give for nibbidā, and \"its ending\" ties nirodha to wanting alone, though it is a separate item in the list.",
+        "pali": "na nibbidāya na virāgāya na nirodhāya",
+        "before": "\"Why not? Because those thoughts do you no good, and they have nothing to do with the basics of the holy life. They don't lead you to lose interest in things that bring suffering, or to let wanting fade. They don't lead to its ending, to peace, to direct knowledge, to waking up, or to nirvana."
+      },
+      {
+        "from": "sn56.7:2.1",
+        "problem": "The third thought is the ending of suffering itself, but \"This is how suffering ends\" describes the way to it and so blurs it with the fourth.",
+        "pali": "‘ayaṁ dukkhanirodho’ti vitakkeyyātha, ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti vitakkeyyātha",
+        "before": "\"When you do think, think these thoughts:\n\n1. 'This is suffering.'\n2. 'This is where suffering comes from.'\n3. 'This is how suffering ends.'\n4. 'This is the way to the end of suffering.'\n\n*(These are often called the Four Noble Truths.)*"
+      },
+      {
+        "from": "sn56.7:2.2",
+        "problem": "As in the earlier list, \"in things that bring suffering\" is added and \"its ending\" ties nirodha to wanting alone.",
+        "pali": "ete nibbidāya virāgāya nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṁvattanti",
+        "before": "\"Why? Because these thoughts do you good, and they belong to the basics of the holy life. They do lead you to lose interest in things that bring suffering, and to let wanting fade. They lead to its ending, to peace, to direct knowledge, to waking up, and to nirvana."
+      },
+      {
+        "from": "sn56.7:3.1",
+        "problem": "\"This is how suffering ends\" again turns the ending of suffering into the way it happens, which is the fourth truth.",
+        "pali": "‘idaṁ dukkhan’ti yogo karaṇīyo …pe… ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti yogo karaṇīyo",
+        "before": "\"So, monks, work at seeing this: 'This is suffering.' Work at seeing: 'This is where suffering comes from.' Work at seeing: 'This is how suffering ends.' And work at seeing: 'This is the way to the end of suffering.'\""
+      }
+    ],
+    "open_questions": [
+      "1.4 and 2.3: nibbidā, virāga and nirodha have no stated object in the Pāli. The draft supplies one (losing interest in 'things that bring suffering', 'wanting' fading, 'its' ending) so the sentences read plainly. A barer version would be 'losing interest, letting go, ending'. Is the added object acceptable?",
+      "1.4: nibbidā is given as 'lose interest'. Others translate it as disillusionment, disenchantment or revulsion, which may be stronger.",
+      "3.1: yogo karaṇīyo literally means 'effort should be made' or 'practice should be done'. Sujato takes it as practicing meditation. The draft uses 'work at seeing', where 'seeing' is supplied to connect the effort to each of the four statements.",
+      "1.1: the Pāli names no speaker or setting. 'The Buddha said' is added to match the published talks, following the convention for this collection.",
+      "nirodhāya has no stated object in 1.4 and 2.3. The correction supplies \"of suffering\" from dukkhanirodha in 2.1. Is that acceptable, or should it stay a bare \"ending\"?",
+      "yogo karaṇīyo in 3.1 means roughly \"effort should be made\" or \"practice should be done\"; Sujato takes it as meditation. Is \"work at seeing\" the best plain wording, given that \"seeing\" is supplied?",
+      "Is \"disenchantment\" plain enough for nibbidā, or is there a simpler house word that does not add an object?"
+    ]
+  }
+}

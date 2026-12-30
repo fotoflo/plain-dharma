@@ -1,0 +1,64 @@
+{
+  "uid": "thag1.8",
+  "status": "AI draft, not reviewed",
+  "title": "Vīra, Who Was Hard to Tame",
+  "subtitle": "A short poem by Vīra, a senior monk whose name means \"hero.\" Told in plain modern English.",
+  "pali_name": "Vīrattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "peace",
+    "fear",
+    "doubt"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:08:27.801Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0679,
+    "output_tokens": 1688
+  },
+  "passages": [
+    {
+      "from": "thag1.8:1.1",
+      "to": "thag1.8:1.4",
+      "en": "> He was hard to tame, but training has tamed him.  \n> A hero, content, he's gone beyond doubt.  \n> He has won. Fear no longer makes his hair stand on end.  \n> Vīra has reached nirvana, and he stands firm.\n\n*(Vīra means \"hero,\" so the poem plays on his name.)*",
+      "pali": "“Yo duddamiyo damena danto, Vīro santusito vitiṇṇakaṅkho; Vijitāvī apetalomahaṁso, Vīro so parinibbuto ṭhitatto”ti.",
+      "sujato": "Once hard to tame, now tamed himself; a hero, content, with doubt overcome; victorious, with goosebumps vanished, Vīra is steadfast, and has become fully quenched."
+    },
+    {
+      "from": "thag1.8:1.5",
+      "to": "thag1.8:1.5",
+      "en": "That is the verse spoken by Vīra, a senior monk.",
+      "pali": "Itthaṁ sudaṁ āyasmā vīro thero gāthaṁ abhāsitthāti.",
+      "sujato": "That is how this verse was recited by the senior venerable Vīra."
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.8:1.1",
+        "problem": "\"Tamed by the taming\" is a stiff, word-for-word rendering that a reader won't follow the first time; damena means by taming in the sense of training.",
+        "pali": "Yo duddamiyo damena danto",
+        "before": "> He was hard to tame, but he's been tamed by the taming.  \n> A hero, content, he's gone beyond doubt.  \n> He has won. Fear no longer makes his hair stand on end.  \n> Vīra has reached nirvana, and he stands firm.\n\n*(Vīra means \"hero,\" so the poem plays on his name.)*"
+      }
+    ],
+    "open_questions": [
+      "Line 1: \"damena\" (by taming) could mean the training itself, the taming done by the Buddha, or self-taming. Sujato has \"tamed himself\". The Pāli doesn't say who did it, so the draft keeps \"tamed by the taming\".",
+      "Lines 2 and 4: \"vīro\" is both the monk's name and the word for \"hero\". The draft follows Sujato in reading it as \"hero\" in line 2 and as the name in line 4, though either could go either way.",
+      "Line 3: \"apetalomahaṁso\" literally means \"with hair-raising gone\". Hair can also stand on end from joy or awe, but the draft takes it as fear, the usual sense in this kind of phrase, and names the fear for clarity.",
+      "Line 4: \"parinibbuto\" can refer to the final nirvana at death. Here Vīra is alive and speaking, so it is taken as full awakening in this life.",
+      "Vīro appears in both line 2 and line 4 and can be the monk's name or the word \"hero\" in either place. The draft reads \"hero\" in line 2 and the name in line 4, as Sujato does. Is that the best split?",
+      "Parinibbuto here describes a monk who is still alive, so it is taken as full awakening, not death. Is \"has reached nirvana\" clear enough on that point?"
+    ]
+  }
+}

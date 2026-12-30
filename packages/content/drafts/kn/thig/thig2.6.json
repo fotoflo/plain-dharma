@@ -1,0 +1,61 @@
+{
+  "uid": "thig2.6",
+  "status": "AI draft, not reviewed",
+  "title": "Mettikā on the Mountain",
+  "subtitle": "An old nun climbs a mountain with a walking stick, and her mind is freed. Told in plain modern English.",
+  "pali_name": "Mettikātherīgāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "aging",
+    "freedom",
+    "effort",
+    "pain",
+    "women"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:03:54.862Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0677,
+    "output_tokens": 1526
+  },
+  "passages": [
+    {
+      "from": "thig2.6:1.1",
+      "to": "thig2.6:1.4",
+      "en": "> \"I'm in pain, I'm weak,  \n> and my youth is gone.  \n> Still, leaning on a stick, I walk on,  \n> and I've climbed the mountain.",
+      "pali": "“Kiñcāpi khomhi dukkhitā, dubbalā gatayobbanā; Daṇḍamolubbha gacchāmi, pabbataṁ abhirūhiya.",
+      "sujato": "Though in pain, feeble, my youth long gone, I climb the mountain, leaning on a staff."
+    },
+    {
+      "from": "thig2.6:2.1",
+      "to": "thig2.6:2.6",
+      "en": "> \"I put down my outer robe  \n> and turned my bowl upside down.  \n> I sat down on a rock,  \n> and then my mind was freed.  \n> I've gained the three knowledges.  \n> I've done what the Buddha taught.\"\n\n*(The three knowledges are remembering past lives, seeing how beings die and are reborn according to what they've done, and knowing that everything that clouds the mind has ended.)*",
+      "pali": "Nikkhipitvāna saṅghāṭiṁ, pattakañca nikujjiya; Nisinnā camhi selamhi, atha cittaṁ vimucci me; Tisso vijjā anuppattā, kataṁ buddhassa sāsanan”ti.",
+      "sujato": "Having laid down my outer robe and overturned my bowl, sitting on a rock, my mind was freed. I’ve attained the three knowledges, and fulfilled the Buddha’s instructions."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig2.6:3.1",
+      "pali": "… Mettikā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.3-1.4: \"gacchāmi\" (I go) is present tense and \"abhirūhiya\" is an absolutive (having climbed). Sujato merges them as \"I climb the mountain\". This draft keeps both verbs: she walks on, leaning on a stick, and has climbed the mountain. The absolutive could also be read loosely as describing the climb still under way.",
+      "2.5: The verse does not list the three knowledges (tisso vijjā). The italic note gives the standard list from elsewhere in the canon. Should the note stay?",
+      "The verses never state Mettikā's age. \"Old nun\" in the subtitle rests on \"gatayobbanā\" (youth gone), her weakness and her stick. Her name comes only from the title line.",
+      "In 1.3-1.4, 'gacchāmi' (present) goes with the absolutive 'abhirūhiya' ('having climbed'). The draft reads it as walking on with a stick and having climbed the mountain; Sujato merges the two into one act of climbing. Is the draft's 'I walk on, and I've climbed the mountain' the best way to handle the loose verse syntax?"
+    ]
+  }
+}

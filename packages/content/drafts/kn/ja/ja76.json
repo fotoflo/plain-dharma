@@ -1,0 +1,53 @@
+{
+  "uid": "ja76",
+  "status": "AI draft, not reviewed",
+  "title": "Nothing to Fear in the Forest",
+  "subtitle": "A short verse from the stories of the Buddha's past lives, about living without fear. Told in plain modern English.",
+  "pali_name": "6. Asaṅkiyajātaka",
+  "category": "Working with your mind",
+  "tags": [
+    "fear",
+    "kindness",
+    "compassion"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:31:50.671Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.061,
+    "output_tokens": 1495
+  },
+  "passages": [
+    {
+      "from": "ja76:1.1",
+      "to": "ja76:1.4",
+      "en": "> \"In the village I have no worries.  \n> In the forest I have nothing to fear.  \n> I've set out on the straight path  \n> with love and with compassion.\"",
+      "pali": "“Asaṅkiyomhi gāmamhi, araññe natthi me bhayaṁ; Ujuṁ maggaṁ samārūḷho, mettāya karuṇāya cā”ti.",
+      "sujato": "I am unsuspecting in the village; in the wilderness there’s no peril for me: I ride upon the straight path with love and compassion."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja76:2.1",
+      "pali": "Asaṅkiyajātakaṁ chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Asaṅkiyo (1.1) can mean 'not suspicious or worried' or 'not suspected by others'. I took it as the speaker's own lack of worry, which fits the parallel line 'natthi me bhayaṁ' and agrees with Sujato's 'unsuspecting'.",
+      "Samārūḷho (1.3) literally means 'having climbed onto' or 'having entered upon'. Sujato has 'ride'. I used 'set out on', since the Pāli mentions no mount or vehicle.",
+      "The verse does not name its speaker. The story around it survives only in the commentary, which was not part of the source given, so I left the speaker unnamed and added no background.",
+      "1.1 asaṅkiyo: the draft's \"I have no worries\" takes it as 'free of apprehension', which fits the parallel with 'natthi me bhayaṁ' in the next line. The word is built on saṅkā (suspicion, mistrust), so it could also mean 'not suspicious of anyone' or 'not under suspicion'. Should the line be narrower than \"no worries\"?",
+      "1.3-1.4: the instrumentals mettāya karuṇāya can be read as the means of getting onto the straight path (by love and compassion) or as what goes along with it (with love and compassion). The draft's \"with\" leaves both open. Is that enough?"
+    ]
+  }
+}

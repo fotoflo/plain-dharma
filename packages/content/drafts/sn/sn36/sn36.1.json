@@ -1,0 +1,76 @@
+{
+  "uid": "sn36.1",
+  "status": "AI draft, not reviewed",
+  "title": "Three Kinds of Feeling",
+  "subtitle": "A very short talk, mostly in verse, on what a focused mind understands about feelings. Told in plain modern English.",
+  "pali_name": "Samādhisutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "mindfulness",
+    "craving"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:49:01.495Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0766,
+    "output_tokens": 1873
+  },
+  "passages": [
+    {
+      "from": "sn36.1:1.1",
+      "to": "sn36.1:1.4",
+      "en": "\"Monks, there are three kinds of feeling. Which three?\n\n1. Pleasant feeling\n2. Painful feeling\n3. Feeling that's neither painful nor pleasant\n\n\"Those are the three kinds of feeling.",
+      "pali": "“Tisso imā, bhikkhave, vedanā. Katamā tisso? Sukhā vedanā, dukkhā vedanā, adukkhamasukhā vedanā— imā kho, bhikkhave, tisso vedanāti.",
+      "sujato": "“Mendicants, there are these three feelings. What three? Pleasant, painful, and neutral feeling. These are the three feelings."
+    },
+    {
+      "from": "sn36.1:2.1",
+      "to": "sn36.1:2.4",
+      "en": "> \"Focused, clearly aware,  \n> and mindful, a student of the Buddha  \n> understands feelings  \n> and how they come to be,",
+      "pali": "Samāhito sampajāno, sato buddhassa sāvako; Vedanā ca pajānāti, vedanānañca sambhavaṁ.",
+      "sujato": "Stilled, aware, a mindful disciple of the Buddha understands feelings, the cause of feelings,"
+    },
+    {
+      "from": "sn36.1:3.1",
+      "to": "sn36.1:3.4",
+      "en": "> \"where they stop,  \n> and the way that brings them to an end.  \n> When feelings have ended, a monk  \n> has no more hunger. He has fully reached nirvana.\"",
+      "pali": "Yattha cetā nirujjhanti, maggañca khayagāminaṁ; Vedanānaṁ khayā bhikkhu, nicchāto parinibbuto”ti.",
+      "sujato": "where they cease, and the path that leads to their ending. With the ending of feelings, a mendicant is hungerless, quenched.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn36.1:3.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn36.1:3.1",
+        "problem": "\"Completely at peace\" softens parinibbuto into a calm mood, when it is the word for someone who has fully reached nirvana; the path line also sits very close to Sujato's wording.",
+        "pali": "maggañca khayagāminaṁ; ... nicchāto parinibbuto",
+        "before": "> \"where they stop,  \n> and the path that leads to their end.  \n> When feelings have ended, a monk  \n> has no more hunger. He is completely at peace.\""
+      }
+    ],
+    "open_questions": [
+      "3.4 parinibbuto: literally 'fully quenched' or 'fully extinguished', from the same root as nirvana. 'Completely at peace' is plain but loses the image of a fire going out. An alternative is 'His fire has gone out.'",
+      "3.4 nicchāto: literally 'without hunger'. It is usually taken as being free of craving. The translation keeps the image of hunger and does not explain it.",
+      "3.3 vedanānaṁ khayā: 'with the ending of feelings' could mean that feelings themselves stop, or that craving for them stops. The Pāli says only 'feelings', so the translation does too.",
+      "2.4 sambhava: can mean 'origin', 'cause' or 'coming to be'. Sujato has 'cause'. 'How they come to be' stays close to the word and covers both senses.",
+      "1.1: The Pāli given here has no opening that names the speaker or place, so none was added. The published talks usually open with 'The Buddha said to the monks:'. An editor may want to add that for consistency.",
+      "parinibbuto (3.4): is \"has fully reached nirvana\" the best plain wording, or would an image such as \"his fire has gone out\" be better? The word describes a living monk here, so it should not suggest that he has died.",
+      "vedanānaṁ khayā (3.3): the draft keeps the literal \"when feelings have ended\". Should a reader be told whether this means feelings themselves stopping or the end of craving for them, since nicchāto (\"without hunger\") points to craving? The verse itself does not say."
+    ]
+  }
+}

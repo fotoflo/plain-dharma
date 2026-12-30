@@ -1,0 +1,71 @@
+{
+  "uid": "sn10.1",
+  "status": "AI draft, not reviewed",
+  "title": "How a Body Forms in the Womb",
+  "subtitle": "A spirit named Indaka asks the Buddha where our bodies come from. Told in plain modern English.",
+  "pali_name": "Indakasutta",
+  "category": "Life and death",
+  "tags": [
+    "body",
+    "not-self"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:23:10.802Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0972,
+    "output_tokens": 2499
+  },
+  "passages": [
+    {
+      "from": "sn10.1:1.1",
+      "to": "sn10.1:1.3",
+      "en": "The Buddha was staying near Rājagaha, on a mountain called Indakūṭa, the home of a spirit named Indaka. Indaka went up to the Buddha and spoke to him in verse:",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā rājagahe viharati indakūṭe pabbate, indakassa yakkhassa bhavane. Atha kho indako yakkho yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ gāthāya ajjhabhāsi:",
+      "sujato": "So I have heard. At one time the Buddha was staying near Rājagaha on Mount Indra’s Peak, the haunt of the native spirit Indaka. Then the native spirit Indaka went up to the Buddha, and addressed him in verse:"
+    },
+    {
+      "from": "sn10.1:2.1",
+      "to": "sn10.1:2.4",
+      "en": "> \"The Buddhas say the body is not the soul.  \n> Then how does someone come to have this body?  \n> Where do their bones and liver come from?  \n> How do they take hold inside the womb?\"",
+      "pali": "“Rūpaṁ na jīvanti vadanti buddhā, Kathaṁ nvayaṁ vindatimaṁ sarīraṁ; Kutassa aṭṭhīyakapiṇḍameti, Kathaṁ nvayaṁ sajjati gabbharasmin”ti.",
+      "sujato": "“The Buddhas say that form is not the soul. Then how does this one obtain this body? From where do his bones and organs come? How does this one coalesce in the womb?”"
+    },
+    {
+      "from": "sn10.1:3.1",
+      "to": "sn10.1:3.6",
+      "en": "The Buddha answered:\n\n> \"First there's a tiny drop.  \n> From the drop comes a small swelling.  \n> From the swelling comes a soft lump of flesh.  \n> From the soft lump comes a firm one.  \n> From the firm lump, limbs branch out,  \n> and hair, body hair, and nails appear.",
+      "pali": "“Paṭhamaṁ kalalaṁ hoti, kalalā hoti abbudaṁ; Abbudā jāyate pesi, pesi nibbattatī ghano; Ghanā pasākhā jāyanti, kesā lomā nakhāpi ca.",
+      "sujato": "“First there’s the zygote; then there’s the blastocyst; from there arises the gastrula; which produces the embryonic mass. From that the limb buds appear, the head hair, body hair, and nails."
+    },
+    {
+      "from": "sn10.1:4.1",
+      "to": "sn10.1:4.4",
+      "en": "> \"And whatever the mother eats,  \n> all her food and drink,  \n> is what keeps them alive in there,  \n> the person inside the mother's womb.\"",
+      "pali": "Yañcassa bhuñjatī mātā, annaṁ pānañca bhojanaṁ; Tena so tattha yāpeti, mātukucchigato naro”ti.",
+      "sujato": "And whatever the mother eats— the food and drink that she consumes— nourishes them there, the person in the mother’s womb.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "2.1 'jīva' can mean 'soul' or 'life'. I chose 'soul', the usual sense in debates about whether the soul and the body are the same thing, and 'body' for 'rūpa'.",
+      "2.3 'aṭṭhīyakapiṇḍa' is literally 'bones and liver-lump'. I kept the liver. Sujato widens it to 'bones and organs', and the liver may well stand for all the organs.",
+      "2.4 'sajjati' literally means 'sticks' or 'clings'. I chose 'take hold'. Sujato has 'coalesce'.",
+      "3.1-3.4 The stages kalala, abbuda, pesi and ghana are old terms with no exact modern match. I described them in everyday words instead of using modern embryology terms like Sujato's 'zygote' and 'blastocyst'.",
+      "1.2 'Indakūṭa' may mean 'Indra's Peak' or be linked to Indaka's own name. I left it in Pāli.",
+      "2.1 `jīvaṁ`: the draft has \"soul\". It could also be read as \"life\" or \"living being\", since the commentary takes Indaka to be arguing for a real person or being. Is \"soul\" the best plain word here?",
+      "2.3 `aṭṭhīyakapiṇḍa`: the draft reads aṭṭhi + yaka(piṇḍa), \"bones and liver\". The literal reading is well supported, but liver may stand for the organs or flesh in general, as Sujato's \"bones and organs\" assumes. Should the literal word stay?",
+      "3.1-3.4 `kalala`, `abbuda`, `pesi`, `ghana`: these are traditional names for stages of the embryo. The draft describes them plainly (drop, swelling, soft lump, firm lump) and does not match them to modern embryology. Is that the preferred approach?"
+    ]
+  }
+}

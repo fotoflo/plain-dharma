@@ -1,0 +1,78 @@
+{
+  "uid": "sn36.25",
+  "status": "AI draft, not reviewed",
+  "title": "Eight Things the Buddha Saw About Feelings",
+  "subtitle": "The Buddha lists what he came to know about feelings, without hearing it from anyone else. Told in plain modern English.",
+  "pali_name": "Ñāṇasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "wisdom",
+    "cause and effect"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T18:53:58.751Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.095,
+    "output_tokens": 2456
+  },
+  "passages": [
+    {
+      "from": "sn36.25:1.1",
+      "to": "sn36.25:1.1",
+      "en": "\"'These are feelings.' Monks, this was something I had never heard before. I saw it, I knew it, I understood it, I realized it, and light came.",
+      "pali": "“‘Imā vedanā’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi.",
+      "sujato": "“‘These are the feelings.’ Such was the vision, knowledge, wisdom, realization, and light that arose in me regarding teachings not learned before from another."
+    },
+    {
+      "from": "sn36.25:1.2",
+      "to": "sn36.25:1.7",
+      "en": "\"It was the same with each of these. I had never heard it before, and I saw it, I knew it, I understood it, I realized it, and light came:\n\n\"'This is where feelings come from.'\n\n\"'This is the way that leads to feelings arising.'\n\n\"'This is the end of feelings.'\n\n\"'This is the way that leads to the end of feelings.'\n\n\"'This is what's enjoyable about feelings.'\n\n\"'This is what's wrong with feelings.'",
+      "pali": "‘Ayaṁ vedanāsamudayo’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi …pe… āloko udapādi. ‘Ayaṁ vedanāsamudayagāminī paṭipadā’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi …pe… ‘ayaṁ vedanānirodho’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi …pe… ‘ayaṁ vedanānirodhagāminī paṭipadā’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi …pe… ‘ayaṁ vedanāya assādo’ti me, bhikkhave, pubbe ananussutesu dhammesu …pe… ‘ayaṁ vedanāya ādīnavo’ti me, bhikkhave, pubbe ananussutesu dhammesu …pe…",
+      "sujato": "‘This is the origin of feeling.’ … ‘This is the practice that leads to the origin of feeling.’ … ‘This is the cessation of feeling.’ … ‘This is the practice that leads to the cessation of feeling.’ … ‘This is the gratification of feeling.’ … ‘This is the drawback of feeling.’ …"
+    },
+    {
+      "from": "sn36.25:1.8",
+      "to": "sn36.25:1.8",
+      "en": "\"And 'This is the escape from feelings.' Monks, this too was something I had never heard before. I saw it, I knew it, I understood it, I realized it, and light came.\"",
+      "pali": "‘idaṁ kho nissaraṇan’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādī”ti.",
+      "sujato": "‘This is the escape from feeling.’ Such was the vision, knowledge, wisdom, realization, and light that arose in me regarding teachings not learned before from another.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn36.25:1.9",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn36.25:1.1",
+        "problem": "The second paragraph sums up the formula for the items in 1.2 to 1.7, so it sits in the wrong passage; 1.1 covers only the first item.",
+        "pali": "‘Imā vedanā’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi.",
+        "before": "\"'These are feelings.' Monks, this was something I had never heard before. I saw it, I knew it, I understood it, I realized it, and light came.\n\n\"It was the same with each of these. I had never heard it before, and I saw it, I knew it, I understood it, I realized it, and light came:"
+      },
+      {
+        "from": "sn36.25:1.2",
+        "problem": "The words that carry the repeated formula for these six items were placed in the passage before, leaving this one as a bare list.",
+        "pali": "‘Ayaṁ vedanāsamudayo’ti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi …pe… āloko udapādi.",
+        "before": "\"'This is where feelings come from.'\n\n\"'This is the way that leads to feelings arising.'\n\n\"'This is the end of feelings.'\n\n\"'This is the way that leads to the end of feelings.'\n\n\"'This is what's enjoyable about feelings.'\n\n\"'This is what's wrong with feelings.'"
+      }
+    ],
+    "open_questions": [
+      "The Pāli gives five nouns that 'arose' (cakkhu, ñāṇa, paññā, vijjā, āloka: vision, knowledge, wisdom, realization, light). The draft turns the first four into verbs ('I saw it, I knew it, I understood it, I realized it') and keeps 'light came' for the fifth. Is that acceptable, or should all five stay as nouns?",
+      "'Pubbe ananussutesu dhammesu' could mean 'about things not heard before' or 'about teachings not heard before' (Sujato: 'teachings not learned before from another'). The draft says 'something I had never heard before', which leaves this open.",
+      "In 1.8 the Pāli has only 'idaṁ kho nissaraṇaṁ' ('this is the escape'), without the word for feeling. 'From feelings' is supplied from the parallel lines before it, as Sujato also does.",
+      "The Pāli of this talk has no opening scene and does not name the speaker. The draft adds none, so the Buddha is identified only in the subtitle."
+    ]
+  }
+}

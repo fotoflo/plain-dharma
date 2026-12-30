@@ -1,0 +1,61 @@
+{
+  "uid": "sn46.45",
+  "status": "AI draft, not reviewed",
+  "title": "What Makes Someone Wise",
+  "subtitle": "A monk asks the Buddha what it means to be called wise and nobody's fool. Told in plain modern English.",
+  "pali_name": "Paññavantasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "wisdom",
+    "mindfulness",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:36:52.930Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0663,
+    "output_tokens": 1382
+  },
+  "passages": [
+    {
+      "from": "sn46.45:1.1",
+      "to": "sn46.45:1.2",
+      "en": "\"Sir,\" a monk asked the Buddha, \"people say, 'He's wise, and nobody's fool.' What makes someone 'wise, and nobody's fool'?\"",
+      "pali": "“‘Paññavā aneḷamūgo, paññavā aneḷamūgo’ti, bhante, vuccati. Kittāvatā nu kho, bhante, ‘paññavā aneḷamūgo’ti vuccatī”ti?",
+      "sujato": "“Sir, they speak of a one ‘wise and clever’. How is a person who is wise and clever defined?”"
+    },
+    {
+      "from": "sn46.45:1.3",
+      "to": "sn46.45:1.6",
+      "en": "\"Someone is called 'wise, and nobody's fool' because they've developed the seven factors of awakening and practiced them again and again. Which seven?\n\n1. Staying mindful\n2. Looking closely into the teaching\n3. Energy\n4. Joy\n5. Calm\n6. Deep focus\n7. Balance\n\n\"Because they've developed these seven factors of awakening and practiced them again and again, they're called 'wise, and nobody's fool.'\"",
+      "pali": "“Sattannaṁ kho, bhikkhu, bojjhaṅgānaṁ bhāvitattā bahulīkatattā ‘paññavā aneḷamūgo’ti vuccati. Katamesaṁ sattannaṁ? Satisambojjhaṅgassa …pe… upekkhāsambojjhaṅgassa— imesaṁ kho, bhikkhu, sattannaṁ bojjhaṅgānaṁ bhāvitattā bahulīkatattā ‘paññavā aneḷamūgo’ti vuccatī”ti.",
+      "sujato": "“Mendicant, they’re called wise and clever because they’ve developed and cultivated the seven awakening factors. What seven? The awakening factors of mindfulness, investigation of principles, energy, rapture, tranquility, immersion, and equanimity. They’re called wise and clever because they’ve developed and cultivated these seven awakening factors.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn46.45:1.7",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "aneḷamūgo literally means something like 'not a drooling mute' or 'not deaf and dumb', an idiom for someone who isn't stupid. I used 'nobody's fool' to keep the negative form; Sujato has 'clever'.",
+      "The Pāli abbreviates the list (…pe…), naming only the first and last factors. I filled in the middle five from the standard list of seven.",
+      "dhammavicaya, the second factor, can mean looking into the teaching or looking into things and mental qualities as they are. I chose 'the teaching'; Sujato has 'principles'.",
+      "The Pāli doesn't introduce the speakers. The questioner is addressed as 'bhikkhu', so he is a monk, and the Buddha is taken as the one answering, from the surrounding talks in the collection.",
+      "aneḷamūgo literally denies being eḷamūga, a term for someone dull or stupid (explained variously as drooling and mute, or deaf and mute). Is \"nobody's fool\" the right plain equivalent, or does it lean too much toward \"not easily tricked\"? \"Wise, and no fool\" would be a closer alternative.",
+      "The second factor, dhammavicaya, is abbreviated here (…pe…). The draft takes dhamma as \"the teaching\"; it can also mean mental qualities or things as they are experienced. The wording should match the other talks on the seven factors."
+    ]
+  }
+}

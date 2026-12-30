@@ -1,0 +1,57 @@
+{
+  "uid": "ja78",
+  "status": "AI draft, not reviewed",
+  "title": "Which One Is Illisa?",
+  "subtitle": "A short verse from a past life story, about two men who look exactly alike. Told in plain modern English.",
+  "pali_name": "8. Illisajātaka",
+  "category": "Everyday life",
+  "tags": [
+    "greed",
+    "generosity",
+    "gods"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:31:57.690Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0665,
+    "output_tokens": 1779
+  },
+  "passages": [
+    {
+      "from": "ja78:1.1",
+      "to": "ja78:1.4",
+      "en": "> \"Both are lame. Both have crooked hands.  \n> Both of them are cross-eyed.  \n> Both of them have warts.  \n> I can't tell which one is Illisa.\"",
+      "pali": "“Ubho khañjā ubho kuṇī, ubho visamacakkhukā; Ubhinnaṁ piḷakā jātā, nāhaṁ passāmi illisan”ti.",
+      "sujato": "Both are lame, both crippled, both cross-eyed, and both covered in warts: I see not which is Herring."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja78:2.1",
+      "pali": "Illisajātakaṁ aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The source given is only the verse. The story around it comes from the Pāli commentary: Illisa is a rich miser, the god Sakka takes on his exact appearance, and a barber asked to pick out the real Illisa speaks this verse. I left this out of the translation because it isn't in the segments. An editor may want to add a short note, since the verse is hard to follow alone.",
+      "kuṇī (1.1): Sujato has 'crippled'. The word can mean having a deformed or crooked hand or arm, which also makes it distinct from khañjā, 'lame'. I chose 'crooked hands'.",
+      "piḷakā (1.3) can mean boils, pimples or warts. I chose 'warts' because the story treats it as a lasting mark that identifies the man. The commentary's story has a single wart on each man's head, but the verse doesn't say where. Sujato's 'covered in' isn't in the Pāli, which only says they have appeared on both.",
+      "Illisa's name is kept in Pāli, following the house rule. Sujato translates it as 'Herring'. The subtitle's 'two men who look exactly alike' relies on the story, where one of the two is really a god in disguise.",
+      "Subtitle: it calls them \"two men who look exactly alike\". In the commentary's story, one of the two is the god Sakka disguised as the miser Illisa, and the speaker is a barber. The verse itself says none of this. Consider \"two figures who look exactly alike\", or a short note giving the story and saying it comes from the commentary.",
+      "1.1 kuṇī: the draft has \"crooked hands\", which fits the usual sense of a deformed or crippled hand or arm. Sujato has the more general \"crippled\". Please confirm the narrower sense.",
+      "1.3 piḷakā: this can mean warts, boils or pimples. The commentary's story has a wart on the head, so \"warts\" is reasonable, but the verse does not say where they are or how many.",
+      "1.4 illisa: the draft keeps this as a personal name, following the story. Sujato translates it as \"Herring\". Please confirm that the name should stay in Pāli.",
+      "The category and tags rest on the commentary's story of a miser who is taught to give, because the verse alone has no clear theme."
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "uid": "thig1.8",
+  "status": "AI draft, not reviewed",
+  "title": "Mittā, Love Your Friends",
+  "subtitle": "A four-line verse to a nun named Mittā, whose name means \"friend.\" Told in plain modern English.",
+  "pali_name": "Mittātherīgāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "friendship",
+    "faith",
+    "freedom",
+    "women"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:03:14.562Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0576,
+    "output_tokens": 1305
+  },
+  "passages": [
+    {
+      "from": "thig1.8:1.1",
+      "to": "thig1.8:1.4",
+      "en": "> \"You left home and became a nun out of faith.  \n> Now, Mittā, take delight in your friends.  \n> Grow good qualities in yourself  \n> to reach safety from all that ties you down.\"\n\n*(Mittā's name means \"friend.\" The safety in the last line is a name for nirvana.)*",
+      "pali": "“Saddhāya pabbajitvāna, mitte mittaratā bhava; Bhāvehi kusale dhamme, yogakkhemassa pattiyā”ti.",
+      "sujato": "Having gone forth in faith, appreciate your spiritual friends, Mittā. Develop skillful qualities for the sake of sanctuary from the yoke."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig1.8:2.1",
+      "pali": "… Mittā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "mitte mittaratā bhava: the Pāli only says 'friends'. Sujato has 'spiritual friends', and the commentary also takes it as good friends on the path. I kept plain 'friends' and did not add 'spiritual'. The form 'mitte' is read as the vocative of her name, with a pun on mitta, 'friend'.",
+      "yogakkhema: literally 'safety from the yoke(s)', a common term for nirvana. I rendered the yoke as 'all that ties you down' and named nirvana only in the note.",
+      "The verse does not name its speaker. The commentary's tradition treats verses like this as spoken by the Buddha to the nun and later repeated by her. I left the speaker unnamed in the translation.",
+      "pabbajitvāna literally means 'having gone forth'. I made it a separate statement, 'You left home and became a nun', which relies on the setting of the Therīgāthā for 'nun'.",
+      "mittaratā (1.2) means 'delighting in friends'. The Pāli says only 'friends', but the commentary is usually taken to mean good spiritual friends. The draft keeps the plain word. Should a note mention the spiritual sense?",
+      "The title says 'Love Your Friends', but the verse says 'take delight in your friends' (mittaratā). Would 'Mittā, Delight in Your Friends' be a closer title?",
+      "The verse does not name its speaker. Tradition says the Buddha spoke it to Mittā. Should the page say so, or leave the speaker unnamed as the draft does?"
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "uid": "thag4.8",
+  "status": "AI draft, not reviewed",
+  "title": "Lucky Rāhula",
+  "subtitle": "The Buddha's son says why people call him lucky, and how he got free. Told in plain modern English.",
+  "pali_name": "Rāhulattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "craving",
+    "desire"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:17:13.458Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1084,
+    "output_tokens": 3157
+  },
+  "passages": [
+    {
+      "from": "thag4.8:1.1",
+      "to": "thag4.8:1.4",
+      "en": "> \"They call me Lucky Rāhula,  \n> and I'm lucky in two ways:  \n> I am the Buddha's son,  \n> and I have eyes that see the way things are.",
+      "pali": "“Ubhayeneva sampanno, rāhulabhaddoti maṁ vidū; Yañcamhi putto buddhassa, yañca dhammesu cakkhumā.",
+      "sujato": "I am known as “Fortunate Rāhula”, because I’m accomplished in both ways: I am the son of the Buddha, whose eye sees clearly in all things."
+    },
+    {
+      "from": "thag4.8:2.1",
+      "to": "thag4.8:2.4",
+      "en": "> \"The poisons in my mind are gone.  \n> There are no more lives to come.  \n> I'm fully awakened, worthy of gifts.  \n> I have the three knowledges, and I've seen the deathless.\n\n*(The three knowledges are remembering past lives, seeing how beings die and are born again, and knowing that the mind's poisons are gone.)*",
+      "pali": "Yañca me āsavā khīṇā, yañca natthi punabbhavo; Arahā dakkhiṇeyyomhi, tevijjo amataddaso.",
+      "sujato": "Since my defilements have ended, since there are no more future lives— I’m perfected, worthy of offerings, master of the three knowledges, <j>seer of freedom from death."
+    },
+    {
+      "from": "thag4.8:3.1",
+      "to": "thag4.8:3.4",
+      "en": "> \"People are blinded by pleasure, caught under a net,  \n> smothered under a blanket of craving,  \n> tied up by the kinsman of the careless,  \n> like fish in the mouth of a trap.\n\n*(\"The kinsman of the careless\" is Māra, the tempter in these talks, the one who tries to keep people from waking up.)*",
+      "pali": "Kāmandhā jālapacchannā, taṇhāchādanachāditā; Pamattabandhunā baddhā, macchāva kumināmukhe.",
+      "sujato": "Blinded by sensual pleasures, trapped in a net, they are smothered over by craving; bound by the kinsman of the negligent, like a fish caught in a funnel-net trap."
+    },
+    {
+      "from": "thag4.8:4.1",
+      "to": "thag4.8:4.4",
+      "en": "> \"I threw that pleasure away.  \n> I cut the ties that Māra made.  \n> I pulled up craving, root and all.  \n> Now I am cool. The fire is out.\"",
+      "pali": "Taṁ kāmaṁ ahamujjhitvā, chetvā mārassa bandhanaṁ; Samūlaṁ taṇhamabbuyha, sītibhūtosmi nibbuto”ti.",
+      "sujato": "Having thrown off those sensual pleasures, having cut Māra’s bond, and having plucked out craving, root and all: I’m cooled, quenched."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag4.8:4.5",
+      "pali": "… Rāhulo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag4.8:3.1",
+        "problem": "\"Friend\" is wrong for bandhu, which means a relative here (the draft's own note says \"kinsman\"), the verse puts in the name Māra where the Pāli has only the epithet, and \"covered over with a cover\" is stiff English.",
+        "pali": "taṇhāchādanachāditā; Pamattabandhunā baddhā",
+        "before": "> \"People are blinded by pleasure, caught under a net,  \n> covered over with a cover of craving,  \n> tied up by Māra, the friend of the careless,  \n> like fish in the mouth of a trap.\n\n*(Māra is the tempter in these talks, the one who tries to keep people from waking up. Here the original calls him only \"the kinsman of the careless.\")*"
+      }
+    ],
+    "open_questions": [
+      "1.4: \"cakkhumā\" (having eyes) is nominative and parallel to \"putto\" (son), so I take it as Rāhula's own clear sight, the second of his two kinds of luck. Sujato's English can be read as giving the clear sight to the Buddha.",
+      "1.4: \"dhammesu\" could mean \"in the teachings\" or \"in all things\". I chose \"the way things are\".",
+      "2.1: \"āsavā\" has no house word. I used \"the poisons in my mind\". Is that the wording you want across the talks?",
+      "3.3: \"pamattabandhu\" (kinsman of the careless) is a stock name for Māra, who is named in 4.2. I named him here and used \"friend\" for \"kinsman\", with the literal sense in the note.",
+      "4.1: \"kāma\" can mean the pleasures themselves or the desire for them. I used \"pleasure\" in both 3.1 and 4.1 to keep the link.",
+      "4.4: \"nibbuto\" literally means gone out or quenched, and is related to the word nirvana. \"The fire is out\" spells out the image; the Pāli has no separate word for fire.",
+      "1.2 vidū: is this simply \"people know me as\" (as in the draft), or \"the wise know me as\"? The draft's \"They call me\" follows the first reading.",
+      "1.4 dhammesu cakkhumā: does dhammesu mean \"things\" in general (as in the draft, \"the way things are\"), or the Buddha's teachings or truths?"
+    ]
+  }
+}

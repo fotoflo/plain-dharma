@@ -1,0 +1,64 @@
+{
+  "uid": "sn45.13",
+  "status": "AI draft, not reviewed",
+  "title": "Someone Still in Training",
+  "subtitle": "A monk asks the Buddha what makes someone a trainee. Told in plain modern English.",
+  "pali_name": "Sekkhasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:16:58.189Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0692,
+    "output_tokens": 1549
+  },
+  "passages": [
+    {
+      "from": "sn45.13:1.1",
+      "to": "sn45.13:1.2",
+      "en": "The Buddha was staying at Sāvatthī when a monk came to see him. The monk bowed, sat down respectfully to one side, and asked:",
+      "pali": "Sāvatthinidānaṁ. Atha kho aññataro bhikkhu yena bhagavā tenupasaṅkami …pe… ekamantaṁ nisinno kho so bhikkhu bhagavantaṁ etadavoca:",
+      "sujato": "At Sāvatthī. Then a mendicant went up to the Buddha … and asked him,"
+    },
+    {
+      "from": "sn45.13:1.3",
+      "to": "sn45.13:1.4",
+      "en": "\"Sir, people talk about 'a trainee, a trainee.' What makes someone a trainee?\"",
+      "pali": "“‘sekkho, sekkho’ti, bhante, vuccati. Kittāvatā nu kho, bhante, sekkho hotī”ti?",
+      "sujato": "“Sir, they speak of the one called ‘a trainee’. How is a trainee defined?”"
+    },
+    {
+      "from": "sn45.13:2.1",
+      "to": "sn45.13:2.2",
+      "en": "\"Take someone who has these eight things, monk, each in the way a trainee has it:\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n\n\"That's what makes someone a trainee.\"\n\n*(A trainee, \"sekkha\" in Pāli, is someone who is sure to wake up fully but still has training to do. The eight things are often called the Noble Eightfold Path.)*",
+      "pali": "“Idha, bhikkhu, sekkhāya sammādiṭṭhiyā samannāgato hoti …pe… sekkhena sammāsamādhinā samannāgato hoti. Ettāvatā kho, bhikkhu, sekkho hotī”ti.",
+      "sujato": "“Mendicant, it’s someone who has a trainee’s right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion. That’s how a trainee is defined.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn45.13:2.3",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli says 'a trainee's right view' (sekkhāya sammādiṭṭhiyā) and so on, without saying how a trainee's version differs from that of someone fully awakened. The translation keeps this as 'each in the way a trainee has it' and does not explain further.",
+      "The closing note defines 'sekkha' in the standard sense: someone who has reached at least the first stage of awakening but is not yet fully awakened. This comes from other suttas and the tradition, not from this text. Should the note stay?",
+      "The Pāli abbreviates the monk's arrival (…pe…) and the middle six path factors. Both are filled in from the standard formulas.",
+      "The closing note says a trainee is 'someone who is sure to wake up fully but still has training to do.' That matches the standard meaning of sekkha (from stream-entry up to, but not including, full awakening), but this sutta doesn't say it. Should the definition stay in the note, given that the Pāli answer only says the person has a trainee's version of each path factor?"
+    ]
+  }
+}

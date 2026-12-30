@@ -1,0 +1,78 @@
+{
+  "uid": "thig3.3",
+  "status": "AI draft, not reviewed",
+  "title": "Uttamā, the Buddha's Daughter",
+  "subtitle": "A short poem by an awakened nun named Uttamā, one of two in the collection with that name. Told in plain modern English.",
+  "pali_name": "Aparāuttamātherīgāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "women",
+    "meditation",
+    "desire",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:04:22.691Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0883,
+    "output_tokens": 2415
+  },
+  "passages": [
+    {
+      "from": "thig3.3:1.1",
+      "to": "thig3.3:1.4",
+      "en": "> \"The seven qualities of awakening  \n> are the ways to reach nirvana.  \n> I have developed every one of them,  \n> just as the Buddha taught.\n\n*(The seven are staying mindful, looking into the teaching, energy, joy, calm, stillness, and balance.)*",
+      "pali": "“Ye ime satta bojjhaṅgā, maggā nibbānapattiyā; Bhāvitā te mayā sabbe, yathā buddhena desitā.",
+      "sujato": "Of the seven awakening factors, the path for attaining extinguishment, I have developed them all, just as the Buddha taught."
+    },
+    {
+      "from": "thig3.3:2.1",
+      "to": "thig3.3:2.4",
+      "en": "> \"Emptiness, and the state without signs:  \n> I reach them whenever I want.  \n> I am the Buddha's daughter, born from his heart,  \n> always delighting in nirvana.\n\n*(These are two deep states of meditation. In one, the mind rests in emptiness. In the other, it doesn't take up the signs by which we recognize things.)*",
+      "pali": "Suññatassānimittassa, lābhinīhaṁ yadicchakaṁ; Orasā dhītā buddhassa, nibbānābhiratā sadā.",
+      "sujato": "I attain the meditations on emptiness and signlessness whenever I want. I am the Buddha’s bosom daughter, always delighting in extinguishment."
+    },
+    {
+      "from": "thig3.3:3.1",
+      "to": "thig3.3:3.4",
+      "en": "> \"All desire for pleasure is cut off,  \n> for the pleasures of the gods and of humans.  \n> The round of birth after birth is finished.  \n> Now there is no more becoming.\"",
+      "pali": "Sabbe kāmā samucchinnā, ye dibbā ye ca mānusā; Vikkhīṇo jātisaṁsāro, natthi dāni punabbhavo”ti.",
+      "sujato": "All sensual pleasures are cut off, whether human or heavenly. Transmigration through births is finished, now there’ll be no more future lives."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig3.3:4.1",
+      "pali": "… Aparā uttamā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig3.3:2.1",
+        "problem": "\"The emptiness, the signless\" is stiff, unidiomatic English that leaves a new reader lost on the first line.",
+        "pali": "Suññatassānimittassa, lābhinīhaṁ yadicchakaṁ",
+        "before": "> \"The emptiness, the signless:  \n> I reach them whenever I want.  \n> I am the Buddha's daughter, born from his heart,  \n> always delighting in nirvana.\n\n*(These are two deep states of meditation. In one, the mind rests in emptiness. In the other, it doesn't take up the signs by which we recognize things.)*"
+      }
+    ],
+    "open_questions": [
+      "1.2: \"maggā\" is plural, so the seven qualities are themselves \"the ways\" to nirvana. Sujato has the singular \"the path\". I followed the plural.",
+      "2.1: The Pāli says only \"the empty\" and \"the signless\", without a noun. I took them as meditation attainments, as Sujato does, and explained this in a note. They could also be read as names for nirvana or for the fruits of the path.",
+      "2.3: \"Orasā\" literally means \"of the breast\", an idiom for one's own true-born child. I used \"born from his heart\". It is a spiritual claim and does not mean she was his biological daughter.",
+      "3.1: \"Kāmā\" can mean desires or the pleasures desired. Since they are \"cut off\" and are \"heavenly and human\", I used both senses: \"desire for pleasure\" and \"the pleasures of the gods and of humans\".",
+      "3.4: \"Punabbhavo\" is literally \"becoming again\", meaning another life. I used \"no more becoming\" to match the published talks. \"No more lives to come\" would be plainer.",
+      "3.1 kāmā can mean the pleasures themselves or the desire for them. The draft reads it as desire, which suits samucchinnā (cut off), while Sujato has the pleasures. Is desire the right choice here?",
+      "2.1 suññata and animitta are not named as meditations in the verse itself. The note takes them as meditative attainments, which fits lābhinī (one who gains them) and yadicchakaṁ (whenever I want). Is that reading, and the note's short explanation of each, acceptable?"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "uid": "sn25.4",
+  "status": "AI draft, not reviewed",
+  "title": "Contact Doesn't Last",
+  "subtitle": "The Buddha says that contact through each of the six senses changes, and describes three kinds of people who take this in. Told in plain modern English.",
+  "pali_name": "Samphassasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "faith",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:30:43.574Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0987,
+    "output_tokens": 2977
+  },
+  "passages": [
+    {
+      "from": "sn25.4:1.1",
+      "to": "sn25.4:1.7",
+      "en": "The Buddha was at Sāvatthī, and he said to the monks:\n\n\"Contact through the eye doesn't last. It changes, and it becomes something else.\n\n\"It's the same with contact through the ear, the nose, the tongue, and the body.\n\n\"And contact through the mind doesn't last. It changes, and it becomes something else.\"\n\n*(\"Contact\" is the meeting of a sense, the thing it senses, and awareness of that thing.)*",
+      "pali": "Sāvatthinidānaṁ. “Cakkhusamphasso, bhikkhave, anicco vipariṇāmī aññathābhāvī; sotasamphasso … ghānasamphasso … jivhāsamphasso … kāyasamphasso … manosamphasso anicco vipariṇāmī aññathābhāvī.",
+      "sujato": "At Sāvatthī. “Mendicants, eye contact is impermanent, decaying, and perishing. Ear contact, nose contact, tongue contact, body contact, and mind contact are impermanent, decaying, and perishing."
+    },
+    {
+      "from": "sn25.4:1.8",
+      "to": "sn25.4:1.8",
+      "heading": "Three Kinds of People",
+      "en": "\"Someone who has faith in these teachings, and is sure of them, is called a **follower by faith**. They've entered the right path for certain. They've reached the level of good people and left the level of ordinary people behind. They can't do anything that would get them reborn in hell, as an animal, or as a ghost. And they can't die without first reaching the fruit of stream-entry.\n\n\"Someone who accepts these teachings after thinking them over with some wisdom is called a **follower of the teaching**. They too have entered the right path for certain. They've reached the level of good people and left the level of ordinary people behind. They can't do anything that would get them reborn in hell, as an animal, or as a ghost. And they can't die without first reaching the fruit of stream-entry.\n\n\"Someone who knows and sees these teachings in this way is called a **stream-enterer**. They won't be reborn in the lower worlds. They're certain to wake up.\"\n\n*(Stream-entry is the first of four stages of awakening.)*",
+      "pali": "Yo, bhikkhave, ime dhamme evaṁ saddahati adhimuccati, ayaṁ vuccati ‘saddhānusārī …pe…",
+      "sujato": "Someone who has faith and confidence in these teachings is called a follower by faith. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn25.4:1.9",
+      "pali": "sambodhiparāyano’”ti."
+    },
+    {
+      "id": "sn25.4:1.10",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Segment 1.8 breaks off with …pe… after 'follower by faith'. I filled in the rest from the full wording in the first talk of this collection, SN 25.1, working from memory since that text wasn't supplied. Please check the second section against SN 25.1, and decide whether you want the full ending in each of these short talks.",
+      "'Vipariṇāmī aññathābhāvī' is translated literally as 'it changes, and it becomes something else'. Sujato has 'decaying, and perishing', which is stronger than the Pāli words, which mean changing and becoming otherwise.",
+      "In the filled-in part, 'mattaso' (in 'paññāya mattaso nijjhānaṁ khamanti') is read as 'to some degree', so 'with some wisdom'. It could also be taken as 'in due measure' or 'sufficiently'.",
+      "'Sammattaniyāma' in the filled-in part is translated as 'the right path for certain'. More literally it is 'the fixed course of rightness', and translators differ on it.",
+      "The Pāli of 1.8 breaks off at \"saddhānusārī …pe…\". The draft fills in the rest, including the follower of the teaching and the stream-enterer, from the full wording in SN 25.1. I checked that against SN 25.1 from memory, since its text was not supplied, so please confirm it against the source.",
+      "In the filled-in passage, \"okkanto sammattaniyāmaṁ\" is given as \"entered the right path for certain\". More literally it is entering the \"fixed course of rightness\". Is the plain wording close enough?",
+      "In the filled-in passage, \"paññāya mattaso nijjhānaṁ khamanti\" is given as \"accepts these teachings after thinking them over with some wisdom\". \"Mattaso\" can mean \"to a limited degree\" or \"in due measure\". Is \"some wisdom\" the best reading?"
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "uid": "an6.31",
+  "status": "AI draft, not reviewed",
+  "title": "Six Ways a Monk in Training Slips Back",
+  "subtitle": "Six things that make a monk in training lose ground, and six that keep him from losing it. Told in plain modern English.",
+  "pali_name": "Sekhasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "effort",
+    "work",
+    "speech",
+    "food",
+    "solitude"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:43:48.076Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0731,
+    "output_tokens": 1626
+  },
+  "passages": [
+    {
+      "from": "an6.31:1.1",
+      "to": "an6.31:1.4",
+      "en": "\"Monks, six things make a monk in training lose ground. Which six?\n\n1. He loves being busy with work.\n2. He loves talking.\n3. He loves sleeping.\n4. He loves company.\n5. He doesn't guard his senses.\n6. He doesn't know when he's eaten enough.\n\n\"Those are the six things that make a monk in training lose ground.\n\n*(\"In training\" translates sekha: someone who is well on the way to waking up, but still has more to learn.)*",
+      "pali": "“Chayime, bhikkhave, dhammā sekhassa bhikkhuno parihānāya saṁvattanti. Katame cha? Kammārāmatā, bhassārāmatā, niddārāmatā, saṅgaṇikārāmatā, indriyesu aguttadvāratā, bhojane amattaññutā— ime kho, bhikkhave, cha dhammā sekhassa bhikkhuno parihānāya saṁvattanti.",
+      "sujato": "“These six things lead to the decline of a mendicant trainee. What six? They relish work, talk, sleep, and company. They don’t guard the sense doors, and they eat too much. These six things lead to the decline of a mendicant trainee."
+    },
+    {
+      "from": "an6.31:2.1",
+      "to": "an6.31:2.4",
+      "en": "\"And six things keep a monk in training from losing ground. Which six?\n\n1. He doesn't love being busy with work.\n2. He doesn't love talking.\n3. He doesn't love sleeping.\n4. He doesn't love company.\n5. He guards his senses.\n6. He knows when he's eaten enough.\n\n\"Those are the six things that keep a monk in training from losing ground.\"",
+      "pali": "Chayime, bhikkhave, dhammā sekhassa bhikkhuno aparihānāya saṁvattanti. Katame cha? Na kammārāmatā, na bhassārāmatā, na niddārāmatā, na saṅgaṇikārāmatā, indriyesu guttadvāratā, bhojane mattaññutā— ime kho, bhikkhave, cha dhammā sekhassa bhikkhuno aparihānāya saṁvattantī”ti.",
+      "sujato": "These six things don’t lead to the decline of a mendicant trainee. What six? They don’t relish work, talk, sleep, and company. They guard the sense doors, and they don’t eat too much. These six things don’t lead to the decline of a mendicant trainee.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.31:2.5",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Sekha (1.1): strictly, someone who has reached at least the first stage of awakening but is not yet fully awakened. Some texts use it more loosely for any monk still training. The translation says \"a monk in training\" and explains the term in a note. Check that the note's \"well on the way to waking up\" is the right strength.",
+      "Kammārāmatā (1.3): kamma here means work or chores, traditionally building and repair jobs around the monastery, not karma. \"Being busy with work\" follows that reading.",
+      "The source segments have no opening scene and do not name the speaker, so none was added. The talk opens directly with \"Monks\".",
+      "Sekha (1.1): the note explains it as someone well on the way to waking up, which fits the technical sense (one who has reached at least the first stage of awakening but is not yet an arahant). It can also be read more loosely as any monk still in training with work left to do. Should the note stay as it is, or allow for the looser sense?"
+    ]
+  }
+}

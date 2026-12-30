@@ -1,0 +1,61 @@
+{
+  "uid": "sn45.166",
+  "status": "AI draft, not reviewed",
+  "title": "Three Kinds of Barren Ground",
+  "subtitle": "The Buddha names three things that leave the mind like hard, barren ground, and the path that clears them away. Told in plain modern English.",
+  "pali_name": "Khilasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "desire",
+    "anger"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:28:44.534Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0749,
+    "output_tokens": 1969
+  },
+  "passages": [
+    {
+      "from": "sn45.166:1.1",
+      "to": "sn45.166:1.4",
+      "en": "The Buddha said to the monks:\n\n\"There are three kinds of barren ground. Which three?\n\n1. Wanting\n2. Hatred\n3. Confusion\n\n\"Those are the three kinds of barren ground.\n\n*(The Pāli word, khila, means hard, wasteland soil where nothing grows. Here it's used for the mind.)*",
+      "pali": "“Tayome, bhikkhave, khilā. Katame tayo? Rāgo khilo, doso khilo, moho khilo— ime kho, bhikkhave, tayo khilā.",
+      "sujato": "“Mendicants, there are these three kinds of barrenness. What three? Greed, hate, and delusion. These are the three kinds of barrenness."
+    },
+    {
+      "from": "sn45.166:1.5",
+      "to": "sn45.166:1.5",
+      "en": "\"To know these three kinds of barren ground directly, to understand them completely, to wear them away, and to give them up, develop the noble eightfold path: seeing clearly, living with intention, speaking honestly, acting decently, earning a living that does no harm, making steady effort, staying mindful, and focusing deeply.\"",
+      "pali": "Imesaṁ kho, bhikkhave, tiṇṇannaṁ khilānaṁ abhiññāya pariññāya parikkhayāya pahānāya …pe… ayaṁ ariyo aṭṭhaṅgiko maggo bhāvetabbo”ti.",
+      "sujato": "The noble eightfold path should be developed for the direct knowledge, complete understanding, finishing, and giving up of these three kinds of barrenness.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn45.166:1.6",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "khila can mean barren or fallow land, or something hard and stubborn (compare cetokhila, often translated as hardness or barrenness of the mind). I chose 'barren ground' to keep the farming image, and explained it in a note.",
+      "The Pāli abbreviates segment 1.5 with …pe…. I filled it with the eight factors of the path by name only. The full text in this chapter (see SN 45.161) also describes how each factor is developed, in several versions: relying on seclusion, fading away, and ending, and ripening in letting go; ending in the removal of greed, hate, and delusion; and so on. Should any of that be spelled out here?",
+      "The source segments have no opening line. I added 'The Buddha said to the monks:' from the address 'bhikkhave', as in the published talks.",
+      "rāga is translated as 'wanting', matching the published talks, though it could also be 'greed' or 'lust'.",
+      "In 1.5 the Pāli abbreviates with …pe… before 'ayaṁ ariyo aṭṭhaṅgiko maggo bhāvetabbo'. The draft fills this in by naming the eight path factors. The fuller parallel talks in this chapter (from SN 45.161) also say how each factor is developed, for example 'vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ' (relying on seclusion, fading away and ending, and leading to letting go). Should that be restored here, or is the short form enough?",
+      "Khila is taken as hard, barren ground, as Sujato does. Some translators prefer a stake or an inner stiffness or obstruction, as with cetokhila. Is 'barren ground' the best choice, and is the explanatory note worded correctly?"
+    ]
+  }
+}

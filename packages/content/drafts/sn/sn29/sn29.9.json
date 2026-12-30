@@ -1,0 +1,66 @@
+{
+  "uid": "sn29.9",
+  "status": "AI draft, not reviewed",
+  "title": "Reborn Among the Moisture-Born Nāgas",
+  "subtitle": "A monk asks why some people are reborn as nāgas, the kind that are born from moisture. Told in plain modern English.",
+  "pali_name": "Tatiyasutasutta",
+  "category": "Life and death",
+  "tags": [
+    "rebirth",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:36:54.301Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0809,
+    "output_tokens": 2155
+  },
+  "passages": [
+    {
+      "from": "sn29.9:1.1",
+      "to": "sn29.9:1.3",
+      "en": "The Buddha was staying at Sāvatthī. A monk sat down to one side and asked him:\n\n\"Sir, why are some people reborn among the moisture-born nāgas when their body breaks up, after they die? What's the cause?\"\n\n*(Nāgas are powerful serpent beings, often called dragons in English. They're born in four ways: from an egg, from a womb, from moisture, or by simply appearing.)*",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ nisinno kho so bhikkhu bhagavantaṁ etadavoca: “ko nu kho, bhante, hetu, ko paccayo, yena midhekacco kāyassa bhedā paraṁ maraṇā saṁsedajānaṁ nāgānaṁ sahabyataṁ upapajjatī”ti?",
+      "sujato": "At Sāvatthī. Seated to one side, that mendicant said to the Buddha: “Sir, what is the cause, what is the reason why someone, when their body breaks up, after death, is reborn in the company of the moisture-born dragons?”"
+    },
+    {
+      "from": "sn29.9:1.4",
+      "to": "sn29.9:1.4",
+      "en": "\"Take someone who does both good and bad, in what they do, what they say, and what they think. They've heard, 'The moisture-born nāgas live a long time. They're beautiful, and they're very happy.' So they think, 'If only I could be reborn among the moisture-born nāgas when my body breaks up, after I die!' And when their body breaks up, after they die, that's where they're reborn.",
+      "pali": "…pe…",
+      "sujato": "(Tell all in full.)"
+    },
+    {
+      "from": "sn29.9:1.5",
+      "to": "sn29.9:1.5",
+      "en": "\"That's the cause, monk. That's why some people are reborn among the moisture-born nāgas when their body breaks up, after they die.\"",
+      "pali": "Ayaṁ kho, bhikkhu, hetu, ayaṁ paccayo, yena midhekacco kāyassa bhedā paraṁ maraṇā saṁsedajānaṁ nāgānaṁ sahabyataṁ upapajjatī”ti.",
+      "sujato": ""
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn29.9:1.6",
+      "pali": "Navamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Segment 1.4 is only '…pe…' in the Pāli. I filled it in from memory of the parallel talk on egg-born nāgas (SN 29.7), changing the kind of nāga. That text wasn't supplied, so please check the passage against it.",
+      "The filled-in passage relies on 'dvayakārī', literally 'doing both kinds'. I took this as doing both good and bad, the usual reading.",
+      "I kept 'nāgas' and explained the word in a note, where Sujato has 'dragons'. If the site prefers 'dragons', change it in the title, subtitle and text. The four kinds of birth in the note come from the opening talk of the same chapter (SN 29.1), not from this one.",
+      "At 1.4 the Pāli given has only '…pe…'. The draft fills it in with what appears to be the full answer from the parallel talk on egg-born nāgas (SN 29.7: dvayakārī in body, speech and mind; dīghāyukā vaṇṇavanto sukhabahulā; the wish to be reborn there). I matched it from memory, since that text was not supplied, so please check it against SN 29.7.",
+      "'Dvayakārī' in the filled-in passage literally means 'doing both kinds'. The draft takes this as both good and bad deeds, which is the usual reading. Please confirm it."
+    ]
+  }
+}

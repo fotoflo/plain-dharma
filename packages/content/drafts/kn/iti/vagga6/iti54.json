@@ -1,0 +1,89 @@
+{
+  "uid": "iti54",
+  "status": "AI draft, not reviewed",
+  "title": "Three Things People Search For",
+  "subtitle": "The Buddha names three kinds of searching, and says what it's like when they end. Told in plain modern English.",
+  "pali_name": "Paṭhamaesanāsutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "craving",
+    "desire",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:27:38.342Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0934,
+    "output_tokens": 2455
+  },
+  "passages": [
+    {
+      "from": "iti54:1.1",
+      "to": "iti54:1.1",
+      "en": "This was said by the Buddha, the fully awakened one. That's what I heard.",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti54:2.1",
+      "to": "iti54:2.4",
+      "en": "\"Monks, there are these three kinds of searching. Which three?\n\n1. The search for pleasure\n2. The search for more existence\n3. The search for a holy life\n\n\"Those are the three kinds of searching.\"",
+      "pali": "“Tisso imā, bhikkhave, esanā. Katamā tisso? Kāmesanā, bhavesanā, brahmacariyesanā— imā kho, bhikkhave, tisso esanā”ti.",
+      "sujato": "“Mendicants, there are these three searches. What three? The search for sensual pleasures, the search for continued existence, and the search for a spiritual path. These are the three searches.”"
+    },
+    {
+      "from": "iti54:2.5",
+      "to": "iti54:2.6",
+      "en": "That's what the Buddha said. And about this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti54:3.1",
+      "to": "iti54:4.4",
+      "en": "> \"With a still mind, clearly aware,  \n> a mindful student of the Buddha  \n> understands these searches  \n> and what they come from,\n>\n> where they stop,  \n> and the path that brings them to an end.  \n> When the searches have ended, a monk  \n> hungers for nothing. His fires have gone out.\"\n\n*(The last words translate \"parinibbuto,\" from the same root as \"nirvana\": going out, like a flame.)*",
+      "pali": "“Samāhito sampajāno, sato buddhassa sāvako; Esanā ca pajānāti, esanānañca sambhavaṁ. Yattha cetā nirujjhanti, maggañca khayagāminaṁ; Esanānaṁ khayā bhikkhu, nicchāto parinibbuto”ti.",
+      "sujato": "“Stilled, aware, a mindful disciple of the Buddha understands searches, the cause of searches, where they cease, and the path that leads to their ending. With the ending of searches, a mendicant is hungerless, quenched.”"
+    },
+    {
+      "from": "iti54:5.1",
+      "to": "iti54:5.1",
+      "en": "This too was said by the Buddha. That's what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti54:5.2",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti54:3.1",
+        "problem": "\"And the path that leads to their ending\" is Sujato's line word for word, and \"all searching\" adds an \"all\" that is not in the Pāli.",
+        "pali": "maggañca khayagāminaṁ; Esanānaṁ khayā bhikkhu",
+        "before": "> \"With a still mind, clearly aware,  \n> a mindful student of the Buddha  \n> understands these searches  \n> and what they come from,\n>\n> where they come to an end,  \n> and the path that leads to their ending.  \n> When all searching has ended, a monk  \n> hungers for nothing. His fires have gone out.\"\n\n*(The last words translate \"parinibbuto,\" from the same root as \"nirvana\": going out, like a flame.)*"
+      }
+    ],
+    "open_questions": [
+      "brahmacariyesanā (2.3): literally \"the search for the holy life.\" Some explain it as the search for a spiritual path, as Sujato does. The commentarial tradition, and the verse of the next sutta (Iti 55), connect it with holding on to views. I kept the literal sense and did not explain it in the text.",
+      "bhavesanā (2.3): \"more existence\" could mean continuing to exist or being reborn in some state. The wording is meant to allow both.",
+      "parinibbuto (4.4): rendered \"his fires have gone out.\" The Pāli has no separate word for \"fires\"; the image comes from the verb. Here it describes a living awakened person, not someone's death. \"Fully at peace\" would be a less pictorial choice.",
+      "arahatā (1.1): rendered \"the fully awakened one\" to avoid an untranslated title. \"The Perfected One\" or \"the Worthy One\" are the usual alternatives. The choice should be the same across all Itivuttaka talks, since they share this opening.",
+      "Brahmacariyesanā: the draft reads it literally as the search for a holy life. The commentarial tradition takes it as a search bound up with wrong views about the holy life, which would explain why it is something to be ended. Should a short note say so, or should the plain wording stand alone?",
+      "Parinibbuto: \"His fires have gone out\" spells out the image of a flame going out, while the Pāli has a single word with no noun for \"fires\". Is this acceptable with the note, or would \"fully quenched\" or \"completely at peace\" be better?"
+    ]
+  }
+}

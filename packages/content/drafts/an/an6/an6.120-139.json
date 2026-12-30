@@ -1,0 +1,87 @@
+{
+  "uid": "an6.120-139",
+  "status": "AI draft, not reviewed",
+  "title": "Twenty Followers Who Saw What Is Beyond Death",
+  "subtitle": "The Buddha names twenty of his followers and the six qualities they share. Told in plain modern English.",
+  "pali_name": "Bhallikādisutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "faith",
+    "freedom",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:50:53.454Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1395,
+    "output_tokens": 4227
+  },
+  "passages": [
+    {
+      "from": "an6.120-139:1.1",
+      "to": "an6.120-139:1.20",
+      "en": "The Buddha said to the monks:\n\n\"Each of these people has six qualities. Each is certain about the Buddha, has seen the deathless, and lives as someone who has experienced it for himself:\n\n1. Bhallika the householder\n2. Sudatta the householder, called Anāthapiṇḍika\n3. Citta the householder, from Macchikāsaṇḍa\n4. Hatthaka of Āḷavī\n5. Mahānāma the Sakyan\n6. Ugga the householder, from Vesālī\n7. Uggata the householder\n8. Sūrambaṭṭha\n9. Jīvaka Komārabhacca\n10. Nakula's father, the householder\n11. Tavakaṇṇika the householder\n12. Pūraṇa the householder\n13. Isidatta the householder\n14. Sandhāna the householder\n15. Vicaya the householder\n16. Vijayamāhika the householder\n17. Meṇḍaka the householder\n18. Vāseṭṭha the lay follower\n19. Ariṭṭha the lay follower\n20. Sāragga the lay follower\n\n*(\"The deathless\" is another name for nirvana. A lay follower is someone who follows the Buddha's teaching without becoming a monk or nun. The original counts this as twenty short talks, one for each person, all with the same words.)*",
+      "pali": "“Chahi, bhikkhave, dhammehi samannāgato bhalliko gahapati …pe… sudatto gahapati anāthapiṇḍiko … citto gahapati macchikāsaṇḍiko … hatthako āḷavako … mahānāmo sakko … uggo gahapati vesāliko … uggato gahapati … sūrambaṭṭho … jīvako komārabhacco … nakulapitā gahapati … tavakaṇṇiko gahapati … pūraṇo gahapati … isidatto gahapati … sandhāno gahapati … vicayo gahapati … vijayamāhiko gahapati … meṇḍako gahapati … vāseṭṭho upāsako … ariṭṭho upāsako … sāraggo upāsako tathāgate niṭṭhaṅgato amataddaso amataṁ sacchikatvā iriyati.",
+      "sujato": "“Mendicants, having six qualities the householders Bhallika … Sudatta Anāthapiṇḍika … Citta of Macchikāsaṇḍa … Hatthaka of Āḷavī … Mahānāma the Sakyan … Ugga of Vesālī … Uggata … Sūrambaṭṭha … Jīvaka Komārabhacca … Nakula’s father … Tavakaṇṇika … Pūraṇa … Isidatta … Sandhāna … Vijaya … Vijayamāhita … Meṇḍaka … the lay followers Vāseṭṭha … Ariṭṭha … and Sāragga are certain about the Realized One, see freedom from death and live having realized freedom from death."
+    },
+    {
+      "from": "an6.120-139:1.21",
+      "to": "an6.120-139:1.22",
+      "en": "\"Which six?\n\n1. Trust in the Buddha that comes from understanding\n2. Trust in the teaching that comes from understanding\n3. Trust in the community that comes from understanding\n4. Noble conduct\n5. Noble knowledge\n6. Noble freedom",
+      "pali": "Katamehi chahi? Buddhe aveccappasādena, dhamme aveccappasādena, saṅghe aveccappasādena, ariyena sīlena, ariyena ñāṇena, ariyāya vimuttiyā.",
+      "sujato": "What six? Experiential confidence in the Buddha, the teaching, and the Saṅgha, and noble ethics, knowledge, and freedom."
+    },
+    {
+      "from": "an6.120-139:1.23",
+      "to": "an6.120-139:1.23",
+      "en": "\"With these six qualities, Sāragga the lay follower is certain about the Buddha, has seen the deathless, and lives as someone who has experienced it for himself.\"",
+      "pali": "Imehi kho, bhikkhave, chahi dhammehi samannāgato sāraggo upāsako tathāgate niṭṭhaṅgato amataddaso amataṁ sacchikatvā iriyatī”ti.",
+      "sujato": "Having these six qualities the lay follower Sāragga is certain about the Realized One, sees freedom from death and lives having realized freedom from death.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an6.120-139:1.24",
+      "pali": "Tevīsatimaṁ."
+    },
+    {
+      "id": "an6.120-139:1.25",
+      "pali": "Sāmaññavaggo dvādasamo."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an6.120-139:1.1",
+        "problem": "Name 15 follows Sujato's \"Vijaya\" where the Pāli given here reads \"Vicaya\"; \"what is beyond death\" can be misread as seeing the afterlife, when amata means the deathless, nirvana; and \"Monks\" is said twice in a row.",
+        "pali": "vicayo gahapati …; amataddaso amataṁ sacchikatvā iriyati",
+        "before": "The Buddha said to the monks:\n\n\"Monks, each of these people has six qualities. Each is certain about the Buddha, has seen what is beyond death, and lives having experienced it for himself:\n\n1. Bhallika the householder\n2. Sudatta the householder, called Anāthapiṇḍika\n3. Citta the householder, from Macchikāsaṇḍa\n4. Hatthaka of Āḷavī\n5. Mahānāma the Sakyan\n6. Ugga the householder, from Vesālī\n7. Uggata the householder\n8. Sūrambaṭṭha\n9. Jīvaka Komārabhacca\n10. Nakula's father, the householder\n11. Tavakaṇṇika the householder\n12. Pūraṇa the householder\n13. Isidatta the householder\n14. Sandhāna the householder\n15. Vijaya the householder\n16. Vijayamāhika the householder\n17. Meṇḍaka the householder\n18. Vāseṭṭha the lay follower\n19. Ariṭṭha the lay follower\n20. Sāragga the lay follower\n\n*(A lay follower is someone who follows the Buddha's teaching without becoming a monk or nun. The original counts this as twenty short talks, one for each person, all with the same words.)*"
+      },
+      {
+        "from": "an6.120-139:1.23",
+        "problem": "\"What is beyond death\" can be misread as the afterlife, and the wording has to match the corrected first passage.",
+        "pali": "amataddaso amataṁ sacchikatvā iriyati",
+        "before": "\"With these six qualities, Sāragga the lay follower is certain about the Buddha, has seen what is beyond death, and lives having experienced it for himself.\""
+      }
+    ],
+    "open_questions": [
+      "Names 15 and 16: the Pāli given here reads 'vicayo' and 'vijayamāhiko', while Sujato has Vijaya and Vijayamāhita. The draft uses Vijaya, taking 'vicayo' as a likely variant or slip, but keeps Vijayamāhika as in the Pāli. Please check both against other editions.",
+      "'Amata' (literally 'the deathless') is translated 'what is beyond death'. Sujato has 'freedom from death'. Should the site settle on one house wording?",
+      "'Aveccappasāda' is translated 'trust that comes from understanding'. It is often rendered 'confirmed', 'unwavering' or 'experiential' confidence. The draft follows the sense of 'avecca' as 'having understood'.",
+      "'Tathāgate niṭṭhaṅgato' is read as being certain about the Buddha. It could also be understood as having reached a conclusion, or fulfilment, in regard to him.",
+      "The Pāli abbreviates the first nineteen talks and closes with Sāragga alone. The draft gives the shared statement once, before the list, and keeps the closing line about Sāragga only.",
+      "Name 15: the Pāli supplied reads \"vicayo\", but Sujato has \"Vijaya\", which may reflect a variant reading. Which spelling should be published?",
+      "The title \"Twenty Followers Who Saw What Is Beyond Death\" has the same problem as the passages: it can sound like seeing the afterlife. If the corrections are accepted, consider \"Twenty Followers Who Saw the Deathless\".",
+      "Amata is rendered here as \"the deathless\", with a note saying it is another name for nirvana. Is that plain enough, or is another house wording preferred?"
+    ]
+  }
+}

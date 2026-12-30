@@ -1,0 +1,84 @@
+{
+  "uid": "ja30",
+  "status": "AI draft, not reviewed",
+  "title": "Don't Envy Munika the Pig",
+  "subtitle": "A four-line verse from the stories of past lives, about a pig who gets better food than you do. Told in plain modern English.",
+  "pali_name": "10. Munikajātaka",
+  "category": "Working with your mind",
+  "tags": [
+    "envy",
+    "food",
+    "death",
+    "simple living"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:29:53.607Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0657,
+    "output_tokens": 1697
+  },
+  "passages": [
+    {
+      "from": "ja30:1.1",
+      "to": "ja30:1.4",
+      "en": "> \"Don't envy Munika.  \n> He's eating the food of the dying.  \n> Eat your chaff and don't fret:  \n> that's a sign of a long life.\"\n\n*(Munika is a pig. In the old commentary's story, he is being fattened up to be killed for a wedding feast. An ox says this to his younger brother, who is jealous of the pig's food.)*",
+      "pali": "“Mā munikassa pihayi, āturannāni bhuñjati; Appossukko bhusaṁ khāda, etaṁ dīghāyulakkhaṇan”ti.",
+      "sujato": "Envy not what is Munika’s, for he eats the food of the terminally ill. Don’t worry, just eat your chaff, this is a mark of long life."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja30:2.1",
+      "pali": "Munikajātakaṁ dasamaṁ."
+    },
+    {
+      "id": "ja30:2.2",
+      "pali": "Kuruṅgavaggo tatiyo."
+    },
+    {
+      "id": "ja30:3.1",
+      "pali": "Tassuddānaṁ"
+    },
+    {
+      "id": "ja30:4.1",
+      "pali": "Kuruṅgassa kukkuragojavaro,"
+    },
+    {
+      "id": "ja30:4.2",
+      "pali": "Puna vāḷavassasirivhayano;"
+    },
+    {
+      "id": "ja30:4.3",
+      "pali": "Mahiḷāmukhanāmanuññavaro,"
+    },
+    {
+      "id": "ja30:4.4",
+      "pali": "Vahate dhura munikena dasāti."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ja30:1.1",
+        "problem": "\"Just eat your chaff\" repeats Sujato's wording, with a \"just\" that the Pāli doesn't have, and \"the sign\" makes the chaff the one sign of long life where the Pāli only calls it a mark of it.",
+        "pali": "Appossukko bhusaṁ khāda, etaṁ dīghāyulakkhaṇan",
+        "before": "> \"Don't envy Munika.  \n> He's eating the food of the dying.  \n> Don't fret. Just eat your chaff:  \n> it's the sign of a long life.\"\n\n*(Munika is a pig. In the old commentary's story, he is being fattened up to be killed for a wedding feast. An ox says this to his younger brother, who is jealous of the pig's food.)*"
+      }
+    ],
+    "open_questions": [
+      "The source gives only the verse. It does not name the speaker or the listener. The note about the pig, the wedding feast and the two oxen comes from the Jātaka commentary, recalled from general knowledge and not checked against its text. Should the note stay, or should the verse stand alone?",
+      "āturannāni is literally 'foods of the sick or afflicted'. I followed the commentary's sense, food given to one who is about to die, which agrees with Sujato's 'terminally ill'. 'Food of the sick' would be the more literal choice.",
+      "appossukko means 'unconcerned, with few worries'. I read it as advice to the listener ('Don't fret'), as Sujato does. It could also be rendered 'be content'.",
+      "\"āturannāni\" is literally \"food of the sick or afflicted\". The draft's \"food of the dying\" follows the commentary, which takes it as food eaten before death. Is that the reading to keep?"
+    ]
+  }
+}

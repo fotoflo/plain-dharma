@@ -1,0 +1,59 @@
+{
+  "uid": "an4.146",
+  "status": "AI draft, not reviewed",
+  "title": "Four Times",
+  "subtitle": "A very short talk listing four things that each have their right time. Told in plain modern English.",
+  "pali_name": "Paṭhamakālasutta",
+  "category": "Meditation",
+  "tags": [
+    "meditation",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:16:29.996Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0695,
+    "output_tokens": 1884
+  },
+  "passages": [
+    {
+      "from": "an4.146:1.1",
+      "to": "an4.146:1.4",
+      "en": "The Buddha said to the monks:\n\n\"There are four times. Which four?\n\n1. The right time to listen to the teaching\n2. The right time to talk the teaching over\n3. The right time to examine things closely\n4. The right time to see deeply into things\n\n\"Those are the four times.\"",
+      "pali": "“Cattārome, bhikkhave, kālā. Katame cattāro? Kālena dhammassavanaṁ, kālena dhammasākacchā, kālena sammasanā, kālena vipassanā— Ime kho, bhikkhave, cattāro kālā”ti.",
+      "sujato": "“Mendicants, there are these four times. What four? A time for listening to the teaching, a time for discussing the teaching, a time for serenity, and a time for discernment. These are the four times.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.146:1.5",
+      "pali": "Chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.146:1.1",
+        "problem": "The first two list items and the closing line repeat Sujato's wording exactly, and \"a time for\" is weaker than kālena, which means doing each thing at the right time; \"Monks\" also repeats the line that introduces the speech.",
+        "pali": "Kālena dhammassavanaṁ, kālena dhammasākacchā, kālena sammasanā, kālena vipassanā",
+        "before": "The Buddha said to the monks:\n\n\"Monks, there are these four times. Which four?\n\n1. A time for listening to the teaching\n2. A time for discussing the teaching\n3. A time for examining things closely\n4. A time for seeing deeply into things\n\n\"These are the four times.\""
+      }
+    ],
+    "open_questions": [
+      "Item 3 (1.3): the Pāli supplied reads sammasanā, 'examining' or 'exploring thoroughly', and the draft follows it. Sujato's 'serenity' fits a different word, samatha (calm), which is commonly paired with vipassanā. He may be following a variant reading, but I haven't checked the editions. If you prefer samatha, change item 3 to 'A time for calming the mind'.",
+      "Item 4 (1.3): vipassanā is given as 'seeing deeply into things' to keep it separate from the house phrase 'seeing clearly', which is used for the first step of the eightfold path. Please confirm this wording for use in other talks.",
+      "The opening line 'The Buddha said to the monks:' is not in the supplied segments. It was added to match the published short talks, and the speaker is implied by the address to the monks.",
+      "Third item: the Pāli given here reads sammasanā (examining, exploring), but Sujato's \"serenity\" suggests he is following a reading samatha (calm), which would make the familiar pair samatha and vipassanā. The translation follows the printed Pāli. Should it stay \"examine things closely\", or become \"calm the mind\"?",
+      "Kālena can mean \"at the right time\" or \"from time to time\". \"The right time\" is used here because the talk calls these four \"times\" (kālā). Is that the better reading?"
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "uid": "ud7.8",
+  "status": "AI draft, not reviewed",
+  "title": "Always Aware of the Body",
+  "subtitle": "The Buddha sees a monk sitting in meditation and speaks a short verse about getting free of craving. Told in plain modern English.",
+  "pali_name": "Kaccānasutta",
+  "category": "Meditation",
+  "tags": [
+    "mindfulness",
+    "body",
+    "not-self",
+    "craving",
+    "meditation"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:18:24.925Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0949,
+    "output_tokens": 2509
+  },
+  "passages": [
+    {
+      "from": "ud7.8:1.1",
+      "to": "ud7.8:1.3",
+      "en": "The Buddha was staying near Sāvatthī, in Jeta's Grove, the monastery Anāthapiṇḍika had given. The monk Mahākaccāna was sitting not far from him, with his legs crossed and his back straight. He was mindful of the body, and that mindfulness was firmly set up within him, right in front of him.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena āyasmā mahākaccāno bhagavato avidūre nisinno hoti pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya kāyagatāya satiyā ajjhattaṁ parimukhaṁ sūpaṭṭhitāya.",
+      "sujato": "So I have heard. At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Now at that time Venerable Mahākaccāna was sitting not far from the Buddha, cross-legged, with his body straight and mindfulness of the body well-established internally on the present."
+    },
+    {
+      "from": "ud7.8:2.1",
+      "to": "ud7.8:3.1",
+      "en": "The Buddha saw him sitting there like that. He understood what it meant, and he spoke this verse from the heart:",
+      "pali": "Addasā kho bhagavā āyasmantaṁ mahākaccānaṁ avidūre nisinnaṁ pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya kāyagatāya satiyā ajjhattaṁ parimukhaṁ sūpaṭṭhitāya. Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi:",
+      "sujato": "The Buddha saw him meditating there. Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment:"
+    },
+    {
+      "from": "ud7.8:4.1",
+      "to": "ud7.8:4.6",
+      "en": "> \"Suppose someone is always mindful,  \n> with the body constantly in mind:  \n> 'It might not exist, and it might not be mine.  \n> It won't exist, and it won't be mine.'  \n> Staying with that, step by step,  \n> they'd cross beyond craving in time.\"",
+      "pali": "“Yassa siyā sabbadā sati, Satataṁ kāyagatā upaṭṭhitā; No cassa no ca me siyā, Na bhavissati na ca me bhavissati; Anupubbavihāri tattha so, Kāleneva tare visattikan”ti.",
+      "sujato": "“Their mindfulness would always be established in the body, constant: ‘It might not be, and it might not be mine, It will not be, and it will not be mine.’ Meditating stage by stage on that, in time they’d cross over clinging.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud7.8:4.7",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "ud7.8:4.1",
+        "problem": "\"Might see\" is added: the Pāli has no verb of seeing, and siyā belongs with the mindfulness; the two quoted lines also repeat Sujato's wording exactly.",
+        "pali": "Yassa siyā sabbadā sati, Satataṁ kāyagatā upaṭṭhitā; No cassa no ca me siyā, Na bhavissati na ca me bhavissati",
+        "before": "> \"Someone who is always mindful,  \n> constantly aware of the body, might see:  \n> 'It might not be, and it might not be mine.  \n> It will not be, and it will not be mine.'  \n> Staying with that, step by step,  \n> in time they'd cross beyond craving.\""
+      }
+    ],
+    "open_questions": [
+      "4.3-4.4 (no cassa no ca me siyā, na bhavissati na ca me bhavissati): this terse formula is much disputed, and versions of it differ across the canon. It can be read as 'It might not be, and it might not be mine; it will not be, and it will not be mine' (followed here), or as a conditional: 'If it had not been, it would not be mine; if it will not be, it will not be mine.' The commentary takes it conditionally, in terms of past defilements and kamma and their future results. The Pāli does not say what 'it' is, so the translation leaves it open.",
+      "4.2-4.3: the Pāli has no verb introducing the formula. 'Might see' was added so that the quoted lines can be followed as what the mindful person reflects on.",
+      "1.3 (ajjhattaṁ parimukhaṁ): parimukhaṁ is literally 'around or in front of the face' and is variously taken as 'in front', 'to the fore' or 'in the present'. The translation keeps both 'within' and 'in front'.",
+      "4.6 (visattikā): literally something like 'clinging' or 'entanglement', and a standard synonym for taṇhā. It is translated 'craving' to match the house word; Sujato has 'clinging'.",
+      "1.2 (anāthapiṇḍikassa ārāme): literally 'Anāthapiṇḍika's monastery'. 'Had given' rests on the well-known story of his donation, not on this text.",
+      "No cassa no ca me siyā, na bhavissati na ca me bhavissati is a terse and disputed formula. It can be read as plain statements (\"It might not exist, and it might not be mine\"), as here, or as conditionals (\"If it had not been, it would not be mine; if it will not be, it will not be mine\"). Which reading should the site use, and should it match other talks where the formula appears?",
+      "Anupubbavihāri tattha so is translated loosely as \"staying with that, step by step\". It could refer more specifically to someone who moves through successive stages of meditation or insight. Is the general wording enough?",
+      "Kāleneva is read as \"in time\". It could also mean \"at the right time\", that is, when the path is reached. Which is better here?"
+    ]
+  }
+}

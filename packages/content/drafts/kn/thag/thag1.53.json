@@ -1,0 +1,60 @@
+{
+  "uid": "thag1.53",
+  "status": "AI draft, not reviewed",
+  "title": "Valliya's Hut in the Rain",
+  "subtitle": "A short poem by Valliya, one of the early monks, about sitting out the rain in a snug hut. Told in plain modern English.",
+  "pali_name": "Valliyattheragāthā",
+  "category": "Monks and nuns",
+  "tags": [
+    "simple living",
+    "solitude",
+    "nature"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:10:42.982Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0632,
+    "output_tokens": 1558
+  },
+  "passages": [
+    {
+      "from": "thag1.53:1.1",
+      "to": "thag1.53:1.4",
+      "en": "> \"The sky is raining, like a song sung well.  \n> My little hut has a good roof. It's comfortable, and the wind stays out.  \n> I live in it with care.  \n> So go ahead and rain, sky, if you want to.\"",
+      "pali": "“Vassati devo yathā sugītaṁ, Channā me kuṭikā sukhā nivātā; Tassaṁ viharāmi appamatto, Atha ce patthayasi pavassa devā”ti.",
+      "sujato": "The heavens rain like a sweet song; my hut is roofed and pleasant, sheltered from the wind. I meditate there, diligent: so rain forth, heavens, if you wish."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.53:1.5",
+      "pali": "… Valliyo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.53:1.1",
+        "problem": "\"With care, never careless\" says the single word appamatto twice, adding a phrase the Pāli does not have.",
+        "pali": "Tassaṁ viharāmi appamatto",
+        "before": "> \"The sky is raining, like a song sung well.  \n> My little hut has a good roof. It's comfortable, and the wind stays out.  \n> I live in it with care, never careless.  \n> So go ahead and rain, sky, if you want to.\""
+      }
+    ],
+    "open_questions": [
+      "\"Deva\" can mean the sky, the rain, or the god who sends the rain. The poem speaks to it directly in the last line. I used \"sky\" in both places so the reader can tell it is the same one; \"god\" is also possible.",
+      "\"Viharāmi appamatto\" literally means \"I live (or stay) careful, not negligent.\" Sujato takes it as meditating. I kept the wider sense, since the Pāli doesn't name meditation here.",
+      "The Pāli of the verse doesn't name its speaker. The name Valliya comes from the title line, so I put it only in the title and subtitle. The collection has more than one poem under this name, and Sujato labels this one \"1st\", so the titles may need to be told apart.",
+      "Deva (1.1, 1.4) can mean the sky, the rain, or the rain god, and in 1.4 it is spoken to directly. The draft uses \"sky\" both times. Should the god be mentioned, perhaps in a note?",
+      "The subtitle says Valliya is \"sitting out the rain\", but the poem only says he lives (viharāmi) in the hut with care, and does not mention sitting or waiting for the rain to stop. Consider \"about living in a snug hut while it rains\"."
+    ]
+  }
+}

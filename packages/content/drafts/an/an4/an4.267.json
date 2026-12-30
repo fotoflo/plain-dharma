@@ -1,0 +1,67 @@
+{
+  "uid": "an4.267",
+  "status": "AI draft, not reviewed",
+  "title": "Four Ways to Be Part of a Lie",
+  "subtitle": "Four things about lying that lead to hell, and four that lead to heaven. Told in plain modern English.",
+  "pali_name": "Musāvādīsutta",
+  "category": "Everyday life",
+  "tags": [
+    "honesty",
+    "speech",
+    "heaven and hell",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:24:37.714Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0741,
+    "output_tokens": 2013
+  },
+  "passages": [
+    {
+      "from": "an4.267:1.1",
+      "to": "an4.267:1.1",
+      "en": "The Buddha said to the monks:\n\n\"Someone with four qualities ends up in hell, as surely as if they'd been carried there and put down. Which four?\n\n1. They tell lies themselves.\n2. They get other people to lie.\n3. They approve of lying.\n4. They praise lying.\n\n\"Someone with these four qualities ends up in hell, as surely as if they'd been carried there and put down.",
+      "pali": "…pe… Attanā ca musāvādī hoti, parañca musāvāde samādapeti, musāvāde ca samanuñño hoti, musāvādassa ca vaṇṇaṁ bhāsati—imehi kho …pe….",
+      "sujato": "“… They themselves lie …"
+    },
+    {
+      "from": "an4.267:2.1",
+      "to": "an4.267:2.1",
+      "en": "\"And someone with four qualities ends up in heaven, as surely as if they'd been carried there and put down. Which four?\n\n1. They don't tell lies themselves.\n2. They get other people not to lie.\n3. They approve of not lying.\n4. They praise not lying.\n\n\"Someone with these four qualities ends up in heaven, as surely as if they'd been carried there and put down.\"",
+      "pali": "Attanā ca musāvādā paṭivirato hoti, parañca musāvādā veramaṇiyā samādapeti, musāvādā veramaṇiyā ca samanuñño hoti, musāvādā veramaṇiyā ca vaṇṇaṁ bhāsati—imehi …pe….",
+      "sujato": "… They don’t themselves lie …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an4.267:2.2",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an4.267:2.1",
+        "problem": "\"Get other people to stop lying\" implies those people were already lying, but the Pāli only says they urge others to refrain from lying, the exact opposite of getting others to lie.",
+        "pali": "parañca musāvādā veramaṇiyā samādapeti",
+        "before": "\"And someone with four qualities ends up in heaven, as surely as if they'd been carried there and put down. Which four?\n\n1. They don't tell lies themselves.\n2. They get other people to stop lying.\n3. They approve of not lying.\n4. They praise not lying.\n\n\"Someone with these four qualities ends up in heaven, as surely as if they'd been carried there and put down.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli here gives only the four items in each half and marks the rest with …pe…. The opening, the 'Which four?' questions, and the closing lines about hell and heaven are filled in from memory of the full pattern at the start of this chapter (AN 4.264). That text wasn't supplied, so please check the frame against it.",
+      "'As surely as if they'd been carried there and put down' renders the chapter's stock phrase yathābhataṁ nikkhitto, which is part of the abbreviated text. It is usually taken to mean 'as if carried off and placed there'; 'as surely as' makes the point of the comparison explicit.",
+      "Samanuññо hoti is translated as 'approve of'. It can also mean consenting to or going along with the act.",
+      "The Pāli here abbreviates the opening and closing with …pe…. The draft fills in the hell and heaven frame (yathābhataṁ nikkhitto evaṁ niraye / evaṁ sagge) from the first talk in this series, AN 4.264. Please confirm that this is the right text to restore, including the opening address to the monks."
+    ]
+  }
+}

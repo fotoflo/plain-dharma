@@ -1,0 +1,53 @@
+{
+  "uid": "ja8",
+  "status": "AI draft, not reviewed",
+  "title": "Getting There Without Hurrying",
+  "subtitle": "A four-line verse to a chief about hopes that come true without rushing, from the stories of the Buddha's past lives. Told in plain modern English.",
+  "pali_name": "8. Gāmaṇijātaka",
+  "category": "Working with your mind",
+  "tags": [
+    "patience"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:28:52.538Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0709,
+    "output_tokens": 1989
+  },
+  "passages": [
+    {
+      "from": "ja8:1.1",
+      "to": "ja8:1.4",
+      "en": "> \"Even for people who don't rush,  \n> the result they hope for comes.  \n> My holy life has borne its fruit.  \n> Know this, chief.\"",
+      "pali": "“Api ataramānānaṁ, phalāsāva samijjhati; Vipakkabrahmacariyosmi, evaṁ jānāhi gāmaṇī”ti.",
+      "sujato": "Even though they do not hurry, one who hopes for the fruit succeeds. I am one whose spiritual life has ripened: know this, chief."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ja8:2.1",
+      "pali": "Gāmaṇijātakaṁ aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Gāmaṇi: translated as 'chief', its ordinary meaning. The traditional commentary's story treats it as the name of a prince, Gāmaṇi, so the last line could instead read 'Know this, Gāmaṇi.'",
+      "Speaker: the verse doesn't say who is talking. In the commentary's story, as I recall it, Prince Gāmaṇi speaks the verse, inspired by his teacher's advice, which would make the last line an address to himself. This should be checked against the commentary. The translation leaves the speaker unnamed.",
+      "Vipakkabrahmacariyosmi: literally 'I am one whose holy life has ripened'. In the commentary's story, brahmacariya is explained in terms of the prince's good conduct and its reward, not necessarily a monk's life. 'Holy life' keeps the literal sense and matches the wording in the published talks.",
+      "Phalāsāva: read as phalāsā ('hope for the fruit') plus eva or va for emphasis, so literally 'the hope for the fruit succeeds'. Sujato makes the person who hopes the subject. The meaning is nearly the same.",
+      "The source given is only the verse. The prose story belongs to the commentary, so it has not been added. The site may want a separate note telling readers that the verse comes from a longer story.",
+      "ja8:1.4 'gāmaṇi': is this the title 'chief' or a name? As I recall the commentary's story (it is not in the text supplied, so please check it), the speaker is Prince Gāmaṇi, who has just won the kingdom and is addressing himself. If you follow that, the last line could read 'Know this, Gāmaṇi,' and the subtitle's 'to a chief' would need to change too. The verse alone supports 'chief', so I left it.",
+      "ja8:1.3 'vipakkabrahmacariyosmi' literally means 'I am one whose holy life has ripened'. The draft's 'has borne its fruit' keeps the sense, but it uses a fruit image where the Pāli has 'ripened', while 'phala' (fruit) in 1.2 becomes 'result'. Would 'My holy life has ripened' be better? Also, does 'brahmacariya' here mean the religious life in general or, as the commentary's story may suggest, good conduct under a teacher's guidance?"
+    ]
+  }
+}

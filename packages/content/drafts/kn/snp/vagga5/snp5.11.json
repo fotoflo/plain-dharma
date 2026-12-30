@@ -1,0 +1,77 @@
+{
+  "uid": "snp5.11",
+  "status": "AI draft, not reviewed",
+  "title": "Kappa Asks for an Island",
+  "subtitle": "A man named Kappa asks the Buddha where to find safety from old age and death. Told in plain modern English.",
+  "pali_name": "Kappamāṇavapucchā",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "aging",
+    "death"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:04:29.576Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0946,
+    "output_tokens": 2361
+  },
+  "passages": [
+    {
+      "from": "snp5.11:1.1",
+      "to": "snp5.11:1.7",
+      "en": "Kappa said:\n\n> \"People are standing in the middle of the water.  \n> A terrifying flood has come,  \n> and old age and death have overtaken them.  \n> Sir, tell me of an island for them.  \n> Describe an island to me,  \n> so that this won't happen again.\"",
+      "pali": "“Majjhe sarasmiṁ tiṭṭhataṁ, (iccāyasmā kappo) Oghe jāte mahabbhaye; Jarāmaccuparetānaṁ, Dīpaṁ pabrūhi mārisa; Tvañca me dīpamakkhāhi, Yathāyidaṁ nāparaṁ siyā”.",
+      "sujato": "“For those overwhelmed by old age and death,” said Venerable Kappa, “stuck mid-stream as the terrifying flood arises, tell me an island, good fellow. Explain to me an island so this may occur no further.”"
+    },
+    {
+      "from": "snp5.11:2.1",
+      "to": "snp5.11:2.5",
+      "en": "The Buddha said:\n\n> \"People are standing in the middle of the water.  \n> A terrifying flood has come,  \n> and old age and death have overtaken them.  \n> Kappa, I'll tell you of an island for them.",
+      "pali": "“Majjhe sarasmiṁ tiṭṭhataṁ, (kappāti bhagavā) Oghe jāte mahabbhaye; Jarāmaccuparetānaṁ, Dīpaṁ pabrūmi kappa te.",
+      "sujato": "“For those overwhelmed by old age and death,” replied the Buddha, “stuck mid-stream as the terrifying flood arises, I shall tell you an island, Kappa."
+    },
+    {
+      "from": "snp5.11:3.1",
+      "to": "snp5.11:3.4",
+      "en": "> \"Owning nothing, holding on to nothing:  \n> this is the island, and there is no other.  \n> I call it nirvana,  \n> the end of old age and death.",
+      "pali": "Akiñcanaṁ anādānaṁ, etaṁ dīpaṁ anāparaṁ; Nibbānaṁ iti naṁ brūmi, jarāmaccuparikkhayaṁ.",
+      "sujato": "Having nothing, taking nothing: this is the island with nothing further. I call it extinguishment, the ending of old age and death."
+    },
+    {
+      "from": "snp5.11:4.1",
+      "to": "snp5.11:4.4",
+      "en": "> \"Those who have understood this, and are mindful,  \n> are fully at peace in this very life.  \n> They don't fall under Māra's power.  \n> They aren't Māra's servants.\"\n\n*(Māra is the tempter in these talks, the one who tries to keep people from waking up.)*",
+      "pali": "Etadaññāya ye satā, Diṭṭhadhammābhinibbutā; Na te māravasānugā, Na te mārassa paddhagū”ti.",
+      "sujato": "Those who have fully understood this, mindful, are quenched in this very life. They don’t fall under Māra’s sway, nor are they his footmen.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "snp5.11:4.5",
+      "pali": "Kappamāṇavapucchā dasamā."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "1.7 \"yathāyidaṁ nāparaṁ siyā\": \"this\" is not specified. I read it as this suffering (the flood, old age and death) not happening again, as Sujato does. It could also mean \"so that there is no other island like it\".",
+      "3.2 \"anāparaṁ\": I read \"there is no other (island)\". Sujato reads \"with nothing further\", meaning nothing lies beyond it. Both are possible.",
+      "1.1 \"sarasmiṁ\": literally \"in the lake\" or \"in the stream\". The commentarial tradition takes it as the round of rebirth. I used \"water\" to fit both senses and left the image unexplained.",
+      "3.1 \"akiñcanaṁ\": literally \"having nothing\". The tradition takes it as having no greed, hatred or confusion, as well as no possessions. \"Owning nothing\" may sound too purely material.",
+      "4.2 \"abhinibbutā\": literally \"quenched\", related to the word nirvana. \"Fully at peace\" is plainer but loses that link.",
+      "4.4 \"paddhagū\": a rare word, with variant spellings in some editions. I took it as \"servants\" or \"attendants\", close to Sujato's \"footmen\".",
+      "snp5.11:3.2 \"anāparaṁ\": the draft reads it as \"there is no other\" (no other island besides this one), which fits the old commentary. It could also mean \"with nothing further\", echoing \"nāparaṁ siyā\" in 1.7. Which should the text follow?",
+      "snp5.11:4.2 \"diṭṭhadhammābhinibbutā\": \"fully at peace in this very life\" is a sound plain rendering, but it hides the link between \"abhinibbutā\" (fully quenched) and \"nibbānaṁ\" in 3.3. Would \"have reached nirvana in this very life\" be better?"
+    ]
+  }
+}

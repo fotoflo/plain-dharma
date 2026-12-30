@@ -1,0 +1,95 @@
+{
+  "uid": "sn35.54",
+  "status": "AI draft, not reviewed",
+  "title": "How the Chains Fall Away",
+  "subtitle": "A monk asks the Buddha what he has to know and see to be rid of the chains that bind him. Told in plain modern English.",
+  "pali_name": "Saṁyojanappahānasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "freedom",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:51:59.695Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.092,
+    "output_tokens": 2269
+  },
+  "passages": [
+    {
+      "from": "sn35.54:1.1",
+      "to": "sn35.54:1.1",
+      "en": "A monk asked the Buddha, \"Sir, how do you have to know and see things for the chains to fall away?\"\n\n*(The chains are often called the fetters: what keeps people tied to being born again and again.)*",
+      "pali": "“Kathaṁ nu kho, bhante, jānato, kathaṁ passato, saṁyojanā pahīyantī”ti?",
+      "sujato": "“Sir, how does one know and see so that the fetters are given up?”"
+    },
+    {
+      "from": "sn35.54:1.2",
+      "to": "sn35.54:1.6",
+      "en": "\"When you know and see that the eye doesn't last, monk, the chains fall away.\n\n\"When you know and see that the things you see don't last, the chains fall away. It's the same with the awareness that comes with seeing, and with the contact between the eye and what it sees. And it's the same with whatever you feel because of that contact, whether it's pleasant, painful, or neutral. When you know and see that this doesn't last either, the chains fall away.",
+      "pali": "“Cakkhuṁ kho, bhikkhu, aniccato jānato passato saṁyojanā pahīyanti. Rūpe … cakkhuviññāṇaṁ … cakkhusamphassaṁ … yampidaṁ cakkhusamphassapaccayā uppajjati vedayitaṁ sukhaṁ vā dukkhaṁ vā adukkhamasukhaṁ vā tampi aniccato jānato passato saṁyojanā pahīyanti.",
+      "sujato": "“Mendicant, knowing and seeing the eye as impermanent, the fetters are given up …”"
+    },
+    {
+      "from": "sn35.54:1.7",
+      "to": "sn35.54:1.10",
+      "en": "\"It's the same with the ear and sounds, the nose and smells, the tongue and tastes, and the body and what it touches. It's the same with the awareness that comes with each of them, with the contact, and with whatever you feel because of that contact.",
+      "pali": "Sotaṁ … ghānaṁ … jivhaṁ … kāyaṁ …",
+      "sujato": ""
+    },
+    {
+      "from": "sn35.54:1.11",
+      "to": "sn35.54:1.15",
+      "en": "\"And it's the same with the mind, with thoughts, with the awareness that comes with thinking, and with the contact between the mind and its thoughts. It's the same with whatever you feel because of that contact, whether it's pleasant, painful, or neutral. When you know and see that this doesn't last either, the chains fall away.",
+      "pali": "manaṁ … dhamme … manoviññāṇaṁ … manosamphassaṁ … yampidaṁ manosamphassapaccayā uppajjati vedayitaṁ sukhaṁ vā dukkhaṁ vā adukkhamasukhaṁ vā tampi aniccato jānato passato saṁyojanā pahīyanti.",
+      "sujato": ""
+    },
+    {
+      "from": "sn35.54:1.16",
+      "to": "sn35.54:1.16",
+      "en": "\"When you know and see like this, monk, the chains fall away.\"",
+      "pali": "Evaṁ kho, bhikkhu, jānato evaṁ passato saṁyojanā pahīyantī”ti.",
+      "sujato": ""
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn35.54:1.17",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn35.54:1.1",
+        "problem": "The monk asks how one must know and see, not what one must know and see, and the answer (\"as impermanent\") is about the way of seeing.",
+        "pali": "Kathaṁ nu kho, bhante, jānato, kathaṁ passato",
+        "before": "A monk asked the Buddha, \"Sir, what do you have to know and see for the chains to fall away?\"\n\n*(The chains are often called the fetters: what keeps people tied to being born again and again.)*"
+      },
+      {
+        "from": "sn35.54:1.16",
+        "problem": "The closing line says that the chains fall away when you know and see in this way, answering the \"how\" of the question, but the draft turns it into \"what you have to know\".",
+        "pali": "Evaṁ kho, bhikkhu, jānato evaṁ passato saṁyojanā pahīyantī",
+        "before": "\"That's what you have to know and see, monk, for the chains to fall away.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli gives no setting and names no speakers. The opening 'A monk asked the Buddha' is inferred from the forms of address 'bhante' and 'bhikkhu' and from the neighbouring talks in this chapter.",
+      "'Saṁyojanā' is translated as 'chains', matching 'you've broken the chains' in 'How to Stop Bad Thoughts'. The usual English term is 'fetters', given once in the note. The note's short explanation comes from general usage, not from this talk.",
+      "'Pahīyanti' is passive: 'are given up' or 'are abandoned'. 'Fall away' reads naturally but makes the giving up sound a little less deliberate. Is that acceptable?",
+      "'Dhamme' as the object of the mind is translated as 'thoughts', following the published Fire Sermon. The Pāli term is broader and covers anything the mind can be aware of.",
+      "The Pāli abbreviates the ear, nose, tongue and body to one word each. Their objects, awareness, contact and feelings have been filled in from the full pattern given for the eye and the mind.",
+      "The subtitle has the same slip as the first passage: \"what he has to know and see to be rid of the chains that bind him\" makes a general \"how\" question into a personal \"what\" question. Suggested: \"A monk asks the Buddha how to know and see so that the chains fall away. Told in plain modern English.\""
+    ]
+  }
+}

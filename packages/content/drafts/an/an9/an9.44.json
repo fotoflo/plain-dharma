@@ -1,0 +1,78 @@
+{
+  "uid": "an9.44",
+  "status": "AI draft, not reviewed",
+  "title": "Freed by Wisdom",
+  "subtitle": "One monk asks another what the Buddha meant by someone who is \"freed by wisdom.\" Told in plain modern English.",
+  "pali_name": "Paññāvimuttasutta",
+  "category": "Meditation",
+  "tags": [
+    "wisdom",
+    "freedom",
+    "meditation",
+    "focus"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T04:41:50.947Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1071,
+    "output_tokens": 3154
+  },
+  "passages": [
+    {
+      "from": "an9.44:1.1",
+      "to": "an9.44:1.2",
+      "en": "\"Friend, people talk about someone being 'freed by wisdom,'\" one monk said to another. \"What did the Buddha say it takes to be freed by wisdom?\"",
+      "pali": "“‘Paññāvimutto, paññāvimutto’ti, āvuso, vuccati. Kittāvatā nu kho, āvuso, paññāvimutto vutto bhagavatā”ti?",
+      "sujato": "“Reverend, they speak of one ‘freed by wisdom’. What is the one freed by wisdom that the Buddha spoke of?”"
+    },
+    {
+      "from": "an9.44:2.1",
+      "to": "an9.44:2.3",
+      "en": "\"Take a monk, friend, who has stepped back from the pleasures of the senses and from everything harmful in the mind. He enters the first stage of deep stillness and stays there. There is still thinking in it, and there is the joy and ease that come from stepping back. And he understands that stage with wisdom. The Buddha called even this much being freed by wisdom, in a limited sense.\n\n\"Then he goes further, one stage at a time. He enters each of these and stays there:\n\n1. The second stage of deep stillness\n2. The third stage\n3. The fourth stage\n4. The state of endless space\n5. The state of endless awareness\n6. The state of nothing at all\n7. The state of neither perceiving nor not perceiving\n\n\"Each time, he understands that state with wisdom. And each time, the Buddha called even this much being freed by wisdom, in a limited sense.",
+      "pali": "“Idhāvuso, bhikkhu vivicceva kāmehi …pe… paṭhamaṁ jhānaṁ upasampajja viharati, paññāya ca naṁ pajānāti. Ettāvatāpi kho, āvuso, paññāvimutto vutto bhagavatā pariyāyena …pe….",
+      "sujato": "“First, take a mendicant who, quite secluded from sensual pleasures … enters and remains in the first absorption. And they understand that with wisdom. To this extent the Buddha spoke of the one freed by wisdom in a qualified sense. …"
+    },
+    {
+      "from": "an9.44:3.1",
+      "to": "an9.44:3.3",
+      "en": "\"Then, friend, a monk goes completely beyond the state of neither perceiving nor not perceiving. He enters the state where perceiving and feeling stop, and he stays there. He sees with wisdom, and everything that pollutes his mind comes to an end. And he understands that state with wisdom. This much, friend, the Buddha called being freed by wisdom in the full sense.\"",
+      "pali": "Puna caparaṁ, āvuso, bhikkhu sabbaso nevasaññānāsaññāyatanaṁ samatikkamma saññāvedayitanirodhaṁ upasampajja viharati, paññāya cassa disvā āsavā parikkhīṇā honti, paññāya ca naṁ pajānāti. Ettāvatāpi kho, āvuso, paññāvimutto vutto bhagavatā nippariyāyenā”ti.",
+      "sujato": "Furthermore, take a mendicant who, going totally beyond the dimension of neither perception nor non-perception, enters and remains in the cessation of perception and feeling. And, having seen with wisdom, their defilements come to an end. And they understand that with wisdom. To this extent the Buddha spoke of the one freed by wisdom in a definitive sense.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an9.44:3.4",
+      "pali": "Tatiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an9.44:3.1",
+        "problem": "\"With no limits on it\" is an added gloss that could be misheard as describing the freedom itself, and the repeated \"this much\" (ettāvatā) that ties this step to the earlier ones was dropped.",
+        "pali": "Ettāvatāpi kho, āvuso, paññāvimutto vutto bhagavatā nippariyāyena",
+        "before": "\"Then, friend, a monk goes completely beyond the state of neither perceiving nor not perceiving. He enters the state where perceiving and feeling stop, and he stays there. He sees with wisdom, and everything that pollutes his mind comes to an end. And he understands that state with wisdom. This is what the Buddha called being freed by wisdom in the full sense, with no limits on it.\""
+      }
+    ],
+    "open_questions": [
+      "The Pāli names neither speaker. The neighbouring talk AN 9.42 is a conversation in which Udāyī questions Ānanda, and this one probably continues it. I wrote only \"one monk said to another\" because the names are not in this text. Should they be added?",
+      "The Pāli abbreviates everything between the first jhāna and the ending of perception and feeling (…pe…). I filled in the standard sequence: the second to fourth jhānas and the four formless states. I also filled in the abbreviated first jhāna formula from its standard wording.",
+      "Pariyāyena and nippariyāyena are translated as \"in a limited sense\" and \"in the full sense, with no limits on it.\" Pariyāyena could also be read as \"in a way\" or \"in a manner of speaking.\"",
+      "Āsavā (often \"defilements\" or \"taints\") has no house word. I used \"everything that pollutes his mind.\"",
+      "In paññāya ca naṁ pajānāti, \"it\" (naṁ) is taken to mean the state just reached. In the last round it could also include the ending of the āsavas.",
+      "The Pāli of this sutta names no speakers. The neighbouring AN 9.42 is a conversation between Udāyī and Ānanda, and this one probably continues it. Should the talk name them, or keep \"one monk said to another\"?",
+      "The Pāli abbreviates the middle stages with …pe…. The draft fills in the second to fourth jhānas and the four formless states, following the standard sequence. Please confirm that this is the intended expansion.",
+      "In 3.1, \"paññāya cassa disvā āsavā parikkhīṇā honti\" can be read as seeing with wisdom and so ending the āsavas, or as the āsavas being ended for one who has seen with wisdom. The draft leaves the causal link loose. Is that the best choice?"
+    ]
+  }
+}

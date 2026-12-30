@@ -1,0 +1,61 @@
+{
+  "uid": "an3.81",
+  "status": "AI draft, not reviewed",
+  "title": "Three Things a Monk Has to Do",
+  "subtitle": "The Buddha names the three kinds of training that make up a monk's work. Told in plain modern English.",
+  "pali_name": "Samaṇasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "effort",
+    "focus",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:39:24.358Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0631,
+    "output_tokens": 1224
+  },
+  "passages": [
+    {
+      "from": "an3.81:1.1",
+      "to": "an3.81:1.4",
+      "en": "\"Monks, there are three things that are a holy man's work, three things a holy man has to do. Which three?\n\n1. Taking up the training in higher conduct\n2. Taking up the training in the higher mind\n3. Taking up the training in higher wisdom\n\n\"Those are the three things that are a holy man's work, the three things he has to do.",
+      "pali": "“Tīṇimāni, bhikkhave, samaṇassa samaṇiyāni samaṇakaraṇīyāni. Katamāni tīṇi? Adhisīlasikkhāsamādānaṁ, adhicittasikkhāsamādānaṁ, adhipaññāsikkhāsamādānaṁ— imāni kho, bhikkhave, tīṇi samaṇassa samaṇiyāni samaṇakaraṇīyāni.",
+      "sujato": "“Mendicants, there are three duties of an ascetic. What three? Undertaking the training in the higher ethics, the higher mind, and the higher wisdom. These are the three duties of an ascetic."
+    },
+    {
+      "from": "an3.81:2.1",
+      "to": "an3.81:2.3",
+      "en": "\"So train yourselves like this, monks: 'We'll be really eager to take up the training in higher conduct. We'll be really eager to take up the training in the higher mind. We'll be really eager to take up the training in higher wisdom.'\n\n\"That's how you should train.\"",
+      "pali": "Tasmātiha, bhikkhave, evaṁ sikkhitabbaṁ: ‘tibbo no chando bhavissati adhisīlasikkhāsamādāne, tibbo no chando bhavissati adhicittasikkhāsamādāne, tibbo no chando bhavissati adhipaññāsikkhāsamādāne’ti. Evañhi vo, bhikkhave, sikkhitabban”ti.",
+      "sujato": "So you should train like this: ‘We will have keen enthusiasm for undertaking the training in the higher ethics, the higher mind, and the higher wisdom.’ That’s how you should train.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.81:2.4",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "samaṇa is translated \"holy man\" in the text, following the published talks, but the title says \"monk\" because the Buddha is speaking to monks about their own training. Should the two match?",
+      "samaṇiyāni samaṇakaraṇīyāni: the two words are close in meaning, and Sujato merges them as \"duties of an ascetic\". I kept both, as \"a holy man's work\" and \"things a holy man has to do\".",
+      "adhisīla, adhicitta, adhipaññā: I kept these literal as \"higher conduct\", \"the higher mind\" and \"higher wisdom\". This sutta doesn't define them. Nearby suttas explain them as keeping the monks' rules, the four stages of deep stillness (jhāna), and understanding the four truths. Would a short italic note help readers?",
+      "The Pāli given here has no opening line naming the speaker or place, so none was added. The subtitle names the Buddha as the speaker.",
+      "The title and subtitle say 'monk' where the talk itself says 'holy man' for samaṇa. The Buddha is speaking to monks, so both work, but a reader of Pāli may want one word used throughout.",
+      "samaṇiyāni and samaṇakaraṇīyāni are near-synonyms: 'what belongs to a samaṇa' and 'what a samaṇa has to do'. The draft keeps them as two phrases ('a holy man's work' and 'things a holy man has to do'). Is that the best reading of samaṇiyāni?"
+    ]
+  }
+}

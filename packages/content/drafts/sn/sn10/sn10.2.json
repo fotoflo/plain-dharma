@@ -1,0 +1,71 @@
+{
+  "uid": "sn10.2",
+  "status": "AI draft, not reviewed",
+  "title": "Why Teach If You're Free?",
+  "subtitle": "A spirit tells the Buddha that someone who is free shouldn't be teaching others. Told in plain modern English.",
+  "pali_name": "Sakkanāmasutta",
+  "category": "Questions and debates",
+  "tags": [
+    "compassion",
+    "teachers",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T10:23:37.317Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1167,
+    "output_tokens": 3679
+  },
+  "passages": [
+    {
+      "from": "sn10.2:1.1",
+      "to": "sn10.2:1.2",
+      "en": "The Buddha was staying near Rājagaha, on Vulture's Peak Mountain. A spirit named Sakka went up to him and spoke to him in verse:\n\n*(Sakka is also the name of the king of the gods. This spirit only shares his name.)*",
+      "pali": "Ekaṁ samayaṁ bhagavā rājagahe viharati gijjhakūṭe pabbate. Atha kho sakkanāmako yakkho yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ gāthāya ajjhabhāsi:",
+      "sujato": "At one time the Buddha was staying near Rājagaha, on the Vulture’s Peak Mountain. Then a spirit who was Sakka in name only went up to the Buddha, and addressed him in verse:"
+    },
+    {
+      "from": "sn10.2:2.1",
+      "to": "sn10.2:2.4",
+      "en": "> \"You've let go of every tie.  \n> You are completely free.  \n> It isn't good for a holy man like you  \n> to be teaching other people.\"",
+      "pali": "“Sabbaganthappahīnassa, vippamuttassa te sato; Samaṇassa na taṁ sādhu, yadaññamanusāsasī”ti.",
+      "sujato": "“You’ve given up all ties, and are fully freed. It’s not a good idea for you, ascetic, to be instructing others.”"
+    },
+    {
+      "from": "sn10.2:3.1",
+      "to": "sn10.2:3.4",
+      "en": "The Buddha answered:\n\n> \"Whatever the reason, Sakka,  \n> that people grow close,  \n> a wise person shouldn't let that closeness  \n> move his heart to sympathy.",
+      "pali": "“Yena kenaci vaṇṇena, saṁvāso sakka jāyati; Na taṁ arahati sappañño, manasā anukampituṁ.",
+      "sujato": "“No matter how you explain why people gather together, Sakka, it’s unworthy for a wise person not to think of the other with sympathy."
+    },
+    {
+      "from": "sn10.2:4.1",
+      "to": "sn10.2:4.4",
+      "en": "> \"But if he teaches others  \n> with a clear, bright mind,  \n> he isn't tied down  \n> by his sympathy and care.\"",
+      "pali": "Manasā ce pasannena, yadaññamanusāsati; Na tena hoti saṁyutto, yānukampā anuddayā”ti.",
+      "sujato": "If you instruct others with a mind clear and confident, your compassion and empathy don’t create attachments.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "3.3-3.4: The Pāli has a single negative, \"na taṁ arahati sappañño manasā anukampituṁ\", literally \"a wise person ought not to sympathize with that one in his mind\". Sujato reads it the opposite way, that it is unworthy not to feel sympathy, which needs a second negative the text doesn't have. I followed the literal grammar and took the verse as a warning about sympathy that comes from personal closeness, set against the clear-minded care of the next verse. \"That closeness\" makes this link explicit; the Pāli leaves it implied.",
+      "3.1: \"Vaṇṇena\" is taken as \"reason\", so \"yena kenaci vaṇṇena\" means \"for whatever reason\". \"Saṁvāso\" (living together, association) is rendered as people growing close.",
+      "1.2: \"Sakkanāmako\" literally means \"named Sakka\". I took this spirit to be different from Sakka, king of the gods, as Sujato's \"in name only\" also does, and explained it in a note.",
+      "3.1: \"The Buddha answered\" is added to make the speaker clear. The Pāli marks the change only with quotation marks and the address to Sakka.",
+      "3.1-3.4: The Pāli 'na taṁ arahati sappañño manasā anukampituṁ' literally says a wise person ought not to sympathise in his mind. The draft follows this, while Sujato reads the opposite ('unworthy ... not to think of the other with sympathy'), which needs a second negative the line doesn't have. The draft's reading also fits the next verse, where sympathy with a clear mind doesn't bind. A Pāli reader should confirm it.",
+      "3.3: 'taṁ' is most naturally the person one has grown close to ('shouldn't sympathise with that person'). The draft takes it up as 'that closeness' moving the heart, which makes closeness the cause of the sympathy. This is a fair reading of the verse as a whole, but is it too interpretive?",
+      "3.2: 'saṁvāso' can mean living together, association or intimacy. The draft has 'people grow close'. Is that the right strength here?"
+    ]
+  }
+}

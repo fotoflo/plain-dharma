@@ -1,0 +1,75 @@
+{
+  "uid": "an3.144",
+  "status": "AI draft, not reviewed",
+  "title": "Three Powers of the Best Monk",
+  "subtitle": "The Buddha names three amazing powers of a monk who has gone all the way to the end. Told in plain modern English.",
+  "pali_name": "Dutiyamoranivāpasutta",
+  "category": "Monks and nuns",
+  "tags": [
+    "freedom",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T23:49:31.471Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0749,
+    "output_tokens": 1864
+  },
+  "passages": [
+    {
+      "from": "an3.144:1.1",
+      "to": "an3.144:1.2",
+      "en": "\"Monks, a monk who has three things has gone all the way to the end. He is completely safe from everything that ties people down. He has lived the holy life completely, and he has fully reached the final goal. He is the best of gods and humans. Which three?",
+      "pali": "“Tīhi, bhikkhave, dhammehi samannāgato bhikkhu accantaniṭṭho hoti accantayogakkhemī accantabrahmacārī accantapariyosāno seṭṭho devamanussānaṁ. Katamehi tīhi?",
+      "sujato": "“Mendicants, a mendicant with three qualities has reached the ultimate end, the ultimate sanctuary from the yoke, the ultimate spiritual life, the ultimate goal. They are best among gods and humans. What three?"
+    },
+    {
+      "from": "an3.144:1.3",
+      "to": "an3.144:1.3",
+      "en": "1. The amazing power of doing psychic feats\n2. The amazing power of telling people what is in their minds\n3. The amazing power of teaching people",
+      "pali": "Iddhipāṭihāriyena, ādesanāpāṭihāriyena, anusāsanīpāṭihāriyena—",
+      "sujato": "A demonstration of psychic power, a demonstration of revealing, and a demonstration of instruction."
+    },
+    {
+      "from": "an3.144:1.4",
+      "to": "an3.144:1.4",
+      "en": "\"A monk who has these three things has gone all the way to the end. He is completely safe from everything that ties people down. He has lived the holy life completely, and he has fully reached the final goal. He is the best of gods and humans.\"",
+      "pali": "Imehi kho, bhikkhave, tīhi dhammehi samannāgato bhikkhu accantaniṭṭho hoti accantayogakkhemī accantabrahmacārī accantapariyosāno seṭṭho devamanussānan”ti.",
+      "sujato": "A mendicant with these three qualities has reached the ultimate end, the ultimate sanctuary from the yoke, the ultimate spiritual life, the ultimate goal. They are best among gods and humans.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.144:1.5",
+      "pali": "Dvādasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an3.144:1.3",
+        "problem": "\"How to practice\" is added in the third item, where the Pāli only says instruction, and \"power of psychic abilities\" is a stiff doubling in the first.",
+        "pali": "Iddhipāṭihāriyena, ādesanāpāṭihāriyena, anusāsanīpāṭihāriyena",
+        "before": "1. The amazing power of psychic abilities\n2. The amazing power of telling people what is in their minds\n3. The amazing power of teaching people how to practice"
+      }
+    ],
+    "open_questions": [
+      "Pāṭihāriya can mean a miracle, a marvel or a demonstration (Sujato has 'demonstration'). 'Amazing power' was chosen because the text lists these as things the monk has.",
+      "Ādesanā is literally 'pointing out' or 'revealing'. The Pāli here does not say what is revealed. 'What is in their minds' is supplied from the explanation of the same three terms in AN 3.60.",
+      "Anusāsanī is just 'instruction'. 'How to practice' is likewise supplied from AN 3.60, where the instruction is about how to direct the mind and what to give up.",
+      "Yogakkhema is read as safety from the yokes (yoga) that bind people to rebirth, given here as 'safe from everything that ties people down'. It can also be read more generally as security or sanctuary.",
+      "The segments given do not name the speaker or the place. The title places the talk at the Peacocks' Feeding Ground, but nothing was added to the text.",
+      "ādesanāpāṭihāriya literally means only a wonder of 'revealing' or 'pointing out'. 'Telling people what is in their minds' relies on the explanation in AN 3.60 and DN 11. Is it fine to build that into the list item without a note?",
+      "pāṭihāriya can be read as 'wonder', 'miracle' or 'demonstration'. Is 'amazing power' the best house wording, especially for teaching?"
+    ]
+  }
+}

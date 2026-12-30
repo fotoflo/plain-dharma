@@ -1,0 +1,92 @@
+{
+  "uid": "sn45.116-120",
+  "status": "AI draft, not reviewed",
+  "title": "Rivers That Lean East",
+  "subtitle": "Five very short talks comparing a monk on the eightfold path to India's great rivers. Told in plain modern English.",
+  "pali_name": "Dutiyādipācīnaninnasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:24:57.268Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1286,
+    "output_tokens": 4044
+  },
+  "passages": [
+    {
+      "from": "sn45.116:1.1",
+      "to": "sn45.116:1.3",
+      "heading": "The Yamunā",
+      "en": "\"Monks, the Yamunā River slants to the east, slopes to the east, and leans to the east. In the same way, a monk who develops the noble eightfold path, and practices it again and again, slants, slopes, and leans toward nirvana.\n\n\"How does he do that? He develops seeing clearly, living with intention, speaking honestly, acting decently, earning a living that does no harm, making steady effort, staying mindful, and focusing deeply. Each of these is grounded in the deathless, heads for the deathless, and ends in the deathless. That's how he slants, slopes, and leans toward nirvana.\"",
+      "pali": "“Seyyathāpi, bhikkhave, yamunā nadī pācīnaninnā pācīnapoṇā pācīnapabbhārā; evameva kho, bhikkhave, bhikkhu …pe… dutiyaṁ.",
+      "sujato": "“Mendicants, the Yamunā River slants, slopes, and inclines to the east. …”"
+    },
+    {
+      "from": "sn45.117:1.1",
+      "to": "sn45.117:1.3",
+      "heading": "The Aciravatī",
+      "en": "\"Monks, the Aciravatī River slants, slopes, and leans to the east. In the same way, a monk who develops the noble eightfold path slants, slopes, and leans toward nirvana.\"",
+      "pali": "“Seyyathāpi, bhikkhave, aciravatī nadī pācīnaninnā pācīnapoṇā pācīnapabbhārā; evameva kho, bhikkhave, bhikkhu …pe… tatiyaṁ.",
+      "sujato": "“… the Aciravatī River …”"
+    },
+    {
+      "from": "sn45.118:1.1",
+      "to": "sn45.118:1.3",
+      "heading": "The Sarabhū",
+      "en": "\"Monks, the Sarabhū River slants, slopes, and leans to the east. In the same way, a monk who develops the noble eightfold path slants, slopes, and leans toward nirvana.\"",
+      "pali": "“Seyyathāpi, bhikkhave, sarabhū nadī pācīnaninnā pācīnapoṇā pācīnapabbhārā; evameva kho, bhikkhave, bhikkhu …pe… catutthaṁ.",
+      "sujato": "“… the Sarabhū River …”"
+    },
+    {
+      "from": "sn45.119:1.1",
+      "to": "sn45.119:1.3",
+      "heading": "The Mahī",
+      "en": "\"Monks, the Mahī River slants, slopes, and leans to the east. In the same way, a monk who develops the noble eightfold path slants, slopes, and leans toward nirvana.\"",
+      "pali": "“Seyyathāpi, bhikkhave, mahī nadī pācīnaninnā pācīnapoṇā pācīnapabbhārā; evameva kho, bhikkhave, bhikkhu …pe… pañcamaṁ.",
+      "sujato": "“… the Mahī River …”"
+    },
+    {
+      "from": "sn45.120:1.1",
+      "to": "sn45.120:1.2",
+      "heading": "All the Great Rivers",
+      "en": "\"Monks, take all the great rivers: the Ganges, the Yamunā, the Aciravatī, the Sarabhū, and the Mahī. Every one of them slants, slopes, and leans to the east. In the same way, a monk who develops the noble eightfold path slants, slopes, and leans toward nirvana.\"",
+      "pali": "“Seyyathāpi, bhikkhave, yā kācimā mahānadiyo, seyyathidaṁ— gaṅgā, yamunā, aciravatī, sarabhū, mahī, sabbā tā pācīnaninnā pācīnapoṇā pācīnapabbhārā;",
+      "sujato": "“… all the great rivers …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn45.120:1.3",
+      "pali": "evameva kho, bhikkhave, bhikkhu …pe…"
+    },
+    {
+      "id": "sn45.120:1.4",
+      "pali": "chaṭṭhaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli breaks off at \"In the same way, a monk …pe…\". I finished the comparison from the standard pattern of this series, from memory, since the full text was not supplied. Please check it against SN 45.115.",
+      "The lines saying each step is grounded in, heads for, and ends in the deathless (amatogadha, amataparāyana, amatapariyosāna) are my understanding of the version of the path used in this group, beginning at SN 45.115. Neighbouring groups use other wording, such as ending in the removal of greed, hatred, and delusion. If SN 45.115 differs, change the second paragraph of the first talk.",
+      "The segments supplied for SN 45.120 stop after the river simile, with no comparison to the monk. I completed the sentence to match the other four talks. If later segments exist, they should replace that last sentence.",
+      "The closing words dutiyaṁ, tatiyaṁ, catutthaṁ, and pañcamaṁ (\"second\" to \"fifth\") only number the talks within the series. I covered them in the ranges but left them out of the English.",
+      "The Pāli given here abbreviates with …pe… and never spells out the ending. The draft fills it in with the 'deathless' formula (amatogadhaṁ amataparāyanaṁ amatapariyosānaṁ). That fits this series as I remember it, following on from SN 45.115, but please confirm it against the full text of SN 45.115.",
+      "'Grounded in the deathless' takes ogadha as 'having its footing in'. Others read it as 'plunging into' or 'merging with' the deathless. Which should the site use throughout this series?",
+      "The segments supplied for SN 45.120 stop at the rivers, with no 'evameva kho' comparison. The draft completes it from the parallel talks. Is a closing segment missing from the source?",
+      "'Slants' and 'slopes' are also Sujato's words for ninna and poṇa. I left them because they are ordinary dictionary senses and the draft differs on the third word, but an editor may prefer other verbs, changed consistently across the whole river series."
+    ]
+  }
+}

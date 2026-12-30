@@ -1,0 +1,69 @@
+{
+  "uid": "an3.18",
+  "status": "AI draft, not reviewed",
+  "title": "Is Heaven the Goal?",
+  "subtitle": "The Buddha asks his monks how they'd feel if people thought they were only trying to get to heaven. Told in plain modern English.",
+  "pali_name": "Devalokasutta",
+  "category": "Life and death",
+  "tags": [
+    "heaven and hell",
+    "rebirth",
+    "gods",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T21:04:25.839Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0776,
+    "output_tokens": 1811
+  },
+  "passages": [
+    {
+      "from": "an3.18:1.1",
+      "to": "an3.18:1.3",
+      "en": "The Buddha said to the monks:\n\n\"Monks, suppose wanderers from another religion asked you, 'Friends, do you live the holy life under Gotama so that you'll be reborn in the world of the gods?' If they asked you that, wouldn't you be troubled, ashamed, and disgusted?\"",
+      "pali": "“Sace vo, bhikkhave, aññatitthiyā paribbājakā evaṁ puccheyyuṁ: ‘devalokūpapattiyā, āvuso, samaṇe gotame brahmacariyaṁ vussathā’ti? Nanu tumhe, bhikkhave, evaṁ puṭṭhā aṭṭīyeyyātha harāyeyyātha jiguccheyyāthā”ti?",
+      "sujato": "“Mendicants, if wanderers who follow another religion were to ask you: ‘Reverend, do you lead the spiritual life with the ascetic Gotama so that you can be reborn in the realm of the gods?’ Being questioned like this, wouldn’t you be horrified, repelled, and disgusted?”"
+    },
+    {
+      "from": "an3.18:1.4",
+      "to": "an3.18:1.4",
+      "en": "\"Yes, sir.\"",
+      "pali": "“Evaṁ, bhante”.",
+      "sujato": "“Yes, sir.”"
+    },
+    {
+      "from": "an3.18:1.5",
+      "to": "an3.18:1.6",
+      "en": "\"So it seems, monks, that you're troubled, ashamed, and disgusted by the long life of the gods, and by their beauty, their happiness, their fame, and their power.\n\n\"Then how much more should you be troubled, ashamed, and disgusted by the bad things you do with your body, the bad things you say, and the bad things you think.\"",
+      "pali": "“Iti kira tumhe, bhikkhave, dibbena āyunā aṭṭīyatha harāyatha jigucchatha, dibbena vaṇṇena dibbena sukhena dibbena yasena dibbenādhipateyyena aṭṭīyatha harāyatha jigucchatha; pageva kho pana, bhikkhave, tumhehi kāyaduccaritena aṭṭīyitabbaṁ harāyitabbaṁ jigucchitabbaṁ, vacīduccaritena … manoduccaritena aṭṭīyitabbaṁ harāyitabbaṁ jigucchitabban”ti.",
+      "sujato": "“So it seems that you are horrified, repelled, and disgusted by heavenly lifespan, beauty, happiness, glory, and sovereignty. How much more then should you be horrified, embarrassed, and disgusted by bad conduct by way of body, speech, and mind.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an3.18:1.7",
+      "pali": "Aṭṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli names no speaker or setting. 'The Buddha said to the monks' was added as a short opening, following the published talks.",
+      "'Harāyati' can mean to be ashamed or to be repelled. Sujato uses 'repelled' for the first two uses and 'embarrassed' for the last. This version uses 'ashamed' throughout, because the Pāli repeats the same three verbs and the comparison depends on that.",
+      "'Dibbena āyunā' is literally 'divine lifespan'. 'The long life of the gods' makes the length explicit, which the Pāli only implies.",
+      "'Duccarita' is a general term for bad conduct. 'The bad things you do' could sound as if the monks are being accused of specific acts, where the Pāli only names bad conduct of body, speech, and mind.",
+      "The subtitle says 'if people thought they were only trying to get to heaven', but in the Pāli wanderers from another religion ask the question (puccheyyuṁ), and there is no word for 'only'. Suggested subtitle: 'The Buddha asks his monks how they'd feel if someone asked whether they were living the holy life to be reborn among the gods. Told in plain modern English.'",
+      "Is 'troubled' strong enough for aṭṭīyati (distressed, repelled)? It matches the published Advice to Rāhula, so it was left as is."
+    ]
+  }
+}

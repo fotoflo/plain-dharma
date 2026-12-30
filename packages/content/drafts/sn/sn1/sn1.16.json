@@ -1,0 +1,69 @@
+{
+  "uid": "sn1.16",
+  "status": "AI draft, not reviewed",
+  "title": "Sleepy, Lazy, and Too Full",
+  "subtitle": "Two short verses on what hides the path, and how to clear it. Told in plain modern English.",
+  "pali_name": "Niddātandīsutta",
+  "category": "Working with your mind",
+  "tags": [
+    "laziness",
+    "effort",
+    "eightfold path"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:41:20.763Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0775,
+    "output_tokens": 2075
+  },
+  "passages": [
+    {
+      "from": "sn1.16:1.1",
+      "to": "sn1.16:1.4",
+      "en": "> \"Feeling sleepy, feeling lazy, yawning,  \n> feeling discontented, feeling drowsy after a meal:  \n> because of this, living beings here  \n> can't see the noble path.\"",
+      "pali": "“Niddā tandī vijambhitā, Aratī bhattasammado; Etena nappakāsati, Ariyamaggo idha pāṇinan”ti.",
+      "sujato": "“Sleepiness, sloth, and yawning, discontent, and grogginess after eating: because of this the noble path doesn’t shine for creatures here.”"
+    },
+    {
+      "from": "sn1.16:2.1",
+      "to": "sn1.16:2.4",
+      "en": "> \"Feeling sleepy, feeling lazy, yawning,  \n> feeling discontented, feeling drowsy after a meal:  \n> when you drive these away with effort,  \n> the noble path becomes pure.\"\n\n*(The noble path is the Noble Eightfold Path, from seeing clearly to focusing deeply.)*",
+      "pali": "“Niddaṁ tandiṁ vijambhitaṁ, Aratiṁ bhattasammadaṁ; Vīriyena naṁ paṇāmetvā, Ariyamaggo visujjhatī”ti.",
+      "sujato": "“Sleepiness, sloth, and yawning, discontent, and grogginess after eating: when this is energetically fended off, the noble path is purified.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn1.16:1.1",
+        "problem": "The last two lines follow Sujato's wording almost word for word (\"because of this the noble path doesn't shine for creatures here\"), and \"the path doesn't shine\" is not plain English for a path that does not become visible.",
+        "pali": "Etena nappakāsati, Ariyamaggo idha pāṇinaṁ",
+        "before": "> \"Feeling sleepy, feeling lazy, yawning,  \n> being discontented, being drowsy after a meal:  \n> because of these, the noble path  \n> doesn't shine for living beings here.\""
+      },
+      {
+        "from": "sn1.16:2.1",
+        "problem": "\"Becomes clear\" mistranslates visujjhati, which means the path is purified or becomes pure, and it blurs the difference from nappakāsati (not being visible) in the first verse.",
+        "pali": "Ariyamaggo visujjhati",
+        "before": "> \"Feeling sleepy, feeling lazy, yawning,  \n> being discontented, being drowsy after a meal:  \n> when you drive these away with effort,  \n> the noble path becomes clear.\"\n\n*(The noble path is the Noble Eightfold Path, from seeing clearly to focusing deeply.)*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli here does not name the speakers. In this collection the first verse is normally spoken by a god and the second is the Buddha's reply. The translation leaves them unnamed, as two separate quotations. Should the site add a note saying who is speaking?",
+      "'Visujjhati' literally means 'is purified' or 'becomes clean'. 'Becomes clear' was chosen to answer 'doesn't shine' in the first verse. 'Is made pure' would be more literal.",
+      "'Arati' is translated broadly as being discontented. It can also mean, more narrowly, a monk's dissatisfaction with his way of life or boredom with practice.",
+      "The text says only 'ariyamagga', the noble path. The note takes this as the Noble Eightfold Path, which is the usual meaning, but the verse does not say 'eightfold'.",
+      "The Pāli given here names no speakers. By the usual pattern of this collection, a god speaks the first verse and the Buddha answers with the second. Should the page say so, perhaps in an italic note, so readers know it is an exchange?",
+      "Arati is rendered as feeling discontented. It can also mean boredom or dislike of the practice and of living in seclusion. Is the general sense best here?"
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "uid": "sn45.21",
+  "status": "AI draft, not reviewed",
+  "title": "The Wrong Way and the Right Way",
+  "subtitle": "The Buddha lists eight things that can be done wrong or done right. Told in plain modern English.",
+  "pali_name": "Micchattasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "eightfold path"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T19:18:01.879Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0735,
+    "output_tokens": 1647
+  },
+  "passages": [
+    {
+      "from": "sn45.21:1.1",
+      "to": "sn45.21:1.3",
+      "en": "The Buddha was staying at Sāvatthī, and he said to the monks:\n\n\"Monks, I'll teach you the wrong way and the right way. Listen.",
+      "pali": "Sāvatthinidānaṁ. “Micchattañca vo, bhikkhave, desessāmi, sammattañca. Taṁ suṇātha.",
+      "sujato": "At Sāvatthī. “Mendicants, I will teach you the wrong way and the right way. Listen …"
+    },
+    {
+      "from": "sn45.21:1.4",
+      "to": "sn45.21:1.6",
+      "en": "\"What is the wrong way? It's this:\n\n1. Seeing wrongly\n2. Living with the wrong intention\n3. Speaking wrongly\n4. Acting wrongly\n5. Earning a living the wrong way\n6. Making the wrong effort\n7. Being mindful in the wrong way\n8. Focusing in the wrong way\n\n\"That's called the wrong way.",
+      "pali": "Katamañca, bhikkhave, micchattaṁ? Seyyathidaṁ—micchādiṭṭhi …pe… micchāsamādhi. Idaṁ vuccati, bhikkhave, micchattaṁ.",
+      "sujato": "And what is the wrong way? It is wrong view, wrong purpose, wrong speech, wrong action, wrong livelihood, wrong effort, wrong mindfulness, and wrong immersion. This is called the wrong way."
+    },
+    {
+      "from": "sn45.21:1.7",
+      "to": "sn45.21:1.9",
+      "en": "\"And what is the right way? It's this:\n\n1. Seeing clearly\n2. Living with intention\n3. Speaking honestly\n4. Acting decently\n5. Earning a living that does no harm\n6. Making steady effort\n7. Staying mindful\n8. Focusing deeply\n\n\"That's called the right way.\"\n\n*(These eight are often called the Noble Eightfold Path: Right View, Right Intention, Right Speech, Right Action, Right Livelihood, Right Effort, Right Mindfulness, and Right Concentration.)*",
+      "pali": "Katamañca, bhikkhave, sammattaṁ? Seyyathidaṁ—sammādiṭṭhi …pe… sammāsamādhi. Idaṁ vuccati, bhikkhave, sammattan”ti.",
+      "sujato": "And what is the right way? It is right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion. This is called the right way.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn45.21:1.10",
+      "pali": "Paṭhamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "Micchatta and sammatta are abstract nouns, literally 'wrongness' and 'rightness'. I used 'the wrong way' and 'the right way' because they are plainer and fit a list of path factors. Sujato reads them the same way, so the wording matches his here.",
+      "The Pāli shortens both lists with …pe…, giving only the first and last items. I filled in the other six from the standard eightfold list.",
+      "In Pāli the two lists differ only by micchā- (wrong) and sammā- (right). The house words for the right-hand list (such as 'Speaking honestly') don't repeat the word 'right', so the exact pairing is less visible. The closing note gives the traditional 'Right' names to help with this.",
+      "The Pāli opening says only 'Sāvatthinidānaṁ' (set at Sāvatthī). 'The Buddha was staying' and 'he said to the monks' are filled in from the standard opening.",
+      "Micchatta and sammatta literally mean 'wrongness' and 'rightness'; the Pāli has no word for 'way' or 'path' here. 'The wrong way and the right way' is natural English, but it is also Sujato's rendering. Should it stay, or change to something like 'what's wrong and what's right' in the title and all three passages?"
+    ]
+  }
+}

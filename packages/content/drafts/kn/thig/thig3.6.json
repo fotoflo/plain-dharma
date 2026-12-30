@@ -1,0 +1,76 @@
+{
+  "uid": "thig3.6",
+  "status": "AI draft, not reviewed",
+  "title": "Sukkā, the Bright One",
+  "subtitle": "A short poem about a nun whose teaching the wise drink in, while others sit around as if drunk. Told in plain modern English.",
+  "pali_name": "Sukkātherīgāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "women",
+    "teachers",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:04:41.937Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1085,
+    "output_tokens": 3416
+  },
+  "passages": [
+    {
+      "from": "thig3.6:1.1",
+      "to": "thig3.6:1.4",
+      "en": "> \"What's happened to these people in Rājagaha?  \n> They sit around as if they've been drinking honey wine.  \n> They don't go to sit with Sukkā  \n> when she's teaching the Buddha's message.",
+      "pali": "“Kiṁme katā rājagahe manussā, Madhuṁ pītāva acchare; Ye sukkaṁ na upāsanti, Desentiṁ buddhasāsanaṁ.",
+      "sujato": "“What’s up with these people in Rājagaha? They sprawl like they’ve been drinking mead! They don’t attend on Sukkā as she teaches the Buddha’s instructions."
+    },
+    {
+      "from": "thig3.6:2.1",
+      "to": "thig3.6:2.4",
+      "en": "> \"But that teaching is not one to turn away from.  \n> It needs nothing added, and it gives you strength.  \n> The wise seem to drink it in,  \n> like travelers drinking rain from a cloud.",
+      "pali": "Tañca appaṭivānīyaṁ, asecanakamojavaṁ; Pivanti maññe sappaññā, valāhakamivaddhagū.",
+      "sujato": "But the wise— it’s as if they drink it up, so irresistible, delectable, and nutritious, like travelers enjoying a cool cloud.”"
+    },
+    {
+      "from": "thig3.6:3.1",
+      "to": "thig3.6:3.4",
+      "en": "> \"She is Sukkā, bright because of her bright qualities,  \n> free from wanting, her mind still.  \n> She carries her last body.  \n> She has beaten Māra and his army.\"\n\n*(Sukkā means \"bright.\" Māra is the tempter in these talks, the one who tries to keep people from waking up.)*",
+      "pali": "Sukkā sukkehi dhammehi, vītarāgā samāhitā; Dhāreti antimaṁ dehaṁ, jetvā māraṁ savāhinin”ti.",
+      "sujato": "“She’s known as Sukkā because of her bright qualities, free of greed, serene. She bears her final body, having vanquished Māra with his legions.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig3.6:4.1",
+      "pali": "… Sukkā therī …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thig3.6:2.1",
+        "problem": "\"No one could turn away\" makes a claim about people that the first verse has just contradicted, while the Pāli describes the teaching itself as something not to be turned away from.",
+        "pali": "Tañca appaṭivānīyaṁ",
+        "before": "> \"But no one could turn away from that teaching.  \n> It needs nothing added, and it gives you strength.  \n> The wise seem to drink it in,  \n> like travelers drinking rain from a cloud."
+      }
+    ],
+    "open_questions": [
+      "Who is speaking? The verses talk about Sukkā in the third person and name no speaker. Similar verses in SN 10.9 are spoken by a spirit (yakkha), and the commentary tradition gives the opening verses to a deity and the last one to Sukkā herself. The Pāli here runs as one quotation, so the draft does the same and leaves the speaker unnamed. Sujato splits it into two quotations.",
+      "1.2 madhuṁ pītāva: madhu can mean honey or a sweet alcoholic drink. The draft takes it as drink, 'honey wine', because the people seem to be in a stupor. Acchare is read as 'they sit'. Sujato has 'sprawl'.",
+      "2.1 appaṭivānīyaṁ: read as 'not to be turned away from', so irresistible. It could also mean something one never gets tired of.",
+      "2.4 valāhakamivaddhagū: the Pāli has only 'like travelers, a cloud'. The draft supplies rain and drinking, because the verb pivanti ('they drink') governs the simile. Sujato takes it as travelers enjoying a cool cloud.",
+      "Who speaks the third verse (3.1–3.4)? The Pāli text here has one set of quote marks around all three verses, and the draft follows it. Sujato starts a new quotation at 3.1. The first two verses also appear elsewhere as a spirit's words, and the commentary tradition appears to give the last verse to Sukkā, speaking of herself as \"she\". A human should check this and decide whether to mark a change of speaker.",
+      "appaṭivānīya (2.1) can mean \"not to be turned away from\", \"irresistible\" or \"never causing distaste\". The correction uses the first. Is that the best sense here?",
+      "valāhakamivaddhagū (2.4) literally says only \"like travelers, a cloud\". The draft takes it as drinking the cloud's rain, which fits pivanti, while Sujato has travelers enjoying a cool cloud. Is the rain reading acceptable?"
+    ]
+  }
+}

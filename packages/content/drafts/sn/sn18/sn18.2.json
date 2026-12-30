@@ -1,0 +1,80 @@
+{
+  "uid": "sn18.2",
+  "status": "AI draft, not reviewed",
+  "title": "Rāhula and the Six Things We Sense",
+  "subtitle": "The Buddha asks his son Rāhula whether anything we see, hear, or think of lasts. Told in plain modern English.",
+  "pali_name": "Rūpasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "not-self",
+    "suffering",
+    "freedom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:45:33.097Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0841,
+    "output_tokens": 2063
+  },
+  "passages": [
+    {
+      "from": "sn18.2:1.1",
+      "to": "sn18.2:1.1",
+      "en": "The Buddha was staying at Sāvatthī. He said to his son, Rāhula, who was a monk:",
+      "pali": "Sāvatthiyaṁ viharati.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn18.2:1.2",
+      "to": "sn18.2:1.4",
+      "en": "\"What do you think, Rāhula? Do the things you see last, or don't they?\"\n\n\"They don't last, sir.\"\n\n\"And if something doesn't last, is it suffering or happiness?\"\n\n\"Suffering, sir.\"\n\n\"And if something doesn't last, is suffering, and is bound to change, is it right to look at it and say, 'This is mine, this is what I am, this is my self'?\"\n\n\"No, sir.\"",
+      "pali": "“Taṁ kiṁ maññasi, rāhula, rūpā niccā vā aniccā vā”ti? “Aniccā, bhante” …pe…",
+      "sujato": "“What do you think, Rāhula? Are sights permanent or impermanent?” “Impermanent, sir.” …"
+    },
+    {
+      "from": "sn18.2:1.5",
+      "to": "sn18.2:1.10",
+      "en": "The Buddha asked the same questions about sounds, smells, tastes, and the things you touch. Then he asked:\n\n\"Do the things you think of last, or don't they?\"\n\n\"They don't last, sir.\"\n\nThe other questions followed as before, and Rāhula gave the same answers.",
+      "pali": "saddā … gandhā … rasā … phoṭṭhabbā … dhammā niccā vā aniccā vā”ti? “Aniccā, bhante” …",
+      "sujato": "“… sounds … smells … tastes … touches … Are ideas permanent or impermanent?” “Impermanent, sir.” …"
+    },
+    {
+      "from": "sn18.2:1.11",
+      "to": "sn18.2:1.12",
+      "en": "\"Rāhula, a noble disciple who has learned the teaching sees this, and loses interest in sights, sounds, smells, tastes, the things they touch, and the things they think of.\n\n\"When they lose interest, their wanting fades away. When it fades away, they're free. And when they're free, they know they're free. They understand: *Birth is ended, the holy life has been lived, the task is done, there is no more becoming.*\"",
+      "pali": "“evaṁ passaṁ, rāhula, sutavā ariyasāvako rūpesupi nibbindati … saddesupi nibbindati … gandhesupi nibbindati … rasesupi nibbindati … phoṭṭhabbesupi nibbindati … dhammesupi nibbindati; nibbindaṁ virajjati …pe…",
+      "sujato": "“Seeing this, a learned noble disciple grows disillusioned with sights, sounds, smells, tastes, touches, and ideas. Being disillusioned, desire fades away. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn18.2:1.13",
+      "pali": "pajānātī”ti."
+    },
+    {
+      "id": "sn18.2:1.14",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli abbreviates the questions after the first answer (1.4, 1.10) and the ending (1.12). I filled them in from the standard full pattern, which the previous talk, SN 18.1, should give in full. Please check the wording against it.",
+      "Dhammā (1.9, 1.11), the objects of the mind, is translated as 'the things you think of'. Sujato has 'ideas'. The Pāli term may be wider than thoughts, covering anything the mind is aware of.",
+      "Nibbindati is translated as 'loses interest'. Sujato has 'grows disillusioned', and others use 'is repelled' or 'turns away'. The Pāli may be stronger than 'loses interest'.",
+      "The segments don't say that Rāhula is the Buddha's son or a monk. I added this in a few words as well-known background.",
+      "1.11 nibbindati: the draft has \"loses interest in\". This is plain and defensible, but the Pāli verb is stronger (growing weary of, turning away from). Should it be something like \"grows tired of\", and should the choice be the same across all the Rāhula talks in SN 18?",
+      "1.4, 1.10 and 1.12: the Pāli abbreviates with …pe…. The draft fills in the questions on suffering and self, and the ending on freedom, from the standard full pattern in SN 18.1. Please confirm that this is the intended expansion."
+    ]
+  }
+}

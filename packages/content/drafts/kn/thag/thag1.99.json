@@ -1,0 +1,62 @@
+{
+  "uid": "thag1.99",
+  "status": "AI draft, not reviewed",
+  "title": "Lost in a Sound",
+  "subtitle": "A short verse by the monk Uttiya on what happens when a sound pulls you in. Told in plain modern English.",
+  "pali_name": "Uttiyattheragāthā",
+  "category": "Working with your mind",
+  "tags": [
+    "desire",
+    "mindfulness",
+    "craving",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:12:37.182Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0657,
+    "output_tokens": 1606
+  },
+  "passages": [
+    {
+      "from": "thag1.99:1.1",
+      "to": "thag1.99:1.6",
+      "en": "> You hear a sound, and your mindfulness is gone,  \n> because you're dwelling on what's pleasant in it.  \n> You feel it with a mind full of desire,  \n> and you keep holding on to it.  \n> The poisons in your mind grow,  \n> the ones that lead to being born and dying again and again.",
+      "pali": "“Saddaṁ sutvā sati muṭṭhā, Piyaṁ nimittaṁ manasikaroto; Sārattacitto vedeti, Tañca ajjhosa tiṭṭhati; Tassa vaḍḍhanti āsavā, Saṁsāraṁ upagāmino”ti.",
+      "sujato": "When you hear a sound, mindfulness is lost as you focus on a pleasant feature. Experiencing it with a mind full of desire, you keep clinging to it. Your defilements grow, leading to transmigration."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.99:1.7",
+      "pali": "… Uttiyo thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.99:1.1",
+        "problem": "\"The corruptions\" is scholarly translator's English that a new reader won't understand, so āsavā needs plain words.",
+        "pali": "Tassa vaḍḍhanti āsavā",
+        "before": "> You hear a sound, and your mindfulness is gone,  \n> because you're dwelling on what's pleasant in it.  \n> You feel it with a mind full of desire,  \n> and you keep holding on to it.  \n> The corruptions grow in you,  \n> the ones that lead to being born and dying again and again."
+      }
+    ],
+    "open_questions": [
+      "Āsavā (1.5): there is no house word for this. 'Corruptions' is used here because 'defilements' is ruled out. The term covers the deep tendencies that keep a person in the round of rebirth. Please confirm or choose a standard wording.",
+      "Saṁsāraṁ upagāmino (1.6): read as describing the āsavā (they lead to saṁsāra), as Sujato does. The form could also be taken as a genitive singular agreeing with tassa, 'of one who is heading into saṁsāra'. The plural reading fits the nearby noun and is the one used.",
+      "Saṁsāra is put in plain words as 'being born and dying again and again', since the Pāli word alone would not be clear to a new reader.",
+      "The Pāli speaks of a person in the third person (tassa, 'his'). 'You' is used because the verse states a general rule.",
+      "Āsavā (literally 'outflows' or 'influxes') has no house word. \"The poisons in your mind\" is a plain stand-in; a human should settle one wording and use it across all the talks, including the matching verse on sights, thag1.98.",
+      "Upagāmino can be nominative plural, describing the āsavā ('the ones that lead to saṁsāra'), or genitive singular with tassa ('for that person, who is heading into saṁsāra'). The draft and the correction follow the first reading, as Sujato does."
+    ]
+  }
+}

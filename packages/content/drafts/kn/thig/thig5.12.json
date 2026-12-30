@@ -1,0 +1,86 @@
+{
+  "uid": "thig5.12",
+  "status": "AI draft, not reviewed",
+  "title": "Candā, the Widow Who Begged for Food",
+  "subtitle": "A nun named Candā tells how she went from begging in the streets to being free. Told in plain modern English.",
+  "pali_name": "Candātherīgāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "women",
+    "freedom",
+    "compassion",
+    "teachers"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:05:24.936Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0974,
+    "output_tokens": 2485
+  },
+  "passages": [
+    {
+      "from": "thig5.12:1.1",
+      "to": "thig5.12:1.4",
+      "en": "> I was in a bad way back then,  \n> a widow with no children.  \n> I had no friends and no family,  \n> and I couldn't get food or clothes.",
+      "pali": "“Duggatāhaṁ pure āsiṁ, vidhavā ca aputtikā; Vinā mittehi ñātīhi, bhattacoḷassa nādhigaṁ.",
+      "sujato": "I used to be in a sorry state. As a childless widow, bereft of friends or relatives, I got neither food nor clothes."
+    },
+    {
+      "from": "thig5.12:2.1",
+      "to": "thig5.12:2.4",
+      "en": "> I took a bowl and a stick  \n> and begged from house to house.  \n> Burned by the cold and the heat,  \n> I wandered for seven years.",
+      "pali": "Pattaṁ daṇḍañca gaṇhitvā, bhikkhamānā kulā kulaṁ; Sītuṇhena ca ḍayhantī, satta vassāni cārihaṁ.",
+      "sujato": "I took a bowl and a staff and went begging from family to family. For seven years I wandered, burned by heat and cold."
+    },
+    {
+      "from": "thig5.12:3.1",
+      "to": "thig5.12:3.4",
+      "en": "> Then I saw a nun  \n> who was given food and drink.  \n> I went up to her and said,  \n> \"Let me leave home and become a nun.\"",
+      "pali": "Bhikkhuniṁ puna disvāna, annapānassa lābhiniṁ; Upasaṅkamma avocaṁ, ‘pabbajjaṁ anagāriyaṁ’.",
+      "sujato": "Then I saw a nun receiving food and drink. Approaching her, I said: “Send me forth to homelessness.”"
+    },
+    {
+      "from": "thig5.12:4.1",
+      "to": "thig5.12:4.4",
+      "en": "> She was Paṭācārā, and she cared about me,  \n> so she made me a nun.  \n> Then she taught me what to do  \n> and set me to work toward the highest goal.",
+      "pali": "Sā ca maṁ anukampāya, pabbājesi paṭācārā; Tato maṁ ovaditvāna, paramatthe niyojayi.",
+      "sujato": "Out of sympathy for me, Paṭācārā gave me the going forth. Then, having advised me, she urged me on to the ultimate goal."
+    },
+    {
+      "from": "thig5.12:5.1",
+      "to": "thig5.12:5.4",
+      "en": "> I listened to what she said,  \n> and I did what she taught.  \n> Her advice was not wasted:  \n> I have the three knowledges,  \n> and nothing is left that poisons the mind.\n\n*(The three knowledges are remembering your past lives, seeing how beings die and are born again according to what they've done, and knowing that everything that poisons the mind has ended.)*",
+      "pali": "Tassāhaṁ vacanaṁ sutvā, akāsiṁ anusāsaniṁ; Amogho ayyāyovādo, tevijjāmhi anāsavā”ti.",
+      "sujato": "After hearing her words, I did her bidding. The lady’s advice was not in vain: master of the three knowledges, <j>I am free of defilements."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thig5.12:6.1",
+      "pali": "… Candā therī …."
+    },
+    {
+      "id": "thig5.12:7.1",
+      "pali": "Pañcakanipāto niṭṭhito."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "3.4: 'pabbajjaṁ anagāriyaṁ' has no verb in the text given. It is read here as Candā's spoken request to be ordained, as the quotation marks and Sujato have it. It could also be read as her describing the step she took, 'I went forth into homelessness'.",
+      "5.4: 'anāsavā' (without āsavas) is rendered 'nothing is left that poisons the mind'. There is no house wording for āsava, so this should be checked for consistency with other talks.",
+      "5.4: 'tevijjā' is kept as 'the three knowledges' and explained in a note. The verse itself does not list them; the note gives the standard list from elsewhere in the canon.",
+      "5.3 `ayyāyovādo`: the Pāli refers to Paṭācārā with the respectful title `ayyā` (\"the lady\", used for nuns). The draft has only \"Her advice\". The meaning is clear, but should the respect be shown, for example \"My teacher's advice was not wasted\"?",
+      "The subtitle says \"begging in the streets\", but 2.2 `kulā kulaṁ` means from family to family, or house to house. Consider \"begging from house to house\" in the subtitle, to match the verse."
+    ]
+  }
+}

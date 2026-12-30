@@ -1,0 +1,62 @@
+{
+  "uid": "thag1.64",
+  "status": "AI draft, not reviewed",
+  "title": "The Banner Killer",
+  "subtitle": "A short riddle of a poem by the monk Vimalakoṇḍañña, about his parents and his victory. Told in plain modern English.",
+  "pali_name": "Vimalakoṇḍaññattheragāthā",
+  "category": "The Buddha and his students",
+  "tags": [
+    "freedom",
+    "pride",
+    "family"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T05:11:15.413Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0917,
+    "output_tokens": 2970
+  },
+  "passages": [
+    {
+      "from": "thag1.64:1.1",
+      "to": "thag1.64:1.4",
+      "en": "> \"I came from the woman named after a tree.  \n> I was born of the man with the white banner.  \n> The banner killer, using nothing but a banner,  \n> has brought the great banner down.\"\n\n*(The verse is a riddle, and the banner killer is the monk himself. The old commentary says the woman is Ambapālī, whose name comes from the mango tree, and the man is King Bimbisāra. It says the banner he killed is pride, the banner he used is wisdom, and \"the great banner\" is Māra, the tempter.)*",
+      "pali": "“Dumavhayāya uppanno, jāto paṇḍaraketunā; Ketuhā ketunāyeva, mahāketuṁ padhaṁsayī”ti.",
+      "sujato": "I arose from the one named after a tree; I was born of the one whose banner shines. The banner killer has destroyed the great banner, by means of the banner itself."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "thag1.64:1.5",
+      "pali": "… Vimalakoṇḍañño thero …."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "thag1.64:1.1",
+        "problem": "The draft turns the third-person riddle of the last two lines into 'I'm the banner killer... I brought', drops the emphasis of 'eva' (with a banner itself), swaps 'born' for an explicit 'my father was', and has the note say the great banner belongs to Māra when the commentary takes the word as a name for Māra himself.",
+        "pali": "jāto paṇḍaraketunā; Ketuhā ketunāyeva, mahāketuṁ padhaṁsayī",
+        "before": "> \"I came from the woman named after a tree.  \n> My father was the man with the white banner.  \n> I'm the banner killer, and with a banner  \n> I brought the great banner down.\"\n\n*(The verse is a riddle. The old commentary says the woman is Ambapālī, whose name comes from the mango tree, and the man is King Bimbisāra. It says the banner he killed is pride, the banner he used is wisdom, and the great banner belongs to Māra, the tempter.)*"
+      }
+    ],
+    "open_questions": [
+      "The verse names no one. The note's identifications (Ambapālī, Bimbisāra, pride, wisdom, Māra) come from the traditional commentary and were given from memory, so check them against its text before publishing. If you want only what the Pāli says, cut the note.",
+      "'Ketuhā' (banner killer) and 'padhaṁsayi' (brought down) have no stated subject. I read them as the monk speaking about himself, so I used 'I'. Sujato keeps the third person: 'The banner killer has destroyed'. The verb form allows either.",
+      "'Paṇḍaraketunā' literally means 'by the one with the white (or pale) banner'. I used 'white'; Sujato has 'whose banner shines'. The Pāli does not say 'woman', 'man' or 'father': 'woman' follows the feminine form 'dumavhayāya', and 'man' and 'father' follow the masculine form and the traditional reading.",
+      "'Ketunāyeva' has an emphatic 'eva' ('with a banner itself'). I left the emphasis to the repeated word 'banner'.",
+      "Is 'mahāketuṁ' best read as 'the great banner' or, as the commentary seems to take it, as 'the one with the great banner', meaning Māra? The verse keeps the literal image and the note gives the commentary's reading. Please check the note against the commentary's text, which was not supplied here.",
+      "'Padhaṁsayī' is read as third person, with the monk speaking of himself as if he were someone else. Should the plain English keep that riddle, or say 'I' for clarity?",
+      "'Paṇḍara' can mean white or pale, and Sujato has 'whose banner shines'. Is 'white banner' the best choice for what appears to be an epithet of King Bimbisāra?"
+    ]
+  }
+}

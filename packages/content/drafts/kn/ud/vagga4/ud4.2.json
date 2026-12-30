@@ -1,0 +1,77 @@
+{
+  "uid": "ud4.2",
+  "status": "AI draft, not reviewed",
+  "title": "Restless Monks in a Forest Hut",
+  "subtitle": "The Buddha sees some careless monks living nearby and speaks a short poem about guarding the mind. Told in plain modern English.",
+  "pali_name": "Uddhatasutta",
+  "category": "Working with your mind",
+  "tags": [
+    "laziness",
+    "mindfulness",
+    "impermanence",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:11:22.418Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1161,
+    "output_tokens": 3331
+  },
+  "passages": [
+    {
+      "from": "ud4.2:1.1",
+      "to": "ud4.2:1.3",
+      "en": "The Buddha was staying near Kusinārā, at Upavattana, in the sal tree forest of the Mallas, the people of that area.\n\nAt that time, a number of monks were living in a forest hut not far from him. They were restless, full of themselves, and fickle. They were rough talkers who chattered on about anything. They weren't mindful, and they weren't aware of what they were doing. They had no stillness, their minds wandered, and they let their senses run loose.",
+      "pali": "Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā kusinārāyaṁ viharati upavattane mallānaṁ sālavane. Tena kho pana samayena sambahulā bhikkhū bhagavato avidūre araññakuṭikāyaṁ viharanti uddhatā unnaḷā capalā mukharā vikiṇṇavācā muṭṭhassatino asampajānā asamāhitā vibbhantacittā pākatindriyā.",
+      "sujato": "So I have heard. At one time the Buddha was staying in the sal forest of the Mallas at Upavattana near Kusinārā. Now at that time several mendicants were staying not far from the Buddha in a wilderness hut. They were haughty, insolent, fickle, scurrilous, loose-tongued, unmindful, lacking situational awareness and immersion, with straying minds and undisciplined faculties."
+    },
+    {
+      "from": "ud4.2:2.1",
+      "to": "ud4.2:3.1",
+      "en": "The Buddha saw those monks living nearby in the forest hut, and how they were behaving. He understood what this meant, and he spoke this poem from the heart:",
+      "pali": "Addasā kho bhagavā te sambahule bhikkhū avidūre araññakuṭikāyaṁ viharante uddhate unnaḷe capale mukhare vikiṇṇavāce muṭṭhassatino asampajāne asamāhite vibbhantacitte pākatindriye. Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi:",
+      "sujato": "The Buddha saw those mendicants staying nearby. Then, understanding this matter, on that occasion the Buddha expressed this heartfelt sentiment:"
+    },
+    {
+      "from": "ud4.2:4.1",
+      "to": "ud4.2:4.4",
+      "en": "> \"With your body unguarded,  \n> struck down by wrong views,  \n> and overcome by dullness and drowsiness,  \n> you fall under Māra's power.\n\n*(Māra is the tempter in these talks, the one who tries to keep people from waking up.)*",
+      "pali": "“Arakkhitena kāyena, micchādiṭṭhihatena ca; Thinamiddhābhibhūtena, vasaṁ mārassa gacchati.",
+      "sujato": "“Unguarded in body, ruined by wrong view, overcome with dullness and drowsiness, you fall under Māra’s sway."
+    },
+    {
+      "from": "ud4.2:5.1",
+      "to": "ud4.2:5.6",
+      "en": "> \"So guard your mind.  \n> Let right intentions be the ground you keep to,  \n> and put seeing clearly first.  \n> Knowing how things arise and pass away,  \n> a monk who overcomes dullness and drowsiness  \n> will leave every bad rebirth behind.\"",
+      "pali": "Tasmā rakkhitacittassa, sammāsaṅkappagocaro; Sammādiṭṭhipurekkhāro, ñatvāna udayabbayaṁ; Thinamiddhābhibhū bhikkhu, sabbā duggatiyo jahe”ti.",
+      "sujato": "That’s why you should guard the mind, with right thoughts your habitat, and right view at the fore. Having understood rise and fall, a mendicant who has overcome <j>dullness and drowsiness would abandon all bad destinies.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "ud4.2:5.7",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "4.1: The Pāli here reads 'arakkhitena kāyena' (with body unguarded). Some editions and parallels may read 'cittena' (mind), which would match 'rakkhitacittassa' in 5.1. I followed the text as given; the variant should be checked.",
+      "5.1: 'rakkhitacittassa' is a genitive or dative form ('of one with a guarded mind') that doesn't fit neatly with the nominatives after it. I read it as advice, 'So guard your mind', as Sujato does. Reading it as 'rakkhitacitto assa' ('one should be guarded in mind') would give the same sense.",
+      "5.2 and 5.3: 'sammāsaṅkappa' and 'sammādiṭṭhi' are the path factors the house style calls 'living with intention' and 'seeing clearly'. I used 'right intentions' for the first because the house phrase doesn't fit the image of a 'gocara' (range or home ground). As a result, the contrast between 'wrong views' (micchādiṭṭhi) in 4.2 and 'seeing clearly' (sammādiṭṭhi) in 5.3 is less obvious than in the Pāli.",
+      "5.6: 'duggatiyo' (bad destinations) is translated as 'every bad rebirth'. The Pāli doesn't use a separate word for rebirth, but that is the standard meaning of the term.",
+      "4.1 \"Arakkhitena kāyena\": the draft follows the text given (\"With your body unguarded\"). From memory, the Nettipakaraṇa quotes this verse with \"cittena\" (mind), which would match \"rakkhitacittassa\" in 5.1, and the commentary takes \"kāya\" here as the group of six kinds of consciousness, not the physical body. Please check both sources and decide whether \"body\" should stand.",
+      "5.1 \"Tasmā rakkhitacittassa\": this can be read as a genitive (\"for one whose mind is guarded\") or as \"rakkhitacitto assa\" (\"one should be guarded in mind\"). The draft's \"So guard your mind\" follows the second reading, which fits the nominatives that come after it. Is that the preferred reading?",
+      "4.2 and 5.3 \"micchādiṭṭhi\" / \"sammādiṭṭhi\": the Pāli sets these as exact opposites, but the draft has \"wrong views\" and the house phrase \"seeing clearly\", so the pairing is less visible. Should a short note say that seeing clearly is often called Right View?"
+    ]
+  }
+}

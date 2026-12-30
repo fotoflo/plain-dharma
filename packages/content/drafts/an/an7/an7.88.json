@@ -1,0 +1,64 @@
+{
+  "uid": "an7.88",
+  "status": "AI draft, not reviewed",
+  "title": "What Makes a Scholar",
+  "subtitle": "The Buddha names seven things that must be washed away before someone is a true scholar. Told in plain modern English.",
+  "pali_name": "Sottiyasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "not-self",
+    "doubt",
+    "desire",
+    "anger",
+    "pride"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-29T00:57:29.011Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0871,
+    "output_tokens": 2855
+  },
+  "passages": [
+    {
+      "from": "an7.88:1.1",
+      "to": "an7.88:1.1",
+      "en": "The Buddha said to the monks:\n\n\"When seven things have flowed away, you're a scholar. Which seven?\n\n1. The belief that body and mind are a self\n2. Doubt\n3. Clinging to rules and rituals\n4. Wanting\n5. Hatred\n6. Confusion\n7. Pride\n\n\"When these seven things have flowed away, you're a scholar.\"\n\n*(This is a play on words. A \"scholar,\" sottiya, was a brahmin who knew the sacred texts. The Buddha links the word to one that sounds like it, nissuta, \"flowed away.\")*",
+      "pali": "“… Nissutattā sottiyo hoti …pe….",
+      "sujato": "“Mendicants, it’s because of scouring off seven things that you become a scholar …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "an7.88:1.2",
+      "pali": "Catutthaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "an7.88:1.1",
+        "problem": "\"Washed away\" is the wrong image: nissuta means \"flowed away\", as the draft's own note says, and washing is the wordplay of the next sutta (nhātaka, AN 7.89), so the text and the note don't match.",
+        "pali": "Nissutattā sottiyo hoti",
+        "before": "The Buddha said to the monks:\n\n\"When seven things have been washed away, you're a scholar. Which seven?\n\n1. The belief that body and mind are a self\n2. Doubt\n3. Clinging to rules and rituals\n4. Wanting\n5. Hatred\n6. Confusion\n7. Pride\n\n\"When these seven things have been washed away, you're a scholar.\"\n\n*(This is a play on words. A \"scholar,\" sottiya, was a brahmin who knew the sacred texts. The Buddha links the word to one that sounds like it, nissuta, \"flowed away.\")*"
+      }
+    ],
+    "open_questions": [
+      "The Pāli here is only a fragment: \"… Nissutattā sottiyo hoti …pe….\" The opening, the list of seven and the closing line are filled in from the pattern of the first talk in this series, AN 7.85 (sakkāyadiṭṭhi, vicikicchā, sīlabbataparāmāsa, rāga, doso, moho, māno). That text was not supplied, so I restored it from memory. Please check it against the Pāli of AN 7.85.",
+      "Nissutattā literally means \"because of having flowed out or away.\" I used \"washed away\" to keep the image of flowing; Sujato has \"scouring off.\" The next talk in the series, on the nhātaka (\"one who has bathed\"), uses a washing image of its own, so the wording of the two should be kept distinct if both are published.",
+      "The setting line \"The Buddha said to the monks\" is not in this fragment. It follows the address to the monks (bhikkhave) in the full pattern.",
+      "The closing note explaining the wordplay is an editorial addition. Drop it if you want only what the Pāli says.",
+      "The subtitle also says \"washed away\" and adds \"true\" scholar, which the Pāli does not say. Suggested: \"The Buddha names seven things that must flow away before someone is a scholar. Told in plain modern English.\"",
+      "The segment given is abbreviated (…pe…). The seven items and the opening to the monks are supplied from the parallel sutta AN 7.85 (sakkāyadiṭṭhi, vicikicchā, sīlabbataparāmāsa, rāga, dosa, moha, māna). Please confirm that filling them in here is wanted.",
+      "Nissuta is read here as \"flowed away\"; Sujato has \"scouring off\". A Pāli reader should confirm the reading and check for manuscript variants."
+    ]
+  }
+}

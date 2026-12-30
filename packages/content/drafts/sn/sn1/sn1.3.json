@@ -1,0 +1,65 @@
+{
+  "uid": "sn1.3",
+  "status": "AI draft, not reviewed",
+  "title": "Life Is Short",
+  "subtitle": "A god and the Buddha each say what to do about death, in two short verses that differ only in the last line. Told in plain modern English.",
+  "pali_name": "Upanīyasutta",
+  "category": "Life and death",
+  "tags": [
+    "death",
+    "aging",
+    "impermanence",
+    "peace",
+    "karma"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:39:34.127Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0752,
+    "output_tokens": 1799
+  },
+  "passages": [
+    {
+      "from": "sn1.3:1.1",
+      "to": "sn1.3:1.2",
+      "en": "The Buddha was staying at Sāvatthī. A god stood to one side and spoke this verse to him:",
+      "pali": "Sāvatthinidānaṁ. Ekamantaṁ ṭhitā kho sā devatā bhagavato santike imaṁ gāthaṁ abhāsi:",
+      "sujato": "At Sāvatthī. Standing to one side, that deity spoke this verse in the Buddha’s presence:"
+    },
+    {
+      "from": "sn1.3:2.1",
+      "to": "sn1.3:2.4",
+      "en": "> \"Life is swept along, and our time is short.  \n> Once old age sweeps us off, nothing can protect us.  \n> If you see this danger in death,  \n> do good deeds, which bring happiness.\"",
+      "pali": "“Upanīyati jīvitamappamāyu, Jarūpanītassa na santi tāṇā; Etaṁ bhayaṁ maraṇe pekkhamāno, Puññāni kayirātha sukhāvahānī”ti.",
+      "sujato": "“This life, so very short, is led onward. One led on to old age has no shelter. Seeing this peril in death, do good deeds that bring you joy.”"
+    },
+    {
+      "from": "sn1.3:3.1",
+      "to": "sn1.3:3.4",
+      "en": "The Buddha answered:\n\n> \"Life is swept along, and our time is short.  \n> Once old age sweeps us off, nothing can protect us.  \n> If you see this danger in death,  \n> and peace is what you're looking for, let go of the world's bait.\"",
+      "pali": "“Upanīyati jīvitamappamāyu, Jarūpanītassa na santi tāṇā; Etaṁ bhayaṁ maraṇe pekkhamāno, Lokāmisaṁ pajahe santipekkho”ti.",
+      "sujato": "“This life, so very short, is led onward. One led on to old age has no shelter. Seeing this peril in death, a seeker of peace would drop the world’s bait.”"
+    }
+  ],
+  "left_out": [],
+  "check": {
+    "corrections": [],
+    "open_questions": [
+      "The Pāli does not name the speaker of the second verse. \"The Buddha answered\" is supplied from the usual pattern of this collection, where a god speaks first and the Buddha replies.",
+      "Upanīyati means \"is led on\" or \"is carried along\" (toward death). \"Swept along\" keeps the passive sense and repeats in the second line, as the Pāli does with jarūpanītassa, but it is a little more vivid than the literal \"led\".",
+      "Lokāmisa can mean the world's \"bait\" or its \"material things\" (āmisa is literally meat or food). \"Bait\" is chosen here, in agreement with Sujato. The commentary explains it as worldly pleasures and the things monks are given to live on.",
+      "Santi (\"peace\") is understood by the commentary as nirvana. The translation keeps the plain word \"peace\".",
+      "\"Upanīyati\" and \"jarūpanītassa\" literally mean being led or carried on. The second can be read as \"brought to old age\" or as \"carried by old age (toward death)\". The draft's \"old age sweeps us off\" follows the second reading, with a slightly stronger image than the Pāli. Is that acceptable?",
+      "\"Lokāmisaṁ\" is translated as \"the world's bait\", which keeps the literal image but matches Sujato's noun phrase. \"Āmisa\" can also mean material or worldly things. Should the image of bait stay?"
+    ]
+  }
+}

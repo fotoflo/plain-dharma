@@ -1,0 +1,96 @@
+{
+  "uid": "iti51",
+  "status": "AI draft, not reviewed",
+  "title": "Form, Formlessness, and Ending",
+  "subtitle": "A very short talk on three elements, and the one where death is left behind. Told in plain modern English.",
+  "pali_name": "Dhātusutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "freedom",
+    "death",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T09:27:14.600Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0939,
+    "output_tokens": 2352
+  },
+  "passages": [
+    {
+      "from": "iti51:1.1",
+      "to": "iti51:1.1",
+      "en": "This was said by the Buddha, the perfected one. That's what I heard.",
+      "pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ:",
+      "sujato": "This was said by the Buddha, the Perfected One: that is what I heard."
+    },
+    {
+      "from": "iti51:2.1",
+      "to": "iti51:2.4",
+      "en": "\"Monks, there are these three elements. Which three?\n\n1. The element of form\n2. The element of the formless\n3. The element of ending\n\n\"These are the three elements.\"\n\n*(The first two are levels of existence that beings can be reborn into: one of pure, subtle form, and one with no form at all. \"Ending\" is the ending of suffering, another name for nirvana.)*",
+      "pali": "“Tisso imā, bhikkhave, dhātuyo. Katamā tisso? Rūpadhātu, arūpadhātu, nirodhadhātu— imā kho, bhikkhave, tisso dhātuyo”ti.",
+      "sujato": "“Mendicants, there are these three elements. What three? The realm of luminous form, the formless realm, and cessation. These are the three elements.”"
+    },
+    {
+      "from": "iti51:2.5",
+      "to": "iti51:2.6",
+      "en": "That's what the Buddha said. And about this, there is a verse:",
+      "pali": "Etamatthaṁ bhagavā avoca. Tatthetaṁ iti vuccati:",
+      "sujato": "The Buddha spoke this matter. On this it is said:"
+    },
+    {
+      "from": "iti51:3.1",
+      "to": "iti51:3.4",
+      "en": "> \"Those who fully understand the element of form,  \n> who don't settle in the formless,  \n> and who are set free in ending:  \n> they are the people who leave death behind.",
+      "pali": "“Rūpadhātuṁ pariññāya, āruppesu asaṇṭhitā; Nirodhe ye vimuccanti, te janā maccuhāyino.",
+      "sujato": "“Comprehending the realm of luminous form, not stuck in the formless, those who are released in cessation, they are conquerors of death."
+    },
+    {
+      "from": "iti51:4.1",
+      "to": "iti51:4.6",
+      "en": "> \"With his own body he has touched  \n> the deathless element, where nothing is held on to.  \n> He has seen for himself  \n> the letting go of all holding on.  \n> Free of everything that stains the mind,  \n> the fully awakened Buddha teaches  \n> the place with no sorrow and no dust.\"",
+      "pali": "Kāyena amataṁ dhātuṁ, phusayitvā nirūpadhiṁ; Upadhippaṭinissaggaṁ, sacchikatvā anāsavo; Deseti sammāsambuddho, asokaṁ virajaṁ padan”ti.",
+      "sujato": "Having directly experienced <j>the element free of death, free of attachments; having realized relinquishment of attachments, the undefiled fully awakened Buddha teaches the sorrowless, stainless state.”"
+    },
+    {
+      "from": "iti51:5.1",
+      "to": "iti51:5.1",
+      "en": "This too was said by the Buddha. That's what I heard.",
+      "pali": "Ayampi attho vutto bhagavatā, iti me sutanti.",
+      "sujato": "This too is a matter that was spoken by the Blessed One: that is what I heard."
+    }
+  ],
+  "left_out": [
+    {
+      "id": "iti51:5.2",
+      "pali": "Dutiyaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "iti51:3.1",
+        "problem": "The verse is one sentence about the same people (\"those who... they...\"), but the draft opens with a \"They\" that refers to no one and splits off the first two lines, so understanding form and not settling in the formless no longer describe the people who leave death behind.",
+        "pali": "Rūpadhātuṁ pariññāya, āruppesu asaṇṭhitā; Nirodhe ye vimuccanti, te janā maccuhāyino.",
+        "before": "> \"They fully understand the element of form,  \n> and they don't settle in the formless.  \n> Those who are set free in ending  \n> are the ones who leave death behind."
+      }
+    ],
+    "open_questions": [
+      "3.2: The text here reads asaṇṭhitā, 'not settled' in the formless. Some editions may read susaṇṭhitā, 'well settled', which would reverse the sense. I followed the text given, which also fits the contrast with being freed in ending.",
+      "4.1: Kāyena is literally 'with the body'. I kept it as 'with his own body'. Sujato takes it as an idiom for direct, personal experience, and the commentarial tradition is usually understood to mean the 'mental body'.",
+      "4.2-4.4: Upadhi can mean attachments, possessions, or the basis for further rebirth. I used 'holding on', which is close to the house wording for upādāna, a different Pāli word.",
+      "2.3: Dhātu is 'element' throughout here, to keep the three items parallel. Sujato uses 'realm' for the first two. The note explaining the three elements is an addition for readers and is not in the Pāli.",
+      "iti51:4.1 kāyena: the draft takes it literally as \"with his own body\". The commentary explains it as the mental body, and Sujato takes it as \"directly\". Is the literal wording best here?",
+      "iti51:4.2-4.3 upadhi: the draft uses \"holding on\", which is also the house wording for upādāna. Upadhi can also mean the things held on to, or the basis for more rebirth. Is \"holding on\" close enough?"
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "uid": "sn21.11",
+  "status": "AI draft, not reviewed",
+  "title": "The Monk with the Pointed Nose",
+  "subtitle": "The Buddha sees Mahākappina coming and tells the other monks who he is. Told in plain modern English.",
+  "pali_name": "Mahākappinasutta",
+  "category": "The Buddha and his students",
+  "tags": [
+    "meditation",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:54:48.429Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.0983,
+    "output_tokens": 2207
+  },
+  "passages": [
+    {
+      "from": "sn21.11:1.1",
+      "to": "sn21.11:1.4",
+      "en": "The Buddha was staying at Sāvatthī when a monk named Mahākappina came to see him. The Buddha saw him coming in the distance, and he said to the monks:",
+      "pali": "Sāvatthiyaṁ viharati. Atha kho āyasmā mahākappino yena bhagavā tenupasaṅkami. Addasā kho bhagavā āyasmantaṁ mahākappinaṁ dūratova āgacchantaṁ. Disvāna bhikkhū āmantesi:",
+      "sujato": "At Sāvatthī. Then Venerable Mahākappina went to the Buddha. The Buddha saw him coming off in the distance, and addressed the mendicants:"
+    },
+    {
+      "from": "sn21.11:1.5",
+      "to": "sn21.11:1.6",
+      "en": "\"Monks, do you see that monk coming, the pale, thin one with the prominent nose?\"\n\n\"Yes, sir.\"",
+      "pali": "“passatha no tumhe, bhikkhave, etaṁ bhikkhuṁ āgacchantaṁ odātakaṁ tanukaṁ tuṅganāsikan”ti? “Evaṁ, bhante”.",
+      "sujato": "“Mendicants, do you see that monk coming—white, thin, with a pointy nose?” “Yes, sir.”"
+    },
+    {
+      "from": "sn21.11:1.7",
+      "to": "sn21.11:1.9",
+      "en": "\"That monk has great psychic power and great might. It would be hard to find a state of deep meditation that he hasn't already reached. And he has reached the highest goal of the holy life, the one that leads people from good families to leave home and become monks. He has seen it for himself, in this very life, and he lives in it.\"",
+      "pali": "“Eso kho, bhikkhave, bhikkhu mahiddhiko mahānubhāvo. Na ca sā samāpatti sulabharūpā yā tena bhikkhunā asamāpannapubbā. Yassa catthāya kulaputtā sammadeva agārasmā anagāriyaṁ pabbajanti tadanuttaraṁ brahmacariyapariyosānaṁ diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharatī”ti.",
+      "sujato": "“That mendicant is very mighty and powerful. It’s not easy to find an attainment that he has not already attained. And he has realized the supreme culmination of the spiritual path in this very life. He lives having achieved with his own insight the goal for which gentlemen rightly go forth from the lay life to homelessness.”"
+    },
+    {
+      "from": "sn21.11:2.1",
+      "to": "sn21.11:2.2",
+      "en": "That's what the Buddha said. Then he, the teacher, went on:",
+      "pali": "Idamavoca bhagavā. Idaṁ vatvāna sugato athāparaṁ etadavoca satthā:",
+      "sujato": "That is what the Buddha said. Then the Holy One, the Teacher, went on to say:"
+    },
+    {
+      "from": "sn21.11:3.1",
+      "to": "sn21.11:3.4",
+      "en": "> \"For people who go by family line,  \n> the warrior noble is best.  \n> But someone with true knowledge and good conduct  \n> is best among gods and humans.",
+      "pali": "“Khattiyo seṭṭho janetasmiṁ, ye gottapaṭisārino; Vijjācaraṇasampanno, so seṭṭho devamānuse.",
+      "sujato": "“The aristocrat is best among people who take clan as the standard. But one accomplished in knowledge and conduct is best among gods and humans."
+    },
+    {
+      "from": "sn21.11:4.1",
+      "to": "sn21.11:4.6",
+      "en": "> \"The sun shines by day,  \n> the moon glows at night,  \n> the warrior shines in his armor,  \n> the brahmin shines in meditation.  \n> But all day and all night,  \n> the Buddha shines with his fiery power.\"",
+      "pali": "Divā tapati ādicco, rattimābhāti candimā; Sannaddho khattiyo tapati, jhāyī tapati brāhmaṇo; Atha sabbamahorattiṁ, buddho tapati tejasā”ti.",
+      "sujato": "The sun blazes by day, the moon radiates at night, the aristocrat shines in armor, and the brahmin shines in absorption. But all day and all night, the Buddha blazes with glory.”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn21.11:4.7",
+      "pali": "Ekādasamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn21.11:1.5",
+        "problem": "\"Pointed nose\" follows Sujato's \"pointy nose\", but tuṅga means high or prominent, not sharp.",
+        "pali": "tuṅganāsikan",
+        "before": "\"Monks, do you see that monk coming, the pale, thin one with the pointed nose?\"\n\n\"Yes, sir.\""
+      }
+    ],
+    "open_questions": [
+      "1.5 odātaka: literally 'white' or 'whitish'. Taken as his pale complexion, since it stands beside 'thin' and 'pointed nose' in a physical description.",
+      "1.5 tuṅganāsika: tuṅga means high or prominent, so the nose could be 'prominent' or 'high-bridged' rather than 'pointed'. The title also depends on this reading.",
+      "1.7 mahiddhiko mahānubhāvo: iddhi is read as psychic power, its usual sense for a monk. Sujato has the more general 'mighty and powerful'.",
+      "1.8 samāpatti: literally 'attainment'. Rendered as a state of deep meditation, its usual technical sense.",
+      "3.1-3.2 janetasmiṁ ye gottapaṭisārino: the relative clause is taken with 'people', so the noble is best for those who judge by clan. The grammar is loose, and it can also be read as the noble being best among people, who go by clan.",
+      "4.4 brāhmaṇo: this may mean the awakened person, as often in the Buddha's verses, rather than a brahmin by birth. The word is kept without a note.",
+      "4.6 tejasā: tejas covers heat, fire, radiance and spiritual power. 'Fiery power' tries to keep both heat and might.",
+      "The title \"The Monk with the Pointed Nose\" has the same problem as the passage at 1.5. If the correction to \"prominent nose\" is accepted, should the title become \"The Monk with the Prominent Nose\"?",
+      "Tuṅganāsika literally describes a high or prominent nose. Is \"prominent\" the best plain word, or would \"high-bridged\" or \"long\" be closer?"
+    ]
+  }
+}

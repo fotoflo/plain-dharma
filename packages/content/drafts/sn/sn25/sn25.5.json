@@ -1,0 +1,79 @@
+{
+  "uid": "sn25.5",
+  "status": "AI draft, not reviewed",
+  "title": "Feelings Don't Last",
+  "subtitle": "The Buddha says that every feeling that comes through the senses changes, and describes three kinds of people who take this in. Told in plain modern English.",
+  "pali_name": "Samphassajasutta",
+  "category": "The heart of the teaching",
+  "tags": [
+    "impermanence",
+    "faith",
+    "wisdom"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T14:30:46.879Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1109,
+    "output_tokens": 3520
+  },
+  "passages": [
+    {
+      "from": "sn25.5:1.1",
+      "to": "sn25.5:1.1",
+      "en": "The Buddha was at Sāvatthī.",
+      "pali": "Sāvatthinidānaṁ.",
+      "sujato": "At Sāvatthī."
+    },
+    {
+      "from": "sn25.5:1.2",
+      "to": "sn25.5:1.7",
+      "en": "\"Monks,\" he said, \"the feeling that comes from contact through the eye doesn't last. It changes. It turns into something else.\n\n\"The same is true of the feeling that comes from contact through the ear, the nose, the tongue, and the body.\n\n\"And the feeling that comes from contact through the mind doesn't last. It changes. It turns into something else.",
+      "pali": "“Cakkhusamphassajā, bhikkhave, vedanā aniccā vipariṇāmī aññathābhāvī; sotasamphassajā vedanā …pe… ghānasamphassajā vedanā …pe… jivhāsamphassajā vedanā …pe… kāyasamphassajā vedanā …pe… manosamphassajā vedanā aniccā vipariṇāmī aññathābhāvī.",
+      "sujato": "“Mendicants, feeling born of eye contact is impermanent, decaying, and perishing. Feeling born of ear contact, feeling born of nose contact, feeling born of tongue contact, feeling born of body contact, and feeling born of mind contact are impermanent, decaying, and perishing."
+    },
+    {
+      "from": "sn25.5:1.8",
+      "to": "sn25.5:1.8",
+      "en": "\"Someone who has faith in these teachings, and is sure of them, is called a **follower by faith**. They've entered the right path, the one that's certain to reach its goal. They've reached the level of good people and left the level of ordinary people behind. They can't do anything that would get them reborn in hell, as an animal, or as a ghost. And they can't die without first reaching the fruit of stream-entry.\n\n*(Stream-entry is the first stage of awakening.)*\n\n\"Someone who accepts these teachings after thinking them over with a fair amount of wisdom is called a **follower of the teaching**. They too have entered the right path, reached the level of good people, and left the level of ordinary people behind. They too can't do anything that would get them reborn in hell, as an animal, or as a ghost, and they can't die without first reaching the fruit of stream-entry.\n\n\"Someone who knows and sees these teachings this way is called a **stream-enterer**. They can't be reborn in the lower worlds. Their course is set, and awakening is where they're headed.\"",
+      "pali": "Yo, bhikkhave, ime dhamme evaṁ saddahati adhimuccati, ayaṁ vuccati ‘saddhānusārī …pe…",
+      "sujato": "Someone who has faith and confidence in these teachings is called a follower by faith. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn25.5:1.9",
+      "pali": "sambodhiparāyano’”ti."
+    },
+    {
+      "id": "sn25.5:1.10",
+      "pali": "Pañcamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn25.5:1.8",
+        "problem": "\"They're certain to go on\" is unclear and could be read as going on existing, when the word means that the stream-enterer's course is fixed, with awakening as its end.",
+        "pali": "…pe… (in full at SN 25.1: sotāpanno avinipātadhammo niyato sambodhiparāyano)",
+        "before": "\"Someone who has faith in these teachings, and is sure of them, is called a **follower by faith**. They've entered the right path, the one that's certain to reach its goal. They've reached the level of good people and left the level of ordinary people behind. They can't do anything that would get them reborn in hell, as an animal, or as a ghost. And they can't die without first reaching the fruit of stream-entry.\n\n*(Stream-entry is the first stage of awakening.)*\n\n\"Someone who accepts these teachings after thinking them over with a fair amount of wisdom is called a **follower of the teaching**. They too have entered the right path, reached the level of good people, and left the level of ordinary people behind. They too can't do anything that would get them reborn in hell, as an animal, or as a ghost, and they can't die without first reaching the fruit of stream-entry.\n\n\"Someone who knows and sees these teachings this way is called a **stream-enterer**. They can't be reborn in the lower worlds. They're certain to go on, and awakening is where they're headed.\""
+      }
+    ],
+    "open_questions": [
+      "Segment 1.8 breaks off with …pe… after 'saddhānusārī'. The rest of the passage (the follower by faith, the follower of the teaching, and the stream-enterer) is filled in from the first talk in this collection, SN 25.1, which the abbreviation points back to. It was supplied from memory, so please check it against the SN 25.1 Pāli.",
+      "'Vipariṇāmī aññathābhāvī' is translated literally as 'It changes. It turns into something else.' Sujato's 'decaying, and perishing' is stronger, but the Pāli words speak of change and becoming otherwise.",
+      "In the filled-in passage, 'sammattaniyāma' is read as the fixed course of rightness, so 'the right path, the one that's certain to reach its goal'. The exact sense of 'niyāma' is debated.",
+      "In the filled-in passage, 'mattaso' ('in measure') is read as 'a fair amount of' wisdom. It could also be read as 'a limited amount' or 'to some degree'.",
+      "The Pāli of 1.8 breaks off at 'saddhānusārī …pe…'. The rest of the passage, including the follower of the teaching and the stream-enterer, is filled in from the full wording in SN 25.1, which I checked from memory because it was not in the source given. Please confirm it against the text.",
+      "In the filled-in passage, 'paññāya mattaso nijjhānaṁ khamanti' is rendered as accepting the teachings after thinking them over 'with a fair amount of wisdom'. 'Mattaso' can mean 'to a moderate degree', 'to some extent' or 'sufficiently'. Is 'a fair amount' the best choice?"
+    ]
+  }
+}

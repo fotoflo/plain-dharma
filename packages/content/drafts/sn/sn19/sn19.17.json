@@ -1,0 +1,82 @@
+{
+  "uid": "sn19.17",
+  "status": "AI draft, not reviewed",
+  "title": "The Burning Monk",
+  "subtitle": "Moggallāna sees a monk on fire in the air, and the Buddha says who he used to be. Told in plain modern English.",
+  "pali_name": "Pāpabhikkhusutta",
+  "category": "Life and death",
+  "tags": [
+    "karma",
+    "heaven and hell",
+    "rebirth"
+  ],
+  "source": {
+    "repo": "suttacentral/bilara-data",
+    "commit": "8851e5e80806bf9983f0da10ddb0a9cb2032d8a0",
+    "pali": "Mahāsaṅgīti Tipiṭaka (CC0)",
+    "sujato": "Bhikkhu Sujato's English (CC0)"
+  },
+  "drafted": {
+    "at": "2026-12-28T13:50:58.269Z",
+    "models": [
+      "claude-opus-5-6"
+    ],
+    "calls": 2,
+    "api_equivalent_usd": 0.1242,
+    "output_tokens": 4277
+  },
+  "passages": [
+    {
+      "from": "sn19.17:1.1",
+      "to": "sn19.17:1.1",
+      "en": "Moggallāna said to the monk Lakkhaṇa, in front of the Buddha:\n\n\"Friend, as I was coming down from Vulture's Peak, I saw a monk moving through the air.",
+      "pali": "“Idhāhaṁ, āvuso, gijjhakūṭā pabbatā orohanto addasaṁ bhikkhuṁ vehāsaṁ gacchantaṁ.",
+      "sujato": "“Just now, reverend, as I was descending from Vulture’s Peak Mountain I saw a monk flying through the air."
+    },
+    {
+      "from": "sn19.17:1.2",
+      "to": "sn19.17:1.2",
+      "en": "\"His outer robe was on fire, blazing and glowing. His bowl was on fire, blazing and glowing. So was his belt, and so was his body.",
+      "pali": "Tassa saṅghāṭipi ādittā sampajjalitā sajotibhūtā, pattopi āditto sampajjalito sajotibhūto, kāyabandhanampi ādittaṁ sampajjalitaṁ sajotibhūtaṁ, kāyopi āditto sampajjalito sajotibhūto.",
+      "sujato": "His outer robe, bowl, belt, and body were burning, blazing, and glowing"
+    },
+    {
+      "from": "sn19.17:1.3",
+      "to": "sn19.17:1.3",
+      "en": "\"He was screaming in pain. I thought, 'It's incredible, it's amazing, that there can be a being like this!'\"",
+      "pali": "So sudaṁ aṭṭassaraṁ karoti …pe…",
+      "sujato": "as he screamed in pain. …” …"
+    },
+    {
+      "from": "sn19.17:1.4",
+      "to": "sn19.17:1.4",
+      "en": "Then the Buddha said to the monks:\n\n\"Monks, there are students of mine who truly see and truly know, when one of them can know something like this, see it, and witness it for himself.\n\n\"I've seen that being before too, but I didn't speak of it. Others wouldn't have believed me, and that would have brought them harm and suffering for a long time.\n\n\"Monks, that monk was a bad monk when the Buddha Kassapa's teaching was in the world. Because of what he did, he burned in hell for many hundreds of thousands of years. Now, with what's left of the result of those same actions, this is the kind of life he has.\"\n\n*(Kassapa was the Buddha before this one, long ago.)*",
+      "pali": "eso, bhikkhave, bhikkhu kassapassa sammāsambuddhassa pāvacane pāpabhikkhu ahosi …pe….",
+      "sujato": "“That monk used to be a bad monk in the time of Buddha Kassapa’s dispensation. …”"
+    }
+  ],
+  "left_out": [
+    {
+      "id": "sn19.17:1.5",
+      "pali": "Sattamaṁ."
+    }
+  ],
+  "check": {
+    "corrections": [
+      {
+        "from": "sn19.17:1.4",
+        "problem": "The draft spells out the Buddha's abbreviated reply but silently drops its opening, where he confirms that his students really can see and know such things, so \"I've seen that being before too\" has nothing to follow from; the note's \"in a distant age\" is also misleading, since Kassapa is placed in the same age of the world as Gotama.",
+        "pali": "…pe… (in full at SN 19.1: cakkhubhūtā vata, bhikkhave, sāvakā viharanti; ñāṇabhūtā vata, bhikkhave, sāvakā viharanti, yatra hi nāma sāvako evarūpaṁ ñassati vā dakkhati vā sakkhiṁ vā karissati. Pubbeva me so, bhikkhave, satto diṭṭho ahosi)",
+        "before": "Then the Buddha said to the monks:\n\n\"I've seen that being before too, but I didn't speak of it. Others wouldn't have believed me, and that would have brought them harm and suffering for a long time.\n\n\"Monks, that monk was a bad monk when the Buddha Kassapa's teaching was in the world. Because of what he did, he burned in hell for many hundreds of thousands of years. Now, with what's left of the result of those same actions, this is the kind of life he has.\"\n\n*(Kassapa was the Buddha before this one, in a distant age.)*"
+      }
+    ],
+    "open_questions": [
+      "The source is heavily abbreviated and names no speakers. Moggallāna, Lakkhaṇa, the setting in front of the Buddha, and the words filling the two …pe… gaps come from the full pattern in SN 19.1, recalled from memory because that text was not supplied. Please check them against SN 19.1. The filled-in passages are condensed: for example, the Buddha's opening remark about disciples who have this kind of vision is left out, and Moggallāna's three-part exclamation about such a being is given as one.",
+      "\"Burned in hell\" stands for the stock verb paccati (literally \"is cooked\"), which Sujato's translation and others often render as being tormented. Is the literal sense wanted here, or a more general \"suffered in hell\"?",
+      "Vehāsaṁ gacchantaṁ is literally \"going through the air\". I used \"moving through the air\" rather than \"flying\", since the Pāli does not say how he moved.",
+      "The Pāli does not say what the monk did wrong, only that he was a \"bad monk\" (pāpabhikkhu), so the translation does not say either.",
+      "The Pāli here is heavily abbreviated (…pe…), and the frame and the missing lines come from SN 19.1. Should this talk spell them out, as the draft does, or stay as short as the source?",
+      "In 1.3 Moggallāna's abbreviated thought has three parts in SN 19.1: such a being (satto), such a spirit (yakkho), and such a form of life (attabhāvapaṭilābho). The draft gives only the first. Is that enough, or should all three be given?"
+    ]
+  }
+}

@@ -96,6 +96,7 @@ Adding a new sutta = update `SUTTAS`, add to `SUTTA_META`/`SUTTA_DISPLAY`, drop 
 - `narration.md` — readers recording talks in the app: takes, audio session, upload, storage alert
 - `web-reader.md` — the website's player, "•••" menu, Ask pages, daily reading, and what it keeps in the browser
 - `ask.md` — the search over every sutta and the Ask tab's answers: index, live table, functions, daily limits, API key
+- `alerts.md` — Slack messages for new accounts and donations: the trigger, the Stripe webhook, setup
 - `mobile.md` — React Native (Expo) app, pnpm monorepo (`apps/mobile` + `packages/content`), shared content, audio/offline
 
 `DESIGN_REVIEW.md` at the repo root is a code+rendered-asset review with measured WCAG contrast numbers and prioritized fixes — consult before changing palette tokens or the muted-ink scale.

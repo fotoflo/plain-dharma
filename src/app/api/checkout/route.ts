@@ -109,7 +109,9 @@ export async function POST(req: Request) {
       customer_creation: "always",
       success_url: successUrl,
       cancel_url: cancelUrl,
-      metadata: { file },
+      // `app` is how the Slack alert (supabase/functions/stripe-webhook) knows a
+      // donation from anything else this Stripe account sells.
+      metadata: { app: "plain_dharma", file },
     });
 
     if (!session.url) {

@@ -55,7 +55,7 @@ export async function storedFiles(db: SupabaseClient, id: string) {
   return data.map((o) => ({ name: o.name, size: Number(o.metadata?.size ?? -1) }));
 }
 
-const OWNER = () => Deno.env.get("CONTACT_TO_EMAIL") ?? "fotoflo@gmail.com";
+export const OWNER = () => Deno.env.get("CONTACT_TO_EMAIL") ?? "fotoflo@gmail.com";
 
 export async function email(to: "owner" | string, subject: string, text: string, replyTo?: string) {
   const key = Deno.env.get("RESEND_API_KEY");
